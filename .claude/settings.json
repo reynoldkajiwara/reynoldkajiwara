@@ -1,0 +1,20 @@
+{
+  "enabledPlugins": {
+    "lemo-opuscar@lemolab": true,
+    "unslop@heydamir": true
+  },
+  "extraKnownMarketplaces": {
+    "lemolab": {
+      "source": {
+        "source": "github",
+        "repo": "lemomo-ai/lemo-opuscar"
+      }
+    },
+    "heydamir": {
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      }
+    }
+  }
+}
