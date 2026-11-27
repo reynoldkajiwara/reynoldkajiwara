@@ -85,11 +85,20 @@ export function dueItems(ix: ContentIndex, s: UserState, today: number): string[
   for (const id of Object.keys(s.cards)) {
     if (ix.itemById[id] && isDue(s.cards[id], today)) due.push(id);
   }
-  return due.sort((a, b) => {
+  due.sort((a, b) => {
     const ca = s.cards[a];
     const cb = s.cards[b];
     return ca.due - cb.due || retrievability(ca, today) - retrievability(cb, today) || (a < b ? -1 : 1);
   });
+  // Questions not yet seen, from concepts learned on an earlier day, join the queue on their own.
+  const fresh: string[] = [];
+  for (const [cid, c] of Object.entries(s.concepts)) {
+    if (!c.learned || !ix.conceptById[cid]) continue;
+    if (dayNumber(new Date(c.learned)) >= today) continue;
+    for (const it of ix.itemsByConcept[cid] ?? []) if (!s.cards[it.id]) fresh.push(it.id);
+  }
+  fresh.sort();
+  return due.concat(fresh);
 }
 
 export function todayPlan(ix: ContentIndex, s: UserState, now: Date = new Date()): TodayPlan {

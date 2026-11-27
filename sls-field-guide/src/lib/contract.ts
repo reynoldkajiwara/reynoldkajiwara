@@ -256,7 +256,7 @@ export interface StoreModule {
 
   setPrefs(patch: Partial<Prefs>): void;
   /** Low level: used by session.ts. */
-  recordAnswer(itemId: string, r: { grade: Grade; correct: boolean | 'partial'; sure?: boolean; secs: number }): void;
+  recordAnswer(itemId: string, r: { grade: Grade; correct: boolean | 'partial'; sure?: boolean; secs: number }, opts?: { schedule?: boolean }): void;
   markSeen(conceptId: string): void;
   markLearned(conceptId: string): void;
   toggleStar(conceptId: string): void;

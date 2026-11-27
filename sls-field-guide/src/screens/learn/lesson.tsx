@@ -354,7 +354,7 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
           )}
           {others > 0 ? (
             <NextRow icon="shuffle" title={others === 1 ? 'One more question on this concept' : `${others} more questions on this concept`}>
-              {others === 1 ? 'It turns up' : 'They turn up'} when you drill this concept or its strand in Practice.
+              {others === 1 ? 'It joins' : 'They join'} your daily review from tomorrow.
             </NextRow>
           ) : null}
           {taught ? (

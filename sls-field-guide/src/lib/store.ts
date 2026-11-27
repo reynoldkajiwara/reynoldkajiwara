@@ -717,13 +717,16 @@ const emptyDay = (): DayLog => ({ n: 0, ok: 0, secs: 0, lessons: 0, cal: [0, 0, 
 export function recordAnswer(
   itemId: string,
   r: { grade: Grade; correct: boolean | 'partial'; sure?: boolean; secs: number },
+  /** schedule: false logs the answer without creating or moving a review card (used for previews of unlearned concepts). */
+  opts: { schedule?: boolean } = {},
 ): void {
   if (typeof itemId !== 'string' || !itemId || UNSAFE_KEYS.has(itemId)) return;
+  const keepCard = opts.schedule === false;
   const now = env.now();
   const date = new Date(now);
   const key = isoDay(date);
   update((s) => {
-    const card = schedule(s.cards[itemId], r.grade, dayNumber(date), itemId, now);
+    const card = keepCard ? undefined : schedule(s.cards[itemId], r.grade, dayNumber(date), itemId, now);
     const day = s.days[key] ?? emptyDay();
     const right = r.correct === true;
     const cal = [...day.cal] as DayLog['cal'];
@@ -731,7 +734,7 @@ export function recordAnswer(
     const secs = num(r.secs) ? clamp(r.secs, 0, MAX_ANSWER_SECS) : 0;
     return {
       ...s,
-      cards: { ...s.cards, [itemId]: card },
+      cards: card ? { ...s.cards, [itemId]: card } : s.cards,
       days: { ...s.days, [key]: { ...day, n: day.n + 1, ok: day.ok + (right ? 1 : 0), secs: day.secs + secs, cal } },
     };
   });

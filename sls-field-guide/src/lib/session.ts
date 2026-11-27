@@ -242,7 +242,12 @@ export function answer(result: Omit<SessionResult, 'item' | 'grade'> & { grade?:
   const item = s.queue[0];
   const grade = result.grade && GRADES.includes(result.grade) ? result.grade : gradeFor(result.correct, result.sure);
   const secs = Number.isFinite(result.secs) && result.secs > 0 ? result.secs : 0;
-  recordAnswer(item, { grade, correct: result.correct, sure: result.sure, secs });
+  // Review cards belong to concepts the learner has learned (or already has cards for).
+  // A quiz that previews unlearned concepts is logged but does not fill the review queue.
+  const conceptId = content.peek()?.itemById[item]?.concept;
+  const st = state.peek();
+  const schedule = !conceptId || Boolean(st.concepts[conceptId]?.learned) || Boolean(st.cards[item]);
+  recordAnswer(item, { grade, correct: result.correct, sure: result.sure, secs }, { schedule });
 
   const entry: SessionResult = { item, correct: result.correct, grade, secs };
   if (result.sure !== undefined) entry.sure = result.sure;
