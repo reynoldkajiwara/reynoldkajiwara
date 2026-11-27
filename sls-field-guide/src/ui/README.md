@@ -129,7 +129,7 @@ In focus and bare modes the page column is centered.
   These are imported once, in `src/main.tsx`.
 - **Your area:** create `src/styles/<area>.css` and import it at the top of `src/screens/<area>/index.tsx`
   (`import '../../styles/field.css';`). Prefix every class with your area: `today-`, `field-`, `learn-`, `sess-`
-  (practice), `lens-`, `path-`, `nb-` (notebook). `src/styles/today.css` is a worked example.
+  (practice), `lens-`, `path-`, `note-` (notebook). `src/styles/today.css` is a worked example.
 - Never style a `ui-` class from an area sheet. If a component cannot do what you need, wrap it in your own
   element, or note the gap for the design lead.
 - Class naming inside a prefix is `block__part` and `block--variant`; states are `is-on`, `is-current`, `has-error`.

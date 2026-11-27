@@ -1,4 +1,5 @@
 /** The end of a session: what went right, how long it took, what deserves another look, and what comes next. */
+import { useEffect, useRef } from 'preact/hooks';
 import type { ContentIndex, Session, SessionKind, SessionResult } from '../../lib/contract';
 import { dayNumber } from '../../lib/dates';
 import { conceptMastery } from '../../lib/mastery';
@@ -90,6 +91,14 @@ export function finishedTitle(kind: SessionKind): string {
 export function SummaryView({ ix, summary }: { ix: ContentIndex; summary: Summary }) {
   const s = state.value;
   const today = dayNumber();
+  const top = useRef<HTMLDivElement>(null);
+
+  // The summary replaces the last question without a route change, so the shell does not move focus for us.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    top.current?.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true });
+  }, []);
+
   const stillDue = dueItems(ix, s, today).length;
   const next = nextReview(ix, s, today);
   const time = timeSpent(summary.secs);
@@ -112,24 +121,34 @@ export function SummaryView({ ix, summary }: { ix: ContentIndex; summary: Summar
         on the first try{summary.partial > 0 ? `, ${summary.partial} partly right` : ''}, in {time}.
       </>
     ) : (
-      `${plural(summary.items, 'question')} answered in ${time}. They come back soon, and the second meeting is where they stick.`
+      `${plural(summary.items, 'question')} answered in ${time}. ${summary.items === 1 ? 'It comes back soon, and the second meeting is where it sticks.' : 'They come back soon, and the second meeting is where they stick.'}`
     );
 
   return (
     <Page>
-      <PageHeader eyebrow={summary.label} title={finishedTitle(summary.kind)} lede={lede} />
+      <div ref={top}>
+        <PageHeader title={finishedTitle(summary.kind)} lede={lede} />
+      </div>
       <Stack gap={6}>
-        <div class="sess-sum">
-          <StatLine label="Right on the first try" value={summary.right} note={`of ${summary.items}`} />
-          <StatLine label="Time spent" value={time} />
+        <Stack gap={4}>
+          <div class="sess-sum">
+            <StatLine label="Right on the first try" value={summary.right} note={`of ${summary.items}`} />
+            <StatLine label="Time spent" value={time} />
+            <StatLine
+              label="Next review"
+              value={stillDue > 0 ? `${stillDue} more due today` : next ? nextReviewLabel(next, today) : 'nothing scheduled yet'}
+            />
+          </div>
           {summary.strongest ? (
-            <StatLine label="Strongest" value={summary.strongest.name} note={`${summary.strongest.right} of ${summary.strongest.of}`} />
+            <p class="sess-strong">
+              <span class="sess-strong__label u-mono">Strongest</span>
+              <span class="sess-strong__name">{summary.strongest.name}</span>
+              <span class="u-muted">
+                {summary.strongest.right} of {summary.strongest.of} right
+              </span>
+            </p>
           ) : null}
-          <StatLine
-            label="Next review"
-            value={stillDue > 0 ? `${stillDue} more due today` : next ? nextReviewLabel(next, today) : 'nothing scheduled yet'}
-          />
-        </div>
+        </Stack>
         <Cluster gap={3}>
           <Button variant="primary" href={href('today')}>
             Back to Today

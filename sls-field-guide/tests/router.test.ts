@@ -47,9 +47,14 @@ describe('router', () => {
     expect(parse('  #c-validity ')).toEqual({ name: 'c', id: 'validity' });
   });
 
+  it('lets a stale id through, so its screen can say it was not found', () => {
+    expect(parse('#strand-nonsense')).toEqual({ name: 'strand', id: 'nonsense' });
+    expect(parse('#c-no-such-concept')).toEqual({ name: 'c', id: 'no-such-concept' });
+  });
+
   it('sends anything unknown or hostile to today', () => {
     const hostile: unknown[] = [
-      '', '#', '##', '#nope', '#c', '#c-', '#-c', '#strand-nonsense', '#/c/validity', '#c=validity',
+      '', '#', '##', '#nope', '#c', '#c-', '#-c', '#/c/validity', '#c=validity',
       '#c-validity?x=1', '#c-validity/..', '#c-<script>alert(1)</script>', '#c-%3Cscript%3E', '#__proto__',
       '#constructor', '#settings', '#sidebar', '#customize', '#upgrade', '#downloads', '#comment-12',
       '#c-validity#again', '#today today', '#c-ʻokina', '#' + 'a'.repeat(5000), '#c-' + 'a-'.repeat(400),

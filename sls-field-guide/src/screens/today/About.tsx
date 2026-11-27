@@ -44,6 +44,7 @@ export function About() {
             About <span lang="haw">{APP_NAME}</span>
           </>
         }
+        back={{ href: href('today'), label: 'Today' }}
         lede="What this guide is, how it teaches, and how far to trust what it says."
       />
 

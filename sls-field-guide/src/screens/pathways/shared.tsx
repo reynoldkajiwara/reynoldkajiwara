@@ -157,7 +157,7 @@ export function NotFound({ title, back, action }: { title: string; back: { href:
   return (
     <Page>
       <PageHeader title={title} lede="This link may be out of date. Nothing of yours is lost." back={back} />
-      <Button href={back.href} icon="back">
+      <Button variant="primary" href={back.href} icon="back">
         {action}
       </Button>
     </Page>

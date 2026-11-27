@@ -1,4 +1,9 @@
-/* Today. The plan is set like the numbered senses of a dictionary entry: 1 Review, 2 Learn, 3 Stretch. */
+/*
+ * The Today area: Today, Welcome, Preferences, About.
+ * The plan is set like the numbered senses of a dictionary entry: 1 Review, 2 Learn, 3 Stretch.
+ */
+
+/* ───────────────────────── Today ───────────────────────── */
 
 .today-layout {
   display: grid;
@@ -6,6 +11,7 @@
   gap: var(--sp-7);
 }
 
+.today-main,
 .today-side {
   min-width: 0;
 }
@@ -13,11 +19,14 @@
 /* Wide screens: the plan in the text column, the week and the field in the margin. */
 @media (min-width: 80rem) {
   .today-layout {
-    grid-template-columns: minmax(0, 40rem) minmax(15rem, 18rem);
+    grid-template-columns: minmax(0, 40rem) minmax(14rem, 17rem);
     justify-content: space-between;
-    gap: var(--sp-8);
+    align-items: start;
+    gap: var(--sp-7);
   }
 }
+
+/* ── The plan ── */
 
 .today-plan {
   display: grid;
@@ -25,14 +34,9 @@
   min-width: 0;
 }
 
-.today-step:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-
 .today-step {
   display: grid;
-  grid-template-columns: 1.5rem minmax(0, 1fr);
+  grid-template-columns: 1.75rem minmax(0, 1fr);
   gap: 0 var(--sp-2);
   padding: var(--sp-5) 0;
   border-bottom: var(--rule) solid var(--line);
@@ -42,12 +46,26 @@
   padding-top: 0;
 }
 
+.today-step:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
 .today-step__n {
-  color: var(--ink-strong);
+  color: var(--ink-muted);
   font-family: var(--font-read);
   font-size: var(--text-lg);
   font-weight: var(--weight-bold);
   line-height: var(--leading-snug);
+}
+
+.today-step.is-current .today-step__n {
+  color: var(--accent-ink);
+}
+
+.today-step.is-done .today-step__n,
+.today-step.is-done .today-step__title {
+  color: var(--ink-muted);
 }
 
 .today-step__body {
@@ -69,21 +87,31 @@
   font-size: var(--text-lg);
 }
 
-.today-step__text {
-  max-width: var(--w-measure);
+.today-step__aside {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--sp-3);
 }
 
-.today-step__quote {
+.today-step__done {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.today-step__text {
   max-width: var(--w-measure);
-  color: var(--ink-strong);
-  font-family: var(--font-read);
-  font-size: var(--text-lg);
-  line-height: 1.4;
 }
 
 .today-step__action {
   margin-top: var(--sp-2);
 }
+
+/* ── The next concept ── */
 
 .today-next {
   display: flex;
@@ -100,17 +128,143 @@
 }
 
 .today-next__title {
-  font-size: var(--text-2xl);
+  font-size: var(--text-xl);
   line-height: 1.15;
   letter-spacing: var(--tracking-display);
 }
 
-.today-next__gist {
+.today-next__question {
+  color: var(--ink-muted);
+  font-family: var(--font-read);
+  line-height: var(--leading-ui);
+}
+
+.today-after {
+  margin-top: var(--sp-4);
+}
+
+.today-after__label {
+  margin-bottom: var(--sp-2);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+/* ── First visit: the plan collapses to one thing ── */
+
+.today-start {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.today-start__label {
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.today-start .today-next__title {
+  font-size: var(--text-2xl);
+}
+
+.today-start__note {
+  max-width: var(--w-measure);
+  margin-top: var(--sp-2);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+/* ── Stretch: one slip of paper, edged with its strand ── */
+
+.today-stretch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
   margin-top: var(--sp-1);
+  padding: var(--sp-4);
+  border: var(--rule) solid var(--line);
+  border-left: 3px solid var(--s, var(--line-strong));
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+}
+
+.today-stretch__quote {
   color: var(--ink-strong);
   font-family: var(--font-read);
   font-size: var(--text-lg);
-  line-height: 1.5;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.today-stretch__text {
+  color: var(--ink-body);
+}
+
+/* ── Done for today ── */
+
+.today-done {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-6);
+  padding-bottom: var(--sp-6);
+  border-bottom: var(--rule-strong) solid var(--line);
+}
+
+.today-done__title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--text-xl);
+}
+
+.today-done__text {
+  max-width: var(--w-measure);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
+}
+
+.today-done .today-after__label {
+  margin-top: var(--sp-4);
+}
+
+.today-more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) 0;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.today-more__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.today-more__title {
+  color: var(--ink-strong);
+  font-weight: var(--weight-semibold);
+}
+
+.today-more__sub {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.today-more:hover .today-more__title {
+  color: var(--accent-ink);
+  text-decoration: underline;
 }
 
 /* ── The week: seven marks, no streaks ── */
@@ -119,7 +273,7 @@
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 2.75rem));
   gap: var(--sp-2);
-  margin-bottom: var(--sp-4);
+  margin-bottom: var(--sp-3);
 }
 
 .today-day {
@@ -131,10 +285,13 @@
 }
 
 .today-day__mark {
+  display: grid;
+  place-items: center;
   width: 1.5rem;
   height: 1.5rem;
   border: var(--rule-strong) solid var(--line-strong);
   border-radius: 50%;
+  color: var(--surface-page);
 }
 
 .today-day.is-on .today-day__mark {
@@ -148,6 +305,368 @@
   box-shadow: 0 2px 0 var(--accent);
 }
 
-.today-stats {
-  max-width: 22rem;
+.today-week__line {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+/* ── The field at a glance: nine small meters ── */
+
+.today-strands {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0 var(--sp-5);
+}
+
+.today-strand {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--sp-1);
+  min-width: 0;
+  min-height: var(--tap);
+  padding: var(--sp-2) 0;
+  color: var(--ink-body);
+  text-decoration: none;
+}
+
+.today-strand__head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.today-strand__name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ink-strong);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.today-strand__count {
+  flex: none;
+  color: var(--ink-muted);
+}
+
+.today-strand:hover .today-strand__name {
+  color: var(--s-ink, var(--accent-ink));
+  text-decoration: underline;
+}
+
+.today-strands__more {
+  margin-top: var(--sp-3);
+  font-size: var(--text-sm);
+}
+
+.today-strands__more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+}
+
+/* ── Foot: where the work is kept (phones), and the two quiet pages ── */
+
+.today-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-1) var(--sp-5);
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-3);
+  border-top: var(--rule) solid var(--line);
+  font-size: var(--text-sm);
+}
+
+.today-foot__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-5);
+}
+
+.today-foot__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+}
+
+/* From 60rem up the rail already shows the save status. */
+@media (min-width: 60rem) {
+  .today-foot__status {
+    display: none;
+  }
+}
+
+/* ───────────────────────── Welcome ───────────────────────── */
+
+.today-welcome__progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: 14rem;
+  margin-bottom: var(--sp-6);
+}
+
+.today-welcome__count {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+/* Focus is moved here after a step change so reading starts at the top; it is not a control. */
+.today-welcome__count:focus {
+  outline: none;
+}
+
+.today-welcome__step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  min-width: 0;
+}
+
+.today-welcome__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+}
+
+.today-welcome__back {
+  margin-left: auto;
+}
+
+.today-welcome__where {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.today-welcome__where svg {
+  flex: none;
+  margin-top: 0.15em;
+}
+
+/* ── The focus picker (Welcome and Preferences) ── */
+
+.today-focus {
+  min-width: 0;
+}
+
+.today-focus__note {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.today-focus__note:not(:empty) {
+  margin-top: var(--sp-2);
+}
+
+.today-focus__all {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.today-focus__or {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+/* ───────────────────────── Preferences ───────────────────────── */
+
+.today-setting {
+  min-width: 0;
+}
+
+.today-setting__label {
+  color: var(--ink-strong);
+  font-weight: var(--weight-semibold);
+}
+
+.today-setting__hint {
+  max-width: var(--w-measure);
+  margin-top: var(--sp-1);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.today-setting__control {
+  margin-top: var(--sp-3);
+}
+
+.today-data {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.today-data + .today-data {
+  width: 100%;
+  padding-top: var(--sp-5);
+  border-top: var(--rule) solid var(--line);
+}
+
+.today-data__title {
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+}
+
+.today-data__text {
+  max-width: var(--w-measure);
+}
+
+.today-data__file {
+  display: none;
+}
+
+.today-data__result {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+  font-size: var(--text-sm);
+}
+
+.today-data__result:empty {
+  display: none;
+}
+
+.today-data__result svg {
+  flex: none;
+  margin-top: 0.15em;
+}
+
+.today-data__result.is-ok svg {
+  color: var(--right-ink);
+}
+
+.today-data__result.has-error {
+  color: var(--caution-ink);
+}
+
+.today-prefs__about {
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-3);
+  border-top: var(--rule) solid var(--line);
+  font-size: var(--text-sm);
+}
+
+.today-prefs__about a,
+.today-copy__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+}
+
+/* ───────────────────────── About ───────────────────────── */
+
+.today-about__p {
+  max-width: var(--w-measure);
+  margin-top: 0.85em;
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
+}
+
+.today-how {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  max-width: var(--w-measure);
+  counter-reset: today-how;
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
+}
+
+.today-how > li {
+  position: relative;
+  padding-left: 1.75rem;
+  counter-increment: today-how;
+}
+
+.today-how > li::before {
+  content: counter(today-how);
+  position: absolute;
+  left: 0;
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+}
+
+.today-keys {
+  max-width: var(--w-measure);
+  border-top: var(--rule) solid var(--line);
+}
+
+.today-keys__row {
+  display: grid;
+  grid-template-columns: 7.25rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--sp-1) var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: var(--rule) solid var(--line);
+}
+
+@media (min-width: 30rem) {
+  .today-keys__row {
+    grid-template-columns: 8.75rem minmax(0, 1fr);
+  }
+}
+
+.today-keys__keys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.today-keys__key {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.today-keys__join {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.today-kbd {
+  min-width: 1.75em;
+  padding: 0.1em 0.45em;
+  white-space: nowrap;
+}
+
+.today-keys__does {
+  min-width: 0;
+}
+
+.today-keys__note {
+  margin-top: var(--sp-3);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.today-copy {
+  max-width: 26rem;
+}
+
+.today-copy__links {
+  margin-top: var(--sp-3);
+  font-size: var(--text-sm);
 }

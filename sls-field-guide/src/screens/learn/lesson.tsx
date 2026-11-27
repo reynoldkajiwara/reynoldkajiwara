@@ -197,7 +197,7 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
         {first ? (
           <>
             <ItemPlayer item={first} mode="pretest" onDone={() => goTo(1)} />
-            <div class="learn-step__nav">
+            <div class="learn-step__nav learn-step__nav--skip">
               <Button variant="quiet" iconAfter="forward" onClick={() => goTo(1)}>Skip the guess</Button>
             </div>
           </>
@@ -275,7 +275,7 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
           />
         ) : checkDone ? (
           <>
-            <ul class="ui-rows">
+            <ul class="ui-rows learn-results">
               {results.map((r) => (
                 <li key={r.id} class="learn-result">
                   <span class="learn-result__prompt">{ix.itemById[r.id]?.prompt.replace(/_{3,}/g, '…')}</span>
