@@ -67,7 +67,7 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
   "strand": "learning",
   "title": "The Noticing Hypothesis",
   "tier": "core",
-  "order": 7,
+  "order": 12,
   "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
   "explain": [
     "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
@@ -92,8 +92,8 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
     { "cite": "Schmidt, R. W. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.", "year": 1990, "kind": "article" },
     { "cite": "Schmidt, R. W., & Frota, S. N. (1986). Developing basic conversational ability in a second language: A case study of an adult learner of Portuguese. In R. R. Day (Ed.), Talking to learn: Conversation in second language acquisition (pp. 237–326). Newbury House.", "year": 1986, "kind": "chapter" }
   ],
-  "prereqs": ["input-hypothesis"],
-  "related": ["focus-on-form", "interaction-hypothesis", "implicit-and-explicit-knowledge"],
+  "prereqs": ["monitor-model"],
+  "related": ["focus-on-form", "interaction-hypothesis", "implicit-explicit-knowledge"],
   "hawaii": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
   "confidence": "high"
 }
@@ -175,8 +175,14 @@ They are how the reader actually learns, so they deserve as much care as the ent
 
 ## Checking your work
 
+Concepts are drafted in parts (`content/_parts/<strand>.<part>.json`) against the plan in
+`content/_plan/taxonomy.json`, then merged into `content/concepts/<strand>.json`.
+
 ```bash
-node scripts/validate-content.mjs --only concepts/learning.json
+node scripts/check-part.mjs content/_parts/learning.1.json    # one draft part, against the plan
+node scripts/cite-check.mjs content/_parts/learning.1.json    # look up every citation
+node scripts/merge-parts.mjs                                  # parts -> content/concepts
+node scripts/validate-content.mjs                             # the whole set, strictly
 ```
 
 Fix every `ERROR`. Read every `warn` and fix the ones that are real.

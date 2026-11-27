@@ -1,0 +1,4423 @@
+{
+ "concepts": [
+  {
+   "id": "second-foreign-language-contexts",
+   "strand": "learning",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Second vs. foreign language contexts (naturalistic, instructed, immersion)",
+   "gist": "Where a language is learned (surrounded by it in daily life, only in a classroom, or in immersion or study abroad) shapes how much input, interaction and need to communicate a learner gets, so findings from one context do not automatically transfer to another.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "behaviorism-contrastive-analysis",
+   "strand": "learning",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Behaviorism and the Contrastive Analysis Hypothesis",
+   "gist": "The 1950s view that language learning is habit formation and that learners' difficulties can be predicted by comparing the first language with the target language, a prediction that turned out to be only partly right.",
+   "people": [
+    "Robert Lado",
+    "Charles Fries",
+    "B. F. Skinner"
+   ],
+   "prereqs": [
+    "second-foreign-language-contexts"
+   ]
+  },
+  {
+   "id": "innatism-universal-grammar",
+   "strand": "learning",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Innatism and Universal Grammar in SLA",
+   "gist": "Chomsky's claim that humans are born with language-specific knowledge, and the SLA question that follows from it: whether adult second language learners still have access to that endowment.",
+   "people": [
+    "Noam Chomsky",
+    "Lydia White"
+   ],
+   "prereqs": [
+    "behaviorism-contrastive-analysis"
+   ]
+  },
+  {
+   "id": "error-analysis",
+   "strand": "learning",
+   "order": 4,
+   "part": 1,
+   "tier": "extended",
+   "title": "Error analysis and the significance of learner errors",
+   "gist": "Corder's insight that learner errors are not bad habits but evidence of an internal, rule-governed system under construction, which distinguishes systematic errors from one-off mistakes.",
+   "people": [
+    "S. Pit Corder"
+   ],
+   "prereqs": [
+    "behaviorism-contrastive-analysis"
+   ]
+  },
+  {
+   "id": "interlanguage",
+   "strand": "learning",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Interlanguage",
+   "gist": "The learner's developing language is its own systematic, evolving system, neither the first language nor the target language, and should be studied on its own terms.",
+   "people": [
+    "Larry Selinker",
+    "S. Pit Corder"
+   ],
+   "prereqs": [
+    "error-analysis"
+   ]
+  },
+  {
+   "id": "developmental-sequences",
+   "strand": "learning",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Developmental sequences and acquisition orders",
+   "gist": "Learners from different first languages and classrooms acquire many structures (such as English morphemes, negation and questions) in broadly similar orders and stages that teaching cannot easily skip.",
+   "people": [
+    "Heidi Dulay",
+    "Marina Burt",
+    "Stephen Krashen",
+    "Roger Brown"
+   ],
+   "prereqs": [
+    "interlanguage"
+   ]
+  },
+  {
+   "id": "fossilization",
+   "strand": "learning",
+   "order": 7,
+   "part": 1,
+   "tier": "extended",
+   "title": "Fossilization and stabilization",
+   "gist": "The observation that some non-target features of a learner's language stop developing despite continued exposure and motivation, and the argument over whether this is permanent or just a long plateau.",
+   "people": [
+    "Larry Selinker",
+    "ZhaoHong Han",
+    "Michael Long"
+   ],
+   "prereqs": [
+    "interlanguage"
+   ]
+  },
+  {
+   "id": "fundamental-difference-hypothesis",
+   "strand": "learning",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Fundamental Difference Hypothesis",
+   "gist": "Bley-Vroman's proposal, developed at UH Mānoa, that adult language learning differs in kind from child acquisition because adults rely on first-language knowledge and general problem solving rather than the child's language-specific mechanisms.",
+   "people": [
+    "Robert Bley-Vroman"
+   ],
+   "prereqs": [
+    "innatism-universal-grammar",
+    "interlanguage"
+   ]
+  },
+  {
+   "id": "monitor-model",
+   "strand": "learning",
+   "order": 9,
+   "part": 1,
+   "tier": "core",
+   "title": "Krashen's Monitor Model and comprehensible input",
+   "gist": "Krashen's five linked hypotheses, the best known being that languages are acquired by understanding input slightly beyond one's current level (i+1), that conscious learning only edits output, and that an affective filter can block input.",
+   "people": [
+    "Stephen Krashen"
+   ],
+   "prereqs": [
+    "developmental-sequences"
+   ]
+  },
+  {
+   "id": "interaction-hypothesis",
+   "strand": "learning",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Interaction Hypothesis and negotiation for meaning",
+   "gist": "Michael Long's hypothesis, developed largely at UH Mānoa, that conversation drives acquisition because when communication breaks down, speakers negotiate meaning, which makes input comprehensible and gives learners feedback exactly when they can use it.",
+   "people": [
+    "Michael Long",
+    "Susan Gass",
+    "Alison Mackey",
+    "Teresa Pica"
+   ],
+   "prereqs": [
+    "monitor-model"
+   ]
+  },
+  {
+   "id": "output-hypothesis",
+   "strand": "learning",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Output Hypothesis",
+   "gist": "Swain's argument from Canadian immersion that understanding input is not enough: having to produce language pushes learners to notice gaps, test hypotheses and process grammar more deeply.",
+   "people": [
+    "Merrill Swain"
+   ],
+   "prereqs": [
+    "monitor-model"
+   ]
+  },
+  {
+   "id": "noticing-hypothesis",
+   "strand": "learning",
+   "order": 12,
+   "part": 1,
+   "tier": "core",
+   "title": "Noticing Hypothesis",
+   "gist": "Richard Schmidt's claim, grounded in his Honolulu case study of 'Wes' and his own diary of learning Portuguese while on the UH Mānoa faculty, that learners must consciously register a feature in the input before it can become intake for learning.",
+   "people": [
+    "Richard Schmidt"
+   ],
+   "prereqs": [
+    "monitor-model"
+   ]
+  },
+  {
+   "id": "implicit-explicit-knowledge",
+   "strand": "learning",
+   "order": 13,
+   "part": 1,
+   "tier": "core",
+   "title": "Implicit vs. explicit learning and knowledge",
+   "gist": "The distinction between knowledge you can use fluently without awareness and knowledge you can state as a rule, and between learning without intention or awareness and learning with them.",
+   "people": [
+    "Nick Ellis",
+    "Rod Ellis",
+    "Robert DeKeyser",
+    "Jan Hulstijn"
+   ],
+   "prereqs": [
+    "noticing-hypothesis"
+   ]
+  },
+  {
+   "id": "skill-acquisition-theory",
+   "strand": "learning",
+   "order": 14,
+   "part": 1,
+   "tier": "extended",
+   "title": "Skill Acquisition Theory",
+   "gist": "The view that language can be learned like other complex skills, moving from declarative knowledge of rules through practice to proceduralized and eventually automatic use.",
+   "people": [
+    "Robert DeKeyser",
+    "John Anderson"
+   ],
+   "prereqs": [
+    "implicit-explicit-knowledge"
+   ]
+  },
+  {
+   "id": "input-processing",
+   "strand": "learning",
+   "order": 15,
+   "part": 2,
+   "tier": "extended",
+   "title": "Input Processing and processing instruction",
+   "gist": "VanPatten's model of the default strategies learners use to get meaning from input (for example, attending to content words before grammatical endings) and the teaching technique designed to redirect those strategies.",
+   "people": [
+    "Bill VanPatten"
+   ],
+   "prereqs": [
+    "noticing-hypothesis"
+   ]
+  },
+  {
+   "id": "processability-theory",
+   "strand": "learning",
+   "order": 16,
+   "part": 2,
+   "tier": "extended",
+   "title": "Processability Theory and the Teachability Hypothesis",
+   "gist": "Pienemann's account that learners can only produce structures their current processing capacity can handle, so instruction works only when the learner is developmentally ready for the next stage.",
+   "people": [
+    "Manfred Pienemann"
+   ],
+   "prereqs": [
+    "developmental-sequences"
+   ]
+  },
+  {
+   "id": "incidental-intentional-learning",
+   "strand": "learning",
+   "order": 17,
+   "part": 2,
+   "tier": "extended",
+   "title": "Incidental vs. intentional learning and involvement load",
+   "gist": "The difference between picking up language as a by-product of doing something else (such as reading for pleasure) and deliberately studying it, with the finding that retention depends on how deeply a task makes you engage with the item.",
+   "people": [
+    "Jan Hulstijn",
+    "Batia Laufer"
+   ],
+   "prereqs": [
+    "implicit-explicit-knowledge"
+   ]
+  },
+  {
+   "id": "instructed-sla-effectiveness",
+   "strand": "learning",
+   "order": 18,
+   "part": 2,
+   "tier": "core",
+   "title": "Does instruction make a difference? Instructed SLA",
+   "gist": "The body of evidence, anchored by Norris and Ortega's 2000 meta-analysis carried out at UH Mānoa, showing that focused instruction produces substantial and lasting gains, with explicit types tending to outperform implicit ones on the measures used.",
+   "people": [
+    "John Norris",
+    "Lourdes Ortega",
+    "Michael Long",
+    "Nina Spada"
+   ],
+   "prereqs": [
+    "implicit-explicit-knowledge",
+    "monitor-model"
+   ]
+  },
+  {
+   "id": "usage-based-approaches",
+   "strand": "learning",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "Usage-based approaches and frequency effects",
+   "gist": "The view that language knowledge is built from experience with actual usage, as learners extract patterns and constructions from the frequency and distribution of what they hear and read, without needing innate grammar.",
+   "people": [
+    "Nick Ellis",
+    "Michael Tomasello",
+    "Joan Bybee",
+    "Adele Goldberg"
+   ],
+   "prereqs": [
+    "innatism-universal-grammar",
+    "implicit-explicit-knowledge"
+   ]
+  },
+  {
+   "id": "sociocultural-theory",
+   "strand": "learning",
+   "order": 20,
+   "part": 2,
+   "tier": "core",
+   "title": "Sociocultural Theory",
+   "gist": "The Vygotskian view that learning originates in social interaction and is mediated by language and other cultural tools before it is internalized by the individual.",
+   "people": [
+    "Lev Vygotsky",
+    "James Lantolf",
+    "Steven Thorne"
+   ],
+   "prereqs": [
+    "interaction-hypothesis"
+   ]
+  },
+  {
+   "id": "zpd-scaffolding",
+   "strand": "learning",
+   "order": 21,
+   "part": 2,
+   "tier": "extended",
+   "title": "Zone of Proximal Development and scaffolding",
+   "gist": "The gap between what a learner can do alone and what they can do with help, and the graduated, contingent support a teacher or peer provides and then withdraws to help them cross it.",
+   "people": [
+    "Lev Vygotsky",
+    "Jerome Bruner",
+    "James Lantolf",
+    "Merrill Swain"
+   ],
+   "prereqs": [
+    "sociocultural-theory"
+   ]
+  },
+  {
+   "id": "acculturation-model",
+   "strand": "learning",
+   "order": 22,
+   "part": 2,
+   "tier": "extended",
+   "title": "Acculturation Model and social distance",
+   "gist": "Schumann's proposal that learners acquire a language only to the degree they are socially and psychologically close to its speakers, a claim Schmidt's study of the socially integrated but grammatically stalled 'Wes' in Honolulu complicated.",
+   "people": [
+    "John Schumann",
+    "Richard Schmidt"
+   ],
+   "prereqs": [
+    "interlanguage",
+    "second-foreign-language-contexts"
+   ]
+  },
+  {
+   "id": "social-turn-firth-wagner",
+   "strand": "learning",
+   "order": 23,
+   "part": 2,
+   "tier": "core",
+   "title": "The social turn in SLA",
+   "gist": "The shift, sparked by Firth and Wagner's 1997 critique, away from treating learners as deficient individual minds processing input and toward seeing language learning as participation in social life.",
+   "people": [
+    "Alan Firth",
+    "Johannes Wagner",
+    "David Block"
+   ],
+   "prereqs": [
+    "interaction-hypothesis",
+    "sociocultural-theory"
+   ]
+  },
+  {
+   "id": "language-socialization",
+   "strand": "learning",
+   "order": 24,
+   "part": 2,
+   "tier": "extended",
+   "title": "Language socialization",
+   "gist": "The approach that sees learners as socialized through language and into using language, so that acquiring a language and becoming a competent member of a community are one process.",
+   "people": [
+    "Elinor Ochs",
+    "Bambi Schieffelin",
+    "Patricia Duff",
+    "Karen Watson-Gegeo"
+   ],
+   "prereqs": [
+    "social-turn-firth-wagner"
+   ]
+  },
+  {
+   "id": "ca-sla-interactional-competence",
+   "strand": "learning",
+   "order": 25,
+   "part": 2,
+   "tier": "extended",
+   "title": "Conversation analysis for SLA and interactional competence",
+   "gist": "A strand of research, prominent at UH Mānoa through Gabriele Kasper's work, that uses fine-grained analysis of real talk to show learning as changes in how people manage turns, repair and actions with others over time.",
+   "people": [
+    "Gabriele Kasper",
+    "Johannes Wagner",
+    "Numa Markee",
+    "Joan Kelly Hall"
+   ],
+   "prereqs": [
+    "social-turn-firth-wagner"
+   ]
+  },
+  {
+   "id": "complex-dynamic-systems-theory",
+   "strand": "learning",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Complex Dynamic Systems Theory",
+   "gist": "The view that language development is a non-linear process in which many interacting factors produce variability, plateaus and sudden jumps, so individual learning paths rarely look like group averages.",
+   "people": [
+    "Diane Larsen-Freeman",
+    "Kees de Bot",
+    "Marjolijn Verspoor",
+    "Wander Lowie"
+   ],
+   "prereqs": [
+    "usage-based-approaches",
+    "developmental-sequences"
+   ]
+  },
+  {
+   "id": "douglas-fir-transdisciplinary-framework",
+   "strand": "learning",
+   "order": 27,
+   "part": 2,
+   "tier": "extended",
+   "title": "The Douglas Fir Group transdisciplinary framework",
+   "gist": "A 2016 consensus framework by fifteen scholars from different traditions that describes language learning across three nested levels: moment-to-moment interaction, social institutions and communities, and society-wide ideologies.",
+   "people": [
+    "Douglas Fir Group"
+   ],
+   "prereqs": [
+    "social-turn-firth-wagner",
+    "usage-based-approaches"
+   ]
+  },
+  {
+   "id": "individual-differences",
+   "strand": "learner",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Individual differences",
+   "gist": "The family of learner characteristics (age, aptitude, motivation, personality, emotions, beliefs, strategies) used to explain why people in the same class end up with very different results.",
+   "people": [
+    "Zoltán Dörnyei",
+    "Peter Skehan"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "critical-period-hypothesis",
+   "strand": "learner",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Critical Period Hypothesis",
+   "gist": "The claim that there is a biologically constrained window, closing somewhere around or after puberty, after which reaching nativelike ability in a language becomes rare.",
+   "people": [
+    "Eric Lenneberg",
+    "Jacqueline Johnson",
+    "Elissa Newport",
+    "Michael Long",
+    "David Birdsong"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "age-rate-vs-attainment",
+   "strand": "learner",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Age effects: rate vs. ultimate attainment",
+   "gist": "Older learners usually progress faster at first, while people who start young in immersion tend to end up further ahead, and an early start in a few classroom hours a week gives little lasting advantage.",
+   "people": [
+    "Stephen Krashen",
+    "Michael Long",
+    "Catherine Snow",
+    "Carmen Muñoz"
+   ],
+   "prereqs": [
+    "critical-period-hypothesis"
+   ]
+  },
+  {
+   "id": "crosslinguistic-influence",
+   "strand": "learner",
+   "order": 4,
+   "part": 1,
+   "tier": "core",
+   "title": "Crosslinguistic influence (transfer)",
+   "gist": "The ways the languages a person already knows shape learning and using a new one, including helpful transfer, errors, avoidance and overuse, with influence also running back onto the first language.",
+   "people": [
+    "Terence Odlin",
+    "Scott Jarvis",
+    "Aneta Pavlenko",
+    "Eric Kellerman",
+    "Jacquelyn Schachter"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "psychotypology-transferability",
+   "strand": "learner",
+   "order": 5,
+   "part": 1,
+   "tier": "extended",
+   "title": "Psychotypology, markedness and transferability",
+   "gist": "Transfer depends less on actual language distance than on how similar the learner perceives the languages to be and on how unusual or marked a feature is.",
+   "people": [
+    "Eric Kellerman",
+    "Fred Eckman",
+    "Håkan Ringbom"
+   ],
+   "prereqs": [
+    "crosslinguistic-influence"
+   ]
+  },
+  {
+   "id": "language-aptitude",
+   "strand": "learner",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Language aptitude",
+   "gist": "A set of cognitive abilities (classically sound coding, grammatical sensitivity, pattern induction and memory) that predicts how fast someone learns a language under instruction, and that is separate from general intelligence or effort.",
+   "people": [
+    "John B. Carroll",
+    "Peter Skehan",
+    "Peter Robinson",
+    "Shaofeng Li"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "working-memory-l2",
+   "strand": "learner",
+   "order": 7,
+   "part": 1,
+   "tier": "extended",
+   "title": "Working memory in L2 learning",
+   "gist": "The limited capacity to hold and manipulate information in mind, now treated as a central component of aptitude, which relates modestly but reliably to L2 processing and proficiency.",
+   "people": [
+    "Alan Baddeley",
+    "Zhisheng (Edward) Wen",
+    "Alan Juffs"
+   ],
+   "prereqs": [
+    "language-aptitude"
+   ]
+  },
+  {
+   "id": "aptitude-treatment-interaction",
+   "strand": "learner",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Aptitude-treatment interaction",
+   "gist": "The idea that no method is best for everyone because learners with different ability profiles benefit from different kinds of instruction.",
+   "people": [
+    "Lee Cronbach",
+    "Richard Snow",
+    "Peter Robinson"
+   ],
+   "prereqs": [
+    "language-aptitude"
+   ]
+  },
+  {
+   "id": "specific-learning-differences",
+   "strand": "learner",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Specific learning differences in language learning",
+   "gist": "How dyslexia and related differences affect additional-language learning, mainly through sound and print processing rather than lack of effort, and what that means for accommodations and language requirements.",
+   "people": [
+    "Judit Kormos",
+    "Richard Sparks",
+    "Leonore Ganschow"
+   ],
+   "prereqs": [
+    "language-aptitude"
+   ]
+  },
+  {
+   "id": "socio-educational-model-motivation",
+   "strand": "learner",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Integrative and instrumental motivation (the socio-educational model)",
+   "gist": "Gardner and Lambert's distinction between learning a language to connect with its speakers and learning it for practical gain, which dominated the field until Crookes and Schmidt's 1991 call from UH Mānoa to reopen the motivation research agenda around classrooms.",
+   "people": [
+    "Robert Gardner",
+    "Wallace Lambert",
+    "Graham Crookes",
+    "Richard Schmidt"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "self-determination-theory-l2",
+   "strand": "learner",
+   "order": 11,
+   "part": 1,
+   "tier": "extended",
+   "title": "Self-determination theory: intrinsic and extrinsic motivation",
+   "gist": "Motivation ranges from doing something for its own sake to doing it under external pressure, and it is sustained when learners' needs for autonomy, competence and relatedness are met.",
+   "people": [
+    "Edward Deci",
+    "Richard Ryan",
+    "Kimberly Noels"
+   ],
+   "prereqs": [
+    "socio-educational-model-motivation"
+   ]
+  },
+  {
+   "id": "l2-motivational-self-system",
+   "strand": "learner",
+   "order": 12,
+   "part": 1,
+   "tier": "core",
+   "title": "L2 Motivational Self System",
+   "gist": "Dörnyei's model in which motivation comes from the pull of the language user you imagine becoming (ideal self), the person others expect you to be (ought-to self), and the quality of your actual learning experience.",
+   "people": [
+    "Zoltán Dörnyei",
+    "Ema Ushioda"
+   ],
+   "prereqs": [
+    "socio-educational-model-motivation"
+   ]
+  },
+  {
+   "id": "motivation-dynamics-dmc",
+   "strand": "learner",
+   "order": 13,
+   "part": 1,
+   "tier": "extended",
+   "title": "Motivation as dynamic: process models and directed motivational currents",
+   "gist": "Motivation is not a fixed trait but rises and falls across minutes, courses and years, with occasional intense, goal-driven surges that carry a learner for long stretches.",
+   "people": [
+    "Zoltán Dörnyei",
+    "Ema Ushioda",
+    "Alastair Henry",
+    "Christine Muir"
+   ],
+   "prereqs": [
+    "l2-motivational-self-system"
+   ]
+  },
+  {
+   "id": "foreign-language-anxiety",
+   "strand": "learner",
+   "order": 14,
+   "part": 2,
+   "tier": "core",
+   "title": "Foreign language anxiety",
+   "gist": "A situation-specific anxiety tied to speaking, being evaluated and being tested in a language class, which is consistently and negatively related to achievement.",
+   "people": [
+    "Elaine Horwitz",
+    "Peter MacIntyre",
+    "Robert Gardner"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "foreign-language-enjoyment",
+   "strand": "learner",
+   "order": 15,
+   "part": 2,
+   "tier": "extended",
+   "title": "Foreign language enjoyment and positive psychology",
+   "gist": "The post-2014 move to study positive emotions alongside anxiety, finding that enjoyment is a separate dimension, depends heavily on the teacher, and predicts achievement at least as well as anxiety does.",
+   "people": [
+    "Jean-Marc Dewaele",
+    "Peter MacIntyre"
+   ],
+   "prereqs": [
+    "foreign-language-anxiety"
+   ]
+  },
+  {
+   "id": "willingness-to-communicate",
+   "strand": "learner",
+   "order": 16,
+   "part": 2,
+   "tier": "core",
+   "title": "Willingness to communicate",
+   "gist": "A learner's readiness to start talking in the second language at a given moment with a given person, which depends on confidence, anxiety, motivation and the situation rather than on proficiency alone.",
+   "people": [
+    "Peter MacIntyre",
+    "Richard Clément",
+    "Zoltán Dörnyei",
+    "Kimberly Noels",
+    "Tomoko Yashima"
+   ],
+   "prereqs": [
+    "foreign-language-anxiety",
+    "socio-educational-model-motivation"
+   ]
+  },
+  {
+   "id": "learner-beliefs-mindsets",
+   "strand": "learner",
+   "order": 17,
+   "part": 2,
+   "tier": "extended",
+   "title": "Learner beliefs, self-efficacy and language mindsets",
+   "gist": "What learners believe about how languages are learned, whether they can succeed, and whether language ability is fixed or can grow, all of which shape effort, persistence and response to failure.",
+   "people": [
+    "Elaine Horwitz",
+    "Albert Bandura",
+    "Carol Dweck",
+    "Nigel Mantou Lou",
+    "Kimberly Noels"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "personality-l2",
+   "strand": "learner",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "Personality and language learning",
+   "gist": "Traits such as extraversion and openness show weaker and less consistent links to language achievement than popular belief suggests, mattering most for oral fluency and willingness to speak.",
+   "people": [
+    "Jean-Marc Dewaele",
+    "Adrian Furnham"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "learning-styles-critique",
+   "strand": "learner",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "Learning styles and the matching myth",
+   "gist": "The popular idea that people are visual, auditory or kinesthetic learners who learn best when taught in their style, for which controlled research has found little or no supporting evidence.",
+   "people": [
+    "Joy Reid",
+    "Harold Pashler"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "language-learning-strategies",
+   "strand": "learner",
+   "order": 20,
+   "part": 2,
+   "tier": "core",
+   "title": "Language learning strategies and the 'good language learner'",
+   "gist": "The deliberate actions learners take to learn and use a language (cognitive, metacognitive, social and affective), first catalogued by studying what successful learners do.",
+   "people": [
+    "Joan Rubin",
+    "Rebecca Oxford",
+    "J. Michael O'Malley",
+    "Anna Uhl Chamot",
+    "Andrew Cohen"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "learner-autonomy-self-regulation",
+   "strand": "learner",
+   "order": 21,
+   "part": 2,
+   "tier": "core",
+   "title": "Learner autonomy and self-regulation",
+   "gist": "The capacity to take charge of one's own learning by setting goals, choosing methods, monitoring progress and managing motivation, seen as what actually underlies effective strategy use.",
+   "people": [
+    "Henri Holec",
+    "David Little",
+    "Phil Benson",
+    "Barry Zimmerman"
+   ],
+   "prereqs": [
+    "language-learning-strategies"
+   ]
+  },
+  {
+   "id": "identity-investment",
+   "strand": "learner",
+   "order": 22,
+   "part": 2,
+   "tier": "core",
+   "title": "Identity and investment",
+   "gist": "Norton's reframing of motivation: learners invest in a language when they expect it to give them access to resources and identities they value, and whether they get to speak depends on power relations and not just personal drive.",
+   "people": [
+    "Bonny Norton",
+    "Ron Darvin"
+   ],
+   "prereqs": [
+    "socio-educational-model-motivation"
+   ]
+  },
+  {
+   "id": "imagined-communities",
+   "strand": "learner",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Imagined communities and imagined identities",
+   "gist": "Learners' effort is shaped by the communities they hope to join in the future, and a classroom that does not connect to those imagined communities can lose even highly committed learners.",
+   "people": [
+    "Bonny Norton",
+    "Yasuko Kanno",
+    "Aneta Pavlenko",
+    "Benedict Anderson"
+   ],
+   "prereqs": [
+    "identity-investment"
+   ]
+  },
+  {
+   "id": "learner-agency",
+   "strand": "learner",
+   "order": 24,
+   "part": 2,
+   "tier": "extended",
+   "title": "Learner agency",
+   "gist": "The socially shaped capacity of learners to make choices, act and resist in their own learning, which treats them as actors rather than as bundles of traits.",
+   "people": [
+    "Leo van Lier",
+    "Patricia Duff",
+    "Diane Larsen-Freeman",
+    "Sarah Mercer"
+   ],
+   "prereqs": [
+    "identity-investment",
+    "learner-autonomy-self-regulation"
+   ]
+  },
+  {
+   "id": "intersectionality-learner-identities",
+   "strand": "learner",
+   "order": 25,
+   "part": 2,
+   "tier": "extended",
+   "title": "Race, gender, class and sexuality in language learning",
+   "gist": "Research showing that learners' access to speakers, classroom participation and how their language is judged are shaped by overlapping social categories, not only by individual psychology.",
+   "people": [
+    "Ryuko Kubota",
+    "David Block",
+    "Aneta Pavlenko",
+    "Cynthia Nelson",
+    "Kimberlé Crenshaw"
+   ],
+   "prereqs": [
+    "identity-investment"
+   ]
+  },
+  {
+   "id": "study-abroad-outcomes",
+   "strand": "learner",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Study abroad and learner outcomes",
+   "gist": "Time abroad tends to help oral fluency and pragmatic skills more than grammar, and results vary enormously depending on how much real interaction a student actually gets and seeks out.",
+   "people": [
+    "Barbara Freed",
+    "Celeste Kinginger",
+    "Robert DeKeyser"
+   ],
+   "prereqs": [
+    "willingness-to-communicate",
+    "identity-investment"
+   ]
+  },
+  {
+   "id": "teaching-contexts-esl-efl",
+   "strand": "teaching",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Second vs. foreign language contexts (ESL, EFL, EAL, TESOL)",
+   "gist": "Teaching a language where it is used in the surrounding community (a 'second language' setting) differs from teaching it where it mostly lives in the classroom (a 'foreign language' setting), and labels such as ESL, EFL, EAL, ELT and TESOL encode that difference, if imperfectly.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "grammar-translation-method",
+   "strand": "teaching",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Grammar-Translation Method",
+   "gist": "The oldest classroom tradition teaches a language by explaining grammar rules in the students' own language and translating written sentences, producing knowledge about the language more than ability to use it.",
+   "people": [],
+   "prereqs": [
+    "teaching-contexts-esl-efl"
+   ]
+  },
+  {
+   "id": "audiolingual-method",
+   "strand": "teaching",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Audiolingual Method",
+   "gist": "Built on behaviorist psychology and structural linguistics, audiolingualism treated language as a set of habits to be formed through dialogue memorization, pattern drills and immediate error correction.",
+   "people": [
+    "Charles Fries",
+    "Robert Lado"
+   ],
+   "prereqs": [
+    "grammar-translation-method"
+   ]
+  },
+  {
+   "id": "humanistic-and-comprehension-methods",
+   "strand": "teaching",
+   "order": 4,
+   "part": 1,
+   "tier": "extended",
+   "title": "The 'designer' methods: TPR, Silent Way, Suggestopedia, Natural Approach",
+   "gist": "In the 1970s and 80s a wave of named methods, including Total Physical Response, the Silent Way, Community Language Learning, Suggestopedia and the Natural Approach, each built a whole classroom routine around one idea about comprehension, affect or learner independence.",
+   "people": [
+    "James Asher",
+    "Caleb Gattegno",
+    "Georgi Lozanov",
+    "Charles Curran",
+    "Stephen Krashen",
+    "Tracy Terrell"
+   ],
+   "prereqs": [
+    "audiolingual-method"
+   ]
+  },
+  {
+   "id": "communicative-competence",
+   "strand": "teaching",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Communicative competence",
+   "gist": "Knowing a language means more than knowing its grammar: it also includes knowing what is appropriate to say to whom, how to build connected discourse, and how to cope when communication breaks down.",
+   "people": [
+    "Dell Hymes",
+    "Michael Canale",
+    "Merrill Swain"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "communicative-language-teaching",
+   "strand": "teaching",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Communicative Language Teaching (CLT)",
+   "gist": "CLT makes real communication both the goal and the means of instruction, favoring meaningful interaction, information-gap activities and fluency work over the mastery of isolated structures.",
+   "people": [
+    "Henry Widdowson",
+    "Sandra Savignon",
+    "David Wilkins"
+   ],
+   "prereqs": [
+    "communicative-competence",
+    "audiolingual-method"
+   ]
+  },
+  {
+   "id": "ppp-lesson-model",
+   "strand": "teaching",
+   "order": 7,
+   "part": 1,
+   "tier": "extended",
+   "title": "Presentation-Practice-Production (PPP)",
+   "gist": "The most widespread lesson shape in the world presents a language point, practices it under control, and then asks learners to produce it freely, a sequence that is easy to teach from but is criticized for assuming people learn what they are taught in the order it is taught.",
+   "people": [],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "task-based-language-teaching",
+   "strand": "teaching",
+   "order": 8,
+   "part": 1,
+   "tier": "core",
+   "title": "Task-Based Language Teaching (TBLT)",
+   "gist": "TBLT organizes a course around tasks, meaning things people actually need to do with the language, with attention to language arising out of doing them; much of its theory was worked out by Michael Long and colleagues at UH Mānoa.",
+   "people": [
+    "Michael Long",
+    "Rod Ellis",
+    "Peter Skehan",
+    "N. S. Prabhu",
+    "Jane Willis"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "task-complexity-and-sequencing",
+   "strand": "teaching",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Task complexity and sequencing (Cognition Hypothesis vs. Trade-off Hypothesis)",
+   "gist": "To grade and order tasks, researchers ask how a task's cognitive demands affect learner language: Robinson predicts more complex tasks can push accuracy and complexity together, while Skehan predicts they compete for limited attention.",
+   "people": [
+    "Peter Robinson",
+    "Peter Skehan"
+   ],
+   "prereqs": [
+    "task-based-language-teaching"
+   ]
+  },
+  {
+   "id": "postmethod-condition",
+   "strand": "teaching",
+   "order": 10,
+   "part": 1,
+   "tier": "extended",
+   "title": "The postmethod condition",
+   "gist": "Because no packaged method has been shown to be best everywhere, postmethod thinking asks teachers to build context-sensitive practice from broad principles rather than follow a method handed down by experts.",
+   "people": [
+    "B. Kumaravadivelu",
+    "N. S. Prabhu"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "needs-analysis",
+   "strand": "teaching",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Needs analysis",
+   "gist": "Needs analysis is the systematic gathering of information, from learners, employers, documents and observation, about what particular learners will have to do with the language, so that a course can be designed around it.",
+   "people": [
+    "Michael Long",
+    "James Dean Brown",
+    "John Munby"
+   ],
+   "prereqs": [
+    "teaching-contexts-esl-efl"
+   ]
+  },
+  {
+   "id": "language-curriculum-development",
+   "strand": "teaching",
+   "order": 12,
+   "part": 1,
+   "tier": "extended",
+   "title": "Language curriculum development and syllabus types",
+   "gist": "Curriculum design links needs analysis, goals and objectives, assessment, materials, teaching and evaluation into one cycle, and requires choosing a syllabus that either breaks language into pieces to be taught one at a time (synthetic) or presents whole chunks of use for learners to analyze (analytic).",
+   "people": [
+    "James Dean Brown",
+    "Paul Nation",
+    "John Macalister",
+    "Jack Richards",
+    "David Wilkins"
+   ],
+   "prereqs": [
+    "needs-analysis"
+   ]
+  },
+  {
+   "id": "english-for-specific-purposes",
+   "strand": "teaching",
+   "order": 13,
+   "part": 1,
+   "tier": "core",
+   "title": "English for Specific and Academic Purposes (ESP/EAP)",
+   "gist": "ESP and EAP courses teach the language of a particular target community, such as nursing, aviation, business or university study, based on analysis of the texts and tasks that community actually uses.",
+   "people": [
+    "John Swales",
+    "Tom Hutchinson",
+    "Alan Waters",
+    "Ken Hyland"
+   ],
+   "prereqs": [
+    "needs-analysis"
+   ]
+  },
+  {
+   "id": "content-based-instruction-and-clil",
+   "strand": "teaching",
+   "order": 14,
+   "part": 1,
+   "tier": "core",
+   "title": "Content-based instruction, CLIL and sheltered instruction",
+   "gist": "These approaches teach subject matter and language at the same time, on the bet that language is learned well when it is the vehicle for something else worth learning, provided the language itself still gets deliberate attention.",
+   "people": [
+    "Donna Brinton",
+    "Marguerite Ann Snow",
+    "Do Coyle",
+    "Roy Lyster"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "focus-on-form",
+   "strand": "teaching",
+   "order": 15,
+   "part": 2,
+   "tier": "core",
+   "title": "Focus on form (vs. focus on forms and focus on meaning)",
+   "gist": "Focus on form means briefly drawing learners' attention to a language feature at the moment it matters during meaningful communication, as opposed to teaching grammar points one by one in isolation or never attending to language at all.",
+   "people": [
+    "Michael Long",
+    "Catherine Doughty",
+    "Jessica Williams"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "explicit-grammar-instruction",
+   "strand": "teaching",
+   "order": 16,
+   "part": 2,
+   "tier": "extended",
+   "title": "Explicit grammar instruction: deductive, inductive and processing instruction",
+   "gist": "Explicit instruction tells learners or helps them discover how a structure works, through rule-first (deductive) or examples-first (inductive) teaching, consciousness-raising or input processing practice, and research syntheses generally find it produces measurable gains.",
+   "people": [
+    "Bill VanPatten",
+    "Nina Spada",
+    "John Norris",
+    "Lourdes Ortega"
+   ],
+   "prereqs": [
+    "focus-on-form"
+   ]
+  },
+  {
+   "id": "oral-corrective-feedback",
+   "strand": "teaching",
+   "order": 17,
+   "part": 2,
+   "tier": "core",
+   "title": "Oral corrective feedback: recasts, prompts and uptake",
+   "gist": "Teachers respond to spoken errors in different ways, either reformulating the utterance for the learner (recasts) or pushing the learner to self-correct (prompts such as elicitation and clarification requests), and the types differ in how noticeable and how effective they are.",
+   "people": [
+    "Roy Lyster",
+    "Leila Ranta"
+   ],
+   "prereqs": [
+    "focus-on-form"
+   ]
+  },
+  {
+   "id": "written-corrective-feedback",
+   "strand": "teaching",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "Written corrective feedback",
+   "gist": "Marking errors in student writing can be direct or indirect, focused on a few features or comprehensive, and whether any of it leads to lasting gains in accuracy has been argued over since Truscott's 1996 case against grammar correction.",
+   "people": [
+    "John Truscott",
+    "Dana Ferris",
+    "John Bitchener"
+   ],
+   "prereqs": [
+    "oral-corrective-feedback"
+   ]
+  },
+  {
+   "id": "vocabulary-instruction",
+   "strand": "teaching",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "Vocabulary instruction: deliberate and incidental learning",
+   "gist": "Vocabulary grows both incidentally, through large amounts of reading and listening, and deliberately, through study and spaced retrieval, and good teaching prioritizes high-frequency words and plans for repeated encounters.",
+   "people": [
+    "Paul Nation",
+    "Norbert Schmitt",
+    "Batia Laufer"
+   ],
+   "prereqs": [
+    "word-knowledge"
+   ]
+  },
+  {
+   "id": "pronunciation-intelligibility-principle",
+   "strand": "teaching",
+   "order": 20,
+   "part": 2,
+   "tier": "core",
+   "title": "Pronunciation teaching: the intelligibility principle",
+   "gist": "The goal of pronunciation teaching is being understood, not sounding native, because research shows a speaker can have a strong accent and still be fully intelligible.",
+   "people": [
+    "John Levis",
+    "Tracey Derwing",
+    "Murray Munro",
+    "Jennifer Jenkins"
+   ],
+   "prereqs": [
+    "phonemes-and-allophones"
+   ]
+  },
+  {
+   "id": "teaching-listening",
+   "strand": "teaching",
+   "order": 21,
+   "part": 2,
+   "tier": "extended",
+   "title": "Teaching listening: bottom-up, top-down and metacognitive approaches",
+   "gist": "Listening draws on decoding the sound stream (bottom-up) and on using context and background knowledge (top-down), and current pedagogy teaches the listening process itself rather than just testing comprehension after the fact.",
+   "people": [
+    "Larry Vandergrift",
+    "John Field",
+    "Christine Goh"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "teaching-speaking-caf",
+   "strand": "teaching",
+   "order": 22,
+   "part": 2,
+   "tier": "extended",
+   "title": "Teaching speaking: complexity, accuracy and fluency",
+   "gist": "Spoken performance is described along three partly competing dimensions, complexity, accuracy and fluency, and task conditions such as planning time and repetition shift which of them learners can attend to.",
+   "people": [
+    "Peter Skehan",
+    "Paul Nation"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "intensive-and-extensive-reading",
+   "strand": "teaching",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Intensive and extensive reading",
+   "gist": "Intensive reading works closely through short, hard texts, while extensive reading has learners read large amounts of easy, self-chosen material for pleasure, an approach whose principles were set out by Richard Day of UH Mānoa and Julian Bamford.",
+   "people": [
+    "Richard Day",
+    "Julian Bamford",
+    "William Grabe"
+   ],
+   "prereqs": [
+    "vocabulary-instruction"
+   ]
+  },
+  {
+   "id": "teaching-writing-approaches",
+   "strand": "teaching",
+   "order": 24,
+   "part": 2,
+   "tier": "extended",
+   "title": "Teaching writing: product, process and genre approaches",
+   "gist": "Writing instruction has moved among imitating model texts (product), cycles of drafting and revising (process), and explicitly teaching how the texts of a community are organized and why (genre).",
+   "people": [
+    "Ken Hyland",
+    "Paul Kei Matsuda"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "classroom-interaction-irf",
+   "strand": "teaching",
+   "order": 25,
+   "part": 2,
+   "tier": "extended",
+   "title": "Classroom interaction: IRF, teacher questions and group work",
+   "gist": "Much classroom talk follows an initiation-response-feedback pattern driven by display questions whose answers the teacher already knows, and research, including Long and Sato's work at UH Mānoa, shows that referential questions and pair or group work open up more genuine learner talk.",
+   "people": [
+    "John Sinclair",
+    "Malcolm Coulthard",
+    "Hugh Mehan",
+    "Michael Long",
+    "Charlene Sato"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "l1-use-in-the-classroom",
+   "strand": "teaching",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Own-language use and the monolingual principle",
+   "gist": "The long-standing assumption that the target language should be the only language in the classroom has been challenged by evidence and argument that learners' other languages are a resource for learning rather than an interference.",
+   "people": [
+    "Vivian Cook",
+    "Guy Cook",
+    "Jim Cummins"
+   ],
+   "prereqs": [
+    "communicative-language-teaching"
+   ]
+  },
+  {
+   "id": "materials-and-authenticity",
+   "strand": "teaching",
+   "order": 27,
+   "part": 2,
+   "tier": "extended",
+   "title": "Materials development and authenticity",
+   "gist": "Materials development is the principled selection, evaluation, adaptation and writing of teaching materials, and one of its central questions is how far classroom texts and tasks should mirror language as it is really used outside.",
+   "people": [
+    "Brian Tomlinson"
+   ],
+   "prereqs": [
+    "language-curriculum-development"
+   ]
+  },
+  {
+   "id": "critical-language-pedagogy",
+   "strand": "teaching",
+   "order": 28,
+   "part": 2,
+   "tier": "core",
+   "title": "Critical language pedagogy",
+   "gist": "Drawing on Paulo Freire, critical pedagogy treats language teaching as never politically neutral and builds lessons around learners' own problems and questions of power, a tradition developed for language teaching by Graham Crookes at UH Mānoa among others.",
+   "people": [
+    "Paulo Freire",
+    "Graham Crookes",
+    "Alastair Pennycook",
+    "Bonny Norton"
+   ],
+   "prereqs": [
+    "teaching-contexts-esl-efl"
+   ]
+  },
+  {
+   "id": "descriptive-vs-prescriptive-grammar",
+   "strand": "system",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Descriptive vs. prescriptive grammar",
+   "gist": "Linguists describe the rules speakers actually follow rather than prescribing how people ought to talk, and by that standard every variety, Hawaiʻi Creole (Pidgin) included, has a systematic grammar.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "articulatory-phonetics-and-ipa",
+   "strand": "system",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Articulatory phonetics and the IPA",
+   "gist": "Speech sounds are described by how they are made, with consonants classified by voicing, place and manner and vowels by tongue height, backness and lip rounding, and the International Phonetic Alphabet gives each sound one unambiguous symbol.",
+   "people": [
+    "Peter Ladefoged"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "phonemes-and-allophones",
+   "strand": "system",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Phonemes, allophones and minimal pairs",
+   "gist": "A phoneme is a sound difference that changes meaning in a given language, so learners struggle with contrasts their first language does not make; in Hawaiian, for example, the ʻokina (glottal stop) and vowel length are phonemic and distinguish otherwise identical words.",
+   "people": [],
+   "prereqs": [
+    "articulatory-phonetics-and-ipa"
+   ]
+  },
+  {
+   "id": "syllable-structure-and-phonotactics",
+   "strand": "system",
+   "order": 4,
+   "part": 1,
+   "tier": "extended",
+   "title": "Syllable structure and phonotactics",
+   "gist": "Languages differ in which sound sequences they allow in a syllable, which is why learners add or drop sounds in unfamiliar clusters and why Hawaiian, which allows only (consonant +) vowel syllables, turned 'Christmas' into 'Kalikimaka'.",
+   "people": [],
+   "prereqs": [
+    "phonemes-and-allophones"
+   ]
+  },
+  {
+   "id": "stress-rhythm-and-intonation",
+   "strand": "system",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Suprasegmentals: stress, rhythm, intonation and tone",
+   "gist": "Above individual sounds, languages use word stress, rhythm, pitch movement and, in some languages, lexical tone to signal meaning and structure, and the classic division of languages into stress-timed and syllable-timed is now treated as a tendency rather than a fact.",
+   "people": [
+    "Kenneth Pike",
+    "David Abercrombie"
+   ],
+   "prereqs": [
+    "phonemes-and-allophones"
+   ]
+  },
+  {
+   "id": "connected-speech-processes",
+   "strand": "system",
+   "order": 6,
+   "part": 1,
+   "tier": "extended",
+   "title": "Connected speech: reduction, linking and assimilation",
+   "gist": "In fluent speech, words are reduced, linked and blended so that they sound very different from their dictionary forms, which is a major and often untaught source of listening difficulty.",
+   "people": [
+    "James Dean Brown",
+    "Kimi Kondo-Brown",
+    "John Field"
+   ],
+   "prereqs": [
+    "stress-rhythm-and-intonation"
+   ]
+  },
+  {
+   "id": "functional-load",
+   "strand": "system",
+   "order": 7,
+   "part": 1,
+   "tier": "extended",
+   "title": "Functional load",
+   "gist": "Functional load measures how much work a sound contrast does in distinguishing words, and it gives teachers a principled way to decide which pronunciation errors are worth class time.",
+   "people": [
+    "J. C. Catford",
+    "Adam Brown",
+    "Murray Munro",
+    "Tracey Derwing"
+   ],
+   "prereqs": [
+    "phonemes-and-allophones"
+   ]
+  },
+  {
+   "id": "writing-systems-and-orthographic-depth",
+   "strand": "system",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Writing systems and orthographic depth",
+   "gist": "Scripts represent language at different levels, as sounds, syllables or morphemes, and differ in how consistently spelling maps to pronunciation, so learning to read a second language partly depends on the distance between the two writing systems.",
+   "people": [
+    "Leonard Katz",
+    "Ram Frost",
+    "Keiko Koda"
+   ],
+   "prereqs": [
+    "phonemes-and-allophones"
+   ]
+  },
+  {
+   "id": "morphemes-inflection-and-derivation",
+   "strand": "system",
+   "order": 9,
+   "part": 1,
+   "tier": "core",
+   "title": "Morphemes: inflection and derivation",
+   "gist": "Words are built from morphemes, the smallest units of meaning, with inflection marking grammatical information such as tense or plural and derivation creating new words through prefixes and suffixes.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "word-classes",
+   "strand": "system",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Word classes: content words and function words",
+   "gist": "Words fall into classes by how they behave in sentences, and the divide between open-class content words (nouns, verbs, adjectives) and closed-class function words (articles, prepositions, auxiliaries) explains a great deal about what learners find hard.",
+   "people": [],
+   "prereqs": [
+    "morphemes-inflection-and-derivation"
+   ]
+  },
+  {
+   "id": "constituency-and-phrase-structure",
+   "strand": "system",
+   "order": 11,
+   "part": 1,
+   "tier": "extended",
+   "title": "Constituency and phrase structure",
+   "gist": "Sentences are not strings of words but nested groupings of phrases, and this hierarchical structure is what explains ambiguity, word order and how questions and relative clauses are formed.",
+   "people": [
+    "Noam Chomsky"
+   ],
+   "prereqs": [
+    "word-classes"
+   ]
+  },
+  {
+   "id": "tense-aspect-and-modality",
+   "strand": "system",
+   "order": 12,
+   "part": 1,
+   "tier": "core",
+   "title": "Tense, aspect and modality",
+   "gist": "Tense locates an event in time, aspect presents it as ongoing or complete, and modality expresses possibility, obligation or stance, and because languages carve these up differently they are among the most persistent difficulties for learners.",
+   "people": [
+    "Bernard Comrie",
+    "Zeno Vendler"
+   ],
+   "prereqs": [
+    "word-classes"
+   ]
+  },
+  {
+   "id": "linguistic-typology",
+   "strand": "system",
+   "order": 13,
+   "part": 1,
+   "tier": "extended",
+   "title": "Linguistic typology: how languages differ",
+   "gist": "Typology classifies languages by structural patterns such as basic word order (English is subject-verb-object, Japanese subject-object-verb, Hawaiian verb-first) and how much grammar they pack into word endings, which helps predict what will be new to a given learner.",
+   "people": [
+    "Joseph Greenberg",
+    "Bernard Comrie"
+   ],
+   "prereqs": [
+    "morphemes-inflection-and-derivation",
+    "constituency-and-phrase-structure"
+   ]
+  },
+  {
+   "id": "pedagogical-grammar-form-meaning-use",
+   "strand": "system",
+   "order": 14,
+   "part": 1,
+   "tier": "core",
+   "title": "Pedagogical grammar: form, meaning and use",
+   "gist": "A grammar for teachers describes each structure in three dimensions, how it is formed, what it means and when it is appropriately used, and the learner's problem is often use rather than form.",
+   "people": [
+    "Diane Larsen-Freeman",
+    "Marianne Celce-Murcia"
+   ],
+   "prereqs": [
+    "descriptive-vs-prescriptive-grammar",
+    "word-classes"
+   ]
+  },
+  {
+   "id": "spoken-and-written-grammar",
+   "strand": "system",
+   "order": 15,
+   "part": 2,
+   "tier": "extended",
+   "title": "Spoken vs. written grammar",
+   "gist": "Corpus studies show that conversation has its own regular grammar, with ellipsis, fragments, vague language and discourse markers, which is different from written grammar and not a degraded version of it.",
+   "people": [
+    "Douglas Biber",
+    "Ronald Carter",
+    "Michael McCarthy"
+   ],
+   "prereqs": [
+    "pedagogical-grammar-form-meaning-use"
+   ]
+  },
+  {
+   "id": "word-knowledge",
+   "strand": "system",
+   "order": 16,
+   "part": 2,
+   "tier": "core",
+   "title": "What it means to know a word",
+   "gist": "Knowing a word involves its form, its meanings and its use, including collocations, grammar and register, and can be receptive or productive, so vocabulary size (breadth) and richness of knowledge (depth) are different things.",
+   "people": [
+    "Paul Nation",
+    "Norbert Schmitt"
+   ],
+   "prereqs": [
+    "morphemes-inflection-and-derivation"
+   ]
+  },
+  {
+   "id": "word-frequency-and-lexical-coverage",
+   "strand": "system",
+   "order": 17,
+   "part": 2,
+   "tier": "extended",
+   "title": "Word frequency, word families and lexical coverage",
+   "gist": "A small number of high-frequency word families covers most of any text, and research suggests readers need to know roughly 95 to 98 percent of the running words to understand a text comfortably, which is the basis for word lists such as the Academic Word List.",
+   "people": [
+    "Paul Nation",
+    "Averil Coxhead",
+    "Michael West",
+    "Batia Laufer"
+   ],
+   "prereqs": [
+    "word-knowledge"
+   ]
+  },
+  {
+   "id": "formulaic-language-and-collocation",
+   "strand": "system",
+   "order": 18,
+   "part": 2,
+   "tier": "core",
+   "title": "Formulaic language and collocation",
+   "gist": "Much of fluent language is made of prefabricated word combinations, including collocations, idioms and lexical bundles, that are stored and retrieved whole, which is why grammatically perfect learner language can still sound unnatural.",
+   "people": [
+    "Alison Wray",
+    "John Sinclair",
+    "Andrew Pawley",
+    "Frances Syder",
+    "Michael Lewis"
+   ],
+   "prereqs": [
+    "word-knowledge"
+   ]
+  },
+  {
+   "id": "lexical-semantics-sense-relations",
+   "strand": "system",
+   "order": 19,
+   "part": 2,
+   "tier": "extended",
+   "title": "Lexical semantics: sense relations, polysemy and prototypes",
+   "gist": "Word meanings form networks of synonyms, opposites and categories, most common words have several related senses, and category membership is graded around best examples rather than fixed by definitions, so translation equivalents rarely match exactly.",
+   "people": [
+    "Eleanor Rosch",
+    "George Lakoff"
+   ],
+   "prereqs": [
+    "word-knowledge"
+   ]
+  },
+  {
+   "id": "construction-grammar",
+   "strand": "system",
+   "order": 20,
+   "part": 2,
+   "tier": "extended",
+   "title": "Constructions and usage-based grammar",
+   "gist": "Usage-based linguistics treats grammar not as abstract rules separate from the lexicon but as a large inventory of form-meaning pairings, from words to sentence patterns, learned from experience and shaped by frequency.",
+   "people": [
+    "Adele Goldberg",
+    "Michael Tomasello",
+    "Nick Ellis"
+   ],
+   "prereqs": [
+    "formulaic-language-and-collocation",
+    "pedagogical-grammar-form-meaning-use"
+   ]
+  },
+  {
+   "id": "speech-acts",
+   "strand": "system",
+   "order": 21,
+   "part": 2,
+   "tier": "core",
+   "title": "Speech acts",
+   "gist": "Utterances do things, such as requesting, apologizing, refusing or complimenting, and the same act can be performed directly or indirectly, so what a sentence literally says is often not what it is doing.",
+   "people": [
+    "J. L. Austin",
+    "John Searle"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "implicature-and-the-cooperative-principle",
+   "strand": "system",
+   "order": 22,
+   "part": 2,
+   "tier": "extended",
+   "title": "Implicature and the cooperative principle",
+   "gist": "Listeners assume speakers are being cooperative, that is truthful, relevant, clear and appropriately informative, and they work out unstated meanings when a speaker appears to depart from those expectations.",
+   "people": [
+    "Paul Grice"
+   ],
+   "prereqs": [
+    "speech-acts"
+   ]
+  },
+  {
+   "id": "politeness-and-face",
+   "strand": "system",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Politeness theory and face",
+   "gist": "Politeness theory explains indirectness and softening as ways of protecting people's public self-image, their 'face', when making requests, refusals and other potentially threatening moves.",
+   "people": [
+    "Penelope Brown",
+    "Stephen Levinson",
+    "Erving Goffman"
+   ],
+   "prereqs": [
+    "speech-acts"
+   ]
+  },
+  {
+   "id": "l2-pragmatics-and-pragmatic-failure",
+   "strand": "system",
+   "order": 24,
+   "part": 2,
+   "tier": "core",
+   "title": "Second language pragmatics and pragmatic failure",
+   "gist": "Learners must acquire both the linguistic means for doing things with words and the social norms for when to use them, and failures of the second kind tend to be judged as rudeness rather than as language errors; UH Mānoa's Gabriele Kasper is a founding figure of this research area.",
+   "people": [
+    "Gabriele Kasper",
+    "Jenny Thomas",
+    "Kenneth Rose",
+    "Shoshana Blum-Kulka",
+    "Naoko Taguchi"
+   ],
+   "prereqs": [
+    "speech-acts"
+   ]
+  },
+  {
+   "id": "cohesion-and-coherence",
+   "strand": "system",
+   "order": 25,
+   "part": 2,
+   "tier": "core",
+   "title": "Cohesion and coherence",
+   "gist": "Cohesion is the visible linguistic tying-together of a text through pronouns, connectors, ellipsis and repeated vocabulary, while coherence is whether the text makes sense as a whole to its reader, and a text can have one without the other.",
+   "people": [
+    "M. A. K. Halliday",
+    "Ruqaiya Hasan"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "systemic-functional-linguistics",
+   "strand": "system",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Systemic functional linguistics",
+   "gist": "Halliday's functional grammar describes language as a set of choices for making meaning in context, relating wording to what is being talked about, the relationship between participants and the channel of communication.",
+   "people": [
+    "M. A. K. Halliday",
+    "J. R. Martin"
+   ],
+   "prereqs": [
+    "cohesion-and-coherence"
+   ]
+  },
+  {
+   "id": "genre-and-register",
+   "strand": "system",
+   "order": 27,
+   "part": 2,
+   "tier": "core",
+   "title": "Genre and register",
+   "gist": "A genre is a recognizable type of text with a shared purpose and conventional stages, such as a research article introduction or a job interview, and a register is the kind of language typical of a situation, and both can be analyzed and explicitly taught.",
+   "people": [
+    "John Swales",
+    "Douglas Biber",
+    "J. R. Martin",
+    "Ken Hyland"
+   ],
+   "prereqs": [
+    "cohesion-and-coherence"
+   ]
+  },
+  {
+   "id": "conversation-analysis-turn-taking",
+   "strand": "system",
+   "order": 28,
+   "part": 2,
+   "tier": "extended",
+   "title": "Conversation analysis: turn-taking, sequence and repair",
+   "gist": "Conversation analysis shows through close study of recordings that ordinary talk is finely organized, in how turns are allocated, how actions come in pairs and how trouble is repaired, and it is now a major way of studying second language interaction, including at UH Mānoa.",
+   "people": [
+    "Harvey Sacks",
+    "Emanuel Schegloff",
+    "Gail Jefferson",
+    "Gabriele Kasper"
+   ],
+   "prereqs": [
+    "speech-acts"
+   ]
+  },
+  {
+   "id": "language-variation",
+   "strand": "society",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Language variation: dialect, accent, register, style",
+   "gist": "Every language varies systematically by region, social group, and situation, and every variety (dialect, accent, register) is rule-governed rather than a broken version of something else.",
+   "people": [
+    "William Labov"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "speech-community-repertoire",
+   "strand": "society",
+   "order": 2,
+   "part": 1,
+   "tier": "extended",
+   "title": "Speech community and linguistic repertoire",
+   "gist": "A speech community shares norms for using and judging language, and each speaker draws on a repertoire of varieties and styles chosen to fit the setting.",
+   "people": [
+    "John Gumperz",
+    "Dell Hymes"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "difference-not-deficit",
+   "strand": "society",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Difference, not deficit",
+   "gist": "Children who arrive at school speaking a non-standard variety or with different ways of using language have a different, fully logical system, not a linguistic or cognitive deficit.",
+   "people": [
+    "William Labov",
+    "Shirley Brice Heath"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "language-attitudes-prestige",
+   "strand": "society",
+   "order": 4,
+   "part": 1,
+   "tier": "extended",
+   "title": "Language attitudes and overt/covert prestige",
+   "gist": "Listeners judge speakers' intelligence and warmth from their variety (shown by matched-guise studies), and stigmatized varieties persist partly because they carry covert prestige as markers of solidarity.",
+   "people": [
+    "Wallace Lambert",
+    "Peter Trudgill"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "standard-language-ideology",
+   "strand": "society",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Standard language ideology",
+   "gist": "The belief that one idealized, uniform variety is inherently correct is a social ideology, not a linguistic fact, and it makes subordinating other varieties seem natural.",
+   "people": [
+    "Rosina Lippi-Green",
+    "James Milroy",
+    "Lesley Milroy"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "language-ideologies",
+   "strand": "society",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Language ideologies",
+   "gist": "Language ideologies are shared, often unnoticed beliefs about what languages are and what their speakers are like, which link ways of speaking to social types and justify how speakers are treated.",
+   "people": [
+    "Michael Silverstein",
+    "Kathryn Woolard",
+    "Judith Irvine",
+    "Susan Gal"
+   ],
+   "prereqs": [
+    "standard-language-ideology"
+   ]
+  },
+  {
+   "id": "accent-bias-linguistic-discrimination",
+   "strand": "society",
+   "order": 7,
+   "part": 1,
+   "tier": "core",
+   "title": "Accent bias and linguistic discrimination",
+   "gist": "People are denied jobs, housing, and credibility because of how they sound, and accent often works as a socially acceptable proxy for discrimination by race, national origin, or class.",
+   "people": [
+    "Rosina Lippi-Green",
+    "John Baugh",
+    "Mari Matsuda"
+   ],
+   "prereqs": [
+    "standard-language-ideology"
+   ]
+  },
+  {
+   "id": "raciolinguistics",
+   "strand": "society",
+   "order": 8,
+   "part": 1,
+   "tier": "core",
+   "title": "Raciolinguistic ideologies",
+   "gist": "Raciolinguistics argues that racialized speakers are heard as deficient whatever they actually say, so the problem lies in the listening subject and institutions rather than in the speaker's language.",
+   "people": [
+    "Nelson Flores",
+    "Jonathan Rosa",
+    "H. Samy Alim"
+   ],
+   "prereqs": [
+    "language-ideologies",
+    "accent-bias-linguistic-discrimination"
+   ]
+  },
+  {
+   "id": "diglossia",
+   "strand": "society",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Diglossia",
+   "gist": "In a diglossic community two varieties or languages have a stable division of labor, a High one for formal and written functions and a Low one for everyday life.",
+   "people": [
+    "Charles Ferguson",
+    "Joshua Fishman"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "pidgins-and-creoles",
+   "strand": "society",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Pidgins and creoles",
+   "gist": "A pidgin is a reduced contact language nobody speaks natively, and a creole is a full natural language that emerges when such a contact variety becomes a community's mother tongue, drawing most vocabulary from a lexifier language.",
+   "people": [
+    "Derek Bickerton",
+    "Salikoko Mufwene",
+    "Michel DeGraff",
+    "Jeff Siegel"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "hawaii-creole-pidgin",
+   "strand": "society",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Hawaiʻi Creole (Pidgin)",
+   "gist": "What locals call Pidgin is linguistically a creole, a full language born on Hawaiʻi's plantations with mostly English vocabulary and grammar shaped by Hawaiian, Cantonese, Portuguese, Japanese and other languages.",
+   "people": [
+    "Charlene Sato",
+    "Kent Sakoda",
+    "Jeff Siegel",
+    "Derek Bickerton"
+   ],
+   "prereqs": [
+    "pidgins-and-creoles"
+   ]
+  },
+  {
+   "id": "creole-continuum",
+   "strand": "society",
+   "order": 12,
+   "part": 1,
+   "tier": "extended",
+   "title": "Creole continuum and decreolization",
+   "gist": "Where a creole coexists with its lexifier, speakers range along a continuum from basilect (furthest from the standard) through mesolect to acrolect, and may shift toward the standard over time.",
+   "people": [
+    "David DeCamp",
+    "Derek Bickerton",
+    "Charlene Sato"
+   ],
+   "prereqs": [
+    "pidgins-and-creoles"
+   ]
+  },
+  {
+   "id": "pidgin-in-hawaii-schools",
+   "strand": "society",
+   "order": 13,
+   "part": 1,
+   "tier": "extended",
+   "title": "Pidgin, schooling, and language discrimination in Hawaiʻi",
+   "gist": "From the English Standard schools to the 1987 Board of Education attempt to restrict Pidgin in classrooms, Hawaiʻi's schools have treated Pidgin as a problem, while UH Mānoa scholars have argued it is a resource and a matter of rights.",
+   "people": [
+    "Charlene Sato",
+    "Christina Higgins"
+   ],
+   "prereqs": [
+    "hawaii-creole-pidgin",
+    "standard-language-ideology"
+   ]
+  },
+  {
+   "id": "world-englishes-three-circles",
+   "strand": "society",
+   "order": 14,
+   "part": 1,
+   "tier": "core",
+   "title": "World Englishes and the Three Circles",
+   "gist": "Kachru's model sorts English into Inner, Outer, and Expanding Circles and argues that postcolonial varieties such as Indian or Nigerian English are legitimate, norm-developing Englishes in their own right.",
+   "people": [
+    "Braj Kachru"
+   ],
+   "prereqs": [
+    "language-variation"
+   ]
+  },
+  {
+   "id": "english-as-lingua-franca",
+   "strand": "society",
+   "order": 15,
+   "part": 2,
+   "tier": "core",
+   "title": "English as a lingua franca (ELF) and Global Englishes",
+   "gist": "Most English interaction now happens between speakers who do not share a first language, so ELF research asks what actually makes such talk intelligible and whether teaching should stop targeting native-speaker norms.",
+   "people": [
+    "Jennifer Jenkins",
+    "Barbara Seidlhofer",
+    "Anna Mauranen"
+   ],
+   "prereqs": [
+    "world-englishes-three-circles"
+   ]
+  },
+  {
+   "id": "linguistic-imperialism",
+   "strand": "society",
+   "order": 16,
+   "part": 2,
+   "tier": "core",
+   "title": "Linguistic imperialism",
+   "gist": "Phillipson's thesis holds that the global dominance of English is actively maintained by structural and cultural inequalities, and that the ELT profession helps sustain it.",
+   "people": [
+    "Robert Phillipson",
+    "Alastair Pennycook",
+    "Suresh Canagarajah"
+   ],
+   "prereqs": [
+    "world-englishes-three-circles"
+   ]
+  },
+  {
+   "id": "native-speakerism",
+   "strand": "society",
+   "order": 17,
+   "part": 2,
+   "tier": "core",
+   "title": "Native-speakerism and the native speaker construct",
+   "gist": "Native-speakerism is the ideology that native speakers are the ideal models and teachers of a language, resting on a 'native speaker' category that is socially constructed and hard to define.",
+   "people": [
+    "Adrian Holliday",
+    "Ben Rampton",
+    "Alan Davies",
+    "Vivian Cook"
+   ],
+   "prereqs": [
+    "standard-language-ideology",
+    "world-englishes-three-circles"
+   ]
+  },
+  {
+   "id": "nnest-movement",
+   "strand": "society",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "The NNEST movement and hiring discrimination",
+   "gist": "Research and advocacy on non-native English-speaking teachers documents discriminatory hiring and argues that multilingual teachers bring distinct strengths as models and guides for learners.",
+   "people": [
+    "George Braine",
+    "Péter Medgyes",
+    "Ahmar Mahboob"
+   ],
+   "prereqs": [
+    "native-speakerism"
+   ]
+  },
+  {
+   "id": "language-policy-planning",
+   "strand": "society",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "Language policy and planning",
+   "gist": "Language planning covers decisions about a language's status, its form (corpus), and who learns it (acquisition), while language policy more broadly includes a community's actual practices, beliefs, and management efforts.",
+   "people": [
+    "Einar Haugen",
+    "Robert Cooper",
+    "Bernard Spolsky",
+    "Nancy Hornberger"
+   ],
+   "prereqs": [
+    "language-ideologies"
+   ]
+  },
+  {
+   "id": "orientations-language-planning",
+   "strand": "society",
+   "order": 20,
+   "part": 2,
+   "tier": "extended",
+   "title": "Language as problem, right, or resource",
+   "gist": "Ruiz showed that policies flow from an underlying orientation that treats minority languages as a problem to fix, a right to protect, or a resource to develop.",
+   "people": [
+    "Richard Ruiz"
+   ],
+   "prereqs": [
+    "language-policy-planning"
+   ]
+  },
+  {
+   "id": "linguistic-human-rights",
+   "strand": "society",
+   "order": 21,
+   "part": 2,
+   "tier": "extended",
+   "title": "Linguistic human rights and linguicism",
+   "gist": "The linguistic human rights framework claims that people are entitled to education and public life in their own language, and names discrimination on the basis of language 'linguicism'.",
+   "people": [
+    "Tove Skutnabb-Kangas",
+    "Robert Phillipson",
+    "Stephen May"
+   ],
+   "prereqs": [
+    "language-policy-planning"
+   ]
+  },
+  {
+   "id": "critical-applied-linguistics",
+   "strand": "society",
+   "order": 22,
+   "part": 2,
+   "tier": "core",
+   "title": "Critical applied linguistics",
+   "gist": "Critical applied linguistics insists that language teaching, testing, and policy are never neutral and should be examined for how they reproduce or challenge inequalities of power.",
+   "people": [
+    "Alastair Pennycook"
+   ],
+   "prereqs": [
+    "language-ideologies",
+    "linguistic-imperialism"
+   ]
+  },
+  {
+   "id": "culturally-sustaining-pedagogy-talk-story",
+   "strand": "society",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Culturally sustaining pedagogy and talk story",
+   "gist": "Teaching that builds on students' home ways of speaking, as when Hawaiʻi classroom research adapted reading lessons to the overlapping, co-narrated style of talk story, improves participation and treats community language as something to sustain.",
+   "people": [
+    "Kathryn Au",
+    "Gloria Ladson-Billings",
+    "Django Paris",
+    "H. Samy Alim"
+   ],
+   "prereqs": [
+    "difference-not-deficit"
+   ]
+  },
+  {
+   "id": "linguistic-landscape",
+   "strand": "society",
+   "order": 24,
+   "part": 2,
+   "tier": "extended",
+   "title": "Linguistic landscape",
+   "gist": "Studying the languages visible on public signs reveals which languages have power and vitality in a place and how official policy compares with everyday practice.",
+   "people": [
+    "Rodrigue Landry",
+    "Richard Bourhis",
+    "Elana Shohamy",
+    "Durk Gorter"
+   ],
+   "prereqs": [
+    "language-policy-planning"
+   ]
+  },
+  {
+   "id": "language-commodification",
+   "strand": "society",
+   "order": 25,
+   "part": 2,
+   "tier": "extended",
+   "title": "Commodification of language and neoliberalism",
+   "gist": "In the globalized economy languages are increasingly treated as marketable skills and sources of profit rather than as markers of identity, which changes who benefits from multilingualism.",
+   "people": [
+    "Monica Heller",
+    "Alexandre Duchêne"
+   ],
+   "prereqs": [
+    "language-ideologies"
+   ]
+  },
+  {
+   "id": "superdiversity-globalization",
+   "strand": "society",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Superdiversity and the sociolinguistics of globalization",
+   "gist": "Migration and digital communication have made communities so layered and mobile that sociolinguists now study mobile resources and repertoires rather than fixed languages tied to fixed places.",
+   "people": [
+    "Steven Vertovec",
+    "Jan Blommaert",
+    "Ben Rampton"
+   ],
+   "prereqs": [
+    "speech-community-repertoire"
+   ]
+  },
+  {
+   "id": "decolonial-southern-perspectives",
+   "strand": "society",
+   "order": 27,
+   "part": 2,
+   "tier": "extended",
+   "title": "Decolonial and Southern perspectives",
+   "gist": "Decolonial scholars argue that applied linguistics has been built on Euro-American assumptions about language and knowledge and should center Indigenous and Global South ways of knowing.",
+   "people": [
+    "Sinfree Makoni",
+    "Alastair Pennycook",
+    "Ryuko Kubota",
+    "Suhanthie Motha"
+   ],
+   "prereqs": [
+    "critical-applied-linguistics"
+   ]
+  },
+  {
+   "id": "defining-bilingualism",
+   "strand": "multilingual",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Who counts as bilingual: the holistic view",
+   "gist": "Bilingualism is a continuum of proficiency and use, and a bilingual is not two monolinguals in one person but someone who uses each language for different purposes, people, and domains.",
+   "people": [
+    "François Grosjean"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "simultaneous-sequential-bilingualism",
+   "strand": "multilingual",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Simultaneous and sequential child bilingualism",
+   "gist": "Children can acquire two languages from birth or add a second later, and research shows they differentiate their languages early and are not confused or delayed by bilingual exposure.",
+   "people": [
+    "Annick De Houwer",
+    "Fred Genesee",
+    "Jürgen Meisel"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "family-language-policy",
+   "strand": "multilingual",
+   "order": 3,
+   "part": 1,
+   "tier": "extended",
+   "title": "Family language policy",
+   "gist": "Family language policy studies how parents' beliefs and strategies, such as one parent–one language or minority language at home, shape whether children actually grow up using both languages.",
+   "people": [
+    "Kendall King",
+    "Lyn Fogle",
+    "Xiao Lan Curdt-Christiansen",
+    "Annick De Houwer"
+   ],
+   "prereqs": [
+    "simultaneous-sequential-bilingualism"
+   ]
+  },
+  {
+   "id": "code-switching",
+   "strand": "multilingual",
+   "order": 4,
+   "part": 1,
+   "tier": "core",
+   "title": "Code-switching",
+   "gist": "Switching between languages within a conversation or sentence is a skilled, grammatically constrained, and socially meaningful practice, not a sign of poor command of either language.",
+   "people": [
+    "John Gumperz",
+    "Shana Poplack",
+    "Carol Myers-Scotton",
+    "Peter Auer"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "bilingual-language-processing",
+   "strand": "multilingual",
+   "order": 5,
+   "part": 1,
+   "tier": "extended",
+   "title": "Joint activation and language control",
+   "gist": "Psycholinguistic evidence shows both of a bilingual's languages are active even when only one is in use, so speaking requires continuous control over the language not being used.",
+   "people": [
+    "Judith Kroll",
+    "David Green",
+    "Ton Dijkstra"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "bilingual-advantage-debate",
+   "strand": "multilingual",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Bilingualism and cognition: the 'bilingual advantage'",
+   "gist": "After early research claimed bilingualism harmed intelligence, later work claimed it boosts executive control and delays dementia symptoms, but large replications and meta-analyses have found the executive-control advantage small or unreliable.",
+   "people": [
+    "Ellen Bialystok",
+    "Wallace Lambert",
+    "Kenneth Paap"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "additive-subtractive-bilingualism",
+   "strand": "multilingual",
+   "order": 7,
+   "part": 1,
+   "tier": "core",
+   "title": "Additive vs. subtractive bilingualism",
+   "gist": "Bilingualism is additive when a new language is gained without loss of the first and subtractive when schooling or social pressure replaces the home language with the dominant one.",
+   "people": [
+    "Wallace Lambert"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "bics-calp",
+   "strand": "multilingual",
+   "order": 8,
+   "part": 1,
+   "tier": "core",
+   "title": "BICS and CALP",
+   "gist": "Cummins distinguished conversational fluency, which learners often develop in a couple of years, from academic language proficiency, which commonly takes five years or more, warning schools not to mistake the first for the second.",
+   "people": [
+    "Jim Cummins"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "linguistic-interdependence-cup",
+   "strand": "multilingual",
+   "order": 9,
+   "part": 1,
+   "tier": "core",
+   "title": "Linguistic interdependence and common underlying proficiency",
+   "gist": "Cummins's interdependence hypothesis holds that literacy and conceptual knowledge built in one language transfer to another because both draw on a common underlying proficiency, so supporting the home language helps rather than hinders the school language.",
+   "people": [
+    "Jim Cummins"
+   ],
+   "prereqs": [
+    "bics-calp"
+   ]
+  },
+  {
+   "id": "bilingual-education-models",
+   "strand": "multilingual",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Models of bilingual education",
+   "gist": "Programs range from submersion and transitional models that aim at the majority language only (weak forms) to maintenance, immersion, and dual-language models that aim at bilingualism and biliteracy (strong forms).",
+   "people": [
+    "Colin Baker",
+    "Ofelia García"
+   ],
+   "prereqs": [
+    "additive-subtractive-bilingualism"
+   ]
+  },
+  {
+   "id": "immersion-education",
+   "strand": "multilingual",
+   "order": 11,
+   "part": 1,
+   "tier": "extended",
+   "title": "Immersion education and the Canadian French immersion findings",
+   "gist": "Starting with the St. Lambert experiment, immersion research showed that majority-language children taught content through a second language reach high comprehension and normal first-language achievement, though their speaking and writing stay non-nativelike without attention to form.",
+   "people": [
+    "Wallace Lambert",
+    "G. Richard Tucker",
+    "Merrill Swain",
+    "Fred Genesee",
+    "Roy Lyster"
+   ],
+   "prereqs": [
+    "bilingual-education-models"
+   ]
+  },
+  {
+   "id": "dual-language-education",
+   "strand": "multilingual",
+   "order": 12,
+   "part": 1,
+   "tier": "extended",
+   "title": "Dual language (two-way immersion) education",
+   "gist": "Two-way programs teach speakers of two languages together through both languages, and longitudinal studies link them to strong long-term achievement for English learners, alongside concerns about whose interests the programs serve.",
+   "people": [
+    "Wayne Thomas",
+    "Virginia Collier",
+    "Kathryn Lindholm-Leary",
+    "Guadalupe Valdés"
+   ],
+   "prereqs": [
+    "bilingual-education-models"
+   ]
+  },
+  {
+   "id": "clil-emi",
+   "strand": "multilingual",
+   "order": 13,
+   "part": 1,
+   "tier": "extended",
+   "title": "CLIL and English-medium instruction",
+   "gist": "Content and language integrated learning teaches school subjects through an additional language with dual content and language aims, while English-medium instruction in universities often teaches content in English with little planned language support.",
+   "people": [
+    "Do Coyle",
+    "Christiane Dalton-Puffer",
+    "Ernesto Macaro"
+   ],
+   "prereqs": [
+    "bilingual-education-models"
+   ]
+  },
+  {
+   "id": "us-bilingual-education-policy",
+   "strand": "multilingual",
+   "order": 14,
+   "part": 1,
+   "tier": "extended",
+   "title": "U.S. bilingual education law and policy",
+   "gist": "U.S. policy has swung from the 1968 Bilingual Education Act and Lau v. Nichols (1974), which required meaningful access for English learners, through English-only ballot measures, to the Seal of Biliteracy and renewed support for dual-language programs.",
+   "people": [
+    "James Crawford",
+    "Terrence Wiley"
+   ],
+   "prereqs": [
+    "bilingual-education-models"
+   ]
+  },
+  {
+   "id": "english-learner-labels",
+   "strand": "multilingual",
+   "order": 15,
+   "part": 2,
+   "tier": "extended",
+   "title": "English learner labels: EL, emergent bilingual, long-term EL",
+   "gist": "The labels schools use for multilingual students, from 'limited English proficient' to 'emergent bilingual', carry assumptions about deficit or asset and determine services, testing, and reclassification.",
+   "people": [
+    "Ofelia García",
+    "Jo Anne Kleifgen",
+    "Kate Menken"
+   ],
+   "prereqs": [
+    "us-bilingual-education-policy"
+   ]
+  },
+  {
+   "id": "monolingual-bias-multicompetence",
+   "strand": "multilingual",
+   "order": 16,
+   "part": 2,
+   "tier": "core",
+   "title": "The monolingual bias, multicompetence, and the multilingual turn",
+   "gist": "The multilingual turn rejects measuring bilinguals and learners against an idealized monolingual native speaker and instead treats the multilingual mind, with all its languages interacting, as the norm to be explained.",
+   "people": [
+    "Vivian Cook",
+    "Stephen May",
+    "Lourdes Ortega",
+    "François Grosjean"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "translanguaging",
+   "strand": "multilingual",
+   "order": 17,
+   "part": 2,
+   "tier": "core",
+   "title": "Translanguaging",
+   "gist": "Originating in Welsh bilingual classrooms, translanguaging is both a theory that multilinguals draw on one integrated repertoire and a pedagogy that deliberately uses all of a student's languages for learning.",
+   "people": [
+    "Cen Williams",
+    "Ofelia García",
+    "Li Wei",
+    "Colin Baker"
+   ],
+   "prereqs": [
+    "code-switching",
+    "monolingual-bias-multicompetence"
+   ]
+  },
+  {
+   "id": "third-language-acquisition",
+   "strand": "multilingual",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "Third language (L3) acquisition",
+   "gist": "Learning a third language differs from learning a second because either prior language can transfer, and competing models predict the source from typological similarity, L2 status, or cumulative benefit.",
+   "people": [
+    "Jason Rothman",
+    "Jasone Cenoz",
+    "Camilla Bardel",
+    "Ylva Falk",
+    "Suzanne Flynn"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "heritage-language-learners",
+   "strand": "multilingual",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "Heritage speakers and heritage language learners",
+   "gist": "Heritage speakers grew up with a home language other than the society's dominant one and typically have strong listening and everyday speaking but less literacy and formal register, so they need different instruction from foreign language learners.",
+   "people": [
+    "Guadalupe Valdés",
+    "Maria Polinsky",
+    "Silvina Montrul",
+    "Joshua Fishman"
+   ],
+   "prereqs": [
+    "simultaneous-sequential-bilingualism"
+   ]
+  },
+  {
+   "id": "language-attrition",
+   "strand": "multilingual",
+   "order": 20,
+   "part": 2,
+   "tier": "extended",
+   "title": "Language attrition",
+   "gist": "Attrition is the non-pathological weakening of a previously acquired language through reduced use, and it affects vocabulary access far more readily than core grammar in adults.",
+   "people": [
+    "Monika Schmid",
+    "Barbara Köpke"
+   ],
+   "prereqs": [
+    "heritage-language-learners"
+   ]
+  },
+  {
+   "id": "language-maintenance-shift",
+   "strand": "multilingual",
+   "order": 21,
+   "part": 2,
+   "tier": "core",
+   "title": "Language maintenance and shift",
+   "gist": "Communities commonly shift to a dominant language within about three generations, and maintenance depends on intergenerational transmission in the home plus the group's demographic, institutional, and status strength (ethnolinguistic vitality).",
+   "people": [
+    "Joshua Fishman",
+    "Howard Giles",
+    "Richard Bourhis"
+   ],
+   "prereqs": [
+    "additive-subtractive-bilingualism"
+   ]
+  },
+  {
+   "id": "language-endangerment",
+   "strand": "multilingual",
+   "order": 22,
+   "part": 2,
+   "tier": "core",
+   "title": "Language endangerment",
+   "gist": "A large share of the world's roughly 7,000 languages are no longer being passed to children and may fall silent this century, a loss driven by colonization, schooling, and economic pressure rather than by speakers' free choice.",
+   "people": [
+    "Michael Krauss",
+    "Ken Hale"
+   ],
+   "prereqs": [
+    "language-maintenance-shift"
+   ]
+  },
+  {
+   "id": "gids-reversing-language-shift",
+   "strand": "multilingual",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Reversing language shift and the GIDS/EGIDS scales",
+   "gist": "Fishman's Graded Intergenerational Disruption Scale ranks how threatened a language is and argues that restoring home and community transmission matters more than winning schools or official status.",
+   "people": [
+    "Joshua Fishman",
+    "M. Paul Lewis",
+    "Gary Simons"
+   ],
+   "prereqs": [
+    "language-maintenance-shift"
+   ]
+  },
+  {
+   "id": "language-revitalization-approaches",
+   "strand": "multilingual",
+   "order": 24,
+   "part": 2,
+   "tier": "core",
+   "title": "Language revitalization and reclamation approaches",
+   "gist": "Communities bring languages back through language nests for young children, immersion schools, master–apprentice pairing of elders with adult learners, and reclamation of sleeping languages from documentation.",
+   "people": [
+    "Leanne Hinton",
+    "Ken Hale",
+    "Wesley Leonard"
+   ],
+   "prereqs": [
+    "language-endangerment"
+   ]
+  },
+  {
+   "id": "hawaiian-language-revitalization",
+   "strand": "multilingual",
+   "order": 25,
+   "part": 2,
+   "tier": "core",
+   "title": "Hawaiian language revitalization",
+   "gist": "After Hawaiian was barred as a school medium in 1896 and child speakers had nearly disappeared by the early 1980s, the Māori-inspired Pūnana Leo preschools and Kula Kaiapuni immersion schools rebuilt Hawaiian-medium education from preschool through graduate study.",
+   "people": [
+    "Larry Kimura",
+    "William H. Wilson",
+    "Kauanoe Kamanā",
+    "Sam L. Noʻeau Warner"
+   ],
+   "prereqs": [
+    "language-revitalization-approaches"
+   ]
+  },
+  {
+   "id": "new-speakers",
+   "strand": "multilingual",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "New speakers and authenticity",
+   "gist": "Revitalization creates 'new speakers' who learned the language through school rather than at home, raising questions about whose variety counts as authentic and who owns the language.",
+   "people": [
+    "Bernadette O'Rourke",
+    "Joan Pujolar",
+    "Fernando Ramallo",
+    "Richard Keao NeSmith"
+   ],
+   "prereqs": [
+    "language-revitalization-approaches"
+   ]
+  },
+  {
+   "id": "indigenous-language-rights-policy",
+   "strand": "multilingual",
+   "order": 27,
+   "part": 2,
+   "tier": "extended",
+   "title": "Indigenous language rights and policy",
+   "gist": "Laws and declarations such as the 1990 Native American Languages Act, the UN Declaration on the Rights of Indigenous Peoples, and the International Decade of Indigenous Languages (2022–2032) recognize Indigenous peoples' right to use and educate in their languages.",
+   "people": [
+    "Teresa McCarty"
+   ],
+   "prereqs": [
+    "language-endangerment"
+   ]
+  },
+  {
+   "id": "language-documentation-conservation",
+   "strand": "multilingual",
+   "order": 28,
+   "part": 2,
+   "tier": "extended",
+   "title": "Language documentation and conservation",
+   "gist": "Documentary linguistics creates lasting, archived records of endangered languages in collaboration with communities, a field in which UH Mānoa hosts the journal Language Documentation & Conservation and the Catalogue of Endangered Languages.",
+   "people": [
+    "Nikolaus Himmelmann",
+    "Lyle Campbell"
+   ],
+   "prereqs": [
+    "language-endangerment"
+   ]
+  },
+  {
+   "id": "assessment-testing-evaluation",
+   "strand": "assessment",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Assessment, testing, measurement and evaluation",
+   "gist": "Assessment is any systematic gathering of information about what learners know and can do, a test is one formal instrument for doing so, and evaluation is the wider judgment about the worth of a course or program.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "test-purposes",
+   "strand": "assessment",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Test purposes: proficiency, placement, diagnostic and achievement",
+   "gist": "Tests are built to support different decisions, such as admitting someone, placing them in a level, pinpointing weaknesses or checking what a course taught, and a test that is good for one purpose can be poor for another.",
+   "people": [
+    "James Dean Brown",
+    "Arthur Hughes"
+   ],
+   "prereqs": [
+    "assessment-testing-evaluation"
+   ]
+  },
+  {
+   "id": "norm-vs-criterion-referenced",
+   "strand": "assessment",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Norm-referenced vs. criterion-referenced testing",
+   "gist": "Norm-referenced tests rank test takers against one another while criterion-referenced tests measure each person against defined objectives or standards, a distinction developed for language testing by J. D. Brown and Thom Hudson at UH Mānoa.",
+   "people": [
+    "Robert Glaser",
+    "W. James Popham",
+    "James Dean Brown",
+    "Thom Hudson"
+   ],
+   "prereqs": [
+    "test-purposes"
+   ]
+  },
+  {
+   "id": "formative-vs-summative-assessment",
+   "strand": "assessment",
+   "order": 4,
+   "part": 1,
+   "tier": "core",
+   "title": "Formative vs. summative assessment",
+   "gist": "Summative assessment sums up learning at the end for a grade or decision, while formative assessment (assessment for learning) gathers evidence during instruction in order to adjust teaching and give learners usable feedback.",
+   "people": [
+    "Michael Scriven",
+    "Paul Black",
+    "Dylan Wiliam"
+   ],
+   "prereqs": [
+    "assessment-testing-evaluation"
+   ]
+  },
+  {
+   "id": "construct-definition",
+   "strand": "assessment",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Constructs and construct definition",
+   "gist": "A construct is the unobservable ability a test claims to measure, such as academic listening or speaking proficiency, and it has to be defined before one can judge whether test tasks and scores actually reflect it.",
+   "people": [
+    "Lee Cronbach",
+    "Paul Meehl",
+    "Lyle Bachman"
+   ],
+   "prereqs": [
+    "assessment-testing-evaluation"
+   ]
+  },
+  {
+   "id": "reliability",
+   "strand": "assessment",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Reliability",
+   "gist": "Reliability is the consistency of scores across items, occasions, test forms and raters, and because no test is perfectly reliable every score is best read as a band rather than a point.",
+   "people": [
+    "Lee Cronbach"
+   ],
+   "prereqs": [
+    "assessment-testing-evaluation"
+   ]
+  },
+  {
+   "id": "validity",
+   "strand": "assessment",
+   "order": 7,
+   "part": 1,
+   "tier": "core",
+   "title": "Validity",
+   "gist": "Validity is not a property of a test but the degree to which evidence and theory support the interpretations and uses made of its scores, a unified view that replaced the older list of content, criterion and construct validity.",
+   "people": [
+    "Samuel Messick"
+   ],
+   "prereqs": [
+    "construct-definition",
+    "reliability"
+   ]
+  },
+  {
+   "id": "argument-based-validation",
+   "strand": "assessment",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Argument-based validation",
+   "gist": "Current validation practice lays out the chain of claims that leads from a test performance to a score, to an interpretation and finally to a decision, and then gathers evidence for and against each link.",
+   "people": [
+    "Michael Kane",
+    "Carol Chapelle",
+    "Lyle Bachman",
+    "Adrian Palmer"
+   ],
+   "prereqs": [
+    "validity"
+   ]
+  },
+  {
+   "id": "test-usefulness-and-practicality",
+   "strand": "assessment",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Test usefulness and practicality",
+   "gist": "Bachman and Palmer's usefulness framework weighs reliability, construct validity, authenticity, interactiveness, impact and practicality against each other, recognizing that real tests are compromises within limited time and money.",
+   "people": [
+    "Lyle Bachman",
+    "Adrian Palmer"
+   ],
+   "prereqs": [
+    "validity"
+   ]
+  },
+  {
+   "id": "discrete-point-vs-integrative-testing",
+   "strand": "assessment",
+   "order": 10,
+   "part": 1,
+   "tier": "extended",
+   "title": "Discrete-point vs. integrative testing",
+   "gist": "Discrete-point tests measure one element of language at a time, as in a multiple-choice grammar item, while integrative tests such as cloze and dictation require several skills at once, and the shift between them tracks the history of ideas about what language ability is.",
+   "people": [
+    "Robert Lado",
+    "John Carroll",
+    "John Oller",
+    "Bernard Spolsky"
+   ],
+   "prereqs": [
+    "construct-definition"
+   ]
+  },
+  {
+   "id": "performance-assessment",
+   "strand": "assessment",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Performance and task-based assessment",
+   "gist": "Performance assessment judges learners on doing something with the language, such as an interview, a presentation or an email, rather than on answering questions about it, and UH Mānoa researchers helped establish how to design and score such tasks.",
+   "people": [
+    "Tim McNamara",
+    "John Norris",
+    "James Dean Brown",
+    "Thom Hudson"
+   ],
+   "prereqs": [
+    "construct-definition",
+    "communicative-competence"
+   ]
+  },
+  {
+   "id": "item-formats",
+   "strand": "assessment",
+   "order": 12,
+   "part": 1,
+   "tier": "extended",
+   "title": "Item formats: selected, constructed and personal response",
+   "gist": "Assessment formats range from selected response (multiple choice, matching) through constructed response (short answer, essay, performance) to personal response (portfolios, conferences, self-assessment), each trading off scoring ease against richness of evidence.",
+   "people": [
+    "James Dean Brown",
+    "Thom Hudson"
+   ],
+   "prereqs": [
+    "test-purposes"
+   ]
+  },
+  {
+   "id": "item-analysis",
+   "strand": "assessment",
+   "order": 13,
+   "part": 1,
+   "tier": "extended",
+   "title": "Item analysis: facility, discrimination and distractors",
+   "gist": "Item analysis checks each question after a test is given, asking how many people got it right, whether stronger test takers did better on it than weaker ones, and whether the wrong options attracted anyone.",
+   "people": [
+    "James Dean Brown"
+   ],
+   "prereqs": [
+    "norm-vs-criterion-referenced",
+    "item-formats"
+   ]
+  },
+  {
+   "id": "rasch-and-item-response-theory",
+   "strand": "assessment",
+   "order": 14,
+   "part": 1,
+   "tier": "extended",
+   "title": "Rasch measurement and item response theory",
+   "gist": "Item response theory models the probability of a correct answer as a function of person ability and item difficulty on one common scale, which makes computer-adaptive testing possible and, in its many-facet form, lets analysts adjust for harsh or lenient raters.",
+   "people": [
+    "Georg Rasch",
+    "John Michael Linacre",
+    "Tim McNamara"
+   ],
+   "prereqs": [
+    "item-analysis",
+    "reliability"
+   ]
+  },
+  {
+   "id": "rubrics-holistic-vs-analytic",
+   "strand": "assessment",
+   "order": 15,
+   "part": 2,
+   "tier": "core",
+   "title": "Rating scales: holistic vs. analytic rubrics",
+   "gist": "Speaking and writing are scored with rating scales that either give one overall impression score (holistic) or separate scores for criteria such as content, organization and language (analytic), which trades speed against diagnostic detail.",
+   "people": [
+    "Sara Cushing Weigle",
+    "Liz Hamp-Lyons"
+   ],
+   "prereqs": [
+    "performance-assessment"
+   ]
+  },
+  {
+   "id": "rater-effects-and-rater-training",
+   "strand": "assessment",
+   "order": 16,
+   "part": 2,
+   "tier": "extended",
+   "title": "Rater effects and rater training",
+   "gist": "Human raters differ in severity and are prone to halo and central-tendency effects, so programs use training, benchmark samples, double rating and statistical monitoring to keep scores comparable.",
+   "people": [
+    "Tim McNamara",
+    "Tom Lumley"
+   ],
+   "prereqs": [
+    "rubrics-holistic-vs-analytic",
+    "reliability"
+   ]
+  },
+  {
+   "id": "standard-setting-and-cut-scores",
+   "strand": "assessment",
+   "order": 17,
+   "part": 2,
+   "tier": "extended",
+   "title": "Standard setting and cut scores",
+   "gist": "A passing score or level boundary is not found in the data but set through structured expert judgment, using procedures such as the Angoff method, and that judgment has to be documented and defended.",
+   "people": [
+    "William Angoff",
+    "Gregory Cizek"
+   ],
+   "prereqs": [
+    "norm-vs-criterion-referenced"
+   ]
+  },
+  {
+   "id": "proficiency-frameworks-actfl-cefr",
+   "strand": "assessment",
+   "order": 18,
+   "part": 2,
+   "tier": "core",
+   "title": "Proficiency frameworks: ACTFL, CEFR and ILR",
+   "gist": "Proficiency frameworks describe what language users can do at successive levels independent of any course, with ACTFL's Novice-to-Distinguished scale, the US government's ILR scale and Europe's CEFR levels A1 to C2 being the main reference points.",
+   "people": [
+    "Brian North"
+   ],
+   "prereqs": [
+    "norm-vs-criterion-referenced"
+   ]
+  },
+  {
+   "id": "standardized-proficiency-tests",
+   "strand": "assessment",
+   "order": 19,
+   "part": 2,
+   "tier": "core",
+   "title": "High-stakes standardized tests: TOEFL, IELTS and the Duolingo English Test",
+   "gist": "Large-scale English proficiency tests are used by universities, employers and governments to make admission, hiring and immigration decisions, and they differ in the constructs, tasks, delivery and score scales behind what looks like a single number.",
+   "people": [],
+   "prereqs": [
+    "test-purposes"
+   ]
+  },
+  {
+   "id": "washback",
+   "strand": "assessment",
+   "order": 20,
+   "part": 2,
+   "tier": "core",
+   "title": "Washback and test impact",
+   "gist": "Washback is the effect a test has on teaching and learning, positive when preparing for it means doing things that build real ability and negative when it narrows the curriculum to test-taking tricks, and impact extends the idea to effects on institutions and society.",
+   "people": [
+    "Charles Alderson",
+    "Dianne Wall",
+    "Arthur Hughes",
+    "Liying Cheng",
+    "Kathleen Bailey"
+   ],
+   "prereqs": [
+    "validity"
+   ]
+  },
+  {
+   "id": "alternative-assessment",
+   "strand": "assessment",
+   "order": 21,
+   "part": 2,
+   "tier": "extended",
+   "title": "Alternative assessment: portfolios, self- and peer assessment",
+   "gist": "Portfolios, conferences, journals and self- and peer assessment gather evidence of learning over time and involve learners in judging it, and they need the same scrutiny for reliability and validity as conventional tests.",
+   "people": [
+    "James Dean Brown",
+    "Thom Hudson",
+    "Liz Hamp-Lyons"
+   ],
+   "prereqs": [
+    "formative-vs-summative-assessment"
+   ]
+  },
+  {
+   "id": "dynamic-assessment",
+   "strand": "assessment",
+   "order": 22,
+   "part": 2,
+   "tier": "extended",
+   "title": "Dynamic assessment",
+   "gist": "Rooted in Vygotsky's sociocultural theory, dynamic assessment builds graduated help into the assessment itself in order to find out what a learner can do with support and is therefore ready to learn next.",
+   "people": [
+    "Lev Vygotsky",
+    "Reuven Feuerstein",
+    "Matthew Poehner",
+    "James Lantolf"
+   ],
+   "prereqs": [
+    "formative-vs-summative-assessment"
+   ]
+  },
+  {
+   "id": "language-assessment-literacy",
+   "strand": "assessment",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Language assessment literacy",
+   "gist": "Language assessment literacy is the knowledge, skills and principles that teachers, administrators, admissions officers and policy makers need in order to design, choose, interpret and question language assessments responsibly.",
+   "people": [
+    "Richard Stiggins",
+    "Glenn Fulcher",
+    "Ofra Inbar-Lourie",
+    "Lynda Taylor"
+   ],
+   "prereqs": [
+    "validity"
+   ]
+  },
+  {
+   "id": "test-fairness-and-bias",
+   "strand": "assessment",
+   "order": 24,
+   "part": 2,
+   "tier": "core",
+   "title": "Test fairness, bias and accommodations",
+   "gist": "A fair test gives all groups comparable opportunity to show the ability being measured, which requires checking for biased items, ensuring access and accommodations, and examining whether scores are used equitably.",
+   "people": [
+    "Antony Kunnan",
+    "Tim McNamara",
+    "Carsten Roever",
+    "Xiaoming Xi"
+   ],
+   "prereqs": [
+    "validity"
+   ]
+  },
+  {
+   "id": "critical-language-testing",
+   "strand": "assessment",
+   "order": 25,
+   "part": 2,
+   "tier": "extended",
+   "title": "Critical language testing",
+   "gist": "Critical language testing examines tests as instruments of power, asking whose knowledge they reward, who is kept out by them, and how they are used as tools of immigration, citizenship and education policy.",
+   "people": [
+    "Elana Shohamy",
+    "Tim McNamara"
+   ],
+   "prereqs": [
+    "washback",
+    "test-fairness-and-bias"
+   ]
+  },
+  {
+   "id": "multilingual-assessment",
+   "strand": "assessment",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Multilingual and translanguaging approaches to assessment",
+   "gist": "Because most tests measure one language at a time against a monolingual standard, a growing line of work asks how assessments could let multilingual people draw on their whole linguistic repertoire and what that would mean for the construct being measured.",
+   "people": [
+    "Elana Shohamy",
+    "Jamie Schissel",
+    "Durk Gorter",
+    "Jasone Cenoz"
+   ],
+   "prereqs": [
+    "construct-definition",
+    "test-fairness-and-bias"
+   ]
+  },
+  {
+   "id": "program-evaluation",
+   "strand": "assessment",
+   "order": 27,
+   "part": 2,
+   "tier": "core",
+   "title": "Language program evaluation",
+   "gist": "Program evaluation is systematic inquiry into how well a language program is working and for whom, carried out for improvement or accountability, and the use-focused approach developed by John Norris and colleagues at UH Mānoa starts from what the intended users need to know and will act on.",
+   "people": [
+    "John Norris",
+    "Brian Lynch",
+    "James Dean Brown",
+    "Michael Quinn Patton",
+    "Richard Kiely"
+   ],
+   "prereqs": [
+    "assessment-testing-evaluation"
+   ]
+  },
+  {
+   "id": "student-learning-outcomes-assessment",
+   "strand": "assessment",
+   "order": 28,
+   "part": 2,
+   "tier": "extended",
+   "title": "Student learning outcomes assessment",
+   "gist": "Outcomes assessment states what graduates of a program should know and be able to do, collects evidence of whether they can, and feeds the results back into curriculum decisions, which accreditors now expect of college programs.",
+   "people": [
+    "John Norris"
+   ],
+   "prereqs": [
+    "program-evaluation"
+   ]
+  },
+  {
+   "id": "research-paradigms",
+   "strand": "research",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "Research paradigms: quantitative, qualitative and critical traditions",
+   "gist": "The main traditions of inquiry in applied linguistics differ not just in whether they use numbers or words but in what they count as knowledge, from measuring and generalizing to interpreting meaning in context to exposing inequity.",
+   "people": [
+    "James Dean Brown",
+    "Zoltán Dörnyei",
+    "Alison Mackey",
+    "Susan Gass"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "reading-research-article",
+   "strand": "research",
+   "order": 2,
+   "part": 1,
+   "tier": "core",
+   "title": "Reading a research article: IMRaD and critical appraisal",
+   "gist": "Empirical articles follow a predictable Introduction, Methods, Results and Discussion structure, and knowing what each part should deliver lets a reader check whether the conclusions follow from the evidence.",
+   "people": [
+    "John Swales"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "constructs-variables-operationalization",
+   "strand": "research",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Constructs, variables and operationalization",
+   "gist": "Abstract ideas such as proficiency or motivation have to be turned into something observable and measurable, and a study's claims are only as good as that translation and its definition of independent, dependent and moderating variables.",
+   "people": [],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "sampling-generalizability",
+   "strand": "research",
+   "order": 4,
+   "part": 1,
+   "tier": "core",
+   "title": "Sampling, generalizability and sampling bias",
+   "gist": "Who took part in a study determines whom its findings can speak for, and SLA has drawn very heavily on university students learning English and a few other major languages.",
+   "people": [
+    "Sible Andringa",
+    "Aline Godfroid",
+    "Luke Plonsky"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization"
+   ]
+  },
+  {
+   "id": "experimental-quasi-experimental-design",
+   "strand": "research",
+   "order": 5,
+   "part": 1,
+   "tier": "core",
+   "title": "Experimental and quasi-experimental designs",
+   "gist": "Studies that compare a treatment group with a control group using pretests, posttests and delayed posttests, where true experiments assign people at random and quasi-experiments use existing classes.",
+   "people": [
+    "Donald Campbell",
+    "Julian Stanley"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization",
+    "sampling-generalizability"
+   ]
+  },
+  {
+   "id": "internal-external-validity",
+   "strand": "research",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Internal and external validity",
+   "gist": "Internal validity asks whether the treatment really caused the result rather than some other factor, and external validity asks whether the result would hold for other people, places and tasks.",
+   "people": [
+    "Donald Campbell",
+    "Julian Stanley"
+   ],
+   "prereqs": [
+    "experimental-quasi-experimental-design"
+   ]
+  },
+  {
+   "id": "cross-sectional-longitudinal-designs",
+   "strand": "research",
+   "order": 7,
+   "part": 1,
+   "tier": "extended",
+   "title": "Cross-sectional vs. longitudinal designs",
+   "gist": "Comparing different learners at different levels at one point in time is quick but only infers development, while following the same learners over months or years shows it directly and is much rarer.",
+   "people": [
+    "Lourdes Ortega",
+    "Gina Iberri-Shea"
+   ],
+   "prereqs": [
+    "experimental-quasi-experimental-design"
+   ]
+  },
+  {
+   "id": "survey-questionnaire-research",
+   "strand": "research",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Survey and questionnaire research",
+   "gist": "Collecting self-reported attitudes, beliefs and behaviors through structured items such as Likert scales, where wording, piloting, internal consistency and response rate decide how far the numbers can be trusted.",
+   "people": [
+    "Zoltán Dörnyei",
+    "James Dean Brown"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization",
+    "sampling-generalizability"
+   ]
+  },
+  {
+   "id": "sla-elicitation-tasks",
+   "strand": "research",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Elicitation tasks: judgment tests, elicited imitation and discourse completion",
+   "gist": "The standard tools SLA researchers use to draw out what learners know, each tapping a different mix of explicit and implicit knowledge, so the choice of task shapes the finding.",
+   "people": [
+    "Rod Ellis",
+    "Rosemary Erlam",
+    "Alison Mackey",
+    "Susan Gass"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization"
+   ]
+  },
+  {
+   "id": "psycholinguistic-online-methods",
+   "strand": "research",
+   "order": 10,
+   "part": 1,
+   "tier": "extended",
+   "title": "Online processing methods: reaction time, self-paced reading and eye-tracking",
+   "gist": "Techniques that record millisecond-level behavior while people read or listen, used to infer what learners process automatically rather than what they can report.",
+   "people": [
+    "Aline Godfroid",
+    "Nan Jiang"
+   ],
+   "prereqs": [
+    "sla-elicitation-tasks"
+   ]
+  },
+  {
+   "id": "descriptive-statistics",
+   "strand": "research",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Descriptive statistics",
+   "gist": "The numbers that summarize a data set (mean, median, standard deviation, range and the shape of the distribution), which should be read before any test of significance.",
+   "people": [
+    "James Dean Brown",
+    "Jenifer Larson-Hall"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization"
+   ]
+  },
+  {
+   "id": "null-hypothesis-significance-testing",
+   "strand": "research",
+   "order": 12,
+   "part": 1,
+   "tier": "core",
+   "title": "Significance testing and p-values",
+   "gist": "A p-value is the probability of seeing a result at least this large if there were truly no effect, so it says nothing by itself about how big or how important the effect is.",
+   "people": [
+    "James Dean Brown",
+    "Luke Plonsky",
+    "Jenifer Larson-Hall"
+   ],
+   "prereqs": [
+    "descriptive-statistics",
+    "experimental-quasi-experimental-design"
+   ]
+  },
+  {
+   "id": "effect-size-confidence-intervals",
+   "strand": "research",
+   "order": 13,
+   "part": 1,
+   "tier": "core",
+   "title": "Effect sizes and confidence intervals",
+   "gist": "Measures such as Cohen's d and r report how large a difference or relationship is and how precisely it was estimated, with benchmarks specific to L2 research that are higher than those used in general psychology.",
+   "people": [
+    "Jacob Cohen",
+    "Luke Plonsky",
+    "Frederick Oswald"
+   ],
+   "prereqs": [
+    "null-hypothesis-significance-testing"
+   ]
+  },
+  {
+   "id": "correlation-regression-models",
+   "strand": "research",
+   "order": 14,
+   "part": 1,
+   "tier": "extended",
+   "title": "Correlation, regression and mixed-effects models",
+   "gist": "Methods for describing how variables move together and for predicting an outcome from several factors at once, with the standing caution that a correlation alone does not show cause.",
+   "people": [
+    "Luke Plonsky",
+    "Jenifer Larson-Hall",
+    "Ian Cunnings"
+   ],
+   "prereqs": [
+    "effect-size-confidence-intervals"
+   ]
+  },
+  {
+   "id": "ethnography",
+   "strand": "research",
+   "order": 15,
+   "part": 2,
+   "tier": "core",
+   "title": "Ethnography",
+   "gist": "Long-term, close-up study of a community or classroom through participant observation, aiming to understand language practices from the insiders' point of view and in their full cultural context.",
+   "people": [
+    "Karen Watson-Gegeo",
+    "Shirley Brice Heath",
+    "Kathryn Davis"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "case-study-research",
+   "strand": "research",
+   "order": 16,
+   "part": 2,
+   "tier": "extended",
+   "title": "Case study research",
+   "gist": "In-depth study of one or a few learners, classrooms or programs over time, which trades breadth for detail and has produced some of the field's most influential findings, including Schmidt's 'Wes'.",
+   "people": [
+    "Patricia Duff",
+    "Richard Schmidt"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "interviews-narrative-inquiry",
+   "strand": "research",
+   "order": 17,
+   "part": 2,
+   "tier": "extended",
+   "title": "Interviews and narrative inquiry",
+   "gist": "Using people's accounts and life stories as data, with the caution that an interview is a jointly constructed conversation and not a direct window onto facts or feelings.",
+   "people": [
+    "Gary Barkhuizen",
+    "Phil Benson",
+    "Aneta Pavlenko",
+    "Steven Talmy"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "qualitative-coding-thematic-analysis",
+   "strand": "research",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "Qualitative coding, thematic analysis and grounded theory",
+   "gist": "The systematic procedures for turning transcripts and field notes into categories and themes, either starting from a framework or building one from the data, with checks such as agreement between coders.",
+   "people": [
+    "Virginia Braun",
+    "Victoria Clarke",
+    "Barney Glaser",
+    "Anselm Strauss",
+    "Kathy Charmaz"
+   ],
+   "prereqs": [
+    "interviews-narrative-inquiry"
+   ]
+  },
+  {
+   "id": "conversation-discourse-analysis-methods",
+   "strand": "research",
+   "order": 19,
+   "part": 2,
+   "tier": "extended",
+   "title": "Conversation analysis and discourse analysis as methods",
+   "gist": "Approaches that take recorded, transcribed talk or text as the data, either to show how participants organize interaction turn by turn or to show how language builds identities, relationships and power.",
+   "people": [
+    "Harvey Sacks",
+    "Emanuel Schegloff",
+    "Gail Jefferson",
+    "Gabriele Kasper",
+    "Norman Fairclough"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "introspective-methods",
+   "strand": "research",
+   "order": 20,
+   "part": 2,
+   "tier": "extended",
+   "title": "Introspective methods: think-aloud and stimulated recall",
+   "gist": "Ways of accessing what learners are thinking, by having them verbalize during a task or comment afterward while watching a recording of themselves, with the known risk that reporting changes or distorts the thinking.",
+   "people": [
+    "Susan Gass",
+    "Alison Mackey",
+    "K. Anders Ericsson",
+    "Herbert Simon"
+   ],
+   "prereqs": [
+    "sla-elicitation-tasks"
+   ]
+  },
+  {
+   "id": "classroom-observation-research",
+   "strand": "research",
+   "order": 21,
+   "part": 2,
+   "tier": "extended",
+   "title": "Classroom observation and classroom-centered research",
+   "gist": "Systematic study of what actually happens in language lessons (teacher talk, questions, feedback, student participation) using coding schemes or transcripts, a tradition that Craig Chaudron's 1988 synthesis at UH Mānoa helped define.",
+   "people": [
+    "Craig Chaudron",
+    "Nina Spada",
+    "Dick Allwright",
+    "Michael Long"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "trustworthiness-triangulation-reflexivity",
+   "strand": "research",
+   "order": 22,
+   "part": 2,
+   "tier": "core",
+   "title": "Trustworthiness, triangulation and researcher positionality",
+   "gist": "Qualitative research earns confidence through multiple data sources, rich description, checking interpretations with participants, and open reflection on how the researcher's own background shaped the study, not through sample size or statistics.",
+   "people": [
+    "Yvonna Lincoln",
+    "Egon Guba",
+    "Clifford Geertz"
+   ],
+   "prereqs": [
+    "ethnography"
+   ]
+  },
+  {
+   "id": "mixed-methods-research",
+   "strand": "research",
+   "order": 23,
+   "part": 2,
+   "tier": "extended",
+   "title": "Mixed methods research",
+   "gist": "Deliberately combining quantitative and qualitative data in one study so each compensates for the other's blind spots, which requires real integration of the two strands and not just placing them side by side.",
+   "people": [
+    "John Creswell",
+    "Zoltán Dörnyei",
+    "James Dean Brown",
+    "A. Mehdi Riazi"
+   ],
+   "prereqs": [
+    "experimental-quasi-experimental-design",
+    "trustworthiness-triangulation-reflexivity"
+   ]
+  },
+  {
+   "id": "action-research",
+   "strand": "research",
+   "order": 24,
+   "part": 2,
+   "tier": "core",
+   "title": "Action research and practitioner inquiry",
+   "gist": "Teachers systematically investigating their own classrooms in cycles of planning, acting, observing and reflecting, in order to improve practice and, in its critical form, to change unjust conditions.",
+   "people": [
+    "Anne Burns",
+    "Graham Crookes",
+    "Stephen Kemmis",
+    "Dick Allwright"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "research-ethics",
+   "strand": "research",
+   "order": 25,
+   "part": 2,
+   "tier": "core",
+   "title": "Research ethics: informed consent, IRB review and beyond",
+   "gist": "The obligations researchers owe participants, including voluntary informed consent, confidentiality and avoiding harm, formally overseen by an Institutional Review Board and extended in practice by everyday ethical judgment about whom the research serves.",
+   "people": [
+    "Peter De Costa",
+    "Lourdes Ortega"
+   ],
+   "prereqs": [
+    "research-paradigms"
+   ]
+  },
+  {
+   "id": "decolonizing-community-based-research",
+   "strand": "research",
+   "order": 26,
+   "part": 2,
+   "tier": "extended",
+   "title": "Decolonizing and community-based research methodologies",
+   "gist": "Approaches, with deep roots in the Pacific, that insist research with Indigenous and minoritized communities be done with and for them, respecting their knowledge, protocols and control over their own data.",
+   "people": [
+    "Linda Tuhiwai Smith"
+   ],
+   "prereqs": [
+    "research-ethics",
+    "trustworthiness-triangulation-reflexivity"
+   ]
+  },
+  {
+   "id": "research-synthesis-meta-analysis",
+   "strand": "research",
+   "order": 27,
+   "part": 2,
+   "tier": "core",
+   "title": "Research synthesis and meta-analysis",
+   "gist": "Systematically collecting all the studies on a question and statistically combining their effect sizes to see what the evidence shows overall, a practice Norris and Ortega's work at UH Mānoa established in applied linguistics.",
+   "people": [
+    "John Norris",
+    "Lourdes Ortega",
+    "Luke Plonsky",
+    "Gene Glass"
+   ],
+   "prereqs": [
+    "effect-size-confidence-intervals",
+    "reading-research-article"
+   ]
+  },
+  {
+   "id": "replication-open-science",
+   "strand": "research",
+   "order": 28,
+   "part": 2,
+   "tier": "extended",
+   "title": "Replication and open science",
+   "gist": "The movement to make research more credible by repeating studies, sharing materials and data in repositories such as IRIS, preregistering plans, and publishing registered reports whatever the result.",
+   "people": [
+    "Emma Marsden",
+    "Graeme Porte",
+    "Luke Plonsky",
+    "Alison Mackey"
+   ],
+   "prereqs": [
+    "null-hypothesis-significance-testing",
+    "research-synthesis-meta-analysis"
+   ]
+  },
+  {
+   "id": "call-history-phases",
+   "strand": "technology",
+   "order": 1,
+   "part": 1,
+   "tier": "core",
+   "title": "CALL and its phases",
+   "gist": "Computer-assisted language learning is usually narrated as moving from drill-based behaviorist CALL through communicative CALL to integrative, networked CALL, with the goal that technology becomes so 'normalized' it is no longer noticed.",
+   "people": [
+    "Mark Warschauer",
+    "Deborah Healey",
+    "Stephen Bax",
+    "Michael Levy"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "tutor-tool-framework",
+   "strand": "technology",
+   "order": 2,
+   "part": 1,
+   "tier": "extended",
+   "title": "Computer as tutor vs. computer as tool",
+   "gist": "Technology acts as a tutor when it evaluates the learner's language and guides practice and as a tool when it simply enables communication or work, a distinction that clarifies what any given app or AI system is really doing.",
+   "people": [
+    "Michael Levy"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "call-evaluation-criteria",
+   "strand": "technology",
+   "order": 3,
+   "part": 1,
+   "tier": "core",
+   "title": "Evaluating CALL: Chapelle's criteria",
+   "gist": "Chapelle's framework judges a technology-based task by its language learning potential, learner fit, meaning focus, authenticity, positive impact, and practicality rather than by how novel the technology is.",
+   "people": [
+    "Carol Chapelle",
+    "Philip Hubbard"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "affordances",
+   "strand": "technology",
+   "order": 4,
+   "part": 1,
+   "tier": "extended",
+   "title": "Affordances",
+   "gist": "An affordance is what a tool or environment makes possible for a particular learner, a concept used to explain why the same technology supports learning in one context and not in another.",
+   "people": [
+    "Leo van Lier"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "multimedia-glosses-captions",
+   "strand": "technology",
+   "order": 5,
+   "part": 1,
+   "tier": "extended",
+   "title": "Multimedia learning: glosses and captions",
+   "gist": "Research on multimedia shows that pairing text with images, clickable glosses, and same-language captions on video generally improves vocabulary learning and listening comprehension.",
+   "people": [
+    "Richard Mayer",
+    "Dorothy Chun",
+    "Jan Plass",
+    "Robert Vanderplank"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "cmc-modes",
+   "strand": "technology",
+   "order": 6,
+   "part": 1,
+   "tier": "core",
+   "title": "Computer-mediated communication (synchronous and asynchronous)",
+   "gist": "Text chat, forums, and video calls each shape interaction differently, with early studies finding that written online discussion tends to produce more equal participation and more complex language than face-to-face talk.",
+   "people": [
+    "Mark Warschauer",
+    "Richard Kern",
+    "Robert Blake"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "telecollaboration-virtual-exchange",
+   "strand": "technology",
+   "order": 7,
+   "part": 1,
+   "tier": "core",
+   "title": "Telecollaboration and virtual exchange",
+   "gist": "Virtual exchange links classes of learners in different countries for sustained online collaboration aimed at language and intercultural learning, and research shows it needs careful task design and teacher mediation to avoid reinforcing stereotypes.",
+   "people": [
+    "Robert O'Dowd",
+    "Julie Belz",
+    "Steven Thorne",
+    "Gilberte Furstenberg"
+   ],
+   "prereqs": [
+    "cmc-modes"
+   ]
+  },
+  {
+   "id": "technology-mediated-tblt",
+   "strand": "technology",
+   "order": 8,
+   "part": 1,
+   "tier": "extended",
+   "title": "Technology-mediated task-based language teaching",
+   "gist": "Technology-mediated TBLT holds that digital tools should be chosen through needs analysis and built into real-world tasks, since the technology itself changes what the task is and what skills it requires.",
+   "people": [
+    "Marta González-Lloret",
+    "Lourdes Ortega"
+   ],
+   "prereqs": [
+    "call-evaluation-criteria"
+   ]
+  },
+  {
+   "id": "online-blended-language-teaching",
+   "strand": "technology",
+   "order": 9,
+   "part": 1,
+   "tier": "extended",
+   "title": "Online, blended, and flipped language teaching",
+   "gist": "Teaching languages online or in blended formats requires distinct teacher skills and deliberate design for interaction, which is why planned online courses differ from the emergency remote teaching of the pandemic.",
+   "people": [
+    "Regine Hampel",
+    "Ursula Stickler"
+   ],
+   "prereqs": [
+    "cmc-modes"
+   ]
+  },
+  {
+   "id": "corpus-basics",
+   "strand": "technology",
+   "order": 10,
+   "part": 1,
+   "tier": "core",
+   "title": "Corpora, concordances, frequency, and collocation",
+   "gist": "A corpus is a large, principled collection of real language that can be searched for frequency, collocation, and patterns of use, showing how language is actually used rather than how we think it is.",
+   "people": [
+    "John Sinclair",
+    "Mark Davies",
+    "Douglas Biber"
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "data-driven-learning",
+   "strand": "technology",
+   "order": 11,
+   "part": 1,
+   "tier": "core",
+   "title": "Data-driven learning (DDL)",
+   "gist": "In data-driven learning students examine concordance lines to discover patterns for themselves, an approach that meta-analysis has found to produce solid learning gains, especially for vocabulary and phraseology.",
+   "people": [
+    "Tim Johns",
+    "Alex Boulton",
+    "Tom Cobb"
+   ],
+   "prereqs": [
+    "corpus-basics"
+   ]
+  },
+  {
+   "id": "learner-corpora",
+   "strand": "technology",
+   "order": 12,
+   "part": 1,
+   "tier": "extended",
+   "title": "Learner corpora",
+   "gist": "Learner corpora are collections of learners' writing or speech that let researchers compare groups and proficiency levels to identify typical errors, overuse, and underuse.",
+   "people": [
+    "Sylviane Granger"
+   ],
+   "prereqs": [
+    "corpus-basics"
+   ]
+  },
+  {
+   "id": "mobile-assisted-language-learning",
+   "strand": "technology",
+   "order": 13,
+   "part": 1,
+   "tier": "core",
+   "title": "Mobile-assisted language learning (MALL)",
+   "gist": "MALL studies how phones enable short, frequent, location-flexible learning, with findings that learners often use mobile tools less and more superficially than designers expect unless use is integrated into a course.",
+   "people": [
+    "Agnes Kukulska-Hulme",
+    "Glenn Stockwell",
+    "Jack Burston"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "language-learning-apps",
+   "strand": "technology",
+   "order": 14,
+   "part": 1,
+   "tier": "core",
+   "title": "Language learning apps and gamification",
+   "gist": "Commercial apps such as Duolingo use streaks, points, and bite-sized drills to sustain practice, and independent research finds real but modest gains concentrated in vocabulary and receptive skills, with high dropout.",
+   "people": [
+    "Shawn Loewen"
+   ],
+   "prereqs": [
+    "mobile-assisted-language-learning"
+   ]
+  },
+  {
+   "id": "spaced-repetition-systems",
+   "strand": "technology",
+   "order": 15,
+   "part": 2,
+   "tier": "extended",
+   "title": "Spaced repetition systems",
+   "gist": "Flashcard software schedules each item for review at expanding intervals just before it would be forgotten, applying the spacing and retrieval-practice effects to vocabulary learning.",
+   "people": [
+    "Paul Pimsleur",
+    "Sebastian Leitner",
+    "Tatsuya Nakata"
+   ],
+   "prereqs": [
+    "language-learning-apps"
+   ]
+  },
+  {
+   "id": "digital-game-based-learning",
+   "strand": "technology",
+   "order": 16,
+   "part": 2,
+   "tier": "extended",
+   "title": "Digital games, AR, and place-based language learning",
+   "gist": "Research distinguishes using commercial games for language learning (game-enhanced) from games built for learning (game-based), and extends to augmented-reality games that send learners into real places to use the language.",
+   "people": [
+    "Jonathon Reinhardt",
+    "Julie Sykes",
+    "James Paul Gee",
+    "Mark Peterson",
+    "Steven Thorne"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "digital-wilds-extramural-learning",
+   "strand": "technology",
+   "order": 17,
+   "part": 2,
+   "tier": "core",
+   "title": "Extramural learning and the 'digital wilds'",
+   "gist": "Much language learning now happens outside class through gaming, streaming, fandom, and social media, and this self-directed 'extramural' use often predicts vocabulary and fluency better than classroom hours.",
+   "people": [
+    "Pia Sundqvist",
+    "Shannon Sauro",
+    "Steven Thorne"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "multiliteracies-digital-literacies",
+   "strand": "technology",
+   "order": 18,
+   "part": 2,
+   "tier": "extended",
+   "title": "Multiliteracies and digital literacies",
+   "gist": "The multiliteracies framework argues that literacy teaching must include multimodal, digital meaning-making such as video, image, and hypertext, not just print reading and writing in a standard language.",
+   "people": [
+    "Gunther Kress",
+    "Richard Kern",
+    "Bill Cope",
+    "Mary Kalantzis"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "capt-speech-recognition",
+   "strand": "technology",
+   "order": 19,
+   "part": 2,
+   "tier": "extended",
+   "title": "Computer-assisted pronunciation training and speech recognition",
+   "gist": "Automatic speech recognition lets software give learners immediate feedback on pronunciation, which helps with practice and autonomy but can misjudge accented yet intelligible speech.",
+   "people": [
+    "John Levis",
+    "Catia Cucchiarini",
+    "Shannon McCrocklin"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "intelligent-call",
+   "strand": "technology",
+   "order": 20,
+   "part": 2,
+   "tier": "extended",
+   "title": "Intelligent CALL and tutoring systems",
+   "gist": "Intelligent CALL uses natural language processing and a model of the individual learner to analyze free input and give error-specific feedback rather than simple right/wrong matching.",
+   "people": [
+    "Trude Heift",
+    "Mathias Schulze",
+    "Detmar Meurers"
+   ],
+   "prereqs": [
+    "tutor-tool-framework"
+   ]
+  },
+  {
+   "id": "automated-writing-evaluation",
+   "strand": "technology",
+   "order": 21,
+   "part": 2,
+   "tier": "core",
+   "title": "Automated essay scoring and writing evaluation",
+   "gist": "Automated systems score essays and flag errors by measuring features that correlate with human ratings, which makes them reliable for some purposes but open to the criticism that they reward form over meaning and give uneven feedback.",
+   "people": [
+    "Ellis Page",
+    "Jill Burstein",
+    "Mark Warschauer",
+    "Jim Ranalli"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "automated-speaking-assessment",
+   "strand": "technology",
+   "order": 22,
+   "part": 2,
+   "tier": "extended",
+   "title": "Automated speaking assessment and AI-scored tests",
+   "gist": "Tests that score speech by machine are cheap and consistent, but they raise the question of whether read-aloud and short-response tasks capture the interactive ability we mean by speaking.",
+   "people": [
+    "Jared Bernstein",
+    "Xiaoming Xi"
+   ],
+   "prereqs": [
+    "capt-speech-recognition",
+    "automated-writing-evaluation"
+   ]
+  },
+  {
+   "id": "machine-translation-language-learning",
+   "strand": "technology",
+   "order": 23,
+   "part": 2,
+   "tier": "core",
+   "title": "Machine translation in language learning",
+   "gist": "Neural machine translation is now good enough that students routinely use it, pushing the field from banning it toward teaching 'MT literacy', meaning when to use it, how to check it, and what it cannot do.",
+   "people": [
+    "Lynne Bowker",
+    "Cynthia Ducar",
+    "Deborah Schocket"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "large-language-models-basics",
+   "strand": "technology",
+   "order": 24,
+   "part": 2,
+   "tier": "core",
+   "title": "How large language models work (for language educators)",
+   "gist": "Large language models generate fluent text by predicting likely next words from vast training data, which explains both their usefulness and their tendencies to fabricate facts and to favor dominant languages and standard varieties.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "generative-ai-language-learning",
+   "strand": "technology",
+   "order": 25,
+   "part": 2,
+   "tier": "core",
+   "title": "Generative AI in language learning and teaching",
+   "gist": "Generative AI chatbots can serve as tireless conversation partners, feedback providers, and materials generators, and early studies report benefits but are mostly short-term and say little yet about lasting proficiency or over-reliance.",
+   "people": [
+    "Robert Godwin-Jones",
+    "Lucas Kohnke",
+    "Benjamin Luke Moorhouse"
+   ],
+   "prereqs": [
+    "large-language-models-basics"
+   ]
+  },
+  {
+   "id": "ai-detection-academic-integrity",
+   "strand": "technology",
+   "order": 26,
+   "part": 2,
+   "tier": "core",
+   "title": "AI, academic integrity, and detector bias",
+   "gist": "AI-text detectors are unreliable and have been shown to flag writing by non-native English speakers as machine-generated at much higher rates, making them a fairness risk for multilingual students.",
+   "people": [
+    "Weixin Liang",
+    "James Zou"
+   ],
+   "prereqs": [
+    "large-language-models-basics",
+    "machine-translation-language-learning"
+   ]
+  },
+  {
+   "id": "digital-divide-critical-call",
+   "strand": "technology",
+   "order": 27,
+   "part": 2,
+   "tier": "extended",
+   "title": "The digital divide and critical perspectives on technology",
+   "gist": "Access to devices is only the first layer of inequality, since differences in skills, support, language coverage, and data privacy determine who actually benefits from educational technology.",
+   "people": [
+    "Mark Warschauer"
+   ],
+   "prereqs": [
+    "call-history-phases"
+   ]
+  },
+  {
+   "id": "technology-for-language-revitalization",
+   "strand": "technology",
+   "order": 28,
+   "part": 2,
+   "tier": "extended",
+   "title": "Technology for Indigenous language revitalization",
+   "gist": "Indigenous communities use digital tools such as online dictionaries, digitized archives, apps, and social media to create new domains for their languages, with Hawaiian an early example through the Leokī network of the 1990s.",
+   "people": [
+    "Candace Galla",
+    "Keola Donaghy",
+    "Mark Warschauer"
+   ],
+   "prereqs": [
+    "call-history-phases",
+    "language-revitalization-approaches"
+   ]
+  }
+ ],
+ "debates": [
+  {
+   "id": "debate-interface-explicit-implicit",
+   "strand": "learning",
+   "question": "Can explicitly learned rules turn into the implicit knowledge needed for fluent, spontaneous use?",
+   "why": "Krashen says no (learning never becomes acquisition), DeKeyser says practice can proceduralize and automatize explicit knowledge, and Nick Ellis and Rod Ellis argue explicit knowledge only helps indirectly by directing attention. The answer decides whether grammar teaching and practice are worth class time."
+  },
+  {
+   "id": "debate-nature-vs-usage",
+   "strand": "learning",
+   "question": "Does language learning depend on an innate, language-specific endowment, or does it emerge from general learning mechanisms working on input?",
+   "why": "Generative researchers point to learners knowing things the input seems not to supply, while usage-based researchers argue frequency, pattern-finding and interaction are enough. The two camps differ on what counts as evidence and on how much input and what kind learners need."
+  },
+  {
+   "id": "debate-cognitive-vs-social",
+   "strand": "learning",
+   "question": "Is second language acquisition fundamentally a cognitive process inside the individual mind or a social process of participation?",
+   "why": "Since Firth and Wagner (1997) the field has been split between those who study mental representations and processing (Long and Gass defended this as the core object of study) and those who study learning as situated social practice. The Douglas Fir Group framework tries to bridge the two, and many think the divide is still real."
+  },
+  {
+   "id": "debate-input-sufficiency",
+   "strand": "learning",
+   "question": "Is comprehensible input enough, or are output, interaction and instruction necessary?",
+   "why": "Krashen maintains that understanding messages is sufficient. Immersion graduates with fluent but inaccurate speech, interaction research and instructed-SLA meta-analyses suggest otherwise, while critics note that the tests in those studies often favor explicit knowledge."
+  },
+  {
+   "id": "debate-native-speaker-benchmark",
+   "strand": "learning",
+   "question": "Should learners be measured against monolingual native speakers at all?",
+   "why": "Much SLA research defines success as nativelikeness. Cook, Ortega, May and others argue this is a comparative fallacy that guarantees multilinguals look deficient, while others reply that some external benchmark is needed to describe development and to study age effects."
+  },
+  {
+   "id": "debate-critical-period",
+   "strand": "learner",
+   "question": "Is there a biologically based critical period for second languages, or do age effects come from differences in input, identity and circumstances?",
+   "why": "Some see a maturational decline in learning ability (Long, DeKeyser; Hartshorne and colleagues' large 2018 study), and others see a gradual, lifelong decline with no clear cutoff and with nativelike adult learners as counterexamples (Birdsong, Bialystok). Policy on early-start language programs often rests on an oversimplified reading of this debate."
+  },
+  {
+   "id": "debate-aptitude-fixed-or-trainable",
+   "strand": "learner",
+   "question": "Is language aptitude a fixed trait, and does it matter for implicit as well as explicit learning?",
+   "why": "Classic aptitude was treated as stable and as most relevant to classroom rule learning. Newer work asks whether working memory and aptitude can be trained, whether experienced multilinguals develop higher aptitude, and whether there is a separate aptitude for implicit learning. The answers affect placement, advising and who is told they are 'bad at languages'."
+  },
+  {
+   "id": "debate-anxiety-cause-or-consequence",
+   "strand": "learner",
+   "question": "Does anxiety cause poor language learning, or is it a consequence of underlying difficulty?",
+   "why": "Horwitz and MacIntyre treat anxiety as a cause that interferes with processing and performance. Sparks and Ganschow argue it mostly reflects weaker underlying language-processing skills. Whether to treat the emotion or the skill gap depends on which is right, and both may be."
+  },
+  {
+   "id": "debate-strategies-construct",
+   "strand": "learner",
+   "question": "Are 'learning strategies' a coherent construct, and does teaching them work?",
+   "why": "Dörnyei and others argued the concept is too fuzzy to measure and should be replaced by self-regulation. Oxford, Cohen and Griffiths defend it, and meta-analysis (Plonsky 2011) finds strategy instruction has a modest positive effect that varies widely by context."
+  },
+  {
+   "id": "debate-traits-vs-identity",
+   "strand": "learner",
+   "question": "Are learner differences best understood as individual psychological traits or as socially constructed positions?",
+   "why": "The individual-differences tradition measures motivation, anxiety and personality as properties of persons. Norton and identity researchers argue this blames learners for outcomes produced by unequal access and power. Complexity-informed work on 'persons in context' tries to hold both views."
+  },
+  {
+   "id": "debate-paradigm-compatibility",
+   "strand": "research",
+   "question": "Can quantitative and qualitative research be genuinely combined, or do they rest on incompatible assumptions about knowledge?",
+   "why": "Pragmatists argue that methods should follow the question and that mixing strengthens findings. Others argue that positivist and interpretivist assumptions cannot simply be merged and that many mixed-methods studies only add interview quotes to a survey."
+  },
+  {
+   "id": "debate-significance-testing",
+   "strand": "research",
+   "question": "Should applied linguistics move away from p-values and null hypothesis significance testing?",
+   "why": "Methodological reformers (Plonsky, Norris, Larson-Hall) argue that the fixation on p < .05 with small samples distorts the literature and that effect sizes, confidence intervals or Bayesian methods should lead. Others see significance testing as a useful guard against over-reading noise when it is properly understood."
+  },
+  {
+   "id": "debate-replication-fit",
+   "strand": "research",
+   "question": "Is replication a sensible standard for a field that studies people in particular contexts?",
+   "why": "Advocates (Porte, Marsden) say few L2 findings have been independently repeated and that the field cannot build on them until they are. Critics, especially in qualitative and critical traditions, argue classrooms and communities are not repeatable and that open-science norms privilege one kind of research."
+  },
+  {
+   "id": "debate-research-practice-gap",
+   "strand": "research",
+   "question": "Should SLA research be expected to tell teachers what to do?",
+   "why": "Some argue the field exists to improve teaching and should produce usable guidance. Others argue that basic research has its own value and that premature application has misled teachers before. Studies show teachers rarely read research journals, so who should close the gap, and how, is contested."
+  },
+  {
+   "id": "debate-objectivity-vs-advocacy",
+   "strand": "research",
+   "question": "Should researchers aim for neutrality, or is research with minoritized language communities properly a form of advocacy?",
+   "why": "The post-positivist tradition treats researcher detachment as a safeguard against bias. Critical, decolonizing and community-based scholars argue neutrality is impossible and that research should be accountable to and benefit the communities studied, which is a particularly live issue in Hawaiʻi and the Pacific."
+  },
+  {
+   "id": "debate-written-corrective-feedback",
+   "question": "Does correcting errors in student writing actually improve grammatical accuracy over time?",
+   "strand": "teaching",
+   "why": "Truscott argued in 1996 that grammar correction is ineffective and even harmful and should be abandoned; Ferris and later Bitchener countered with studies showing gains from focused feedback on specific features. The evidence for narrow, focused correction is now fairly good, but whether the comprehensive marking most teachers do transfers to new writing is still disputed, and it consumes enormous amounts of teacher time."
+  },
+  {
+   "id": "debate-tblt-vs-ppp",
+   "question": "Should courses be built around tasks with language attended to as needs arise, or around a planned sequence of language points that are presented and then practiced?",
+   "strand": "teaching",
+   "why": "TBLT advocates (Long, Ellis, Skehan) argue that learners do not acquire structures in the order they are taught, so a structural syllabus fights the learner's internal syllabus. Critics (notably Michael Swan) and skill-acquisition researchers reply that TBLT's evidence base is thinner than claimed, that explicit presentation followed by practice works, and that task-based courses are hard to run in large, exam-driven, low-contact foreign language settings."
+  },
+  {
+   "id": "debate-recasts-vs-prompts",
+   "question": "Is it more effective to correct spoken errors by reformulating them for the learner (recasts) or by pushing the learner to self-correct (prompts)?",
+   "strand": "teaching",
+   "why": "Lyster's classroom research suggests recasts often go unnoticed in meaning-focused lessons and that prompts lead to more durable learning; Long, Goo and Mackey argue recasts are effective, unobtrusive and keep communication flowing. Meta-analyses find both work, with the advantage shifting according to context, the target structure, learner proficiency and how explicit the recast is."
+  },
+  {
+   "id": "debate-target-language-only",
+   "question": "Should the classroom be a target-language-only space, or should learners' other languages be used deliberately?",
+   "strand": "teaching",
+   "why": "Maximum exposure and the long influence of the direct method support target-language-only policies, and many programs still mandate them. Cook, Cummins, and translanguaging scholars argue that the first language is an efficient cognitive and identity resource and that banning it rests on a monolingual ideology; skeptics worry that sanctioned L1 use erodes already scarce input and practice."
+  },
+  {
+   "id": "debate-critical-pedagogy-neutrality",
+   "question": "Should language teachers take up social and political issues in class, or is that an imposition on learners who came to learn a language?",
+   "strand": "teaching",
+   "why": "Critical pedagogues (Freire, Crookes, Pennycook) hold that teaching is never neutral, so avoiding issues of power simply endorses the status quo. Opponents argue that learners' own goals are usually instrumental, that teachers have no mandate to advance a political agenda, and that the approach can be risky or culturally presumptuous in many teaching contexts."
+  },
+  {
+   "id": "debate-rules-vs-constructions",
+   "question": "Is grammar a system of abstract rules, or an inventory of constructions learned from experience?",
+   "strand": "system",
+   "why": "Generative linguistics describes grammar as abstract structure partly independent of meaning and use; usage-based and construction grammar approaches see grammar and vocabulary as one continuum shaped by frequency. The answer changes what a pedagogical grammar should look like: rules and exceptions versus patterns, chunks and exemplars."
+  },
+  {
+   "id": "debate-segmentals-vs-suprasegmentals",
+   "question": "Which matters more for being understood: individual sounds, or stress, rhythm and intonation?",
+   "strand": "system",
+   "why": "From the 1980s much pronunciation teaching prioritized suprasegmentals as the key to intelligibility. Jenkins's Lingua Franca Core then argued that in interaction between non-native speakers most consonants, vowel length and nuclear stress matter and that stress-timed rhythm and weak forms do not; functional-load research supports selective attention to segmentals. The evidence remains mixed and depends on who the listeners are."
+  },
+  {
+   "id": "debate-whose-norms",
+   "question": "Whose usage should a teaching grammar describe: the edited written standard, native-speaker conversation, or the English actually used among multilingual speakers?",
+   "strand": "system",
+   "why": "Corpus linguists have shown that textbook grammar often misrepresents real speech, which suggests teaching attested spoken forms; World Englishes and English-as-a-lingua-franca scholars question why any native-speaker norm should be the target at all. Others respond that learners and gatekeeping exams still demand a standard, and that teachers owe learners access to it."
+  },
+  {
+   "id": "debate-politeness-universals",
+   "question": "Are the categories of politeness and speech act theory universal, or are they built on Western, individualist assumptions?",
+   "strand": "system",
+   "why": "Brown and Levinson proposed face-saving as a universal basis for politeness. Scholars working on Japanese, Chinese and other languages (for example Ide and Matsumoto) argued that social obligation and discernment, not individual face wants, drive politeness there, and Wierzbicka questioned whether terms like 'request' or 'apology' are culture-neutral. The dispute bears directly on whether learners should be taught to follow target-community pragmatic norms or allowed to keep their own."
+  },
+  {
+   "id": "debate-metalanguage-for-teachers-and-learners",
+   "question": "How much explicit knowledge about language, including grammatical terminology and linguistic analysis, do teachers and learners need?",
+   "strand": "system",
+   "why": "One side holds that teachers cannot explain, diagnose or give feedback without solid language awareness, and that metalanguage speeds learning for adults. The other notes that knowing about a language does not reliably turn into ability to use it, that many fluent speakers and effective teachers have little terminology, and that teacher education time is limited. It is a live issue for what a language teaching degree should require."
+  },
+  {
+   "id": "debate-consequences-in-validity",
+   "question": "Are the social consequences of using a test part of its validity?",
+   "strand": "assessment",
+   "why": "Messick folded the consequences of test use into a unified concept of validity, and language testers such as Shohamy, McNamara, and Bachman and Palmer have built on that. Critics in educational measurement (Popham, Cizek, Borsboom) argue that validity should mean only whether the test measures what it claims, and that consequences, although important, are a separate question of policy and ethics."
+  },
+  {
+   "id": "debate-task-vs-construct-interpretation",
+   "question": "When someone performs well on a real-world task in a test, are we entitled to conclude anything beyond 'they can do that task'?",
+   "strand": "assessment",
+   "why": "Task-based assessment advocates (Long, Norris) argue that the ability to do target tasks is exactly what needs certifying, and that abstract ability constructs are poorly defined. Bachman and others respond that task performance does not generalize reliably from one task to another, so scores need to be interpreted in terms of underlying abilities if they are to support decisions about untested situations."
+  },
+  {
+   "id": "debate-proficiency-scales",
+   "question": "Do proficiency scales such as ACTFL and the CEFR describe how language ability actually develops, or are they useful administrative fictions?",
+   "strand": "assessment",
+   "why": "The scales are indispensable for curricula, hiring and admissions, and their descriptors have been empirically scaled against teacher judgments. Critics from Lantolf and Frawley in the 1980s to Fulcher point out that the levels are not derived from acquisition research, long leaned on an idealized educated native speaker, and risk being treated as real developmental stages rather than conventions."
+  },
+  {
+   "id": "debate-monolingual-testing-of-multilinguals",
+   "question": "Should language tests allow test takers to use all of their languages?",
+   "strand": "assessment",
+   "why": "Shohamy, Schissel and others argue that single-language tests misrepresent what multilingual people can do and penalize them for normal multilingual behavior, especially when language tests stand in for content knowledge. Defenders of current practice reply that institutions often need to know what a person can do in one specific language, and that it is unclear how to score mixed-language performance reliably and comparably."
+  },
+  {
+   "id": "debate-at-home-ai-scored-tests",
+   "question": "Are short, at-home, computer-adaptive and machine-scored tests an acceptable basis for high-stakes university admission?",
+   "strand": "assessment",
+   "why": "Tests such as the Duolingo English Test are cheaper, faster and far more accessible, their makers publish strong correlations with TOEFL and IELTS, and many universities adopted them during the pandemic and kept them. Critics argue that their tasks under-represent academic language use, that correlation with other tests is not evidence about the construct, that washback on learners is likely to be poor, and that remote proctoring raises security and privacy concerns."
+  },
+  {
+   "id": "debate-teach-standard-or-challenge-it",
+   "question": "Should schools teach students to switch into 'standard' English for academic settings, or does that approach itself reproduce discrimination?",
+   "strand": "society",
+   "why": "Appropriateness-based and code-switching pedagogies aim to give minoritized students access to the language of power, while raciolinguistic critics argue that these students are heard as deficient however they speak, so the listener and institution must change."
+  },
+  {
+   "id": "debate-native-speaker-norms-as-target",
+   "question": "Should learners of English be taught toward native-speaker norms, or toward intelligibility in international use?",
+   "strand": "society",
+   "why": "The Quirk–Kachru exchange set a single standard against pluricentric norms, and ELF research has sharpened the question; many learners and employers still want native-like models, and tests and textbooks remain tied to them."
+  },
+  {
+   "id": "debate-english-spread-imperialism-or-choice",
+   "question": "Is the global spread of English linguistic imperialism, or the result of people choosing and appropriating a useful language?",
+   "strand": "society",
+   "why": "Phillipson sees structural domination sustained by the ELT industry; others stress speaker agency, local appropriation, and economic benefit; the answer shapes how teachers understand their own profession."
+  },
+  {
+   "id": "debate-pidgin-in-the-classroom",
+   "question": "Should Pidgin (Hawaiʻi Creole) have a recognized place in Hawaiʻi classrooms?",
+   "strand": "society",
+   "why": "Linguists and many educators argue that recognizing and building on Pidgin supports learning and identity, while some parents, employers, and officials worry it limits students' command of standard English and their opportunities."
+  },
+  {
+   "id": "debate-creole-origins",
+   "question": "Where does creole grammar come from: an innate bioprogram, the substrate languages, or ordinary language change?",
+   "strand": "society",
+   "why": "Bickerton's bioprogram hypothesis, built largely on Hawaiʻi data, claimed children created creoles from innate grammar; substratists point to ancestral languages, and Mufwene and DeGraff reject the idea that creoles are an exceptional type of language at all."
+  },
+  {
+   "id": "debate-bilingual-advantage",
+   "question": "Does bilingualism confer a general cognitive advantage?",
+   "strand": "multilingual",
+   "why": "Bialystok and others report executive-control benefits and delayed dementia symptoms, while large replications and meta-analyses find small or no effects and evidence of publication bias; the claim is widely used to promote bilingual programs."
+  },
+  {
+   "id": "debate-translanguaging-named-languages",
+   "question": "Do multilinguals have one unitary repertoire or psychologically distinct languages, and should minority-language classrooms keep languages separate?",
+   "strand": "multilingual",
+   "why": "García, Otheguy and Reid argue named languages are social constructs with no mental reality; MacSwan defends differentiated grammars within an integrated system; immersion and revitalization educators worry that open language mixing lets the dominant language crowd out the minority one."
+  },
+  {
+   "id": "debate-incomplete-acquisition",
+   "question": "Is heritage speakers' grammar 'incompletely acquired', or simply a different, complete variety?",
+   "strand": "multilingual",
+   "why": "Montrul and Polinsky documented systematic gaps relative to monolingual baselines; critics argue the monolingual comparison is the wrong yardstick and the label stigmatizes speakers, leading many to prefer 'divergent' or 'differential' attainment."
+  },
+  {
+   "id": "debate-academic-language",
+   "question": "Is 'academic language' (CALP) a real and teachable proficiency, or a deficit framing of minoritized students' language?",
+   "strand": "multilingual",
+   "why": "Cummins's distinction protected English learners from premature exit from support; MacSwan, Rolstad, Flores and Rosa argue it mislabels home language practices as cognitively lesser; Cummins has replied that the construct is being misread."
+  },
+  {
+   "id": "debate-authenticity-in-revitalization",
+   "question": "In language revitalization, should the target be the speech of traditional native speakers or the variety emerging among new speakers?",
+   "strand": "multilingual",
+   "why": "Revitalized languages inevitably change through second-language acquisition and schooling; in Hawaiian and elsewhere, elders, remaining native-speaker communities, and immersion graduates can disagree about what counts as authentic and who has authority."
+  },
+  {
+   "id": "debate-does-technology-itself-help",
+   "question": "Does technology itself improve language learning, or only the pedagogy it carries?",
+   "strand": "technology",
+   "why": "Meta-analyses often show small positive effects for technology, but critics argue that comparison studies confound medium with method and novelty, echoing the wider Clark–Kozma media debate in education."
+  },
+  {
+   "id": "debate-mt-and-ai-in-l2-writing",
+   "question": "Should students be allowed to use machine translation and generative AI in language coursework?",
+   "strand": "technology",
+   "why": "Some see these tools as shortcuts that bypass the processing learning requires and as violations of integrity; others see them as real-world literacies that should be taught, and argue bans are unenforceable and unfair to multilingual writers."
+  },
+  {
+   "id": "debate-automated-scoring-validity",
+   "question": "Can machines validly score writing and speaking?",
+   "strand": "technology",
+   "why": "Automated scores agree closely with human raters and reduce cost, but critics argue they measure surface proxies, narrow the construct, can be gamed, and may disadvantage some groups; newer LLM-based scoring reopens the question."
+  },
+  {
+   "id": "debate-apps-and-real-proficiency",
+   "question": "Can apps like Duolingo produce real communicative proficiency?",
+   "strand": "technology",
+   "why": "Company-sponsored studies claim gains comparable to university semesters, while independent research finds modest results, heavy attrition, and little development of interactive speaking."
+  },
+  {
+   "id": "debate-ai-and-the-future-of-language-teaching",
+   "question": "Will AI translation and AI conversation partners reduce the need to learn languages or to have language teachers?",
+   "strand": "technology",
+   "why": "Real-time translation and capable chatbots change the practical payoff of learning and can supply practice at scale, but many argue that identity, relationships, culture, and human interaction cannot be delegated; the answer bears directly on enrollment and careers."
+  }
+ ]
+}
