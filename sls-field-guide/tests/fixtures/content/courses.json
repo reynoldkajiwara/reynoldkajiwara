@@ -1,0 +1,38 @@
+[
+  {
+    "code": "SLS 302",
+    "title": "Second Language Learning",
+    "about": "Theoretical foundations for the learning and teaching of second and foreign languages.",
+    "concepts": [
+      "input-hypothesis",
+      "interaction-hypothesis",
+      "noticing-hypothesis",
+      "output-hypothesis"
+    ],
+    "sourceUrl": "https://catalog.manoa.hawaii.edu/preview_course_nopop.php?catoid=4&coid=74718"
+  },
+  {
+    "code": "SLS 303",
+    "title": "Second Language Teaching",
+    "about": "A survey of language teaching methodology, with basic concepts and practices.",
+    "concepts": [
+      "communicative-language-teaching",
+      "task-based-language-teaching",
+      "focus-on-form",
+      "corrective-feedback-types"
+    ],
+    "sourceUrl": "https://catalog.manoa.hawaii.edu/preview_course_nopop.php?catoid=4&coid=74719"
+  },
+  {
+    "code": "SLS 311",
+    "title": "Second Language Testing",
+    "about": "Measurement and evaluation of achievement and proficiency in second language learning.",
+    "concepts": [
+      "validity",
+      "reliability",
+      "washback",
+      "norm-and-criterion-referenced-tests"
+    ],
+    "sourceUrl": "https://catalog.manoa.hawaii.edu/preview_course_nopop.php?catoid=4&coid=74721"
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "1968-department-of-esl",
+    "year": 1968,
+    "title": "A Department of English as a Second Language",
+    "detail": "The University of Hawaiʻi at Mānoa establishes a Department of English as a Second Language, later renamed Second Language Studies.",
+    "strand": "teaching"
+  },
+  {
+    "id": "1972-interlanguage",
+    "year": 1972,
+    "title": "Selinker names interlanguage",
+    "detail": "Larry Selinker proposes that learner language is a system in its own right, neither the first language nor the target.",
+    "strand": "learning"
+  },
+  {
+    "id": "1978-hawaiian-official",
+    "year": 1978,
+    "title": "Hawaiian becomes an official state language",
+    "detail": "The Hawaiʻi State Constitution is amended to make Hawaiian an official language of the state alongside English.",
+    "strand": "society",
+    "concepts": [
+      "hawaii-creole"
+    ]
+  },
+  {
+    "id": "1982-principles-and-practice",
+    "year": 1982,
+    "title": "Krashen sets out the input hypothesis",
+    "detail": "Principles and Practice in Second Language Acquisition argues that comprehensible input is the engine of acquisition.",
+    "strand": "learning",
+    "concepts": [
+      "input-hypothesis"
+    ]
+  },
+  {
+    "id": "1985-output-hypothesis",
+    "year": 1985,
+    "title": "Swain argues for output",
+    "detail": "Studying French immersion students, Merrill Swain proposes that producing language pushes learners to process grammar.",
+    "strand": "learning",
+    "concepts": [
+      "output-hypothesis"
+    ]
+  },
+  {
+    "id": "1985-three-circles",
+    "year": 1985,
+    "title": "Kachru draws the three circles",
+    "detail": "Braj Kachru describes English as spreading in inner, outer and expanding circles, each with its own norms.",
+    "strand": "society",
+    "concepts": [
+      "world-englishes"
+    ]
+  },
+  {
+    "id": "1989-messick-validity",
+    "year": 1989,
+    "title": "Messick unifies validity",
+    "detail": "Samuel Messick argues that validity is one judgment about the meaning and consequences of test scores.",
+    "strand": "assessment",
+    "concepts": [
+      "validity"
+    ]
+  },
+  {
+    "id": "1990-noticing",
+    "year": 1990,
+    "title": "Schmidt on consciousness",
+    "detail": "Richard Schmidt argues that learners must notice features of the input for them to become intake.",
+    "strand": "learning",
+    "concepts": [
+      "noticing-hypothesis"
+    ]
+  },
+  {
+    "id": "1996-interaction-updated",
+    "year": 1996,
+    "title": "The Interaction Hypothesis, updated",
+    "detail": "Michael Long restates the hypothesis, giving negotiation for meaning and feedback a central role.",
+    "strand": "learning",
+    "concepts": [
+      "interaction-hypothesis"
+    ]
+  },
+  {
+    "id": "2006-native-speakerism",
+    "year": 2006,
+    "title": "Native-speakerism named",
+    "detail": "Adrian Holliday describes the belief that native-speaker teachers embody the ideals of English teaching.",
+    "strand": "society",
+    "concepts": [
+      "native-speakerism"
+    ]
+  }
+]

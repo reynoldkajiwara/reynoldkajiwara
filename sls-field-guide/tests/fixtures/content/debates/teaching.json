@@ -1,0 +1,44 @@
+[
+  {
+    "id": "recasts-or-prompts",
+    "strand": "teaching",
+    "question": "Should teachers correct spoken errors by reformulating them or by pushing learners to self-correct?",
+    "stakes": "Teachers correct speech dozens of times an hour, so the choice shapes how every lesson feels and what it achieves.",
+    "positions": [
+      {
+        "label": "Recasts",
+        "claim": "Reformulating the error keeps the conversation moving while giving the learner the correct form at the moment it is needed.",
+        "evidence": "Recasts are frequent, unobtrusive and effective in laboratory studies where learners can see they are corrective.",
+        "voices": [
+          "Michael Long"
+        ]
+      },
+      {
+        "label": "Prompts",
+        "claim": "Withholding the answer and prompting the learner to repair makes the correction noticed and makes the learner retrieve the form.",
+        "evidence": "Classroom studies found more uptake and larger gains after prompts than after recasts, which learners often take as agreement.",
+        "voices": [
+          "Roy Lyster"
+        ]
+      }
+    ],
+    "whereItStands": "Both help. Meta-analyses find corrective feedback effective overall, with the advantage depending on the setting, the learner and the target form. Many now recommend a mix.",
+    "reflect": "A shy beginner says \"I go store yesterday.\" Which kind of correction would you want their teacher to use, and why?",
+    "concepts": [
+      "corrective-feedback-types",
+      "focus-on-form"
+    ],
+    "sources": [
+      {
+        "cite": "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake: Negotiation of form in communicative classrooms. Studies in Second Language Acquisition, 19(1), 37–66.",
+        "year": 1997,
+        "kind": "article"
+      },
+      {
+        "cite": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302.",
+        "year": 2010,
+        "kind": "article"
+      }
+    ]
+  }
+]

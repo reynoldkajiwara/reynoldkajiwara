@@ -1,0 +1,46 @@
+[
+  {
+    "id": "input-enough",
+    "strand": "learning",
+    "question": "Is comprehensible input enough, or do learners also need to produce and interact?",
+    "stakes": "It decides what a class hour is for: listening and reading, or talking, writing and getting feedback.",
+    "positions": [
+      {
+        "label": "Input is enough",
+        "claim": "Languages are acquired by understanding messages. Speaking is a result of acquisition, not a cause.",
+        "evidence": "Learners who read and listen widely gain vocabulary and grammar without drills, and comprehension-based programs produce real gains.",
+        "voices": [
+          "Stephen Krashen"
+        ]
+      },
+      {
+        "label": "Output and interaction matter",
+        "claim": "Understanding is necessary but not sufficient. Producing language and negotiating meaning drive learning forward.",
+        "evidence": "Immersion students with years of input still showed gaps in grammar, and studies of interaction link negotiation and feedback to development.",
+        "voices": [
+          "Merrill Swain",
+          "Michael Long"
+        ]
+      }
+    ],
+    "whereItStands": "Few researchers now defend an input-only position. Input remains essential, and most hold that interaction, output and attention to form each add something input alone does not.",
+    "reflect": "A student says they are learning Korean only by watching dramas. What would you tell them they are getting, and what they are missing?",
+    "concepts": [
+      "input-hypothesis",
+      "output-hypothesis",
+      "interaction-hypothesis"
+    ],
+    "sources": [
+      {
+        "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon.",
+        "year": 1982,
+        "kind": "book"
+      },
+      {
+        "cite": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In S. M. Gass & C. G. Madden (Eds.), Input in second language acquisition. Newbury House.",
+        "year": 1985,
+        "kind": "chapter"
+      }
+    ]
+  }
+]

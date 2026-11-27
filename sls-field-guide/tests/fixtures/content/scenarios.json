@@ -1,0 +1,95 @@
+[
+  {
+    "id": "just-teaching-english",
+    "who": "prospective student",
+    "ask": "Is this major basically just for people who want to teach English?",
+    "underneath": "Will this degree box me into one job?",
+    "points": [
+      "The field studies how languages are learned, taught and used, in any language.",
+      "Teaching is one path among several, including testing, technology, advising and community work.",
+      "The same ideas apply to learning Japanese or Hawaiian as to English."
+    ],
+    "avoid": "Listing job titles without saying what the field actually studies.",
+    "concepts": [
+      "communicative-language-teaching",
+      "world-englishes"
+    ],
+    "pathways": [
+      "teach-abroad-programs",
+      "language-assessment"
+    ]
+  },
+  {
+    "id": "pidgin-broken-english",
+    "who": "colleague",
+    "ask": "Pidgin is just broken English though, right?",
+    "underneath": "Is this a real language or a deficit?",
+    "points": [
+      "Hawaiʻi Creole has its own consistent grammar and sound system.",
+      "It grew from contact among plantation communities and became the first language of their children.",
+      "Calling a language broken is a judgment about its speakers, not a description of its structure."
+    ],
+    "avoid": "Laughing it off, or lecturing.",
+    "concepts": [
+      "hawaii-creole",
+      "language-ideology"
+    ]
+  },
+  {
+    "id": "too-old-to-learn",
+    "who": "current major",
+    "ask": "I started Korean at 20. Is it too late for me to get really good?",
+    "underneath": "Am I wasting my time?",
+    "points": [
+      "Adults can reach very high proficiency.",
+      "What helps most is plenty of input, real interaction and attention to form.",
+      "Accent is the area where an early start matters most, and being understood matters more than sounding native."
+    ],
+    "avoid": "Promising native-like mastery, or implying age makes it hopeless.",
+    "concepts": [
+      "input-hypothesis",
+      "interaction-hypothesis",
+      "noticing-hypothesis",
+      "native-speakerism"
+    ]
+  },
+  {
+    "id": "what-does-a-score-mean",
+    "who": "parent",
+    "ask": "My daughter got an 85 on the placement test. Is that good?",
+    "underneath": "Is my child doing well, and can I trust this number?",
+    "points": [
+      "A score means something only in relation to what the test was built to decide.",
+      "Placement tests sort students into levels; they are not grades.",
+      "Ask what the score places her into and what that level covers."
+    ],
+    "avoid": "Calling the number good or bad without knowing the test.",
+    "concepts": [
+      "validity",
+      "norm-and-criterion-referenced-tests",
+      "reliability"
+    ],
+    "pathways": [
+      "language-assessment"
+    ]
+  },
+  {
+    "id": "employer-what-can-they-do",
+    "who": "employer",
+    "ask": "What can someone with this degree actually do for my company?",
+    "underneath": "Is this graduate useful outside a classroom?",
+    "points": [
+      "They can explain complex things plainly to people from different language backgrounds.",
+      "They know how to design learning and judge whether it worked.",
+      "They read research critically and work comfortably across cultures."
+    ],
+    "avoid": "Answering only with coursework titles.",
+    "concepts": [
+      "task-based-language-teaching",
+      "validity"
+    ],
+    "pathways": [
+      "academic-advising"
+    ]
+  }
+]
