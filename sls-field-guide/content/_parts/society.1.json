@@ -12,7 +12,7 @@
         "William Labov showed in the 1960s that this variation is orderly, not random. In New York City, how often people pronounced the r in words like 'floor' rose step by step with social class and with how carefully they were speaking. Variation could be counted and predicted. The same methods showed that stigmatized varieties, such as African American English, follow rules as strict as any textbook grammar.",
         "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics."
       ],
-      "example": "In 1962 Labov walked into three Manhattan department stores, upscale Saks, middle-priced Macy's and discount S. Klein, and asked clerks for something he knew was on the fourth floor. Then he pretended not to hear, so they said it again more carefully. Saks clerks pronounced the r most often and Klein clerks least, and in all three stores the r became more frequent in the careful repetition.",
+      "example": "In 1962 Labov walked into three Manhattan department stores, upscale Saks, middle-priced Macy's and discount S. Klein, and asked clerks for something he knew was on the fourth floor. Then he pretended not to hear, so they said it again more carefully. Saks clerks pronounced the r most often and Klein clerks least, and overall the r became more frequent in the careful repetition.",
       "whyItMatters": "Students arrive believing some people speak properly and others do not, often counting themselves among the others. This is the idea that undoes that belief, and nearly everything else in the Society strand builds on it. For many students it is also the first taste of sociolinguistics.",
       "sayIt": "Everybody speaks a dialect and everybody has an accent, newscasters included. Linguists don't ask whether a way of talking is correct. They ask what its rules are, and who uses it when.",
       "misconceptions": [
@@ -60,7 +60,8 @@
         {
           "cite": "Biber, D., & Conrad, S. (2009). Register, genre, and style. Cambridge University Press.",
           "year": 2009,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511814358"
         }
       ],
       "prereqs": [],
@@ -92,7 +93,7 @@
       "misconceptions": [
         {
           "myth": "Children from poor families start school with less language.",
-          "reality": "They start with a different experience of language, often with more storytelling, teasing and overheard talk and fewer quiz-style questions. Tests built around one kind of home will undercount what the rest can do."
+          "reality": "They start with a different experience of language. Some homes offer plenty of storytelling, teasing and overheard talk and few quiz-style questions. Tests built around one kind of home will undercount what the rest can do."
         },
         {
           "myth": "Saying 'difference, not deficit' means anything goes in school.",
@@ -126,12 +127,14 @@
         {
           "cite": "Heath, S. B. (1983). Ways with words: Language, life, and work in communities and classrooms. Cambridge University Press.",
           "year": 1983,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511841057"
         },
         {
           "cite": "Sperry, D. E., Sperry, L. L., & Miller, P. J. (2019). Reexamining the verbal environments of children from different socioeconomic backgrounds. Child Development, 90(4), 1303–1318.",
           "year": 2019,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1111/cdev.13072"
         }
       ],
       "prereqs": [
@@ -143,8 +146,8 @@
         "language-socialization",
         "bics-calp"
       ],
-      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades. Charlene Sato of the University of Hawaiʻi at Mānoa argued, in print and in courtroom appearances, that Pidgin is a full language and not broken English.",
-      "confidence": "medium"
+      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades. Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
+      "confidence": "high"
     },
     {
       "id": "standard-language-ideology",
@@ -199,12 +202,14 @@
         {
           "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology and discrimination in the United States (2nd ed.). Routledge.",
           "year": 2012,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203348802"
         },
         {
           "cite": "Milroy, J. (2001). Language ideologies and the consequences of standardization. Journal of Sociolinguistics, 5(4), 530–555.",
           "year": 2001,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1111/1467-9481.00163"
         }
       ],
       "prereqs": [
@@ -227,7 +232,7 @@
       "gist": "Language ideologies are shared, mostly unnoticed beliefs about languages and their speakers that tie ways of talking to kinds of people and justify how those people are treated.",
       "explain": [
         "A language ideology is a belief about language that feels like plain common sense. French is romantic. Texting is ruining grammar. Real Americans speak English. A language with no writing is not a real language. Michael Silverstein, who gave the field its working definition, described such beliefs as the ways people explain and justify how language is structured and used. They belong to communities, not just individuals, and they rarely get examined.",
-        "These beliefs are never only about language. Kathryn Woolard and Bambi Schieffelin showed that they link speech to identity, morality and worth, so a judgment about a vowel becomes a judgment about a person. Judith Irvine and Susan Gal named three ways this happens. Iconization treats a feature as a portrait of its speakers: slow speech, slow mind. Fractal recursivity reuses a ranking at a new level. Erasure ignores whatever does not fit the story.",
+        "These beliefs are never only about language. Kathryn Woolard and Bambi Schieffelin, reviewing the research, stressed that they link speech to identity, morality and worth, so a judgment about a vowel becomes a judgment about a person. Judith Irvine and Susan Gal named three ways this happens. Iconization treats a feature as a portrait of its speakers: slow speech, slow mind. Fractal recursivity reuses a ranking at a new level. Erasure ignores whatever does not fit the story.",
         "The word 'ideology' here does not mean a lie. Everyone has language ideologies, linguists included, and some are harmless. The useful questions are whose interests a belief serves and what it hides. Recent work turns the lens on the field's own assumptions, such as the idea that languages are separate, countable things with clear borders, which sits underneath debates about translanguaging and the native speaker."
       ],
       "example": "Picture a manager from Boston describing a job candidate from Alabama: 'Nice guy, but he talks slow. I'm not sure he'd keep up.' A drawn-out vowel has become evidence about a mind. That is iconization. She has also set aside the quick-talking Southerners and slow-talking Bostonians she knows, which is erasure. And the candidate may himself rank 'country' speech below 'city' speech back home. The same ranking, reused one level down, is fractal recursivity.",
@@ -275,14 +280,15 @@
           "kind": "chapter"
         },
         {
-          "cite": "Irvine, J. T., & Gal, S. (2000). Language ideology and linguistic differentiation. In P. V. Kroskrity (Ed.), Regimes of language: Ideologies, polities, and identities (pp. 35–84). School of American Research Press.",
+          "cite": "Irvine, J. T., & Gal, S. (2000). Language ideology and linguistic differentiation. In P. V. Kroskrity (Ed.), Regimes of language: Ideologies, polities, and identities. School of American Research Press.",
           "year": 2000,
           "kind": "chapter"
         },
         {
           "cite": "Woolard, K. A., & Schieffelin, B. B. (1994). Language ideology. Annual Review of Anthropology, 23, 55–82.",
           "year": 1994,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1146/annurev.an.23.100194.000415"
         }
       ],
       "prereqs": [
@@ -310,7 +316,7 @@
         "The law gives partial protection. In the United States, accent discrimination can count as national origin discrimination under Title VII of the Civil Rights Act. An employer may weigh accent only when it materially interferes with the job. Mari Matsuda showed how readily courts accept an employer's word on that. Pronunciation research adds a key fact: a strong accent and low intelligibility are different things, and listeners who expect trouble understand less.",
         "The practical question is what to tell learners. Clear pronunciation is a fair goal, and many learners want help with it. But being understood is shared work between speaker and listener, and 'accent reduction' sold as a cure puts the whole burden on the speaker. Most pronunciation specialists now aim for speech that is easy to understand, not speech that sounds native."
       ],
-      "example": "John Baugh, a Black linguist who can speak African American English, Chicano English and mainstream American English, phoned landlords in the San Francisco area about advertised apartments. He used the same opening line each time and changed only his accent. In mostly white neighborhoods his mainstream voice was offered far more appointments than his other two voices. Follow-up experiments showed that listeners could often identify a speaker's dialect from the single word 'hello.'",
+      "example": "John Baugh, a Black linguist who can speak African American English, Chicano English and mainstream American English, phoned landlords in the San Francisco area about advertised apartments. He used the same opening line each time and changed only his accent. In mostly white neighborhoods his mainstream voice was offered clearly more appointments than his other two voices. Follow-up experiments showed that listeners could often identify a speaker's dialect from the single word 'hello.'",
       "whyItMatters": "This is a job officer's daily ground. International students and local Pidgin speakers ask whether their accent will cost them work, and employers sometimes say 'communication skills' when they mean accent. Knowing the research and the law lets an advisor answer honestly and coach students without telling them their voice is the problem.",
       "sayIt": "Having an accent is not the same as being hard to understand. Some employers do judge accents, and that says more about the listener. We can work on being clear without erasing where you're from.",
       "misconceptions": [
@@ -346,17 +352,26 @@
         {
           "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology and discrimination in the United States (2nd ed.). Routledge.",
           "year": 2012,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203348802"
         },
         {
-          "cite": "Matsuda, M. J. (1991). Voices of America: Accent, antidiscrimination law, and a jurisprudence for the last reconstruction. Yale Law Journal, 100(5), 1329–1407.",
+          "cite": "Matsuda, M. J. (1991). Voices of America: Accent, antidiscrimination law, and a jurisprudence for the last reconstruction. Yale Law Journal, 100(5), 1329.",
           "year": 1991,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.2307/796694"
         },
         {
           "cite": "Purnell, T., Idsardi, W., & Baugh, J. (1999). Perceptual and phonetic experiments on American English dialect identification. Journal of Language and Social Psychology, 18(1), 10–30.",
           "year": 1999,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0261927x99018001002"
+        },
+        {
+          "cite": "Munro, M. J., & Derwing, T. M. (1995). Foreign accent, comprehensibility, and intelligibility in the speech of second language learners. Language Learning, 45(1), 73–97.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x"
         }
       ],
       "prereqs": [
@@ -369,7 +384,7 @@
         "pidgin-in-hawaii-schools"
       ],
       "hawaii": "A leading U.S. accent case began in Honolulu. Manuel Fragante, an immigrant from the Philippines, scored at the top of a written civil service exam and was turned down for a city clerk job after an interview that cited his accent. The federal appeals court sided with the city.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "raciolinguistics",
@@ -424,17 +439,20 @@
         {
           "cite": "Flores, N., & Rosa, J. (2015). Undoing appropriateness: Raciolinguistic ideologies and language diversity in education. Harvard Educational Review, 85(2), 149–171.",
           "year": 2015,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.17763/0017-8055.85.2.149"
         },
         {
           "cite": "Alim, H. S., Rickford, J. R., & Ball, A. F. (Eds.). (2016). Raciolinguistics: How language shapes our ideas about race. Oxford University Press.",
           "year": 2016,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.1093/acprof:oso/9780190625696.001.0001"
         },
         {
           "cite": "Rubin, D. L. (1992). Nonlanguage factors affecting undergraduates' judgments of nonnative English-speaking teaching assistants. Research in Higher Education, 33(4), 511–531.",
           "year": 1992,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1007/bf00973770"
         }
       ],
       "prereqs": [
@@ -447,7 +465,7 @@
         "heritage-language-learners",
         "intersectionality-learner-identities"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "pidgins-and-creoles",
@@ -508,12 +526,14 @@
         {
           "cite": "DeGraff, M. (2005). Linguists' most dangerous myth: The fallacy of Creole Exceptionalism. Language in Society, 34(4), 533–591.",
           "year": 2005,
-          "kind": "article"
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0047404505050207"
         },
         {
           "cite": "Siegel, J. (2008). The emergence of pidgin and creole languages. Oxford University Press.",
           "year": 2008,
-          "kind": "book"
+          "kind": "book",
+          "url": "https://doi.org/10.1093/oso/9780199216666.001.0001"
         }
       ],
       "prereqs": [
@@ -525,8 +545,8 @@
         "innatism-universal-grammar",
         "crosslinguistic-influence"
       ],
-      "hawaii": "Hawaiʻi is a central case. A pidgin took shape on the sugar plantations among workers who spoke Hawaiian, Cantonese, Portuguese, Japanese and other languages, and their island-born children made it the creole now called Pidgin. Bickerton drew much of his bioprogram evidence from its speakers.",
-      "confidence": "medium"
+      "hawaii": "Hawaiʻi is a central case. On the sugar plantations, workers who spoke Hawaiian, Cantonese, Portuguese, Japanese and other languages first shared a pidgin form of Hawaiian, then an English-based pidgin. Island-born children made that the creole now called Pidgin. Bickerton drew much of his bioprogram evidence from its speakers.",
+      "confidence": "high"
     }
   ],
   "items": [
@@ -665,6 +685,8 @@
       "answers": [
         "known-answer",
         "known answer",
+        "known-information",
+        "known information",
         "display",
         "test"
       ],
@@ -712,7 +734,7 @@
         "Fossilization: errors that have become permanent in a learner's speech"
       ],
       "answer": 2,
-      "why": "Callers understand her, so the 'errors' are differences from a preferred variety. Her acceptance of the verdict is the last step of the process Lippi-Green described. Covert prestige would show up as pride, not resignation."
+      "why": "Callers understand her, so the 'errors' are differences from a preferred variety. Her acceptance of the verdict is the outcome of the process Lippi-Green described. Covert prestige would show up as pride, not resignation."
     },
     {
       "id": "standard-language-ideology--4",

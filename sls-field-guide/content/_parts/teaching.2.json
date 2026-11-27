@@ -1,0 +1,637 @@
+{
+  "concepts": [
+    {
+      "id": "english-for-specific-purposes",
+      "strand": "teaching",
+      "title": "English for Specific and Academic Purposes",
+      "aka": ["ESP", "EAP", "Languages for specific purposes"],
+      "tier": "core",
+      "order": 13,
+      "gist": "English for Specific Purposes teaches the English a particular group actually needs, such as nurses, pilots or university students, starting from that group's real texts and tasks.",
+      "explain": [
+        "English for Specific Purposes (ESP) starts with a question general courses rarely ask: what does this learner need English for? A nurse needs to take a patient history and give a shift handover. An engineer needs to read specifications and write reports. ESP designers begin with a needs analysis, a systematic study of the target situation, and build the course from what they find. English for Academic Purposes (EAP), the language of university study, is one of its two main branches. The other is English for occupational purposes.",
+        "Tom Hutchinson and Alan Waters argued that ESP is an approach, not a special kind of English: decisions about content and method follow from the learner's reason for learning. John Swales added a powerful tool, genre analysis. A genre is a recognizable type of text, such as a lab report or a grant proposal, that a discourse community uses to get its work done. Describe how the genre is built and you can teach it.",
+        "Two debates continue. One is how specific to be. Ken Hyland argues that academic writing differs so much across disciplines that generic \"academic English\" misses what students need. Others reply that mixed classes make a common core practical. The other debate is whether courses should only help learners fit existing expectations or also help them question those expectations. The same approach now applies to any language, under the name languages for specific purposes."
+      ],
+      "example": "Swales read many research article introductions and found the same three moves again and again. Writers first establish a territory (this topic matters), then establish a niche (something is missing or unsettled), then occupy the niche (here is what this study does). An EAP teacher can hand graduate students five introductions from their own field, have them mark the three moves, and then draft their own. The pattern was always there. Now students can see it.",
+      "whyItMatters": "Many language teaching jobs are ESP or EAP jobs: university English programs, corporate training, healthcare, aviation, hospitality. A student who pairs Second Language Studies with nursing, business or engineering knowledge is well placed for them, and you can say so concretely.",
+      "sayIt": "Nobody needs all of English. A pilot, a nurse and a graduate student each need a different slice. ESP finds out which slice by studying the real texts and tasks, then teaches that.",
+      "misconceptions": [
+        {
+          "myth": "ESP just means teaching a list of technical vocabulary.",
+          "reality": "Specialists often know their technical terms already. The harder part is the genres and interactions: how a handover is organized, how a report hedges a claim, how to interrupt a senior colleague politely."
+        },
+        {
+          "myth": "The ESP teacher has to be an expert in the students' field.",
+          "reality": "It helps to be curious and informed, but the teacher's expertise is language. Many ESP teachers work alongside subject specialists and treat the learners as the content experts."
+        }
+      ],
+      "terms": [
+        { "term": "needs analysis", "def": "A systematic study of what learners must do with the language in their target situation, and what they can already do." },
+        { "term": "genre", "def": "A recognizable type of text or talk with a shared purpose and a typical structure, such as a lab report or a shift handover." },
+        { "term": "discourse community", "def": "A group with shared goals and its own established ways of communicating, such as researchers in one discipline." },
+        { "term": "English for Academic Purposes", "def": "The branch of ESP that teaches the language and genres of university study, such as lectures, seminars and research writing." }
+      ],
+      "people": ["John Swales", "Tom Hutchinson", "Alan Waters", "Ken Hyland"],
+      "sources": [
+        { "cite": "Hutchinson, T., & Waters, A. (1987). English for specific purposes: A learning-centred approach. Cambridge University Press.", "year": 1987, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511733031" },
+        { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" },
+        { "cite": "Hyland, K. (2006). English for academic purposes: An advanced resource book. Routledge.", "year": 2006, "kind": "book", "url": "https://doi.org/10.4324/9780203006603" }
+      ],
+      "prereqs": ["needs-analysis"],
+      "related": ["genre-and-register", "teaching-writing-approaches", "content-based-instruction-and-clil", "language-curriculum-development"],
+      "confidence": "high"
+    },
+    {
+      "id": "content-based-instruction-and-clil",
+      "strand": "teaching",
+      "title": "Content-Based Instruction, CLIL and Sheltered Instruction",
+      "aka": ["CBI", "Content and language integrated learning", "Sheltered instruction"],
+      "tier": "core",
+      "order": 14,
+      "gist": "These approaches teach a school subject and a language together, betting that language grows best when learners use it to learn something else that matters.",
+      "explain": [
+        "In content-based instruction (CBI) the syllabus is organized around subject matter, such as history, biology or a theme like migration, and language is learned in the course of studying it. The reasoning comes from communicative teaching: people learn a language by using it for real purposes, and school content supplies purpose, rich input and a reason to keep going. Donna Brinton, Marguerite Ann Snow and Marjorie Wesche described three classic versions: theme-based, sheltered and adjunct courses.",
+        "The family has several names. In Europe it is CLIL, content and language integrated learning, where a subject such as geography is taught partly through a foreign language. Do Coyle's planning framework asks teachers to plan for content, communication, cognition and culture together. In United States schools, sheltered instruction means teaching grade-level content to English learners in ways that make it comprehensible, with visuals, hands-on work and explicit language objectives.",
+        "The main lesson from decades of research is that content alone is not enough. Students in Canadian French immersion became fluent and confident, understood very well, and kept up in their subjects, yet went on making basic grammatical errors for years. Roy Lyster's counterbalanced approach answers this: in a content-heavy class, deliberately shift attention to language, and in a grammar-heavy class, shift it to meaning. Results also depend on teachers who are prepared to teach both."
+      ],
+      "example": "A seventh-grade science teacher with many English learners teaches density. She sets a content objective (explain why objects sink or float) and a language objective (give reasons with \"because\" and \"so\", and compare with \"denser than\"). Students predict, test objects in water, and report using sentence frames on the board. The science is not watered down. The language needed to do the science has been identified and taught.",
+      "whyItMatters": "Many graduates will teach in settings like these: K-12 classrooms with English learners, immersion schools, bilingual programs and English-medium universities abroad. It also explains why a second major or real subject knowledge makes a language teacher more employable.",
+      "sayIt": "You don't have to finish learning a language before you use it to learn something. You can do both at once, as long as someone is still paying attention to the language.",
+      "misconceptions": [
+        {
+          "myth": "If students study subjects in the language, the grammar will take care of itself.",
+          "reality": "Immersion research showed otherwise. Comprehension and fluency grow well, but accuracy lags unless teachers build in deliberate attention to language."
+        },
+        {
+          "myth": "Sheltered instruction means giving English learners easier content.",
+          "reality": "The aim is the same grade-level content, made comprehensible through visuals, demonstrations, careful speech and language support. Lowering the content would widen the gap these courses exist to close."
+        }
+      ],
+      "terms": [
+        { "term": "theme-based course", "def": "A language class organized around topics instead of grammar points, taught by a language teacher." },
+        { "term": "sheltered course", "def": "A subject class for second language learners only, taught so that the content is comprehensible to them." },
+        { "term": "adjunct course", "def": "A language course linked to a regular subject course, with the two teachers coordinating assignments and aims." },
+        { "term": "language objective", "def": "A statement of the language students will need and practice in a content lesson, set alongside the content objective." }
+      ],
+      "people": ["Donna Brinton", "Marguerite Ann Snow", "Do Coyle", "Roy Lyster"],
+      "sources": [
+        { "cite": "Brinton, D. M., Snow, M. A., & Wesche, M. B. (1989). Content-based second language instruction. Newbury House.", "year": 1989, "kind": "book" },
+        { "cite": "Coyle, D., Hood, P., & Marsh, D. (2010). CLIL: Content and language integrated learning. Cambridge University Press.", "year": 2010, "kind": "book", "url": "https://doi.org/10.1017/9781009024549" },
+        { "cite": "Lyster, R. (2007). Learning and teaching languages through content: A counterbalanced approach. John Benjamins.", "year": 2007, "kind": "book", "url": "https://doi.org/10.1075/lllt.18" }
+      ],
+      "prereqs": ["communicative-language-teaching"],
+      "related": ["immersion-education", "clil-emi", "bics-calp", "focus-on-form"],
+      "hawaii": "Hawaiian-medium education is a local case of the same principle. Ka Papahana Kaiapuni, the Hawaiian language immersion program in Hawaiʻi's public schools, teaches the K-12 curriculum through ʻŌlelo Hawaiʻi, with English introduced from grade 5, so subject learning and language growth happen together.",
+      "confidence": "high"
+    },
+    {
+      "id": "focus-on-form",
+      "strand": "teaching",
+      "title": "Focus on Form",
+      "aka": ["FonF", "Form-focused instruction"],
+      "tier": "core",
+      "order": 15,
+      "gist": "Focus on form means briefly drawing learners' attention to a language feature at the moment it matters, inside an activity that is mainly about meaning.",
+      "explain": [
+        "Michael Long sorted language teaching into three options. Focus on forms (plural) teaches grammar points one at a time in a planned sequence, as in a traditional structural syllabus. Focus on meaning does the opposite: learners just communicate, and language is never the topic, as in the Natural Approach or early immersion. Focus on form (singular) is the third way. The lesson is about meaning, and attention shifts to language briefly when a problem comes up.",
+        "The reasoning draws on two findings. Purely meaning-based programs produce fluent speakers who keep making the same errors, so some attention to language is needed. And learners do not acquire structures in the order a textbook presents them, so teaching points in isolation, on a fixed schedule, often misses what a learner is ready for. A quick, well-timed shift of attention aims to help learners notice a form exactly when they need it to say something.",
+        "The term has widened since. Catherine Doughty and Jessica Williams included planned focus on form, where a teacher designs a communicative task so a chosen feature is likely to come up. A major review by John Norris and Lourdes Ortega found that focus on form and focus on forms both lead to learning, with explicit techniques ahead of implicit ones, though many tests favored explicit knowledge. Sequenced grammar teaching still has serious defenders. The live question is when and how to attend to form, not whether."
+      ],
+      "example": "Catherine Doughty and Elizabeth Varela studied a middle school science class for English learners. While students reported on their experiments, the teacher did one thing consistently: when a student made an error in a past-tense or conditional verb, she repeated the error with rising intonation, then said the sentence correctly. No grammar lesson, no worksheet. Afterward that class used those forms more accurately in speaking and writing than a comparison class that did the same science without the feedback.",
+      "whyItMatters": "It is the idea behind most current communicative and task-based teaching, and it answers the classic student question, \"Do we do grammar in this program?\" The honest answer is yes, but woven into real communication instead of taught as a separate drill.",
+      "sayIt": "We don't choose between grammar and communication. You do something real with the language, and when a problem comes up, the teacher shines a light on it for a moment. Then you carry on.",
+      "misconceptions": [
+        {
+          "myth": "Focus on form is a polite name for grammar teaching.",
+          "reality": "It is close to the opposite of a grammar lesson. Meaning stays in charge, and attention to language is brief and tied to something the learner is trying to say. Long's name for the grammar-lesson approach is focus on forms, with an s."
+        },
+        {
+          "myth": "Communicative teachers think grammar does not matter.",
+          "reality": "Most hold that accuracy matters and that some attention to language is necessary. The disagreement is about timing and method, not about whether grammar counts."
+        }
+      ],
+      "terms": [
+        { "term": "focus on forms", "def": "Teaching language features one by one in a planned sequence, separate from communication." },
+        { "term": "focus on meaning", "def": "Teaching through communication alone, with no deliberate attention to language features." },
+        { "term": "input enhancement", "def": "Making a feature stand out in what learners read or hear, for example with bold type or added stress." },
+        { "term": "form-focused instruction", "def": "An umbrella term for any teaching that draws attention to language features, whether planned or incidental." }
+      ],
+      "people": ["Michael Long", "Catherine Doughty", "Jessica Williams"],
+      "sources": [
+        { "cite": "Long, M. H. (1991). Focus on form: A design feature in language teaching methodology. In K. de Bot, R. B. Ginsberg, & C. Kramsch (Eds.), Foreign language research in cross-cultural perspective (pp. 39–52). John Benjamins.", "year": 1991, "kind": "chapter", "url": "https://doi.org/10.1075/sibil.2.07lon" },
+        { "cite": "Doughty, C., & Williams, J. (Eds.). (1998). Focus on form in classroom second language acquisition. Cambridge University Press.", "year": 1998, "kind": "book" },
+        { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article", "url": "https://doi.org/10.1111/0023-8333.00136" }
+      ],
+      "prereqs": ["communicative-language-teaching"],
+      "related": ["noticing-hypothesis", "task-based-language-teaching", "explicit-grammar-instruction", "instructed-sla-effectiveness"],
+      "hawaii": "Michael Long spent more than 20 years at the University of Hawaiʻi at Mānoa, where he helped build one of the world's leading programs in second language acquisition. He was especially influential in task-based language teaching.",
+      "confidence": "high"
+    },
+    {
+      "id": "oral-corrective-feedback",
+      "strand": "teaching",
+      "title": "Oral Corrective Feedback: Recasts, Prompts and Uptake",
+      "aka": ["Error correction", "Oral CF"],
+      "tier": "core",
+      "order": 17,
+      "gist": "Teachers respond to spoken errors either by supplying the correct form (a recast) or by prompting learners to fix it themselves, and each choice has different strengths.",
+      "explain": [
+        "Roy Lyster and Leila Ranta recorded elementary French immersion classes in Canada and sorted teachers' responses to errors into six types. They fall into two families. Reformulations give the learner the correct form: a recast quietly rephrases the utterance, and an explicit correction says plainly that it was wrong. Prompts withhold the form and push the learner to repair it: clarification requests, repetition of the error, elicitation, and metalinguistic clues about the rule.",
+        "Recasts were by far the most common move, more than half of all feedback, and they led to the least uptake, meaning an immediate response from the learner. The likely reason is ambiguity. In a class focused on content, \"Oh, she went to the store?\" can sound like a friendly confirmation of the message, not a correction. Prompts are hard to miss and make the learner retrieve the form, which is itself good practice.",
+        "Which works better is a live debate. A meta-analysis of classroom studies found that recasts, prompts and explicit correction all helped, and that prompts produced larger gains than recasts. Defenders of recasts, including Michael Long, reply that uptake is not the same as learning, that recasts keep the conversation moving, and that they work well when short, stressed and aimed at one error. A prompt also cannot help with a form the learner has never met. Many researchers now recommend a mix."
+      ],
+      "example": "A learner says, \"Yesterday I go to the beach.\" A recast: \"Oh, you went to the beach yesterday. Was it crowded?\" The talk flows on, and the learner may or may not register \"went\". A prompt: \"Yesterday you...?\" with a pause. The learner stops, thinks, and says \"I went.\" The first costs nothing and risks being missed. The second costs a few seconds and makes the learner do the work.",
+      "whyItMatters": "Students often ask why a teacher did or did not correct them. This gives you a real answer: correction is a set of deliberate choices with tradeoffs. It is also a favorite topic for classroom research projects, because feedback is easy to observe and count.",
+      "sayIt": "When your teacher repeats your sentence a little differently, that is often a correction in disguise. And when they pause and wait, they are not being difficult. They are giving you the chance to fix it yourself.",
+      "misconceptions": [
+        {
+          "myth": "Correcting spoken errors embarrasses learners and does not help, so good teachers avoid it.",
+          "reality": "Meta-analyses consistently find that oral feedback improves accuracy, and learners generally say they want to be corrected. Manner and timing matter, but avoiding correction is not kinder."
+        },
+        {
+          "myth": "If the learner repeats the correct form, they have learned it.",
+          "reality": "Uptake only shows the feedback was noticed in the moment. Whether the form sticks has to be checked later, in new sentences the learner produces unaided."
+        }
+      ],
+      "terms": [
+        { "term": "recast", "def": "A reformulation of the learner's utterance that keeps the meaning and fixes the error, without saying an error was made." },
+        { "term": "prompt", "def": "Any feedback move that withholds the correct form and pushes the learner to self-repair." },
+        { "term": "uptake", "def": "The learner's immediate response to feedback, whether or not it repairs the error." },
+        { "term": "metalinguistic feedback", "def": "A comment or question about the rule, such as \"Is that the past tense?\", without giving the correct form." }
+      ],
+      "people": ["Roy Lyster", "Leila Ranta"],
+      "sources": [
+        { "cite": "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake: Negotiation of form in communicative classrooms. Studies in Second Language Acquisition, 19(1), 37–66.", "year": 1997, "kind": "article", "url": "https://doi.org/10.1017/s0272263197001034" },
+        { "cite": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302.", "year": 2010, "kind": "article", "url": "https://doi.org/10.1017/s0272263109990520" },
+        { "cite": "Lyster, R., Saito, K., & Sato, M. (2013). Oral corrective feedback in second language classrooms. Language Teaching, 46(1), 1–40.", "year": 2013, "kind": "article", "url": "https://doi.org/10.1017/s0261444812000365" }
+      ],
+      "prereqs": ["focus-on-form"],
+      "related": ["interaction-hypothesis", "noticing-hypothesis", "output-hypothesis", "written-corrective-feedback"],
+      "confidence": "high"
+    },
+    {
+      "id": "vocabulary-instruction",
+      "strand": "teaching",
+      "title": "Teaching Vocabulary: Deliberate and Incidental Learning",
+      "tier": "core",
+      "order": 19,
+      "gist": "Words are learned both by meeting them in lots of reading and listening and by studying them on purpose, and good teaching plans for both.",
+      "explain": [
+        "Incidental learning is picking up words while your attention is on something else, usually the meaning of what you read or hear. It is how most first language vocabulary grows, and it deepens knowledge of words already half known. But it is slow. A learner picks up only a little from any single meeting with a word and needs to meet it many times before it sticks. Estimates vary, but studies often put the figure at around ten. That takes a great deal of input.",
+        "Deliberate learning is studying words on purpose: word cards, a notebook, a flashcard app. It went out of fashion as \"rote\", but the evidence for it is strong. Learners can master many words quickly this way, especially with retrieval (recalling the meaning before checking) spaced out over time. Batia Laufer and Jan Hulstijn proposed that tasks which make learners need a word, search for it and evaluate its fit lead to better retention, an idea later studies support only in part.",
+        "Paul Nation's advice is to do both, and to spend time where it pays. The most frequent two thousand or so word families do a very large share of the work in everyday language, so they deserve direct teaching. Rare words are better handled with strategies such as guessing from context and using word parts. His \"four strands\" ask for a rough balance of meaning-focused input, meaning-focused output, language-focused learning (deliberate study) and fluency development."
+      ],
+      "example": "A learner of Japanese reads easy graded stories for twenty minutes a day and reviews a flashcard deck for ten. In the stories she meets common words again and again in different sentences, so she learns how they behave. The flashcards bring back each new word just as she is about to forget it. Neither habit alone would do the job. The reading gives depth and the cards give speed.",
+      "whyItMatters": "Students constantly ask how to \"learn more words\", and vocabulary size is closely tied to how well people read and listen. You can give evidence-based advice: read and listen a lot at a comfortable level, and study the frequent words on purpose.",
+      "sayIt": "Do two things. Read and listen to a lot of material you mostly understand, and spend a few minutes a day on flashcards for the common words. Each one covers what the other misses.",
+      "misconceptions": [
+        {
+          "myth": "Flashcards are rote memorization, and real learning only happens in context.",
+          "reality": "Deliberate study with spaced retrieval is among the best supported techniques in the field. It builds the link between form and meaning fast. Context then adds the rest: collocations, grammar and shades of use."
+        },
+        {
+          "myth": "Once a word has been taught, students know it.",
+          "reality": "One meeting rarely lasts. Words need repeated encounters over days and weeks, in input, in output and in review, so teachers have to plan recycling instead of hoping for it."
+        }
+      ],
+      "terms": [
+        { "term": "incidental learning", "def": "Learning words as a by-product of doing something else, such as reading for the story." },
+        { "term": "deliberate learning", "def": "Studying words on purpose, with attention on the words themselves." },
+        { "term": "retrieval", "def": "Recalling a word's form or meaning from memory, which strengthens it more than rereading does." },
+        { "term": "involvement load", "def": "Laufer and Hulstijn's idea that words are retained better when a task makes learners need them, search for them and evaluate their use." }
+      ],
+      "people": ["Paul Nation", "Norbert Schmitt", "Batia Laufer"],
+      "sources": [
+        { "cite": "Nation, I. S. P. (2001). Learning vocabulary in another language. Cambridge University Press.", "year": 2001, "kind": "book", "url": "https://doi.org/10.1017/cbo9781139524759" },
+        { "cite": "Schmitt, N. (2008). Review article: Instructed second language vocabulary learning. Language Teaching Research, 12(3), 329–363.", "year": 2008, "kind": "article", "url": "https://doi.org/10.1177/1362168808089921" },
+        { "cite": "Laufer, B., & Hulstijn, J. (2001). Incidental vocabulary acquisition in a second language: The construct of task-induced involvement. Applied Linguistics, 22(1), 1–26.", "year": 2001, "kind": "article", "url": "https://doi.org/10.1093/applin/22.1.1" }
+      ],
+      "prereqs": ["word-knowledge"],
+      "related": ["word-frequency-and-lexical-coverage", "incidental-intentional-learning", "intensive-and-extensive-reading", "spaced-repetition-systems"],
+      "confidence": "high"
+    },
+    {
+      "id": "pronunciation-intelligibility-principle",
+      "strand": "teaching",
+      "title": "Pronunciation Teaching and the Intelligibility Principle",
+      "tier": "core",
+      "order": 20,
+      "gist": "The goal of pronunciation teaching is to be understood easily, not to sound like a native speaker, because a strong accent and clear speech can go together.",
+      "explain": [
+        "John Levis described two competing principles. The nativeness principle says learners should aim to sound like native speakers. The intelligibility principle says they should aim to be understood. The first held sway for decades, but it sets a goal that very few adult learners reach, however hard they work, and it treats an accent as a defect. Research has moved firmly to the second, though the first still shapes many classrooms.",
+        "The key evidence comes from Murray Munro and Tracey Derwing, who separated three things. Intelligibility is how much a listener actually understands. Comprehensibility is how much effort understanding takes. Accentedness is how different the speech sounds from the listener's own variety. These are related but partly independent: speech judged heavily accented is often understood perfectly. So reducing accent and improving understanding are different projects, and the second is the one that serves learners.",
+        "This changes what gets taught. Priority goes to features that cause real breakdowns: word and sentence stress, and sound contrasts that distinguish many words. The English \"th\" sounds, by contrast, mark an accent but rarely cause misunderstanding. Jennifer Jenkins proposed a core of features that matter when non-native speakers talk to each other, though her list is debated. Listeners matter too. Understanding is shared work, and a listener's attitudes and familiarity with an accent affect what gets understood."
+      ],
+      "example": "Munro and Derwing recorded Mandarin speakers of English and asked native English listeners to write down exactly what each speaker said, and to rate how strong the accent was and how hard the speech was to understand. Many utterances that listeners rated as heavily accented were transcribed without a single error. The listeners heard the accent clearly and understood every word anyway. Accent strength turned out to be a poor guide to whether communication succeeded.",
+      "whyItMatters": "Students worry about their accents, and employers sometimes ask for \"accent reduction\". You can reframe both: the realistic, research-backed goal is clear, comfortable communication. It also bears on fair hiring, since a noticeable accent says little about how well someone can be understood.",
+      "sayIt": "You do not need to lose your accent. You need people to understand you without strain. Those are different goals, and the second one is completely achievable.",
+      "misconceptions": [
+        {
+          "myth": "A strong accent means someone is hard to understand.",
+          "reality": "Accent and intelligibility are partly independent. Listeners often understand every word of speech they rate as heavily accented. Trouble comes from particular features, not from accent as such."
+        },
+        {
+          "myth": "With enough practice, any adult learner can sound native.",
+          "reality": "Very few adult learners end up indistinguishable from native speakers, and effort alone does not change that. Pronunciation does improve with instruction, so teaching time is best spent on what affects understanding."
+        }
+      ],
+      "terms": [
+        { "term": "intelligibility", "def": "The extent to which a listener actually understands what a speaker said." },
+        { "term": "comprehensibility", "def": "A listener's sense of how easy or hard the speech is to understand." },
+        { "term": "accentedness", "def": "How different a speaker's pronunciation sounds from the variety the listener expects." },
+        { "term": "nativeness principle", "def": "The older view that pronunciation teaching should aim at native-like speech." }
+      ],
+      "people": ["John Levis", "Tracey Derwing", "Murray Munro", "Jennifer Jenkins"],
+      "sources": [
+        { "cite": "Levis, J. M. (2005). Changing contexts and shifting paradigms in pronunciation teaching. TESOL Quarterly, 39(3).", "year": 2005, "kind": "article", "url": "https://doi.org/10.2307/3588485" },
+        { "cite": "Munro, M. J., & Derwing, T. M. (1995). Foreign accent, comprehensibility, and intelligibility in the speech of second language learners. Language Learning, 45(1), 73–97.", "year": 1995, "kind": "article", "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x" },
+        { "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.", "year": 2015, "kind": "book", "url": "https://doi.org/10.1075/lllt.42" }
+      ],
+      "prereqs": ["phonemes-and-allophones"],
+      "related": ["functional-load", "stress-rhythm-and-intonation", "accent-bias-linguistic-discrimination", "english-as-lingua-franca"],
+      "confidence": "high"
+    },
+    {
+      "id": "critical-language-pedagogy",
+      "strand": "teaching",
+      "title": "Critical Language Pedagogy",
+      "aka": ["Critical pedagogy", "Participatory approach"],
+      "tier": "core",
+      "order": 28,
+      "gist": "Critical language pedagogy holds that language teaching is never politically neutral and builds lessons around learners' real problems and the questions of power behind them.",
+      "explain": [
+        "The tradition begins with Paulo Freire, a Brazilian educator who taught adults to read. He rejected what he called the banking model, in which teachers deposit knowledge into passive students. In its place he proposed problem-posing: teacher and learners examine situations from the learners' own lives, ask why things are the way they are, and consider what could be done. Literacy, for Freire, meant reading the world as well as the word.",
+        "Language teachers took this up because their work is tied to power in obvious ways: whose language is taught, whose variety counts as correct, who appears in the textbook, who needs English to get a job. Alastair Pennycook, Bonny Norton and others brought these questions into mainstream applied linguistics. On this view a course that ignores them is not neutral. It quietly accepts the current arrangement. In practice it means negotiating topics with students and teaching language through issues they care about.",
+        "The main objection is that this imposes the teacher's politics on students who came to learn a language. Advocates such as Graham Crookes reply that the method starts from learners' concerns and asks questions without dictating answers, and that students remain free to disagree. There are practical cautions too: teachers in many settings face real risks, some learners want a conventional course, and critical aims never excuse neglecting the language itself."
+      ],
+      "example": "In an adult English class for recent immigrants, several students mention that a landlord will not make repairs. The teacher brings a drawing of a tenant facing a broken heater. The class describes it, connects it to their own experience, and asks why it happens and what tenants can do. Then they learn the language to act: describing problems, making firm polite requests, and writing a dated complaint letter. The grammar and vocabulary come from the students' problem.",
+      "whyItMatters": "It is the clearest link between Second Language Studies and students who care about social justice, immigration or community work. It also names a debate every teacher eventually faces: how far a language class should go beyond language.",
+      "sayIt": "Every language class makes choices about whose English, whose stories and whose goals. Critical pedagogy says make those choices in the open, and start from what matters in students' own lives.",
+      "misconceptions": [
+        {
+          "myth": "Critical pedagogy means the teacher lectures students about politics.",
+          "reality": "That would be the banking model with different content. The approach works through dialogue: learners raise the issues, the teacher poses questions, and no one is required to reach the teacher's conclusions."
+        },
+        {
+          "myth": "A class that sticks to grammar and vocabulary is politically neutral.",
+          "reality": "Choices about which variety to teach, which topics to include and whose lives appear in materials all carry values. Critical pedagogues argue it is better to examine those choices than to pretend they are absent."
+        }
+      ],
+      "terms": [
+        { "term": "banking model", "def": "Freire's name for teaching that treats students as empty accounts into which the teacher deposits knowledge." },
+        { "term": "problem-posing", "def": "Teaching that starts from a real situation in learners' lives and examines it through dialogue." },
+        { "term": "critical consciousness", "def": "Awareness of the social and political forces that shape one's situation, together with a sense that they can be changed." },
+        { "term": "code", "def": "A picture, story or dialogue that captures a problem from learners' lives and is used to start discussion." }
+      ],
+      "people": ["Paulo Freire", "Graham Crookes", "Alastair Pennycook", "Bonny Norton"],
+      "sources": [
+        { "cite": "Freire, P. (1970). Pedagogy of the oppressed (M. B. Ramos, Trans.). Herder and Herder.", "year": 1970, "kind": "book" },
+        { "cite": "Crookes, G. V. (2013). Critical ELT in action: Foundations, promises, praxis. Routledge.", "year": 2013, "kind": "book", "url": "https://doi.org/10.4324/9780203844250" },
+        { "cite": "Norton, B., & Toohey, K. (Eds.). (2004). Critical pedagogies and language learning. Cambridge University Press.", "year": 2004, "kind": "book" }
+      ],
+      "prereqs": ["teaching-contexts-esl-efl"],
+      "related": ["critical-applied-linguistics", "identity-investment", "postmethod-condition", "culturally-sustaining-pedagogy-talk-story"],
+      "hawaii": "Graham Crookes is on the faculty of the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, and his department profile names critical language pedagogy as a main research and teaching interest. His book Critical ELT in Action introduces the approach to English teachers.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "english-for-specific-purposes--1",
+      "concept": "english-for-specific-purposes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A hospital asks a language school for \"an English course for our new international nurses.\" What would an ESP course designer do before writing a single lesson, and why?",
+      "answer": "Run a needs analysis. Find out what the nurses must actually do in English (handovers, patient histories, charting, talking with families), collect real examples of those texts and interactions, and check what the nurses can already do. The course is then built around the gap, instead of around a general textbook.",
+      "points": ["Start with a needs analysis of the target situation", "Collect the real texts and tasks, such as handovers and charting", "Find out what learners can already do and teach the gap"]
+    },
+    {
+      "id": "english-for-specific-purposes--2",
+      "concept": "english-for-specific-purposes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A graduate writing teacher gives students six published introductions from their own discipline and asks them to mark where each writer shows that something is still unknown. Which idea is the teacher using?",
+      "choices": [
+        "Extensive reading: building fluency through large amounts of easy, self-chosen text",
+        "Process writing: improving a draft through cycles of planning, feedback and revision",
+        "Genre analysis: making the typical moves of a text type visible so they can be learned",
+        "Contrastive analysis: predicting errors by comparing the first and second languages"
+      ],
+      "answer": 2,
+      "why": "Students are finding the \"establish a niche\" move that Swales identified in research introductions. The reading here is analysis, not fluency practice, and no drafting or language comparison is involved yet."
+    },
+    {
+      "id": "english-for-specific-purposes--3",
+      "concept": "english-for-specific-purposes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "ESP is best understood as a special variety of English with its own separate grammar.",
+      "answer": false,
+      "why": "Hutchinson and Waters argued that ESP is an approach, not a product. The language is the same English, selected and taught according to what a particular group of learners needs it for."
+    },
+    {
+      "id": "english-for-specific-purposes--4",
+      "concept": "english-for-specific-purposes",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A recognizable type of text with a shared purpose and a typical structure, such as a grant proposal or a lab report, is called a ___.",
+      "answers": ["genre", "genres"],
+      "why": "Genres are the text types a discourse community uses to get its work done. Describing how a genre is built is the first step toward teaching it."
+    },
+    {
+      "id": "content-based-instruction-and-clil--1",
+      "concept": "content-based-instruction-and-clil",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Students in Canadian French immersion became fluent and understood very well, yet kept making basic grammar errors. What does this tell teachers who teach subjects through a second language?",
+      "answer": "Content alone is not enough. Learning subjects through a language builds comprehension, fluency and confidence, but accuracy lags unless the teacher deliberately attends to language. Lyster's counterbalanced approach says to shift attention toward language in content-heavy classes, for example with language objectives and feedback.",
+      "points": ["Content teaching builds comprehension and fluency well", "Accuracy does not follow automatically", "Plan deliberate attention to language inside content lessons"]
+    },
+    {
+      "id": "content-based-instruction-and-clil--2",
+      "concept": "content-based-instruction-and-clil",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each classic content-based course type to its description.",
+      "pairs": [
+        ["Theme-based", "A language teacher builds the course around topics such as migration"],
+        ["Sheltered", "A subject class for second language learners only, taught to be comprehensible"],
+        ["Adjunct", "A language course paired with a regular subject course, with coordinated work"]
+      ],
+      "why": "The three differ in who teaches and who is in the room. Theme-based is still a language class, sheltered is a subject class for learners only, and adjunct links two separate courses."
+    },
+    {
+      "id": "content-based-instruction-and-clil--3",
+      "concept": "content-based-instruction-and-clil",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A history teacher in an English-medium program says, \"My job is history. They will pick up the English by being here.\" Which response best reflects the research?",
+      "choices": [
+        "Agree: long exposure to subject content is enough for accuracy to develop",
+        "Disagree: plan language objectives too, because content alone leaves gaps",
+        "Disagree: pause history until students finish an advanced language course",
+        "Agree: attending to language in a content class only raises student anxiety"
+      ],
+      "answer": 1,
+      "why": "Immersion research found strong comprehension and fluency but lasting accuracy gaps, so content teachers need to plan for language as well. Postponing content is the opposite of the approach, and the two \"agree\" choices repeat the myth that grammar takes care of itself."
+    },
+    {
+      "id": "content-based-instruction-and-clil--4",
+      "concept": "content-based-instruction-and-clil",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In sheltered instruction, English learners are taught easier content than their grade-level peers.",
+      "answer": false,
+      "why": "The content stays at grade level. What changes is the delivery: visuals, demonstrations, hands-on work and explicit language support make the same content comprehensible."
+    },
+    {
+      "id": "focus-on-form--1",
+      "concept": "focus-on-form",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each classroom to one of Long's three options.",
+      "pairs": [
+        ["Monday: present perfect. Tuesday: passive. Each with rules and drills", "Focus on forms"],
+        ["Students read and debate all term, and language itself is never discussed", "Focus on meaning"],
+        ["Mid-debate, the teacher briefly reformulates an error and the debate continues", "Focus on form"]
+      ],
+      "why": "The one-letter difference is the trap. Focus on forms is a sequence of grammar points. Focus on form is a brief shift of attention inside communication."
+    },
+    {
+      "id": "focus-on-form--2",
+      "concept": "focus-on-form",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Long argue that neither a pure grammar syllabus nor pure communication is enough? Give the problem with each.",
+      "answer": "Communication alone produces fluent speakers who keep making the same errors, so some attention to language is needed. A fixed sequence of grammar points ignores the fact that learners acquire structures in their own order, so it often teaches what they are not ready for. Focus on form attends to language when a need arises in communication.",
+      "points": ["Meaning-only teaching leaves persistent errors", "Fixed grammar sequences do not match how learners actually develop", "Focus on form draws attention to language when it is needed in communication"]
+    },
+    {
+      "id": "focus-on-form--3",
+      "concept": "focus-on-form",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Groups are planning a class trip. The teacher hears several students say \"we must to book\". She stops the class for one minute, puts two of their sentences on the board, has them fix them, and sends them back to planning. What is this?",
+      "choices": [
+        "Focus on forms, because a grammar point was put on the board",
+        "Focus on meaning, because the activity was planning a trip",
+        "Presentation-practice-production, because practice came after",
+        "Focus on form, because attention to language arose from the task"
+      ],
+      "answer": 3,
+      "why": "The lesson is about planning the trip, and the minute on \"must\" was triggered by a problem that came up while communicating. Writing on the board does not make it focus on forms. What matters is that meaning stays in charge and the grammar was not the planned topic."
+    },
+    {
+      "id": "focus-on-form--4",
+      "concept": "focus-on-form",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research reviews have shown that focus on forms, teaching grammar points in a planned sequence, does not lead to learning.",
+      "answer": false,
+      "why": "Norris and Ortega found that both focus on form and focus on forms lead to learning. It is tempting to assume the newer idea simply won, but the real debate is about timing and integration."
+    },
+    {
+      "id": "focus-on-form--5",
+      "concept": "focus-on-form",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Printing every plural ending in a reading text in bold, so that learners are more likely to notice the endings while reading for meaning, is a technique called input ___.",
+      "answers": ["enhancement"],
+      "why": "Input enhancement makes a feature stand out without stopping the communicative activity, which makes it a typical focus on form technique."
+    },
+    {
+      "id": "oral-corrective-feedback--1",
+      "concept": "oral-corrective-feedback",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher's recasts keep passing unnoticed in a lively content lesson. Why might that be, and what could she do differently?",
+      "answer": "In a lesson focused on content, a recast can sound like friendly agreement with the message, so learners may not hear it as correction. She can make recasts easier to notice (short, stressed, aimed at one error), or use a prompt such as elicitation so the learner has to repair the form.",
+      "points": ["Recasts are ambiguous and can sound like confirmation of the message", "Make recasts short, stressed and focused on one error", "Or use a prompt so the learner self-repairs"]
+    },
+    {
+      "id": "oral-corrective-feedback--2",
+      "concept": "oral-corrective-feedback",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Beginners are telling a story about last weekend. One student uses a present-tense verb where the past is needed, and the class has never been shown that past form. Which response makes the most sense?",
+      "choices": [
+        "A recast, because a learner cannot retrieve a form they have never met",
+        "An elicitation, because a pause forces the learner to repair the form",
+        "A clarification request, because \"Pardon?\" clearly signals a problem",
+        "No response, because correcting beginners only makes them anxious"
+      ],
+      "answer": 0,
+      "why": "Prompts ask learners to pull a form from what they already know. If the form is new, there is nothing to pull, so supplying it in a recast is the sensible move. Skipping feedback is the myth that correction does not help."
+    },
+    {
+      "id": "oral-corrective-feedback--3",
+      "concept": "oral-corrective-feedback",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "A learner says \"She go to school.\" Match each teacher response to its feedback type.",
+      "pairs": [
+        ["\"She goes to school?\"", "Recast"],
+        ["\"She... ?\" (pausing)", "Elicitation"],
+        ["\"Remember the third person -s.\"", "Metalinguistic feedback"]
+      ],
+      "why": "A recast supplies the correct form. Elicitation and metalinguistic feedback are prompts: they withhold the form so the learner repairs it."
+    },
+    {
+      "id": "oral-corrective-feedback--4",
+      "concept": "oral-corrective-feedback",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A learner who repeats the teacher's correction right away has shown that the form is now learned.",
+      "answer": false,
+      "why": "That immediate response is uptake. It shows the feedback was noticed, which is useful, but only later unaided use shows learning. This is one reason defenders of recasts say uptake counts are not the whole story."
+    },
+    {
+      "id": "oral-corrective-feedback--5",
+      "concept": "oral-corrective-feedback",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Clarification requests, elicitation and metalinguistic clues all withhold the correct form so the learner has to repair the error. As a family they are called ___.",
+      "answers": ["prompts", "prompt"],
+      "why": "Prompts push the learner to self-repair. The other family, reformulations, hands over the correct form through a recast or an explicit correction."
+    },
+    {
+      "id": "vocabulary-instruction--1",
+      "concept": "vocabulary-instruction",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I watch English shows for hours every day, so I don't need to study vocabulary.\" What would you tell them, based on the research?",
+      "answer": "Keep watching, because meeting words in context is real learning and deepens what you know. But it is slow: each word has to be met many times before it sticks. Adding a few minutes of deliberate study with spaced retrieval, especially for frequent words, is fast and well supported. The two together work best.",
+      "points": ["Incidental learning from input is real but slow and needs many meetings", "Deliberate study with spaced retrieval is efficient and well supported", "Combine lots of input with deliberate study of frequent words"]
+    },
+    {
+      "id": "vocabulary-instruction--2",
+      "concept": "vocabulary-instruction",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher has fifteen minutes for direct vocabulary teaching. The week's reading contains \"however\", \"increase\", \"gargoyle\" and \"buttress\", all new to her intermediate class. Following Nation's advice, what should she do?",
+      "choices": [
+        "Teach all four words equally, since any unknown word blocks comprehension",
+        "Teach the two rare words, since the common ones will be picked up anyway",
+        "Teach the two frequent words directly and quickly gloss the two rare ones",
+        "Teach none directly and let rereading the text do the vocabulary work"
+      ],
+      "answer": 2,
+      "why": "Class time should go where it pays. \"However\" and \"increase\" will turn up everywhere, so they deserve direct teaching. The rare words need only a quick gloss. Leaving everything to the text ignores how slow incidental learning is."
+    },
+    {
+      "id": "vocabulary-instruction--3",
+      "concept": "vocabulary-instruction",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Studying word cards is an outdated technique that research has shown to be ineffective.",
+      "answer": false,
+      "why": "Word cards fell out of fashion as \"rote\", but deliberate study with spaced retrieval is among the best supported techniques. It works best alongside plenty of reading and listening."
+    },
+    {
+      "id": "vocabulary-instruction--4",
+      "concept": "vocabulary-instruction",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each activity to the one of Nation's four strands it mainly serves.",
+      "pairs": [
+        ["Reading a graded novel for pleasure", "Meaning-focused input"],
+        ["Telling a classmate about your weekend", "Meaning-focused output"],
+        ["Reviewing word cards with spaced retrieval", "Language-focused learning"],
+        ["Rereading an easy text against the clock", "Fluency development"]
+      ],
+      "why": "Fluency development uses material that is already known, at speed. That separates it from meaning-focused input, where some of the language is new."
+    },
+    {
+      "id": "pronunciation-intelligibility-principle--1",
+      "concept": "pronunciation-intelligibility-principle",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain the difference between intelligibility, comprehensibility and accentedness, and say why the difference matters for teaching.",
+      "answer": "Intelligibility is how much a listener actually understands. Comprehensibility is how much effort that takes. Accentedness is how different the speech sounds from what the listener expects. They are partly independent: heavily accented speech is often fully understood. So teaching should target what affects understanding, not accent as such.",
+      "points": ["Intelligibility: what is actually understood", "Comprehensibility: how much effort it takes", "Accentedness: how different it sounds", "They are partly independent, so teach for understanding, not accent removal"]
+    },
+    {
+      "id": "pronunciation-intelligibility-principle--2",
+      "concept": "pronunciation-intelligibility-principle",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner has ten weeks to get ready to give presentations in English. Her \"th\" sounds like \"t\", and she stresses the wrong syllable in many long words. Under the intelligibility principle, where should her teacher start?",
+      "choices": [
+        "With \"th\", because it is one of the clearest signs of a foreign accent",
+        "With word stress, because misplaced stress more often blocks understanding",
+        "With both equally, because every departure from native speech costs clarity",
+        "With neither, because adult pronunciation does not respond to teaching"
+      ],
+      "answer": 1,
+      "why": "Stress errors can make a word unrecognizable, while \"t\" for \"th\" marks an accent but rarely causes misunderstanding. Starting with \"th\" follows the nativeness principle. The last choice is wrong too: instruction does improve pronunciation."
+    },
+    {
+      "id": "pronunciation-intelligibility-principle--3",
+      "concept": "pronunciation-intelligibility-principle",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Speech that listeners rate as heavily accented can still be understood perfectly by those same listeners.",
+      "answer": true,
+      "why": "This is what Munro and Derwing found. Listeners transcribed many utterances without error even while rating the accent as strong. People often assume accent and understanding rise and fall together."
+    },
+    {
+      "id": "pronunciation-intelligibility-principle--4",
+      "concept": "pronunciation-intelligibility-principle",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Levis called the older view, that learners should aim to sound like native speakers, the ___ principle.",
+      "answers": ["nativeness"],
+      "why": "The nativeness principle sets a goal few adult learners reach. The intelligibility principle replaces it with being understood."
+    },
+    {
+      "id": "critical-language-pedagogy--1",
+      "concept": "critical-language-pedagogy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says, \"I just teach English. I keep politics out of my classroom.\" How would a critical language pedagogue respond?",
+      "answer": "No course is neutral. Choosing which variety to teach, which topics to cover and whose lives appear in the materials already carries values, and ignoring questions of power quietly accepts things as they are. The alternative is not preaching. It is dialogue that starts from learners' own concerns and leaves them free to disagree.",
+      "points": ["Choices of variety, topics and materials already carry values", "Ignoring power accepts the current arrangement", "The approach is dialogue from learners' concerns, not preaching"]
+    },
+    {
+      "id": "critical-language-pedagogy--2",
+      "concept": "critical-language-pedagogy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher of adult immigrants notices that students keep bringing up confusing medical bills. Which next step best fits critical language pedagogy?",
+      "choices": [
+        "Add a textbook unit on health vocabulary, practiced through a clinic role play",
+        "Give a short talk explaining what is wrong with the national health system",
+        "Steer talk back to the syllabus, since personal troubles are not language work",
+        "Bring in a real bill, ask what is unclear and why, and build language work on it"
+      ],
+      "answer": 3,
+      "why": "Problem-posing starts from the learners' actual situation and examines it through dialogue, then teaches the language needed to act. The textbook unit touches the topic but not the students' problem, and the teacher's talk is the banking model with political content."
+    },
+    {
+      "id": "critical-language-pedagogy--3",
+      "concept": "critical-language-pedagogy",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In critical language pedagogy, the teacher's job is to bring students around to the correct political view.",
+      "answer": false,
+      "why": "This is the most common misreading, and it is also the main worry critics raise. The approach poses questions about learners' own concerns and leaves the conclusions to them. Telling students what to think would be banking education again."
+    },
+    {
+      "id": "critical-language-pedagogy--4",
+      "concept": "critical-language-pedagogy",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Freire's name for teaching that treats learners as passive containers to be filled with the teacher's knowledge is the ___ model.",
+      "answers": ["banking"],
+      "why": "In the banking model the teacher makes deposits and students store them. Freire's alternative, problem-posing, makes learners active investigators of their own situation."
+    }
+  ]
+}

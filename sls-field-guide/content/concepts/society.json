@@ -1,0 +1,2046 @@
+{
+  "concepts": [
+    {
+      "id": "language-variation",
+      "strand": "society",
+      "title": "Language variation: dialect, accent, register and style",
+      "tier": "core",
+      "order": 1,
+      "gist": "Every language varies by place, social group and situation, and every variety follows its own consistent rules; none is a broken version of another.",
+      "explain": [
+        "No language is spoken one way. A dialect is a variety tied to a region or social group, with its own pronunciation, vocabulary and grammar. An accent is the pronunciation part only, so everyone has one. A register is language shaped by a kind of situation or job, such as legal writing or texting. Style is the shifting one person does between careful and casual speech.",
+        "William Labov showed in the 1960s that this variation is orderly, not random. In New York City, how often people pronounced the r in words like 'floor' rose step by step with social class and with how carefully they were speaking. Variation could be counted and predicted. The same methods showed that stigmatized varieties, such as African American English, follow rules as strict as any textbook grammar.",
+        "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics."
+      ],
+      "example": "In 1962 Labov walked into three Manhattan department stores, upscale Saks, middle-priced Macy's and discount S. Klein, and asked clerks for something he knew was on the fourth floor. Then he pretended not to hear, so they said it again more carefully. Saks clerks pronounced the r most often and Klein clerks least, and overall the r became more frequent in the careful repetition.",
+      "whyItMatters": "Students arrive believing some people speak properly and others do not, often counting themselves among the others. This is the idea that undoes that belief, and nearly everything else in the Society strand builds on it. For many students it is also the first taste of sociolinguistics.",
+      "sayIt": "Everybody speaks a dialect and everybody has an accent, newscasters included. Linguists don't ask whether a way of talking is correct. They ask what its rules are, and who uses it when.",
+      "misconceptions": [
+        {
+          "myth": "A dialect is a sloppy or incomplete version of the real language.",
+          "reality": "Every dialect has systematic grammar and pronunciation. What gets called 'the language' is usually the dialect of whoever holds power, which is why people say a language is a dialect with an army and a navy."
+        },
+        {
+          "myth": "Some people speak with no accent.",
+          "reality": "An accent is a pattern of pronunciation, so everyone has one. 'No accent' usually means an accent the listener is used to hearing from people in authority."
+        }
+      ],
+      "terms": [
+        {
+          "term": "dialect",
+          "def": "A variety of a language tied to a region or social group, with its own pronunciation, vocabulary and grammar."
+        },
+        {
+          "term": "accent",
+          "def": "The pronunciation pattern of a variety, taken by itself. Every speaker has one."
+        },
+        {
+          "term": "register",
+          "def": "Language shaped by a type of situation or occupation, such as courtroom talk, a lab report or a text message."
+        },
+        {
+          "term": "sociolinguistic variable",
+          "def": "A feature that can be said in more than one way with the same meaning, such as pronouncing or dropping r, whose use shifts with social group and situation."
+        }
+      ],
+      "people": [
+        "William Labov"
+      ],
+      "sources": [
+        {
+          "cite": "Labov, W. (1972). Sociolinguistic patterns. University of Pennsylvania Press.",
+          "year": 1972,
+          "kind": "book"
+        },
+        {
+          "cite": "Wolfram, W., & Schilling, N. (2016). American English: Dialects and variation (3rd ed.). Wiley-Blackwell.",
+          "year": 2016,
+          "kind": "book"
+        },
+        {
+          "cite": "Biber, D., & Conrad, S. (2009). Register, genre, and style. Cambridge University Press.",
+          "year": 2009,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511814358"
+        }
+      ],
+      "prereqs": [],
+      "related": [
+        "descriptive-vs-prescriptive-grammar",
+        "standard-language-ideology",
+        "difference-not-deficit",
+        "genre-and-register"
+      ],
+      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening. Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
+      "confidence": "high"
+    },
+    {
+      "id": "difference-not-deficit",
+      "strand": "society",
+      "title": "Difference, not deficit",
+      "tier": "core",
+      "order": 3,
+      "gist": "Children whose home language or way of talking differs from the school's are not lacking language or logic; they have a different, complete system the school has not recognized.",
+      "explain": [
+        "In the 1960s many educators explained the school struggles of poor and minority children by saying their language was impoverished. Some preschool programs treated Black children as arriving with almost no language at all. This is the deficit view: the child's speech is a thin or broken version of proper language, and the home is to blame.",
+        "William Labov answered in an essay called 'The Logic of Nonstandard English.' He showed that African American English has consistent grammar, and that children who said little to a strange adult in a test room argued with skill among friends. Shirley Brice Heath then spent about a decade in two working-class communities in the Carolinas. Each raised children with rich but different ways of using words, and neither matched what teachers expected.",
+        "The difference view is now mainstream in linguistics, but the argument keeps returning. The claim of a 'word gap' of millions of words between rich and poor children has been challenged for its methods and its narrow idea of what counts as input, and defended by other researchers. A related dispute asks whether 'academic language' names a real skill or relabels home language as lesser.",
+        "Difference does not mean schools should stop teaching the varieties that open doors. It means starting from what children already know, and checking whether a test is measuring language or only familiarity with one kind of home."
+      ],
+      "example": "In the Black working-class community Heath called Trackton, adults rarely asked children questions they already knew the answer to. Children were asked things like 'What's that like?' and praised for quick comparisons and stories. At school, teachers asked 'What color is this?' Trackton children found such questions strange and often stayed silent, and teachers read the silence as not knowing. Once teachers understood, they began using both kinds of question.",
+      "whyItMatters": "Deficit thinking is alive in how people talk about Pidgin speakers, English learners and first-generation students. An advisor who can name it, and explain why linguists reject it, can protect students from a judgment that follows them into placement, tracking and their own sense of ability.",
+      "sayIt": "The way you grew up talking isn't a weaker kind of language. It has its own rules and its own strengths. School asks for another way of talking, and you can add that without giving yours up.",
+      "misconceptions": [
+        {
+          "myth": "Children from poor families start school with less language.",
+          "reality": "They start with a different experience of language. Some homes offer plenty of storytelling, teasing and overheard talk and few quiz-style questions. Tests built around one kind of home will undercount what the rest can do."
+        },
+        {
+          "myth": "Saying 'difference, not deficit' means anything goes in school.",
+          "reality": "Most scholars who hold the difference view also want students to gain the standard written variety. The dispute is over how: by building on the home variety, or by treating it as an error to remove."
+        }
+      ],
+      "terms": [
+        {
+          "term": "deficit view",
+          "def": "The belief that a child's home language or way of talking is an impoverished version of proper language and the cause of school failure."
+        },
+        {
+          "term": "difference view",
+          "def": "The position that non-standard varieties and home ways of talking are complete systems that differ from what school rewards."
+        },
+        {
+          "term": "known-answer question",
+          "def": "A question whose answer the asker already has, such as a teacher's 'What color is this?' Routine at school and in some homes, rare in others."
+        }
+      ],
+      "people": [
+        "William Labov",
+        "Shirley Brice Heath"
+      ],
+      "sources": [
+        {
+          "cite": "Labov, W. (1972). Language in the inner city: Studies in the Black English vernacular. University of Pennsylvania Press.",
+          "year": 1972,
+          "kind": "book"
+        },
+        {
+          "cite": "Heath, S. B. (1983). Ways with words: Language, life, and work in communities and classrooms. Cambridge University Press.",
+          "year": 1983,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511841057"
+        },
+        {
+          "cite": "Sperry, D. E., Sperry, L. L., & Miller, P. J. (2019). Reexamining the verbal environments of children from different socioeconomic backgrounds. Child Development, 90(4), 1303–1318.",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/cdev.13072"
+        }
+      ],
+      "prereqs": [
+        "language-variation"
+      ],
+      "related": [
+        "pidgin-in-hawaii-schools",
+        "culturally-sustaining-pedagogy-talk-story",
+        "language-socialization",
+        "bics-calp"
+      ],
+      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades. Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
+      "confidence": "high"
+    },
+    {
+      "id": "standard-language-ideology",
+      "strand": "society",
+      "title": "Standard language ideology",
+      "tier": "core",
+      "order": 5,
+      "gist": "The belief that one uniform variety is the correct form of a language is social, not linguistic, and it makes looking down on other varieties seem natural.",
+      "explain": [
+        "Standard language ideology is the belief that a language has one correct form, that this form is fixed and uniform, and that departures from it are mistakes. James and Lesley Milroy pointed out that nobody actually speaks such a variety, because spoken language always varies. The standard is closer to an idea in people's minds than a thing in the world. It comes nearest to existing in edited writing.",
+        "Standards do not win on linguistic merit. A variety becomes the standard because its speakers held power when schools, printing and dictionaries were being set up. Rosina Lippi-Green described how the belief is then kept in place. Schools, media, employers and courts present the standard as neutral and accentless, treat other varieties as careless or illogical, and promise rewards to those who conform. People come to accept the low ranking of their own speech as common sense.",
+        "None of this makes standards useless. A shared written norm lets strangers read each other across distance and time, and students are judged by it whether or not that is fair. The live disagreement is over what teachers should do. Some argue for teaching the standard as an added tool while respecting home varieties. Others reply that this still asks marginalized speakers to do all the adjusting, and has not stopped them being heard as deficient."
+      ],
+      "example": "A hiring manager hears one candidate say 'I ain't never missed a shift' and another say 'between you and I.' Both break rules in the usage handbooks. The manager marks the first candidate as uneducated and does not notice the second. Double negatives were ordinary in English for centuries and are standard in Spanish and French. What differs is who is known for using each form, and the manager's ear has learned that ranking.",
+      "whyItMatters": "Most people the reader talks with, students, parents and employers alike, hold this belief without knowing it is a belief. It sits under worries about Pidgin, accents and 'proper English.' Naming it lets an advisor take those worries seriously while questioning the premise.",
+      "sayIt": "Standard English is real and worth learning, especially for writing. But it's standard because of history and power. It isn't more logical, and the way your family talks isn't a broken copy of it.",
+      "misconceptions": [
+        {
+          "myth": "Standard English is the original, pure form, and dialects are corruptions of it.",
+          "reality": "The standard is a late arrival. It was selected from among existing dialects and then fixed in dictionaries and grammars. Many non-standard forms, double negatives among them, are older than the rules against them."
+        },
+        {
+          "myth": "Linguists who criticize standard language ideology think there should be no standards.",
+          "reality": "The criticism targets the belief that the standard is better in itself, and its speakers with it. A shared written norm can be useful without that belief attached."
+        }
+      ],
+      "terms": [
+        {
+          "term": "standard language ideology",
+          "def": "The belief that a language has one correct, uniform form and that other varieties are flawed versions of it."
+        },
+        {
+          "term": "codification",
+          "def": "Fixing a variety's forms in dictionaries, grammars and style guides, which is how a standard is made to look permanent."
+        },
+        {
+          "term": "language subordination",
+          "def": "Lippi-Green's term for the process by which institutions devalue non-standard varieties and persuade their speakers to accept that judgment."
+        }
+      ],
+      "people": [
+        "Rosina Lippi-Green",
+        "James Milroy",
+        "Lesley Milroy"
+      ],
+      "sources": [
+        {
+          "cite": "Milroy, J., & Milroy, L. (1985). Authority in language: Investigating language prescription and standardisation. Routledge & Kegan Paul.",
+          "year": 1985,
+          "kind": "book"
+        },
+        {
+          "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology and discrimination in the United States (2nd ed.). Routledge.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203348802"
+        },
+        {
+          "cite": "Milroy, J. (2001). Language ideologies and the consequences of standardization. Journal of Sociolinguistics, 5(4), 530–555.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/1467-9481.00163"
+        }
+      ],
+      "prereqs": [
+        "language-variation"
+      ],
+      "related": [
+        "descriptive-vs-prescriptive-grammar",
+        "language-ideologies",
+        "accent-bias-linguistic-discrimination",
+        "native-speakerism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-ideologies",
+      "strand": "society",
+      "title": "Language ideologies",
+      "tier": "core",
+      "order": 6,
+      "gist": "Language ideologies are shared, mostly unnoticed beliefs about languages and their speakers that tie ways of talking to kinds of people and justify how those people are treated.",
+      "explain": [
+        "A language ideology is a belief about language that feels like plain common sense. French is romantic. Texting is ruining grammar. Real Americans speak English. A language with no writing is not a real language. Michael Silverstein, who gave the field its working definition, described such beliefs as the ways people explain and justify how language is structured and used. They belong to communities, not just individuals, and they rarely get examined.",
+        "These beliefs are never only about language. Kathryn Woolard and Bambi Schieffelin, reviewing the research, stressed that they link speech to identity, morality and worth, so a judgment about a vowel becomes a judgment about a person. Judith Irvine and Susan Gal named three ways this happens. Iconization treats a feature as a portrait of its speakers: slow speech, slow mind. Fractal recursivity reuses a ranking at a new level. Erasure ignores whatever does not fit the story.",
+        "The word 'ideology' here does not mean a lie. Everyone has language ideologies, linguists included, and some are harmless. The useful questions are whose interests a belief serves and what it hides. Recent work turns the lens on the field's own assumptions, such as the idea that languages are separate, countable things with clear borders, which sits underneath debates about translanguaging and the native speaker."
+      ],
+      "example": "Picture a manager from Boston describing a job candidate from Alabama: 'Nice guy, but he talks slow. I'm not sure he'd keep up.' A drawn-out vowel has become evidence about a mind. That is iconization. She has also set aside the quick-talking Southerners and slow-talking Bostonians she knows, which is erasure. And the candidate may himself rank 'country' speech below 'city' speech back home. The same ranking, reused one level down, is fractal recursivity.",
+      "whyItMatters": "Students, parents and employers bring these beliefs into every conversation about which language to study, whose English counts, and who sounds professional. An advisor who can hear a belief as a belief, and ask where it came from, can answer the worry without accepting the ranking underneath it.",
+      "sayIt": "A lot of what we 'know' about languages, which ones are hard, beautiful, useful or proper, is belief and not fact. It's worth asking who taught you that, and who it helps.",
+      "misconceptions": [
+        {
+          "myth": "Language ideologies are false beliefs held by uninformed people.",
+          "reality": "Everyone holds them, including linguists and teachers. The term covers any shared belief that connects language to social life. Some do harm and some do not, and the task is to notice them, not to become belief-free."
+        },
+        {
+          "myth": "Opinions about a language are really about the language.",
+          "reality": "They are almost always about its speakers. When a group's standing rises or falls, opinions about how beautiful, logical or useful its language is tend to move with it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "language ideology",
+          "def": "A shared, taken-for-granted belief about language that links ways of speaking to kinds of people and helps justify how they are treated."
+        },
+        {
+          "term": "iconization",
+          "def": "Treating a feature of speech as if it displayed the inner nature of the people who use it. Irvine and Gal later renamed it rhematization."
+        },
+        {
+          "term": "fractal recursivity",
+          "def": "Reusing a contrast from one level, such as standard versus non-standard, at a larger or smaller level, so that a stigmatized group ranks its own members the same way."
+        },
+        {
+          "term": "erasure",
+          "def": "Overlooking or explaining away the people and facts that do not fit an ideology's picture."
+        }
+      ],
+      "people": [
+        "Michael Silverstein",
+        "Kathryn Woolard",
+        "Bambi Schieffelin",
+        "Judith Irvine",
+        "Susan Gal"
+      ],
+      "sources": [
+        {
+          "cite": "Silverstein, M. (1979). Language structure and linguistic ideology. In P. R. Clyne, W. F. Hanks, & C. L. Hofbauer (Eds.), The elements: A parasession on linguistic units and levels (pp. 193–247). Chicago Linguistic Society.",
+          "year": 1979,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Irvine, J. T., & Gal, S. (2000). Language ideology and linguistic differentiation. In P. V. Kroskrity (Ed.), Regimes of language: Ideologies, polities, and identities. School of American Research Press.",
+          "year": 2000,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Woolard, K. A., & Schieffelin, B. B. (1994). Language ideology. Annual Review of Anthropology, 23, 55–82.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.1146/annurev.an.23.100194.000415"
+        }
+      ],
+      "prereqs": [
+        "standard-language-ideology"
+      ],
+      "related": [
+        "language-attitudes-prestige",
+        "raciolinguistics",
+        "native-speakerism",
+        "language-policy-planning"
+      ],
+      "hawaii": "In Hawaiʻi the everyday label 'broken English' for Pidgin is a language ideology at work. It recasts a language with its own grammar as a failed attempt at another one, and it has shaped how Pidgin speakers are judged in school and at work.",
+      "confidence": "high"
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination",
+      "strand": "society",
+      "title": "Accent bias and linguistic discrimination",
+      "tier": "core",
+      "order": 7,
+      "gist": "People lose jobs, housing and credibility because of how they sound, and accent often serves as an acceptable-seeming stand-in for race, national origin or class.",
+      "explain": [
+        "Accent bias is the habit of judging a person's competence, honesty or fit by their pronunciation. Linguistic discrimination is what follows when that judgment decides who gets hired, housed or believed. Rosina Lippi-Green argued that accent is one of the last widely accepted grounds for excluding people. An employer who would never say 'we don't hire Mexicans' may comfortably say 'customers won't understand her.'",
+        "The evidence comes from several directions. John Baugh showed that landlords screen callers by voice, a practice he named linguistic profiling. Experiments on hiring and on witness credibility find speakers with stigmatized accents rated lower for the same words. Not every accent is penalized. In the United States a French or British accent often passes as charming, while accents tied to Asia, Latin America, or Black and working-class communities are marked down.",
+        "The law gives partial protection. In the United States, accent discrimination can count as national origin discrimination under Title VII of the Civil Rights Act. An employer may weigh accent only when it materially interferes with the job. Mari Matsuda showed how readily courts accept an employer's word on that. Pronunciation research adds a key fact: a strong accent and low intelligibility are different things, and listeners who expect trouble understand less.",
+        "The practical question is what to tell learners. Clear pronunciation is a fair goal, and many learners want help with it. But being understood is shared work between speaker and listener, and 'accent reduction' sold as a cure puts the whole burden on the speaker. Most pronunciation specialists now aim for speech that is easy to understand, not speech that sounds native."
+      ],
+      "example": "John Baugh, a Black linguist who can speak African American English, Chicano English and mainstream American English, phoned landlords in the San Francisco area about advertised apartments. He used the same opening line each time and changed only his accent. In mostly white neighborhoods his mainstream voice was offered clearly more appointments than his other two voices. Follow-up experiments showed that listeners could often identify a speaker's dialect from the single word 'hello.'",
+      "whyItMatters": "This is a job officer's daily ground. International students and local Pidgin speakers ask whether their accent will cost them work, and employers sometimes say 'communication skills' when they mean accent. Knowing the research and the law lets an advisor answer honestly and coach students without telling them their voice is the problem.",
+      "sayIt": "Having an accent is not the same as being hard to understand. Some employers do judge accents, and that says more about the listener. We can work on being clear without erasing where you're from.",
+      "misconceptions": [
+        {
+          "myth": "A strong accent means a person is hard to understand.",
+          "reality": "How strong an accent sounds and how much listeners understand are measured separately. Heavily accented speech is often understood perfectly well, and the result also depends on the listener's familiarity and willingness."
+        },
+        {
+          "myth": "Accent discrimination is legal because accent is not a protected category.",
+          "reality": "U.S. employment law treats accent as closely tied to national origin. An employer has to show that the accent materially interferes with the job, though courts have often taken employers at their word."
+        }
+      ],
+      "terms": [
+        {
+          "term": "linguistic profiling",
+          "def": "Baugh's term for inferring a person's race or origin from their voice alone and treating them differently because of it."
+        },
+        {
+          "term": "intelligibility",
+          "def": "How much of a speaker's message a listener actually understands, as distinct from how strong the accent sounds."
+        },
+        {
+          "term": "communicative burden",
+          "def": "Lippi-Green's phrase for the share of effort each person takes on to make a conversation work. Biased listeners decline their share."
+        }
+      ],
+      "people": [
+        "Rosina Lippi-Green",
+        "John Baugh",
+        "Mari Matsuda"
+      ],
+      "sources": [
+        {
+          "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology and discrimination in the United States (2nd ed.). Routledge.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203348802"
+        },
+        {
+          "cite": "Matsuda, M. J. (1991). Voices of America: Accent, antidiscrimination law, and a jurisprudence for the last reconstruction. Yale Law Journal, 100(5), 1329.",
+          "year": 1991,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/796694"
+        },
+        {
+          "cite": "Purnell, T., Idsardi, W., & Baugh, J. (1999). Perceptual and phonetic experiments on American English dialect identification. Journal of Language and Social Psychology, 18(1), 10–30.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0261927x99018001002"
+        },
+        {
+          "cite": "Munro, M. J., & Derwing, T. M. (1995). Foreign accent, comprehensibility, and intelligibility in the speech of second language learners. Language Learning, 45(1), 73–97.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x"
+        }
+      ],
+      "prereqs": [
+        "standard-language-ideology"
+      ],
+      "related": [
+        "language-attitudes-prestige",
+        "pronunciation-intelligibility-principle",
+        "nnest-movement",
+        "pidgin-in-hawaii-schools"
+      ],
+      "hawaii": "A leading U.S. accent case began in Honolulu. Manuel Fragante, an immigrant from the Philippines, scored at the top of a written civil service exam and was turned down for a city clerk job after an interview that cited his accent. The federal appeals court sided with the city.",
+      "confidence": "high"
+    },
+    {
+      "id": "raciolinguistics",
+      "strand": "society",
+      "title": "Raciolinguistic ideologies",
+      "tier": "core",
+      "order": 8,
+      "gist": "Raciolinguistics argues that racialized speakers are often heard as deficient whatever they actually say, so the problem lies in listeners and institutions, not in the speakers' language.",
+      "explain": [
+        "Raciolinguistics studies how ideas about language and ideas about race shape each other. H. Samy Alim and colleagues gave the field its name. Its best-known argument comes from Nelson Flores and Jonathan Rosa: people who are seen as racially other are often heard as speaking poorly even when they use the very forms that would be praised from a white speaker. The ear is not neutral.",
+        "Flores and Rosa call the source of that judgment the white listening subject. It is not a set of individual white people. It is a habit of perception built into schools, tests and workplaces, and anyone can adopt it. A familiar sign of it is the compliment 'you're so articulate,' offered to Black professionals for doing what goes unremarked in others.",
+        "The sharpest claim concerns teaching. Many well-meaning programs tell students that their home language is fine at home and standard English is appropriate at school. Flores and Rosa argue that this still treats the students' speech as the thing to fix, and promises an acceptance that mastering the standard has not delivered. They want attention moved to how students are heard and assessed.",
+        "The framework is influential and contested. Critics ask whether it leaves teachers enough to do on Monday morning, since students are still graded and hired by standard norms, and whether it underplays social class. Its authors answer that they do not oppose teaching those norms, only the claim that learning them ends the discrimination. Much of the evidence so far is ethnographic and comes from the United States."
+      ],
+      "example": "Years before the term existed, Donald Rubin played American undergraduates a short recorded lecture. Every student heard the same voice, a native speaker of American English. Half saw a photo of a white woman as the lecturer and half saw a photo of an Asian woman. Students shown the Asian face reported hearing more of a foreign accent, and they scored lower on a test of what the lecture said. The sound had not changed. The listening had.",
+      "whyItMatters": "It explains why some students do everything asked of them and are still told their English, or their Spanish, is not good enough. It also gives an advisor a check on their own ear, and a reason to ask whether a label like 'weak communicator' describes the student or the listener.",
+      "sayIt": "Sometimes people decide how well you speak before you open your mouth. If you keep being told your language isn't good enough no matter what you do, the problem may be the listening, not you.",
+      "misconceptions": [
+        {
+          "myth": "Raciolinguistics says students should not be taught standard English.",
+          "reality": "Flores and Rosa do not oppose teaching it. They oppose the promise that mastering it will end discrimination, and they ask schools to examine how racialized students are heard and assessed as well."
+        },
+        {
+          "myth": "The 'white listening subject' just means white people.",
+          "reality": "It names a way of hearing that institutions train into everyone and build into tests and rubrics. A person of color can listen this way, and a white listener can learn not to."
+        }
+      ],
+      "terms": [
+        {
+          "term": "raciolinguistic ideologies",
+          "def": "Beliefs that link racialized people with deficient language, so that they are heard as speaking incorrectly regardless of what they say."
+        },
+        {
+          "term": "white listening subject",
+          "def": "Flores and Rosa's name for the institutional habit of hearing racialized speakers' language as deficient. It is a position anyone can occupy, not a group of people."
+        },
+        {
+          "term": "appropriateness-based approach",
+          "def": "Teaching that home varieties suit home and the standard suits school or work. Flores and Rosa argue it leaves the underlying ranking in place."
+        },
+        {
+          "term": "racialization",
+          "def": "The social process of sorting people into racial categories and attaching meanings to those categories."
+        }
+      ],
+      "people": [
+        "Nelson Flores",
+        "Jonathan Rosa",
+        "H. Samy Alim"
+      ],
+      "sources": [
+        {
+          "cite": "Flores, N., & Rosa, J. (2015). Undoing appropriateness: Raciolinguistic ideologies and language diversity in education. Harvard Educational Review, 85(2), 149–171.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.17763/0017-8055.85.2.149"
+        },
+        {
+          "cite": "Alim, H. S., Rickford, J. R., & Ball, A. F. (Eds.). (2016). Raciolinguistics: How language shapes our ideas about race. Oxford University Press.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.1093/acprof:oso/9780190625696.001.0001"
+        },
+        {
+          "cite": "Rubin, D. L. (1992). Nonlanguage factors affecting undergraduates' judgments of nonnative English-speaking teaching assistants. Research in Higher Education, 33(4), 511–531.",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.1007/bf00973770"
+        }
+      ],
+      "prereqs": [
+        "language-ideologies",
+        "accent-bias-linguistic-discrimination"
+      ],
+      "related": [
+        "difference-not-deficit",
+        "english-learner-labels",
+        "heritage-language-learners",
+        "intersectionality-learner-identities"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pidgins-and-creoles",
+      "strand": "society",
+      "title": "Pidgins and creoles",
+      "tier": "core",
+      "order": 10,
+      "gist": "A pidgin is a pared-down contact language that is nobody's mother tongue; a creole is a full language born when a contact variety becomes a community's first language.",
+      "explain": [
+        "When people with no shared language have to trade or work together, they can build a pidgin: a makeshift code with a small vocabulary, little grammar and a narrow range of uses. Nobody speaks it as a first language. Most of its words usually come from one language, called the lexifier, which is often the language of whoever holds power. The other languages in the mix are called the substrate.",
+        "A creole is what exists once such a contact variety is a community's native language. It is a complete language, able to do everything any language does. Haitian Creole, Jamaican Creole and Hawaiʻi Creole all arose in colonial settings, most of them plantations worked by enslaved or indentured people. The categories blur: Tok Pisin in Papua New Guinea served for generations as a rich second language before children began growing up with it.",
+        "Where creole grammar comes from is a live dispute. Derek Bickerton argued that children, given only a chaotic pidgin, built grammar from an inborn blueprint he called the language bioprogram. Jeff Siegel and others trace many creole features to the substrate languages and to adult speakers. Salikoko Mufwene and Michel DeGraff argue that creoles grew by ordinary language contact and change, and that treating them as a special, simpler type repeats a colonial prejudice.",
+        "Few creolists now accept the bioprogram in its strong form, because historical records point to more gradual development and to clear substrate influence. What all sides agree on matters more for everyday purposes. Creoles are rule-governed languages, not failed attempts at their lexifiers, and the word 'creole' describes a history, not a level of quality."
+      ],
+      "example": "English has one word 'we.' Tok Pisin has two. 'Yumi' means we including you, the listener. 'Mipela' means we but not you. The words are built from English parts ('you,' 'me,' 'fellow'), but the distinction is not English. It comes from the Pacific languages that Tok Pisin's early speakers already knew. A speaker who announces 'Mipela bai go' (we will go) has told you plainly that you are not coming along.",
+      "whyItMatters": "Many students in Hawaiʻi grew up speaking a creole and were told it was broken English. Knowing what a creole is lets an advisor describe Pidgin accurately, as a language. It also explains why Second Language Studies takes creoles seriously: they show language contact and learning at the scale of a whole community.",
+      "sayIt": "A creole isn't a broken version of anything. It's a full language that grew up when people from many backgrounds needed a common tongue and their children made it their own.",
+      "misconceptions": [
+        {
+          "myth": "A creole is a simplified or corrupted version of English or French.",
+          "reality": "A creole takes most of its words from a lexifier but has its own sound system and grammar, including distinctions the lexifier lacks. Knowing English does not let you speak Jamaican Creole."
+        },
+        {
+          "myth": "The Pidgin spoken in Hawaiʻi is a pidgin.",
+          "reality": "Linguists classify it as a creole, Hawaiʻi Creole, because it has been the first language of people born in the islands for generations. The everyday name stuck from its plantation origins."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pidgin",
+          "def": "A reduced contact language used between groups with no language in common. It has no native speakers."
+        },
+        {
+          "term": "creole",
+          "def": "A full natural language that developed from contact among several languages and is the mother tongue of a community."
+        },
+        {
+          "term": "lexifier",
+          "def": "The language that supplies most of a pidgin's or creole's vocabulary, such as English for Tok Pisin or French for Haitian Creole."
+        },
+        {
+          "term": "substrate",
+          "def": "The languages of the less powerful groups in a contact setting, which often shape a creole's grammar and sounds."
+        }
+      ],
+      "people": [
+        "Derek Bickerton",
+        "Salikoko Mufwene",
+        "Michel DeGraff",
+        "Jeff Siegel"
+      ],
+      "sources": [
+        {
+          "cite": "Bickerton, D. (1981). Roots of language. Karoma.",
+          "year": 1981,
+          "kind": "book"
+        },
+        {
+          "cite": "DeGraff, M. (2005). Linguists' most dangerous myth: The fallacy of Creole Exceptionalism. Language in Society, 34(4), 533–591.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0047404505050207"
+        },
+        {
+          "cite": "Siegel, J. (2008). The emergence of pidgin and creole languages. Oxford University Press.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.1093/oso/9780199216666.001.0001"
+        }
+      ],
+      "prereqs": [
+        "language-variation"
+      ],
+      "related": [
+        "hawaii-creole-pidgin",
+        "creole-continuum",
+        "innatism-universal-grammar",
+        "crosslinguistic-influence"
+      ],
+      "hawaii": "Hawaiʻi is a central case. On the sugar plantations, workers who spoke Hawaiian, Cantonese, Portuguese, Japanese and other languages first shared a pidgin form of Hawaiian, then an English-based pidgin. Island-born children made that the creole now called Pidgin. Bickerton drew much of his bioprogram evidence from its speakers.",
+      "confidence": "high"
+    },
+    {
+      "id": "hawaii-creole-pidgin",
+      "strand": "society",
+      "title": "Hawaiʻi Creole, the Language Called Pidgin",
+      "aka": [
+        "Pidgin",
+        "Hawaiʻi Creole English",
+        "HCE"
+      ],
+      "tier": "core",
+      "order": 11,
+      "gist": "What Hawaiʻi calls Pidgin is a creole: a full language born on the plantations, with mostly English words and a grammar of its own.",
+      "explain": [
+        "From the mid-1800s into the early 1900s, sugar plantations brought workers to Hawaiʻi from China, Portugal, Japan, Korea, the Philippines and elsewhere, to work alongside Hawaiians. With no shared language, they first got by with pidgins, simplified contact languages with no native speakers. One early pidgin drew its words from Hawaiian, a later one from English. When children born in Hawaiʻi grew up using the English-based pidgin as their main language, it expanded into a creole, a complete native language.",
+        "Most of the vocabulary comes from English, the lexifier (the language that supplies the words). The grammar does not. Linguists such as Kent Sakoda and Jeff Siegel trace many patterns to the languages the plantation generation spoke. \"Stay\" marks location and ongoing action, much like Portuguese estar. \"Get\" means both \"have\" and \"there is\", as one verb does in Cantonese. Words like pau (finished) come straight from Hawaiian.",
+        "Where creole grammar comes from is a live debate, and Hawaiʻi is at its center. Derek Bickerton argued that children built the creole in one generation from an inborn blueprint, his language bioprogram hypothesis. Later archival work found a slower emergence and more influence from the parents' languages, and few creolists now accept the strong version. Bickerton's claim still made creoles matter to anyone asking how language works.",
+        "Pidgin today is a first language for many people raised in Hawaiʻi, heard in homes and used in comedy, poetry and fiction. Many speakers shift between Pidgin and English depending on the setting. Charlene Sato documented both the language and the discrimination its speakers faced."
+      ],
+      "example": "Take negation. In Pidgin, \"I neva eat\" means \"I didn't eat\", not \"I never eat\": neva marks the past negative. \"Nomo rice\" means \"There isn't any rice\". \"She no like go\" means \"She doesn't want to go\". Each negative has its own job, and speakers agree on which one fits where. A newcomer who mixes them up sounds wrong to local ears. A language you can get wrong is a language with rules.",
+      "whyItMatters": "Many students you advise grew up speaking Pidgin and were told it was bad English. Knowing it is a rule-governed language with a documented history lets you treat it as a resource. It is also the department's home example of language contact, identity and prejudice.",
+      "sayIt": "Pidgin isn't broken English. It's a creole, a full language with its own grammar that grew up on the plantations here. Linguists study it the same way they study French or Japanese.",
+      "misconceptions": [
+        {
+          "myth": "Pidgin is just English spoken carelessly.",
+          "reality": "Pidgin has its own sounds, vocabulary and grammar rules, and speakers notice when those rules are broken. It shares most of its words with English, much as English shares many words with French."
+        },
+        {
+          "myth": "Since it is called Pidgin, linguists classify it as a pidgin.",
+          "reality": "The name stuck from the plantation era. A pidgin has no native speakers. Hawaiʻi's Pidgin has been children's first language for generations, which makes it a creole. Linguists call it Hawaiʻi Creole."
+        }
+      ],
+      "terms": [
+        {
+          "term": "lexifier",
+          "def": "The language that supplies most of the vocabulary of a pidgin or creole. For Hawaiʻi Creole, that is English."
+        },
+        {
+          "term": "substrate",
+          "def": "The languages spoken by the community that created a creole, which often shape its grammar and sounds. In Hawaiʻi these include Hawaiian, Cantonese and Portuguese."
+        },
+        {
+          "term": "language bioprogram hypothesis",
+          "def": "Bickerton's claim that children create creole grammar from an innate blueprint when the language around them is too limited. The strong version is widely doubted today."
+        }
+      ],
+      "people": [
+        "Charlene Sato",
+        "Kent Sakoda",
+        "Jeff Siegel",
+        "Derek Bickerton"
+      ],
+      "sources": [
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Sato, C. J. (1985). Linguistic inequality in Hawaii: The post-creole dilemma. In N. Wolfson & J. Manes (Eds.), Language of inequality (pp. 255–272). Mouton.",
+          "year": 1985,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1515/9783110857320.255"
+        },
+        {
+          "cite": "Bickerton, D. (1981). Roots of language. Karoma.",
+          "year": 1981,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "pidgins-and-creoles"
+      ],
+      "related": [
+        "creole-continuum",
+        "pidgin-in-hawaii-schools",
+        "language-attitudes-prestige",
+        "descriptive-vs-prescriptive-grammar"
+      ],
+      "hawaii": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "confidence": "high"
+    },
+    {
+      "id": "world-englishes-three-circles",
+      "strand": "society",
+      "title": "World Englishes and the Three Circles",
+      "tier": "core",
+      "order": 14,
+      "gist": "Braj Kachru mapped English into Inner, Outer and Expanding Circles and argued that varieties like Indian and Nigerian English are legitimate Englishes with their own norms.",
+      "explain": [
+        "English no longer belongs to a few countries. In 1985 Braj Kachru offered a simple map. The Inner Circle holds places where English is the main first language, such as the United States, Britain and Australia. The Outer Circle holds former colonies where English has official, everyday roles alongside other languages, such as India, Nigeria, Singapore and the Philippines. The Expanding Circle holds countries where English is learned mainly as a foreign language, such as China, Japan and Brazil.",
+        "The map came with an argument. Kachru called the Inner Circle norm-providing, the Outer Circle norm-developing and the Expanding Circle norm-dependent. His point was that Outer Circle varieties are not failed attempts at British or American English. They have been nativized, reshaped by local languages and needs, and they have their own educated speakers, literature and dictionaries. Hence the plural: world Englishes. Randolph Quirk disagreed, arguing that learners everywhere are best served by a single standard.",
+        "Most of the field sided with Kachru on legitimacy, and the model is still where discussion starts. Its limits are well known. It sorts by nation and colonial history, not by what individual people do with English. It cannot place a Dutch engineer who uses English all day, or a multilingual migrant. And it still puts the Inner Circle in the middle. Later work on English as a lingua franca grew partly out of those gaps."
+      ],
+      "example": "An Indian manager emails that Friday's meeting has been \"preponed\" to Thursday. A sign in a Manila mall points to the \"comfort room\". Neither is a mistake. \"Prepone\" (the opposite of postpone) and \"comfort room\" (restroom) are established words in Indian and Philippine English, used by educated speakers and printed in newspapers. A British reader may need a second to adjust, just as an American does on meeting \"fortnight\".",
+      "whyItMatters": "Your students will teach, and be taught by, speakers of many Englishes. The model gives you words to explain why a Singaporean or Filipino classmate may not be a learner of English at all, and why \"which English?\" is a real question in every teaching job.",
+      "sayIt": "There isn't one English, there are many. Indian English and Nigerian English aren't broken versions of British English. They're varieties with their own norms, the same way American English became one.",
+      "misconceptions": [
+        {
+          "myth": "English in India or Nigeria is learner English that has not yet reached the standard.",
+          "reality": "These are stable varieties with their own histories, norms and speakers, many of whom use English from childhood. Differences from British or American usage are features of the variety, not errors."
+        },
+        {
+          "myth": "The Three Circles rank how well people speak English.",
+          "reality": "The circles describe how English arrived in a country and what roles it plays there. They say nothing about any one person's ability. An Expanding Circle user can be far more skilled than an Inner Circle one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "norm-providing",
+          "def": "Kachru's label for the Inner Circle, whose usage has traditionally been treated as the model for everyone else."
+        },
+        {
+          "term": "norm-developing",
+          "def": "Kachru's label for the Outer Circle, where local standards of English are taking shape and gaining acceptance."
+        },
+        {
+          "term": "norm-dependent",
+          "def": "Kachru's label for the Expanding Circle, where learners have traditionally looked to Inner Circle models for correctness."
+        },
+        {
+          "term": "nativization",
+          "def": "The process by which English takes on local sounds, words, grammar and ways of speaking as a community makes it its own."
+        }
+      ],
+      "people": [
+        "Braj Kachru",
+        "Randolph Quirk"
+      ],
+      "sources": [
+        {
+          "cite": "Kachru, B. B. (1985). Standards, codification and sociolinguistic realism: The English language in the outer circle. In R. Quirk & H. G. Widdowson (Eds.), English in the world: Teaching and learning the language and literatures. Cambridge University Press.",
+          "year": 1985,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Quirk, R. (1990). Language varieties and standard language. English Today, 6(1), 3–10.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0266078400004454"
+        },
+        {
+          "cite": "Jenkins, J. (2015). Global Englishes: A resource book for students (3rd ed.). Routledge.",
+          "year": 2015,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-variation"
+      ],
+      "related": [
+        "english-as-lingua-franca",
+        "native-speakerism",
+        "standard-language-ideology",
+        "pronunciation-intelligibility-principle"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "english-as-lingua-franca",
+      "strand": "society",
+      "title": "English as a Lingua Franca",
+      "aka": [
+        "ELF",
+        "Global Englishes"
+      ],
+      "tier": "core",
+      "order": 15,
+      "gist": "English is now used worldwide between people who share no first language, and ELF research asks what makes that talk work and whose norms teaching should follow.",
+      "explain": [
+        "A lingua franca is a contact language used between people who do not share a first language. English plays that role in business, science, aviation, tourism and universities, and people who learned it as an additional language are generally estimated to outnumber those who grew up with it. Researchers of English as a lingua franca (ELF), such as Jennifer Jenkins, Barbara Seidlhofer and Anna Mauranen, study that talk directly instead of treating it as flawed native English.",
+        "Jenkins recorded learners from different language backgrounds and tracked which pronunciation features actually caused breakdowns. Her Lingua Franca Core listed the ones that mattered, including most consonant sounds, vowel length, consonant clusters at the start of words, and stress on the key word in a phrase. Features that many courses spend hours on, like the \"th\" sounds and reduced vowels, rarely caused trouble. Corpora of recorded ELF speech then showed speakers cooperating skillfully: rephrasing, checking, and adjusting to each other.",
+        "The field has changed its own mind. Early work looked for a describable variety with a core. Researchers now see ELF as flexible practice among multilingual people, shaped anew by whoever is in the room. \"Global Englishes\" is the umbrella term that joins ELF with world Englishes research. The teaching implication is to aim for intelligibility and adaptability, and to expose learners to many accents.",
+        "Critics raise fair points. Many learners want a native-like model, and that is their choice to make. Major tests and textbooks still reward standard norms. Describing what works in ELF talk does not by itself tell teachers what to teach. Most scholars now treat ELF findings as a reason to widen goals, not to ban native models."
+      ],
+      "example": "Picture a video call among engineers from Germany, Korea and Brazil. One says, \"I sink we should discuss about the informations tomorrow.\" Nobody blinks. The meaning is clear and the meeting moves on. Trouble starts when a visiting American says the plan is \"a whole new ball game\" and that they should \"touch base offline\". Two people quietly look up the idioms. In this room, the native speaker is the one who is hardest to understand.",
+      "whyItMatters": "Many of your graduates' future students will use English mostly with other non-native speakers. ELF gives you a research-based reason to tell students that being clear and flexible matters more than sounding American, while being honest that tests and employers may still expect standard forms.",
+      "sayIt": "A lot of people who learn English will mostly use it with others who learned it too. So the real goal is to be understood by all kinds of listeners, not to pass for an American.",
+      "misconceptions": [
+        {
+          "myth": "ELF means anything goes, so accuracy stops mattering.",
+          "reality": "ELF research shows that some features matter a great deal for being understood. It shifts the test from \"would a native speaker say this?\" to \"does this work for my listeners?\" That is a demanding standard of its own."
+        },
+        {
+          "myth": "ELF is a simplified variety of English that can be taught in place of standard English.",
+          "reality": "Researchers no longer describe ELF as one variety. It is a way of using English that shifts with the people involved. What can be taught is awareness, accommodation skills and intelligible pronunciation."
+        }
+      ],
+      "terms": [
+        {
+          "term": "lingua franca",
+          "def": "A language used for communication between people who do not share a first language."
+        },
+        {
+          "term": "Lingua Franca Core",
+          "def": "Jenkins's list of pronunciation features that her data suggested are needed for mutual intelligibility among non-native speakers of English."
+        },
+        {
+          "term": "accommodation",
+          "def": "Adjusting your speech to your listener, for example by slowing down, rephrasing or avoiding idioms."
+        },
+        {
+          "term": "Global Englishes",
+          "def": "An umbrella term for research on world Englishes, English as a lingua franca, and the worldwide spread and diversity of English."
+        }
+      ],
+      "people": [
+        "Jennifer Jenkins",
+        "Barbara Seidlhofer",
+        "Anna Mauranen"
+      ],
+      "sources": [
+        {
+          "cite": "Jenkins, J. (2000). The phonology of English as an international language. Oxford University Press.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Seidlhofer, B. (2011). Understanding English as a lingua franca. Oxford University Press.",
+          "year": 2011,
+          "kind": "book"
+        },
+        {
+          "cite": "Jenkins, J., Cogo, A., & Dewey, M. (2011). Review of developments in research into English as a lingua franca. Language Teaching, 44(3), 281–315.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444811000115"
+        }
+      ],
+      "prereqs": [
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "pronunciation-intelligibility-principle",
+        "native-speakerism",
+        "clil-emi",
+        "superdiversity-globalization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "linguistic-imperialism",
+      "strand": "society",
+      "title": "Linguistic Imperialism",
+      "tier": "core",
+      "order": 16,
+      "gist": "Robert Phillipson argued that English did not spread by accident: its dominance is kept in place by unequal power, and the English teaching profession helps maintain it.",
+      "explain": [
+        "The usual story says English spread because it is useful, and that teaching it is simple generosity. In 1992 Robert Phillipson told a different story. He argued that the dominance of English is built and kept up by inequalities between English and other languages: more money, more school hours, more prestige. Governments and agencies in Britain and the United States promoted English teaching abroad as policy, and a profitable industry of textbooks, tests and teachers grew around it.",
+        "Phillipson named five beliefs that he traced to a 1961 conference at Makerere, Uganda, and called them fallacies: English is best taught only in English, the ideal teacher is a native speaker, the earlier the better, the more the better, and using other languages lowers standards. Each belief, he argued, lacks solid evidence and steers jobs and money toward countries like Britain and the United States while pushing local languages and local teachers aside.",
+        "Critics said the thesis treats people as passive. Parents and governments often choose English for sound reasons. Suresh Canagarajah showed teachers and students in Sri Lanka reshaping English to their own purposes, and Alastair Pennycook stressed that English, though never neutral, gets taken up and remade locally. Most scholars now hold both points: power shaped the spread of English, and people make English their own. How to weigh structure against choice is still argued."
+      ],
+      "example": "Picture a ministry of education that moves all schooling into English from first grade. A foreign-funded project supplies the textbooks, and visiting native-speaker advisers train the teachers. Children who speak another language at home now meet reading and math in a language they do not know. Phillipson would ask who gains: the publishers, the advisers, and families already fluent in English. A critic would add that many parents asked for this.",
+      "whyItMatters": "Your department trains English teachers, and many will work abroad. This idea asks them to see that the job has a politics. It also helps explain where the field's suspicion of English-only rules and native-speaker hiring preferences comes from.",
+      "sayIt": "English didn't spread just because it's handy. Governments and industries pushed it, and that had costs for other languages. Good teachers know that history and still help people get the English they want.",
+      "misconceptions": [
+        {
+          "myth": "Linguistic imperialism means teaching English is wrong.",
+          "reality": "Phillipson's target is a system of unequal resources and unexamined beliefs, not individual teachers or learners. The practical lesson is to teach English in ways that add to people's languages instead of replacing them."
+        },
+        {
+          "myth": "English spread simply because people freely chose it.",
+          "reality": "Choice is real, but choices are made inside conditions someone built: which language schools use, which one jobs and exams demand. Both the pressure and the choosing are part of the story."
+        }
+      ],
+      "terms": [
+        {
+          "term": "linguistic imperialism",
+          "def": "Phillipson's term for the dominance of one language being established and maintained through structural and cultural inequalities between it and other languages."
+        },
+        {
+          "term": "monolingual fallacy",
+          "def": "The belief that English is best taught entirely through English, with learners' other languages kept out of the classroom."
+        },
+        {
+          "term": "native speaker fallacy",
+          "def": "The belief that the ideal teacher of English is a native speaker."
+        },
+        {
+          "term": "appropriation",
+          "def": "Taking up a dominant language and reshaping it for local purposes and identities."
+        }
+      ],
+      "people": [
+        "Robert Phillipson",
+        "Alastair Pennycook",
+        "Suresh Canagarajah"
+      ],
+      "sources": [
+        {
+          "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.",
+          "year": 1992,
+          "kind": "book"
+        },
+        {
+          "cite": "Canagarajah, A. S. (1999). Resisting linguistic imperialism in English teaching. Oxford University Press.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Pennycook, A. (1994). The cultural politics of English as an international language. Longman.",
+          "year": 1994,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "linguistic-human-rights",
+        "critical-applied-linguistics",
+        "l1-use-in-the-classroom",
+        "decolonial-southern-perspectives"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "native-speakerism",
+      "strand": "society",
+      "title": "Native-Speakerism and the Native Speaker Idea",
+      "tier": "core",
+      "order": 17,
+      "gist": "Native-speakerism is the belief that native speakers are the best models and teachers of a language, built on a category that turns out to be surprisingly hard to define.",
+      "explain": [
+        "Who is a native speaker? The everyday answer is someone who learned the language from birth. Now try real cases. A woman raised in Singapore with English at home and school. A man who spoke Korean until age six and has used only English since. A child raised with two languages. Each definition (early start, proficiency, identity, acceptance by others) sorts these people differently. Alan Davies concluded that the native speaker is both myth and reality: a real social category with blurry edges.",
+        "Adrian Holliday coined native-speakerism for the belief, widespread in English teaching, that native-speaker teachers stand for the best of both the language and how to teach it. The belief shapes hiring, pay and whose accent counts as the model. It also tracks race and nationality: who gets treated as a native speaker often depends on looks, name and passport more than on language.",
+        "Scholars offered better tools. Ben Rampton proposed replacing the single label with three questions: expertise (how well you use the language), affiliation (how attached you feel to it) and inheritance (whether you were born into it). Vivian Cook argued that people who use a second language should be judged as successful multilingual users, not as failed native speakers. For teaching, what matters is training and skill in the language, and neither comes with a birthplace.",
+        "The labels themselves are debated. Some scholars want to drop \"native\" and \"non-native\" because the terms keep the hierarchy alive. Others keep them, since discrimination is hard to fight without naming who it targets. Research on second language acquisition still often uses native-speaker groups as a baseline, a habit that is increasingly questioned."
+      ],
+      "example": "A language school abroad posts a job for \"native speakers only\". Two people apply. One is a Filipina teacher with a master's degree in TESOL, ten years of experience and English since childhood. The other is a 22-year-old American backpacker with no training. The school interviews the American. Nothing about language or teaching skill explains that choice. The ad's category did the sorting before anyone looked at qualifications.",
+      "whyItMatters": "As job officer you will read ads that ask for native speakers and advise students who fear they are not \"native enough\" to teach. This concept lets you name the bias, point students to their real qualifications, and prepare them for a market that still discriminates.",
+      "sayIt": "Being born into a language doesn't make someone a good teacher of it. What counts is how well you know the language and how well you teach. \"Native speaker\" is a much fuzzier label than it sounds.",
+      "misconceptions": [
+        {
+          "myth": "Native speakers make the best language teachers.",
+          "reality": "Teaching takes training, knowledge about the language and skill in explaining it. Teachers who learned the language themselves bring strengths too: they know the learner's road firsthand and model an achievable goal."
+        },
+        {
+          "myth": "Everyone is clearly either a native speaker or not.",
+          "reality": "Bilingual childhoods, migration, language shift and Outer Circle Englishes produce many people who fit no simple definition. In practice the label often follows race, name or passport."
+        }
+      ],
+      "terms": [
+        {
+          "term": "native-speakerism",
+          "def": "Holliday's term for the ideology that native-speaker teachers represent the ideals of both the language and the way it should be taught."
+        },
+        {
+          "term": "expertise",
+          "def": "In Rampton's scheme, what a person can actually do with a language. It is learned, partial and open to assessment."
+        },
+        {
+          "term": "affiliation",
+          "def": "In Rampton's scheme, a person's felt attachment to a language, whether or not they grew up with it."
+        },
+        {
+          "term": "inheritance",
+          "def": "In Rampton's scheme, being born into a family or community associated with a language."
+        }
+      ],
+      "people": [
+        "Adrian Holliday",
+        "Ben Rampton",
+        "Alan Davies",
+        "Vivian Cook"
+      ],
+      "sources": [
+        {
+          "cite": "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4), 385–387.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/ccl030"
+        },
+        {
+          "cite": "Rampton, M. B. H. (1990). Displacing the 'native speaker': Expertise, affiliation, and inheritance. ELT Journal, 44(2), 97–101.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/44.2.97"
+        },
+        {
+          "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2).",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587717"
+        },
+        {
+          "cite": "Davies, A. (2003). The native speaker: Myth and reality. Multilingual Matters.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853596247"
+        }
+      ],
+      "prereqs": [
+        "standard-language-ideology",
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "nnest-movement",
+        "monolingual-bias-multicompetence",
+        "raciolinguistics",
+        "english-as-lingua-franca"
+      ],
+      "hawaii": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-policy-planning",
+      "strand": "society",
+      "title": "Language Policy and Planning",
+      "aka": [
+        "LPP"
+      ],
+      "tier": "core",
+      "order": 19,
+      "gist": "Language policy and planning studies how governments, schools, families and communities try to shape which languages are used, how they are written, and who learns them.",
+      "explain": [
+        "Every society makes decisions about language, on purpose or by habit. Early scholars such as Einar Haugen studied deliberate efforts by governments, like building a standard written Norwegian. The field came to sort those efforts into three types. Status planning decides what a language is used for: official language, language of courts or schools. Corpus planning works on the language itself: spelling, new vocabulary, dictionaries, a standard grammar. Acquisition planning, added by Robert Cooper, decides who learns the language and how.",
+        "Later work widened the view from plans on paper to what actually happens. Bernard Spolsky describes a community's language policy as three parts: practices (what people really do), beliefs (what they think about languages) and management (anyone's attempt to change the other two). The parts often disagree. A law can declare a language official while families keep shifting away from it, and a school with no written policy still has one in its daily habits.",
+        "Policy also has layers. Thomas Ricento and Nancy Hornberger compared it to an onion: national laws on the outside, then institutions, with teachers at the center. A teacher who lets students brainstorm in their home language, or forbids it, is making language policy. Current research looks hard at this unofficial level, including tests, signs and family rules, and asks whose interests each policy serves."
+      ],
+      "example": "Ireland shows all three types, and the gap Spolsky describes. Irish is the first official language under the constitution (status). The state published an official standard for spelling and grammar (corpus). Irish is a required school subject (acquisition). Yet outside school, most daily life in Ireland still runs in English. Management pulled one way for generations while practices largely went another. Planning matters, and it cannot do the job alone.",
+      "whyItMatters": "Placement rules, language requirements, English-only classroom habits and which languages a university offers are all language policy. Seeing them that way helps you explain to students that such rules were chosen by someone, and can be questioned and changed.",
+      "sayIt": "Language policy isn't only laws. It's any decision about which language gets used where, including a teacher's classroom rules and what your family speaks at dinner.",
+      "misconceptions": [
+        {
+          "myth": "Language policy is whatever the government writes into law.",
+          "reality": "Written laws are one part. Spolsky's model adds what people actually do and believe. Unwritten habits, such as a workplace where only English feels acceptable, can be stronger than any statute."
+        },
+        {
+          "myth": "Once a language is made official, it is safe.",
+          "reality": "Official status helps, but languages live through daily use and through children learning them. Without acquisition planning and community practice, status alone changes little."
+        }
+      ],
+      "terms": [
+        {
+          "term": "status planning",
+          "def": "Decisions about the roles a language plays, such as official language or language of schooling."
+        },
+        {
+          "term": "corpus planning",
+          "def": "Work on the form of a language itself: writing system, spelling, vocabulary and standard grammar."
+        },
+        {
+          "term": "acquisition planning",
+          "def": "Efforts to increase the number of users of a language, mainly through teaching it."
+        },
+        {
+          "term": "language management",
+          "def": "Spolsky's term for any deliberate attempt by a person or group to change other people's language practices or beliefs."
+        }
+      ],
+      "people": [
+        "Einar Haugen",
+        "Robert Cooper",
+        "Bernard Spolsky",
+        "Thomas Ricento",
+        "Nancy Hornberger"
+      ],
+      "sources": [
+        {
+          "cite": "Cooper, R. L. (1989). Language planning and social change. Cambridge University Press.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Spolsky, B. (2004). Language policy. Cambridge University Press.",
+          "year": 2004,
+          "kind": "book"
+        },
+        {
+          "cite": "Ricento, T. K., & Hornberger, N. H. (1996). Unpeeling the onion: Language planning and policy and the ELT professional. TESOL Quarterly, 30(3), 401–427.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587691"
+        }
+      ],
+      "prereqs": [
+        "language-ideologies"
+      ],
+      "related": [
+        "orientations-language-planning",
+        "family-language-policy",
+        "us-bilingual-education-policy",
+        "indigenous-language-rights-policy"
+      ],
+      "hawaii": "Hawaiʻi shows all three types. The state constitution makes English and Hawaiian the official languages (status). Modern written Hawaiian marks the ʻokina and kahakō (corpus). Ka Papahana Kaiapuni, the public schools' Hawaiian immersion program, teaches through the language (acquisition).",
+      "confidence": "high"
+    },
+    {
+      "id": "critical-applied-linguistics",
+      "strand": "society",
+      "title": "Critical Applied Linguistics",
+      "tier": "core",
+      "order": 22,
+      "gist": "Critical applied linguistics holds that language teaching, testing and policy are never neutral, and asks how each one upholds or challenges inequality.",
+      "explain": [
+        "\"Critical\" here does not mean negative, and it means more than thinking carefully. It draws on critical theory and related traditions, which ask how power and inequality are built into everyday arrangements. Alastair Pennycook, who gave the approach its name and fullest statement, argued that applied linguistics had treated teaching, testing and policy as technical problems. A critical approach asks a further question of each one: who benefits, who is left out, and what could be different?",
+        "Two habits define it. The first is linking the small to the large: a classroom exchange, a test item or a textbook picture is read against class, race, gender, colonial history and the economy. The second is what Pennycook calls problematizing practice, a steady refusal to take categories for granted, one's own included. Terms like \"native speaker\", \"standard English\" and \"proficiency\" get examined as human decisions with consequences.",
+        "The approach is a family of projects: critical pedagogy, critical language testing, critical discourse analysis, critical work on language policy. Critics such as Henry Widdowson objected that it brings a political agenda into scholarship and risks finding the oppression it sets out to find. Pennycook's answer is that no position is neutral, so it is better to state yours and test it. Many once-marginal critical questions are now mainstream, though how activist research should be remains disputed."
+      ],
+      "example": "Take a university English placement test. A conventional review asks whether it is reliable and whether it predicts success in courses. A critical review asks more. Who decided what counts as academic English? Which students are placed into extra courses that cost tuition and carry no credit toward a degree? Do those students come mostly from certain countries or schools? Both sets of questions are legitimate. The second set is the one that tends to go unasked.",
+      "whyItMatters": "Advising is full of gatekeeping: placement, prerequisites, test scores, who counts as proficient. This perspective trains you to ask who a rule serves and who pays for it. It also explains the vocabulary of power and equity that students will meet in many Second Language Studies courses.",
+      "sayIt": "No test, textbook or language rule is neutral. Somebody designed it, and it works better for some people than for others. Critical applied linguistics is the habit of asking who.",
+      "misconceptions": [
+        {
+          "myth": "Critical means being negative about language teaching.",
+          "reality": "The word points to critical theory's concern with power, not to fault-finding. The aim is to improve practice by asking who it serves, and that includes questioning one's own assumptions."
+        },
+        {
+          "myth": "Ordinary applied linguistics is neutral, and the critical kind adds politics.",
+          "reality": "Critical scholars argue that choosing what to teach, test and measure always carries values. An approach that claims neutrality still has a politics. It just does not state it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "problematizing practice",
+          "def": "Pennycook's phrase for continually questioning the assumptions and categories of the field, including one's own."
+        },
+        {
+          "term": "critical theory",
+          "def": "A tradition of social thought that examines how power and inequality are produced and kept in place, with the aim of changing them."
+        },
+        {
+          "term": "gatekeeping",
+          "def": "Using language requirements or tests to control who gets access to education, jobs or citizenship."
+        }
+      ],
+      "people": [
+        "Alastair Pennycook",
+        "Henry Widdowson"
+      ],
+      "sources": [
+        {
+          "cite": "Pennycook, A. (1990). Towards a critical applied linguistics for the 1990s. Issues in Applied Linguistics, 1(1).",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.5070/l411004991"
+        },
+        {
+          "cite": "Pennycook, A. (2001). Critical applied linguistics: A critical introduction. Lawrence Erlbaum Associates.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Pennycook, A. (2021). Critical applied linguistics: A critical re-introduction (2nd ed.). Routledge.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-ideologies",
+        "linguistic-imperialism"
+      ],
+      "related": [
+        "critical-language-pedagogy",
+        "critical-language-testing",
+        "raciolinguistics",
+        "research-paradigms"
+      ],
+      "hawaii": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "language-variation--1",
+      "concept": "language-variation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'I don't have an accent, but my roommate from Texas does.' What would a sociolinguist say?",
+      "answer": "Everyone has an accent, because an accent is simply a pattern of pronunciation. The student's own sounds neutral to them because it is familiar, or matches what they hear from people in authority. Neither accent is more correct. They are two equally systematic ways of pronouncing English.",
+      "points": [
+        "An accent is a pronunciation pattern, so everyone has one",
+        "'No accent' means a familiar or powerful accent",
+        "Neither is more correct or more systematic"
+      ]
+    },
+    {
+      "id": "language-variation--2",
+      "concept": "language-variation",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each term to what it covers.",
+      "pairs": [
+        [
+          "Dialect",
+          "A regional or social variety with its own grammar, words and sounds"
+        ],
+        [
+          "Accent",
+          "The pronunciation pattern alone"
+        ],
+        [
+          "Register",
+          "Language shaped by a type of situation or job"
+        ],
+        [
+          "Style",
+          "One speaker's shifts between careful and casual speech"
+        ]
+      ],
+      "why": "Dialect is the whole package for a group. Accent is only its sound. Register goes with a kind of activity, and style is what one person does from moment to moment."
+    },
+    {
+      "id": "language-variation--3",
+      "concept": "language-variation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records the same ten nurses twice: chatting in the break room, then presenting at a staff meeting. Every nurse says 'workin' more often in the break room and 'working' more often in the meeting. What does this pattern best illustrate?",
+      "choices": [
+        "Dialect difference: the nurses come from two regional groups",
+        "Register: nursing has its own technical vocabulary",
+        "Style shifting: the same speakers vary with the formality of the setting",
+        "Random error: people's speech gets sloppy when they relax"
+      ],
+      "answer": 2,
+      "why": "The speakers stay the same and only the situation changes, so this is style. It is not random, because every nurse shifts in the same direction, which is exactly the kind of orderly variation Labov found in the department stores."
+    },
+    {
+      "id": "language-variation--4",
+      "concept": "language-variation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Labov's department store study showed that pronunciation differences between social groups are essentially random.",
+      "answer": false,
+      "why": "It showed the opposite. Use of r rose in step with the status of the store and with how carefully the clerk was speaking. Variation turned out to be patterned and predictable."
+    },
+    {
+      "id": "language-variation--5",
+      "concept": "language-variation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "From a linguist's point of view, the standard variety of a language is itself a dialect.",
+      "answer": true,
+      "why": "The standard is one variety among others, with social power behind it. People tend to think 'dialect' means everything except the standard, but that reflects status, not structure."
+    },
+    {
+      "id": "difference-not-deficit--1",
+      "concept": "difference-not-deficit",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A kindergarten teacher reports that a child 'has no language' because he answers her questions with one word or silence. What would Labov and Heath each tell her to check first?",
+      "answer": "Labov: check the situation. Children who say little to an unfamiliar adult in a test-like setting may talk fluently and logically with friends. Heath: check the kind of question. If his home rarely uses known-answer questions, his silence reflects unfamiliar rules for talk, not missing language.",
+      "points": [
+        "Silence with a strange adult is not evidence of no language",
+        "Observe the child with peers or family",
+        "Known-answer questions may be unfamiliar from home"
+      ]
+    },
+    {
+      "id": "difference-not-deficit--2",
+      "concept": "difference-not-deficit",
+      "type": "mcq",
+      "difficulty": 1,
+      "prompt": "Which statement expresses the deficit view that Labov argued against?",
+      "choices": [
+        "Non-standard varieties follow consistent rules of their own",
+        "Non-standard speech is a thin, illogical version of real language",
+        "Schools reward one community's ways of using language",
+        "Children talk differently to strangers than to friends"
+      ],
+      "answer": 1,
+      "why": "The deficit view treats the child's variety as lacking grammar and logic. The other three statements are all parts of the difference view that Labov and Heath built."
+    },
+    {
+      "id": "difference-not-deficit--3",
+      "concept": "difference-not-deficit",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district screens five-year-olds with a vocabulary test built around picture books and labels half the children from one neighborhood 'language delayed.' Which response best applies the difference view?",
+      "choices": [
+        "Enroll the children in extra drills so they catch up on basic language",
+        "Advise parents to stop using the home variety with their children",
+        "Ask whether the test measures language or familiarity with one kind of home talk",
+        "Drop instruction in school language, since every variety is equal"
+      ],
+      "answer": 2,
+      "why": "The difference view first questions the measure. It does not conclude that school language should go untaught, which is the misreading in the last choice, and it rejects the first two because they assume the children lack language."
+    },
+    {
+      "id": "difference-not-deficit--4",
+      "concept": "difference-not-deficit",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Scholars who take the difference view generally oppose teaching standard written English in school.",
+      "answer": false,
+      "why": "Most want students to gain the standard. Their disagreement with the deficit view is about the starting point: build on the home variety, or treat it as an error to remove."
+    },
+    {
+      "id": "difference-not-deficit--5",
+      "concept": "difference-not-deficit",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "In Trackton, adults seldom asked children ___ questions, the kind where the asker already has the answer.",
+      "answers": [
+        "known-answer",
+        "known answer",
+        "known-information",
+        "known information",
+        "display",
+        "test"
+      ],
+      "why": "Teachers rely on these questions ('What color is this?'). Children who have rarely met them at home can find them odd, and their silence is easily mistaken for not knowing."
+    },
+    {
+      "id": "standard-language-ideology--1",
+      "concept": "standard-language-ideology",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent says, 'Standard English became the standard because it's the clearest and most logical form.' How would you respond, using this entry?",
+      "answer": "Standards are chosen by history, not merit. The variety of those who held power when schools, printing and dictionaries were set up got written down as correct. No dialect is more logical than another; double negatives are standard in other languages. The standard is useful, but its rank is social.",
+      "points": [
+        "Power and history select the standard",
+        "No variety is more logical than another",
+        "Useful is not the same as inherently better"
+      ]
+    },
+    {
+      "id": "standard-language-ideology--2",
+      "concept": "standard-language-ideology",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "According to the Milroys, where does a standard language come closest to actually existing?",
+      "choices": [
+        "In the everyday speech of educated people",
+        "In edited written texts",
+        "In the oldest surviving regional dialect",
+        "In the speech of national newsreaders"
+      ],
+      "answer": 1,
+      "why": "Speech always varies, even among the educated and on the news. Writing can be edited toward uniformity, so the standard is most nearly real on the page and remains an idea everywhere else."
+    },
+    {
+      "id": "standard-language-ideology--3",
+      "concept": "standard-language-ideology",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A call center in Manila tells new hires their English is 'full of errors' and must be 'neutralized,' though callers understand them without trouble. One trainee shrugs and says, 'I guess my English is just bad.' Which concept best names what her remark shows?",
+      "choices": [
+        "Covert prestige: hidden pride in a stigmatized local variety",
+        "Codification: fixing a variety's forms in grammars and dictionaries",
+        "Language subordination: accepting an institution's low ranking of one's own speech",
+        "Fossilization: errors that have become permanent in a learner's speech"
+      ],
+      "answer": 2,
+      "why": "Callers understand her, so the 'errors' are differences from a preferred variety. Her acceptance of the verdict is the outcome of the process Lippi-Green described. Covert prestige would show up as pride, not resignation."
+    },
+    {
+      "id": "standard-language-ideology--4",
+      "concept": "standard-language-ideology",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Linguists hold that the standard variety of a language is more systematic than its non-standard dialects.",
+      "answer": false,
+      "why": "All varieties are equally rule-governed. The standard differs in having been written down and backed by institutions, which makes its rules more visible, not more regular."
+    },
+    {
+      "id": "standard-language-ideology--5",
+      "concept": "standard-language-ideology",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A person can criticize standard language ideology and still support teaching standard written English.",
+      "answer": true,
+      "why": "The ideology is the belief that the standard is better in itself. Many scholars reject that belief and still want students to have the standard as a tool. Whether that goes far enough is the live debate."
+    },
+    {
+      "id": "language-ideologies--1",
+      "concept": "language-ideologies",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, 'Italian is just a more musical language than German.' Why would a linguistic anthropologist call that a language ideology, and what would they ask next?",
+      "answer": "It is a shared, common-sense belief that presents a social judgment as a fact about the language. Nothing measurable makes one language more musical. The belief ties a sound pattern to a picture of its speakers. The next questions are where the belief came from and whose standing it reflects or serves.",
+      "points": [
+        "It is a shared belief that feels like plain fact",
+        "It ties features of a language to ideas about its speakers",
+        "Ask where it comes from and whose interests it serves"
+      ]
+    },
+    {
+      "id": "language-ideologies--2",
+      "concept": "language-ideologies",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each remark to the process Irvine and Gal would see in it.",
+      "pairs": [
+        [
+          "'They talk slow because they think slow.'",
+          "Iconization"
+        ],
+        [
+          "'Everybody in this country speaks English.'",
+          "Erasure"
+        ],
+        [
+          "'Even among us, town talk beats country talk.'",
+          "Fractal recursivity"
+        ]
+      ],
+      "why": "Iconization reads a feature as a portrait of its speakers. Erasure leaves out whoever spoils the picture. Fractal recursivity reuses a ranking inside the very group it was first applied to."
+    },
+    {
+      "id": "language-ideologies--3",
+      "concept": "language-ideologies",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Korean American student says her cousins in Seoul speak 'real Korean' and hers is 'broken.' A minute later she says her little brother's Korean is 'way more broken' than hers. Which process best describes the second remark?",
+      "choices": [
+        "Erasure: she leaves out speakers who do not fit her picture",
+        "Iconization: she reads a speech feature as a sign of character",
+        "Covert prestige: she quietly values the stigmatized variety",
+        "Fractal recursivity: she reapplies the same ranking one level down"
+      ],
+      "answer": 3,
+      "why": "The real-versus-broken contrast first separates Seoul from the diaspora, then gets reused inside her own family. Copying a contrast to a new level is fractal recursivity. Nothing here shows hidden pride, so it is not covert prestige."
+    },
+    {
+      "id": "language-ideologies--4",
+      "concept": "language-ideologies",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In this field, calling a belief a 'language ideology' means the belief has been shown to be false.",
+      "answer": false,
+      "why": "The term covers any shared belief that connects language to social life, accurate or not. The trap is the everyday sense of 'ideology' as propaganda. Researchers ask what a belief does and whom it serves."
+    },
+    {
+      "id": "language-ideologies--5",
+      "concept": "language-ideologies",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The idea that languages are separate, countable things with clear borders can itself be studied as a language ideology.",
+      "answer": true,
+      "why": "Linguists have ideologies too. Recent work examines the field's own assumptions, and this one sits underneath debates about translanguaging and the native speaker."
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination--1",
+      "concept": "accent-bias-linguistic-discrimination",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An employer tells you, 'I can't put her on the front desk. Customers won't understand her accent.' Based on this entry, what would you want to find out before accepting that?",
+      "answer": "Whether she is actually hard to understand or only sounds different, since accent strength and intelligibility are separate. Whether the accent materially interferes with the job, which is the legal test. And whether the difficulty lies partly with listeners who expect trouble.",
+      "points": [
+        "A strong accent is not the same as low intelligibility",
+        "The legal test is material interference with the job",
+        "Listeners' expectations affect how much they understand"
+      ]
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination--2",
+      "concept": "accent-bias-linguistic-discrimination",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teaching assistant from India gets student comments saying he is 'impossible to understand.' A faculty observer finds his speech clear and his lessons well organized, and his students do as well on exams as other sections. Which reading fits the research best?",
+      "choices": [
+        "His errors have fossilized, so more instruction will not help",
+        "Listeners who expect a problem can hear one and understand less",
+        "A strong accent always lowers how much listeners understand",
+        "His students are showing covert prestige for their own variety"
+      ],
+      "answer": 1,
+      "why": "The observer and the exam results suggest he is intelligible. Listeners' expectations shape what they hear and how much they take in. The third choice confuses how strong an accent sounds with intelligibility, and the two are separate."
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination--3",
+      "concept": "accent-bias-linguistic-discrimination",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Researchers treat how strong an accent sounds and how well the speaker is understood as the same thing.",
+      "answer": false,
+      "why": "They are measured separately. Listeners often understand heavily accented speech fully. Treating 'has an accent' as 'is hard to understand' is the confusion that lets accent bias pass as a communication concern."
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination--4",
+      "concept": "accent-bias-linguistic-discrimination",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "John Baugh's term for guessing a caller's race or origin from their voice and treating them differently is linguistic ___.",
+      "answers": [
+        "profiling"
+      ],
+      "why": "The name echoes racial profiling on purpose. Baugh's phone calls to landlords showed that a voice alone is enough to trigger different treatment before anyone has met."
+    },
+    {
+      "id": "accent-bias-linguistic-discrimination--5",
+      "concept": "accent-bias-linguistic-discrimination",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "According to this entry, when may a U.S. employer lawfully weigh a worker's accent in a job decision?",
+      "choices": [
+        "When the accent materially interferes with doing the job",
+        "When the worker learned English after early childhood",
+        "When the job involves any contact with the public",
+        "When coworkers say they would prefer another accent"
+      ],
+      "answer": 0,
+      "why": "Accent is treated as closely tied to national origin, which Title VII protects. The test is material interference with the job itself. Public contact alone does not meet it, though Matsuda showed that courts often accept employers' claims too readily."
+    },
+    {
+      "id": "raciolinguistics--1",
+      "concept": "raciolinguistics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "In your own words, what do Flores and Rosa mean when they say the problem lies with the listening subject and not with the speaker?",
+      "answer": "Racialized speakers are often judged deficient even when their language matches what is praised in white speakers. So the judgment comes from how they are heard, a habit of perception built into institutions. Changing the speaker's language will not by itself remove it.",
+      "points": [
+        "The same language is judged differently depending on who is seen to be speaking",
+        "The listening habit lives in institutions, not only in individuals",
+        "Fixing the speaker's language does not fix the judgment"
+      ]
+    },
+    {
+      "id": "raciolinguistics--2",
+      "concept": "raciolinguistics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A bilingual Latina student born in California is placed in remedial English after a teacher writes that she 'lacks a strong language.' Her essays show the same sentence patterns as those of a white classmate who was placed in honors. What would Flores and Rosa say is happening?",
+      "choices": [
+        "She has conversational fluency but not yet academic language",
+        "Subtractive schooling has weakened both of her languages",
+        "She is being heard through ideas about who she is, not what she wrote",
+        "Her Spanish is interfering with the structure of her English"
+      ],
+      "answer": 2,
+      "why": "The writing is the same and the verdict differs, so the difference lies in the listening. The other three choices each look for a flaw in her language, which is exactly the move raciolinguistics questions."
+    },
+    {
+      "id": "raciolinguistics--3",
+      "concept": "raciolinguistics",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Flores and Rosa argue that schools should stop teaching standard English.",
+      "answer": false,
+      "why": "They do not oppose teaching it. They reject the promise that mastering it ends discrimination, and they want schools to examine how racialized students are heard. This is the most common misreading of their work."
+    },
+    {
+      "id": "raciolinguistics--4",
+      "concept": "raciolinguistics",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Rubin's experiment, students who saw the Asian lecturer's photo heard exactly the same recording as students who saw the white lecturer's photo.",
+      "answer": true,
+      "why": "That is the point of the design. Only the face changed, yet the reported accent and the comprehension scores changed with it."
+    },
+    {
+      "id": "raciolinguistics--5",
+      "concept": "raciolinguistics",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What is Flores and Rosa's main objection to telling students that their home language suits home and standard English suits school?",
+      "choices": [
+        "It gives home varieties too much time in the school day",
+        "It confuses students by mixing two grammars in one lesson",
+        "It assumes that home varieties have no grammar of their own",
+        "It still treats their speech as the thing to fix and overpromises"
+      ],
+      "answer": 3,
+      "why": "Appropriateness-based teaching respects home varieties in words, so the third choice is wrong. The objection is that it leaves the ranking in place and promises an acceptance that mastering the standard has not delivered."
+    },
+    {
+      "id": "pidgins-and-creoles--1",
+      "concept": "pidgins-and-creoles",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A visitor says, 'Jamaican Creole is just English with bad grammar.' What would a creolist say in reply?",
+      "answer": "A creole takes most of its vocabulary from its lexifier, here English, but it has its own grammar and sounds, shaped partly by other languages. It is a community's native language and can do everything any language does. Sharing words with English does not make it a failed version of English.",
+      "points": [
+        "Vocabulary comes mostly from the lexifier",
+        "Grammar and sounds are the creole's own system",
+        "It is a complete native language, not a failed copy"
+      ]
+    },
+    {
+      "id": "pidgins-and-creoles--2",
+      "concept": "pidgins-and-creoles",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Pidgin",
+          "A reduced contact language with no native speakers"
+        ],
+        [
+          "Creole",
+          "A contact-born language that is a community's mother tongue"
+        ],
+        [
+          "Lexifier",
+          "The language that supplies most of the vocabulary"
+        ],
+        [
+          "Substrate",
+          "The languages of the less powerful groups in the mix"
+        ]
+      ],
+      "why": "Pidgin and creole name two kinds of contact language, told apart by whether anyone grows up speaking it. Lexifier and substrate name the ingredients: where the words mostly come from, and what else shaped the grammar."
+    },
+    {
+      "id": "pidgins-and-creoles--3",
+      "concept": "pidgins-and-creoles",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Workers from five language backgrounds on a remote plantation use a small shared code on the job and their own languages at home. Three generations later, their descendants speak a much fuller form of that code as their only home language. How would a linguist label the two stages?",
+      "choices": [
+        "First a dialect, then a standard language",
+        "First a pidgin, then a creole",
+        "First a creole, then a pidgin",
+        "First an interlanguage, then fossilization"
+      ],
+      "answer": 1,
+      "why": "The first stage has no native speakers and limited uses, which defines a pidgin. Once it is a community's mother tongue it is a creole. Interlanguage describes one learner's developing system, not a community's new language."
+    },
+    {
+      "id": "pidgins-and-creoles--4",
+      "concept": "pidgins-and-creoles",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each scholar to the account of creole origins linked with them in this entry.",
+      "pairs": [
+        [
+          "Derek Bickerton",
+          "Children built grammar from an inborn bioprogram"
+        ],
+        [
+          "Jeff Siegel",
+          "Many features trace to the substrate languages"
+        ],
+        [
+          "Salikoko Mufwene and Michel DeGraff",
+          "Ordinary contact and change, nothing exceptional"
+        ]
+      ],
+      "why": "These are the three main answers to where creole grammar comes from. The strong bioprogram view has lost ground to the other two, which fit the historical record better."
+    },
+    {
+      "id": "pidgins-and-creoles--5",
+      "concept": "pidgins-and-creoles",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Linguists classify the language that people in Hawaiʻi call Pidgin as a creole.",
+      "answer": true,
+      "why": "It has been the first language of people born in the islands for generations, which makes it a creole. The everyday name comes from its origins as a plantation pidgin."
+    },
+    {
+      "id": "hawaii-creole-pidgin--1",
+      "concept": "hawaii-creole-pidgin",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent tells you Pidgin is \"just bad English\" and worries it will hold their child back. Using what linguists know, how would you describe what Pidgin actually is?",
+      "answer": "Pidgin is a creole, a full language with native speakers, not a careless version of English. Most of its words come from English, but its grammar follows its own rules, shaped by the languages of the plantation era such as Hawaiian, Cantonese and Portuguese.",
+      "points": [
+        "It is a creole: a complete language with native speakers",
+        "English supplied most words, but the grammar has its own rules",
+        "It grew out of plantation-era contact among many languages"
+      ]
+    },
+    {
+      "id": "hawaii-creole-pidgin--2",
+      "concept": "hawaii-creole-pidgin",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A visitor from California tries out some Pidgin and says \"I neva eat meat\" to explain that she is a vegetarian. Her local friends hear \"I didn't eat meat.\" What does this show?",
+      "choices": [
+        "Pidgin is simplified English, so its meanings are looser and vaguer",
+        "Pidgin is a pidgin, so each speaker improvises their own grammar",
+        "Pidgin has its own grammar rules, which an English speaker can get wrong",
+        "Pidgin speakers carry Japanese word order into their English sentences"
+      ],
+      "answer": 2,
+      "why": "In Pidgin, neva marks the past negative, so the sentence has one agreed meaning and the visitor used it wrongly. The trap is assuming that familiar English words keep their English grammar. A language you can get wrong has rules."
+    },
+    {
+      "id": "hawaii-creole-pidgin--3",
+      "concept": "hawaii-creole-pidgin",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Linguists classify the language that people in Hawaiʻi call Pidgin as a pidgin, because it has no native speakers.",
+      "answer": false,
+      "why": "The everyday name is misleading. A pidgin has no native speakers, but Hawaiʻi's Pidgin has been a first language for generations, which makes it a creole. Linguists call it Hawaiʻi Creole."
+    },
+    {
+      "id": "hawaii-creole-pidgin--4",
+      "concept": "hawaii-creole-pidgin",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each feature of Pidgin to the language linguists most often connect it with.",
+      "pairs": [
+        [
+          "\"Stay\" for location and ongoing action",
+          "Portuguese"
+        ],
+        [
+          "\"Get\" meaning both \"have\" and \"there is\"",
+          "Cantonese"
+        ],
+        [
+          "Pau, meaning finished",
+          "Hawaiian"
+        ],
+        [
+          "Most everyday vocabulary",
+          "English"
+        ]
+      ],
+      "why": "English is the lexifier, the source of most words. The grammar and some vocabulary show the substrate, the languages of the people who created the creole."
+    },
+    {
+      "id": "hawaii-creole-pidgin--5",
+      "concept": "hawaii-creole-pidgin",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Where does the field now stand on Bickerton's language bioprogram hypothesis?",
+      "choices": [
+        "It is accepted as the standard account of how every creole was formed",
+        "Its strong form is doubted, given slower emergence and substrate influence",
+        "It was dropped once Pidgin was shown to be a dialect of English",
+        "It was only ever applied to Caribbean creoles and never to Hawaiʻi"
+      ],
+      "answer": 1,
+      "why": "Bickerton built the hypothesis largely on Hawaiʻi, claiming children made the creole in one generation from an innate blueprint. Later evidence pointed to a slower process and to the parents' languages, so few creolists accept the strong version. The idea is doubted, not ignored."
+    },
+    {
+      "id": "world-englishes-three-circles--1",
+      "concept": "world-englishes-three-circles",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each group of countries to the label Kachru gave its circle.",
+      "pairs": [
+        [
+          "United States, Britain, Australia",
+          "Norm-providing"
+        ],
+        [
+          "India, Nigeria, Singapore",
+          "Norm-developing"
+        ],
+        [
+          "China, Japan, Brazil",
+          "Norm-dependent"
+        ]
+      ],
+      "why": "The Inner Circle has traditionally supplied the models, the Outer Circle is building accepted local standards, and the Expanding Circle has looked outward for its norms. The key claim is the middle one: Outer Circle Englishes develop norms of their own."
+    },
+    {
+      "id": "world-englishes-three-circles--2",
+      "concept": "world-englishes-three-circles",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says her roommate from the Philippines \"speaks English really well for a foreigner.\" Using the Three Circles, what would you gently point out?",
+      "answer": "The Philippines is an Outer Circle country, where English has long had official and everyday roles. Her roommate may have used English since childhood and speaks Philippine English, an established variety with its own norms. She is not a learner approximating American English.",
+      "points": [
+        "The Philippines is Outer Circle: English has institutional, everyday roles",
+        "Philippine English is a legitimate variety with its own norms",
+        "Differences from American English are not learner errors"
+      ]
+    },
+    {
+      "id": "world-englishes-three-circles--3",
+      "concept": "world-englishes-three-circles",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Danish software engineer writes, meets and socializes in English every working day, though Denmark has no colonial tie to English. Why is she a hard case for the Three Circles model?",
+      "choices": [
+        "The model counts only speech, and most of her English is written",
+        "The model places Denmark in the Outer Circle, with official English",
+        "The model expects Expanding Circle users to develop their own norms",
+        "The model sorts by nation and history, not by how individuals use English"
+      ],
+      "answer": 3,
+      "why": "Denmark is Expanding Circle on the map, yet her daily use looks nothing like studying a foreign language. The circles classify countries by how English arrived, so they miss what particular people actually do. That gap helped motivate research on English as a lingua franca."
+    },
+    {
+      "id": "world-englishes-three-circles--4",
+      "concept": "world-englishes-three-circles",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Kachru argued that Outer Circle varieties such as Indian English should be judged against British or American norms.",
+      "answer": false,
+      "why": "That is closer to the position of his critic Randolph Quirk, who favored a single standard. Kachru called the Outer Circle norm-developing: its varieties have their own legitimate standards."
+    },
+    {
+      "id": "english-as-lingua-franca--1",
+      "concept": "english-as-lingua-franca",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain how Jenkins arrived at the Lingua Franca Core, and what it suggests a pronunciation course should prioritize.",
+      "answer": "She recorded learners from different first languages talking to each other and tracked which pronunciation features actually caused breakdowns. Some mattered a lot, such as most consonants, vowel length and stress on the key word. Others, like the \"th\" sounds, rarely did. A course should put its time into what affects intelligibility, not into sounding native.",
+      "points": [
+        "Based on real breakdowns between non-native speakers",
+        "Some features matter for intelligibility and others rarely do",
+        "Priority is being understood, not matching a native accent"
+      ]
+    },
+    {
+      "id": "english-as-lingua-franca--2",
+      "concept": "english-as-lingua-franca",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher in Vietnam has ten hours for pronunciation with adults who will work in tourism, mostly with Chinese, Korean and European visitors. Which plan fits ELF research best?",
+      "choices": [
+        "Drill the \"th\" sounds and reduced vowels until they match an American model",
+        "Skip pronunciation, since ELF research shows that accuracy no longer matters",
+        "Prioritize features that affect intelligibility and practice with varied accents",
+        "Teach a simplified ELF variety that has its own fixed grammar and sounds"
+      ],
+      "answer": 2,
+      "why": "ELF research points to intelligibility for the listeners learners will really meet, plus practice adjusting to different accents. The first choice spends time on features that rarely cause breakdowns. The second and fourth are common misreadings: accuracy still matters, and ELF is not a fixed variety."
+    },
+    {
+      "id": "english-as-lingua-franca--3",
+      "concept": "english-as-lingua-franca",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "ELF researchers today describe English as a lingua franca as a single stable variety with its own fixed grammar.",
+      "answer": false,
+      "why": "Early work looked for a describable variety, which is why this is easy to get wrong. The field now sees ELF as flexible practice among multilingual people, negotiated differently in each encounter."
+    },
+    {
+      "id": "english-as-lingua-franca--4",
+      "concept": "english-as-lingua-franca",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Slowing down, rephrasing and avoiding idioms to suit your listener are all examples of ___.",
+      "answers": [
+        "accommodation",
+        "accommodating",
+        "accommodation skills"
+      ],
+      "why": "Accommodation means adjusting your speech to the person in front of you. ELF research finds it does more for mutual understanding than native-like accuracy does, and native speakers often need to learn it too."
+    },
+    {
+      "id": "linguistic-imperialism--1",
+      "concept": "linguistic-imperialism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Phillipson and his critics disagree about why English spread around the world. Summarize both sides, and say where most of the field has landed.",
+      "answer": "Phillipson argued that English dominance was built and is maintained by unequal power and resources, promoted by governments and an industry that benefits. Critics replied that this treats people as passive, when learners and communities choose English and reshape it. Most scholars accept both: the spread is not neutral, and people also appropriate English for their own ends.",
+      "points": [
+        "Phillipson: dominance is maintained by structural inequality and promotion",
+        "Critics: people choose English and appropriate it",
+        "Field today holds both, and still argues over the balance"
+      ]
+    },
+    {
+      "id": "linguistic-imperialism--2",
+      "concept": "linguistic-imperialism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A language school advertises: \"English only in every class. All teachers are native speakers.\" Which two of the beliefs Phillipson called fallacies does the ad rest on?",
+      "choices": [
+        "The earlier the better, and the more English the better",
+        "English only in class, and the native speaker as ideal teacher",
+        "Other languages lower standards, and the earlier the better",
+        "The more English the better, and other languages lower standards"
+      ],
+      "answer": 1,
+      "why": "The ad combines the monolingual fallacy and the native speaker fallacy. The other choices mix in the remaining beliefs about early starts, maximum exposure and other languages lowering standards, which the ad does not mention."
+    },
+    {
+      "id": "linguistic-imperialism--3",
+      "concept": "linguistic-imperialism",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Phillipson's argument is mainly that individual English teachers are to blame for the decline of other languages.",
+      "answer": false,
+      "why": "His target is structural: funding, policy, an industry and a set of unexamined beliefs. It is easy to hear the thesis as an attack on teachers, but the point is to see the system teachers work inside."
+    },
+    {
+      "id": "linguistic-imperialism--4",
+      "concept": "linguistic-imperialism",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Canagarajah's research in Sri Lankan classrooms is usually cited to make which point about the spread of English?",
+      "choices": [
+        "Learners and teachers can resist and reshape English for their own ends",
+        "English spreads naturally, with no institutions or policies behind it",
+        "Native-speaker teachers get better results than local teachers do",
+        "Schools in former colonies should stop teaching English altogether"
+      ],
+      "answer": 0,
+      "why": "Canagarajah accepted that English carries unequal power but showed people appropriating it instead of simply being dominated. The second choice is the story Phillipson rejected, and the last overstates what any of these scholars argue."
+    },
+    {
+      "id": "native-speakerism--1",
+      "concept": "native-speakerism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore who grew up in Japan says, \"I could never teach English. I'm not a native speaker.\" What would you tell her, drawing on this concept?",
+      "answer": "\"Native speaker\" is a fuzzy social label, not a teaching qualification. What makes a good teacher is training and expertise in the language, and both can be earned. Having learned English herself is a strength, because she knows the road her students are on. The hiring bias is real, and it has a name.",
+      "points": [
+        "Native speaker is a blurry social category, not a qualification",
+        "Good teaching rests on training and expertise",
+        "Having learned the language is itself a strength",
+        "The bias exists in the job market and can be named"
+      ]
+    },
+    {
+      "id": "native-speakerism--2",
+      "concept": "native-speakerism",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to the term Rampton proposed in place of \"native speaker\".",
+      "pairs": [
+        [
+          "How well a person can actually use the language",
+          "Expertise"
+        ],
+        [
+          "How attached a person feels to the language",
+          "Affiliation"
+        ],
+        [
+          "Being born into a community tied to the language",
+          "Inheritance"
+        ]
+      ],
+      "why": "The single label \"native speaker\" bundles these three together. Pulling them apart shows that someone can inherit a language without expertise in it, or gain expertise and affiliation without inheritance."
+    },
+    {
+      "id": "native-speakerism--3",
+      "concept": "native-speakerism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Mina was born in Seoul, moved to Honolulu at five, and now works, reads and dreams in English. Her Korean is limited to kitchen talk with her grandmother. In Rampton's terms, how is she best described in relation to Korean?",
+      "choices": [
+        "Clear inheritance but limited expertise in Korean",
+        "Strong expertise but no inheritance in Korean",
+        "Neither inheritance nor any expertise in Korean",
+        "Strong expertise and clear inheritance in Korean"
+      ],
+      "answer": 0,
+      "why": "She was born into Korean, so she has inheritance, but her skills are narrow. Calling her simply a \"native speaker of Korean\" or a \"non-native speaker of English\" would misdescribe her on both counts, which is Rampton's reason for separating the terms."
+    },
+    {
+      "id": "native-speakerism--4",
+      "concept": "native-speakerism",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Linguists agree on a single clear definition of who counts as a native speaker.",
+      "answer": false,
+      "why": "The term feels obvious, but early start, proficiency, identity and acceptance by others give different answers for many real people. Davies called the native speaker both a myth and a reality."
+    },
+    {
+      "id": "native-speakerism--5",
+      "concept": "native-speakerism",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which situation is the clearest example of native-speakerism?",
+      "choices": [
+        "A school pays more to teachers who hold a recognized teaching certificate",
+        "A teacher corrects the errors that make a student's speech hard to follow",
+        "A learner decides she would like to sound like her favorite film actor",
+        "A school hires an untrained native speaker over a trained local teacher"
+      ],
+      "answer": 3,
+      "why": "Native-speakerism is the assumption that being a native speaker makes someone the better teacher, whatever their training. Paying for qualifications and correcting unclear speech are about expertise, and a learner's personal goal is her own choice, not an ideology imposed on others."
+    },
+    {
+      "id": "language-policy-planning--1",
+      "concept": "language-policy-planning",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each action to the type of language planning it represents.",
+      "pairs": [
+        [
+          "A constitution names a language official",
+          "Status planning"
+        ],
+        [
+          "A committee coins new words for technology",
+          "Corpus planning"
+        ],
+        [
+          "A state funds immersion preschools",
+          "Acquisition planning"
+        ]
+      ],
+      "why": "Status planning concerns a language's roles, corpus planning concerns its form, and acquisition planning concerns who learns it. Revitalization efforts usually need all three at once."
+    },
+    {
+      "id": "language-policy-planning--2",
+      "concept": "language-policy-planning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain Spolsky's three components of language policy, and why they can pull apart.",
+      "answer": "Practices are what people actually do with languages, beliefs are what they think about them, and management is any deliberate attempt to change the other two. They pull apart because a rule or law is only management. If people's habits and beliefs point elsewhere, as with Irish in Ireland, the official policy and the real one differ.",
+      "points": [
+        "Practices: what people actually do",
+        "Beliefs: what people think about languages",
+        "Management: deliberate efforts to change practices or beliefs",
+        "Official management often fails to move practices"
+      ]
+    },
+    {
+      "id": "language-policy-planning--3",
+      "concept": "language-policy-planning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A community college has no written rule about languages, but instructors routinely tell students \"English only\" during group work. How would a language policy scholar describe this?",
+      "choices": [
+        "There is no language policy here until the college puts one in writing",
+        "It is corpus planning, because it concerns the form of English used",
+        "It is real language policy, made at the classroom layer through practice",
+        "It is status planning, which only national governments can carry out"
+      ],
+      "answer": 2,
+      "why": "Policy includes unwritten practices and the decisions of people at every layer of the onion, teachers included. The trap is equating policy with written law. Corpus planning is about the form of a language, and status decisions are not limited to governments."
+    },
+    {
+      "id": "language-policy-planning--4",
+      "concept": "language-policy-planning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In current scholarship, \"language policy\" refers only to official laws and regulations about language.",
+      "answer": false,
+      "why": "That was closer to the early focus on government planning. Spolsky's model and later research include everyday practices, beliefs, and the unofficial rules of schools, workplaces and families."
+    },
+    {
+      "id": "language-policy-planning--5",
+      "concept": "language-policy-planning",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Robert Cooper added a third type of language planning, concerned with who learns a language and how: ___ planning.",
+      "answers": [
+        "acquisition",
+        "acquisition planning",
+        "language acquisition"
+      ],
+      "why": "Status and corpus planning came first. Cooper argued that efforts to spread a language through teaching deserve their own category, which matters for anyone working in language education."
+    },
+    {
+      "id": "critical-applied-linguistics--1",
+      "concept": "critical-applied-linguistics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What does \"critical\" mean in critical applied linguistics, and what two habits of mind define the approach?",
+      "answer": "It refers to critical theory's concern with power and inequality, not to being negative or merely careful. The first habit is connecting small language events, such as a test item or a classroom exchange, to larger social structures. The second is problematizing practice: continually questioning taken-for-granted categories, including your own.",
+      "points": [
+        "Critical refers to power and inequality, not negativity",
+        "Links small language events to larger social structures",
+        "Keeps questioning taken-for-granted categories, its own included"
+      ]
+    },
+    {
+      "id": "critical-applied-linguistics--2",
+      "concept": "critical-applied-linguistics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program requires a minimum score on an English test before students may enter its teaching practicum. Which question is most typical of a critical applied linguist?",
+      "choices": [
+        "Does the test give consistent scores across raters and occasions?",
+        "Who set this cut score, and which students does it keep out?",
+        "Do the test tasks match what teachers do in real classrooms?",
+        "How long does the test take, and what does it cost to run?"
+      ],
+      "answer": 1,
+      "why": "The critical question is about power and consequences: who decided, who is excluded, who pays. The other choices are sound technical questions about reliability, validity and practicality. A critical approach adds to them, it does not replace them."
+    },
+    {
+      "id": "critical-applied-linguistics--3",
+      "concept": "critical-applied-linguistics",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Critical applied linguists claim that their own approach is politically neutral, unlike traditional applied linguistics.",
+      "answer": false,
+      "why": "It is the reverse. They argue that no approach is neutral, their own included, so the honest course is to state your position and keep questioning it."
+    },
+    {
+      "id": "critical-applied-linguistics--4",
+      "concept": "critical-applied-linguistics",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What is the main objection that critics have raised against critical applied linguistics?",
+      "choices": [
+        "It ignores classrooms and studies only national language laws",
+        "It relies too heavily on statistics and controlled experiments",
+        "It treats language as a mental system cut off from society",
+        "It brings a political agenda that can shape its own findings"
+      ],
+      "answer": 3,
+      "why": "Critics such as Widdowson worried that starting from a political commitment leads researchers to find what they expect. The other choices describe complaints made about quite different traditions, and critical work is in fact strongly social and often classroom-based."
+    }
+  ]
+}

@@ -35,7 +35,7 @@
       ],
       "sources": [
         { "cite": "Stern, H. H. (1983). Fundamental concepts of language teaching. Oxford University Press.", "year": 1983, "kind": "book" },
-        { "cite": "Nayar, P. B. (1997). ESL/EFL dichotomy today: Language politics or pragmatics? TESOL Quarterly, 31(1), 9–37.", "year": 1997, "kind": "article" },
+        { "cite": "Nayar, P. B. (1997). ESL/EFL dichotomy today: Language politics or pragmatics? TESOL Quarterly, 31(1).", "year": 1997, "kind": "article", "url": "https://doi.org/10.2307/3587973" },
         { "cite": "Brown, H. D., & Lee, H. (2015). Teaching by principles: An interactive approach to language pedagogy (4th ed.). Pearson Education.", "year": 2015, "kind": "book" }
       ],
       "prereqs": [],
@@ -74,7 +74,7 @@
       ],
       "sources": [
         { "cite": "Howatt, A. P. R., & Widdowson, H. G. (2004). A history of English language teaching (2nd ed.). Oxford University Press.", "year": 2004, "kind": "book" },
-        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book" },
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" },
         { "cite": "Cook, G. (2010). Translation in language teaching: An argument for reassessment. Oxford University Press.", "year": 2010, "kind": "book" }
       ],
       "prereqs": ["teaching-contexts-esl-efl"],
@@ -117,11 +117,11 @@
       "sources": [
         { "cite": "Fries, C. C. (1945). Teaching and learning English as a foreign language. University of Michigan Press.", "year": 1945, "kind": "book" },
         { "cite": "Lado, R. (1957). Linguistics across cultures: Applied linguistics for language teachers. University of Michigan Press.", "year": 1957, "kind": "book" },
-        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book" }
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" }
       ],
       "prereqs": ["grammar-translation-method"],
       "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model"],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "communicative-competence",
@@ -132,7 +132,7 @@
       "gist": "Knowing a language takes more than grammar: it also means knowing what is appropriate to say to whom, how to build connected talk, and how to repair breakdowns.",
       "explain": [
         "In the 1960s Noam Chomsky defined competence as a speaker's knowledge of grammar, set apart from how language is used. The anthropologist Dell Hymes replied that this left out too much. A child who could produce any grammatical sentence, with no sense of when to use it, would seem very strange. Real speakers also know when to speak and when to stay quiet, what to say to whom, and in what manner. Hymes called this wider knowledge communicative competence.",
-        "Michael Canale and Merrill Swain turned the idea into a framework for teaching and testing, first with three parts and soon with four. Grammatical competence is command of words, sounds and sentence rules. Sociolinguistic competence is knowing what is appropriate in a given setting. Discourse competence is linking sentences into coherent conversation or text. Strategic competence is coping when something goes wrong, for example by rephrasing or asking for help.",
+        "Michael Canale and Merrill Swain turned the idea into a framework for teaching and testing. It began with three parts, and Canale soon added a fourth, discourse competence. Grammatical competence is command of words, sounds and sentence rules. Sociolinguistic competence is knowing what is appropriate in a given setting. Discourse competence is linking sentences into coherent conversation or text. Strategic competence is coping when something goes wrong, for example by rephrasing or asking for help.",
         "The model reshaped the field. It gave Communicative Language Teaching its goal and gave test designers a map of what a language test should measure. Later scholars have refined it. Some add components. Others argue that competence is not only inside one person's head, since speakers build a conversation together, and that the educated native speaker is the wrong yardstick for people who use a language across cultures."
       ],
       "example": "An exchange student emails a professor: \"I missed class. Send me the slides today.\" Every word is spelled right and every verb agrees. The professor still bristles, because the message lacks the softening an English-speaking student would use when asking a favor of someone with more status. The student has grammatical competence and a gap in sociolinguistic competence. More verb practice will not fix it, and nobody may ever tell her what went wrong.",
@@ -156,13 +156,13 @@
       ],
       "people": ["Dell Hymes", "Michael Canale", "Merrill Swain"],
       "sources": [
-        { "cite": "Hymes, D. H. (1972). On communicative competence. In J. B. Pride & J. Holmes (Eds.), Sociolinguistics: Selected readings (pp. 269–293). Penguin.", "year": 1972, "kind": "chapter" },
-        { "cite": "Canale, M., & Swain, M. (1980). Theoretical bases of communicative approaches to second language teaching and testing. Applied Linguistics, 1(1), 1–47.", "year": 1980, "kind": "article" },
-        { "cite": "Celce-Murcia, M., Dörnyei, Z., & Thurrell, S. (1995). Communicative competence: A pedagogically motivated model with content specifications. Issues in Applied Linguistics, 6(2), 5–35.", "year": 1995, "kind": "article" }
+        { "cite": "Hymes, D. H. (1972). On communicative competence. In J. B. Pride & J. Holmes (Eds.), Sociolinguistics: Selected readings. Penguin.", "year": 1972, "kind": "chapter" },
+        { "cite": "Canale, M., & Swain, M. (1980). Theoretical bases of communicative approaches to second language teaching and testing. Applied Linguistics, 1(1), 1–47.", "year": 1980, "kind": "article", "url": "https://doi.org/10.1093/applin/I.1.1" },
+        { "cite": "Celce-Murcia, M., Dörnyei, Z., & Thurrell, S. (1995). Communicative competence: A pedagogically motivated model with content specifications. Issues in Applied Linguistics, 6(2).", "year": 1995, "kind": "article", "url": "https://doi.org/10.5070/L462005216" }
       ],
       "prereqs": [],
       "related": ["communicative-language-teaching", "l2-pragmatics-and-pragmatic-failure", "ca-sla-interactional-competence", "construct-definition"],
-      "hawaii": "Richard Schmidt of the University of Hawaiʻi at Mānoa studied Wes, a Japanese artist living in Honolulu. Wes became a confident communicator in English while his grammar developed very little, a vivid case of the components growing at different rates.",
+      "hawaii": "Richard Schmidt of the University of Hawaiʻi at Mānoa studied Wes, a Japanese artist who had moved to Honolulu. Using the four components, Schmidt showed that Wes became a confident, resourceful communicator in English while his grammar developed very little.",
       "confidence": "high"
     },
     {
@@ -201,11 +201,12 @@
       "sources": [
         { "cite": "Wilkins, D. A. (1976). Notional syllabuses. Oxford University Press.", "year": 1976, "kind": "book" },
         { "cite": "Widdowson, H. G. (1978). Teaching language as communication. Oxford University Press.", "year": 1978, "kind": "book" },
-        { "cite": "Savignon, S. J. (1991). Communicative language teaching: State of the art. TESOL Quarterly, 25(2), 261–277.", "year": 1991, "kind": "article" }
+        { "cite": "Savignon, S. J. (1991). Communicative language teaching: State of the art. TESOL Quarterly, 25(2).", "year": 1991, "kind": "article", "url": "https://doi.org/10.2307/3587463" },
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" }
       ],
       "prereqs": ["communicative-competence", "audiolingual-method"],
       "related": ["focus-on-form", "ppp-lesson-model", "immersion-education", "postmethod-condition"],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "task-based-language-teaching",
@@ -249,7 +250,7 @@
       "prereqs": ["communicative-language-teaching"],
       "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt"],
       "hawaii": "Michael Long spent more than 20 years at the University of Hawaiʻi at Mānoa, where he was instrumental in building one of the leading programs in second language acquisition. He is especially associated with task-based language teaching.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "needs-analysis",
@@ -261,11 +262,11 @@
       "gist": "Needs analysis means systematically finding out what a particular group of learners must do with a language, so that a course can be built around it.",
       "explain": [
         "No course can teach a whole language, so someone has to choose. Needs analysis makes that choice on evidence instead of habit or a textbook's table of contents. It asks who the learners are, what they will have to do in the language, what they can do now, and what stands between the two. It grew up with courses for specific purposes, where engineers or nurses plainly did not need the same English as tourists.",
-        "Early work was done largely from the desk. John Munby's detailed model profiled a learner's communication needs without requiring anyone to visit the workplace or ask the learners. Later writers widened the picture. A common distinction separates necessities (what the target situation demands), lacks (the gap between that and what learners can do) and wants (what learners themselves hope for). James Dean Brown placed needs analysis as the first step in curriculum development, followed by objectives, testing, materials and teaching, with evaluation throughout.",
+        "Early work was done largely from the desk. John Munby's detailed model profiled a learner's communication needs, and critics noted it could be completed without visiting the workplace or asking the learners. Later writers widened the picture. A common distinction separates necessities (what the target situation demands), lacks (the gap between that and what learners can do) and wants (what learners themselves hope for). James Dean Brown placed needs analysis as the first step in curriculum development, followed by objectives, testing, materials and teaching, with evaluation throughout.",
         "Michael Long argued for rigor: use several sources (learners, teachers, employers, people who do the job, documents) and several methods (interviews, questionnaires, observation, samples of real language), then compare them, a practice called triangulation. Learners who have not yet done the job often cannot say what it requires, and insiders who know the job may not be able to describe its language.",
         "Needs are not neutral facts. An employer, a university and a learner may want different things from the same course, and critical scholars ask whose needs get counted. A good analysis reports those differences openly."
       ],
-      "example": "Rebeca Jasso-Aguilar studied the English needs of hotel housekeepers in Waikīkī (the study appears in Long's 2005 collection). She worked alongside the housekeepers as a participant observer and compared what she saw with what the hotel's own planners expected. The daily work called for much less English than the planners assumed, and the housekeepers' own concerns were not the ones the institution had named. Observation on the job caught what a questionnaire would have missed.",
+      "example": "Rebeca Jasso-Aguilar studied the English needs of hotel housekeepers in Waikīkī (the study also appears in Long's 2005 collection). She took part in the work as a participant observer, held unstructured interviews and used questionnaires. Her sources were the housekeepers, their supervisors, the executive housekeeper and a human resources staff member. She then checked the methods and sources against each other. She ended by criticizing the imbalance of power in deciding needs and calling for analyses that include a wider range of voices.",
       "whyItMatters": "An advisor does needs analysis every day: asking what a student wants to do, checking it against what employers and graduate programs require, and spotting the gap. The same logic drives program review and curriculum change, so the vocabulary is worth having.",
       "sayIt": "Before you design a course, find out what these particular learners need to do with the language. Ask them, ask the people they will work with, and go and watch. Then build the course around that.",
       "misconceptions": [
@@ -286,13 +287,14 @@
       "people": ["Michael Long", "James Dean Brown", "John Munby"],
       "sources": [
         { "cite": "Munby, J. (1978). Communicative syllabus design. Cambridge University Press.", "year": 1978, "kind": "book" },
-        { "cite": "Long, M. H. (Ed.). (2005). Second language needs analysis. Cambridge University Press.", "year": 2005, "kind": "book" },
-        { "cite": "Brown, J. D. (1995). The elements of language curriculum: A systematic approach to program development. Heinle & Heinle.", "year": 1995, "kind": "book" }
+        { "cite": "Long, M. H. (Ed.). (2005). Second language needs analysis. Cambridge University Press.", "year": 2005, "kind": "book", "url": "https://doi.org/10.1017/CBO9780511667299" },
+        { "cite": "Brown, J. D. (1995). The elements of language curriculum: A systematic approach to program development. Heinle & Heinle.", "year": 1995, "kind": "book" },
+        { "cite": "Jasso-Aguilar, R. (1999). Sources, methods and triangulation in needs analysis: A critical perspective in a case study of Waikiki hotel maids. English for Specific Purposes, 18(1), 27–46.", "year": 1999, "kind": "article", "url": "https://doi.org/10.1016/S0889-4906(97)00048-3" }
       ],
       "prereqs": ["teaching-contexts-esl-efl"],
       "related": ["english-for-specific-purposes", "language-curriculum-development", "task-based-language-teaching", "trustworthiness-triangulation-reflexivity"],
       "hawaii": "The Waikīkī hotel study is a well-known example in the needs analysis literature. James Dean Brown, whose curriculum model starts with needs analysis, is an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, and Michael Long spent more than 20 years there.",
-      "confidence": "medium"
+      "confidence": "high"
     }
   ],
   "items": [
@@ -326,9 +328,9 @@
       "concept": "teaching-contexts-esl-efl",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A learner who lives in a country where the language is spoken is, for that reason, getting more exposure to it than a learner studying it abroad.",
+      "prompt": "A learner who lives where a language is spoken always gets more exposure to it than a learner who studies it in a country where it is not widely used.",
       "answer": false,
-      "why": "Setting gives access, and access is not use. A newcomer may live and work almost entirely in their own language, while a learner abroad may read, watch and chat online in the language every day. That is why the field treats the split as a continuum."
+      "why": "Setting gives access, and access is not use. A newcomer may live and work almost entirely in their own language, while a learner far from any community of speakers may read, watch and chat online in the language every day. That is why the field treats the split as a continuum."
     },
     {
       "id": "teaching-contexts-esl-efl--4",
@@ -338,7 +340,7 @@
       "prompt": "Match each description to the label that fits it best.",
       "pairs": [
         ["An immigrant studies English at a community school in Honolulu", "ESL"],
-        ["A teenager studies English three hours a week at a high school in Osaka", "EFL"],
+        ["A teenager studies English three hours a week at school in Osaka", "EFL"],
         ["A school label that allows for English being a child's third language", "EAL"],
         ["An umbrella term that is also the name of a professional association", "TESOL"]
       ],
@@ -453,7 +455,7 @@
         ["Using the correct past tense form of an irregular verb", "Grammatical competence"],
         ["Choosing \"Could I possibly...\" when asking a boss for a day off", "Sociolinguistic competence"],
         ["Using \"first,\" \"after that\" and \"so\" to make a story hang together", "Discourse competence"],
-        ["Saying \"the thing you open bottles with\" when the word will not come", "Strategic competence"]
+        ["Saying \"the thing you open bottles with\" when a word is missing", "Strategic competence"]
       ],
       "why": "Grammatical competence is the code itself. Sociolinguistic competence is fit with the situation. Discourse competence links sentences into a whole. Strategic competence repairs or gets around a breakdown."
     },
@@ -583,9 +585,9 @@
       "concept": "task-based-language-teaching",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "In task-based language teaching, the teacher first chooses a grammar structure and then designs a task to practice it.",
+      "prompt": "A task-based course is organized as a sequence of grammar structures, with a task added to practice each one.",
       "answer": false,
-      "why": "That is task-supported teaching. In TBLT the task comes first, chosen for what learners need to do, and grammar is addressed when doing the task shows a need for it."
+      "why": "That is task-supported teaching. In TBLT the tasks themselves are the units of the course, chosen for what learners need to do, and grammar is addressed when doing a task shows a need for it."
     },
     {
       "id": "task-based-language-teaching--5",
