@@ -8,7 +8,7 @@ import { state } from '../../lib/store';
 import { Button, Chip, ItemPlayer, Page, PageHeader, StrandMark, toast, useFocusBar } from '../../ui';
 import type { ItemResult } from '../../ui';
 import { plural } from './shared';
-import { finishedTitle, summarize, SummaryView } from './summary';
+import { summarize, SummaryView } from './summary';
 import type { Summary } from './summary';
 
 export function SessionRunner() {
@@ -75,7 +75,7 @@ export function SessionRunner() {
   }, []);
 
   useFocusBar({
-    label: summary ? finishedTitle(summary.kind) : s?.label,
+    label: summary ? summary.label : s?.label,
     progress: summary ? undefined : s ? { done: Math.min(s.done.length, s.total), total: s.total } : undefined,
     onClose: close,
   });

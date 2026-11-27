@@ -87,7 +87,7 @@ export function Prefs() {
 
   return (
     <Page>
-      <PageHeader title="Preferences" lede="What the guide aims at, how much it asks of you each day, and where your work is kept. Changes take effect at once." />
+      <PageHeader title="Preferences" back={{ href: href('today'), label: 'Today' }} lede="What the guide aims at, how much it asks of you each day, and where your work is kept. Changes take effect at once." />
 
       <Section title="Your study">
         <Stack gap={6}>

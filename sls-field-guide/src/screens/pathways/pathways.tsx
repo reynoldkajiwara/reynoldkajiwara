@@ -1,5 +1,6 @@
 /** Pathways (the list, by family) and one pathway. */
 import { signal } from '@preact/signals';
+import { useEffect } from 'preact/hooks';
 import { content } from '../../lib/content';
 import { href, route } from '../../lib/router';
 import { state } from '../../lib/store';
@@ -106,6 +107,13 @@ export function PathwayPage() {
   const ix = content.value;
   const s = state.value;
   const p = ix?.pathwayById[route.value.id ?? ''];
+
+  // Going back to Pathways lands on this pathway's kind of work, however the page was reached.
+  const ownFamily = p?.family;
+  useEffect(() => {
+    if (ownFamily) chosenFamily.value = ownFamily;
+  }, [ownFamily]);
+
   if (!ix || !p) return <NotFound title="Pathway not found" back={UP} action="See all pathways" />;
 
   const family = FAMILIES.find((f) => f.value === p.family);

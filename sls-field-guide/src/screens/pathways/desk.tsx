@@ -317,6 +317,9 @@ function Ask({ ix, q }: { ix: ContentIndex; q: DeskScenario }) {
                 ) : (
                   <p class="path-status">Write an answer above and Claude can give feedback on it.</p>
                 )}
+                <p class="u-visually-hidden" role="status">
+                  {fb.status === 'thinking' ? 'Claude is reading your answer.' : fb.data ? 'Feedback from Claude is ready below.' : ''}
+                </p>
                 {fb.error ? <p class="path-ai__error" role="status">{fb.error.message}</p> : null}
                 {fb.data ? <FeedbackCard feedback={fb.data} /> : null}
               </div>

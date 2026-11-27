@@ -50,8 +50,8 @@ export function PracticeHub() {
   const lede = fresh
     ? 'Short sets of questions that bring each idea back just before it would fade.'
     : due > 0
-      ? `${plural(due, 'question')} due, about ${plan.reviewMinutes} min.`
-      : 'Nothing is due right now. A drill is always open.';
+      ? 'Your daily review is ready. The drills are open whenever you want more.'
+      : 'Your review is done for now. The drills are always open.';
 
   return (
     <Page>

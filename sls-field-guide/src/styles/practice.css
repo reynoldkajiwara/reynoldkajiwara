@@ -242,3 +242,27 @@
   gap: var(--sp-1);
   max-width: var(--w-measure);
 }
+
+/* What went best: a label, then the name in the reading face, free to wrap. */
+.sess-strong {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-1) var(--sp-3);
+  max-width: var(--w-measure);
+}
+
+.sess-strong__label {
+  flex: none;
+  color: var(--ink-muted);
+  letter-spacing: var(--tracking-label);
+}
+
+.sess-strong__name {
+  min-width: 0;
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}

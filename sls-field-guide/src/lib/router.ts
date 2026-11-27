@@ -5,7 +5,6 @@
 import { signal } from '@preact/signals';
 import type { ReadonlySignal } from '@preact/signals';
 import type { Route, RouteName, RouterModule } from './contract';
-import { STRAND_IDS } from './types';
 
 const PLAIN = [
   'today', 'welcome', 'field', 'debates', 'timeline', 'people', 'courses', 'glossary', 'practice',
@@ -18,12 +17,14 @@ const WITH_ID = [
 
 const PLAIN_SET: ReadonlySet<string> = new Set(PLAIN);
 const ID_SET: ReadonlySet<string> = new Set(WITH_ID);
-const STRAND_SET: ReadonlySet<string> = new Set(STRAND_IDS);
 
 const HOME: Route = { name: 'today' };
 const WORD = /^[a-z0-9]+(?:-+[a-z0-9]+)*$/;
 
-/** Total: any string at all gives a route, and anything unknown gives today. */
+/**
+ * Total: any string at all gives a route, and an unknown word gives today.
+ * Ids are not checked here: a stale id reaches its screen, which shows its own not-found state.
+ */
 export function parse(hash: string): Route {
   if (typeof hash !== 'string') return HOME;
   let h = hash.trim();
@@ -37,7 +38,6 @@ export function parse(hash: string): Route {
   const prefix = h.slice(0, cut);
   const id = h.slice(cut + 1);
   if (!ID_SET.has(prefix) || id.length === 0) return HOME;
-  if (prefix === 'strand' && !STRAND_SET.has(id)) return HOME;
   return { name: prefix as RouteName, id };
 }
 
