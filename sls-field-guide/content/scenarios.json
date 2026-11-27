@@ -1,0 +1,658 @@
+[
+  {
+    "id": "what-is-sls",
+    "who": "prospective student",
+    "ask": "I saw Second Language Studies on the list of majors. Is that where you learn a second language? I honestly don't get what you would study.",
+    "underneath": "They need a plain picture of the major and a way to tell whether it fits them.",
+    "points": [
+      "It is the study of how people learn, teach and use additional languages. You study the learner and the learning, not one particular language.",
+      "The major is built around four questions: how language is built, how it is learned, how it is taught, and how it works in multilingual societies. For the exact courses, open the current catalog together.",
+      "Give questions the field asks: why adults often keep an accent, whether correcting errors helps, what a test score means, why families can lose a language within three generations.",
+      "The major does not teach you a language. Language courses are taken in the language departments, and the two fit well together. Check the current catalog together for what the degree requires and how the credits fit.",
+      "Suggest one introductory course and one department talk as a low-cost test of interest."
+    ],
+    "avoid": "Reciting the official definition with its list of five disciplines. It is accurate and tells a first-year student nothing. Also avoid selling the major as a teaching certificate.",
+    "concepts": ["interlanguage", "age-rate-vs-attainment", "oral-corrective-feedback", "language-maintenance-shift", "douglas-fir-transdisciplinary-framework"]
+  },
+  {
+    "id": "sls-vs-linguistics",
+    "who": "prospective student",
+    "ask": "What's the difference between this and linguistics? They sound like the same thing, and I don't want to pick the wrong one.",
+    "underneath": "Which department matches what they actually enjoy, and whether choosing one closes off the other.",
+    "points": [
+      "Linguistics asks how language itself works: sounds, structure and meaning across the world's languages. Second Language Studies asks what happens when people learn, teach and use an additional language.",
+      "The two overlap. Both analyze sounds and sentences. Here the analysis is aimed at learner language and at practical problems in classrooms, testing, policy and technology.",
+      "Offer a test question: are you more excited by how a verb system works, or by why learners struggle with it and what a teacher can do about that?",
+      "Neither is a wrong choice early on. Take an introductory course in each, then read the current catalog together to see what counts where."
+    ],
+    "avoid": "Running down linguistics as abstract or impractical. It is a neighboring field with shared roots, and some students belong there. Do not promise that courses carry over between the majors without checking.",
+    "concepts": ["descriptive-vs-prescriptive-grammar", "interlanguage", "error-analysis", "linguistic-typology"]
+  },
+  {
+    "id": "just-teaching-english",
+    "who": "prospective student",
+    "ask": "Is this basically a degree for people who want to teach English? I like languages, but I'm not sure I want to be a teacher.",
+    "underneath": "Whether the major locks them into one job they are unsure about.",
+    "points": [
+      "Teaching English is one strong use of the degree, not its definition. The department describes its focus as broader than TESOL (teaching English to speakers of other languages).",
+      "The field covers any language: Japanese, Hawaiian, Ilokano, Korean. It also covers testing, bilingualism, language policy and learning technology.",
+      "Show the department's own list of bachelor's alumni careers. It includes university advisors, program coordinators, a court interpreter and a bilingual support engineer alongside teachers.",
+      "Give the other side too. Teaching is the clearest path from this degree, and several of the other jobs go more easily to people with some teaching experience."
+    ],
+    "avoid": "Saying 'you can do anything with it.' It sounds like a dodge. Name specific jobs, and say which ones need a further credential.",
+    "concepts": ["teaching-contexts-esl-efl", "needs-analysis", "language-policy-planning", "assessment-testing-evaluation"],
+    "pathways": ["corporate-training", "language-assessment", "academic-advising-student-affairs", "international-education"]
+  },
+  {
+    "id": "sls-vs-language-major",
+    "who": "prospective student",
+    "ask": "I'm planning to major in Japanese. My friend says I should look at Second Language Studies too. Why would I, if I just want to get really good at Japanese?",
+    "underneath": "What this major adds to language study, and whether it would take time away from getting fluent.",
+    "points": [
+      "A Japanese major builds your Japanese and your knowledge of its literature and culture. This major studies how any language is learned, taught and used. It will not make you fluent by itself.",
+      "What it adds is an explanation of your own learning: why some errors persist, why keigo (honorific language) is hard, what kind of practice builds fluency.",
+      "The two fit together well for teaching Japanese, for international education and for graduate study. Jobs that hire for Japanese ability still require high proficiency first.",
+      "Read the current catalog together to see whether a double major or a minor is realistic in four years. Do not guess at the overlap."
+    ],
+    "avoid": "Recruiting them away from Japanese. If the goal is proficiency, the language department is the right home, and this major is the complement.",
+    "concepts": ["skill-acquisition-theory", "fossilization", "l2-pragmatics-and-pragmatic-failure", "crosslinguistic-influence"],
+    "pathways": ["k12-world-languages", "international-education"]
+  },
+  {
+    "id": "teach-hawaii-public-schools",
+    "who": "prospective student",
+    "ask": "I want to teach in the public schools here, probably English learners. Do I major in Second Language Studies, or do I need to be in the College of Education?",
+    "underneath": "Which route actually leads to a classroom job, and whether this major is a detour.",
+    "points": [
+      "The bachelor's degree here is not a teaching license. Public school teachers need a license from the Hawaiʻi Teacher Standards Board, normally earned through a state-approved teacher education program.",
+      "This major gives the knowledge an English learner teacher uses daily: how a second language develops, why playground English arrives years before classroom English, where home languages and Pidgin fit.",
+      "Send them to a College of Education advisor within their first two years. Licensure prerequisites are easy to miss, and the routes change.",
+      "Suggest hours in a school now, as a tutor or classroom assistant, to test the fit before committing.",
+      "Say honestly that teacher pay against the cost of living in Hawaiʻi is a real concern, and that openings come mostly from turnover."
+    ],
+    "avoid": "Describing the licensure route from memory, or implying the major 'counts toward' a license. Look up the current rules together, or hand off to the College of Education.",
+    "concepts": ["bics-calp", "english-learner-labels", "pidgin-in-hawaii-schools", "content-based-instruction-and-clil"],
+    "pathways": ["k12-multilingual-learners", "k12-world-languages"]
+  },
+  {
+    "id": "korean-and-technology",
+    "who": "prospective student",
+    "ask": "I'm teaching myself Korean and I'm into coding and apps. Is there a major where I can put those together, or do I have to choose?",
+    "underneath": "Whether a language interest and a technical interest can become one plan and one job.",
+    "points": [
+      "They meet in three places: language-learning apps, language technology such as speech recognition and chatbots, and localization (adapting software for another market).",
+      "Be clear about two tiers. Engineering jobs need programming, statistics and math from computer science. Content, learning design and data-quality jobs lean on knowing how languages are learned and judged.",
+      "This major supplies the second kind of knowledge: what makes an app activity actually teach, how to study a corpus (a searchable collection of real language), how to rate language output consistently.",
+      "Move the Korean into classes and keep it going. Ask about the campus Korean programs, and check the current catalog together for technology and corpus courses."
+    ],
+    "avoid": "Promising a tech career from this degree alone. Without programming and statistics beside it, the engineering roles stay closed.",
+    "concepts": ["language-learning-apps", "call-evaluation-criteria", "corpus-basics", "learner-corpora", "large-language-models-basics"],
+    "pathways": ["language-learning-technology", "nlp-ai-language-data", "translation-localization"]
+  },
+  {
+    "id": "loves-grammar",
+    "who": "prospective student",
+    "ask": "This is going to sound weird, but I love grammar. I'm the one who corrects everybody's texts. Is there a major for that?",
+    "underneath": "Whether a quirky interest is a real academic strength, and where it leads.",
+    "points": [
+      "It is a real strength. The field needs people who enjoy seeing how sentences are built.",
+      "Expect one shift. Here grammar means describing how people actually speak and write, not policing errors. Pidgin and text messages have rules too, and finding them is the fun part.",
+      "Teaching grammar is its own skill: explaining form, meaning and use so that a learner can do something with it.",
+      "Careers that reward this eye include materials writing and editing, writing test items, language data work, and teaching.",
+      "If structure for its own sake is the draw, suggest a linguistics course as well, and compare."
+    ],
+    "avoid": "Laughing it off, or praising the correcting habit. Welcome the interest, and introduce the descriptive view gently so that it reads as an upgrade and not a rebuke.",
+    "concepts": ["descriptive-vs-prescriptive-grammar", "pedagogical-grammar-form-meaning-use", "spoken-and-written-grammar", "explicit-grammar-instruction"],
+    "pathways": ["curriculum-materials-publishing", "language-assessment", "nlp-ai-language-data"]
+  },
+  {
+    "id": "too-old-to-learn",
+    "who": "prospective student",
+    "ask": "I'm 38 and coming back to school. I started Hawaiian last year, and the 19-year-olds seem to soak it up. Be honest, am I too old to get good at a language?",
+    "underneath": "Whether effort at this age will pay off, or whether biology has already decided.",
+    "points": [
+      "No. Adults learn languages to high levels all the time. Age changes the odds on some outcomes, not the possibility of learning.",
+      "Separate speed from end point. Older learners often move faster at first, because they can use explanations and study skills. An early start matters most for where learners end up after many years, especially in accent.",
+      "What predicts progress for an adult is time spent, real use of the language with people, and persistence. Those are within reach.",
+      "The comparison with classmates is unreliable. They may have studied before, or have more free hours.",
+      "Ask why Hawaiian. A strong personal reason carries learners through the plateaus."
+    ],
+    "avoid": "A cheerful 'age is just a number.' Age effects are real, especially for pronunciation. Give the accurate version: different in some respects, and fully capable.",
+    "concepts": ["critical-period-hypothesis", "age-rate-vs-attainment", "identity-investment", "learner-beliefs-mindsets", "new-speakers"]
+  },
+  {
+    "id": "hawaiian-immersion-interest",
+    "who": "prospective student",
+    "ask": "I went to a regular public school, but I've been learning Hawaiian and I want to teach in a Kaiapuni school someday. Does this major get me there?",
+    "underneath": "Whether there is a real path for someone who did not grow up in immersion, and what it demands.",
+    "points": [
+      "The real gate is high proficiency in Hawaiian, and that takes years. The first advice is Hawaiian every semester, starting now.",
+      "This major does not teach Hawaiian or grant a license. It adds what immersion teachers use: how children learn through a second language, how revitalization works, how to build materials and assessments.",
+      "Licensing runs through dedicated Hawaiian fields. Point them to the College of Education at UH Mānoa and to Kahuawaiola at UH Hilo, and read the current requirements together.",
+      "People who learned Hawaiian in school or as adults are part of the revitalization. Say so, and say that the work carries responsibilities to families and community beyond the job.",
+      "Suggest time in a Kaiapuni or Pūnana Leo classroom as a volunteer or assistant."
+    ],
+    "avoid": "Presenting the major as the route in, or quoting licensing steps from memory. Also avoid treating immersion as just another teaching job.",
+    "concepts": ["hawaiian-language-revitalization", "immersion-education", "new-speakers", "language-revitalization-approaches"],
+    "pathways": ["hawaiian-immersion", "language-revitalization-documentation"]
+  },
+  {
+    "id": "not-want-to-teach",
+    "who": "current major",
+    "ask": "I did the practicum and I learned something: I don't want to teach. I'm a junior. Did I waste three years? What else can I even do with this?",
+    "underneath": "Fear that the degree has one use and they have just ruled it out.",
+    "points": [
+      "Nothing is wasted. Finding this out in a practicum, before a job, is the practicum working.",
+      "Translate the degree into skills an employer recognizes: finding out what people need to learn, designing instruction, writing and scoring assessments, interviewing, reading research, working across cultures.",
+      "Name two families of work: building things (curriculum, tests, apps, user research) and serving people (advising, international education, program coordination, language access).",
+      "Be honest that these paths have no set pipeline. They need a portfolio piece and work experience, and a few need a further credential.",
+      "Choose two pathways to explore this semester, with one concrete step each, and use the capstone portfolio to show the result."
+    ],
+    "avoid": "Persuading them to give teaching another try, or listing twenty careers. Two realistic options with next steps are worth more than a brochure.",
+    "concepts": ["needs-analysis", "program-evaluation", "survey-questionnaire-research", "interviews-narrative-inquiry"],
+    "pathways": ["ux-research-content-design", "corporate-training", "international-education", "academic-advising-student-affairs"]
+  },
+  {
+    "id": "japanese-and-business",
+    "who": "current major",
+    "ask": "I'm doing this major with a Japanese minor, and I want to work in business, maybe with Japanese companies or tourism here. Is that realistic, or should I switch to business?",
+    "underneath": "Whether a language-centered degree is credible outside education.",
+    "points": [
+      "It is realistic if they build it on purpose. Employers will not know the major by name, so the résumé has to say what they can do.",
+      "What they bring is specific: how an indirect refusal in Japanese can be missed by a listener expecting a plain no, how to find out what language a job really requires, how to design training.",
+      "Likely fits: workplace and hospitality training, international education, localization, and coordinator roles with companies that serve Japanese visitors.",
+      "Japanese proficiency is the hard currency. Suggest an official proficiency test such as the JLPT, and study abroad or, if they are eligible, a year on the JET Program.",
+      "A few business courses would help. Check the current catalog together for what fits as electives or a second minor."
+    ],
+    "avoid": "Telling them language skills are always in demand. Employers hire for a job. Proficiency plus a demonstrated skill gets hired, and enthusiasm for Japan does not.",
+    "concepts": ["politeness-and-face", "l2-pragmatics-and-pragmatic-failure", "needs-analysis", "english-for-specific-purposes", "proficiency-frameworks-actfl-cefr"],
+    "pathways": ["corporate-training", "international-education", "translation-localization", "teach-abroad-programs"]
+  },
+  {
+    "id": "immigrant-families",
+    "who": "current major",
+    "ask": "My parents came from Chuuk, and I translated for them at every doctor's appointment growing up. I want a job helping families like mine. What is that job even called?",
+    "underneath": "They have a calling and lived experience, and need names for the work and an honest view of it.",
+    "points": [
+      "Start by naming what they already did. Interpreting for family as a child (researchers call it language brokering) is skilled work, and their Chuukese is an asset few applicants have.",
+      "The jobs have names: language access coordinator, case manager, community English or citizenship instructor, interpreter, family liaison in a school.",
+      "Interpreting in medical and legal settings is a trained skill with its own ethics and credentials. Growing up doing it is a strong start, not the credential. Look up current training options together.",
+      "The major supplies the frame: language rights, why keeping the home language helps children, how to find out what a community needs.",
+      "Be honest that nonprofit pay is low for Hawaiʻi and funding is fragile. Suggest steady volunteering with one organization."
+    ],
+    "avoid": "Romanticizing the work or skipping the pay conversation. Also avoid treating them as a ready-made interpreter. That undersells the profession and can put them in situations they are not trained for.",
+    "concepts": ["linguistic-human-rights", "family-language-policy", "additive-subtractive-bilingualism", "needs-analysis", "heritage-language-learners"],
+    "pathways": ["immigrant-services-language-access", "interpreting", "adult-esl-us"]
+  },
+  {
+    "id": "heritage-ilokano",
+    "who": "current major",
+    "ask": "I understand everything my grandma says in Ilokano, but when I answer, my cousins laugh. I can't read it either. I don't really count as a speaker, do I?",
+    "underneath": "Shame about a home language, and whether it is worth reclaiming.",
+    "points": [
+      "They do count. Understanding everything a grandmother says is real knowledge of Ilokano. The field calls this profile a heritage speaker, and it is common.",
+      "The pattern has an explanation. They heard Ilokano at home and were schooled in English, so listening is strong while speaking and reading got less practice. That is a history, not a failing.",
+      "Bilinguals rarely have equal skills in both languages. Expecting two perfect monolinguals in one person is the mistake.",
+      "The laughing comes from attitudes about language, not from a lack of ability. It is a common reason heritage speakers go quiet.",
+      "Speaking and reading can be built. Look in the current catalog together for Ilokano courses, and ask about sections suited to heritage learners."
+    ],
+    "avoid": "Quick reassurance followed by a course suggestion. Stay with the shame first. Never call their Ilokano 'broken' or 'kitchen' language, even in sympathy.",
+    "concepts": ["heritage-language-learners", "defining-bilingualism", "language-maintenance-shift", "language-attitudes-prestige", "identity-investment"]
+  },
+  {
+    "id": "wants-speech-pathology",
+    "who": "current major",
+    "ask": "I think I want to be a speech-language pathologist and work with bilingual kids. Can I get there from this major?",
+    "underneath": "Whether they are on the right road or need to change something now.",
+    "points": [
+      "Yes, with substantial extra study. The profession requires a master's degree from an accredited program, supervised clinical hours and a state license.",
+      "Those programs expect prerequisite courses in communication sciences, plus science and statistics, which this major does not include. Map them now with the university's Communication Sciences and Disorders department, using its current prerequisite list.",
+      "What this major contributes is valuable in that field: how bilingual children develop, and how to tell a language difference from a disorder.",
+      "Suggest shadowing a clinician in a school and in a medical setting. The two jobs differ a lot.",
+      "Be honest about the cost: two or more further years and competitive admission, for a field with a strong job outlook."
+    ],
+    "avoid": "Saying the major 'prepares you for' speech pathology and leaving it there. Without the prerequisites planned in, they lose time after graduating.",
+    "concepts": ["simultaneous-sequential-bilingualism", "difference-not-deficit", "articulatory-phonetics-and-ipa", "phonemes-and-allophones", "test-fairness-and-bias"],
+    "pathways": ["speech-language-pathology"]
+  },
+  {
+    "id": "teach-abroad-after-graduation",
+    "who": "current major",
+    "ask": "I want to teach English in Korea or Japan after I graduate. Do I just apply to JET? Do I need a TEFL certificate on top of my degree?",
+    "underneath": "How to get abroad, and whether the degree is enough by itself.",
+    "points": [
+      "Ask first whether this is a year or two abroad or a career. Exchange programs suit the first. A teaching career abroad usually means a further certificate and, later, a master's.",
+      "Each program sets its own rules on degree, certificate and citizenship, and they change every cycle. Read this year's official eligibility pages together, including what each says about this major.",
+      "Start a full year ahead. Applications need transcripts, references and background checks, and no program is guaranteed, so plan a backup.",
+      "Get documented teaching or tutoring hours now, and keep studying the host language.",
+      "Prepare them for the role. Most placements are assistant positions beside a local teacher, and the job is cultural exchange as much as teaching."
+    ],
+    "avoid": "Answering the certificate question from memory, or assuming they hold a US passport. Citizenship rules decide eligibility, so ask before recommending a program.",
+    "concepts": ["teaching-contexts-esl-efl", "communicative-language-teaching", "native-speakerism", "l1-use-in-the-classroom"],
+    "pathways": ["teach-abroad-programs", "efl-career-abroad"]
+  },
+  {
+    "id": "accent-and-hiring",
+    "who": "current major",
+    "ask": "I'm from Vietnam and I want to teach English. But I have an accent, and some job ads say native speakers only. Do I need to sound American before anyone will hire me?",
+    "underneath": "Whether their accent disqualifies them from the profession they are training for.",
+    "points": [
+      "No. The goal the field sets for pronunciation is being easily understood, not sounding like a native speaker. Research separates the two: a noticeable accent can be fully intelligible.",
+      "English is now used worldwide among people who learned it as an additional language. A teacher who did that is a model learners can actually follow.",
+      "Having learned English themselves is a professional asset. They often know the grammar explicitly and remember what was hard.",
+      "Be honest that 'native speakers only' hiring is real in some markets and varies by country and employer. TESOL International Association, the main professional body, has had a position statement against this kind of discrimination since 2006.",
+      "If they want to work on clarity, mention the Center for Academic Spoken English in the English Language Institute, which works on being understood, not on sounding native. Check its current page for who can book."
+    ],
+    "avoid": "Saying the bias does not exist, or sending them to 'accent reduction.' The first is false, and the second confirms the idea that their accent is the problem.",
+    "concepts": ["pronunciation-intelligibility-principle", "native-speakerism", "nnest-movement", "english-as-lingua-franca", "accent-bias-linguistic-discrimination"],
+    "pathways": ["efl-career-abroad", "adult-esl-us"]
+  },
+  {
+    "id": "why-statistics",
+    "who": "current major",
+    "ask": "Why do I have to take a course with statistics in it? I picked a language major to get away from math. I'm never going to do research.",
+    "underneath": "Anxiety about numbers, and doubt that research methods matter to a practitioner.",
+    "points": [
+      "Take the worry seriously first. In this field the statistics are mostly about reading and reasoning with numbers, and plenty of majors arrive feeling the same way.",
+      "Every claim in this field ('immersion works,' 'apps teach vocabulary') rests on studies. Methods courses teach how to tell a strong claim from a weak one.",
+      "Teachers use this constantly: interpreting a placement score, judging whether a class improved, reading a study a principal hands them.",
+      "The jobs outside teaching ask for it by name: test development, learning apps, user research, program evaluation.",
+      "Find out which requirement they mean. It may be a university-wide quantitative requirement and not the major's. Open the current catalog together to see what is required and which courses meet it."
+    ],
+    "avoid": "Promising it will be easy, or agreeing that they will never use it. Do not state which course satisfies what without checking.",
+    "concepts": ["descriptive-statistics", "effect-size-confidence-intervals", "reading-research-article", "language-assessment-literacy"],
+    "pathways": ["language-assessment", "ux-research-content-design", "language-learning-technology"]
+  },
+  {
+    "id": "ai-tools-in-class",
+    "who": "current major",
+    "ask": "Is it okay to use ChatGPT and translation apps for my Japanese homework? Everybody does. And honestly, if AI can write it, why am I practicing?",
+    "underneath": "What is allowed and, beneath that, whether the effort of learning still makes sense.",
+    "points": [
+      "Policy first: it differs by course. Read each syllabus and ask the instructor. Do not rely on what classmates say.",
+      "Then the learning question. Homework is not there to produce a paragraph. It is there so that producing it changes what you can do. Skip the struggle and you skip the learning.",
+      "Some uses help: asking why a correction was made, getting extra reading at your level, comparing your own draft with a machine version and noticing the differences.",
+      "The tools write fluent text that is sometimes wrong, and they can miss politeness and tone. Check with a teacher or a speaker.",
+      "As a major, they can treat this as one of their own field's live research questions."
+    ],
+    "avoid": "A blanket ban or a blanket blessing. Either one skips the distinction that matters: using a tool to support practice, or using it to replace practice.",
+    "concepts": ["generative-ai-language-learning", "machine-translation-language-learning", "output-hypothesis", "noticing-hypothesis", "ai-detection-academic-integrity"]
+  },
+  {
+    "id": "grad-school-now-or-later",
+    "who": "current major",
+    "ask": "I graduate in May. Should I go straight into a master's, or work for a couple of years first? I don't want to fall behind.",
+    "underneath": "Fear of losing momentum, weighed against cost and not yet knowing what they want.",
+    "points": [
+      "Start from the job, not the degree. A master's is the working credential for college-level language teaching and for program administration. For many other paths it can wait.",
+      "Working first has real value here. A year or two of teaching gives the coursework something to attach to.",
+      "Going straight on makes sense when the goal is clear and the money is there. Ask every program directly about funding, and prefer funded offers.",
+      "The department has a combined bachelor's and master's pathway. If they are early enough to use it, read the current eligibility rules together.",
+      "Nobody falls behind by working. Applicants of every age are normal in this field."
+    ],
+    "avoid": "Recruiting for your own graduate program, or treating graduate school as the default next step. Do not quote deadlines or eligibility from memory.",
+    "concepts": ["action-research", "teaching-contexts-esl-efl", "reading-research-article", "postmethod-condition"],
+    "pathways": ["graduate-school-research", "teach-abroad-programs", "efl-career-abroad"]
+  },
+  {
+    "id": "speaking-anxiety",
+    "who": "current major",
+    "ask": "I get A's on the written tests in Korean, but when the teacher calls on me my mind goes blank. Maybe I'm just not a language person. Should I drop it?",
+    "underneath": "Whether freezing up means low ability, and whether to quit.",
+    "points": [
+      "This has a name, foreign language anxiety, and it is one of the most studied experiences in language learning. It belongs to the situation. It is not a measure of ability.",
+      "The evidence in front of them says ability is fine: they earn A's when they have time to think. Speaking on the spot is a separate skill that needs its own practice.",
+      "Practical moves: rehearse aloud before class, find low-stakes speaking with a partner or tutor, and tell the instructor. Many will adjust how they call on students.",
+      "Ask what they enjoy in Korean. Enjoyment and anxiety can sit side by side, and enjoyment keeps people going.",
+      "If dropping would affect a requirement or their timeline, check the catalog and their degree audit together before deciding."
+    ],
+    "avoid": "Telling them to relax, or agreeing that they are not a language person. Do not answer the drop question before seeing what it does to their degree plan.",
+    "concepts": ["foreign-language-anxiety", "willingness-to-communicate", "foreign-language-enjoyment", "learner-beliefs-mindsets", "teaching-speaking-caf"]
+  },
+  {
+    "id": "pidgin-speaker-teaching",
+    "who": "current major",
+    "ask": "I grew up in Waiʻanae speaking Pidgin. A teacher once told me I'd never get a professional job talking like that. If I want to teach, do I have to get rid of it?",
+    "underneath": "Whether who they are and how they speak is compatible with a professional future.",
+    "points": [
+      "No. Pidgin is a language with its own grammar, and what that teacher said reflects a prejudice with a long history in Hawaiʻi schools. Say that plainly.",
+      "Moving between Pidgin and classroom English is a skill, the same one every bilingual uses. Adding a way of speaking does not require deleting one.",
+      "In a Hawaiʻi classroom it is an asset. Research supports building on the language students bring from home instead of punishing it, and they can do that from the inside.",
+      "Be honest that some interviewers and parents still judge. They can choose how to speak in an interview without accepting the judgment.",
+      "Point them to the department's courses on Pidgin (check the current catalog) and to the Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies."
+    ],
+    "avoid": "Advising them to 'just speak proper English at work.' It repeats the insult. Also avoid pretending the bias has disappeared.",
+    "concepts": ["hawaii-creole-pidgin", "pidgin-in-hawaii-schools", "standard-language-ideology", "speech-community-repertoire", "culturally-sustaining-pedagogy-talk-story"],
+    "pathways": ["k12-multilingual-learners"]
+  },
+  {
+    "id": "parent-jobs",
+    "who": "parent",
+    "ask": "I'll be direct. We are paying for this. What job does my daughter get with a Second Language Studies degree, and what does it pay?",
+    "underneath": "Whether their child will be able to support herself, and whether the advisor will be straight with them.",
+    "points": [
+      "Answer the question asked. Name jobs on the department's own list of bachelor's alumni: language school instructor and coordinator, assistant teacher abroad, university advisor, nonprofit program coordinator, bilingual support engineer.",
+      "Give pay from federal figures, not from hope. Open the Bureau of Labor Statistics pages together, including the weaker outlooks such as adult English teaching. These are national medians, not starting pay in Hawaiʻi.",
+      "Explain the credential map. Some paths open with the bachelor's, public school teaching needs a license, and college teaching normally needs a master's.",
+      "What moves the outcome is what she adds: proficiency in a second language, documented teaching or work experience, and a portfolio from the capstone.",
+      "Keep to the major in general. Her own record and plans are hers to share, and student privacy rules apply, so check the university's current guidance and invite her into the next conversation."
+    ],
+    "avoid": "Skills talk ('critical thinking, intercultural communication') in place of job titles and numbers. A worried parent hears that as evasion. Do not promise placement.",
+    "concepts": ["teaching-contexts-esl-efl", "needs-analysis", "proficiency-frameworks-actfl-cefr"],
+    "pathways": ["teach-abroad-programs", "academic-advising-student-affairs", "international-education", "adult-esl-us"]
+  },
+  {
+    "id": "parent-bilingual-delay",
+    "who": "parent",
+    "ask": "My husband speaks Japanese to our two-year-old and I speak English. She isn't talking as much as her cousin. My mother-in-law says two languages are confusing her. Should we stop?",
+    "underneath": "Fear that a loving choice is harming their child.",
+    "points": [
+      "Reassure with the evidence. Learning two languages from birth does not cause language delay or confusion. Bilingual children reach the main milestones in the same age range as other children.",
+      "Counting her words in one language undercounts her. Her vocabulary is spread across two, so add them together. Mixing both in one sentence is normal, not a sign of confusion.",
+      "Children vary a great deal at two. A cousin is not a benchmark.",
+      "If they are worried about her speech, the right step is the pediatrician or a speech-language pathologist, ideally one experienced with bilingual children. Dropping a language is not a treatment.",
+      "Name the cost of stopping: a language she shares with her father and his family."
+    ],
+    "avoid": "Diagnosing the child, or promising that bilingualism will make her smarter. You are not a clinician, and the claimed thinking advantages are still debated.",
+    "concepts": ["simultaneous-sequential-bilingualism", "family-language-policy", "code-switching", "defining-bilingualism", "bilingual-advantage-debate"],
+    "pathways": ["speech-language-pathology"]
+  },
+  {
+    "id": "parent-home-language",
+    "who": "parent",
+    "ask": "We speak Tagalog at home. My son's teacher says his reading is behind. Should we switch to English at home so he catches up?",
+    "underneath": "Whether their home language is holding their child back, and whether a good parent would give it up.",
+    "points": [
+      "No. Keep using the language you speak best with him. Rich talk, stories and reading in Tagalog build concepts and literacy skills that carry over into English.",
+      "Everyday conversational English often comes within a few years. The academic English of school reading commonly takes four to seven years, sometimes longer. A reading gap meanwhile is common, and Tagalog at home does not cause it.",
+      "Switching has costs: parents talking in a language they are less at home in, and a child who may lose the language of his grandparents.",
+      "Encourage them to ask the school whether he receives support as an English learner and how his reading progress is measured.",
+      "Thank them for asking. Many families were told to drop their language, and it was bad advice."
+    ],
+    "avoid": "Criticizing the teacher in front of the parent, or speaking as if you know the child's case. Give the research, and send the specifics back to the school.",
+    "concepts": ["linguistic-interdependence-cup", "bics-calp", "additive-subtractive-bilingualism", "family-language-policy", "language-maintenance-shift"],
+    "pathways": ["k12-multilingual-learners"]
+  },
+  {
+    "id": "parent-ai-translation",
+    "who": "parent",
+    "ask": "My son wants to major in this. But my phone already translates Japanese menus. Won't AI make language jobs disappear by the time he graduates?",
+    "underneath": "Whether the degree leads into a shrinking field.",
+    "points": [
+      "Grant what is true. Machine translation is good at routine text in major languages, and it is changing how translators work.",
+      "Then separate the degree from translation. This major studies how people learn, teach and assess languages. It does not train translators.",
+      "People keep learning languages for reasons a phone does not cover: family, belonging, trust in a relationship, a job done face to face.",
+      "The tools need people who understand language: to judge output quality, to design learning apps that work, and to handle languages and situations where the tools are weak or the stakes are high.",
+      "Be honest that nobody can forecast this well. The safest plan is durable skills plus real proficiency in a language."
+    ],
+    "avoid": "Dismissing the worry ('AI can't really understand language') or agreeing that the field is doomed. Both are guesses dressed as facts.",
+    "concepts": ["machine-translation-language-learning", "large-language-models-basics", "generative-ai-language-learning", "identity-investment"],
+    "pathways": ["nlp-ai-language-data", "language-learning-technology", "translation-localization"]
+  },
+  {
+    "id": "parent-masters-needed",
+    "who": "parent",
+    "ask": "Her cousin says you can't do anything in this field without a master's. Is that true? We budgeted for four years, not six.",
+    "underneath": "Whether the bachelor's is a complete degree or a down payment on more tuition.",
+    "points": [
+      "It depends on the job, so go path by path. Open with the bachelor's: assistant teaching programs abroad, language school teaching and coordinating, workplace training, coordinator roles in international education and nonprofits. Entry pay in several is modest.",
+      "Needing more: public school teaching needs a state license, college-level teaching and program director roles normally need a master's, and speech-language pathology needs its own master's.",
+      "A master's later is common. Many people work first, and some graduate programs support students with assistantships. Funding is never guaranteed.",
+      "The department has a combined bachelor's and master's pathway that shortens the total time. Read the current handbook together to see who is eligible."
+    ],
+    "avoid": "A flat yes or no. Also avoid presenting the combined pathway as the plan before checking eligibility, and before the student has said she wants graduate school.",
+    "concepts": ["teaching-contexts-esl-efl", "english-for-specific-purposes", "program-evaluation"],
+    "pathways": ["teach-abroad-programs", "corporate-training", "k12-multilingual-learners", "graduate-school-research"]
+  },
+  {
+    "id": "parent-study-abroad",
+    "who": "parent",
+    "ask": "He wants a semester in Seoul, and it costs a fortune. Can't he learn Korean here with classes and an app? Is study abroad actually worth it?",
+    "underneath": "Whether the expense buys learning or a long vacation.",
+    "points": [
+      "The research answer is that it depends on what he does there. Students who spend the semester using Korean with local people tend to gain, especially in fluency. Students who stay mostly among English speakers often gain much less.",
+      "So ask about the program: housing, classes taught in Korean, and how much contact with local students is built in.",
+      "Apps help with vocabulary and daily habit. They do not supply conversation with people who respond to what you mean, and much of speaking ability is built there.",
+      "There are cheaper middle options: online exchange with partners abroad, and Korean-speaking communities in Honolulu.",
+      "For costs and scholarships, send them to the study abroad office for current figures."
+    ],
+    "avoid": "Saying immersion always works. Some students come home with little gain. Do not quote costs or scholarship amounts yourself.",
+    "concepts": ["study-abroad-outcomes", "interaction-hypothesis", "language-learning-apps", "telecollaboration-virtual-exchange", "willingness-to-communicate"],
+    "pathways": ["international-education"]
+  },
+  {
+    "id": "colleague-what-field-studies",
+    "who": "colleague",
+    "ask": "I've been in engineering here for twelve years and I still don't know what your department does. Is it the English classes for international students? What do you people research?",
+    "underneath": "Genuine curiosity, with an assumption that the department is a service unit.",
+    "points": [
+      "Correct the picture kindly. The department does run English programs for international students, and it is also a research department with bachelor's, master's and doctoral degrees.",
+      "One sentence: we study how people learn, teach, use and assess languages beyond their first.",
+      "Give examples an engineer will like: eye-tracking studies of how bilinguals read a sentence, what makes a test score trustworthy, whether a language app teaches anything, how Pidgin is treated in schools.",
+      "The methods run from experiments and statistics to long-term fieldwork in classrooms and communities.",
+      "Offer a connection: you can point them to colleagues who work on supporting multilingual students in content courses."
+    ],
+    "avoid": "A lecture on the field's history, or bristling at 'English classes.' Two good examples and an offer of help do more than a definition.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "research-paradigms", "psycholinguistic-online-methods", "validity"]
+  },
+  {
+    "id": "colleague-pidgin-broken-english",
+    "who": "colleague",
+    "ask": "My students write Pidgin in their lab reports. No offense, but isn't it just broken English? How am I supposed to get them to write properly?",
+    "underneath": "A practical grading problem resting on a mistaken belief about the language.",
+    "points": [
+      "Separate the two issues. First the fact: Pidgin, which linguists call Hawaiʻi Creole, is a full language with consistent grammar. It grew from a pidgin used among plantation workers of many languages and became their children's first language.",
+      "Give evidence. Pidgin commonly marks past time with 'wen' before the verb ('she wen go'), and the past negative uses 'neva' ('she neva go'). Speakers know when a sentence is wrong. Broken things do not have rules.",
+      "Then the real need. A lab report is a genre with its own conventions, and nobody speaks it at home. Teach it as a new register, not as a correction of the student.",
+      "Showing the contrast openly works better than red ink: here is how we say it, here is how a report says it.",
+      "Mention the department's Sato Center, which studies Pidgin, as a resource."
+    ],
+    "avoid": "Scolding the colleague, or implying that anything goes in a lab report. They are right that students need the genre. They are wrong about why students lack it.",
+    "concepts": ["hawaii-creole-pidgin", "pidgins-and-creoles", "difference-not-deficit", "genre-and-register", "standard-language-ideology"]
+  },
+  {
+    "id": "colleague-test-score",
+    "who": "colleague",
+    "ask": "A student in my seminar met the university's English test requirement, but she can barely follow discussion and her papers are rough. Doesn't the score mean she's proficient?",
+    "underneath": "What a test score actually guarantees, and what to do about a struggling student.",
+    "points": [
+      "A score is a sample of performance on certain tasks on one day. It supports a limited claim: this person is probably ready to begin academic work in English, with support.",
+      "A cut score is a judgment that balances access against risk. Some students just above it will struggle, and every score carries measurement error.",
+      "The test did not sample her task. A fast seminar in a specialized field, and long papers in its style, demand language she can only learn inside that field.",
+      "What helps: readings and questions ahead of time, a moment to prepare before speaking, and model papers that show what is expected.",
+      "For campus support and the requirement itself, look at the current university pages. Do not quote policy from memory."
+    ],
+    "avoid": "Agreeing that she 'shouldn't have been admitted,' or defending the test as proof she is fine. The score did its limited job, and the rest is teaching.",
+    "concepts": ["standardized-proficiency-tests", "standard-setting-and-cut-scores", "validity", "bics-calp", "english-for-specific-purposes"]
+  },
+  {
+    "id": "colleague-ai-detector",
+    "who": "colleague",
+    "ask": "The AI detector flagged a paper by one of my international students at 80 percent. Her English in class isn't this smooth. I should report it, right?",
+    "underneath": "Whether the evidence is good enough to accuse a student.",
+    "points": [
+      "Slow down. A detector score is a guess from word patterns, not evidence of what she did. A 2023 study of several detectors found that, on average, they wrongly flagged over half of its essays by non-native English writers.",
+      "Writing that is smoother than speech is normal. Writers have time to revise, use a dictionary and get help that may be allowed.",
+      "Talk with the student before any report. Ask her to walk through how she wrote the paper and to show drafts or notes.",
+      "Check what the syllabus actually said about translation tools and writing assistants. Many students honestly do not know where the line is.",
+      "For the reporting procedure itself, follow the current campus policy, read fresh."
+    ],
+    "avoid": "Treating the percentage as proof, or assuring the colleague that she surely did not use AI. You do not know either way, and the next step is a conversation.",
+    "concepts": ["ai-detection-academic-integrity", "large-language-models-basics", "machine-translation-language-learning", "test-fairness-and-bias"]
+  },
+  {
+    "id": "colleague-grammar-errors",
+    "who": "colleague",
+    "ask": "I teach history, and half my class writes English as a second language. Do I correct every grammar mistake? It takes hours, and they make the same ones on the next paper.",
+    "underneath": "How to respond to multilingual writers fairly without becoming a grammar teacher.",
+    "points": [
+      "No, and the reason is practical. Marking everything overwhelms the writer and hides the few things that matter most.",
+      "Respond to the history first. Then pick one or two error patterns that get in the way of meaning, mark a few instances, and ask the student to find the rest.",
+      "Some errors last for years even in very advanced writers (English articles are the classic case). Repeating them is not laziness. Those features are acquired slowly.",
+      "Decide what the grade is for and say so in the rubric. If it is historical argument, small slips that do not block meaning should not sink the paper.",
+      "Model papers from the field often help more than corrections."
+    ],
+    "avoid": "Telling them grammar correction never works, or that it is the writing center's job. The research is more mixed than that, and the students are theirs.",
+    "concepts": ["written-corrective-feedback", "developmental-sequences", "fossilization", "teaching-writing-approaches", "rubrics-holistic-vs-analytic"]
+  },
+  {
+    "id": "colleague-not-a-language-person",
+    "who": "colleague",
+    "ask": "I advise in another college. One of my students has failed Spanish twice and says she just isn't a language person. Is that a real thing? What do I tell her?",
+    "underneath": "Whether some people truly cannot learn languages, and how to advise without false hope or false limits.",
+    "points": [
+      "Aptitude is real. People differ in how quickly they pick up sounds and patterns in a classroom. It predicts speed, not possibility, and it is one factor among many.",
+      "Failing twice has other common causes worth asking about: anxiety, study methods that work for other subjects but not for languages, the class format, or life outside school.",
+      "If she also struggled with reading or spelling in her first language, a learning difference may be involved. Refer her to the campus disability access office. Do not guess.",
+      "The belief itself can do damage. Students who think language ability is fixed are more likely to give up on the strategies that would help.",
+      "For substitutions or other ways to meet a language requirement, check the current catalog for her college. Promise nothing."
+    ],
+    "avoid": "Confirming that 'some people just can't,' or insisting that 'anyone can if they try.' The first closes a door, and the second blames her.",
+    "concepts": ["language-aptitude", "specific-learning-differences", "learner-beliefs-mindsets", "foreign-language-anxiety", "language-learning-strategies"],
+    "pathways": ["academic-advising-student-affairs"]
+  },
+  {
+    "id": "employer-what-graduates-do",
+    "who": "employer",
+    "ask": "I recruit for a software company. One of your students applied for a support role, and I've never heard of this major. What can a Second Language Studies graduate do for us?",
+    "underneath": "Whether this unfamiliar degree signals anything useful for a job that is not teaching.",
+    "points": [
+      "Describe it in their terms. Graduates are trained to work out what people need to learn, explain things clearly to people who do not share their background, and check whether the explanation worked.",
+      "For support and documentation: they know how to write and speak for customers who use English as a second language, and they notice where instructions will be misread.",
+      "They have a grounding in research: reading studies critically, and often small projects using interviews or surveys. Ask the applicant what they did.",
+      "Most have studied at least one other language. Ask the applicant about level, because the degree does not certify proficiency.",
+      "Say what it is not: a programming or business degree. Technical skills come from the applicant's other courses and experience."
+    ],
+    "avoid": "Overselling, or vouching for an individual applicant's abilities that you have not seen. Describe the training, and let the candidate and the portfolio make the case.",
+    "concepts": ["needs-analysis", "genre-and-register", "l2-pragmatics-and-pragmatic-failure", "survey-questionnaire-research"],
+    "pathways": ["ux-research-content-design", "corporate-training"]
+  },
+  {
+    "id": "employer-native-speakers-only",
+    "who": "employer",
+    "ask": "I run a language school in Waikīkī and I need two English teachers by June. Can you send me native speakers? Our customers expect it.",
+    "underneath": "They want good teachers and are using 'native speaker' as a shortcut for quality.",
+    "points": [
+      "Help them get what they actually want. Ask what a good teacher does in their classrooms, then show that training and teaching skill predict it. Birthplace does not.",
+      "'Native speaker' is hard even to define, and it screens out some of the best-qualified candidates, including graduates with high proficiency and formal training in how to teach.",
+      "Many of their students will use English mostly with other international speakers. A teacher who learned English well is a credible model.",
+      "Suggest wording the posting around what can be verified: qualifications, observed teaching and a stated proficiency level.",
+      "On whether such an ad is lawful, say you cannot advise. That is a question for their own counsel. Before sharing any posting, check the university's current rules for job listings."
+    ],
+    "avoid": "Quietly filtering your referrals to match the request, or lecturing a potential employer. Reframe toward quality and keep the relationship.",
+    "concepts": ["native-speakerism", "nnest-movement", "english-as-lingua-franca", "pronunciation-intelligibility-principle"],
+    "pathways": ["adult-esl-us", "efl-career-abroad"]
+  },
+  {
+    "id": "employer-bilingual-staff-interpreting",
+    "who": "employer",
+    "ask": "We're a community clinic with a lot of Marshallese and Chuukese patients. Could we get a couple of your bilingual students to come interpret a few afternoons a week?",
+    "underneath": "A real need for language access, met with the assumption that any bilingual person can interpret.",
+    "points": [
+      "Honor the need, then explain the gap. Speaking two languages and interpreting are different skills. Medical interpreting takes training in technique, terminology and ethics, and errors can harm patients.",
+      "The degree does not train interpreters, so students should not be placed in that role.",
+      "Point to where trained help is: community language banks, interpreter services, and the state Office of Language Access.",
+      "Say what students can do well: plain-language revision of patient forms, a study of what the clinic's patients need, English classes or tutoring.",
+      "If any students or graduates are trained interpreters in those languages, offer to pass the opening along as paid work."
+    ],
+    "avoid": "Saying yes to be helpful. It puts patients and students at risk. Do not explain the clinic's legal obligations yourself. Point them to the proper office.",
+    "concepts": ["defining-bilingualism", "linguistic-human-rights", "needs-analysis", "genre-and-register"],
+    "pathways": ["interpreting", "immigrant-services-language-access"]
+  },
+  {
+    "id": "employer-workplace-english",
+    "who": "employer",
+    "ask": "I manage housekeeping at a hotel. About thirty of my staff need better English. If I take one of your interns for six weeks, can they get everybody fluent?",
+    "underneath": "They need a workplace problem solved and have an unrealistic picture of what language teaching can do.",
+    "points": [
+      "Reset the goal kindly. Nobody becomes fluent in six weeks. A short course can teach people to handle specific job tasks: guest requests, safety instructions, reporting a problem.",
+      "The first step is finding out what the job requires: which situations, with whom, and what goes wrong now. That takes observation and talking with staff, not only with managers.",
+      "Ask about the conditions that decide success: paid time to attend, a room, and whether supervisors will reinforce the language afterward.",
+      "Agree in advance on how to tell whether it worked, in job terms.",
+      "For an intern, read the current internship arrangements together. A student needs supervision, and a full program is work for a paid instructor."
+    ],
+    "avoid": "Promising results to land the placement, or handing a thirty-person program to an unsupervised undergraduate.",
+    "concepts": ["needs-analysis", "english-for-specific-purposes", "task-based-language-teaching", "program-evaluation"],
+    "pathways": ["corporate-training", "adult-esl-us"]
+  },
+  {
+    "id": "applicant-ma-or-phd",
+    "who": "graduate applicant",
+    "ask": "I want to be a professor. I have a BA in English and two years of teaching in Japan. Should I skip the MA and apply straight to PhD programs?",
+    "underneath": "The fastest route to an academic career, and whether that career is realistic.",
+    "points": [
+      "Explain what each degree is for. The master's is the working credential for college-level language teaching and program work. The doctorate is research training and is normally required for tenure-track university posts.",
+      "Many doctoral programs in this field expect a master's or equivalent research preparation. Check each program's current admission page.",
+      "Be honest about the market. About two thirds of US faculty were in contingent posts, off the tenure track, in fall 2023, according to the American Association of University Professors. A doctorate commonly takes five or more years.",
+      "A funded master's is a sound test. It shows whether they like research, and it leads to jobs if they stop there.",
+      "Doctoral admission turns on fit with a faculty member's research. Ask what question they want to study."
+    ],
+    "avoid": "Encouraging the dream without the numbers, or talking them out of it. Give the odds, then help them test the interest at low cost.",
+    "concepts": ["research-paradigms", "reading-research-article", "instructed-sla-effectiveness"],
+    "pathways": ["graduate-school-research", "efl-career-abroad"]
+  },
+  {
+    "id": "applicant-career-changer",
+    "who": "graduate applicant",
+    "ask": "My degree is in biology and I've worked in a lab for five years. I tutor refugees on weekends and I love it. Would a master's program in Second Language Studies even look at me?",
+    "underneath": "Whether an outsider background disqualifies them, and how to become a credible applicant.",
+    "points": [
+      "The field draws on linguistics, psychology, education, sociology and anthropology, and people enter from many majors. A science background is useful, especially for research methods.",
+      "The tutoring matters. Have them write down what puzzles them there, because those puzzles are the start of a statement of purpose.",
+      "Suggest one introductory book on second language acquisition before applying, such as Lightbown and Spada's How Languages Are Learned, to learn the vocabulary and test the interest.",
+      "Their own language learning counts. Many programs in this field value experience with more than one language.",
+      "For prerequisites, required documents and deadlines, read the program's current admission pages together. Do not go by what someone remembers."
+    ],
+    "avoid": "Guaranteeing admission, or listing requirements from memory. Encourage honestly and send them to the official pages.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "research-paradigms", "experimental-quasi-experimental-design", "identity-investment"],
+    "pathways": ["graduate-school-research", "adult-esl-us", "immigrant-services-language-access"]
+  },
+  {
+    "id": "applicant-ma-and-license",
+    "who": "graduate applicant",
+    "ask": "If I do the master's here, will I be able to teach English learners in the public schools afterward? That's my whole reason for applying.",
+    "underneath": "Whether this degree delivers the specific job they want.",
+    "points": [
+      "Say it early and clearly: the master's here does not lead to a teaching license. The catalog says so and refers students to the College of Education for state licensure. Show them the current wording.",
+      "Public school teaching requires a license from the Hawaiʻi Teacher Standards Board, normally earned through a state-approved teacher education program.",
+      "What the master's does prepare people for is college-level and adult English teaching, program coordination and further study.",
+      "If public schools are the goal, the first conversation should be with the College of Education about licensure routes. Some people do both, in an order worth planning.",
+      "If they already hold a license from another state, check the board's current pages together for how that is handled."
+    ],
+    "avoid": "Letting them enroll on a wrong assumption because the program wants applicants. Do not describe licensure routes or permits from memory.",
+    "concepts": ["english-learner-labels", "bics-calp", "content-based-instruction-and-clil", "us-bilingual-education-policy"],
+    "pathways": ["k12-multilingual-learners", "adult-esl-us", "graduate-school-research"]
+  },
+  {
+    "id": "applicant-experienced-teacher",
+    "who": "graduate applicant",
+    "ask": "I've taught English in Korea for seven years. I know how to run a classroom. What would a master's actually give me that experience hasn't?",
+    "underneath": "Whether the degree is worth the money and time for someone already doing the job.",
+    "points": [
+      "Respect the experience. They know things about classrooms that coursework cannot teach, and good programs treat that as a resource.",
+      "What study adds is explanation: why an activity that works with one class fails with another, what correction does and does not change, how to judge a method that a school or publisher is pushing.",
+      "It adds tools for studying their own classroom systematically, and for building tests and curricula, not only using them.",
+      "It is the usual credential for university language teaching, teacher training and program director roles. Be honest that it guarantees no raise, and that pay depends on country and employer.",
+      "Ask which classroom question still bothers them. That is their application essay."
+    ],
+    "avoid": "Implying that their teaching has been uninformed, or selling the degree as a sure promotion.",
+    "concepts": ["postmethod-condition", "action-research", "oral-corrective-feedback", "instructed-sla-effectiveness", "language-assessment-literacy"],
+    "pathways": ["efl-career-abroad", "language-program-administration", "graduate-school-research"]
+  },
+  {
+    "id": "applicant-statement-of-purpose",
+    "who": "graduate applicant",
+    "ask": "I'm applying to MA programs and I'm stuck on the statement of purpose. I just know I love languages, and I've studied four of them. What are they looking for?",
+    "underneath": "How to turn enthusiasm into a credible academic direction.",
+    "points": [
+      "Loving languages is where everyone starts. A statement needs a question: something about learning, teaching or using languages that they want to understand better.",
+      "Mine their own history for it. Why did the fourth language go faster than the first? Why could they read Korean but not follow a conversation? The field has names for these.",
+      "Connect the question to the program: an area the department is known for, its courses, the kind of work its faculty do. Read faculty pages and a recent article or two.",
+      "Say what they plan to do afterward, even tentatively.",
+      "For length, format, letters and deadlines, use each program's current instructions."
+    ],
+    "avoid": "Offering a template, or rewriting it for them. Do not name a faculty member as a likely advisor without knowing whether that person is taking students.",
+    "concepts": ["third-language-acquisition", "crosslinguistic-influence", "teaching-listening", "reading-research-article"],
+    "pathways": ["graduate-school-research"]
+  }
+]
