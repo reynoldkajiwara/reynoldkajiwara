@@ -1,0 +1,654 @@
+{
+  "concepts": [
+    {
+      "id": "teaching-contexts-esl-efl",
+      "strand": "teaching",
+      "title": "Second and Foreign Language Teaching Contexts",
+      "aka": ["ESL", "EFL", "EAL", "ELT", "TESOL"],
+      "tier": "core",
+      "order": 1,
+      "gist": "Teaching a language that surrounds learners daily differs from teaching one that lives mostly in the classroom, and labels like ESL and EFL mark that difference.",
+      "explain": [
+        "In a second language setting, the language being taught is used in the community around the learner. An immigrant studying English in Honolulu is learning English as a second language (ESL). In a foreign language setting, the language is mostly met in class. A high school student studying English in Osaka is learning English as a foreign language (EFL). The same split applies to any language: Japanese is a foreign language in an Ohio classroom and a second language for a newcomer to Tokyo.",
+        "The setting changes the teacher's job. Second language learners usually have urgent needs (a job, a doctor's visit, a child's school), exposure outside class, and classmates from many language backgrounds. Foreign language learners often share a first language with each other and the teacher, get a few hours a week, and may be working toward an exam. Activities, materials and course goals that work in one setting can fall flat in the other.",
+        "The labels encode this, imperfectly. ELT (English language teaching) is the usual umbrella term in British usage. TESOL (teaching English to speakers of other languages) is another widely used umbrella term and also the name of a large professional association. EAL (English as an additional language) is preferred in some school systems because English may be a learner's third or fourth language, not their second.",
+        "Scholars now treat the split as a continuum. English in India, Singapore or Nigeria is neither foreign nor simply second. A newcomer can live in an English-speaking city and hear little English at home or at work. The internet brings input to learners everywhere. The useful questions are concrete: how much of the language does this learner meet, and what do they need it for?"
+      ],
+      "example": "Two teachers use the same textbook unit on renting an apartment. In Honolulu, the adult students need this language now, so they bring in real listings and practice calling landlords. In Osaka, nobody in the room will rent an apartment in English soon. The teacher has to create a reason to communicate, perhaps a role play or an online exchange with a class abroad, because the street outside will not supply one.",
+      "whyItMatters": "Students ask whether one degree prepares them to teach newcomers in Hawaiʻi and also to teach at a language school in Korea. The honest answer starts with context: the learners, their needs and the daily work differ, so a teacher has to adapt more than a lesson plan.",
+      "sayIt": "Ask two questions about any teaching job. Do the learners hear the language outside class? And what do they need it for? The answers shape almost everything a teacher does.",
+      "misconceptions": [
+        {
+          "myth": "ESL and EFL are just two names for the same job.",
+          "reality": "The learners' exposure, needs and shared languages differ, so methods and materials often have to change. A lesson plan built for one setting usually needs rebuilding for the other."
+        },
+        {
+          "myth": "Living where a language is spoken guarantees plenty of practice.",
+          "reality": "Many newcomers work and live mostly in their own language community. A second language setting gives access to the language, and access is not the same as use."
+        }
+      ],
+      "terms": [
+        { "term": "second language setting", "def": "A place where the language being learned is widely used in the surrounding community." },
+        { "term": "foreign language setting", "def": "A place where the language being learned is met mainly in the classroom, not in daily life." },
+        { "term": "EAL", "def": "English as an additional language. A label that allows for English being a learner's third or later language." },
+        { "term": "TESOL", "def": "Teaching English to speakers of other languages. An umbrella term for the profession and the name of a professional association." }
+      ],
+      "sources": [
+        { "cite": "Stern, H. H. (1983). Fundamental concepts of language teaching. Oxford University Press.", "year": 1983, "kind": "book" },
+        { "cite": "Nayar, P. B. (1997). ESL/EFL dichotomy today: Language politics or pragmatics? TESOL Quarterly, 31(1), 9–37.", "year": 1997, "kind": "article" },
+        { "cite": "Brown, H. D., & Lee, H. (2015). Teaching by principles: An interactive approach to language pedagogy (4th ed.). Pearson Education.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": [],
+      "related": ["second-foreign-language-contexts", "world-englishes-three-circles", "english-learner-labels", "needs-analysis"],
+      "confidence": "high"
+    },
+    {
+      "id": "grammar-translation-method",
+      "strand": "teaching",
+      "title": "The Grammar-Translation Method",
+      "tier": "core",
+      "order": 2,
+      "gist": "Grammar-translation teaches a language through rules explained in the students' own language and translation of written sentences, building knowledge about the language more than ability to use it.",
+      "explain": [
+        "A grammar-translation lesson is taught in the students' own language. The teacher explains a rule, students memorize a list of vocabulary with translations, and then they translate sentences or passages in both directions. Reading and writing come first, accuracy is prized, and little time goes to speaking or listening. The approach grew out of the way Latin and Greek were taught and spread to modern languages in nineteenth-century European schools.",
+        "It was never built on a theory of how languages are learned, and reformers at the end of the nineteenth century were already attacking it for producing students who could analyze a sentence but not hold a conversation. It has survived anyway. It is easy to run with large classes, it does not require a teacher who speaks the language fluently, and it matches exams that test reading and grammar.",
+        "The field's present view is more careful than simple rejection. Explaining grammar and using the students' own language are both supported by research when they serve communication, and translation has been reargued as a useful skill and a useful learning activity. The weakness of grammar-translation lies in what it leaves out: listening, speaking, and practice at using the language for a purpose."
+      ],
+      "example": "Picture a high school English class in many parts of the world. The teacher writes the rule for the past perfect on the board in the students' language. Students copy twenty words with their equivalents. Homework is ten sentences to translate, such as \"The farmer had sold the horse before his brother arrived.\" After several years, students can read a text with a dictionary and score well on a grammar test, yet struggle to order lunch.",
+      "whyItMatters": "Many students arrive having learned a language this way, and they blame themselves for not being able to speak. You can tell them that years of rules and translation built real knowledge, and that speaking is a separate skill they were never given the chance to practice.",
+      "sayIt": "If you studied a language for years and still can't speak it, that says more about how you were taught than about you. You learned about the language. Now you need practice using it.",
+      "misconceptions": [
+        {
+          "myth": "Grammar-translation is dead and no serious teacher uses it.",
+          "reality": "It remains common around the world, especially where classes are large and exams test reading and grammar. Modern teaching also keeps some of its tools, including explicit explanation and purposeful translation."
+        },
+        {
+          "myth": "Translation and grammar rules are bad for language learning.",
+          "reality": "Neither is harmful in itself. Research supports explicit grammar teaching and principled use of the learners' own language. The trouble comes when they are the whole diet and learners never use the language to communicate."
+        }
+      ],
+      "terms": [
+        { "term": "deductive teaching", "def": "Giving the rule first and then having learners apply it to examples." },
+        { "term": "Reform Movement", "def": "A late nineteenth-century push by teachers and phoneticians to put speech and connected texts, not isolated translated sentences, at the center of language teaching." },
+        { "term": "own-language use", "def": "Drawing on the language learners already share, for explanation, comparison or translation, during a language lesson." }
+      ],
+      "sources": [
+        { "cite": "Howatt, A. P. R., & Widdowson, H. G. (2004). A history of English language teaching (2nd ed.). Oxford University Press.", "year": 2004, "kind": "book" },
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book" },
+        { "cite": "Cook, G. (2010). Translation in language teaching: An argument for reassessment. Oxford University Press.", "year": 2010, "kind": "book" }
+      ],
+      "prereqs": ["teaching-contexts-esl-efl"],
+      "related": ["l1-use-in-the-classroom", "explicit-grammar-instruction", "implicit-explicit-knowledge", "audiolingual-method"],
+      "confidence": "high"
+    },
+    {
+      "id": "audiolingual-method",
+      "strand": "teaching",
+      "title": "The Audiolingual Method",
+      "aka": ["Audiolingualism", "ALM", "Army Method"],
+      "tier": "core",
+      "order": 3,
+      "gist": "Audiolingualism treated language as a set of habits, formed by memorizing dialogues, drilling sentence patterns aloud and correcting errors at once.",
+      "explain": [
+        "The Audiolingual Method took shape in the United States in the 1940s and 1950s, drawing on intensive wartime language programs for military personnel. It joined two ideas of its day. Structural linguistics described a language as a system of sentence patterns. Behaviorist psychology described learning as habit formation: a stimulus, a response, and reinforcement. Put together, learning a language meant overlearning its patterns until they came out automatically.",
+        "In class, speech came before writing. Students memorized a dialogue, then worked through drills: repeating a sentence (repetition), swapping in a new word on cue (substitution), or turning a statement into a question (transformation). The students' own language was kept out, grammar was rarely explained, and errors were corrected immediately so that bad habits would not form. Charles Fries and Robert Lado argued that comparing the two languages would show which patterns needed the most drilling.",
+        "The method lost its footing from the 1960s. Noam Chomsky argued that speakers create sentences they have never heard, which habit cannot explain. Research on learner errors showed that many are a normal part of development, not bad habits. And teachers saw that students who drilled perfectly could not always use the patterns in real conversation.",
+        "What survives is the insight that fluency takes a great deal of practice. Present-day theories agree, with one condition: practice works best when learners are expressing meaning, not repeating forms they do not need to understand."
+      ],
+      "example": "Teacher: \"I'm going to the bank.\" Class: \"I'm going to the bank.\" Teacher: \"Post office.\" Class: \"I'm going to the post office.\" Teacher: \"She.\" Class: \"She's going to the post office.\" The chorus is fast and nearly perfect. Then the bell rings, a visitor asks one student where she is headed, and she freezes. She has practiced the pattern many times without ever choosing it to say something she meant.",
+      "whyItMatters": "Language labs, repeat-after-me apps and the belief that every error must be stamped out all descend from audiolingualism. Knowing where they come from helps you explain to students why drilling feels productive, and why drilling alone does not make a speaker.",
+      "sayIt": "Repetition helps, but only so far. You can drill a sentence a hundred times and still not be able to use it when you need it. Practice has to include saying things you mean.",
+      "misconceptions": [
+        {
+          "myth": "Errors are bad habits, so every mistake should be corrected at once before it sticks.",
+          "reality": "Many errors are signs of normal development and fade as learning proceeds. Correction can help, but its value depends on timing and type, and constant correction does not prevent errors."
+        },
+        {
+          "myth": "Audiolingualism failed, so drills and repetition are useless.",
+          "reality": "Practice is essential for fluency. What fell out of favor is mechanical drilling, where a learner can produce the right form without attending to what it means."
+        }
+      ],
+      "terms": [
+        { "term": "pattern drill", "def": "An exercise in which learners say a sentence frame aloud again and again, changing one element on cue." },
+        { "term": "habit formation", "def": "The behaviorist account of learning as responses strengthened by repetition and reinforcement." },
+        { "term": "mechanical drill", "def": "A drill that can be completed correctly without understanding what the sentence means." }
+      ],
+      "people": ["Charles Fries", "Robert Lado"],
+      "sources": [
+        { "cite": "Fries, C. C. (1945). Teaching and learning English as a foreign language. University of Michigan Press.", "year": 1945, "kind": "book" },
+        { "cite": "Lado, R. (1957). Linguistics across cultures: Applied linguistics for language teachers. University of Michigan Press.", "year": 1957, "kind": "book" },
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book" }
+      ],
+      "prereqs": ["grammar-translation-method"],
+      "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model"],
+      "confidence": "medium"
+    },
+    {
+      "id": "communicative-competence",
+      "strand": "teaching",
+      "title": "Communicative Competence",
+      "tier": "core",
+      "order": 5,
+      "gist": "Knowing a language takes more than grammar: it also means knowing what is appropriate to say to whom, how to build connected talk, and how to repair breakdowns.",
+      "explain": [
+        "In the 1960s Noam Chomsky defined competence as a speaker's knowledge of grammar, set apart from how language is used. The anthropologist Dell Hymes replied that this left out too much. A child who could produce any grammatical sentence, with no sense of when to use it, would seem very strange. Real speakers also know when to speak and when to stay quiet, what to say to whom, and in what manner. Hymes called this wider knowledge communicative competence.",
+        "Michael Canale and Merrill Swain turned the idea into a framework for teaching and testing, first with three parts and soon with four. Grammatical competence is command of words, sounds and sentence rules. Sociolinguistic competence is knowing what is appropriate in a given setting. Discourse competence is linking sentences into coherent conversation or text. Strategic competence is coping when something goes wrong, for example by rephrasing or asking for help.",
+        "The model reshaped the field. It gave Communicative Language Teaching its goal and gave test designers a map of what a language test should measure. Later scholars have refined it. Some add components. Others argue that competence is not only inside one person's head, since speakers build a conversation together, and that the educated native speaker is the wrong yardstick for people who use a language across cultures."
+      ],
+      "example": "An exchange student emails a professor: \"I missed class. Send me the slides today.\" Every word is spelled right and every verb agrees. The professor still bristles, because the message lacks the softening an English-speaking student would use when asking a favor of someone with more status. The student has grammatical competence and a gap in sociolinguistic competence. More verb practice will not fix it, and nobody may ever tell her what went wrong.",
+      "whyItMatters": "It explains why the curriculum includes pragmatics, discourse and sociolinguistics alongside grammar. It also helps you read students: the one with flawless test scores who offends people and the one with shaky grammar who gets everything done have different strengths, and both strengths are real competence.",
+      "sayIt": "Grammar is one part of knowing a language. You also need to know what fits the situation, how to keep a conversation hanging together, and how to get unstuck. All four can be taught.",
+      "misconceptions": [
+        {
+          "myth": "Communicative competence means fluency, so grammar no longer matters.",
+          "reality": "Grammatical competence is one of the components, not something the idea replaced. The claim is that grammar is necessary and not sufficient."
+        },
+        {
+          "myth": "Appropriateness is just good manners, which learners will pick up without help.",
+          "reality": "Norms for requests, refusals or silence differ across communities, and learners are rarely corrected on them. Slips here tend to be read as rudeness, not as language problems, so they are worth teaching."
+        }
+      ],
+      "terms": [
+        { "term": "grammatical competence", "def": "Command of the vocabulary, pronunciation, word forms and sentence rules of a language." },
+        { "term": "sociolinguistic competence", "def": "Knowing what is appropriate to say, and how, given the setting, the topic and the relationship between speakers." },
+        { "term": "discourse competence", "def": "The ability to connect sentences into a coherent conversation or text." },
+        { "term": "strategic competence", "def": "The ability to keep communication going when it breaks down, for example by rephrasing, gesturing or asking for help." }
+      ],
+      "people": ["Dell Hymes", "Michael Canale", "Merrill Swain"],
+      "sources": [
+        { "cite": "Hymes, D. H. (1972). On communicative competence. In J. B. Pride & J. Holmes (Eds.), Sociolinguistics: Selected readings (pp. 269–293). Penguin.", "year": 1972, "kind": "chapter" },
+        { "cite": "Canale, M., & Swain, M. (1980). Theoretical bases of communicative approaches to second language teaching and testing. Applied Linguistics, 1(1), 1–47.", "year": 1980, "kind": "article" },
+        { "cite": "Celce-Murcia, M., Dörnyei, Z., & Thurrell, S. (1995). Communicative competence: A pedagogically motivated model with content specifications. Issues in Applied Linguistics, 6(2), 5–35.", "year": 1995, "kind": "article" }
+      ],
+      "prereqs": [],
+      "related": ["communicative-language-teaching", "l2-pragmatics-and-pragmatic-failure", "ca-sla-interactional-competence", "construct-definition"],
+      "hawaii": "Richard Schmidt of the University of Hawaiʻi at Mānoa studied Wes, a Japanese artist living in Honolulu. Wes became a confident communicator in English while his grammar developed very little, a vivid case of the components growing at different rates.",
+      "confidence": "high"
+    },
+    {
+      "id": "communicative-language-teaching",
+      "strand": "teaching",
+      "title": "Communicative Language Teaching",
+      "aka": ["CLT", "the communicative approach"],
+      "tier": "core",
+      "order": 6,
+      "gist": "Communicative Language Teaching makes real communication both the goal of a course and the main way of getting there.",
+      "explain": [
+        "By the 1970s many teachers had watched students master drills and still fail to communicate. In Britain, David Wilkins proposed organizing courses around the meanings and functions learners need to express, such as requesting or apologizing, in place of a list of structures. Henry Widdowson argued that knowing how sentences are formed is different from knowing how they are used. In the United States, Sandra Savignon's classroom research with learners of French suggested that time spent communicating did not come at the cost of accuracy.",
+        "CLT (Communicative Language Teaching) is an approach, a set of principles, more than a fixed method. Learners use the language to exchange real meaning, often in pairs and groups. Activities have a reason to talk built in: in an information-gap activity, each partner holds something the other needs. Fluency gets class time alongside accuracy, errors are treated as part of learning, and materials are drawn from real life where possible.",
+        "There are two versions. The weak version, by far the more common, teaches language points and then adds communicative practice. The strong version holds that language is acquired through communicating, so communication comes first. Task-based teaching grew out of the strong version.",
+        "Criticism has come from two directions. Research on immersion classrooms showed that communication alone can leave learners fluent and inaccurate, which led to focus on form. Others note that CLT was developed for small classes in Western institutions and may fit poorly where classes are large and exams test grammar. Most teachers today work under a broad communicative umbrella and adapt it to their setting."
+      ],
+      "example": "Two students sit back to back. One has a weekly schedule for a shared car with Monday, Wednesday and Friday filled in. The other has Tuesday, Thursday and the weekend. They must find a two-hour slot when the car is free for both, without looking at each other's page. Nobody is told to use a particular tense. To finish, they have to ask, answer, check and correct each other, which is the point.",
+      "whyItMatters": "Nearly every program, textbook and job advertisement in language teaching claims to be communicative. Knowing what the word commits a teacher to, and where its limits lie, lets you explain course design to students and read a school's claims with a careful eye.",
+      "sayIt": "You learn to communicate by communicating. A good class gives you a real reason to talk, and then helps you say it better. It does not wait until your grammar is perfect.",
+      "misconceptions": [
+        {
+          "myth": "Communicative teaching means no grammar.",
+          "reality": "CLT changed the role of grammar. It did not remove it. Most communicative courses teach grammar in the service of meaning, and research shows that some attention to form makes communicative teaching more effective."
+        },
+        {
+          "myth": "A communicative class is one where students talk a lot.",
+          "reality": "Amount of talk is not the test. Reciting a dialogue is talk without communication. The test is whether learners are exchanging meanings that the other person does not already know."
+        }
+      ],
+      "terms": [
+        { "term": "information gap", "def": "A situation in which each participant holds information the other lacks, so they must communicate to complete the activity." },
+        { "term": "notional-functional syllabus", "def": "A course plan organized by meanings (such as time or quantity) and functions (such as requesting or apologizing) in place of grammar points." },
+        { "term": "weak and strong CLT", "def": "Weak: teach language points, then practice communicating with them. Strong: learn the language through communicating." }
+      ],
+      "people": ["Henry Widdowson", "Sandra Savignon", "David Wilkins"],
+      "sources": [
+        { "cite": "Wilkins, D. A. (1976). Notional syllabuses. Oxford University Press.", "year": 1976, "kind": "book" },
+        { "cite": "Widdowson, H. G. (1978). Teaching language as communication. Oxford University Press.", "year": 1978, "kind": "book" },
+        { "cite": "Savignon, S. J. (1991). Communicative language teaching: State of the art. TESOL Quarterly, 25(2), 261–277.", "year": 1991, "kind": "article" }
+      ],
+      "prereqs": ["communicative-competence", "audiolingual-method"],
+      "related": ["focus-on-form", "ppp-lesson-model", "immersion-education", "postmethod-condition"],
+      "confidence": "medium"
+    },
+    {
+      "id": "task-based-language-teaching",
+      "strand": "teaching",
+      "title": "Task-Based Language Teaching",
+      "aka": ["TBLT", "task-based learning", "TBL"],
+      "tier": "core",
+      "order": 8,
+      "gist": "Task-based teaching builds a course around things people need to do with the language, and deals with grammar and vocabulary as the need arises in doing them.",
+      "explain": [
+        "A task is an activity where meaning comes first, there is a gap to close or a problem to solve, learners use whatever language they have, and success is judged by the outcome, not by whether a target structure was used. Booking a clinic appointment is a task. Filling blanks with the past tense is an exercise. In TBLT (Task-Based Language Teaching), tasks are the units a course is built from.",
+        "The idea has several sources. In south India, N. S. Prabhu ran a school project in which children learned English by solving problems, with no grammar syllabus. Michael Long argued from acquisition research that learners do not master structures in the order a textbook presents them. A course should start from what learners need to do and draw attention to language as problems arise, which he called focus on form. Peter Skehan and Rod Ellis built up the research, and Jane Willis gave teachers a workable lesson framework.",
+        "A common lesson shape has three phases. Before the task, the teacher sets up the topic and useful language. During the task, learners work in pairs or groups and then report to the class. Afterward, attention turns to language: what was needed, what went wrong, what to practice.",
+        "TBLT is debated. Critics argue that beginners and learners with a few hours a week need language presented and practiced first, and that many claims rest on theory more than on classroom trials. Supporters point to a growing set of program evaluations with positive results. Many teachers settle on task-supported teaching, where tasks are added to a conventional syllabus as the place language gets used."
+      ],
+      "example": "A class of newly hired hotel workers gets a real task: a guest calls the front desk to say the air conditioner is broken, and the worker must get the room number, apologize, and promise a repair time. Pairs try it, then two pairs perform. The teacher has noticed several students saying a flat \"I will send someone,\" so the last ten minutes go to warmer forms like \"I'll send someone right away\" and to trying them in a new call.",
+      "whyItMatters": "TBLT is one of the most discussed proposals in language teaching, and it turns up in course descriptions, research talks and job interviews. It also gives you a plain way to describe good course design: start from what people need to do with a language and work back to the teaching.",
+      "sayIt": "Start with what you need to do in the language: order food, write a lab report, calm an upset customer. Practice doing that, and learn the grammar and words you find you are missing.",
+      "misconceptions": [
+        {
+          "myth": "Task-based teaching ignores grammar.",
+          "reality": "Attention to language is built in. The difference is timing: grammar and vocabulary are addressed when a task shows learners need them, not in a fixed sequence decided in advance."
+        },
+        {
+          "myth": "Any fun classroom activity counts as a task.",
+          "reality": "A task needs a focus on meaning, some gap or problem, freedom to choose one's own language, and an outcome beyond showing off a form. A crossword on irregular verbs is an exercise."
+        }
+      ],
+      "terms": [
+        { "term": "task", "def": "An activity in which learners use the language to reach an outcome, with meaning first and no prescribed forms." },
+        { "term": "target task", "def": "A real-world thing learners will need to do with the language, identified through needs analysis." },
+        { "term": "pedagogic task", "def": "A classroom version of a target task, simplified or broken into steps so learners can build up to the real thing." },
+        { "term": "task-supported teaching", "def": "Using tasks as communicative practice inside a syllabus that is still organized by language points." }
+      ],
+      "people": ["Michael Long", "Rod Ellis", "Peter Skehan", "N. S. Prabhu", "Jane Willis"],
+      "sources": [
+        { "cite": "Long, M. H. (1985). A role for instruction in second language acquisition: Task-based language teaching. In K. Hyltenstam & M. Pienemann (Eds.), Modelling and assessing second language acquisition. Multilingual Matters.", "year": 1985, "kind": "chapter" },
+        { "cite": "Ellis, R. (2003). Task-based language learning and teaching. Oxford University Press.", "year": 2003, "kind": "book" },
+        { "cite": "Long, M. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": ["communicative-language-teaching"],
+      "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt"],
+      "hawaii": "Michael Long spent more than 20 years at the University of Hawaiʻi at Mānoa, where he was instrumental in building one of the leading programs in second language acquisition. He is especially associated with task-based language teaching.",
+      "confidence": "medium"
+    },
+    {
+      "id": "needs-analysis",
+      "strand": "teaching",
+      "title": "Needs Analysis",
+      "aka": ["needs assessment"],
+      "tier": "core",
+      "order": 11,
+      "gist": "Needs analysis means systematically finding out what a particular group of learners must do with a language, so that a course can be built around it.",
+      "explain": [
+        "No course can teach a whole language, so someone has to choose. Needs analysis makes that choice on evidence instead of habit or a textbook's table of contents. It asks who the learners are, what they will have to do in the language, what they can do now, and what stands between the two. It grew up with courses for specific purposes, where engineers or nurses plainly did not need the same English as tourists.",
+        "Early work was done largely from the desk. John Munby's detailed model profiled a learner's communication needs without requiring anyone to visit the workplace or ask the learners. Later writers widened the picture. A common distinction separates necessities (what the target situation demands), lacks (the gap between that and what learners can do) and wants (what learners themselves hope for). James Dean Brown placed needs analysis as the first step in curriculum development, followed by objectives, testing, materials and teaching, with evaluation throughout.",
+        "Michael Long argued for rigor: use several sources (learners, teachers, employers, people who do the job, documents) and several methods (interviews, questionnaires, observation, samples of real language), then compare them, a practice called triangulation. Learners who have not yet done the job often cannot say what it requires, and insiders who know the job may not be able to describe its language.",
+        "Needs are not neutral facts. An employer, a university and a learner may want different things from the same course, and critical scholars ask whose needs get counted. A good analysis reports those differences openly."
+      ],
+      "example": "Rebeca Jasso-Aguilar studied the English needs of hotel housekeepers in Waikīkī (the study appears in Long's 2005 collection). She worked alongside the housekeepers as a participant observer and compared what she saw with what the hotel's own planners expected. The daily work called for much less English than the planners assumed, and the housekeepers' own concerns were not the ones the institution had named. Observation on the job caught what a questionnaire would have missed.",
+      "whyItMatters": "An advisor does needs analysis every day: asking what a student wants to do, checking it against what employers and graduate programs require, and spotting the gap. The same logic drives program review and curriculum change, so the vocabulary is worth having.",
+      "sayIt": "Before you design a course, find out what these particular learners need to do with the language. Ask them, ask the people they will work with, and go and watch. Then build the course around that.",
+      "misconceptions": [
+        {
+          "myth": "Needs analysis means handing students a survey about what they want to learn.",
+          "reality": "A survey of wants is one source. Learners often cannot know what a future job or degree will demand, so a sound analysis adds insiders, documents and observation, and compares them."
+        },
+        {
+          "myth": "Needs analysis is done once, before the course begins.",
+          "reality": "Needs shift as learners progress and as workplaces change. In curriculum models it feeds a continuing cycle, and evaluation of the course sends information back to it."
+        }
+      ],
+      "terms": [
+        { "term": "target situation", "def": "The setting in which learners will eventually use the language, such as a hospital ward or a university seminar." },
+        { "term": "necessities, lacks and wants", "def": "What the target situation demands, the gap between that and present ability, and what learners themselves hope to gain." },
+        { "term": "triangulation", "def": "Checking findings by comparing several sources of information and several methods of collecting it." }
+      ],
+      "people": ["Michael Long", "James Dean Brown", "John Munby"],
+      "sources": [
+        { "cite": "Munby, J. (1978). Communicative syllabus design. Cambridge University Press.", "year": 1978, "kind": "book" },
+        { "cite": "Long, M. H. (Ed.). (2005). Second language needs analysis. Cambridge University Press.", "year": 2005, "kind": "book" },
+        { "cite": "Brown, J. D. (1995). The elements of language curriculum: A systematic approach to program development. Heinle & Heinle.", "year": 1995, "kind": "book" }
+      ],
+      "prereqs": ["teaching-contexts-esl-efl"],
+      "related": ["english-for-specific-purposes", "language-curriculum-development", "task-based-language-teaching", "trustworthiness-triangulation-reflexivity"],
+      "hawaii": "The Waikīkī hotel study is a well-known example in the needs analysis literature. James Dean Brown, whose curriculum model starts with needs analysis, is an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, and Michael Long spent more than 20 years there.",
+      "confidence": "medium"
+    }
+  ],
+  "items": [
+    {
+      "id": "teaching-contexts-esl-efl--1",
+      "concept": "teaching-contexts-esl-efl",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A graduate taught adult immigrants in Honolulu for two years and is about to teach high school English in Seoul. What will change about the teaching situation, and why does it matter?",
+      "answer": "She is moving from a second language setting to a foreign language one. Her new students will meet little English outside class, share a first language with each other, have no urgent daily need for English, and probably face an exam. She will have to create reasons to communicate that the street used to supply.",
+      "points": ["Second language setting versus foreign language setting", "Exposure and need outside class drop sharply", "Students share a first language and often an exam goal", "Activities and materials have to be adapted, not reused as they are"]
+    },
+    {
+      "id": "teaching-contexts-esl-efl--2",
+      "concept": "teaching-contexts-esl-efl",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A role play about opening a bank account worked well with a teacher's adult class in Seattle. With his new teenage class in rural Thailand it falls flat. Which explanation fits best?",
+      "choices": [
+        "The students have no near-term use for the task and no English around them to back it up",
+        "The students' first language interferes with English more than his Seattle students' did",
+        "The students have not reached the developmental stage that question forms require",
+        "The students are too anxious to speak because role plays feel like a kind of test"
+      ],
+      "answer": 0,
+      "why": "The activity was built for learners who needed that language right away and heard it daily. In a foreign language setting the teacher has to supply the reason to communicate. Transfer, developmental readiness and anxiety are real factors, but nothing in the story points to them."
+    },
+    {
+      "id": "teaching-contexts-esl-efl--3",
+      "concept": "teaching-contexts-esl-efl",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A learner who lives in a country where the language is spoken is, for that reason, getting more exposure to it than a learner studying it abroad.",
+      "answer": false,
+      "why": "Setting gives access, and access is not use. A newcomer may live and work almost entirely in their own language, while a learner abroad may read, watch and chat online in the language every day. That is why the field treats the split as a continuum."
+    },
+    {
+      "id": "teaching-contexts-esl-efl--4",
+      "concept": "teaching-contexts-esl-efl",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each description to the label that fits it best.",
+      "pairs": [
+        ["An immigrant studies English at a community school in Honolulu", "ESL"],
+        ["A teenager studies English three hours a week at a high school in Osaka", "EFL"],
+        ["A school label that allows for English being a child's third language", "EAL"],
+        ["An umbrella term that is also the name of a professional association", "TESOL"]
+      ],
+      "why": "ESL and EFL name the setting: English around the learner, or English mostly in class. EAL avoids assuming English is the second language. TESOL covers the whole profession."
+    },
+    {
+      "id": "grammar-translation-method--1",
+      "concept": "grammar-translation-method",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I got top marks in six years of school English, but I can't follow a conversation. Was all that wasted?\" What did her schooling probably build, and what did it leave out?",
+      "answer": "It was probably grammar-translation: rules explained in her own language, vocabulary lists and written translation. That builds real knowledge about the language and reading ability. It leaves out listening, speaking and practice at using the language for a purpose, which are separate skills she was never given time to develop.",
+      "points": ["Rules, word lists and translation build knowledge about the language", "Reading and accuracy are its strengths", "Listening, speaking and purposeful use were left out", "The gap reflects the teaching, not the student"]
+    },
+    {
+      "id": "grammar-translation-method--2",
+      "concept": "grammar-translation-method",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school district teaches English through grammar rules and translation, and wants students to be able to speak. Which recommendation best reflects what the field believes now?",
+      "choices": [
+        "Ban grammar explanation and the students' own language from every English lesson",
+        "Replace translation homework with memorized dialogues and spoken pattern drills",
+        "Hold back speaking practice until students have mastered the written grammar",
+        "Keep explanation and some translation, and add regular practice at real communication"
+      ],
+      "answer": 3,
+      "why": "Explanation and own-language use are supported when they serve communication. What grammar-translation lacks is practice using the language. The first choice overcorrects, the second swaps in audiolingual drilling, and the third repeats the original problem."
+    },
+    {
+      "id": "grammar-translation-method--3",
+      "concept": "grammar-translation-method",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Grammar-translation was designed from a research-based theory of how people learn languages.",
+      "answer": false,
+      "why": "It grew out of the way Latin and Greek were taught and was never grounded in a theory of learning. It has lasted for practical reasons: it suits large classes, teachers who are not fluent speakers, and exams on reading and grammar."
+    },
+    {
+      "id": "grammar-translation-method--4",
+      "concept": "grammar-translation-method",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Stating the rule first and then having learners apply it to examples is called ___ teaching.",
+      "answers": ["deductive", "deductive grammar"],
+      "why": "Deductive teaching moves from rule to examples, the standard order in a grammar-translation lesson. Its opposite, inductive teaching, has learners work out the rule from examples."
+    },
+    {
+      "id": "audiolingual-method--1",
+      "concept": "audiolingual-method",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Audiolingualism joined an idea from linguistics with an idea from psychology. What were the two ideas, and how did they lead to the pattern drill?",
+      "answer": "Structural linguistics described a language as a system of sentence patterns. Behaviorist psychology described learning as habit formation through stimulus, response and reinforcement. If language is patterns and learning is habit, then teaching means repeating the patterns aloud until they are automatic, with errors corrected at once so bad habits do not form.",
+      "points": ["Structural linguistics: language as sentence patterns", "Behaviorism: learning as habit formation", "So patterns are drilled until automatic", "Errors are corrected immediately to prevent bad habits"]
+    },
+    {
+      "id": "audiolingual-method--2",
+      "concept": "audiolingual-method",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A language app has users repeat recorded sentences and swap in new words on cue, with a buzzer for every slip. Users score highly in the app but cannot hold a simple chat. Which diagnosis fits best?",
+      "choices": [
+        "The app supplies too little listening input for any acquisition to get started",
+        "The practice is mechanical, so users produce forms without using them to mean anything",
+        "The app never explains the grammar rules that lie behind each practice sentence",
+        "The users lack the kind of motivation that a vivid ideal future self would give"
+      ],
+      "answer": 1,
+      "why": "This is audiolingual drilling in digital form, with the same limit: learners can get the form right without ever choosing it to express something. Practice helps fluency most when it is tied to meaning. The other choices name real ideas that the story gives no evidence for."
+    },
+    {
+      "id": "audiolingual-method--3",
+      "concept": "audiolingual-method",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "An audiolingual lesson typically began with the teacher explaining a grammar rule in the students' own language.",
+      "answer": false,
+      "why": "That describes grammar-translation. Audiolingual teachers kept the students' own language out, rarely explained grammar, and started from a spoken dialogue and drills."
+    },
+    {
+      "id": "audiolingual-method--4",
+      "concept": "audiolingual-method",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each classroom moment to the type of audiolingual drill.",
+      "pairs": [
+        ["The class echoes \"He is late\" after the teacher", "Repetition drill"],
+        ["The teacher says \"early\" and the class says \"He is early\"", "Substitution drill"],
+        ["The class changes \"He is late\" into \"Is he late?\"", "Transformation drill"]
+      ],
+      "why": "All three keep the sentence pattern fixed and change as little as possible, which is how the method aimed to make patterns automatic. All three can also be done without thinking about meaning."
+    },
+    {
+      "id": "communicative-competence--1",
+      "concept": "communicative-competence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Dell Hymes think that defining competence as knowledge of grammar was too narrow? Give one example of knowledge it leaves out.",
+      "answer": "Because a speaker who could form any grammatical sentence but had no sense of when or how to use it could not function socially. Real speakers also know when to speak or stay quiet and what is appropriate to say to whom. For example, knowing how to soften a request to a professor is not a matter of grammar.",
+      "points": ["Grammar alone does not make a functioning speaker", "Speakers know what is appropriate to say, to whom, when and how", "A concrete example such as softening a request or knowing when to stay quiet"]
+    },
+    {
+      "id": "communicative-competence--2",
+      "concept": "communicative-competence",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each learner behavior to the component of communicative competence it shows.",
+      "pairs": [
+        ["Using the correct past tense form of an irregular verb", "Grammatical competence"],
+        ["Choosing \"Could I possibly...\" when asking a boss for a day off", "Sociolinguistic competence"],
+        ["Using \"first,\" \"after that\" and \"so\" to make a story hang together", "Discourse competence"],
+        ["Saying \"the thing you open bottles with\" when the word will not come", "Strategic competence"]
+      ],
+      "why": "Grammatical competence is the code itself. Sociolinguistic competence is fit with the situation. Discourse competence links sentences into a whole. Strategic competence repairs or gets around a breakdown."
+    },
+    {
+      "id": "communicative-competence--3",
+      "concept": "communicative-competence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A placement test has only multiple-choice grammar and vocabulary items. A teacher objects that it cannot tell her who will cope in a seminar discussion. Which argument best supports her?",
+      "choices": [
+        "Multiple-choice tests are unreliable, because guessing always inflates the scores",
+        "Grammar has little to do with seminar performance, so it should not be tested",
+        "The test samples one component and is silent on appropriateness, discourse and strategy",
+        "The test should rank students against each other instead of against a fixed standard"
+      ],
+      "answer": 2,
+      "why": "The framework gave test designers a map of what to measure, and this test covers one region of it. The second choice overshoots: grammatical competence is still a component. The first and last choices raise other testing questions that do not address what the test leaves out."
+    },
+    {
+      "id": "communicative-competence--4",
+      "concept": "communicative-competence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Canale and Swain's framework, grammatical competence is treated as outdated and is replaced by the ability to communicate.",
+      "answer": false,
+      "why": "Grammatical competence is one of the components. The claim is that grammar is necessary and not sufficient. Reading the idea as \"fluency over grammar\" is the most common mistake people make about it."
+    },
+    {
+      "id": "communicative-competence--5",
+      "concept": "communicative-competence",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Rephrasing, gesturing or asking for help when you cannot find a word draws on ___ competence.",
+      "answers": ["strategic"],
+      "why": "Strategic competence is the ability to keep communication going when it breaks down. It is easy to confuse with discourse competence, which is about linking sentences into a coherent whole."
+    },
+    {
+      "id": "communicative-language-teaching--1",
+      "concept": "communicative-language-teaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What makes an activity an information gap, and why did Communicative Language Teaching put activities like that at the center of the lesson?",
+      "answer": "Each partner holds information the other lacks, so they have to communicate to finish. That gives learners a real reason to ask, answer, check and correct, which is what communication is. CLT holds that communicating is both the goal and the main means of learning, so lessons need activities where meaning is truly exchanged.",
+      "points": ["Each participant has something the other needs", "It creates a real reason to talk", "Communication is both the goal and the means in CLT", "Contrast with drills or recited dialogues, where nothing new is conveyed"]
+    },
+    {
+      "id": "communicative-language-teaching--2",
+      "concept": "communicative-language-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school advertises \"fully communicative classes.\" You observe a lesson in which pairs take turns reading a printed dialogue aloud, then swap roles. Is the lesson communicative?",
+      "choices": [
+        "It is not, because neither partner is telling the other anything they do not already know",
+        "It is, because students spend most of the lesson speaking English with a partner",
+        "It is, because the dialogue shows the language being used in a realistic situation",
+        "It is not, because the teacher did not correct the students' pronunciation errors"
+      ],
+      "answer": 0,
+      "why": "The test is whether meaning is exchanged, not how much students talk or how realistic the script is. Both partners can see the whole dialogue, so there is no gap. Error correction is a separate matter and does not decide whether a lesson is communicative."
+    },
+    {
+      "id": "communicative-language-teaching--3",
+      "concept": "communicative-language-teaching",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description of a classroom to the approach it reflects.",
+      "pairs": [
+        ["Teach a language point, then practice communicating with it", "Weak CLT"],
+        ["Communicate first, and let the language be learned through that", "Strong CLT"],
+        ["Memorize dialogues and drill patterns until they are automatic", "Audiolingual Method"],
+        ["Explain rules in the students' own language and translate sentences", "Grammar-translation"]
+      ],
+      "why": "The weak and strong versions differ in whether communication comes after the language teaching or carries it. The other two are the traditions CLT reacted against."
+    },
+    {
+      "id": "communicative-language-teaching--4",
+      "concept": "communicative-language-teaching",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Research on immersion classrooms suggested that plenty of meaningful communication, with no attention to form, is enough to make learners accurate.",
+      "answer": false,
+      "why": "Immersion learners became fluent and comprehended well but kept making persistent grammatical errors. That finding is one reason the field added focus on form to communicative teaching."
+    },
+    {
+      "id": "task-based-language-teaching--1",
+      "concept": "task-based-language-teaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What makes a classroom activity a task and not an exercise? Give one example of each.",
+      "answer": "In a task, meaning comes first, there is a gap or problem, learners choose their own language, and success is judged by the outcome. An exercise is judged by whether a target form was produced correctly. Planning a weekend trip within a budget with a partner is a task. Filling blanks with past tense verbs is an exercise.",
+      "points": ["Meaning comes first", "There is a gap to close or a problem to solve", "Learners use their own language resources", "Success is the outcome, not display of a form"]
+    },
+    {
+      "id": "task-based-language-teaching--2",
+      "concept": "task-based-language-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A nursing English course lists its units as taking a patient history, giving a shift handover and explaining a procedure to a family. Grammar is taught when the handovers reveal a problem. What kind of course is this?",
+      "choices": [
+        "A grammar-translation course with added medical vocabulary",
+        "A notional-functional course organized around requesting",
+        "A task-based course organized around learners' target tasks",
+        "A task-supported course that follows a structural syllabus"
+      ],
+      "answer": 2,
+      "why": "The units are real things nurses must do, and language is dealt with as the need appears. A task-supported course would list grammar points as its units and use tasks for practice. That is the trap here, because both kinds of course contain tasks."
+    },
+    {
+      "id": "task-based-language-teaching--3",
+      "concept": "task-based-language-teaching",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the parts of a typical task-based lesson in order, from first to last.",
+      "sequence": [
+        "The teacher sets up the topic and useful language",
+        "Learners do the task in pairs or groups",
+        "Groups report to the class",
+        "The class studies and practices language the task called for"
+      ],
+      "why": "Language work comes last because the task shows what learners need. Putting it first would turn the lesson into present, practice, produce."
+    },
+    {
+      "id": "task-based-language-teaching--4",
+      "concept": "task-based-language-teaching",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In task-based language teaching, the teacher first chooses a grammar structure and then designs a task to practice it.",
+      "answer": false,
+      "why": "That is task-supported teaching. In TBLT the task comes first, chosen for what learners need to do, and grammar is addressed when doing the task shows a need for it."
+    },
+    {
+      "id": "task-based-language-teaching--5",
+      "concept": "task-based-language-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A junior high teacher with three English lessons a week keeps her grammar-based textbook but ends each unit with a problem-solving task in which students use what they have studied. What is this arrangement called?",
+      "choices": [
+        "Strong-version communicative language teaching",
+        "Meaning-focused teaching with no attention to form",
+        "Task-based teaching driven by a needs analysis",
+        "Task-supported teaching within a structural syllabus"
+      ],
+      "answer": 3,
+      "why": "The syllabus is still a sequence of language points, and tasks are where the language gets used. Many teachers with limited class time settle here, and it is the middle ground in the debate between task-based courses and courses that present and practice language first."
+    },
+    {
+      "id": "needs-analysis--1",
+      "concept": "needs-analysis",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A community college wants an English course for newly hired home-care aides. How would you find out what the course should teach, and why would a single questionnaire to the aides not be enough?",
+      "answer": "Use several sources and methods and compare them: interview aides, supervisors and clients' families, read the care forms and instructions aides handle, and observe visits. New aides cannot yet know what the job demands, and a questionnaire only captures what people think to report. Comparing sources (triangulation) also shows where the employer and the aides want different things.",
+      "points": ["Several sources: learners, insiders, employers, documents", "Several methods, including observation of the real work", "New learners often cannot describe a job they have not done", "Triangulation, and reporting where needs conflict"]
+    },
+    {
+      "id": "needs-analysis--2",
+      "concept": "needs-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A company orders \"business English\" for its warehouse staff and suggests units on presentations and negotiation. The staff say they mostly want help reading safety notices and talking with shift supervisors. What should the course designer do first?",
+      "choices": [
+        "Follow the company's outline, because the company is the one paying for the course",
+        "Observe the work and compare all the accounts before deciding what to teach",
+        "Follow the staff's requests, because learners are the best judges of their needs",
+        "Pick a general business English textbook so that every possible need is covered"
+      ],
+      "answer": 1,
+      "why": "The two accounts conflict, so the designer needs more evidence, ideally from watching the job. Neither the employer nor the learners is automatically right, and a general textbook avoids the question. A good analysis also reports the disagreement openly."
+    },
+    {
+      "id": "needs-analysis--3",
+      "concept": "needs-analysis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "A needs analysis of hospital cleaners produces three findings. Match each finding to its category.",
+      "pairs": [
+        ["The job requires writing short incident reports", "Necessity"],
+        ["Most of the cleaners cannot yet write a clear paragraph", "Lack"],
+        ["The cleaners hope to get better at casual conversation", "Want"]
+      ],
+      "why": "Necessities come from the target situation, lacks are the gap between that and present ability, and wants are the learners' own hopes. Wants and necessities often differ, and a course has to weigh both."
+    },
+    {
+      "id": "needs-analysis--4",
+      "concept": "needs-analysis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Learners who have not yet started a job are usually the most reliable source of information about the language that job will require.",
+      "answer": false,
+      "why": "They know their own hopes and difficulties, but not a job they have never done. That is why sound needs analysis also draws on people who do the work, documents and direct observation."
+    }
+  ]
+}
