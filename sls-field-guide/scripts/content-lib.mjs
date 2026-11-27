@@ -1,0 +1,453 @@
+// Shared loader + validator for /content. No dependencies.
+// Used by validate-content.mjs (CLI), build-content.mjs (bundle) and the test suite.
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+export const CONTENT_DIR = join(ROOT, 'content');
+
+export const STRAND_IDS = [
+  'learning', 'learner', 'teaching', 'system', 'society', 'multilingual', 'assessment', 'research', 'technology',
+];
+const ITEM_TYPES = ['mcq', 'tf', 'cloze', 'recall', 'match', 'order'];
+const SOURCE_KINDS = ['book', 'article', 'chapter', 'report', 'web'];
+const PATHWAY_FAMILIES = ['teach', 'build', 'serve', 'study'];
+const ASKERS = ['prospective student', 'current major', 'parent', 'colleague', 'employer', 'graduate applicant'];
+const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+export const slug = (s) =>
+  String(s)
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[ʻ'’‘`]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+const words = (s) => (String(s).trim().match(/\S+/g) || []).length;
+
+function readJson(path) {
+  return JSON.parse(readFileSync(path, 'utf8'));
+}
+
+/** Load every content file that exists. Missing files load as empty. */
+export function loadContent(dir = CONTENT_DIR) {
+  const opt = (name, fallback) => (existsSync(join(dir, name)) ? readJson(join(dir, name)) : fallback);
+  const fromDir = (name) => {
+    const d = join(dir, name);
+    if (!existsSync(d)) return [];
+    return readdirSync(d)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => ({ file: `${name}/${f}`, data: readJson(join(d, f)) }));
+  };
+  const conceptFiles = fromDir('concepts');
+  const debateFiles = fromDir('debates');
+  return {
+    strands: opt('strands.json', []),
+    conceptFiles,
+    concepts: conceptFiles.flatMap((f) => f.data.concepts || []),
+    items: conceptFiles.flatMap((f) => f.data.items || []),
+    debates: debateFiles.flatMap((f) => (Array.isArray(f.data) ? f.data : f.data.debates || [])),
+    people: opt('people.json', []),
+    timeline: opt('timeline.json', []),
+    pathways: opt('pathways.json', []),
+    scenarios: opt('scenarios.json', []),
+    courses: opt('courses.json', []),
+    readings: opt('readings.json', []),
+  };
+}
+
+/**
+ * Validate content. Returns { errors: string[], warnings: string[] }.
+ * strict = cross-file references must resolve (use for the full set).
+ * In non-strict mode unresolved references to other files are warnings, so a single file can be checked alone.
+ */
+export function validate(c, { strict = true } = {}) {
+  const errors = [];
+  const warnings = [];
+  const err = (where, msg) => errors.push(`${where}: ${msg}`);
+  const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
+  const ref = (where, msg) => (strict ? err(where, msg) : warn(where, msg));
+
+  // ── text rules that apply to every string ──
+  const checkText = (where, s, { cite = false } = {}) => {
+    if (typeof s !== 'string') return err(where, 'expected text');
+    if (!s.trim()) return err(where, 'is empty');
+    if (s !== s.trim()) err(where, 'has leading or trailing space');
+    if (/—/.test(s)) err(where, 'contains an em dash; rewrite with a comma, period or parentheses');
+    if (/ - /.test(s) && !cite) warn(where, 'contains " - " used as a dash; rewrite the sentence');
+    if (/\s{2,}/.test(s)) err(where, 'contains a double space');
+    if (!cite) {
+      const noUrl = s.replace(/https?:\/\/\S+/g, '');
+      if (/\bHawaii\b/.test(noUrl)) err(where, 'write Hawaiʻi with an ʻokina (U+02BB)');
+      if (/Hawai['’‘`]i/.test(noUrl)) err(where, 'use the ʻokina character U+02BB in Hawaiʻi, not an apostrophe');
+      if (/\bManoa\b/.test(noUrl)) err(where, 'write Mānoa with a kahakō');
+      if (/\b(Olelo|olelo)\b/.test(noUrl)) err(where, 'write ʻŌlelo with ʻokina and kahakō');
+    }
+    if (/\b(TODO|TBD|lorem ipsum|UNVERIFIED)\b/i.test(s)) err(where, 'contains placeholder text');
+  };
+  const limit = (where, s, max) => {
+    if (typeof s !== 'string') return;
+    const n = words(s);
+    if (n > Math.ceil(max * 1.35)) err(where, `${n} words; the limit is ${max}`);
+    else if (n > max) warn(where, `${n} words; aim for ${max} or fewer`);
+  };
+  const text = (where, s, max, opts) => {
+    checkText(where, s, opts);
+    if (max) limit(where, s, max);
+  };
+  const idOk = (where, id) => {
+    if (typeof id !== 'string' || !ID_RE.test(id)) err(where, `id "${id}" must be kebab-case ASCII`);
+  };
+  const list = (where, v, min, max) => {
+    if (!Array.isArray(v)) return err(where, 'expected a list'), false;
+    if (v.length < min) err(where, `needs at least ${min}, has ${v.length}`);
+    if (max != null && v.length > max) err(where, `allows at most ${max}, has ${v.length}`);
+    return true;
+  };
+  const strandOk = (where, s) => {
+    if (!STRAND_IDS.includes(s)) err(where, `unknown strand "${s}"`);
+  };
+  const sources = (where, v, min = 1, max = 4) => {
+    if (!list(where, v, min, max)) return;
+    v.forEach((s, i) => {
+      const w = `${where}[${i}]`;
+      text(`${w}.cite`, s.cite, 80, { cite: true });
+      if (!SOURCE_KINDS.includes(s.kind)) err(w, `kind must be one of ${SOURCE_KINDS.join(', ')}`);
+      if (s.year != null && (!Number.isInteger(s.year) || s.year < 1500 || s.year > 2026)) err(w, `year ${s.year} looks wrong`);
+      if (s.url != null && !/^https:\/\/\S+$/.test(s.url)) err(w, 'url must start with https://');
+      if (typeof s.cite === 'string' && !/\(\d{4}[a-z]?(?:, \w+)?\)|\(n\.d\.\)|\(in press\)/.test(s.cite)) {
+        warn(w, 'cite should include the year in parentheses, author-date style');
+      }
+    });
+  };
+  const unique = (where, arr, key = (x) => x) => {
+    const seen = new Set();
+    for (const x of arr) {
+      const k = key(x);
+      if (seen.has(k)) err(where, `duplicate "${k}"`);
+      seen.add(k);
+    }
+  };
+
+  // ── strands ──
+  if (c.strands.length) {
+    unique('strands', c.strands, (s) => s.id);
+    for (const s of c.strands) {
+      strandOk(`strand ${s.id}`, s.id);
+      text(`strand ${s.id}.title`, s.title, 8);
+      text(`strand ${s.id}.short`, s.short, 2);
+      text(`strand ${s.id}.blurb`, s.blurb, 35);
+      text(`strand ${s.id}.question`, s.question, 22);
+    }
+    for (const id of STRAND_IDS) if (!c.strands.some((s) => s.id === id)) ref('strands', `missing strand "${id}"`);
+  } else if (strict) err('strands', 'strands.json is missing or empty');
+
+  // ── concepts ──
+  const conceptIds = new Set(c.concepts.map((x) => x.id));
+  const pathwayIds = new Set(c.pathways.map((x) => x.id));
+  unique('concepts', c.concepts, (x) => x.id);
+  const conceptRefs = (where, v, { self } = {}) => {
+    if (v == null) return;
+    if (!Array.isArray(v)) return err(where, 'expected a list of concept ids');
+    unique(where, v);
+    for (const id of v) {
+      if (id === self) err(where, 'refers to itself');
+      else if (!conceptIds.has(id)) ref(where, `unknown concept "${id}"`);
+    }
+  };
+  const pathwayRefs = (where, v) => {
+    if (v == null) return;
+    if (!Array.isArray(v)) return err(where, 'expected a list of pathway ids');
+    for (const id of v) if (!pathwayIds.has(id)) ref(where, `unknown pathway "${id}"`);
+  };
+
+  for (const f of c.conceptFiles || []) {
+    const strandFromFile = f.file.replace(/^concepts\//, '').replace(/\.json$/, '');
+    for (const x of f.data.concepts || []) {
+      if (x.strand !== strandFromFile) err(`concept ${x.id}`, `strand "${x.strand}" does not match file ${f.file}`);
+    }
+  }
+
+  const orderByStrand = {};
+  for (const x of c.concepts) {
+    const w = `concept ${x.id}`;
+    idOk(w, x.id);
+    strandOk(w, x.strand);
+    text(`${w}.title`, x.title, 9);
+    if (x.aka != null) { if (list(`${w}.aka`, x.aka, 1, 5)) x.aka.forEach((a, i) => text(`${w}.aka[${i}]`, a, 8)); }
+    if (!['core', 'extended'].includes(x.tier)) err(w, 'tier must be core or extended');
+    if (!Number.isInteger(x.order) || x.order < 1) err(w, 'order must be a whole number from 1');
+    else {
+      const k = `${x.strand}#${x.order}`;
+      if (orderByStrand[k]) err(w, `shares order ${x.order} with ${orderByStrand[k]}`);
+      orderByStrand[k] = x.id;
+    }
+    text(`${w}.gist`, x.gist, 30);
+    if (list(`${w}.explain`, x.explain, 2, 4)) x.explain.forEach((p, i) => text(`${w}.explain[${i}]`, p, 90));
+    text(`${w}.example`, x.example, 90);
+    text(`${w}.whyItMatters`, x.whyItMatters, 60);
+    text(`${w}.sayIt`, x.sayIt, 45);
+    if (x.misconceptions != null && list(`${w}.misconceptions`, x.misconceptions, 0, 2)) {
+      x.misconceptions.forEach((m, i) => {
+        text(`${w}.misconceptions[${i}].myth`, m.myth, 30);
+        text(`${w}.misconceptions[${i}].reality`, m.reality, 55);
+      });
+    }
+    if (x.terms != null && list(`${w}.terms`, x.terms, 0, 4)) {
+      x.terms.forEach((t, i) => {
+        text(`${w}.terms[${i}].term`, t.term, 6);
+        text(`${w}.terms[${i}].def`, t.def, 40);
+      });
+    }
+    if (x.people != null && list(`${w}.people`, x.people, 0, 6)) x.people.forEach((p, i) => text(`${w}.people[${i}]`, p, 6));
+    sources(`${w}.sources`, x.sources);
+    conceptRefs(`${w}.prereqs`, x.prereqs, { self: x.id });
+    conceptRefs(`${w}.related`, x.related, { self: x.id });
+    if (x.hawaii != null) text(`${w}.hawaii`, x.hawaii, 50);
+    pathwayRefs(`${w}.pathways`, x.pathways);
+    if (!['high', 'medium'].includes(x.confidence)) err(w, 'confidence must be high or medium');
+  }
+
+  // prerequisite cycles
+  {
+    const byId = new Map(c.concepts.map((x) => [x.id, x]));
+    const state = new Map();
+    const visit = (id, trail) => {
+      if (state.get(id) === 2) return;
+      if (state.get(id) === 1) return err(`concept ${id}`, `prerequisite loop: ${[...trail, id].join(' > ')}`);
+      state.set(id, 1);
+      for (const p of byId.get(id)?.prereqs || []) if (byId.has(p)) visit(p, [...trail, id]);
+      state.set(id, 2);
+    };
+    for (const x of c.concepts) visit(x.id, []);
+  }
+
+  // ── items ──
+  unique('items', c.items, (x) => x.id);
+  const itemsByConcept = new Map();
+  for (const it of c.items) {
+    const w = `item ${it.id}`;
+    if (typeof it.id !== 'string' || !/^[a-z0-9-]+--\d+$/.test(it.id)) err(w, 'id must look like concept-id--1');
+    if (!conceptIds.has(it.concept)) err(w, `unknown concept "${it.concept}"`);
+    else if (!String(it.id).startsWith(`${it.concept}--`)) err(w, 'id must start with its concept id');
+    if (![1, 2, 3].includes(it.difficulty)) err(w, 'difficulty must be 1, 2 or 3');
+    if (!ITEM_TYPES.includes(it.type)) { err(w, `unknown type "${it.type}"`); continue; }
+    text(`${w}.prompt`, it.prompt, it.type === 'mcq' && it.scenario ? 90 : 60);
+    (itemsByConcept.get(it.concept) || itemsByConcept.set(it.concept, []).get(it.concept)).push(it);
+    if (it.type === 'mcq') {
+      if (list(`${w}.choices`, it.choices, 4, 4)) {
+        it.choices.forEach((ch, i) => text(`${w}.choices[${i}]`, ch, 30));
+        unique(`${w}.choices`, it.choices, (s) => String(s).toLowerCase());
+        if (it.choices.some((ch) => /\b(all|none) of the above\b|\bboth [a-d] and [a-d]\b/i.test(ch))) err(w, 'no "all/none of the above" choices');
+        const lens = it.choices.map((ch) => String(ch).length);
+        const right = lens[it.answer];
+        const others = lens.filter((_, i) => i !== it.answer);
+        if (right > Math.max(...others) * 1.6 && right - Math.max(...others) > 25) warn(w, 'the right answer is much longer than the others, which gives it away');
+      }
+      if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer > 3) err(w, 'answer must be 0, 1, 2 or 3');
+      text(`${w}.why`, it.why, 60);
+    } else if (it.type === 'tf') {
+      if (typeof it.answer !== 'boolean') err(w, 'answer must be true or false');
+      text(`${w}.why`, it.why, 60);
+    } else if (it.type === 'cloze') {
+      if ((String(it.prompt).match(/___+/g) || []).length !== 1) err(w, 'prompt needs exactly one blank written as ___');
+      if (list(`${w}.answers`, it.answers, 1, 6)) it.answers.forEach((a, i) => { text(`${w}.answers[${i}]`, a, 5); });
+      text(`${w}.why`, it.why, 60);
+    } else if (it.type === 'recall') {
+      text(`${w}.answer`, it.answer, 60);
+      if (list(`${w}.points`, it.points, 2, 4)) it.points.forEach((p, i) => text(`${w}.points[${i}]`, p, 22));
+    } else if (it.type === 'match') {
+      if (list(`${w}.pairs`, it.pairs, 3, 5)) {
+        it.pairs.forEach((p, i) => {
+          if (!Array.isArray(p) || p.length !== 2) return err(`${w}.pairs[${i}]`, 'must be [left, right]');
+          text(`${w}.pairs[${i}][0]`, p[0], 12);
+          text(`${w}.pairs[${i}][1]`, p[1], 22);
+        });
+        unique(`${w}.pairs left`, it.pairs.map((p) => p?.[0]));
+        unique(`${w}.pairs right`, it.pairs.map((p) => p?.[1]));
+      }
+      if (it.why != null) text(`${w}.why`, it.why, 60);
+    } else if (it.type === 'order') {
+      if (list(`${w}.sequence`, it.sequence, 3, 6)) {
+        it.sequence.forEach((s, i) => text(`${w}.sequence[${i}]`, s, 20));
+        unique(`${w}.sequence`, it.sequence);
+      }
+      text(`${w}.why`, it.why, 60);
+    }
+  }
+  for (const x of c.concepts) {
+    const its = itemsByConcept.get(x.id) || [];
+    const w = `concept ${x.id}`;
+    if (its.length < 3) err(w, `has ${its.length} practice items; needs at least 3`);
+    if (its.length > 6) err(w, `has ${its.length} practice items; at most 6`);
+    if (its.length && !its.some((i) => i.type === 'recall')) err(w, 'needs one recall item');
+    if (its.length >= 3 && new Set(its.map((i) => i.type)).size < 2) err(w, 'practice items should use at least 2 different types');
+    const nums = its.map((i) => Number(String(i.id).split('--')[1])).sort((a, b) => a - b);
+    nums.forEach((n, i) => { if (n !== i + 1) err(w, 'item ids must be numbered --1, --2, --3 with no gaps'); });
+  }
+  // answer-position balance for mcq, per file
+  for (const f of c.conceptFiles || []) {
+    const mcq = (f.data.items || []).filter((i) => i.type === 'mcq');
+    if (mcq.length >= 12) {
+      const counts = [0, 0, 0, 0];
+      mcq.forEach((i) => counts[i.answer]++);
+      const max = Math.max(...counts);
+      if (max / mcq.length > 0.4) warn(f.file, `multiple-choice answers sit in one position ${Math.round((max / mcq.length) * 100)}% of the time; spread them`);
+    }
+    const tf = (f.data.items || []).filter((i) => i.type === 'tf');
+    if (tf.length >= 8) {
+      const t = tf.filter((i) => i.answer).length / tf.length;
+      if (t > 0.7 || t < 0.3) warn(f.file, `true/false answers are ${Math.round(t * 100)}% true; balance them`);
+    }
+  }
+
+  // ── people ──
+  unique('people', c.people, (p) => p.id);
+  for (const p of c.people) {
+    const w = `person ${p.id}`;
+    idOk(w, p.id);
+    text(`${w}.name`, p.name, 6);
+    if (p.id !== slug(p.name)) err(w, `id should be "${slug(p.name)}"`);
+    if (p.years != null) text(`${w}.years`, p.years, 4);
+    text(`${w}.knownFor`, p.knownFor, 45);
+    conceptRefs(`${w}.concepts`, p.concepts || []);
+    if (p.manoa && !p.manoaNote) err(w, 'manoa is true, so manoaNote is required');
+    if (p.manoaNote != null) text(`${w}.manoaNote`, p.manoaNote, 35);
+  }
+  if (c.people.length) {
+    const known = new Set(c.people.map((p) => p.id));
+    const named = new Set();
+    for (const x of c.concepts) for (const n of x.people || []) named.add(n);
+    for (const d of c.debates) for (const pos of d.positions || []) for (const n of pos.voices || []) named.add(n);
+    for (const n of named) if (!known.has(slug(n))) ref('people', `"${n}" is named in content but has no entry`);
+  }
+
+  // ── timeline ──
+  unique('timeline', c.timeline, (t) => t.id);
+  for (const t of c.timeline) {
+    const w = `timeline ${t.id}`;
+    idOk(w, t.id);
+    if (!Number.isInteger(t.year) || t.year < 1500 || t.year > 2026) err(w, `year ${t.year} looks wrong`);
+    text(`${w}.title`, t.title, 14);
+    text(`${w}.detail`, t.detail, 50);
+    strandOk(w, t.strand);
+    conceptRefs(`${w}.concepts`, t.concepts);
+  }
+
+  // ── debates ──
+  unique('debates', c.debates, (d) => d.id);
+  for (const d of c.debates) {
+    const w = `debate ${d.id}`;
+    idOk(w, d.id);
+    strandOk(w, d.strand);
+    text(`${w}.question`, d.question, 24);
+    if (typeof d.question === 'string' && !d.question.trim().endsWith('?')) err(w, 'question must end with a question mark');
+    text(`${w}.stakes`, d.stakes, 50);
+    if (list(`${w}.positions`, d.positions, 2, 3)) {
+      d.positions.forEach((p, i) => {
+        text(`${w}.positions[${i}].label`, p.label, 8);
+        text(`${w}.positions[${i}].claim`, p.claim, 50);
+        text(`${w}.positions[${i}].evidence`, p.evidence, 70);
+        if (p.voices != null && list(`${w}.positions[${i}].voices`, p.voices, 0, 5)) p.voices.forEach((v, j) => text(`${w}.positions[${i}].voices[${j}]`, v, 6));
+      });
+    }
+    text(`${w}.whereItStands`, d.whereItStands, 80);
+    text(`${w}.reflect`, d.reflect, 40);
+    if (list(`${w}.concepts`, d.concepts, 1, 8)) conceptRefs(`${w}.concepts`, d.concepts);
+    sources(`${w}.sources`, d.sources, 2, 6);
+  }
+
+  // ── pathways ──
+  unique('pathways', c.pathways, (p) => p.id);
+  for (const p of c.pathways) {
+    const w = `pathway ${p.id}`;
+    idOk(w, p.id);
+    text(`${w}.title`, p.title, 9);
+    if (!PATHWAY_FAMILIES.includes(p.family)) err(w, `family must be one of ${PATHWAY_FAMILIES.join(', ')}`);
+    text(`${w}.summary`, p.summary, 30);
+    text(`${w}.work`, p.work, 90);
+    text(`${w}.entry`, p.entry, 80);
+    if (p.growth != null) text(`${w}.growth`, p.growth, 60);
+    if (list(`${w}.titles`, p.titles, 2, 8)) p.titles.forEach((t, i) => text(`${w}.titles[${i}]`, t, 8));
+    if (list(`${w}.employers`, p.employers, 2, 8)) p.employers.forEach((t, i) => text(`${w}.employers[${i}]`, t, 12));
+    if (list(`${w}.draws`, p.draws, 1, 4)) p.draws.forEach((s) => strandOk(`${w}.draws`, s));
+    if (list(`${w}.concepts`, p.concepts, 3, 14)) conceptRefs(`${w}.concepts`, p.concepts);
+    if (list(`${w}.firstSteps`, p.firstSteps, 2, 4)) p.firstSteps.forEach((t, i) => text(`${w}.firstSteps[${i}]`, t, 35));
+    if (p.caveats != null) text(`${w}.caveats`, p.caveats, 60);
+    if (p.hawaii != null) text(`${w}.hawaii`, p.hawaii, 60);
+    if (list(`${w}.links`, p.links, 1, 6)) {
+      p.links.forEach((l, i) => {
+        text(`${w}.links[${i}].label`, l.label, 10);
+        if (!/^https:\/\/\S+$/.test(l.url || '')) err(`${w}.links[${i}]`, 'url must start with https://');
+      });
+    }
+  }
+
+  // ── desk scenarios ──
+  unique('scenarios', c.scenarios, (s) => s.id);
+  for (const s of c.scenarios) {
+    const w = `scenario ${s.id}`;
+    idOk(w, s.id);
+    if (!ASKERS.includes(s.who)) err(w, `who must be one of: ${ASKERS.join(', ')}`);
+    text(`${w}.ask`, s.ask, 50);
+    text(`${w}.underneath`, s.underneath, 30);
+    if (list(`${w}.points`, s.points, 3, 5)) s.points.forEach((p, i) => text(`${w}.points[${i}]`, p, 40));
+    text(`${w}.avoid`, s.avoid, 45);
+    if (list(`${w}.concepts`, s.concepts, 1, 6)) conceptRefs(`${w}.concepts`, s.concepts);
+    pathwayRefs(`${w}.pathways`, s.pathways);
+  }
+
+  // ── courses ──
+  unique('courses', c.courses, (x) => x.code);
+  for (const x of c.courses) {
+    const w = `course ${x.code}`;
+    if (!/^[A-Z]{2,5} \d{3}[A-Z]?$/.test(x.code || '')) err(w, 'code must look like "SLS 302"');
+    text(`${w}.title`, x.title, 16);
+    text(`${w}.about`, x.about, 60);
+    conceptRefs(`${w}.concepts`, x.concepts);
+    if (!/^https:\/\/\S+$/.test(x.sourceUrl || '')) err(w, 'sourceUrl must start with https://');
+  }
+
+  // ── readings ──
+  unique('readings', c.readings, (x) => x.id);
+  for (const x of c.readings) {
+    const w = `reading ${x.id}`;
+    idOk(w, x.id);
+    text(`${w}.cite`, x.cite, 80, { cite: true });
+    if (!Number.isInteger(x.year)) err(w, 'year is required');
+    text(`${w}.why`, x.why, 35);
+    if (!['start', 'next', 'deep'].includes(x.level)) err(w, 'level must be start, next or deep');
+    strandOk(w, x.strand);
+    if (x.url != null && !/^https:\/\/\S+$/.test(x.url)) err(w, 'url must start with https://');
+  }
+
+  return { errors, warnings };
+}
+
+/** Summary counts for reporting. */
+export function stats(c) {
+  const perStrand = {};
+  for (const s of STRAND_IDS) {
+    const cs = c.concepts.filter((x) => x.strand === s);
+    perStrand[s] = {
+      concepts: cs.length,
+      core: cs.filter((x) => x.tier === 'core').length,
+      items: c.items.filter((i) => cs.some((x) => x.id === i.concept)).length,
+    };
+  }
+  return {
+    concepts: c.concepts.length,
+    items: c.items.length,
+    people: c.people.length,
+    timeline: c.timeline.length,
+    debates: c.debates.length,
+    pathways: c.pathways.length,
+    scenarios: c.scenarios.length,
+    courses: c.courses.length,
+    readings: c.readings.length,
+    perStrand,
+  };
+}

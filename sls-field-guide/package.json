@@ -1,0 +1,26 @@
+{
+  "name": "sls-field-guide",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A personal field guide and study app for Second Language Studies.",
+  "scripts": {
+    "dev": "npm run content && vite",
+    "content": "node scripts/build-content.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "npm run content && tsc --noEmit && vite build && node scripts/build-pages.mjs",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

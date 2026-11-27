@@ -1,0 +1,182 @@
+# Content guide
+
+Everything the app teaches lives in `/content` as JSON. The shapes are defined in
+`src/lib/types.ts` and enforced by `scripts/validate-content.mjs`. This guide covers what the
+types cannot: who we are writing for, the voice, and what counts as good.
+
+## Who this is for
+
+One reader: the undergraduate academic advisor and program coordinator of a university
+Department of Second Language Studies (SLS), who also serves as the department's job officer.
+A capable professional who works beside the field every day and wants to understand it properly:
+well enough to explain it to a nervous sophomore, to connect a course to a career, to follow a
+research talk, and to ask faculty good questions.
+
+So every entry has to do two jobs. It must be accurate enough that a professor would nod, and
+plain enough that the reader could repeat it to a student the same afternoon.
+
+## Voice
+
+- Plain, warm, direct. Short sentences. Write the way a generous senior colleague talks.
+- Define a technical term the first time it appears, in the same sentence.
+- Concrete before abstract. A learner, a classroom, a sentence, a number.
+- Say what the field actually believes now, including where it has changed its mind.
+  Do not present a discredited or contested idea as settled, and do not sneer at older work.
+- No hype, no hedging stacks ("may potentially suggest"). If the evidence is mixed, say so once.
+- **Never use an em dash.** Use a comma, a period, or parentheses. En dashes are fine in number ranges.
+- Hawaiian orthography is always correct: Hawaiʻi (ʻokina is U+02BB), Mānoa, ʻŌlelo Hawaiʻi.
+  "Hawaiian" takes no ʻokina. Citations keep the spelling of the published title.
+- American spelling. Spell out "Second Language Studies" before using "SLS".
+- "Pidgin" (capital P) is the everyday name for Hawaiʻi Creole. Treat it with the respect any language gets.
+
+## Accuracy rules (these matter most)
+
+1. **Only real sources.** Every `sources` entry must be a real, published work that you are
+   certain exists, with the right authors, year, title and venue. If you are not certain of the
+   page numbers, leave them out. If you are not certain the work exists, do not cite it.
+2. **Only safe attributions.** Name a person only when the association is standard textbook
+   knowledge. Never guess dates, institutions or quotations.
+3. **No invented statistics.** Give a number only when you can name where it comes from, and
+   prefer "roughly" over false precision.
+4. **Hawaiʻi connections must be real.** Fill `hawaii` only when the link is genuine and
+   well documented (for example, work done at the University of Hawaiʻi at Mānoa, research on
+   Pidgin, Hawaiian language revitalization). Otherwise omit the field.
+5. Set `confidence` to `medium` whenever any claim in the entry rests on memory you would want
+   to double-check. That flag sends the entry to a fact-checker; it is not a mark against you.
+
+## A concept entry
+
+Each field has a job. Keep to the word limits; they exist so a lesson fits on a phone screen.
+
+| Field | Job | Limit |
+| --- | --- | --- |
+| `gist` | The idea in one sentence a student could repeat | 30 words |
+| `explain` | 2 to 4 paragraphs: the claim, the reasoning or evidence, the limits or the debate | 90 words each |
+| `example` | One specific case you can picture | 90 words |
+| `whyItMatters` | Why an advisor or coordinator should care | 60 words |
+| `sayIt` | Words to say out loud to a student | 45 words |
+| `misconceptions` | Wrong beliefs this corrects (0 to 2) | myth 30, reality 55 |
+| `terms` | Key terms worth a glossary line (0 to 4) | def 40 |
+| `hawaii` | A genuine local connection, or omit | 50 words |
+
+### Gold-standard example
+
+```json
+{
+  "id": "noticing-hypothesis",
+  "strand": "learning",
+  "title": "The Noticing Hypothesis",
+  "tier": "core",
+  "order": 7,
+  "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
+  "explain": [
+    "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
+    "The idea pushed back against the view that adults pick up languages the way children seem to, entirely without awareness. It gave teachers a reason to draw attention to form inside meaningful communication, for example by highlighting endings in a text or reformulating what a student just said.",
+    "Critics ask how much awareness is really required and whether some learning happens below it. Schmidt himself softened the claim over time: more noticing leads to more learning, and noticing may not be strictly necessary for every kind of knowledge. Attention is still treated as central."
+  ],
+  "example": "Schmidt kept a diary while learning Portuguese in Brazil and recorded his own conversations. Comparing the two, he found that the verb forms he started using were almost always ones he had written about noticing in what people said to him. Forms that had been present in the input for months, but that he never remarked on, did not appear in his speech.",
+  "whyItMatters": "It explains why years of living abroad or watching shows does not guarantee accuracy, and why good language classes mix real communication with moments of attention to form. It is a quick, honest answer to a student who asks why they should take a class at all.",
+  "sayIt": "You can hear something a thousand times and still not learn it. What changes things is the moment you actually notice it, and good teaching is built to create those moments.",
+  "misconceptions": [
+    {
+      "myth": "If you get enough exposure, the grammar takes care of itself.",
+      "reality": "Exposure is necessary but not sufficient. Adults often plateau with fluent, inaccurate speech unless something directs their attention to the forms they are missing."
+    }
+  ],
+  "terms": [
+    { "term": "intake", "def": "The part of the input that a learner actually registers and can use for learning." },
+    { "term": "noticing the gap", "def": "Becoming aware of a difference between what you say and what proficient speakers say." }
+  ],
+  "people": ["Richard Schmidt"],
+  "sources": [
+    { "cite": "Schmidt, R. W. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.", "year": 1990, "kind": "article" },
+    { "cite": "Schmidt, R. W., & Frota, S. N. (1986). Developing basic conversational ability in a second language: A case study of an adult learner of Portuguese. In R. R. Day (Ed.), Talking to learn: Conversation in second language acquisition (pp. 237–326). Newbury House.", "year": 1986, "kind": "chapter" }
+  ],
+  "prereqs": ["input-hypothesis"],
+  "related": ["focus-on-form", "interaction-hypothesis", "implicit-and-explicit-knowledge"],
+  "hawaii": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
+  "confidence": "high"
+}
+```
+
+## Practice items
+
+Every concept gets 4 or 5 items (never fewer than 3), with ids `concept-id--1`, `--2`, and so on.
+They are how the reader actually learns, so they deserve as much care as the entry.
+
+- **At least one `recall` item** per concept: an open question answered from memory, then
+  self-checked against 2 to 4 `points`. Ask for explanation or application, not a definition
+  recited back.
+- Use **at least two different types** per concept, and include at least one item of difficulty 3
+  that applies the idea to a new situation (set `"scenario": true` on a multiple-choice item whose
+  stem describes a situation).
+- Test understanding, never trivia. No "in what year". Names only when the person is the point.
+- **Multiple choice:** exactly 4 choices, one clearly best. Wrong choices must be things a
+  half-informed person would actually pick, ideally real neighbouring concepts. Keep all four
+  about the same length. Never "all of the above" or "none of the above". Vary the position of
+  the right answer.
+- **True/false:** a single claim, unambiguous, with a real reason someone might get it wrong.
+  Mix true and false. Common myths make good false statements.
+- **Cloze:** one blank written as `___`, whose answer is a specific term. List accepted variants
+  in `answers`.
+- **Match:** 3 to 5 pairs that are easy to confuse (a set of feedback types, a set of validity
+  types), with unambiguous right-hand sides.
+- **Order:** only when the sequence is real (stages of a process, steps of a procedure).
+- `why` explains the right answer and names the trap. It is feedback, so make it teach.
+- An item must be answerable from the entry plus general sense. Do not test facts the entry never states.
+
+```json
+[
+  {
+    "id": "noticing-hypothesis--1",
+    "concept": "noticing-hypothesis",
+    "type": "recall",
+    "difficulty": 2,
+    "prompt": "A student has lived in Tokyo for three years, chats easily, and still drops particles constantly. How would the Noticing Hypothesis explain that?",
+    "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and what is not noticed is not learned.",
+    "points": ["Input is not the same as intake", "Learning needs conscious attention to the form", "Low-salience forms are easy to never notice"]
+  },
+  {
+    "id": "noticing-hypothesis--2",
+    "concept": "noticing-hypothesis",
+    "type": "mcq",
+    "difficulty": 3,
+    "scenario": true,
+    "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
+    "choices": [
+      "It makes a form more likely to be noticed while students stay focused on meaning",
+      "It lowers anxiety so that more input gets through to the learner",
+      "It forces learners to produce the form, which tests their hypotheses",
+      "It delays the form until learners are developmentally ready for it"
+    ],
+    "answer": 0,
+    "why": "Bolding is input enhancement: it raises the odds of noticing without stopping communication. The second choice describes the affective filter, the third describes output, and the fourth describes teachability."
+  },
+  {
+    "id": "noticing-hypothesis--3",
+    "concept": "noticing-hypothesis",
+    "type": "tf",
+    "difficulty": 1,
+    "prompt": "According to the Noticing Hypothesis, adults acquire grammar mainly without being aware of it, as long as they get enough comprehensible input.",
+    "answer": false,
+    "why": "That is the position Schmidt was arguing against. He held that learners must consciously register a form for it to become intake."
+  },
+  {
+    "id": "noticing-hypothesis--4",
+    "concept": "noticing-hypothesis",
+    "type": "cloze",
+    "difficulty": 1,
+    "prompt": "Schmidt called the portion of input that a learner consciously registers ___.",
+    "answers": ["intake"],
+    "why": "Input is everything the learner is exposed to. Intake is the part that is noticed and so becomes available for learning."
+  }
+]
+```
+
+## Checking your work
+
+```bash
+node scripts/validate-content.mjs --only concepts/learning.json
+```
+
+Fix every `ERROR`. Read every `warn` and fix the ones that are real.
