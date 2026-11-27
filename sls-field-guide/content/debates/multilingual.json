@@ -1,0 +1,162 @@
+[
+  {
+    "id": "debate-bilingual-advantage",
+    "strand": "multilingual",
+    "question": "Does bilingualism confer a general cognitive advantage?",
+    "stakes": "Parents are told that raising a child with two languages builds a better brain, and programs advertise it. If the claim is shaky, bilingual education needs to stand on firmer reasons.",
+    "positions": [
+      {
+        "label": "A real advantage",
+        "claim": "A bilingual's two languages are both active all the time, so choosing one and holding back the other is constant exercise for executive control, the mental system that directs attention. That exercise carries over to tasks that have nothing to do with language.",
+        "evidence": "Ellen Bialystok and colleagues (2004) found bilingual adults faster on the Simon task, which requires ignoring misleading information, with the largest gap among older adults. In a 2007 study of patients at a Toronto memory clinic, bilinguals showed their first symptoms of dementia about four years later than monolinguals.",
+        "voices": ["Ellen Bialystok", "Fergus Craik"]
+      },
+      {
+        "label": "No reliable advantage",
+        "claim": "When samples are large and groups are well matched, bilinguals and monolinguals perform about the same on tests of executive control. The early findings came from small studies, uneven comparison groups and a preference for publishing positive results.",
+        "evidence": "Paap and Greenberg (2013) tested the same people on several control tasks and found no consistent bilingual edge. De Bruin and colleagues (2015) showed that conference results supporting the advantage were much more likely to reach print than results challenging it. A 2018 meta-analysis of adult studies by Lehtonen and colleagues found that the advantage disappeared once publication bias was corrected.",
+        "voices": ["Kenneth Paap", "Angela de Bruin"]
+      }
+    ],
+    "whereItStands": "The weight has moved toward the skeptics. For healthy children and young adults, large studies and bias-corrected meta-analyses find an effect that is small or absent. Dementia is a more open question: studies of clinic patients report later symptoms in bilinguals, while studies that follow healthy people forward mostly find no lower risk. No one finds that bilingualism harms thinking. The case for bilingualism rests on communication, family, identity and opportunity, and does not need a brain bonus.",
+    "reflect": "A parent asks you whether raising her daughter with both Ilokano and English will make her smarter. What do you tell her that is honest about the research and still answers the question she is really asking?",
+    "concepts": ["bilingual-advantage-debate", "bilingual-language-processing", "defining-bilingualism", "replication-open-science", "research-synthesis-meta-analysis", "sampling-generalizability"],
+    "sources": [
+      { "cite": "Bialystok, E., Craik, F. I. M., Klein, R., & Viswanathan, M. (2004). Bilingualism, aging, and cognitive control: Evidence from the Simon task. Psychology and Aging, 19(2), 290–303.", "year": 2004, "kind": "article" },
+      { "cite": "Bialystok, E., Craik, F. I. M., & Freedman, M. (2007). Bilingualism as a protection against the onset of symptoms of dementia. Neuropsychologia, 45(2), 459–464.", "year": 2007, "kind": "article" },
+      { "cite": "Paap, K. R., & Greenberg, Z. I. (2013). There is no coherent evidence for a bilingual advantage in executive processing. Cognitive Psychology, 66(2), 232–258.", "year": 2013, "kind": "article" },
+      { "cite": "de Bruin, A., Treccani, B., & Della Sala, S. (2015). Cognitive advantage in bilingualism: An example of publication bias? Psychological Science, 26(1), 99–107.", "year": 2015, "kind": "article" },
+      { "cite": "Lehtonen, M., Soveri, A., Laine, A., Järvenpää, J., de Bruin, A., & Antfolk, J. (2018). Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review. Psychological Bulletin, 144(4), 394–425.", "year": 2018, "kind": "article" },
+      { "cite": "Brini, S., Sohrabi, H. R., Hebert, J. J., Forrest, M. R. L., Laine, M., Hämäläinen, H., Karrasch, M., Peiffer, J. J., Martins, R. N., & Fairchild, T. J. (2020). Bilingualism is associated with a delayed onset of dementia but not with a lower risk of developing it: A systematic review with meta-analyses. Neuropsychology Review, 30(1), 1–24.", "year": 2020, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-translanguaging-named-languages",
+    "strand": "multilingual",
+    "question": "Do multilinguals have one unitary repertoire or distinct languages, and should minority-language classrooms keep languages separate?",
+    "stakes": "The answer decides whether a bilingual child's mixing is welcomed or corrected, and whether a Hawaiian immersion school is right to guard Hawaiian-only time. One theory carries different risks in different classrooms.",
+    "positions": [
+      {
+        "label": "One repertoire",
+        "claim": "Named languages like English and Spanish are social and political categories, real in society but not separate systems in the mind. A bilingual has one repertoire and selects from it. Schools should let students use all of it to learn.",
+        "evidence": "Otheguy, García and Reid (2015) argue that no purely linguistic test can say where one named language ends and another begins. The boundaries come from nations and schools. Classroom ethnographies describe bilingual students reasoning more fully about content when they may draw on everything they know. Testing them in one language at a time understates what they can do.",
+        "voices": ["Ofelia García", "Ricardo Otheguy", "Li Wei"]
+      },
+      {
+        "label": "Distinct but connected languages",
+        "claim": "Bilinguals have differentiated grammars that share some resources and interact constantly. Teachers can welcome students' full repertoires without claiming that languages do not exist, a claim that undercuts research on code-switching and the case for language rights.",
+        "evidence": "Jeff MacSwan points to decades of code-switching research showing that bilinguals mix in rule-governed ways that depend on the grammars of the particular languages involved. That is hard to explain if there is one undivided system. Studies of bilingual children show them using each language appropriately with different speakers from early on. Jim Cummins adds that teaching for transfer assumes there are languages to transfer between.",
+        "voices": ["Jeff MacSwan", "Jim Cummins"]
+      },
+      {
+        "label": "Protect minority-language space",
+        "claim": "Where one language is endangered, open mixing lets the dominant language take over the room. Minority languages need protected time and space in school, with work across languages planned carefully around that.",
+        "evidence": "Cenoz and Gorter (2017), writing from the Basque Country, argue for 'breathing spaces' where only the minority language is used. Immersion researchers report that students drift to the majority language whenever they can. And translanguaging began in Welsh schools, in Cen Williams's work, as a planned switch between the language of input and the language of output, not as free mixing.",
+        "voices": ["Jasone Cenoz", "Durk Gorter"]
+      }
+    ],
+    "whereItStands": "On teaching there is wide agreement: students' whole repertoires are a resource, and rigid separation has lost favor where the school language is the dominant one. On the mind there is not. Most psycholinguists treat a bilingual's languages as distinguishable systems that are closely linked and active together. For endangered languages, protected minority-language time keeps strong support, including from scholars friendly to translanguaging. Evidence on how translanguaging teaching affects achievement is still thin.",
+    "reflect": "A fifth grader in a Hawaiian immersion class keeps answering in English during science. Should the teacher accept the answers, ask for them again in Hawaiian, or do something else? What does your choice assume about languages?",
+    "concepts": ["translanguaging", "code-switching", "bilingual-language-processing", "dual-language-education", "immersion-education", "hawaiian-language-revitalization"],
+    "sources": [
+      { "cite": "García, O., & Li Wei. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.", "year": 2014, "kind": "book" },
+      { "cite": "Otheguy, R., García, O., & Reid, W. (2015). Clarifying translanguaging and deconstructing named languages: A perspective from linguistics. Applied Linguistics Review, 6(3), 281–307.", "year": 2015, "kind": "article" },
+      { "cite": "MacSwan, J. (2017). A multilingual perspective on translanguaging. American Educational Research Journal, 54(1), 167–201.", "year": 2017, "kind": "article" },
+      { "cite": "Cenoz, J., & Gorter, D. (2017). Minority languages and sustainable translanguaging: Threat or opportunity? Journal of Multilingual and Multicultural Development, 38(10), 901–912.", "year": 2017, "kind": "article" },
+      { "cite": "Ballinger, S., Lyster, R., Sterzuk, A., & Genesee, F. (2017). Context-appropriate crosslinguistic pedagogy: Considering the role of language status in immersion education. Journal of Immersion and Content-Based Language Education, 5(1), 30–57.", "year": 2017, "kind": "article" },
+      { "cite": "Cummins, J. (2021). Rethinking the education of multilingual learners: A critical analysis of theoretical concepts. Multilingual Matters.", "year": 2021, "kind": "book" }
+    ]
+  },
+  {
+    "id": "debate-incomplete-acquisition",
+    "strand": "multilingual",
+    "question": "Is heritage speakers' grammar 'incompletely acquired', or simply a different, complete variety?",
+    "stakes": "Students who grew up with Korean, Spanish or Ilokano at home sit in university language classes. Whether teachers hear their speech as unfinished or as a variety with its own history shapes placement, grading and whether they stay.",
+    "positions": [
+      {
+        "label": "Development cut short",
+        "claim": "When home-language input drops sharply at school age, some parts of the grammar that need years of exposure do not fully develop. 'Incomplete acquisition' describes that outcome. It is a statement about input, not about the worth of the speaker.",
+        "evidence": "Silvina Montrul and Maria Polinsky document systematic patterns in adult heritage speakers of Spanish, Russian and Korean, for example in gender agreement, case marking and the subjunctive. These speakers differ from peers raised and schooled in the home country and, in several studies, from first-generation immigrants, the kind of speakers who provided their input. That points to development, not only to changed input.",
+        "voices": ["Silvina Montrul", "Maria Polinsky"]
+      },
+      {
+        "label": "Different, not incomplete",
+        "claim": "Heritage speakers fully acquired the language they were exposed to: a spoken variety shaped by contact, learned at home without schooling in it. Calling it incomplete measures them against a monolingual, literate standard they were never offered.",
+        "evidence": "Pires and Rothman (2009) found that a verb form missing in heritage speakers of Brazilian Portuguese is also absent from everyday spoken Brazilian Portuguese, so nothing had failed to develop. Ricardo Otheguy argues that every language changes under contact, and elsewhere no one calls the result incomplete. Kupisch and Rothman add that the label is inaccurate and can stigmatize speakers once it travels beyond research.",
+        "voices": ["Ricardo Otheguy", "Jason Rothman", "Tanja Kupisch"]
+      }
+    ],
+    "whereItStands": "The label has lost ground. Many researchers, including Polinsky, now write of divergent attainment, though some still defend the older term as accurate. Changing the word does not answer the empirical question. Heritage grammars differ for several reasons: less input in childhood, input that had already changed, later loss, and no schooling in the language. The mix varies by feature and by speaker, and sorting it out is ongoing work.",
+    "reflect": "A student who grew up speaking Korean with her grandmother places into second-year Korean and is told her grammar has 'gaps'. How would you describe her Korean to her, and what kind of class would you look for?",
+    "concepts": ["heritage-language-learners", "language-attrition", "monolingual-bias-multicompetence", "simultaneous-sequential-bilingualism", "difference-not-deficit", "language-maintenance-shift"],
+    "sources": [
+      { "cite": "Montrul, S. (2008). Incomplete acquisition in bilingualism: Re-examining the age factor. John Benjamins.", "year": 2008, "kind": "book" },
+      { "cite": "Pires, A., & Rothman, J. (2009). Disentangling sources of incomplete acquisition: An explanation for competence divergence across heritage grammars. International Journal of Bilingualism, 13(2), 211–238.", "year": 2009, "kind": "article" },
+      { "cite": "Otheguy, R. (2016). The linguistic competence of second-generation bilinguals: A critique of \"incomplete acquisition\". In C. Tortora, M. den Dikken, I. L. Montoya, & T. O'Neill (Eds.), Romance linguistics 2013 (pp. 301–319). John Benjamins.", "year": 2016, "kind": "chapter" },
+      { "cite": "Kupisch, T., & Rothman, J. (2018). Terminology matters! Why difference is not incompleteness and how early child bilinguals are heritage speakers. International Journal of Bilingualism, 22(5), 564–582.", "year": 2018, "kind": "article" },
+      { "cite": "Domínguez, L., Hicks, G., & Slabakova, R. (2019). Terminology choice in generative acquisition research: The case of \"incomplete acquisition\" in heritage language grammars. Studies in Second Language Acquisition, 41(2), 241–255.", "year": 2019, "kind": "article" },
+      { "cite": "Polinsky, M., & Scontras, G. (2020). Understanding heritage languages. Bilingualism: Language and Cognition, 23(1), 4–20.", "year": 2020, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-academic-language",
+    "strand": "multilingual",
+    "question": "Is 'academic language' (CALP) a real and teachable proficiency, or a deficit framing of minoritized students' language?",
+    "stakes": "Schools decide when an English learner stops receiving support, and teachers decide what to make of a child who chats easily but struggles with a textbook. Both decisions rest on a theory of what school language is.",
+    "positions": [
+      {
+        "label": "Real and teachable",
+        "claim": "The language of textbooks, essays and tests differs from everyday talk in vocabulary, grammar and how arguments are built. Everyone has to learn it, it takes years, and teaching it openly is a matter of fairness.",
+        "evidence": "Jim Cummins observed that English learners often sound fluent within about two years but take five to seven to reach grade-level results on academic measures. Hakuta, Butler and Witt (2000) estimated three to five years for oral proficiency and four to seven for academic English. Mary Schleppegrell shows how school texts pack information into long noun phrases. Paola Uccelli and colleagues found that measured academic language skill predicts reading comprehension.",
+        "voices": ["Jim Cummins", "Mary Schleppegrell", "Paola Uccelli"]
+      },
+      {
+        "label": "A deficit framing",
+        "claim": "The line between everyday and academic language is a social judgment about whose ways of speaking count, not a linguistic fact. The label places the problem in children and their homes, when it lies in how schools hear them.",
+        "evidence": "Edelsky and colleagues argued in 1983 that the academic side of the distinction mostly measured skill at school tests. Jeff MacSwan argues that every child's home language is fully complex, and that the distinction confuses language ability with familiarity with schooling. Flores and Rosa (2015) argue that racialized students are heard as lacking academic language even when they produce what it describes.",
+        "voices": ["Nelson Flores", "Jonathan Rosa", "Jeff MacSwan"]
+      }
+    ],
+    "whereItStands": "This one is not settled. Few dispute that school reading and writing make particular demands, that students gain when teachers spell those demands out, or that conversational fluency arrives years before test scores catch up. The dispute is whether 'academic language' is one definable thing and whether the label does harm. Cummins replies that the distinction was meant to protect students from losing support too early. Many educators now speak of the language of each discipline.",
+    "reflect": "A ninth grader who arrived in Honolulu four years ago chats easily in English and is failing biology. Her teacher says she lacks academic language. Is that diagnosis useful, harmful, or both? What should the school do?",
+    "concepts": ["bics-calp", "linguistic-interdependence-cup", "raciolinguistics", "difference-not-deficit", "english-learner-labels", "systemic-functional-linguistics"],
+    "sources": [
+      { "cite": "Cummins, J. (1979). Cognitive/academic language proficiency, linguistic interdependence, the optimum age question and some other matters. Working Papers on Bilingualism, 19, 121–129.", "year": 1979, "kind": "article" },
+      { "cite": "Edelsky, C., Hudelson, S., Flores, B., Barkin, F., Altwerger, B., & Jilbert, K. (1983). Semilingualism and language deficit. Applied Linguistics, 4(1), 1–22.", "year": 1983, "kind": "article" },
+      { "cite": "Hakuta, K., Butler, Y. G., & Witt, D. (2000). How long does it take English learners to attain proficiency? (Policy Report 2000-1). University of California Linguistic Minority Research Institute.", "year": 2000, "kind": "report" },
+      { "cite": "MacSwan, J. (2000). The threshold hypothesis, semilingualism, and other contributions to a deficit view of linguistic minorities. Hispanic Journal of Behavioral Sciences, 22(1), 3–45.", "year": 2000, "kind": "article" },
+      { "cite": "Schleppegrell, M. J. (2004). The language of schooling: A functional linguistics perspective. Lawrence Erlbaum.", "year": 2004, "kind": "book" },
+      { "cite": "Flores, N., & Rosa, J. (2015). Undoing appropriateness: Raciolinguistic ideologies and language diversity in education. Harvard Educational Review, 85(2), 149–171.", "year": 2015, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-authenticity-in-revitalization",
+    "strand": "multilingual",
+    "question": "In language revitalization, should the target be the speech of traditional native speakers or the variety emerging among new speakers?",
+    "stakes": "In many revitalization movements, Hawaiian among them, most younger speakers learned the language at school or as adults. What teachers hold up as good Hawaiian or good Irish decides whose speech counts and what children will pass on.",
+    "positions": [
+      {
+        "label": "Traditional speakers as the model",
+        "claim": "Elders and native-speaking communities carry the whole language: its sounds, its idiom, and ways of speaking tied to place and family. A school variety reshaped by English could keep the name and lose the substance.",
+        "evidence": "R. Keao NeSmith described differences in pronunciation, grammar, vocabulary and idiom between the Traditional Hawaiian of native speakers and what he called Neo Hawaiian, the variety of second-language speakers. He wrote that both are Hawaiian, and that seeking out native speakers is the learner's responsibility. Similar gaps are reported for Breton and Irish. The Niʻihau community and a large archive of Hawaiian-language newspapers offer traditional models.",
+        "voices": ["R. Keao NeSmith"]
+      },
+      {
+        "label": "New speakers' language is real",
+        "claim": "A language lives in the people who use it every day, and for many endangered languages new speakers are most of the future. All living languages change. Judging their speech inauthentic discourages the very people revitalization depends on.",
+        "evidence": "Nancy Dorian compared revival efforts and concluded that insisting on purity tends to hold a language back, while compromise helps it spread. Research on new speakers of Irish and Galician, by Bernadette O'Rourke and colleagues, finds that many feel judged less authentic than traditional speakers, which can discourage them from speaking. Children now raised in Hawaiian by parents who learned it in school are native speakers of what they hear.",
+        "voices": ["Nancy Dorian", "Bernadette O'Rourke"]
+      }
+    ],
+    "whereItStands": "Among sociolinguists the weight has moved toward accepting new speakers as legitimate and away from purism. That is a view about respect, not a ruling on what to teach. Many communities, including in Hawaiʻi, still look to kūpuna (elders), native-speaking communities and historical records as the model, while accepting that a living language will change. Most programs do both. Most scholars agree that the choice belongs to the community, not to outside experts.",
+    "reflect": "An older relative tells a fourth-year Hawaiian student that her Hawaiian sounds like a textbook. She is hurt and thinking of stopping. What would you say to her, and what should her teachers do about the gap?",
+    "concepts": ["new-speakers", "hawaiian-language-revitalization", "language-revitalization-approaches", "language-ideologies", "language-documentation-conservation", "language-endangerment"],
+    "sources": [
+      { "cite": "Dorian, N. C. (1994). Purism vs. compromise in language revitalization and language revival. Language in Society, 23(4), 479–494.", "year": 1994, "kind": "article" },
+      { "cite": "Hinton, L., & Ahlers, J. (1999). The issue of \"authenticity\" in California language restoration. Anthropology & Education Quarterly, 30(1), 56–67.", "year": 1999, "kind": "article" },
+      { "cite": "Wong, L. (1999). Authenticity and the revitalization of Hawaiian. Anthropology & Education Quarterly, 30(1), 94–115.", "year": 1999, "kind": "article" },
+      { "cite": "NeSmith, R. K. (2005). Tūtū's Hawaiian and the emergence of a Neo Hawaiian language. ʻŌiwi: A Native Hawaiian Journal, 3.", "year": 2005, "kind": "article" },
+      { "cite": "O'Rourke, B., Pujolar, J., & Ramallo, F. (2015). New speakers of minority languages: The challenging opportunity – Foreword. International Journal of the Sociology of Language, 231, 1–20.", "year": 2015, "kind": "article" }
+    ]
+  }
+]

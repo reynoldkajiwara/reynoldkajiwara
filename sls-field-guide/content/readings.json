@@ -1,0 +1,509 @@
+[
+  {
+    "id": "lightbown-2021-how-languages",
+    "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+    "year": 2021,
+    "why": "The friendliest way into the field. Classroom examples, a quiz on common beliefs, and a fair tour of the main theories. No background needed.",
+    "level": "start",
+    "strand": "learning"
+  },
+  {
+    "id": "vanpatten-2025-key-questions",
+    "cite": "VanPatten, B., Smith, M., & Benati, A. G. (2025). Key questions in second language acquisition: An introduction (2nd ed.). Cambridge University Press.",
+    "year": 2025,
+    "why": "Takes the big questions one chapter at a time, such as whether instruction makes a difference. Written for newcomers, with honest verdicts on what is known.",
+    "level": "start",
+    "strand": "learning"
+  },
+  {
+    "id": "ortega-2009-understanding-sla",
+    "cite": "Ortega, L. (2009). Understanding second language acquisition. Hodder Education.",
+    "year": 2009,
+    "why": "A graduate-level survey of age, transfer, cognition, motivation and social approaches, notably evenhanded. Dense but clear. Ortega wrote it while teaching at the University of Hawaiʻi at Mānoa.",
+    "level": "next",
+    "strand": "learning"
+  },
+  {
+    "id": "vanpatten-2020-theories-in-sla",
+    "cite": "VanPatten, B., Keating, G. D., & Wulff, S. (Eds.). (2020). Theories in second language acquisition: An introduction (3rd ed.). Routledge.",
+    "year": 2020,
+    "why": "One chapter per theory, each written by a leading proponent and answering the same set of questions. The standard way to compare theories side by side. Moderately technical.",
+    "level": "next",
+    "strand": "learning"
+  },
+  {
+    "id": "schmidt-1990-consciousness",
+    "cite": "Schmidt, R. W. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.",
+    "year": 1990,
+    "why": "The paper that launched the Noticing Hypothesis, written at the University of Hawaiʻi at Mānoa. Long, but the argument is laid out step by step and still reads well.",
+    "level": "next",
+    "strand": "learning"
+  },
+  {
+    "id": "firth-1997-fundamental-concepts",
+    "cite": "Firth, A., & Wagner, J. (1997). On discourse, communication, and (some) fundamental concepts in SLA research. The Modern Language Journal, 81(3), 285–300.",
+    "year": 1997,
+    "why": "The article that set off the social turn, arguing that the field's picture of the learner was too narrow. Assumes you know the mainstream research it criticizes.",
+    "level": "deep",
+    "strand": "learning"
+  },
+  {
+    "id": "douglas-fir-group-2016-transdisciplinary",
+    "cite": "Douglas Fir Group. (2016). A transdisciplinary framework for SLA in a multilingual world. The Modern Language Journal, 100(S1), 19–47.",
+    "year": 2016,
+    "why": "Fifteen scholars from rival traditions propose one framework that runs from the brain to ideology. A demanding read, and the best single map of where the field stands.",
+    "level": "deep",
+    "strand": "learning"
+  },
+  {
+    "id": "williams-2015-exploring-psychology",
+    "cite": "Williams, M., Mercer, S., & Ryan, S. (2015). Exploring psychology in language learning and teaching. Oxford University Press.",
+    "year": 2015,
+    "why": "A plain-language tour of beliefs, motivation, emotions, the self and agency, written for teachers. Each chapter ties the research to what happens in a classroom. No background needed.",
+    "level": "start",
+    "strand": "learner"
+  },
+  {
+    "id": "griffiths-2008-good-language-learners",
+    "cite": "Griffiths, C. (Ed.). (2008). Lessons from good language learners. Cambridge University Press.",
+    "year": 2008,
+    "why": "Short chapters by different specialists on motivation, age, aptitude, strategies and more, each summing up what research says about successful learners. Easy to dip into.",
+    "level": "start",
+    "strand": "learner"
+  },
+  {
+    "id": "dornyei-2015-psychology-revisited",
+    "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+    "year": 2015,
+    "why": "The standard survey of individual differences: aptitude, motivation, anxiety, styles and strategies. Frank about which older ideas have not held up. Reads easily once you know the terms.",
+    "level": "next",
+    "strand": "learner"
+  },
+  {
+    "id": "norton-2013-identity",
+    "cite": "Norton, B. (2013). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters.",
+    "year": 2013,
+    "why": "The study of five immigrant women in Canada that gave the field the idea of investment. Told through their stories and very readable, with some theory to work through.",
+    "level": "next",
+    "strand": "learner"
+  },
+  {
+    "id": "horwitz-1986-classroom-anxiety",
+    "cite": "Horwitz, E. K., Horwitz, M. B., & Cope, J. (1986). Foreign language classroom anxiety. The Modern Language Journal, 70(2), 125–132.",
+    "year": 1986,
+    "why": "The short paper that defined foreign language anxiety and introduced the scale still used to measure it. Clear and practical, and a good model of how a construct gets built.",
+    "level": "next",
+    "strand": "learner"
+  },
+  {
+    "id": "li-2022-individual-differences-handbook",
+    "cite": "Li, S., Hiver, P., & Papi, M. (Eds.). (2022). The Routledge handbook of second language acquisition and individual differences. Routledge.",
+    "year": 2022,
+    "why": "Current state-of-the-art chapters on each learner variable, from working memory to enjoyment. Written for researchers. A reference to consult one chapter at a time.",
+    "level": "deep",
+    "strand": "learner"
+  },
+  {
+    "id": "birdsong-2018-plasticity-age",
+    "cite": "Birdsong, D. (2018). Plasticity, variability and age in second language acquisition and bilingualism. Frontiers in Psychology, 9, Article 81.",
+    "year": 2018,
+    "why": "A careful review of what age-of-acquisition data can and cannot show about a critical period. Technical in places, and free to read online.",
+    "level": "deep",
+    "strand": "learner",
+    "url": "https://doi.org/10.3389/fpsyg.2018.00081"
+  },
+  {
+    "id": "larsen-freeman-2011-techniques-principles",
+    "cite": "Larsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching (3rd ed.). Oxford University Press.",
+    "year": 2011,
+    "why": "Takes you into a classroom for each major method, then explains the thinking behind what you just saw. The classic first book on teaching methods, and an easy read.",
+    "level": "start",
+    "strand": "teaching"
+  },
+  {
+    "id": "brown-2015-teaching-by-principles",
+    "cite": "Brown, H. D., & Lee, H. (2015). Teaching by principles: An interactive approach to language pedagogy (4th ed.). Pearson Education.",
+    "year": 2015,
+    "why": "A widely used methods textbook covering lesson planning, the four skills, grammar, assessment and classroom management. Long but friendly, and good for looking things up.",
+    "level": "start",
+    "strand": "teaching"
+  },
+  {
+    "id": "richards-2014-approaches-methods",
+    "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.",
+    "year": 2014,
+    "why": "The standard reference on teaching methods, describing each by its approach, design and procedure. More analytic than a first textbook. Both authors taught at the University of Hawaiʻi at Mānoa.",
+    "level": "next",
+    "strand": "teaching"
+  },
+  {
+    "id": "ellis-2014-exploring-pedagogy",
+    "cite": "Ellis, R., & Shintani, N. (2014). Exploring language pedagogy through second language acquisition research. Routledge.",
+    "year": 2014,
+    "why": "Takes the advice found in teacher guides and tests it against acquisition research, topic by topic. A clear bridge between research and classroom practice. Some background helps.",
+    "level": "next",
+    "strand": "teaching"
+  },
+  {
+    "id": "lyster-1997-corrective-feedback",
+    "cite": "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake: Negotiation of form in communicative classrooms. Studies in Second Language Acquisition, 19(1), 37–66.",
+    "year": 1997,
+    "why": "The classroom study that named six types of oral feedback, including recasts and elicitation. Concrete and readable, and the starting point for a long debate.",
+    "level": "next",
+    "strand": "teaching"
+  },
+  {
+    "id": "long-2015-sla-and-tblt",
+    "cite": "Long, M. H. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.",
+    "year": 2015,
+    "why": "The fullest argument for building courses around tasks, from needs analysis to assessment. Dense and opinionated. Long developed many of these ideas while teaching at the University of Hawaiʻi at Mānoa.",
+    "level": "deep",
+    "strand": "teaching"
+  },
+  {
+    "id": "norris-2000-effectiveness-of-instruction",
+    "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+    "year": 2000,
+    "why": "The meta-analysis that showed instruction makes a real difference, and taught the field how to synthesize studies. Long and statistical. Both authors did their doctoral work at the University of Hawaiʻi at Mānoa.",
+    "level": "deep",
+    "strand": "teaching"
+  },
+  {
+    "id": "yule-2023-study-of-language",
+    "cite": "Yule, G. (2023). The study of language (8th ed.). Cambridge University Press.",
+    "year": 2023,
+    "why": "The introductory linguistics textbook many students meet first. Short chapters on sounds, words, grammar, meaning and language in society, with the jargon explained as it comes.",
+    "level": "start",
+    "strand": "system"
+  },
+  {
+    "id": "thornbury-2017-about-language",
+    "cite": "Thornbury, S. (2017). About language: Tasks for teachers of English (2nd ed.). Cambridge University Press.",
+    "year": 2017,
+    "why": "A workbook of short tasks that builds the knowledge of grammar, vocabulary, sounds and discourse that language teachers need. You learn by doing, with a key and commentary.",
+    "level": "start",
+    "strand": "system"
+  },
+  {
+    "id": "larsen-freeman-2016-grammar-book",
+    "cite": "Larsen-Freeman, D., & Celce-Murcia, M. (2016). The grammar book: Form, meaning, and use for English language teachers (3rd ed.). National Geographic Learning.",
+    "year": 2016,
+    "why": "The standard teachers' reference on English grammar, describing each structure by its form, meaning and use. Big and detailed. Read a chapter when a question comes up.",
+    "level": "next",
+    "strand": "system"
+  },
+  {
+    "id": "nation-2022-learning-vocabulary",
+    "cite": "Nation, I. S. P. (2022). Learning vocabulary in another language (3rd ed.). Cambridge University Press.",
+    "year": 2022,
+    "why": "The standard reference on vocabulary: what knowing a word involves, how many words learners need, and how to teach them. Thorough and clearly written. Best read selectively.",
+    "level": "next",
+    "strand": "system"
+  },
+  {
+    "id": "derwing-2015-pronunciation-fundamentals",
+    "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.",
+    "year": 2015,
+    "why": "Two leading researchers sum up what is known about accent, intelligibility and pronunciation teaching. Clear and evidence-based, and it corrects several common myths.",
+    "level": "next",
+    "strand": "system"
+  },
+  {
+    "id": "taguchi-2017-second-language-pragmatics",
+    "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.",
+    "year": 2017,
+    "why": "A research-level survey of how learners come to use language appropriately: theories, methods, instruction and assessment. Assumes some linguistics and research background.",
+    "level": "deep",
+    "strand": "system"
+  },
+  {
+    "id": "biber-1999-longman-grammar",
+    "cite": "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (1999). Longman grammar of spoken and written English. Longman.",
+    "year": 1999,
+    "why": "A corpus-based grammar showing how English actually differs across conversation, fiction, news and academic prose. A specialist reference to consult, not to read through.",
+    "level": "deep",
+    "strand": "system"
+  },
+  {
+    "id": "holmes-2022-introduction-sociolinguistics",
+    "cite": "Holmes, J., & Wilson, N. (2022). An introduction to sociolinguistics (6th ed.). Routledge.",
+    "year": 2022,
+    "why": "A gentle textbook on how language varies with region, class, gender and situation, with examples from around the world. Built for readers with no linguistics.",
+    "level": "start",
+    "strand": "society"
+  },
+  {
+    "id": "lippi-green-2012-english-with-an-accent",
+    "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology, and discrimination in the United States (2nd ed.). Routledge.",
+    "year": 2012,
+    "why": "Shows how beliefs about standard English turn into discrimination in schools, courts, workplaces and media. Includes a chapter on Hawaiʻi. Passionate and readable.",
+    "level": "start",
+    "strand": "society"
+  },
+  {
+    "id": "sakoda-2003-pidgin-grammar",
+    "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+    "year": 2003,
+    "why": "A short, respectful description of how Pidgin works, from its sounds to its sentence patterns, by two linguists who worked on Pidgin at the University of Hawaiʻi at Mānoa. Clear, with some grammatical terms.",
+    "level": "next",
+    "strand": "society"
+  },
+  {
+    "id": "jenkins-2015-global-englishes",
+    "cite": "Jenkins, J. (2015). Global Englishes: A resource book for students (3rd ed.). Routledge.",
+    "year": 2015,
+    "why": "A course book on how English spread, how it varies, and who gets to set its norms. Short units and key readings make the arguments easy to follow.",
+    "level": "next",
+    "strand": "society"
+  },
+  {
+    "id": "flores-2015-undoing-appropriateness",
+    "cite": "Flores, N., & Rosa, J. (2015). Undoing appropriateness: Raciolinguistic ideologies and language diversity in education. Harvard Educational Review, 85(2), 149–171.",
+    "year": 2015,
+    "why": "Argues that asking students for \"appropriate\" academic language still judges the speaker more than the speech. Theoretical but short, and central to current debates.",
+    "level": "next",
+    "strand": "society"
+  },
+  {
+    "id": "phillipson-1992-linguistic-imperialism",
+    "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.",
+    "year": 1992,
+    "why": "The book that framed the global spread of English as a matter of power, not neutral choice. Scholarly and long. Worth reading alongside its critics.",
+    "level": "deep",
+    "strand": "society"
+  },
+  {
+    "id": "pennycook-2021-critical-applied-linguistics",
+    "cite": "Pennycook, A. (2021). Critical applied linguistics: A critical re-introduction (2nd ed.). Routledge.",
+    "year": 2021,
+    "why": "A rethinking of how language teaching connects to power, inequality and knowledge. Demanding theory, updated to take in decolonial and raciolinguistic work.",
+    "level": "deep",
+    "strand": "society"
+  },
+  {
+    "id": "grosjean-2010-bilingual",
+    "cite": "Grosjean, F. (2010). Bilingual: Life and reality. Harvard University Press.",
+    "year": 2010,
+    "why": "A leading researcher answers the common myths about bilingual adults and children in everyday language. Short chapters and personal stories. A fine first read on bilingualism.",
+    "level": "start",
+    "strand": "multilingual"
+  },
+  {
+    "id": "baker-2021-foundations",
+    "cite": "Baker, C., & Wright, W. E. (2021). Foundations of bilingual education and bilingualism (7th ed.). Multilingual Matters.",
+    "year": 2021,
+    "why": "The standard textbook on bilingualism and bilingual education, covering families, cognition, program models and policy. Long but clearly organized, and easy to use as a reference.",
+    "level": "start",
+    "strand": "multilingual"
+  },
+  {
+    "id": "garcia-2014-translanguaging",
+    "cite": "García, O., & Li, W. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.",
+    "year": 2014,
+    "why": "A short book that explains translanguaging as both a view of the bilingual mind and a way of teaching. Some theory to digest, with classroom examples.",
+    "level": "next",
+    "strand": "multilingual"
+  },
+  {
+    "id": "cummins-2000-language-power-pedagogy",
+    "cite": "Cummins, J. (2000). Language, power and pedagogy: Bilingual children in the crossfire. Multilingual Matters.",
+    "year": 2000,
+    "why": "Cummins restates his ideas about conversational and academic language and answers his critics directly. Substantial, and useful for seeing how a theory is defended and revised.",
+    "level": "next",
+    "strand": "multilingual"
+  },
+  {
+    "id": "wilson-2001-aha-punana-leo",
+    "cite": "Wilson, W. H., & Kamanā, K. (2001). \"Mai loko mai o ka ʻiʻini: Proceeding from a dream\": The ʻAha Pūnana Leo connection in Hawaiian language revitalization. In L. Hinton & K. Hale (Eds.), The green book of language revitalization in practice (pp. 147–176). Academic Press.",
+    "year": 2001,
+    "why": "Two of the movement's founders tell how the Pūnana Leo preschools and Hawaiian-medium schooling began. A readable insider history of the Hawaiian language revival.",
+    "level": "next",
+    "strand": "multilingual"
+  },
+  {
+    "id": "hinton-2018-revitalization-handbook",
+    "cite": "Hinton, L., Huss, L., & Roche, G. (Eds.). (2018). The Routledge handbook of language revitalization. Routledge.",
+    "year": 2018,
+    "why": "Dozens of chapters on revitalization efforts around the world, covering schools, families, policy, documentation and technology. A reference to browse by topic.",
+    "level": "deep",
+    "strand": "multilingual"
+  },
+  {
+    "id": "fishman-1991-reversing-language-shift",
+    "cite": "Fishman, J. A. (1991). Reversing language shift: Theoretical and empirical foundations of assistance to threatened languages. Multilingual Matters.",
+    "year": 1991,
+    "why": "The founding theory of how threatened languages can be brought back, including the eight-stage GIDS scale. Long and scholarly, with detailed case studies.",
+    "level": "deep",
+    "strand": "multilingual"
+  },
+  {
+    "id": "mcnamara-2000-language-testing",
+    "cite": "McNamara, T. (2000). Language testing. Oxford University Press.",
+    "year": 2000,
+    "why": "A slim introduction to what language tests are, how they are built and judged, and why they carry social weight. Readable in an afternoon.",
+    "level": "start",
+    "strand": "assessment"
+  },
+  {
+    "id": "hughes-2020-testing-for-language-teachers",
+    "cite": "Hughes, A., & Hughes, J. (2020). Testing for language teachers (3rd ed.). Cambridge University Press.",
+    "year": 2020,
+    "why": "The practical guide teachers reach for when they have to write a test. Explains validity, reliability and washback (here called backwash) in plain terms, then covers each skill.",
+    "level": "start",
+    "strand": "assessment"
+  },
+  {
+    "id": "brown-2005-testing-in-language-programs",
+    "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment (New ed.). McGraw-Hill.",
+    "year": 2005,
+    "why": "A step-by-step guide to the statistics behind placement and achievement tests, by James Dean Brown of the University of Hawaiʻi at Mānoa. Some arithmetic, all of it explained.",
+    "level": "next",
+    "strand": "assessment"
+  },
+  {
+    "id": "brown-1998-alternatives-in-assessment",
+    "cite": "Brown, J. D., & Hudson, T. (1998). The alternatives in language assessment. TESOL Quarterly, 32(4), 653–675.",
+    "year": 1998,
+    "why": "Sorts every kind of assessment, from multiple choice to portfolios, into three families and weighs each. Short and clear. Both authors were at the University of Hawaiʻi at Mānoa.",
+    "level": "next",
+    "strand": "assessment"
+  },
+  {
+    "id": "bachman-1996-language-testing-in-practice",
+    "cite": "Bachman, L. F., & Palmer, A. S. (1996). Language testing in practice: Designing and developing useful language tests. Oxford University Press.",
+    "year": 1996,
+    "why": "The source of the test usefulness framework that shaped a generation of test design. Systematic and somewhat technical, with worked example projects.",
+    "level": "next",
+    "strand": "assessment"
+  },
+  {
+    "id": "kane-2013-validating-interpretations",
+    "cite": "Kane, M. T. (2013). Validating the interpretations and uses of test scores. Journal of Educational Measurement, 50(1), 1–73.",
+    "year": 2013,
+    "why": "The fullest statement of argument-based validation, now the dominant approach to validity in testing. Long and abstract, written for measurement specialists.",
+    "level": "deep",
+    "strand": "assessment"
+  },
+  {
+    "id": "fulcher-2022-language-testing-handbook",
+    "cite": "Fulcher, G., & Harding, L. (Eds.). (2022). The Routledge handbook of language testing (2nd ed.). Routledge.",
+    "year": 2022,
+    "why": "Current chapters by specialists on validity, classroom assessment, rating, technology, fairness and ethics. A reference for following one question into the research.",
+    "level": "deep",
+    "strand": "assessment"
+  },
+  {
+    "id": "mackey-2022-second-language-research",
+    "cite": "Mackey, A., & Gass, S. M. (2022). Second language research: Methodology and design (3rd ed.). Routledge.",
+    "year": 2022,
+    "why": "The standard first textbook on how language learning research is designed, carried out and reported. Covers quantitative, qualitative and mixed approaches with many examples.",
+    "level": "start",
+    "strand": "research"
+  },
+  {
+    "id": "brown-1988-understanding-research",
+    "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
+    "year": 1988,
+    "why": "Teaches you to read a statistical study critically, table by table, with no math background assumed. Old but still clear. By James Dean Brown of the University of Hawaiʻi at Mānoa.",
+    "level": "start",
+    "strand": "research"
+  },
+  {
+    "id": "dornyei-2007-research-methods",
+    "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.",
+    "year": 2007,
+    "why": "A balanced, readable guide to quantitative, qualitative and mixed methods, with practical advice at every stage. A book many graduate students keep within reach.",
+    "level": "next",
+    "strand": "research"
+  },
+  {
+    "id": "duff-2008-case-study-research",
+    "cite": "Duff, P. A. (2008). Case study research in applied linguistics. Lawrence Erlbaum Associates.",
+    "year": 2008,
+    "why": "Explains how to design, carry out and judge a case study, using well-known examples from the field. Clear and practical once you know the basics.",
+    "level": "next",
+    "strand": "research"
+  },
+  {
+    "id": "plonsky-2014-how-big-is-big",
+    "cite": "Plonsky, L., & Oswald, F. L. (2014). How big is \"big\"? Interpreting effect sizes in L2 research. Language Learning, 64(4), 878–912.",
+    "year": 2014,
+    "why": "Explains why effect sizes tell you more than p-values and offers benchmarks for small, medium and large effects in this field. Statistical but readable.",
+    "level": "next",
+    "strand": "research"
+  },
+  {
+    "id": "marsden-2018-replication",
+    "cite": "Marsden, E., Morgan-Short, K., Thompson, S., & Abugaber, D. (2018). Replication in second language research: Narrative and systematic reviews and recommendations for the field. Language Learning, 68(2), 321–391.",
+    "year": 2018,
+    "why": "A systematic review of how rarely studies in the field are replicated and what happens when they are, with recommendations. Long and methodological, and free to read online.",
+    "level": "deep",
+    "strand": "research",
+    "url": "https://doi.org/10.1111/lang.12286"
+  },
+  {
+    "id": "smith-2021-decolonizing-methodologies",
+    "cite": "Smith, L. T. (2021). Decolonizing methodologies: Research and Indigenous peoples (3rd ed.). Zed Books.",
+    "year": 2021,
+    "why": "A Māori scholar's account of how research has harmed Indigenous communities and how it can be done with them instead. Foundational, and theoretical in places.",
+    "level": "deep",
+    "strand": "research"
+  },
+  {
+    "id": "blake-2020-brave-new-digital-classroom",
+    "cite": "Blake, R. J., & Guillén, G. (2020). Brave new digital classroom: Technology and foreign language learning (3rd ed.). Georgetown University Press.",
+    "year": 2020,
+    "why": "A readable overview of how technology supports language learning, from online courses to social media and games. Written for teachers, with no technical background assumed.",
+    "level": "start",
+    "strand": "technology"
+  },
+  {
+    "id": "kessler-2018-future-of-language-teaching",
+    "cite": "Kessler, G. (2018). Technology and the future of language teaching. Foreign Language Annals, 51(1), 205–218.",
+    "year": 2018,
+    "why": "A short, plain overview of where classroom technology is heading and what teachers need to know. A quick first article.",
+    "level": "start",
+    "strand": "technology"
+  },
+  {
+    "id": "chun-2016-technology-in-language-use",
+    "cite": "Chun, D., Kern, R., & Smith, B. (2016). Technology in language use, language teaching, and language learning. The Modern Language Journal, 100(S1), 64–80.",
+    "year": 2016,
+    "why": "Argues that technology is never neutral and that teachers should choose tools to fit their learning goals. A widely taught overview, clear but conceptual.",
+    "level": "next",
+    "strand": "technology"
+  },
+  {
+    "id": "warschauer-1998-computers-and-language-learning",
+    "cite": "Warschauer, M., & Healey, D. (1998). Computers and language learning: An overview. Language Teaching, 31(2), 57–71.",
+    "year": 1998,
+    "why": "The classic account of computer-assisted language learning moving from drills to communication to integration. A short history that explains terms still in use.",
+    "level": "next",
+    "strand": "technology"
+  },
+  {
+    "id": "liang-2023-gpt-detectors",
+    "cite": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), Article 100779.",
+    "year": 2023,
+    "why": "A short study showing that AI-writing detectors often flag essays by non-native English writers as machine-made. Easy to follow, free to read, and directly relevant to advising.",
+    "level": "next",
+    "strand": "technology",
+    "url": "https://doi.org/10.1016/j.patter.2023.100779"
+  },
+  {
+    "id": "chapelle-2017-technology-handbook",
+    "cite": "Chapelle, C. A., & Sauro, S. (Eds.). (2017). The handbook of technology and second language teaching and learning. Wiley-Blackwell.",
+    "year": 2017,
+    "why": "Specialist chapters on each skill and each technology, from corpora to games to automated assessment. A reference for digging into one topic.",
+    "level": "deep",
+    "strand": "technology"
+  },
+  {
+    "id": "gonzalez-lloret-2014-technology-mediated-tblt",
+    "cite": "González-Lloret, M., & Ortega, L. (Eds.). (2014). Technology-mediated TBLT: Researching technology and tasks. John Benjamins.",
+    "year": 2014,
+    "why": "The volume that joined task-based teaching with technology, with studies of games, online exchange and more. Research-level. González-Lloret teaches at the University of Hawaiʻi at Mānoa.",
+    "level": "deep",
+    "strand": "technology"
+  }
+]

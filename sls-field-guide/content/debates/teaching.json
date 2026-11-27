@@ -1,0 +1,162 @@
+[
+  {
+    "id": "debate-written-corrective-feedback",
+    "strand": "teaching",
+    "question": "Does correcting errors in student writing actually improve grammatical accuracy over time?",
+    "stakes": "Writing teachers spend many hours each week marking grammar errors, and students expect it. If that marking does not change how students write next time, those hours belong to something else.",
+    "positions": [
+      {
+        "label": "Correction does not help",
+        "claim": "Grammar correction in writing classes does not make later writing more accurate. It takes time from more useful work and can push students toward simpler, safer sentences. Teachers should drop it.",
+        "evidence": "John Truscott's 1996 review found no convincing evidence that corrected students became more accurate in new writing than uncorrected ones. He argued that grammar develops in stages a red pen cannot rush. Truscott and Hsu (2008) later showed that students who fixed their errors while revising a draft were no more accurate on a fresh piece of writing.",
+        "voices": ["John Truscott"]
+      },
+      {
+        "label": "Focused correction works",
+        "claim": "Feedback on errors helps learners notice the gap between what they wrote and the accurate form. Its clearest successes come when it targets a few rule-governed features, and students want and expect it.",
+        "evidence": "Dana Ferris replied that the early studies were too few and too different to justify dropping correction. Later experiments with control groups, such as John Bitchener's on English articles, found that corrected students were more accurate in new pieces of writing weeks or months later. Kang and Han's 2015 meta-analysis found a moderate positive effect overall.",
+        "voices": ["Dana Ferris", "John Bitchener"]
+      }
+    ],
+    "whereItStands": "Truscott's strongest claim, that correction never helps, has not held up. Controlled studies and meta-analyses show that feedback, most clearly on simple, rule-based features, can improve accuracy in new writing. Truscott answers that such gains may reflect careful, conscious editing more than lasting change. The everyday case stays open: marking every error across a whole semester has thinner, mixed evidence. Whether the gains are worth the hours is a judgment the research cannot make for a teacher.",
+    "reflect": "An instructor tells you she spends six hours a week marking every grammar error in her students' essays. Would you encourage her to keep going, to mark differently, or to stop, and what would you say?",
+    "concepts": ["written-corrective-feedback", "teaching-writing-approaches", "focus-on-form", "developmental-sequences", "noticing-hypothesis"],
+    "sources": [
+      { "cite": "Truscott, J. (1996). The case against grammar correction in L2 writing classes. Language Learning, 46(2), 327–369.", "year": 1996, "kind": "article" },
+      { "cite": "Ferris, D. (1999). The case for grammar correction in L2 writing classes: A response to Truscott (1996). Journal of Second Language Writing, 8(1), 1–11.", "year": 1999, "kind": "article" },
+      { "cite": "Truscott, J., & Hsu, A. Y.-P. (2008). Error correction, revision, and learning. Journal of Second Language Writing, 17(4), 292–305.", "year": 2008, "kind": "article" },
+      { "cite": "Bitchener, J. (2008). Evidence in support of written corrective feedback. Journal of Second Language Writing, 17(2), 102–118.", "year": 2008, "kind": "article" },
+      { "cite": "Kang, E., & Han, Z. (2015). The efficacy of written corrective feedback in improving L2 written accuracy: A meta-analysis. The Modern Language Journal, 99(1), 1–18.", "year": 2015, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-tblt-vs-ppp",
+    "strand": "teaching",
+    "question": "Should courses be built around tasks, with grammar handled as needs arise, or around a planned sequence of language points?",
+    "stakes": "This is a choice about what a syllabus is a list of: things to do, or pieces of language. It shapes textbooks, teacher training and what a student's Tuesday class actually looks like.",
+    "positions": [
+      {
+        "label": "Build around tasks",
+        "claim": "People learn a language by using it to get real things done. A course should be a sequence of tasks drawn from what learners need to do, with brief attention to language when a problem comes up.",
+        "evidence": "Research on developmental sequences shows that learners acquire structures in their own order, not the order a textbook presents them, so a preset grammar sequence often teaches what learners are not ready for. A 2019 meta-analysis of task-based programs by Bryfonski and McKay reported a strong positive effect. A re-examination that its own authors joined then judged most of the included studies unsuitable, so that figure cannot carry much weight.",
+        "voices": ["Michael Long", "Rod Ellis"]
+      },
+      {
+        "label": "Present, then practice",
+        "claim": "Adults learn efficiently when a language point is explained, practiced and then used. A planned sequence makes sure the important language gets covered, and it suits large classes, few hours a week and exam syllabuses.",
+        "evidence": "Skill acquisition theory holds that knowledge you can state becomes fluent skill through practice. Norris and Ortega's 2000 meta-analysis found that explicit instruction produced large, lasting gains, though mostly on tests that favor rule knowledge. Michael Swan argued that the claims for task-based teaching rested on hypothesis more than proof, and that learners with little class time and no outside exposure cannot wait to meet what they need by chance.",
+        "voices": ["Michael Swan", "Robert DeKeyser"]
+      }
+    ],
+    "whereItStands": "Among researchers, task-based teaching has the stronger theoretical backing. Direct evidence that whole task-based programs beat others is thin: the one large meta-analysis turned out to rest mostly on unsuitable studies. In the world's classrooms and textbooks, presenting and practicing still dominates. Much current opinion sits between the two: tasks at the center, with explicit teaching before or after. No large, long-term comparison of the pure versions exists, so that question is open.",
+    "reflect": "A student is choosing between two sections of second-year Japanese. One covers a grammar point each day. The other has students plan a trip, interview a guest and write a review. Which would you recommend, and why?",
+    "concepts": ["task-based-language-teaching", "ppp-lesson-model", "focus-on-form", "skill-acquisition-theory", "developmental-sequences", "needs-analysis"],
+    "sources": [
+      { "cite": "Long, M. H. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.", "year": 2015, "kind": "book" },
+      { "cite": "Swan, M. (2005). Legislation by hypothesis: The case of task-based instruction. Applied Linguistics, 26(3), 376–401.", "year": 2005, "kind": "article" },
+      { "cite": "Ellis, R. (2009). Task-based language teaching: Sorting out the misunderstandings. International Journal of Applied Linguistics, 19(3), 221–246.", "year": 2009, "kind": "article" },
+      { "cite": "Bryfonski, L., & McKay, T. H. (2019). TBLT implementation and evaluation: A meta-analysis. Language Teaching Research, 23(5), 603–632.", "year": 2019, "kind": "article" },
+      { "cite": "Boers, F., Bryfonski, L., Faez, F., & McKay, T. (2021). A call for cautious interpretation of meta-analytic reviews. Studies in Second Language Acquisition, 43(1), 2–24.", "year": 2021, "kind": "article" },
+      { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-recasts-vs-prompts",
+    "strand": "teaching",
+    "question": "Is it more effective to correct spoken errors by reformulating them for the learner (recasts) or by pushing the learner to self-correct (prompts)?",
+    "stakes": "A teacher hears dozens of spoken errors an hour and has about a second to decide what to do with each one. The choice affects whether the learner even registers that a correction happened.",
+    "positions": [
+      {
+        "label": "Prompts",
+        "claim": "Holding back the correct form and pushing the learner to fix the error works better. The correction is unmistakable, and the learner practices retrieving a form they already partly know.",
+        "evidence": "Lyster and Ranta (1997) found that recasts were the most common feedback in Canadian French immersion classes but the least likely to get a response, since students could hear them as agreement with what they meant. Lyster and Saito's 2010 meta-analysis of classroom studies found that prompts produced larger gains than recasts.",
+        "voices": ["Roy Lyster", "Leila Ranta"]
+      },
+      {
+        "label": "Recasts",
+        "claim": "Saying the learner's sentence back correctly supplies the right form while the meaning is fresh, so the learner can compare the two without the conversation stopping. Unlike a prompt, a recast can offer a form the learner does not yet know.",
+        "evidence": "Mackey and Philp (1998) found that recasts helped learners who were developmentally ready to move forward in forming English questions, even when they did not repeat the correction. So an immediate response is a poor measure of learning. Goo and Mackey (2013) argued that comparisons favoring prompts were uneven, because prompt groups often received extra instruction and more chances to produce the form.",
+        "voices": ["Michael Long", "Alison Mackey"]
+      }
+    ],
+    "whereItStands": "Both work, and either beats ignoring errors. Several meta-analyses agree on that much. In classroom studies prompts tend to show larger effects. Recasts do well one-on-one, and when they are short and stressed enough to be noticed. The question has shifted from which is better to which fits: prompts for forms a learner half knows, recasts for forms they have never met. Neither camp now argues for relying on one type alone.",
+    "reflect": "A beginning Korean learner uses the wrong verb ending, one the class studied last week. Should the teacher say the correct sentence back, or pause and let the learner try again? What would change your answer?",
+    "concepts": ["oral-corrective-feedback", "interaction-hypothesis", "noticing-hypothesis", "output-hypothesis", "focus-on-form", "immersion-education"],
+    "sources": [
+      { "cite": "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake: Negotiation of form in communicative classrooms. Studies in Second Language Acquisition, 19(1), 37–66.", "year": 1997, "kind": "article" },
+      { "cite": "Mackey, A., & Philp, J. (1998). Conversational interaction and second language development: Recasts, responses, and red herrings? The Modern Language Journal, 82(3), 338–356.", "year": 1998, "kind": "article" },
+      { "cite": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302.", "year": 2010, "kind": "article" },
+      { "cite": "Li, S. (2010). The effectiveness of corrective feedback in SLA: A meta-analysis. Language Learning, 60(2), 309–365.", "year": 2010, "kind": "article" },
+      { "cite": "Goo, J., & Mackey, A. (2013). The case against the case against recasts. Studies in Second Language Acquisition, 35(1), 127–165.", "year": 2013, "kind": "article" },
+      { "cite": "Lyster, R., & Ranta, L. (2013). Counterpoint piece: The case for variety in corrective feedback research. Studies in Second Language Acquisition, 35(1), 167–184.", "year": 2013, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-target-language-only",
+    "strand": "teaching",
+    "question": "Should the classroom be a target-language-only space, or should learners' other languages be used deliberately?",
+    "stakes": "Many programs treat any use of students' own language as a lapse. If the rule is right, relaxing it wastes scarce exposure. If it is wrong, learners are being denied their best tool for understanding.",
+    "positions": [
+      {
+        "label": "Maximize the target language",
+        "claim": "For most learners the classroom is the only place they hear the language. Running the whole lesson in it, including instructions and small talk, gives the most input and shows that the language is for real communication.",
+        "evidence": "Learning depends on large amounts of input and interaction, and class hours are few. Observation studies find that how much teachers use the target language varies enormously. Miles Turnbull warned that once own-language use is licensed, it tends to grow. ACTFL, the main U.S. association of language teachers, recommends that 90 percent or more of class time be in the target language.",
+        "voices": ["Miles Turnbull"]
+      },
+      {
+        "label": "Use learners' languages on purpose",
+        "claim": "Learners already link the new language to the ones they know. Planned use of those languages, for explaining, comparing and checking meaning, speeds learning. The monolingual rule was inherited from the Direct Method over a century ago and was never properly tested.",
+        "evidence": "Vivian Cook argued that a learner's languages are connected in the mind, so banning one from the room does not ban it from the head. Studies of pair work find that learners use their own language to manage tasks and solve language problems. In a vocabulary experiment, Laufer and Girsai (2008) found that translation and comparison beat meaning-focused practice alone.",
+        "voices": ["Vivian Cook", "Guy Cook", "Jim Cummins"]
+      }
+    ],
+    "whereItStands": "Among researchers the strict ban has few defenders left. The common position is what Ernesto Macaro calls optimal use: mostly target language, with learners' own languages used briefly and for a reason. No study tells us where the line falls. Context matters too. In a Hawaiian immersion school, protecting time for an endangered language is a different argument from the one in a university Spanish class.",
+    "reflect": "A new Spanish instructor proudly tells you she never speaks a word of English in class. A student from that section tells you she is lost and wants to drop. What would you say to each of them?",
+    "concepts": ["l1-use-in-the-classroom", "translanguaging", "monitor-model", "crosslinguistic-influence", "monolingual-bias-multicompetence", "code-switching"],
+    "sources": [
+      { "cite": "Cook, V. (2001). Using the first language in the classroom. The Canadian Modern Language Review, 57(3), 402–423.", "year": 2001, "kind": "article" },
+      { "cite": "Turnbull, M. (2001). There is a role for the L1 in second and foreign language teaching, but…. The Canadian Modern Language Review, 57(4), 531–540.", "year": 2001, "kind": "article" },
+      { "cite": "Macaro, E. (2001). Analysing student teachers' codeswitching in foreign language classrooms: Theories and decision making. The Modern Language Journal, 85(4), 531–548.", "year": 2001, "kind": "article" },
+      { "cite": "Cummins, J. (2007). Rethinking monolingual instructional strategies in multilingual classrooms. Canadian Journal of Applied Linguistics, 10(2), 221–240.", "year": 2007, "kind": "article" },
+      { "cite": "Laufer, B., & Girsai, N. (2008). Form-focused instruction in second language vocabulary learning: A case for contrastive analysis and translation. Applied Linguistics, 29(4), 694–716.", "year": 2008, "kind": "article" },
+      { "cite": "Hall, G., & Cook, G. (2012). Own-language use in language teaching and learning. Language Teaching, 45(3), 271–308.", "year": 2012, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-critical-pedagogy-neutrality",
+    "strand": "teaching",
+    "question": "Should language teachers take up social and political issues in class, or is that an imposition on learners who came to learn a language?",
+    "stakes": "Language classes are full of topics: family, work, housing, travel. Someone chooses them. Students, parents, administrators and lawmakers all have views on whether a language teacher should raise questions of power and fairness.",
+    "positions": [
+      {
+        "label": "Teaching is never neutral",
+        "claim": "Every choice of topic, textbook and language variety carries values, so a class that avoids hard issues quietly teaches acceptance of things as they are. Language learners should gain the words to name and change their own circumstances.",
+        "evidence": "Drawing on Paulo Freire's literacy work, teachers such as Elsa Auerbach built adult immigrant classes around problems students brought in, like housing and work. Sarah Benesch described students in an academic English class using it to negotiate the demands of a linked lecture course. Studies of global English textbooks find that publishers steer away from contentious topics, which is itself a choice.",
+        "voices": ["Graham Crookes", "Sarah Benesch", "Alastair Pennycook"]
+      },
+      {
+        "label": "Serve the learner's goals",
+        "claim": "Students enroll, often at real cost, to gain the language they need for study and work. A teacher who sets a political agenda is using a captive audience and the power of the grade, however good the intentions.",
+        "evidence": "Learners in academic and workplace programs mostly enroll for study and job goals. Terry Santos described second language writing teaching as pragmatic by tradition, aimed at what students need for their courses, and later defended that aim. Desmond Allison argued that critics had painted pragmatic teachers with too broad a brush. And because the teacher grades, students may perform agreement instead of thinking freely, which defeats the critical aim.",
+        "voices": ["Terry Santos", "Desmond Allison"]
+      },
+      {
+        "label": "Critical pragmatism",
+        "claim": "Teach the forms of language that open doors, and also invite students to ask why those forms hold power. Access and critique belong in the same lesson, and students decide what to do with both.",
+        "evidence": "Alastair Pennycook, borrowing the terms from Cleo Cherryholmes, separated critical pragmatism from vulgar pragmatism, which teaches the norms without ever examining them. Nigel Harwood and Gregory Hadley applied the idea to academic writing: use a corpus (a large searchable collection of real texts) to show students what published writers in their field do, then discuss where a writer may follow or flout the convention.",
+        "voices": ["Nigel Harwood", "Gregory Hadley"]
+      }
+    ],
+    "whereItStands": "This is mostly a debate about purposes, so evidence alone cannot settle it. Few scholars now claim that teaching is value-free. The live disagreement is over what follows from that. Much practice sits in the middle: topics drawn from learners' lives, with positions invited and never required. There is little research on whether critical approaches change language outcomes in either direction, and local laws and institutional rules limit what teachers may do.",
+    "reflect": "An instructor in an English class for international students plans a unit on accent discrimination in hiring. One student says he just wants to pass the TOEFL. Is the unit serving him? What would you tell the instructor?",
+    "concepts": ["critical-language-pedagogy", "critical-applied-linguistics", "needs-analysis", "english-for-specific-purposes", "materials-and-authenticity", "accent-bias-linguistic-discrimination"],
+    "sources": [
+      { "cite": "Santos, T. (1992). Ideology in composition: L1 and ESL. Journal of Second Language Writing, 1(1), 1–15.", "year": 1992, "kind": "article" },
+      { "cite": "Allison, D. (1996). Pragmatist discourse and English for academic purposes. English for Specific Purposes, 15(2), 85–103.", "year": 1996, "kind": "article" },
+      { "cite": "Pennycook, A. (1997). Vulgar pragmatism, critical pragmatism, and EAP. English for Specific Purposes, 16(4), 253–269.", "year": 1997, "kind": "article" },
+      { "cite": "Benesch, S. (2001). Critical English for academic purposes: Theory, politics, and practice. Lawrence Erlbaum.", "year": 2001, "kind": "book" },
+      { "cite": "Harwood, N., & Hadley, G. (2004). Demystifying institutional practices: Critical pragmatism and the teaching of academic writing. English for Specific Purposes, 23(4), 355–377.", "year": 2004, "kind": "article" },
+      { "cite": "Crookes, G. V. (2013). Critical ELT in action: Foundations, promises, praxis. Routledge.", "year": 2013, "kind": "book" }
+    ]
+  }
+]

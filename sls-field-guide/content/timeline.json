@@ -1,0 +1,754 @@
+[
+  {
+    "id": "1878-berlitz-school",
+    "year": 1878,
+    "title": "Berlitz opens his first school",
+    "detail": "Maximilian Berlitz opens his first language school in Providence, Rhode Island. Its teachers use only the target language, with no translation and no grammar lectures. This commercial version of the Direct Method makes the target-language-only classroom familiar worldwide.",
+    "strand": "teaching",
+    "concepts": ["l1-use-in-the-classroom", "grammar-translation-method"]
+  },
+  {
+    "id": "1882-vietor-reform-movement",
+    "year": 1882,
+    "title": "Viëtor launches the Reform Movement",
+    "detail": "Wilhelm Viëtor's pamphlet 'Der Sprachunterricht muss umkehren!' (Language teaching must start afresh) attacks grammar-translation teaching. It helps launch the Reform Movement, which puts speech, phonetics and connected texts ahead of memorized rules and word lists.",
+    "strand": "teaching",
+    "concepts": ["grammar-translation-method"]
+  },
+  {
+    "id": "1886-international-phonetic-association",
+    "year": 1886,
+    "title": "International Phonetic Association founded",
+    "detail": "Language teachers led by Paul Passy found in Paris what becomes the International Phonetic Association. Its alphabet gives each speech sound its own symbol, a tool still used to teach pronunciation and to describe any language.",
+    "strand": "system",
+    "concepts": ["articulatory-phonetics-and-ipa"]
+  },
+  {
+    "id": "1896-english-only-schools-hawaii",
+    "year": 1896,
+    "title": "English made the language of Hawaiʻi's schools",
+    "detail": "A law of the Republic of Hawaiʻi makes English the medium of instruction in all public and private schools. Schools teaching in Hawaiian lose recognition, and over the following generations few children grow up speaking Hawaiian. Later revitalization work starts from this loss.",
+    "strand": "society",
+    "concepts": ["language-policy-planning", "language-maintenance-shift", "hawaiian-language-revitalization"]
+  },
+  {
+    "id": "1913-cambridge-proficiency-exam",
+    "year": 1913,
+    "title": "First Cambridge English proficiency exam",
+    "detail": "The University of Cambridge examinations board offers its first Certificate of Proficiency in English. Still running (now called C2 Proficiency), it is the oldest of the large English exams. The first sitting took 12 hours and included translation, dictation and phonetic transcription.",
+    "strand": "assessment",
+    "concepts": ["standardized-proficiency-tests", "test-purposes"]
+  },
+  {
+    "id": "1916-modern-language-journal",
+    "year": 1916,
+    "title": "The Modern Language Journal begins",
+    "detail": "The Modern Language Journal begins publication in the United States, an early journal devoted to the teaching of modern languages. It grows into a leading research journal and later hosts turning points such as the Firth and Wagner debate.",
+    "strand": "research",
+    "concepts": []
+  },
+  {
+    "id": "1924-english-standard-schools",
+    "year": 1924,
+    "title": "English Standard schools open in Hawaiʻi",
+    "detail": "Hawaiʻi's public school system opens its first English Standard school. Children are admitted by an oral English test, which in practice separates Pidgin-speaking local children from mostly white, English-speaking ones. The system lasts until 1960.",
+    "strand": "society",
+    "concepts": ["pidgin-in-hawaii-schools", "standard-language-ideology", "accent-bias-linguistic-discrimination"]
+  },
+  {
+    "id": "1933-bloomfield-language",
+    "year": 1933,
+    "title": "Bloomfield's Language",
+    "detail": "Leonard Bloomfield's book Language sets out American structural linguistics: describe each language from observed speech, on its own terms. Paired with behaviorist psychology, this approach later supplies the linguistic basis of the Audiolingual Method.",
+    "strand": "system",
+    "concepts": ["descriptive-vs-prescriptive-grammar", "audiolingual-method"]
+  },
+  {
+    "id": "1941-michigan-english-language-institute",
+    "year": 1941,
+    "title": "Fries founds the Michigan English Language Institute",
+    "detail": "Charles Fries founds the English Language Institute at the University of Michigan. Its courses, built on a linguistic description of English and intensive oral pattern practice, become a model for the Audiolingual Method and for university English programs elsewhere.",
+    "strand": "teaching",
+    "concepts": ["audiolingual-method"]
+  },
+  {
+    "id": "1948-language-learning-journal",
+    "year": 1948,
+    "title": "Language Learning, a journal of applied linguistics",
+    "detail": "Researchers at the University of Michigan start Language Learning, subtitled 'A Quarterly Journal of Applied Linguistics'. It is believed to be the first journal to carry the term applied linguistics in its title, and it remains a top venue for second language research.",
+    "strand": "research",
+    "concepts": []
+  },
+  {
+    "id": "1957-lado-linguistics-across-cultures",
+    "year": 1957,
+    "title": "Lado's Linguistics Across Cultures",
+    "detail": "Robert Lado's Linguistics Across Cultures argues that comparing a learner's first language with the target language predicts what will be hard. This Contrastive Analysis Hypothesis guides materials for a decade, until studies show that many errors do not come from the first language.",
+    "strand": "learning",
+    "concepts": ["behaviorism-contrastive-analysis", "crosslinguistic-influence"]
+  },
+  {
+    "id": "1957-syntactic-structures",
+    "year": 1957,
+    "title": "Chomsky's Syntactic Structures",
+    "detail": "Noam Chomsky's Syntactic Structures treats grammar as a system of rules that can generate endless new sentences. It turns linguistics toward the speaker's mental knowledge and prepares the later claim that humans are born ready for language.",
+    "strand": "system",
+    "concepts": ["constituency-and-phrase-structure", "innatism-universal-grammar"]
+  },
+  {
+    "id": "1958-national-defense-education-act",
+    "year": 1958,
+    "title": "National Defense Education Act",
+    "detail": "After Sputnik, the U.S. Congress passes the National Defense Education Act. It pays for foreign language teaching, teacher institutes and language laboratories, and spreads the Audiolingual Method, with its drills and dialogues, through American schools.",
+    "strand": "teaching",
+    "concepts": ["audiolingual-method"]
+  },
+  {
+    "id": "1958-uh-english-language-institute",
+    "year": 1958,
+    "title": "English Language Institute opens at the University of Hawaiʻi",
+    "detail": "The University of Hawaiʻi establishes its English Language Institute, with Charles Hockett as first director. Its two goals, teaching English to international students and training teachers of English, are the seed of today's Department of Second Language Studies.",
+    "strand": "teaching",
+    "concepts": ["teaching-contexts-esl-efl", "english-for-specific-purposes"]
+  },
+  {
+    "id": "1959-chomsky-reviews-skinner",
+    "year": 1959,
+    "title": "Chomsky reviews Skinner's Verbal Behavior",
+    "detail": "Chomsky's review of B. F. Skinner's Verbal Behavior argues that habit formation cannot explain how children produce sentences they have never heard. It weakens behaviorism in language study and, in time, the drill-based teaching built on it.",
+    "strand": "learning",
+    "concepts": ["behaviorism-contrastive-analysis", "innatism-universal-grammar"]
+  },
+  {
+    "id": "1959-gardner-lambert-motivation",
+    "year": 1959,
+    "title": "Gardner and Lambert measure motivation",
+    "detail": "Robert Gardner and Wallace Lambert study Montreal high school students learning French and find that attitudes and motivation predict success separately from aptitude. The study founds second language motivation research and the contrast between integrative and instrumental motives.",
+    "strand": "learner",
+    "concepts": ["socio-educational-model-motivation", "individual-differences"]
+  },
+  {
+    "id": "1960-plato",
+    "year": 1960,
+    "title": "PLATO and the start of CALL",
+    "detail": "The University of Illinois starts PLATO, an early computer-based teaching system that later delivers language lessons, including Russian. Histories of computer-assisted language learning (CALL) usually begin here, with the computer as a patient drill tutor.",
+    "strand": "technology",
+    "concepts": ["call-history-phases", "tutor-tool-framework"]
+  },
+  {
+    "id": "1961-lado-language-testing",
+    "year": 1961,
+    "title": "Lado's Language Testing",
+    "detail": "Robert Lado's Language Testing becomes the founding textbook of modern language testing. It promotes discrete-point tests, which check one sound, word or grammar point per item, and sets the scientific style that later performance-based testing reacts against.",
+    "strand": "assessment",
+    "concepts": ["discrete-point-vs-integrative-testing"]
+  },
+  {
+    "id": "1964-toefl",
+    "year": 1964,
+    "title": "TOEFL first administered",
+    "detail": "The Test of English as a Foreign Language (TOEFL) is given for the first time. It becomes the standard English requirement for international students at North American universities, and each later redesign mirrors the field's changing view of what language ability is.",
+    "strand": "assessment",
+    "concepts": ["standardized-proficiency-tests", "discrete-point-vs-integrative-testing"]
+  },
+  {
+    "id": "1964-aila-founded",
+    "year": 1964,
+    "title": "AILA founded",
+    "detail": "The International Association of Applied Linguistics (AILA, from its French name) is founded at a meeting in Nancy, France. It gives applied linguistics an international body and a regular world congress.",
+    "strand": "research",
+    "concepts": []
+  },
+  {
+    "id": "1965-st-lambert-immersion",
+    "year": 1965,
+    "title": "French immersion begins in St. Lambert",
+    "detail": "At the urging of English-speaking parents, a school in St. Lambert, Quebec, starts a kindergarten taught in French. Research on the program shows that children gain strong French with no cost to their English or school subjects, and immersion spreads worldwide.",
+    "strand": "multilingual",
+    "concepts": ["immersion-education", "additive-subtractive-bilingualism", "bilingual-education-models"]
+  },
+  {
+    "id": "1966-tesol-founded",
+    "year": 1966,
+    "title": "TESOL founded",
+    "detail": "Teachers of English to Speakers of Other Languages (TESOL) is founded in the United States as a professional association for English language teachers at every level. Its journal, TESOL Quarterly, follows a year later.",
+    "strand": "teaching",
+    "concepts": ["teaching-contexts-esl-efl"]
+  },
+  {
+    "id": "1966-labov-new-york-city",
+    "year": 1966,
+    "title": "Labov's New York City study",
+    "detail": "William Labov's The Social Stratification of English in New York City shows that pronunciation varies in orderly ways with social class and with how carefully people are speaking. It establishes variationist sociolinguistics: variation is patterned, not sloppy.",
+    "strand": "society",
+    "concepts": ["language-variation", "language-attitudes-prestige"]
+  },
+  {
+    "id": "1967-corder-learner-errors",
+    "year": 1967,
+    "title": "Corder on the significance of errors",
+    "detail": "S. Pit Corder's article 'The significance of learner's errors' argues that errors are not bad habits. They are evidence of a learner's developing system and of the strategies used to build it. Error analysis and interlanguage research grow from this.",
+    "strand": "learning",
+    "concepts": ["error-analysis", "interlanguage"]
+  },
+  {
+    "id": "1967-lenneberg-critical-period",
+    "year": 1967,
+    "title": "Lenneberg proposes a critical period",
+    "detail": "Eric Lenneberg's Biological Foundations of Language proposes that language is acquired most readily between early childhood and puberty, while the brain is still maturing. The Critical Period Hypothesis has framed research on age and language learning ever since.",
+    "strand": "learner",
+    "concepts": ["critical-period-hypothesis"]
+  },
+  {
+    "id": "1968-bilingual-education-act",
+    "year": 1968,
+    "title": "U.S. Bilingual Education Act",
+    "detail": "The U.S. Bilingual Education Act (Title VII of the Elementary and Secondary Education Act) provides the first federal funding for programs serving children who are still learning English. Bilingual schooling becomes a national policy question for the next three decades.",
+    "strand": "multilingual",
+    "concepts": ["us-bilingual-education-policy", "bilingual-education-models"]
+  },
+  {
+    "id": "1968-department-of-esl-hawaii",
+    "year": 1968,
+    "title": "First Department of English as a Second Language",
+    "detail": "The University of Hawaiʻi creates the Department of English as a Second Language, in existence from July 1. The department's own history calls it the first such department in the United States. Language teaching gains standing as a field of study in its own right.",
+    "strand": "teaching",
+    "concepts": ["teaching-contexts-esl-efl"]
+  },
+  {
+    "id": "1972-interlanguage",
+    "year": 1972,
+    "title": "Selinker names interlanguage",
+    "detail": "Larry Selinker's article 'Interlanguage' names the learner's own evolving system, which is neither the first language nor the target language. It also introduces fossilization, the tendency for some forms to stop developing. Learner language becomes a thing to study in itself.",
+    "strand": "learning",
+    "concepts": ["interlanguage", "fossilization"]
+  },
+  {
+    "id": "1972-communicative-competence",
+    "year": 1972,
+    "title": "Hymes on communicative competence",
+    "detail": "Dell Hymes's paper 'On communicative competence' is published. Knowing a language, he argues, includes knowing what is appropriate to say, to whom, and when. The idea becomes the stated goal of Communicative Language Teaching.",
+    "strand": "teaching",
+    "concepts": ["communicative-competence", "communicative-language-teaching"]
+  },
+  {
+    "id": "1974-lau-v-nichols",
+    "year": 1974,
+    "title": "Lau v. Nichols",
+    "detail": "In Lau v. Nichols, the U.S. Supreme Court rules that San Francisco schools violated the Civil Rights Act by teaching Chinese-speaking children only in English with no support. Giving every child the same lessons is not equal treatment if some cannot understand them.",
+    "strand": "multilingual",
+    "concepts": ["us-bilingual-education-policy", "english-learner-labels"]
+  },
+  {
+    "id": "1974-turn-taking",
+    "year": 1974,
+    "title": "The turn-taking paper",
+    "detail": "Harvey Sacks, Emanuel Schegloff and Gail Jefferson publish their account of how speakers manage turns in conversation. It becomes the core paper of conversation analysis, later used to study classroom talk and what learners can do in interaction.",
+    "strand": "system",
+    "concepts": ["conversation-analysis-turn-taking", "ca-sla-interactional-competence"]
+  },
+  {
+    "id": "1975-good-language-learner",
+    "year": 1975,
+    "title": "The 'good language learner'",
+    "detail": "Joan Rubin's article 'What the \"good language learner\" can teach us' lists what successful learners seem to do, such as guessing, practicing and monitoring their own speech. It opens decades of work on learning strategies, a construct later criticized as fuzzy.",
+    "strand": "learner",
+    "concepts": ["language-learning-strategies"]
+  },
+  {
+    "id": "1978-mind-in-society",
+    "year": 1978,
+    "title": "Vygotsky's Mind in Society in English",
+    "detail": "Mind in Society, an edited English translation of Lev Vygotsky's writings, reaches a wide readership. Its ideas, that learning happens first between people and that help within the zone of proximal development moves learners forward, later ground Sociocultural Theory in second language research.",
+    "strand": "learning",
+    "concepts": ["sociocultural-theory", "zpd-scaffolding"]
+  },
+  {
+    "id": "1978-politeness-theory",
+    "year": 1978,
+    "title": "Brown and Levinson's politeness theory",
+    "detail": "Penelope Brown and Stephen Levinson publish their theory of politeness, built on face, the public self-image people protect in interaction. It becomes the standard framework for comparing requests, refusals and apologies across languages, and a target for critics of its universal claims.",
+    "strand": "system",
+    "concepts": ["politeness-and-face", "speech-acts"]
+  },
+  {
+    "id": "1978-hawaiian-official-language",
+    "year": 1978,
+    "title": "Hawaiian becomes an official state language",
+    "detail": "Hawaiʻi's Constitutional Convention proposes, and voters approve, amendments making Hawaiian an official language of the state alongside English and requiring the state to promote the study of Hawaiian language, culture and history. Later revitalization work gains a legal footing.",
+    "strand": "multilingual",
+    "concepts": ["hawaiian-language-revitalization", "indigenous-language-rights-policy", "language-policy-planning"]
+  },
+  {
+    "id": "1979-ann-arbor-decision",
+    "year": 1979,
+    "title": "The Ann Arbor 'Black English' decision",
+    "detail": "In the Ann Arbor 'Black English' case, a federal judge orders a Michigan school district to take African American children's home language into account when teaching them to read. A court recognizes that a stigmatized variety is systematic.",
+    "strand": "society",
+    "concepts": ["difference-not-deficit", "language-variation"]
+  },
+  {
+    "id": "1979-bics-calp",
+    "year": 1979,
+    "title": "Cummins introduces BICS and CALP",
+    "detail": "Jim Cummins distinguishes everyday conversational fluency (BICS) from the academic language of schooling (CALP), which takes far longer to develop. The distinction warns schools not to withdraw support once a child sounds fluent, and it draws lasting debate.",
+    "strand": "multilingual",
+    "concepts": ["bics-calp", "linguistic-interdependence-cup"]
+  },
+  {
+    "id": "1979-belmont-report",
+    "year": 1979,
+    "title": "The Belmont Report",
+    "detail": "The Belmont Report sets out three principles for U.S. research with human participants: respect for persons, beneficence and justice. They underlie informed consent and the review by institutional review boards (IRBs) that studies of language learners must pass.",
+    "strand": "research",
+    "concepts": ["research-ethics"]
+  },
+  {
+    "id": "1982-krashen-principles-and-practice",
+    "year": 1982,
+    "title": "Krashen's Principles and Practice",
+    "detail": "Stephen Krashen's Principles and Practice in Second Language Acquisition presents his five hypotheses, including the claim that languages are acquired by understanding messages slightly beyond one's current level. Hugely influential with teachers, it draws heavy criticism from researchers.",
+    "strand": "learning",
+    "concepts": ["monitor-model"]
+  },
+  {
+    "id": "1983-negotiation-for-meaning",
+    "year": 1983,
+    "title": "Long on negotiation for meaning",
+    "detail": "Michael Long shows that when native and non-native speakers talk, they repair breakdowns with clarification requests and comprehension checks. He argues that this negotiation makes input comprehensible, the core of the Interaction Hypothesis. Long spent over 20 years at the University of Hawaiʻi.",
+    "strand": "learning",
+    "concepts": ["interaction-hypothesis"]
+  },
+  {
+    "id": "1983-aha-punana-leo",
+    "year": 1983,
+    "title": "ʻAha Pūnana Leo founded",
+    "detail": "Hawaiian language educators found ʻAha Pūnana Leo to run preschools taught entirely in Hawaiian, modeled on Māori language nests. The first opens in Kekaha, Kauaʻi, in 1984. The movement becomes a world model for language revitalization through schooling.",
+    "strand": "multilingual",
+    "concepts": ["hawaiian-language-revitalization", "language-revitalization-approaches", "immersion-education"]
+  },
+  {
+    "id": "1985-output-hypothesis",
+    "year": 1985,
+    "title": "Swain's Output Hypothesis",
+    "detail": "Merrill Swain observes that Canadian immersion students understand French very well but still speak it inaccurately after years of input. She proposes that learners also need to produce language, since having to make themselves understood precisely pushes them to work out the grammar.",
+    "strand": "learning",
+    "concepts": ["output-hypothesis", "immersion-education"]
+  },
+  {
+    "id": "1985-three-circles",
+    "year": 1985,
+    "title": "Kachru's Three Circles of English",
+    "detail": "Braj Kachru describes world English as three circles: an Inner Circle of traditional native-speaker countries, an Outer Circle where English has official roles (India, Nigeria), and an Expanding Circle where it is a foreign language. The model legitimizes varieties beyond British and American English.",
+    "strand": "society",
+    "concepts": ["world-englishes-three-circles"]
+  },
+  {
+    "id": "1986-foreign-language-anxiety",
+    "year": 1986,
+    "title": "Foreign language anxiety defined",
+    "detail": "Elaine Horwitz, Michael Horwitz and Joann Cope define foreign language classroom anxiety as a specific kind of anxiety, distinct from general nervousness, and publish a scale to measure it. Learners' feelings become a measurable research topic.",
+    "strand": "learner",
+    "concepts": ["foreign-language-anxiety"]
+  },
+  {
+    "id": "1986-actfl-proficiency-guidelines",
+    "year": 1986,
+    "title": "ACTFL Proficiency Guidelines",
+    "detail": "The American Council on the Teaching of Foreign Languages (ACTFL) issues its Proficiency Guidelines in final form, after a provisional 1982 version based on the U.S. government's rating scale. Describing what learners can do at Novice, Intermediate, Advanced and Superior levels, they reshape American language curricula and testing.",
+    "strand": "assessment",
+    "concepts": ["proficiency-frameworks-actfl-cefr"]
+  },
+  {
+    "id": "1987-kula-kaiapuni",
+    "year": 1987,
+    "title": "Hawaiian immersion begins in public schools",
+    "detail": "A year after the legislature lifts the ban on teaching in Hawaiian, the state opens pilot Hawaiian immersion classes at two public schools: Keaukaha on Hawaiʻi Island and Waiau on Oʻahu. The program, Ka Papahana Kaiapuni, grows to cover kindergarten through grade 12.",
+    "strand": "multilingual",
+    "concepts": ["hawaiian-language-revitalization", "immersion-education"]
+  },
+  {
+    "id": "1987-pidgin-board-of-education",
+    "year": 1987,
+    "title": "Hawaiʻi debates banning Pidgin in class",
+    "detail": "The Hawaiʻi Board of Education moves to make standard English the only language of the classroom. Widespread public opposition, including testimony from university language scholars, defeats the attempt to ban Pidgin. The episode makes language discrimination a public issue in Hawaiʻi.",
+    "strand": "society",
+    "concepts": ["pidgin-in-hawaii-schools", "standard-language-ideology"]
+  },
+  {
+    "id": "1987-cobuild-dictionary",
+    "year": 1987,
+    "title": "COBUILD, the first corpus-based dictionary",
+    "detail": "The Collins COBUILD English Language Dictionary, led by John Sinclair at the University of Birmingham, is the first learner's dictionary built from a computer corpus of real usage. It shows that frequency and typical word combinations can be measured, not guessed.",
+    "strand": "technology",
+    "concepts": ["corpus-basics", "formulaic-language-and-collocation"]
+  },
+  {
+    "id": "1988-second-language-classrooms",
+    "year": 1988,
+    "title": "Chaudron's Second Language Classrooms",
+    "detail": "Craig Chaudron of the University of Hawaiʻi publishes Second Language Classrooms: Research on Teaching and Learning. It gathers what systematic observation had shown about teacher talk, questions, feedback and learner behavior, and raises the standard for classroom research.",
+    "strand": "research",
+    "concepts": ["classroom-observation-research", "classroom-interaction-irf"]
+  },
+  {
+    "id": "1989-ielts",
+    "year": 1989,
+    "title": "IELTS launched",
+    "detail": "The International English Language Testing System (IELTS) is launched by the British Council, Cambridge and Australian partners. With a face-to-face speaking interview and extended writing, it becomes TOEFL's main rival for university admission and migration.",
+    "strand": "assessment",
+    "concepts": ["standardized-proficiency-tests", "performance-assessment"]
+  },
+  {
+    "id": "1989-messick-validity",
+    "year": 1989,
+    "title": "Messick redefines validity",
+    "detail": "Samuel Messick's chapter 'Validity' redefines validity as one overall judgment about whether the interpretations and uses of test scores are justified, including their social consequences. Validity becomes a property of how scores are used, not of the test itself.",
+    "strand": "assessment",
+    "concepts": ["validity", "washback"]
+  },
+  {
+    "id": "1989-johnson-newport",
+    "year": 1989,
+    "title": "Johnson and Newport's age of arrival study",
+    "detail": "Jacqueline Johnson and Elissa Newport test Chinese and Korean speakers who arrived in the United States at different ages. Those who came as young children score like native speakers on English grammar, and scores fall with later arrival. It becomes the reference point for critical period debates.",
+    "strand": "learner",
+    "concepts": ["critical-period-hypothesis", "age-rate-vs-attainment"]
+  },
+  {
+    "id": "1990-noticing-hypothesis",
+    "year": 1990,
+    "title": "Schmidt's Noticing Hypothesis",
+    "detail": "Richard Schmidt of the University of Hawaiʻi publishes 'The role of consciousness in second language learning'. He argues that learners take in only what they consciously notice in the input, which gives teachers a reason to direct attention to form.",
+    "strand": "learning",
+    "concepts": ["noticing-hypothesis", "implicit-explicit-knowledge"]
+  },
+  {
+    "id": "1990-native-american-languages-act",
+    "year": 1990,
+    "title": "Native American Languages Act",
+    "detail": "The U.S. Native American Languages Act declares it national policy to preserve, protect and promote the rights of Native Americans, including Native Hawaiians, to use and develop their languages. It reverses a long official stance of suppression.",
+    "strand": "multilingual",
+    "concepts": ["indigenous-language-rights-policy", "language-endangerment"]
+  },
+  {
+    "id": "1990-national-foreign-language-resource-center",
+    "year": 1990,
+    "title": "National Foreign Language Resource Center funded",
+    "detail": "The University of Hawaiʻi receives one of the first three federal Language Resource Center grants, creating the National Foreign Language Resource Center. It supports research, teaching materials, summer institutes for teachers and open-access journals.",
+    "strand": "teaching",
+    "concepts": ["materials-and-authenticity"]
+  },
+  {
+    "id": "1990-genre-analysis",
+    "year": 1990,
+    "title": "Swales's Genre Analysis",
+    "detail": "John Swales's Genre Analysis shows that academic texts follow recognizable moves, such as the way research article introductions create a space for the study. It gives teachers of academic and professional English a concrete way to teach writing.",
+    "strand": "system",
+    "concepts": ["genre-and-register", "english-for-specific-purposes"]
+  },
+  {
+    "id": "1991-focus-on-form",
+    "year": 1991,
+    "title": "Long sets out focus on form",
+    "detail": "Michael Long's chapter 'Focus on form: A design feature in language teaching methodology' argues for drawing learners' attention briefly to a language feature when it comes up during meaningful communication. He contrasts this with focus on forms, the teaching of grammar points one at a time.",
+    "strand": "teaching",
+    "concepts": ["focus-on-form", "task-based-language-teaching"]
+  },
+  {
+    "id": "1991-world-wide-web",
+    "year": 1991,
+    "title": "The World Wide Web goes public",
+    "detail": "Tim Berners-Lee's World Wide Web becomes publicly available. Over the next decade it gives learners authentic texts, audio and partners anywhere, and shifts computer-assisted language learning from drill programs toward communication and online exchange.",
+    "strand": "technology",
+    "concepts": ["call-history-phases", "cmc-modes", "telecollaboration-virtual-exchange"]
+  },
+  {
+    "id": "1992-linguistic-imperialism",
+    "year": 1992,
+    "title": "Phillipson's Linguistic Imperialism",
+    "detail": "Robert Phillipson's Linguistic Imperialism argues that the global spread of English has been actively promoted in ways that serve powerful countries and disadvantage other languages. The book makes English teaching examine its politics. Critics answer that people also choose English for their own ends.",
+    "strand": "society",
+    "concepts": ["linguistic-imperialism"]
+  },
+  {
+    "id": "1993-does-washback-exist",
+    "year": 1993,
+    "title": "'Does washback exist?'",
+    "detail": "Charles Alderson and Dianne Wall ask 'Does washback exist?' and find that claims about tests shaping teaching rested on little evidence. Their article turns washback, the effect of a test on teaching and learning, into something to investigate.",
+    "strand": "assessment",
+    "concepts": ["washback"]
+  },
+  {
+    "id": "1995-identity-and-investment",
+    "year": 1995,
+    "title": "Norton on identity and investment",
+    "detail": "Bonny Norton Peirce's study of immigrant women in Canada replaces fixed 'motivation' with investment: learners speak or stay silent depending on shifting identities and power relations. Identity becomes a central topic in second language research.",
+    "strand": "learner",
+    "concepts": ["identity-investment"]
+  },
+  {
+    "id": "1995-goldberg-constructions",
+    "year": 1995,
+    "title": "Goldberg's Constructions",
+    "detail": "Adele Goldberg's Constructions argues that grammar patterns carry meaning themselves, as pairings of form and meaning that are learned much as words are. Construction grammar becomes the linguistic basis for usage-based accounts of language learning.",
+    "strand": "system",
+    "concepts": ["construction-grammar", "usage-based-approaches"]
+  },
+  {
+    "id": "1996-oakland-ebonics-resolution",
+    "year": 1996,
+    "title": "The Oakland Ebonics resolution",
+    "detail": "The Oakland, California, school board resolves to recognize Ebonics (African American English) as its students' home language and to use it in teaching standard English. A national uproar follows, and linguists publicly defend the variety as systematic and rule-governed.",
+    "strand": "society",
+    "concepts": ["difference-not-deficit", "standard-language-ideology"]
+  },
+  {
+    "id": "1997-firth-and-wagner",
+    "year": 1997,
+    "title": "Firth and Wagner and the social turn",
+    "detail": "Alan Firth and Johannes Wagner argue in The Modern Language Journal that second language acquisition research is too focused on the individual mind and on learners as deficient communicators. Their article marks the field's social turn.",
+    "strand": "learning",
+    "concepts": ["social-turn-firth-wagner"]
+  },
+  {
+    "id": "1997-language-learning-and-technology",
+    "year": 1997,
+    "title": "Language Learning & Technology begins",
+    "detail": "Language Learning & Technology publishes its first issue. A free online journal sponsored from the start by the University of Hawaiʻi's National Foreign Language Resource Center, it becomes a leading journal on technology in language education.",
+    "strand": "technology",
+    "concepts": ["call-history-phases"]
+  },
+  {
+    "id": "1998-proposition-227",
+    "year": 1998,
+    "title": "California's Proposition 227",
+    "detail": "California voters pass Proposition 227, which replaces most bilingual programs with a short period of English-only 'structured immersion'. Similar measures follow in Arizona and Massachusetts. California voters reverse the law in 2016.",
+    "strand": "multilingual",
+    "concepts": ["us-bilingual-education-policy"]
+  },
+  {
+    "id": "1999-da-pidgin-coup",
+    "year": 1999,
+    "title": "Da Pidgin Coup's 'Pidgin and Education'",
+    "detail": "After the Board of Education chair blames Pidgin for low writing scores, Da Pidgin Coup, a group of University of Hawaiʻi at Mānoa faculty and students, issues the position paper 'Pidgin and Education'. It states that Pidgin is a language and not a barrier to learning.",
+    "strand": "society",
+    "concepts": ["pidgin-in-hawaii-schools", "hawaii-creole-pidgin", "difference-not-deficit"]
+  },
+  {
+    "id": "1999-decolonizing-methodologies",
+    "year": 1999,
+    "title": "Smith's Decolonizing Methodologies",
+    "detail": "Linda Tuhiwai Smith's Decolonizing Methodologies examines how research has served colonial interests and sets out Māori and other Indigenous approaches in which communities guide the work. It reshapes how researchers work with Indigenous language communities.",
+    "strand": "research",
+    "concepts": ["decolonizing-community-based-research"]
+  },
+  {
+    "id": "1999-longman-grammar",
+    "year": 1999,
+    "title": "A corpus grammar of speech and writing",
+    "detail": "The Longman Grammar of Spoken and Written English, by Douglas Biber and colleagues, describes English from a 40-million-word corpus. It shows how grammar differs across conversation, fiction, news and academic prose, so that speech is described on its own terms.",
+    "strand": "system",
+    "concepts": ["spoken-and-written-grammar", "corpus-basics"]
+  },
+  {
+    "id": "2000-norris-ortega-meta-analysis",
+    "year": 2000,
+    "title": "Norris and Ortega's meta-analysis",
+    "detail": "John Norris and Lourdes Ortega, who both earned doctorates at the University of Hawaiʻi at Mānoa, publish a meta-analysis of studies on second language instruction. They find that focused instruction produces large, lasting gains, and they bring research synthesis into the field.",
+    "strand": "research",
+    "concepts": ["research-synthesis-meta-analysis", "instructed-sla-effectiveness"]
+  },
+  {
+    "id": "2000-department-renamed-sls",
+    "year": 2000,
+    "title": "The department becomes Second Language Studies",
+    "detail": "The University of Hawaiʻi's Department of English as a Second Language becomes the Department of Second Language Studies, effective July 2000. The new name fits a field that covers the learning, teaching and use of any additional language, not only English.",
+    "strand": "teaching",
+    "concepts": ["teaching-contexts-esl-efl"]
+  },
+  {
+    "id": "2001-cefr",
+    "year": 2001,
+    "title": "The CEFR is published",
+    "detail": "The Council of Europe publishes the Common European Framework of Reference for Languages (CEFR). Its six levels, A1 to C2, described by 'can do' statements, become a shared scale for courses, textbooks and tests far beyond Europe.",
+    "strand": "assessment",
+    "concepts": ["proficiency-frameworks-actfl-cefr"]
+  },
+  {
+    "id": "2001-power-of-tests",
+    "year": 2001,
+    "title": "Shohamy's The Power of Tests",
+    "detail": "Elana Shohamy's The Power of Tests examines how language tests are used to control curricula, immigration and opportunity. It makes the fullest case for critical language testing, which asks who benefits from a test and who pays.",
+    "strand": "assessment",
+    "concepts": ["critical-language-testing", "washback"]
+  },
+  {
+    "id": "2002-sato-center",
+    "year": 2002,
+    "title": "Charlene Junko Sato Center established",
+    "detail": "The University of Hawaiʻi at Mānoa establishes the Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies. Named for a University of Hawaiʻi professor who studied Pidgin and publicly defended its speakers, it supports research and outreach on Pidgin and other stigmatized varieties.",
+    "strand": "society",
+    "concepts": ["hawaii-creole-pidgin", "pidgins-and-creoles"]
+  },
+  {
+    "id": "2003-pidgin-grammar",
+    "year": 2003,
+    "title": "Pidgin Grammar published",
+    "detail": "Kent Sakoda and Jeff Siegel publish Pidgin Grammar: An Introduction to the Creole Language of Hawaiʻi. A plain description of Pidgin's sounds and sentence patterns, it shows general readers that Pidgin has rules of its own.",
+    "strand": "system",
+    "concepts": ["hawaii-creole-pidgin", "descriptive-vs-prescriptive-grammar"]
+  },
+  {
+    "id": "2005-l2-motivational-self-system",
+    "year": 2005,
+    "title": "Dörnyei's L2 Motivational Self System",
+    "detail": "Zoltán Dörnyei proposes the L2 Motivational Self System. Learners are driven by the gap between who they are and the language user they hope to become (the ideal self) or feel they ought to become. It replaces integrativeness as the leading model.",
+    "strand": "learner",
+    "concepts": ["l2-motivational-self-system"]
+  },
+  {
+    "id": "2007-iphone",
+    "year": 2007,
+    "title": "The iPhone and mobile learning",
+    "detail": "Apple releases the iPhone, and its App Store follows a year later. A networked computer in every pocket makes mobile-assisted language learning practical: flashcards, podcasts, dictionaries and chat with speakers anywhere, at any time.",
+    "strand": "technology",
+    "concepts": ["mobile-assisted-language-learning", "language-learning-apps"]
+  },
+  {
+    "id": "2008-learning-styles-review",
+    "year": 2008,
+    "title": "Learning styles fail the evidence test",
+    "detail": "A review led by Harold Pashler finds almost no sound evidence that teaching to a student's preferred 'learning style' improves results. The finding matters for language classes, where the idea of visual, auditory and kinesthetic learners remains popular.",
+    "strand": "learner",
+    "concepts": ["learning-styles-critique"]
+  },
+  {
+    "id": "2009-translanguaging",
+    "year": 2009,
+    "title": "García brings translanguaging to a wide audience",
+    "detail": "Ofelia García's Bilingual Education in the 21st Century takes the term translanguaging, first coined in Wales, to a wide audience. It treats bilinguals as drawing on one repertoire, and invites teachers to use all of a student's languages for learning.",
+    "strand": "multilingual",
+    "concepts": ["translanguaging"]
+  },
+  {
+    "id": "2012-duolingo",
+    "year": 2012,
+    "title": "Duolingo opens to the public",
+    "detail": "Duolingo opens to the public as a free service teaching languages through short, game-like exercises. It grows into one of the most widely used language learning apps and raises a lasting question about what such practice does for real proficiency.",
+    "strand": "technology",
+    "concepts": ["language-learning-apps"]
+  },
+  {
+    "id": "2013-bilingual-advantage-challenged",
+    "year": 2013,
+    "title": "The bilingual advantage is challenged",
+    "detail": "Kenneth Paap and Zachary Greenberg report three studies that find no bilingual advantage on tests of executive control. Their paper opens a period of failed replications and competing meta-analyses, and the 'bilingual advantage' becomes a contested claim.",
+    "strand": "multilingual",
+    "concepts": ["bilingual-advantage-debate"]
+  },
+  {
+    "id": "2014-foreign-language-enjoyment",
+    "year": 2014,
+    "title": "Enjoyment joins anxiety",
+    "detail": "Jean-Marc Dewaele and Peter MacIntyre survey more than 1,700 learners around the world about enjoyment as well as anxiety. Enjoyment turns out to be more than the absence of anxiety, and the study helps launch positive psychology research in language learning.",
+    "strand": "learner",
+    "concepts": ["foreign-language-enjoyment", "foreign-language-anxiety"]
+  },
+  {
+    "id": "2014-effect-size-benchmarks",
+    "year": 2014,
+    "title": "'How big is \"big\"?'",
+    "detail": "Luke Plonsky and Frederick Oswald review effect sizes across second language research and propose field-specific benchmarks for small, medium and large effects. The paper pushes researchers to report how big a difference is, not only whether it is statistically significant.",
+    "strand": "research",
+    "concepts": ["effect-size-confidence-intervals", "null-hypothesis-significance-testing"]
+  },
+  {
+    "id": "2015-raciolinguistic-ideologies",
+    "year": 2015,
+    "title": "Flores and Rosa on raciolinguistic ideologies",
+    "detail": "Nelson Flores and Jonathan Rosa argue that racialized students can be heard as deficient even when they use 'appropriate' academic language, because listeners judge the speaker and not only the speech. Their raciolinguistic perspective challenges approaches that simply teach students to switch codes.",
+    "strand": "society",
+    "concepts": ["raciolinguistics"]
+  },
+  {
+    "id": "2016-douglas-fir-group",
+    "year": 2016,
+    "title": "The Douglas Fir Group framework",
+    "detail": "Fifteen scholars writing as the Douglas Fir Group publish a framework that places second language learning on three linked levels: moment-to-moment interaction, institutions and communities, and society-wide ideologies. It is an attempt to join cognitive and social approaches.",
+    "strand": "learning",
+    "concepts": ["douglas-fir-transdisciplinary-framework"]
+  },
+  {
+    "id": "2016-neural-machine-translation",
+    "year": 2016,
+    "title": "Google Translate goes neural",
+    "detail": "Google Translate switches to neural machine translation, and output quality jumps for many language pairs. Free translation good enough to pass in class makes teachers rethink writing assignments and what counts as a student's own work.",
+    "strand": "technology",
+    "concepts": ["machine-translation-language-learning"]
+  },
+  {
+    "id": "2018-replication-review",
+    "year": 2018,
+    "title": "Replication under review",
+    "detail": "Emma Marsden and colleagues review replication in second language research and find it rare. Their paper, along with the growth of open materials repositories and preregistration, puts open science on the field's agenda.",
+    "strand": "research",
+    "concepts": ["replication-open-science"]
+  },
+  {
+    "id": "2019-clarabal-decision",
+    "year": 2019,
+    "title": "Clarabal v. Department of Education",
+    "detail": "In Clarabal v. Department of Education, the Hawaiʻi Supreme Court rules that the state constitution requires reasonable access to Hawaiian immersion schooling. The case was brought by a mother on Lānaʻi, where no immersion program was offered.",
+    "strand": "multilingual",
+    "concepts": ["hawaiian-language-revitalization", "indigenous-language-rights-policy"]
+  },
+  {
+    "id": "2020-emergency-remote-teaching",
+    "year": 2020,
+    "title": "The pandemic moves classes online",
+    "detail": "The COVID-19 pandemic moves language classes online around the world within weeks. Emergency remote teaching makes video conferencing ordinary, exposes gaps in access to devices and connections, and leaves online and hybrid courses as a lasting option.",
+    "strand": "technology",
+    "concepts": ["online-blended-language-teaching", "digital-divide-critical-call"]
+  },
+  {
+    "id": "2020-at-home-testing",
+    "year": 2020,
+    "title": "High-stakes tests move home",
+    "detail": "With test centers closed, TOEFL and IELTS release at-home versions, and many universities begin accepting the Duolingo English Test, a short online test scored by machine. Remote proctoring and automated scoring become live issues for admissions.",
+    "strand": "assessment",
+    "concepts": ["standardized-proficiency-tests", "automated-speaking-assessment"]
+  },
+  {
+    "id": "2022-chatgpt",
+    "year": 2022,
+    "title": "ChatGPT released",
+    "detail": "OpenAI releases ChatGPT. Within months, students have a tool that can draft, translate, correct and converse in many languages on demand. Language programs start rethinking assignments, feedback and what learners should be able to do unaided.",
+    "strand": "technology",
+    "concepts": ["generative-ai-language-learning", "large-language-models-basics"]
+  },
+  {
+    "id": "2022-decade-of-indigenous-languages",
+    "year": 2022,
+    "title": "International Decade of Indigenous Languages begins",
+    "detail": "The United Nations International Decade of Indigenous Languages (2022 to 2032) begins, led by UNESCO. It calls on governments to support the right of Indigenous peoples to maintain and pass on their languages, and brings revitalization programs international attention.",
+    "strand": "multilingual",
+    "concepts": ["language-endangerment", "indigenous-language-rights-policy"]
+  },
+  {
+    "id": "2023-ai-detector-bias",
+    "year": 2023,
+    "title": "AI detectors shown to be biased",
+    "detail": "A Stanford team led by Weixin Liang shows that AI-writing detectors often flag essays by non-native English writers as machine-written. The study warns schools against treating detector results as evidence of cheating by multilingual students.",
+    "strand": "technology",
+    "concepts": ["ai-detection-academic-integrity"]
+  },
+  {
+    "id": "2025-english-official-language-order",
+    "year": 2025,
+    "title": "English declared the official U.S. language",
+    "detail": "A presidential executive order designates English the official language of the United States, a first at the federal level, though Congress has passed no such law. It also revokes a 2000 order requiring agencies to plan services for people with limited English. Old debates about language rights reopen.",
+    "strand": "society",
+    "concepts": ["language-policy-planning", "orientations-language-planning"]
+  }
+]
