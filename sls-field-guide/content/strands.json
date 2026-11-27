@@ -1,6 +1,7 @@
 [
   {
     "id": "learning",
+    "domain": "learning",
     "title": "How languages are learned",
     "short": "Learning",
     "blurb": "The theories and findings of second language acquisition: what input, interaction, output, attention and practice each contribute.",
@@ -8,6 +9,7 @@
   },
   {
     "id": "learner",
+    "domain": "learning",
     "title": "The learner",
     "short": "Learner",
     "blurb": "Why people who sit in the same class end up in different places: age, aptitude, motivation, identity, emotion and the languages they already know.",
@@ -15,6 +17,7 @@
   },
   {
     "id": "teaching",
+    "domain": "pedagogy",
     "title": "Teaching languages",
     "short": "Teaching",
     "blurb": "How instruction is designed, from methods and tasks to feedback, curriculum and the teaching of each skill.",
@@ -22,13 +25,15 @@
   },
   {
     "id": "system",
+    "domain": "analysis",
     "title": "Language itself",
     "short": "Language",
-    "blurb": "The working parts of language that teachers need to see clearly: sounds, words, grammar, meaning and how conversation is organised.",
+    "blurb": "The working parts of language that teachers need to see clearly: sounds, words, grammar, meaning and how conversation is organized.",
     "question": "What exactly is a learner trying to learn?"
   },
   {
     "id": "society",
+    "domain": "use",
     "title": "Language in society",
     "short": "Society",
     "blurb": "How language marks who we are and who holds power: variation, attitudes, Pidgin and other creoles, world Englishes, and language policy.",
@@ -36,6 +41,7 @@
   },
   {
     "id": "multilingual",
+    "domain": "use",
     "title": "Living with many languages",
     "short": "Multilingual",
     "blurb": "Bilingual minds, families, schools and communities, including heritage languages and the work of keeping languages alive.",
@@ -43,6 +49,7 @@
   },
   {
     "id": "assessment",
+    "domain": "pedagogy",
     "title": "Assessment and evaluation",
     "short": "Assessment",
     "blurb": "How language ability is measured, what a score can and cannot tell you, and how programs find out whether they work.",
@@ -50,6 +57,7 @@
   },
   {
     "id": "research",
+    "domain": "research",
     "title": "Research and inquiry",
     "short": "Research",
     "blurb": "How the field produces knowledge: research designs, kinds of evidence, and how to read a study without being fooled.",
@@ -57,6 +65,7 @@
   },
   {
     "id": "technology",
+    "domain": "pedagogy",
     "title": "Language and technology",
     "short": "Technology",
     "blurb": "Computers, corpora, apps and generative AI in language learning and teaching, and what the evidence says about each.",
