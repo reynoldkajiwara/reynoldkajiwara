@@ -1,0 +1,200 @@
+/* ui: the search palette. A modal like the sheet, anchored to the top so a phone keyboard never covers it. */
+
+.ui-search {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: hidden;
+}
+
+.ui-search:not([open]) {
+  display: none;
+}
+
+.ui-search[open] {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.ui-search::backdrop {
+  background: var(--scrim);
+}
+
+.ui-search__panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 38rem;
+  max-height: 100%;
+  padding-top: env(safe-area-inset-top, 0px);
+  border-bottom: var(--rule) solid var(--line);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--surface-overlay);
+  box-shadow: var(--shadow-3);
+  animation: ui-search-in var(--dur-2) var(--ease-out);
+}
+
+@keyframes ui-search-in {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+}
+
+.ui-search__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(var(--sp-2), env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-2);
+  border-bottom: var(--rule-strong) solid var(--ink-strong);
+}
+
+.ui-search__glass {
+  color: var(--ink-muted);
+}
+
+.ui-search__input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: var(--tap);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+}
+
+.ui-search__input::placeholder {
+  color: var(--ink-faint);
+  opacity: 1;
+}
+
+/* The whole bar shows focus, since the input fills it. */
+.ui-search__input:focus-visible {
+  outline: none;
+}
+
+.ui-search__bar:focus-within {
+  border-bottom-color: var(--focus);
+}
+
+.ui-search__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding-bottom: var(--sp-2);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.ui-search__kind {
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-3) var(--sp-1);
+  color: var(--ink-muted);
+}
+
+.ui-search__hit {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr);
+  align-items: start;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-2);
+  border-left: 3px solid transparent;
+  color: var(--ink-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ui-search__hit.is-active {
+  border-left-color: var(--accent);
+  background: var(--accent-wash);
+}
+
+.ui-search__mark {
+  display: grid;
+  place-items: center;
+  min-height: 1.5rem;
+}
+
+.ui-search__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ui-search__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+.ui-search__sub {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.ui-search__empty {
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-5);
+  color: var(--ink-muted);
+}
+
+.ui-search__keys {
+  display: none;
+  padding: var(--sp-2) var(--sp-5);
+  border-top: var(--rule) solid var(--line);
+  color: var(--ink-muted);
+}
+
+@media (min-width: 40rem) {
+  .ui-search[open] {
+    padding: var(--sp-7) var(--sp-5) var(--sp-5);
+  }
+
+  .ui-search__panel {
+    padding-top: 0;
+    border: var(--rule) solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+
+  .ui-search__bar,
+  .ui-search__kind,
+  .ui-search__hit,
+  .ui-search__empty {
+    padding-left: var(--sp-5);
+    padding-right: var(--sp-5);
+  }
+
+  .ui-search__bar {
+    padding-right: var(--sp-2);
+  }
+}
+
+@media (min-width: 40rem) and (hover: hover) {
+  .ui-search__keys {
+    display: block;
+  }
+}

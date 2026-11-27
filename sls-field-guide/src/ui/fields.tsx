@@ -85,7 +85,7 @@ export function TextInput({
         <input
           id={fid}
           class="ui-input__control"
-          type={type}
+          type={type as 'text'}
           value={value}
           placeholder={placeholder}
           disabled={disabled}

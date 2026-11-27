@@ -1,0 +1,413 @@
+/* ui: meter, ring, empty state, stat lines, save status, sheet, toasts. */
+
+/* ── Meter ── */
+
+.ui-meter {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--line);
+  overflow: hidden;
+}
+
+.ui-meter--sm {
+  height: 4px;
+}
+
+.ui-meter__fill {
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width var(--dur-3) var(--ease-out);
+}
+
+.ui-meter--ink .ui-meter__fill {
+  background: var(--ink-strong);
+}
+
+.ui-meter--strand .ui-meter__fill {
+  background: var(--s, var(--accent));
+}
+
+/* ── Ring ── */
+
+.ui-ring {
+  position: relative;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}
+
+.ui-ring > svg {
+  grid-area: 1 / 1;
+}
+
+.ui-ring__track {
+  stroke: var(--line);
+}
+
+.ui-ring__fill {
+  stroke: var(--accent);
+  transition: stroke-dasharray var(--dur-3) var(--ease-out);
+}
+
+.ui-ring--ink .ui-ring__fill {
+  stroke: var(--ink-strong);
+}
+
+.ui-ring--strand .ui-ring__fill {
+  stroke: var(--s, var(--accent));
+}
+
+.ui-ring__value {
+  grid-area: 1 / 1;
+  color: var(--ink-strong);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-semibold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.ui-ring__unit {
+  margin-left: 1px;
+  color: var(--ink-muted);
+  font-size: 0.7em;
+}
+
+/* ── EmptyState: a blank ruled page ── */
+
+.ui-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding: var(--sp-5);
+  border: var(--rule) dashed var(--line-strong);
+  border-radius: var(--radius-md);
+}
+
+.ui-empty__icon {
+  color: var(--ink-faint);
+}
+
+.ui-empty__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.ui-empty__body {
+  max-width: var(--w-measure);
+  color: var(--ink-muted);
+}
+
+.ui-empty__action {
+  margin-top: var(--sp-3);
+}
+
+/* ── StatLine ── */
+
+.ui-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-2) 0;
+  border-bottom: var(--rule) dotted var(--line-strong);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-stat__label {
+  min-width: 0;
+  color: var(--ink-muted);
+}
+
+.ui-stat__value {
+  color: var(--ink-strong);
+  font-weight: var(--weight-semibold);
+  text-align: right;
+}
+
+.ui-stat__note {
+  color: var(--ink-muted);
+  font-weight: var(--weight-regular);
+}
+
+.ui-stat--stack {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+}
+
+.ui-stat--stack .ui-stat__value {
+  font-size: var(--text-xl);
+  line-height: 1.1;
+  text-align: left;
+}
+
+.ui-stat--stack .ui-stat__label {
+  font-size: var(--text-xs);
+}
+
+.ui-stat--stack .ui-stat__note {
+  font-size: var(--text-sm);
+}
+
+.ui-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: var(--sp-4) var(--sp-5);
+}
+
+/* ── SaveStatus ── */
+
+.ui-save {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+
+.ui-save > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ui-save--offline {
+  color: var(--caution-ink);
+}
+
+/* ── Sheet ── */
+
+.ui-sheet {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: hidden;
+}
+
+.ui-sheet:not([open]) {
+  display: none;
+}
+
+.ui-sheet[open] {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.ui-sheet::backdrop {
+  background: var(--scrim);
+}
+
+.ui-sheet__panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 34rem;
+  max-height: calc(100% - var(--sp-7));
+  border: var(--rule) solid var(--line);
+  border-bottom: 0;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--surface-overlay);
+  box-shadow: var(--shadow-3);
+  animation: ui-sheet-up var(--dur-3) var(--ease-out);
+}
+
+.ui-sheet--lg .ui-sheet__panel {
+  max-width: 46rem;
+}
+
+@keyframes ui-sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+.ui-sheet__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding-block: var(--sp-4) var(--sp-2);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  /* The close button's 44px box carries its own inset, so the glyph still sits past the 16px gutter. */
+  padding-right: max(var(--sp-2), env(safe-area-inset-right, 0px));
+}
+
+.ui-sheet__titles {
+  min-width: 0;
+  padding-top: var(--sp-2);
+}
+
+.ui-sheet__title {
+  font-size: var(--text-xl);
+}
+
+.ui-sheet__lede {
+  margin-top: var(--sp-1);
+  color: var(--ink-muted);
+}
+
+.ui-sheet__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-2) var(--sp-5);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.ui-sheet__foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-3) calc(var(--sp-3) + env(safe-area-inset-bottom, 0px));
+  border-top: var(--rule) solid var(--line);
+}
+
+@media (min-width: 40rem) {
+  .ui-sheet[open] {
+    align-items: center;
+    padding: var(--sp-5);
+  }
+
+  .ui-sheet__panel {
+    max-height: 100%;
+    border-bottom: var(--rule) solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+
+  .ui-sheet__head {
+    padding-left: var(--sp-5);
+  }
+
+  .ui-sheet__body,
+  .ui-sheet__foot {
+    padding-inline: var(--sp-5);
+  }
+
+  .ui-sheet__foot {
+    padding-bottom: var(--sp-4);
+  }
+}
+
+/* ── Toasts ── */
+
+.ui-toasts {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + var(--toast-lift, var(--sp-4)));
+  pointer-events: none;
+}
+
+.ui-toast {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: 28rem;
+  min-height: var(--tap);
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4);
+  border: var(--rule) solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface-overlay);
+  color: var(--ink-strong);
+  box-shadow: var(--shadow-2);
+  pointer-events: auto;
+  animation: ui-toast-in var(--dur-3) var(--ease-out);
+}
+
+.ui-toast > .ui-icon {
+  color: var(--accent-ink);
+}
+
+.ui-toast--done {
+  border-left-color: var(--right-line);
+}
+
+.ui-toast--done > .ui-icon {
+  color: var(--right-ink);
+}
+
+.ui-toast--caution {
+  border-left-color: var(--caution-line);
+}
+
+.ui-toast--caution > .ui-icon {
+  color: var(--caution-ink);
+}
+
+@keyframes ui-toast-in {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+
+.ui-toast__msg {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+
+.ui-toast__action,
+.ui-toast__close {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.ui-toast__action {
+  color: var(--accent-ink);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
+.ui-toast__action:hover,
+.ui-toast__close:hover {
+  background: var(--surface-sunken);
+  color: var(--ink-strong);
+}

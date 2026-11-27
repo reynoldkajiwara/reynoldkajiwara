@@ -1,8 +1,10 @@
 import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
 
-// One JS file and one CSS file with fixed names, so scripts/build-pages.mjs can wrap them
-// both as a standalone site (dist/index.html) and as a claude.ai artifact page (dist/page.html).
+// The build emits exactly three files into dist/: app.js (one classic script, no imports, wrapped
+// in a function so it adds nothing to the page's globals), app.css, and content.json (copied from
+// public/). scripts/build-pages.mjs then wraps them twice: as a standalone site (dist/index.html)
+// and as a claude.ai artifact page (dist/page.html). The dev server still uses index.html.
 export default defineConfig({
   base: './',
   plugins: [preact()],
@@ -10,12 +12,13 @@ export default defineConfig({
     target: 'es2022',
     cssCodeSplit: false,
     assetsInlineLimit: 0,
-    rollupOptions: {
+    modulePreload: false,
+    rolldownOptions: {
+      input: 'src/main.tsx',
       output: {
+        format: 'iife',
         entryFileNames: 'app.js',
-        chunkFileNames: 'app-[name].js',
         assetFileNames: (a) => (a.names?.[0]?.endsWith('.css') ? 'app.css' : '[name][extname]'),
-        inlineDynamicImports: true,
       },
     },
   },

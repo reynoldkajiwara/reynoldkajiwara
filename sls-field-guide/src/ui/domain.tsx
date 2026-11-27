@@ -1,4 +1,5 @@
 import type { ComponentChildren } from 'preact';
+import { useEffect, useRef } from 'preact/hooks';
 import { content, slug } from '../lib/content';
 import { href } from '../lib/router';
 import { STRAND_IDS, type Concept, type Mastery, type Person, type Source, type StrandId } from '../lib/types';
@@ -131,8 +132,27 @@ export function StrandTabs({
   label = 'Strands', layout = 'strip', value = null, hrefFor, onChange, allLabel, notes, strands = STRAND_IDS, detail = 'question',
 }: StrandTabsProps) {
   const ix = content.value;
-  const Wrap = hrefFor ? 'nav' : 'div';
-  const wrapProps = hrefFor ? { 'aria-label': label } : { role: 'group', 'aria-label': label };
+  const list = useRef<HTMLUListElement>(null);
+  // Keep the chosen tab in view inside the strip, without moving the page.
+  useEffect(() => {
+    const strip = list.current;
+    const tab = strip?.querySelector<HTMLElement>('[aria-current="true"], [aria-pressed="true"]');
+    if (!strip || !tab) return;
+    const a = tab.getBoundingClientRect();
+    const b = strip.getBoundingClientRect();
+    if (a.left < b.left + 24) strip.scrollLeft += a.left - b.left - 24;
+    else if (a.right > b.right - 24) strip.scrollLeft += a.right - b.right + 24;
+  }, [value, layout]);
+  const wrap = (className: string, body: ComponentChildren) =>
+    hrefFor ? (
+      <nav class={className} aria-label={label}>
+        {body}
+      </nav>
+    ) : (
+      <div class={className} role="group" aria-label={label}>
+        {body}
+      </div>
+    );
 
   const control = (s: StrandId, className: string, inner: ComponentChildren) =>
     hrefFor ? (
@@ -146,8 +166,8 @@ export function StrandTabs({
     );
 
   if (layout === 'index') {
-    return (
-      <Wrap class="ui-strandindex" {...wrapProps}>
+    return wrap(
+      'ui-strandindex',
         <ol class="ui-strandindex__list">
           {strands.map((s) => {
             const st = ix?.strandById[s];
@@ -171,14 +191,13 @@ export function StrandTabs({
               </li>
             );
           })}
-        </ol>
-      </Wrap>
+        </ol>,
     );
   }
 
-  return (
-    <Wrap class="ui-strandtabs" {...wrapProps}>
-      <ul class="ui-strandtabs__list u-scroll-x">
+  return wrap(
+    'ui-strandtabs',
+      <ul class="ui-strandtabs__list u-scroll-x" ref={list}>
         {allLabel && !hrefFor ? (
           <li class="ui-strandtabs__item">
             <button type="button" class="ui-strandtabs__tab ui-strandtabs__tab--all" aria-pressed={value == null} onClick={() => onChange?.(null)}>
@@ -199,8 +218,7 @@ export function StrandTabs({
             )}
           </li>
         ))}
-      </ul>
-    </Wrap>
+      </ul>,
   );
 }
 

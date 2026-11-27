@@ -249,6 +249,8 @@ export interface StoreModule {
   ready: ReadonlySignal<boolean>;
   /** Where state is being kept. */
   saving: ReadonlySignal<'device' | 'syncing' | 'account' | 'offline'>;
+  /** False when the browser refuses local storage, so 'device' keeps nothing past this visit. */
+  deviceStorage: ReadonlySignal<boolean>;
 
   initStore(): Promise<void>;
 

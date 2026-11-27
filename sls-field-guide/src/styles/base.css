@@ -219,7 +219,7 @@ html {
 /* ── Page wrapper (see src/ui/README.md, "Page skeleton") ── */
 
 .ui-page {
-  width: 100%;
+  /* width stays auto so the left margin on wide screens never pushes the page past the viewport */
   max-width: calc(var(--w-page) + 2rem);
   min-width: 0;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
