@@ -141,6 +141,7 @@ export function validate(c, { strict = true } = {}) {
       text(`strand ${s.id}.short`, s.short, 2);
       text(`strand ${s.id}.blurb`, s.blurb, 35);
       text(`strand ${s.id}.question`, s.question, 22);
+      if (s.domain != null && !['learning', 'analysis', 'pedagogy', 'research', 'use'].includes(s.domain)) err(`strand ${s.id}`, `unknown domain "${s.domain}"`);
     }
     for (const id of STRAND_IDS) if (!c.strands.some((s) => s.id === id)) ref('strands', `missing strand "${id}"`);
   } else if (strict) err('strands', 'strands.json is missing or empty');
@@ -314,7 +315,7 @@ export function validate(c, { strict = true } = {}) {
     if (p.years != null) text(`${w}.years`, p.years, 4);
     text(`${w}.knownFor`, p.knownFor, 45);
     conceptRefs(`${w}.concepts`, p.concepts || []);
-    if (p.manoa && !p.manoaNote) err(w, 'manoa is true, so manoaNote is required');
+    if ((p.manoa || p.manoaAlum) && !p.manoaNote) err(w, 'manoa or manoaAlum is true, so manoaNote is required');
     if (p.manoaNote != null) text(`${w}.manoaNote`, p.manoaNote, 35);
   }
   if (c.people.length) {

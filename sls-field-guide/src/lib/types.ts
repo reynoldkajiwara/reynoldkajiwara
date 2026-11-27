@@ -22,8 +22,16 @@ export const STRAND_IDS = [
 ] as const;
 export type StrandId = (typeof STRAND_IDS)[number];
 
+/**
+ * The department's own way of dividing the field (the letters are its topics-course suffixes):
+ * learning (E), analysis (N), pedagogy (P), research (R), use (U).
+ */
+export type Domain = 'learning' | 'analysis' | 'pedagogy' | 'research' | 'use';
+
 export interface Strand {
   id: StrandId;
+  /** Which of the department's domains this strand belongs to. */
+  domain?: Domain;
   /** Short name, e.g. "How languages are learned". */
   title: string;
   /** One or two words for tight spaces, e.g. "Learning". */
@@ -168,7 +176,9 @@ export interface Person {
   concepts: string[];
   /** True only when they held a faculty post at the University of Hawaiʻi at Mānoa (verified). */
   manoa?: boolean;
-  /** One line on the Mānoa connection, when manoa is true. */
+  /** True when they earned a graduate degree in the department (verified). */
+  manoaAlum?: boolean;
+  /** One line on the Mānoa connection, when manoa or manoaAlum is true. */
   manoaNote?: string;
 }
 
