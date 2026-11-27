@@ -1,0 +1,542 @@
+/* Pathways. Everything here is a ruled row or a labelled sense, set like the rest of the guide:
+   a pathway reads as a dictionary entry (label in the margin, text beside it), a desk question as a quotation. */
+
+/* ── Row: one link, built like a concept row, for pathways, questions and courses ── */
+
+.path-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) 0;
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.path-row__lead {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: calc(var(--text-lg) * var(--leading-snug));
+}
+
+.path-row__main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.path-row__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+/* Someone's own words: lighter than a headword, so a page of questions reads as speech. */
+.path-row__title--quote {
+  font-weight: var(--weight-regular);
+  line-height: 1.4;
+}
+
+.path-row__text {
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.45;
+}
+
+.path-row__text--clamp {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.path-row__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-3);
+  margin-top: var(--sp-1);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.path-row__note {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.path-row__go {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  height: calc(var(--text-lg) * var(--leading-snug));
+  color: var(--ink-faint);
+  transition: transform var(--dur-2) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.path-row:hover .path-row__title {
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+.path-row:hover .path-row__go {
+  color: var(--accent-ink);
+  transform: translateX(3px);
+}
+
+.path-row:focus-visible {
+  outline-offset: 2px;
+}
+
+/* A course code hung in the margin, like a headword's label. */
+.path-code {
+  width: 4.25rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--tracking-label);
+  white-space: nowrap;
+}
+
+/* Practiced or not, told apart by form: a dashed ring, or a filled disc with a check. */
+.path-tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: var(--rule-strong) dashed var(--line-strong);
+  border-radius: 50%;
+  color: var(--surface-page);
+}
+
+.path-tick.is-on {
+  border-style: solid;
+  border-color: var(--ink-strong);
+  background: var(--ink-strong);
+}
+
+.path-n {
+  margin-left: var(--sp-1);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Pathways: the family line and the two doors ── */
+
+.path-family {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-1) var(--sp-4);
+}
+
+.path-family__text {
+  flex: 1 1 16rem;
+  min-width: 0;
+  max-width: var(--w-measure);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-snug);
+}
+
+.path-family__n {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}
+
+.path-doors {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-5);
+}
+
+@media (min-width: 40rem) {
+  .path-doors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--sp-6);
+  }
+}
+
+.path-door {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+  min-height: var(--tap);
+  padding: var(--sp-3) 0 var(--sp-2);
+  border-top: var(--rule-strong) solid var(--ink-strong);
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.path-door__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.path-door__title > svg {
+  flex: none;
+  color: var(--ink-faint);
+  transition: transform var(--dur-2) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.path-door__text {
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.path-door__note {
+  margin-top: auto;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.path-door:hover .path-door__title > span {
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+.path-door:hover .path-door__title > svg {
+  color: var(--accent-ink);
+  transform: translateX(3px);
+}
+
+.path-door:focus-visible {
+  outline-offset: 4px;
+}
+
+/* ── A pathway: labelled senses, then numbered first steps ── */
+
+.path-facts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: var(--rule) solid var(--line);
+}
+
+.path-facts__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-1) var(--sp-5);
+  padding: var(--sp-4) 0;
+  border-bottom: var(--rule) solid var(--line);
+}
+
+@media (min-width: 40rem) {
+  .path-facts__row {
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+  }
+}
+
+.path-facts__label {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-label);
+  line-height: calc(var(--text-read) * var(--leading-read));
+}
+
+.path-facts__text {
+  max-width: var(--w-measure);
+  margin: 0;
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
+  overflow-wrap: anywhere;
+}
+
+.path-steps {
+  margin: 0;
+  padding: 0;
+  border-top: var(--rule) solid var(--line);
+  list-style: none;
+  counter-reset: path-step;
+}
+
+.path-steps > li {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 0 var(--sp-2);
+  padding: var(--sp-3) 0;
+  border-bottom: var(--rule) solid var(--line);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-snug);
+  counter-increment: path-step;
+}
+
+.path-steps > li::before {
+  color: var(--ink-strong);
+  font-weight: var(--weight-bold);
+  content: counter(path-step);
+}
+
+.path-steps > li > span {
+  max-width: var(--w-measure);
+}
+
+/* ── Links to other sites ── */
+
+.path-out {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  min-height: var(--tap);
+  color: var(--accent-ink);
+  font-weight: var(--weight-medium);
+}
+
+.path-out > svg {
+  flex: none;
+}
+
+.path-out__label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.path-out--plain {
+  color: var(--ink-body);
+}
+
+.path-out-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--sp-4);
+  min-width: 0;
+}
+
+.path-out-row--ruled {
+  border-top: var(--rule) solid var(--line);
+  border-bottom: var(--rule) solid var(--line);
+}
+
+.path-out-row__host {
+  min-width: 0;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  overflow-wrap: anywhere;
+}
+
+.path-standing {
+  max-width: var(--w-measure);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+* + .path-standing {
+  margin-top: var(--sp-5);
+}
+
+/* ── The desk: filters ── */
+
+.path-filters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.path-filters__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+}
+
+.path-filters__count {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.path-filters__who {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.path-filters + * {
+  margin-top: var(--sp-6);
+}
+
+/* ── A desk question ── */
+
+/* The question is the page title, but it is speech: set a step down from a headword so a long one still sits well. */
+.path-ask {
+  display: block;
+  max-width: 22em;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-regular);
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+@media (min-width: 60rem) {
+  .path-ask {
+    font-size: var(--text-3xl);
+  }
+}
+
+.path-reveal {
+  border-top: var(--rule) solid var(--line);
+  border-bottom: var(--rule) solid var(--line);
+}
+
+.path-reveal__summary {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--tap);
+  color: var(--ink-strong);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.path-reveal__summary::-webkit-details-marker {
+  display: none;
+}
+
+.path-reveal__chev {
+  flex: none;
+  color: var(--ink-muted);
+  transition: transform var(--dur-2) var(--ease-out);
+}
+
+.path-reveal[open] .path-reveal__chev {
+  transform: rotate(90deg);
+}
+
+.path-reveal__text {
+  max-width: var(--w-measure);
+  padding: 0 0 var(--sp-4) calc(18px + var(--sp-2));
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+}
+
+.path-status {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.path-lead {
+  max-width: var(--w-measure);
+  margin-bottom: var(--sp-3);
+  color: var(--ink-body);
+}
+
+.path-lead:focus {
+  outline: none;
+}
+
+.path-checks {
+  margin: 0;
+  padding: 0;
+  border-top: var(--rule) solid var(--line);
+  list-style: none;
+}
+
+.path-checks > li {
+  border-bottom: var(--rule) solid var(--line);
+}
+
+.path-check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) 0;
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-snug);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.path-check > input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.15em 0 0;
+  accent-color: var(--accent);
+}
+
+.path-check > span {
+  min-width: 0;
+  max-width: var(--w-measure);
+}
+
+.path-ai {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.path-ai__error {
+  max-width: var(--w-measure);
+  color: var(--caution-ink);
+}
+
+/* ── Courses: the search ── */
+
+.path-find {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: 26rem;
+}
+
+.path-find__count {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.path-find + * {
+  margin-top: var(--sp-6);
+}

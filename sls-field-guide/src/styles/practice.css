@@ -1,0 +1,244 @@
+/* Practice. The hub is a ruled list of ways in; the session is one question on an empty page. */
+
+/* ── A session in progress, offered at the top of the hub ── */
+
+.sess-resume {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-5);
+  margin-bottom: var(--sp-7);
+  padding: var(--sp-4);
+  border: var(--rule) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+}
+
+.sess-resume__text {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.sess-resume__label {
+  color: var(--ink-muted);
+  letter-spacing: var(--tracking-label);
+}
+
+.sess-resume__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+/* ── How practice works (before anything is learned) ── */
+
+.sess-intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
+}
+
+/* ── Daily review ── */
+
+.sess-review {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+}
+
+.sess-review__line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--sp-3);
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+}
+
+.sess-review__n {
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.sess-review__note,
+.sess-note {
+  max-width: var(--w-measure);
+  color: var(--ink-muted);
+}
+
+.sess-review__action {
+  margin-top: var(--sp-3);
+}
+
+/* ── Drill rows: a name, a line about it, a button ── */
+
+.sess-drill {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3) var(--sp-3);
+  padding: var(--sp-4) 0;
+}
+
+.sess-drill__icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--ink-muted);
+}
+
+.sess-drill__text {
+  flex: 1 1 13rem;
+  min-width: 0;
+}
+
+.sess-drill__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+.sess-drill__sub {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+/* ── Pathway rows: the whole row is the link ── */
+
+.sess-path {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) 0;
+  color: var(--ink-body);
+  text-decoration: none;
+}
+
+.sess-path__main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.sess-path__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+.sess-path__meta {
+  color: var(--ink-muted);
+}
+
+.sess-path__go {
+  display: inline-flex;
+  flex: none;
+  color: var(--ink-faint);
+  transition: transform var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.sess-path:hover .sess-path__title {
+  color: var(--accent-ink);
+}
+
+.sess-path:hover .sess-path__go {
+  color: var(--accent-ink);
+  transform: translateX(2px);
+}
+
+/* ── Calibration ── */
+
+.sess-cal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  max-width: var(--w-measure);
+}
+
+.sess-cal__line {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+}
+
+/* ── The session: the question, then one quiet line under it ── */
+
+.sess-item {
+  min-width: 0;
+}
+
+.sess-foot {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  max-width: var(--w-measure);
+  margin-top: var(--sp-5);
+}
+
+.sess-from {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+  width: 100%;
+  padding-top: var(--sp-3);
+  border-top: var(--rule) solid var(--line);
+}
+
+.sess-from__name {
+  display: flex;
+  flex: 1 1 12rem;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-width: 0;
+  color: var(--ink-strong);
+}
+
+.sess-from__label {
+  flex: none;
+  color: var(--ink-muted);
+  letter-spacing: var(--tracking-label);
+}
+
+.sess-from__title {
+  min-width: 0;
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+/* ── The summary ── */
+
+.sess-sum {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  max-width: var(--w-measure);
+}
