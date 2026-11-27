@@ -1,0 +1,172 @@
+/** Courses: the department's courses mapped to the ideas a student is likely to meet in them. */
+import { signal } from '@preact/signals';
+import { content, slug } from '../../lib/content';
+import { href, route } from '../../lib/router';
+import { state } from '../../lib/store';
+import type { Course } from '../../lib/types';
+import { Button, Cluster, EmptyState, Page, PageHeader, Section, Stack, TextInput } from '../../ui';
+import { ConceptList, NotFound, OutLink, Row, UP, conceptsOf, hostOf, learnedCount, plural } from './shared';
+
+const COURSES = { href: href('courses'), label: 'Courses' };
+
+/** The standing note: the guide maps ideas, it never states policy. */
+const STANDING = 'Drawn from the public catalog. For requirements and current offerings, see the handbook and catalog.';
+
+/** The search last typed, kept while the app is open so coming back from a course lands where you were. */
+const query = signal('');
+
+/** "SLS 302" is a 300-level course. Codes without a number fall into one last group. */
+function levelOf(c: Course): number {
+  const m = /(\d)\d{2}/.exec(c.code);
+  return m ? Number(m[1]) * 100 : 0;
+}
+
+const norm = (t: string) => t.toLowerCase().replace(/\s+/g, ' ').trim();
+
+function matches(c: Course, q: string): boolean {
+  if (!q) return true;
+  const hay = norm(`${c.code} ${c.code.replace(/\s+/g, '')} ${c.title} ${c.about}`);
+  return q.split(' ').every((word) => hay.includes(word));
+}
+
+export function Courses() {
+  const ix = content.value;
+  const s = state.value;
+  if (!ix) return <Page><PageHeader title="Courses" back={UP} /></Page>;
+
+  const q = norm(query.value);
+  const sorted = [...ix.courses].sort((a, b) => a.code.localeCompare(b.code, 'en', { numeric: true }));
+  const found = sorted.filter((c) => matches(c, q));
+  const levels = [...new Set(found.map(levelOf))].sort((a, b) => (a || 9999) - (b || 9999));
+
+  return (
+    <Page>
+      <PageHeader
+        title="Courses"
+        lede="Department courses, each mapped to the ideas a student is likely to meet in it."
+        back={UP}
+      />
+
+      {sorted.length === 0 ? (
+        <EmptyState
+          icon="book"
+          title="No courses yet"
+          body="Courses from the public catalog will be listed here, each with the concepts behind it."
+          action={<Button href={UP.href}>Back to pathways</Button>}
+        />
+      ) : (
+        <>
+          <div class="path-find">
+            <TextInput
+              label="Find a course"
+              hint="A number such as 302, or a word from the title."
+              type="search"
+              icon="search"
+              value={query.value}
+              onInput={(v) => {
+                query.value = v;
+              }}
+            />
+            <p class="path-find__count" role="status">
+              {q ? `${found.length} of ${plural(sorted.length, 'course', 'courses')}` : plural(sorted.length, 'course', 'courses')}
+            </p>
+          </div>
+
+          {found.length === 0 ? (
+            <EmptyState
+              icon="search"
+              title="No course matches that"
+              body="Try a course number, or one word from the title. The search looks at codes, titles and descriptions."
+              action={<Button onClick={() => { query.value = ''; }}>Clear the search</Button>}
+            />
+          ) : (
+            levels.map((level) => {
+              const list = found.filter((c) => levelOf(c) === level);
+              return (
+                <Section key={level} title={level ? `${level} level` : 'Other courses'} aside={plural(list.length, 'course', 'courses')}>
+                  <ul class="ui-rows">
+                    {list.map((c) => {
+                      const concepts = conceptsOf(ix, c.concepts);
+                      const learned = learnedCount(s, concepts);
+                      return (
+                        <li key={c.code}>
+                          <Row
+                            href={href('course', slug(c.code))}
+                            lead={<span class="path-code">{c.code}</span>}
+                            title={c.title}
+                            text={c.about}
+                            clamp
+                            meta={
+                              concepts.length ? (
+                                <span class="path-row__note">
+                                  {plural(concepts.length, 'idea', 'ideas')}, {learned} learned
+                                </span>
+                              ) : undefined
+                            }
+                          />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </Section>
+              );
+            })
+          )}
+
+          <p class="path-standing">{STANDING}</p>
+        </>
+      )}
+    </Page>
+  );
+}
+
+export function CoursePage() {
+  const ix = content.value;
+  const s = state.value;
+  const c = ix?.courseBySlug[route.value.id ?? ''];
+  if (!ix || !c) return <NotFound title="Course not found" back={COURSES} action="See all courses" />;
+
+  const concepts = conceptsOf(ix, c.concepts);
+  const learned = learnedCount(s, concepts);
+  const nextUp = concepts.find((k) => !s.concepts[k.id]?.learned);
+
+  return (
+    <Page>
+      <PageHeader eyebrow={c.code} title={c.title} lede={c.about} back={COURSES} />
+
+      <Section
+        title="Ideas a student is likely to meet"
+        aside={concepts.length ? `You have learned ${learned} of ${concepts.length}` : undefined}
+      >
+        {concepts.length ? (
+          <Stack gap={4}>
+            <ConceptList concepts={concepts} />
+            {nextUp ? (
+              <Cluster>
+                <Button variant="primary" href={href('learn', nextUp.id)}>
+                  Learn {nextUp.title}
+                </Button>
+              </Cluster>
+            ) : null}
+          </Stack>
+        ) : (
+          <EmptyState
+            icon="field"
+            title="No ideas mapped yet"
+            body="The concepts a student is likely to meet in this course will be listed here. The catalog page below has the full description."
+          />
+        )}
+      </Section>
+
+      <Section title="Source">
+        <Stack gap={3}>
+          <div class="path-out-row path-out-row--ruled">
+            <OutLink url={c.sourceUrl}>{c.code} in the public catalog</OutLink>
+            <span class="path-out-row__host">{hostOf(c.sourceUrl)}</span>
+          </div>
+          <p class="path-standing">{STANDING}</p>
+        </Stack>
+      </Section>
+    </Page>
+  );
+}
