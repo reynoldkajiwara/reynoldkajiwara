@@ -1,0 +1,484 @@
+{
+  "concepts": [
+    {
+      "id": "hawaii-creole",
+      "strand": "society",
+      "title": "Hawaiʻi Creole (Pidgin)",
+      "aka": [
+        "Pidgin",
+        "Hawaiʻi Creole English",
+        "HCE"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "Pidgin is a full language with its own grammar, born on Hawaiʻi's plantations and spoken today as a mother tongue by hundreds of thousands of people.",
+      "explain": [
+        "In the late 1800s, sugar plantations brought workers to Hawaiʻi from China, Portugal, Japan, Korea, the Philippines and elsewhere. With Hawaiians and English-speaking bosses, they needed a way to talk across languages. What emerged was a pidgin: a simplified contact language that nobody speaks as a first language.",
+        "When children grew up hearing that pidgin and made it their main language, it expanded into a creole, a complete language with native speakers. Linguists call it Hawaiʻi Creole. Its speakers call it Pidgin. Most of its words come from English, but its grammar has its own rules, shaped in part by Hawaiian, Cantonese and Portuguese.",
+        "Those rules are systematic. Pidgin marks past time with wen (\"I wen go\"), ongoing action with stay (\"She stay eating\") and existence with get (\"Get one cat in da yard\"). A speaker can make a mistake in Pidgin, which is the test of a real grammar. Pidgin has long been stigmatized in schools as broken English, a judgment about its speakers and not a fact about the language."
+      ],
+      "example": "A student from Hilo says in an advising meeting, \"I neva know get one deadline.\" In Pidgin that sentence is fully grammatical: neva marks the negative past and get marks existence. The same student writes her papers in academic English. She is not speaking English badly. She is bilingual, and she moves between two languages as the situation asks.",
+      "whyItMatters": "Many of your students grew up speaking Pidgin, and some have been told for years that it is bad English. Knowing the linguistics lets you treat it as the asset it is. It is also one of the subjects the department is known for.",
+      "sayIt": "Pidgin is not broken English. It is its own language with its own grammar, and speaking it alongside English makes you bilingual.",
+      "misconceptions": [
+        {
+          "myth": "Pidgin is just English with mistakes and slang.",
+          "reality": "Pidgin has consistent rules for tense, negation and word order that differ from those of English. Linguists classify it as a creole language, and you can say something ungrammatical in it, just as in any language."
+        },
+        {
+          "myth": "Speaking Pidgin keeps children from learning standard English.",
+          "reality": "There is no evidence that knowing Pidgin blocks English. Educators and linguists at the University of Hawaiʻi have argued that respecting and discussing Pidgin in class helps students learn academic English."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pidgin",
+          "def": "A simplified contact language that develops between groups with no shared language and has no native speakers."
+        },
+        {
+          "term": "creole",
+          "def": "A full language that develops when children grow up speaking a pidgin as their first language."
+        },
+        {
+          "term": "lexifier",
+          "def": "The language that supplies most of a creole's vocabulary. For Pidgin, it is English."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Da Pidgin Coup. (1999). Pidgin and education: A position paper. University of Hawaiʻi at Mānoa.",
+          "year": 1999,
+          "kind": "report"
+        },
+        {
+          "cite": "Roberts, S. J. (1998). The role of diffusion in the genesis of Hawaiian Creole. Language, 74(1), 1–39.",
+          "year": 1998,
+          "kind": "article"
+        }
+      ],
+      "related": [
+        "language-ideology",
+        "world-englishes",
+        "native-speakerism"
+      ],
+      "hawaii": "The Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies is part of the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. It is named for a faculty member who studied Pidgin and defended its speakers.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-ideology",
+      "strand": "society",
+      "title": "Language Ideology",
+      "aka": [
+        "language ideologies",
+        "standard language ideology"
+      ],
+      "tier": "core",
+      "order": 2,
+      "gist": "Beliefs about language that feel like common sense, such as which varieties are correct, and that quietly sort people into higher and lower status.",
+      "explain": [
+        "A language ideology is a shared belief about language and its speakers: that one accent sounds educated, that a dialect is lazy, that a nation should have one language. Linguistic anthropologists use the term because such beliefs are never only about language. They connect ways of speaking to kinds of people, and they justify treating those people differently.",
+        "The most studied example is standard language ideology, the belief that there is one correct form of a language and that other varieties are flawed versions of it. Linguists find no structural basis for this. Every variety is rule-governed. The standard is the variety of those who had the power to put it into dictionaries, schools and broadcasting.",
+        "Ideologies have real effects. Rosina Lippi-Green documented how accent is used in the United States as an accepted reason to deny people jobs, housing and credibility, often standing in for race or national origin. Naming an ideology does not make the standard useless to learn. It separates the practical value of a variety from claims about its worth."
+      ],
+      "example": "A hiring manager says a candidate \"did not sound professional\". The candidate's English was fluent and clear, with the vowels and rhythm of Pidgin. Nothing was misunderstood. The judgment was not about communication. It was about what that way of speaking is taken to say about a person. That link between a sound and a social judgment is language ideology at work.",
+      "whyItMatters": "Students bring these beliefs about their own speech into your office, often as shame. Employers bring them into hiring. Being able to name the belief, and to separate it from the facts about language, is one of the most useful things the field offers outside the classroom.",
+      "sayIt": "When people say a way of talking is wrong or lazy, they are usually making a judgment about the speakers, not the language. Every variety has rules. Some just have more power behind them.",
+      "misconceptions": [
+        {
+          "myth": "Standard English is the most logical and correct form of English.",
+          "reality": "No variety is more logical than another. Standard English became the standard through history and power, and it is worth learning for the access it gives, not because other varieties are defective."
+        }
+      ],
+      "terms": [
+        {
+          "term": "standard language ideology",
+          "def": "The belief that one variety of a language is inherently correct and that others are corrupted versions of it."
+        },
+        {
+          "term": "variety",
+          "def": "A neutral term for any form of a language, including dialects, standards and creoles."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Woolard, K. A., & Schieffelin, B. B. (1994). Language ideology. Annual Review of Anthropology, 23, 55–82.",
+          "year": 1994,
+          "kind": "article"
+        },
+        {
+          "cite": "Lippi-Green, R. (2012). English with an accent: Language, ideology, and discrimination in the United States (2nd ed.). Routledge.",
+          "year": 2012,
+          "kind": "book"
+        },
+        {
+          "cite": "Silverstein, M. (1979). Language structure and linguistic ideology. In P. R. Clyne, W. F. Hanks, & C. L. Hofbauer (Eds.), The elements: A parasession on linguistic units and levels (pp. 193–247). Chicago Linguistic Society.",
+          "year": 1979,
+          "kind": "chapter"
+        }
+      ],
+      "related": [
+        "hawaii-creole",
+        "native-speakerism",
+        "world-englishes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "world-englishes",
+      "strand": "society",
+      "title": "World Englishes",
+      "aka": [
+        "the three circles",
+        "Kachru's circles"
+      ],
+      "tier": "core",
+      "order": 3,
+      "gist": "English is now many Englishes, each shaped by its own community, and most of its users did not grow up speaking it at home.",
+      "explain": [
+        "Braj Kachru described the spread of English as three concentric circles. The Inner Circle holds countries where English is the main first language, such as the United States, the United Kingdom and Australia. The Outer Circle holds countries where English arrived through colonization and now has official roles alongside other languages, such as India, Nigeria and Singapore.",
+        "The Expanding Circle holds countries where English is learned mainly as a foreign language for international use, such as Japan, Brazil and China. Kachru's argument was that Outer Circle varieties like Indian English are not failed attempts at British English. They are stable, rule-governed varieties with their own norms, literature and identity.",
+        "The model changed the question teachers ask from \"which English is correct?\" to \"which English, for whom, to talk to whom?\" It has been criticized for sorting by nation and for placing native speakers at the center. Newer work on English as a lingua franca studies how people from different language backgrounds use English with each other, where no native speaker may be present at all."
+      ],
+      "example": "In Singapore, a speaker might say \"Can lah\" to a friend and switch to formal standard English in a business meeting. The first is not a mistake. It is Singapore English, with particles and patterns influenced by Malay and Chinese languages, used by people who control more than one kind of English and choose between them.",
+      "whyItMatters": "Students going abroad to teach will work with learners who mostly need English to talk with other non-native speakers. It also reframes a question international students often carry, whether their English is real English. The honest answer from the field is yes.",
+      "sayIt": "There is no single correct English anymore. There are many, and most people who use English every day learned it as an additional language.",
+      "misconceptions": [
+        {
+          "myth": "Indian or Singapore English is English with errors.",
+          "reality": "These are established varieties with their own consistent grammar, vocabulary and pronunciation, used in government, education and literature. They differ from British or American English in the way those two differ from each other."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Inner Circle",
+          "def": "Countries where English is the main first language, such as the United States and Australia."
+        },
+        {
+          "term": "Outer Circle",
+          "def": "Countries where English has official or institutional roles after colonial history, such as India and Nigeria."
+        },
+        {
+          "term": "Expanding Circle",
+          "def": "Countries where English is learned mainly as a foreign language, such as Japan and Brazil."
+        },
+        {
+          "term": "English as a lingua franca",
+          "def": "English used as a common language between people who do not share a first language."
+        }
+      ],
+      "people": [
+        "Braj Kachru"
+      ],
+      "sources": [
+        {
+          "cite": "Kachru, B. B. (1985). Standards, codification and sociolinguistic realism: The English language in the outer circle. In R. Quirk & H. G. Widdowson (Eds.), English in the world: Teaching and learning the language and literatures (pp. 11–30). Cambridge University Press.",
+          "year": 1985,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Kachru, B. B. (Ed.). (1992). The other tongue: English across cultures (2nd ed.). University of Illinois Press.",
+          "year": 1992,
+          "kind": "book"
+        },
+        {
+          "cite": "Jenkins, J. (2015). Global Englishes: A resource book for students (3rd ed.). Routledge.",
+          "year": 2015,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "native-speakerism",
+        "language-ideology",
+        "hawaii-creole"
+      ],
+      "hawaii": "A 1978 conference on English for international communication at the East-West Center in Honolulu, organized by Larry Smith, helped launch the field. Smith and Kachru later became the founding co-editors of the journal World Englishes.",
+      "confidence": "medium"
+    },
+    {
+      "id": "native-speakerism",
+      "strand": "society",
+      "title": "Native-speakerism",
+      "aka": [
+        "the native speaker fallacy"
+      ],
+      "tier": "extended",
+      "order": 4,
+      "gist": "The belief that native speakers are automatically the best teachers and the only proper models of a language.",
+      "explain": [
+        "Adrian Holliday coined the term native-speakerism in 2006 for a belief that runs deep in English language teaching: that teachers labeled native speakers represent the ideals of the language and of how to teach it. Robert Phillipson had earlier called the core idea the native speaker fallacy. Both argued that it is an assumption, not a finding.",
+        "The research does not support it. Teaching skill comes from training, experience and knowledge about the language. Teachers who learned the language themselves bring strengths of their own: they have been through the process, can anticipate difficulties, and are living proof that the goal is reachable. Vivian Cook argued that learners should be seen as successful multilingual users, not as failed native speakers.",
+        "The belief still shapes the job market. Many advertisements ask for native speakers, and some countries tie teaching visas to passports from a short list of English-speaking countries. The professional association TESOL issued a statement against this kind of discrimination in 2006. The label itself is slippery too, since it often tracks race and nationality more than how someone actually uses the language."
+      ],
+      "example": "A language school receives two applications. One is from a Filipino teacher with a master's degree in teaching English and eight years of classroom experience. The other is from a recent graduate from Canada with no training. The school interviews only the second, because the ad said \"native speakers only\". The decision rests on a passport, not on the ability to teach.",
+      "whyItMatters": "Many of your students are multilingual and will meet this bias when they apply for teaching jobs, especially abroad. You can prepare them honestly: the barrier is real in some markets, it is not a judgment of their ability, and the profession's own standards are on their side.",
+      "sayIt": "Being a native speaker does not make someone a good teacher. Training does. And having learned the language yourself is a real strength in the classroom.",
+      "misconceptions": [
+        {
+          "myth": "Students always learn best from a native speaker.",
+          "reality": "What makes a good teacher is training and experience, not birthplace. Teachers who learned the language themselves can often explain it clearly and understand what learners are going through."
+        }
+      ],
+      "terms": [
+        {
+          "term": "native speaker fallacy",
+          "def": "Phillipson's name for the assumption that the ideal teacher of a language is a native speaker."
+        },
+        {
+          "term": "multicompetence",
+          "def": "Cook's term for knowledge of more than one language in one mind, treated as a whole and not as two imperfect halves."
+        }
+      ],
+      "people": [
+        "Adrian Holliday"
+      ],
+      "sources": [
+        {
+          "cite": "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4), 385–387.",
+          "year": 2006,
+          "kind": "article"
+        },
+        {
+          "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.",
+          "year": 1992,
+          "kind": "book"
+        },
+        {
+          "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2), 185–209.",
+          "year": 1999,
+          "kind": "article"
+        },
+        {
+          "cite": "TESOL. (2006). Position statement against discrimination of nonnative speakers of English in the field of TESOL. Teachers of English to Speakers of Other Languages.",
+          "year": 2006,
+          "kind": "report"
+        }
+      ],
+      "prereqs": [
+        "language-ideology"
+      ],
+      "related": [
+        "world-englishes",
+        "hawaii-creole"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "hawaii-creole--1",
+      "concept": "hawaii-creole",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says, \"These students need to stop speaking broken English.\" Give a short, accurate reply about what Pidgin is.",
+      "answer": "Pidgin is a creole language with its own consistent grammar, not failed English. It grew from plantation contact and is the first language of many local people. Students who speak it and English are bilingual.",
+      "points": [
+        "A creole language with native speakers",
+        "It has its own systematic grammar",
+        "The stigma is a social judgment, not a linguistic fact"
+      ]
+    },
+    {
+      "id": "hawaii-creole--2",
+      "concept": "hawaii-creole",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A first-year student writes \"She stay working\" in an informal class post. A classmate comments that the grammar is wrong. What is the most accurate thing a linguist would say?",
+      "choices": [
+        "It is a slip that shows the student has not finished learning English",
+        "It is slang, which has vocabulary but no grammar of its own",
+        "It follows Pidgin grammar, where stay marks an ongoing action",
+        "It is a pidgin, a simplified code that has no native speakers"
+      ],
+      "answer": 2,
+      "why": "Stay before a verb is the regular Pidgin marker for ongoing action. Calling it a slip or slang treats Pidgin as failed English, and despite its everyday name, the Pidgin of Hawaiʻi is a creole with native speakers."
+    },
+    {
+      "id": "hawaii-creole--3",
+      "concept": "hawaii-creole",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the stages in the development of Hawaiʻi Creole in order.",
+      "sequence": [
+        "Plantation workers arrive speaking many different languages",
+        "A simplified pidgin develops for work and trade",
+        "Children grow up hearing the pidgin around them",
+        "The children's speech expands it into a full creole language"
+      ],
+      "why": "A pidgin is nobody's first language. It becomes a creole when a generation of children acquires it natively and its grammar expands to do everything a language has to do."
+    },
+    {
+      "id": "hawaii-creole--4",
+      "concept": "hawaii-creole",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Because it is called Pidgin, linguists classify the language spoken in Hawaiʻi today as a pidgin.",
+      "answer": false,
+      "why": "The everyday name is Pidgin, but linguistically it is a creole: it has native speakers and a full grammar. A true pidgin is a limited contact language that no one speaks as a first language."
+    },
+    {
+      "id": "language-ideology--1",
+      "concept": "language-ideology",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"My English is bad because I have an accent.\" Using the idea of language ideology, how would you respond?",
+      "answer": "Everyone has an accent. The idea that some accents are bad is a social belief about speakers, not a fact about language. If people understand her, her English is working. The bias she meets is real, but it is not a flaw in her.",
+      "points": [
+        "Accent judgments are social beliefs, not linguistic facts",
+        "All varieties are rule-governed",
+        "The bias still has real effects"
+      ]
+    },
+    {
+      "id": "language-ideology--2",
+      "concept": "language-ideology",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school sends home a letter asking parents to speak only English with their children so that they will not be \"confused by two languages\". Which language ideology does the letter most clearly reflect?",
+      "choices": [
+        "Using one language is the normal state, and other languages are a burden",
+        "Standard varieties are more logical than nonstandard varieties",
+        "Native speakers make the best teachers of a language",
+        "Each language belongs to the nation that it is named after"
+      ],
+      "answer": 0,
+      "why": "The letter treats a second language at home as a threat and one language as the natural state, which is a monolingual ideology. The other choices are also ideologies, but they concern standards, teachers and nations, not a family's home languages."
+    },
+    {
+      "id": "language-ideology--3",
+      "concept": "language-ideology",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "From a linguistic point of view, nonstandard varieties are as rule-governed as standard ones.",
+      "answer": true,
+      "why": "Every variety has consistent rules. What makes a standard is social: it was written down, taught in schools and backed by institutions. The trap is to mistake that prestige for better grammar."
+    },
+    {
+      "id": "language-ideology--4",
+      "concept": "language-ideology",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The belief that one variety of a language is correct and the rest are flawed versions of it is called ___ language ideology.",
+      "answers": [
+        "standard"
+      ],
+      "why": "Standard language ideology is the most widely studied language ideology. It turns a social fact, which variety has prestige, into a claim about correctness."
+    },
+    {
+      "id": "world-englishes--1",
+      "concept": "world-englishes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Describe Kachru's three circles and the main point he was making with them.",
+      "answer": "The Inner Circle uses English as a main first language, the Outer Circle uses it in official roles after colonial history, and the Expanding Circle learns it as a foreign language. His point was that Outer Circle Englishes are legitimate varieties with their own norms.",
+      "points": [
+        "Inner: English as the main first language",
+        "Outer: institutional roles after colonization",
+        "Expanding: learned as a foreign language",
+        "Varieties outside the Inner Circle are legitimate, not deficient"
+      ]
+    },
+    {
+      "id": "world-englishes--2",
+      "concept": "world-englishes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Korean engineer and a Brazilian client hold weekly video meetings in English. Neither has lived in an English-speaking country, and they understand each other well. A trainer insists they adopt British idioms. What would a World Englishes perspective say?",
+      "choices": [
+        "The trainer is right, because Inner Circle norms define correct English",
+        "They should each learn the other's first language instead of English",
+        "Their English will stop improving unless a native speaker corrects it",
+        "Their goal is mutual understanding, and British idioms may get in the way"
+      ],
+      "answer": 3,
+      "why": "This is English as a lingua franca: the measure of success is whether the two understand each other, and idioms tied to one national variety often reduce clarity. The first choice assumes native norms are the only standard, which is the assumption the field questions."
+    },
+    {
+      "id": "world-englishes--3",
+      "concept": "world-englishes",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each of Kachru's circles to its description.",
+      "pairs": [
+        [
+          "Inner Circle",
+          "English is the main first language, as in Australia"
+        ],
+        [
+          "Outer Circle",
+          "English has official roles after colonial rule, as in India"
+        ],
+        [
+          "Expanding Circle",
+          "English is learned as a foreign language, as in Japan"
+        ]
+      ],
+      "why": "The circles sort countries by how English got there and what it is used for. The Outer and Expanding Circles are the easy pair to confuse: the difference is whether English has roles inside the country."
+    },
+    {
+      "id": "world-englishes--4",
+      "concept": "world-englishes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Kachru's model, India and Nigeria belong to the Outer Circle.",
+      "answer": true,
+      "why": "Both use English in government, courts and education as a legacy of colonial rule, alongside many other languages. Countries where English is learned mainly as a foreign language fall in the Expanding Circle."
+    },
+    {
+      "id": "native-speakerism--1",
+      "concept": "native-speakerism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A multilingual senior who learned English in high school asks whether she can realistically become an English teacher. What does the field say, and what should she know about the job market?",
+      "answer": "The field says teaching quality comes from training and experience, and that having learned English herself is an asset. The job market is uneven: some employers and visa rules still favor native speakers, which is bias and not a measure of her ability.",
+      "points": [
+        "Training, not birthplace, makes a teacher",
+        "Her own learning experience is a strength",
+        "Some markets and visa rules still discriminate"
+      ]
+    },
+    {
+      "id": "native-speakerism--2",
+      "concept": "native-speakerism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school's website promises \"100% native-speaking teachers\". A parent asks the director what that guarantees about teaching quality. Which answer is most consistent with the research?",
+      "choices": [
+        "It guarantees accurate pronunciation, which is the main thing learners need",
+        "It guarantees nothing about teaching skill, which comes from training",
+        "It guarantees faster progress, because students have to speak English",
+        "It guarantees cultural knowledge that trained local teachers lack"
+      ],
+      "answer": 1,
+      "why": "Native-speaker status says where someone grew up, not whether they can teach. The other choices repeat the assumptions Holliday and Phillipson criticized, each treating birthplace as a stand-in for a skill."
+    },
+    {
+      "id": "native-speakerism--3",
+      "concept": "native-speakerism",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Native-speakerism is the research finding that learners progress faster with native-speaking teachers.",
+      "answer": false,
+      "why": "It is the name for a belief, not a finding. Holliday coined the term to criticize the assumption that native speakers are the ideal teachers and models."
+    },
+    {
+      "id": "native-speakerism--4",
+      "concept": "native-speakerism",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Robert Phillipson called the assumption that the ideal language teacher is a native speaker the native speaker ___.",
+      "answers": [
+        "fallacy"
+      ],
+      "why": "A fallacy is a belief that sounds right but does not hold up. Phillipson's label makes the point that the idea was assumed, never demonstrated."
+    }
+  ]
+}

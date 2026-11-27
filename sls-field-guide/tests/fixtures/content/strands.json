@@ -1,0 +1,74 @@
+[
+  {
+    "id": "learning",
+    "domain": "learning",
+    "title": "How languages are learned",
+    "short": "Learning",
+    "blurb": "The theories and findings of second language acquisition: what input, interaction, output, attention and practice each contribute.",
+    "question": "What actually happens in the mind when someone learns a new language?"
+  },
+  {
+    "id": "learner",
+    "domain": "learning",
+    "title": "The learner",
+    "short": "Learner",
+    "blurb": "Why people who sit in the same class end up in different places: age, aptitude, motivation, identity, emotion and the languages they already know.",
+    "question": "Why do some learners go further than others?"
+  },
+  {
+    "id": "teaching",
+    "domain": "pedagogy",
+    "title": "Teaching languages",
+    "short": "Teaching",
+    "blurb": "How instruction is designed, from methods and tasks to feedback, curriculum and the teaching of each skill.",
+    "question": "What can a teacher do that makes learning more likely?"
+  },
+  {
+    "id": "system",
+    "domain": "analysis",
+    "title": "Language itself",
+    "short": "Language",
+    "blurb": "The working parts of language that teachers need to see clearly: sounds, words, grammar, meaning and how conversation is organized.",
+    "question": "What exactly is a learner trying to learn?"
+  },
+  {
+    "id": "society",
+    "domain": "use",
+    "title": "Language in society",
+    "short": "Society",
+    "blurb": "How language marks who we are and who holds power: variation, attitudes, Pidgin and other creoles, world Englishes, and language policy.",
+    "question": "Whose language counts, and who decides?"
+  },
+  {
+    "id": "multilingual",
+    "domain": "use",
+    "title": "Living with many languages",
+    "short": "Multilingual",
+    "blurb": "Bilingual minds, families, schools and communities, including heritage languages and the work of keeping languages alive.",
+    "question": "What does it mean to live, learn and teach in more than one language?"
+  },
+  {
+    "id": "assessment",
+    "domain": "pedagogy",
+    "title": "Assessment and evaluation",
+    "short": "Assessment",
+    "blurb": "How language ability is measured, what a score can and cannot tell you, and how programs find out whether they work.",
+    "question": "How do we know what someone can do in a language?"
+  },
+  {
+    "id": "research",
+    "domain": "research",
+    "title": "Research and inquiry",
+    "short": "Research",
+    "blurb": "How the field produces knowledge: research designs, kinds of evidence, and how to read a study without being fooled.",
+    "question": "How do we know what we claim to know?"
+  },
+  {
+    "id": "technology",
+    "domain": "pedagogy",
+    "title": "Language and technology",
+    "short": "Technology",
+    "blurb": "Computers, corpora, apps and generative AI in language learning and teaching, and what the evidence says about each.",
+    "question": "What do new tools change, and what stays the same?"
+  }
+]

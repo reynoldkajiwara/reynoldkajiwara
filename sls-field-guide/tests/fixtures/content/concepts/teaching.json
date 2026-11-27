@@ -1,0 +1,530 @@
+{
+  "concepts": [
+    {
+      "id": "communicative-language-teaching",
+      "strand": "teaching",
+      "title": "Communicative Language Teaching",
+      "aka": [
+        "CLT",
+        "the communicative approach"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "Teach people to use a language for real communication, not only to know its grammar.",
+      "explain": [
+        "Communicative language teaching (CLT) grew in the 1970s from a simple complaint: students who had studied grammar for years could not order a meal or hold a conversation. The linguist Dell Hymes had argued that knowing a language means knowing how to use it appropriately with real people, which he called communicative competence.",
+        "Michael Canale and Merrill Swain turned that idea into a model for teachers. It included grammatical competence, sociolinguistic competence (what is appropriate with whom) and strategic competence (how to cope when words fail). Canale later added discourse competence, the ability to connect sentences into a conversation or text.",
+        "In a communicative classroom, learners spend much of their time exchanging real information in pairs and groups, fluency is valued alongside accuracy, and errors are treated as a normal part of learning. CLT is a broad approach and not a fixed method. Critics note that early versions neglected grammar, and that it does not transfer neatly to every class size or classroom culture."
+      ],
+      "example": "Compare two lessons on the past tense. In the first, students complete twenty sentences by changing verbs to the past. In the second, each student interviews three classmates about last weekend and reports the most surprising answer to the class. Both practice the past tense. Only the second asks students to mean something and to be understood.",
+      "whyItMatters": "Most language courses your students take, and most teaching jobs they apply for, assume this approach. It is the baseline vocabulary of the profession. Knowing it lets you explain why a modern class looks like conversation and group work and not like a lecture.",
+      "sayIt": "The goal is not to know about the language. It is to be able to do things with it. So expect to talk a lot in class, with real things to say.",
+      "misconceptions": [
+        {
+          "myth": "Communicative teaching means no grammar.",
+          "reality": "Grammatical competence is one part of the model. What changed is that grammar is taught in service of communication, not as a set of rules learned for their own sake."
+        }
+      ],
+      "terms": [
+        {
+          "term": "communicative competence",
+          "def": "Knowing not only the grammar of a language but how to use it appropriately in real situations."
+        },
+        {
+          "term": "sociolinguistic competence",
+          "def": "Knowing what is appropriate to say to whom, when, and how."
+        },
+        {
+          "term": "strategic competence",
+          "def": "The ability to keep communication going when your language runs short, for example by rephrasing or asking for help."
+        }
+      ],
+      "people": [
+        "Merrill Swain"
+      ],
+      "sources": [
+        {
+          "cite": "Hymes, D. H. (1972). On communicative competence. In J. B. Pride & J. Holmes (Eds.), Sociolinguistics: Selected readings (pp. 269–293). Penguin.",
+          "year": 1972,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Canale, M., & Swain, M. (1980). Theoretical bases of communicative approaches to second language teaching and testing. Applied Linguistics, 1(1), 1–47.",
+          "year": 1980,
+          "kind": "article"
+        },
+        {
+          "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "task-based-language-teaching",
+        "focus-on-form",
+        "output-hypothesis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "task-based-language-teaching",
+      "strand": "teaching",
+      "title": "Task-Based Language Teaching",
+      "aka": [
+        "TBLT",
+        "task-based learning"
+      ],
+      "tier": "core",
+      "order": 2,
+      "gist": "Build the course around things learners need to do with the language, and teach the language as those tasks call for it.",
+      "explain": [
+        "In task-based language teaching (TBLT), the unit of the lesson is a task: an activity with a real outcome, where the focus is on meaning and learners use whatever language they have. Booking a clinic appointment, comparing two apartments and choosing one, or following directions on a map are tasks. Filling in blanks with the right verb form is an exercise.",
+        "Michael Long's version starts with a needs analysis: find out what these particular learners will have to do in the language, group those real-world target tasks into types, and design classroom tasks that build toward them. Grammar is not chosen in advance, lesson by lesson. Teachers respond to problems as they arise, which Long called focus on form.",
+        "TBLT is sometimes described as the strong form of communicative teaching. Studies of task-based programs are encouraging, but the approach asks a lot of teachers and materials, and it sits awkwardly with exams that test grammar points. Many programs use a softer version, task-supported teaching, in which tasks follow a more traditional presentation of grammar."
+      ],
+      "example": "An English course for hotel staff in Waikīkī would not begin with the present perfect. It would begin with what staff actually do: check a guest in, explain a billing error, give directions to a bus stop. Learners attempt a simplified check-in, the teacher notes where the language breaks down and teaches those points, and the class tries a harder version.",
+      "whyItMatters": "It links language study directly to what a student wants to do afterward, which is the conversation you have at the advising desk every day. It is also the approach behind much workplace and vocational language training, where your graduates may teach or design courses.",
+      "sayIt": "Instead of learning grammar first and hoping to use it later, you start from what you need to do, like handle a job interview, and learn the language that gets you there.",
+      "misconceptions": [
+        {
+          "myth": "A task is any classroom activity that involves speaking.",
+          "reality": "A task has a goal beyond practicing language, such as a decision made or a problem solved, and success is judged by that outcome. Reading a dialogue aloud is speaking, but it is not a task."
+        }
+      ],
+      "terms": [
+        {
+          "term": "task",
+          "def": "A classroom activity with a real outcome in which learners focus on meaning and use their own language resources."
+        },
+        {
+          "term": "needs analysis",
+          "def": "A systematic study of what a group of learners will actually have to do in the language."
+        },
+        {
+          "term": "target task",
+          "def": "A real-world thing learners need to do in the language, such as attending a job interview."
+        }
+      ],
+      "people": [
+        "Michael Long"
+      ],
+      "sources": [
+        {
+          "cite": "Long, M. H. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.",
+          "year": 2015,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, R. (2003). Task-based language learning and teaching. Oxford University Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Long, M. H. (1985). A role for instruction in second language acquisition: Task-based language teaching. In K. Hyltenstam & M. Pienemann (Eds.), Modelling and assessing second language acquisition (pp. 77–99). Multilingual Matters.",
+          "year": 1985,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "focus-on-form",
+        "interaction-hypothesis"
+      ],
+      "hawaii": "Long worked out much of his approach to task-based teaching during his years on the faculty of the University of Hawaiʻi at Mānoa, which hosted the international conference on task-based language teaching in 2007.",
+      "confidence": "medium"
+    },
+    {
+      "id": "focus-on-form",
+      "strand": "teaching",
+      "title": "Focus on Form",
+      "aka": [
+        "FonF"
+      ],
+      "tier": "core",
+      "order": 3,
+      "gist": "Briefly drawing learners' attention to a language feature at the moment it matters, inside an activity that is about meaning.",
+      "explain": [
+        "Michael Long described three options for dealing with grammar. Focus on forms (plural) teaches language points one at a time in a planned sequence, as a traditional grammar syllabus does. Focus on meaning leaves grammar alone and trusts communication and exposure to do the work. Focus on form (singular) keeps communication primary but shifts attention to a feature briefly when a problem comes up.",
+        "The reasoning draws on two disappointments. In immersion and other meaning-only programs, learners became fluent but stayed inaccurate. After decades of grammar-first teaching, learners knew rules they could not use. A short, well-timed shift of attention aims to get the benefit of both.",
+        "Focus on form can be reactive, such as a recast or a quick explanation after an error, or planned, such as designing a task that makes a certain structure useful. A large synthesis by John Norris and Lourdes Ortega in 2000 found that instruction which directs attention to language clearly helps, and that explicit kinds tended to show larger effects than implicit ones on the tests used."
+      ],
+      "example": "Students are debating whether the city should build a rail line. Several say, \"If the city build it, traffic will be better.\" The teacher lets the debate run, then pauses for one minute, writes two of the sentences on the board and asks what is missing. Students supply \"builds\". The debate resumes. That one-minute pause is focus on form.",
+      "whyItMatters": "It answers the most common worry about modern language classes, that nobody teaches grammar anymore. Grammar is taught, at the point of need. It also helps you describe to students what a good conversation-based class should include.",
+      "sayIt": "A good class keeps you communicating, and when a grammar problem shows up, the teacher stops for a moment to deal with it and then gets you back to talking.",
+      "misconceptions": [
+        {
+          "myth": "Focus on form is a polite name for grammar lessons.",
+          "reality": "A grammar lesson picks the structure in advance and builds the class around it, which Long called focus on forms. Focus on form starts from communication and attends to language only as it comes up."
+        }
+      ],
+      "terms": [
+        {
+          "term": "focus on forms",
+          "def": "Teaching language points one by one in a preset order, as in a traditional grammar syllabus."
+        },
+        {
+          "term": "focus on meaning",
+          "def": "Teaching through communication and exposure alone, with no attention to grammar."
+        }
+      ],
+      "people": [
+        "Michael Long"
+      ],
+      "sources": [
+        {
+          "cite": "Long, M. H. (1991). Focus on form: A design feature in language teaching methodology. In K. de Bot, R. B. Ginsberg, & C. Kramsch (Eds.), Foreign language research in cross-cultural perspective (pp. 39–52). John Benjamins.",
+          "year": 1991,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Doughty, C., & Williams, J. (Eds.). (1998). Focus on form in classroom second language acquisition. Cambridge University Press.",
+          "year": 1998,
+          "kind": "book"
+        },
+        {
+          "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+          "year": 2000,
+          "kind": "article"
+        }
+      ],
+      "prereqs": [
+        "noticing-hypothesis"
+      ],
+      "related": [
+        "corrective-feedback-types",
+        "task-based-language-teaching",
+        "communicative-language-teaching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "corrective-feedback-types",
+      "strand": "teaching",
+      "title": "Types of Corrective Feedback",
+      "aka": [
+        "oral corrective feedback",
+        "error correction"
+      ],
+      "tier": "extended",
+      "order": 4,
+      "gist": "Teachers respond to spoken errors in a handful of distinct ways, and the choice affects whether the learner notices and repairs the error.",
+      "explain": [
+        "Roy Lyster and Leila Ranta recorded French immersion lessons in Canada and sorted teachers' responses to errors into six types. Two give the correct form: a recast reformulates the learner's sentence without the error, and explicit correction says plainly that something was wrong and supplies the fix.",
+        "The other four hold the answer back and push the learner to self-correct. A clarification request signals a problem (\"Sorry?\"). Metalinguistic feedback gives a clue about the rule. Elicitation invites the learner to finish or reformulate the sentence. Repetition echoes the error with rising intonation. Lyster later grouped these four as prompts.",
+        "In their data recasts were by far the most common type, more than half of all feedback, yet they led to the least uptake, meaning an immediate response from the student. Recasts are quick and keep the conversation flowing, but learners can mistake them for simple agreement. Later meta-analyses agree that corrective feedback helps. Which type helps most depends on the learner, the feature and the setting."
+      ],
+      "example": "A learner says, \"He go to school yesterday.\" Recast: \"He went to school yesterday?\" Explicit correction: \"Not go. Say went.\" Clarification request: \"Sorry?\" Metalinguistic feedback: \"Think about the past tense.\" Elicitation: \"Yesterday he...?\" Repetition: \"He GO to school yesterday?\"",
+      "whyItMatters": "Tutors, conversation partners and new teachers all ask the same thing: should I correct, and how? This gives you a clear set of options to hand them, and a reason to tell them that gentle rewording alone often goes unnoticed.",
+      "sayIt": "There is more than one way to correct someone. You can give them the right version, or you can give them a hint and let them fix it. Hints take longer, but people tend to notice them more.",
+      "misconceptions": [
+        {
+          "myth": "Correcting errors mostly just embarrasses learners and does not help.",
+          "reality": "Meta-analyses of classroom and laboratory studies find that oral corrective feedback improves accuracy. Reviews also report that learners tend to want more correction than teachers are inclined to give."
+        }
+      ],
+      "terms": [
+        {
+          "term": "recast",
+          "def": "A reformulation of all or part of a learner's utterance, minus the error."
+        },
+        {
+          "term": "prompt",
+          "def": "Any feedback move that withholds the correct form and pushes the learner to self-correct."
+        },
+        {
+          "term": "uptake",
+          "def": "A learner's immediate response to feedback, whether or not the error gets repaired."
+        }
+      ],
+      "people": [
+        "Roy Lyster"
+      ],
+      "sources": [
+        {
+          "cite": "Lyster, R., & Ranta, L. (1997). Corrective feedback and learner uptake: Negotiation of form in communicative classrooms. Studies in Second Language Acquisition, 19(1), 37–66.",
+          "year": 1997,
+          "kind": "article"
+        },
+        {
+          "cite": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "Li, S. (2010). The effectiveness of corrective feedback in SLA: A meta-analysis. Language Learning, 60(2), 309–365.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "Lyster, R., Saito, K., & Sato, M. (2013). Oral corrective feedback in second language classrooms. Language Teaching, 46(1), 1–40.",
+          "year": 2013,
+          "kind": "article"
+        }
+      ],
+      "prereqs": [
+        "focus-on-form"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "noticing-hypothesis",
+        "output-hypothesis"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "communicative-language-teaching--1",
+      "concept": "communicative-language-teaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent visits a language class and complains that the students are just chatting in groups. How would you explain what the teacher is doing?",
+      "answer": "The class follows communicative language teaching. The aim is the ability to use the language with real people, so students practice exchanging real information. Grammar is still taught, but in service of communication.",
+      "points": [
+        "The goal is communicative competence, not knowledge of rules alone",
+        "Pair and group work give practice in real exchange",
+        "Grammar is still part of the picture"
+      ]
+    },
+    {
+      "id": "communicative-language-teaching--2",
+      "concept": "communicative-language-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student scores top marks on every grammar quiz. On a trip abroad she greets an elderly shopkeeper with slang she learned from a show, and the shopkeeper is offended. In Canale and Swain's terms, what is she missing?",
+      "choices": [
+        "Grammatical competence",
+        "Sociolinguistic competence",
+        "Strategic competence",
+        "Discourse competence"
+      ],
+      "answer": 1,
+      "why": "Her sentences were well formed, so grammar is not the gap. She chose language that did not suit the person and setting, which is sociolinguistic competence. Strategic competence is about coping with breakdowns, and discourse competence is about linking sentences together."
+    },
+    {
+      "id": "communicative-language-teaching--3",
+      "concept": "communicative-language-teaching",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each part of communicative competence to what it covers.",
+      "pairs": [
+        [
+          "Grammatical competence",
+          "Forming correct words and sentences"
+        ],
+        [
+          "Sociolinguistic competence",
+          "Choosing language that suits the person and setting"
+        ],
+        [
+          "Strategic competence",
+          "Coping when you do not know a word"
+        ],
+        [
+          "Discourse competence",
+          "Linking sentences into a coherent conversation or text"
+        ]
+      ],
+      "why": "The model's point is that grammar is one competence among several. A learner can be strong in one and weak in another, which is why grammar scores alone say little about the ability to communicate."
+    },
+    {
+      "id": "communicative-language-teaching--4",
+      "concept": "communicative-language-teaching",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Communicative language teaching is a single method with a fixed sequence of classroom steps.",
+      "answer": false,
+      "why": "CLT is a broad approach built on a goal, communicative competence. Teachers realize it in many ways, which is why two communicative classrooms can look quite different."
+    },
+    {
+      "id": "task-based-language-teaching--1",
+      "concept": "task-based-language-teaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What makes something a task in the task-based sense, and not just an exercise?",
+      "answer": "A task has an outcome beyond the language itself, such as a decision or a solved problem. Learners focus on meaning and choose their own language, and success is judged by whether the outcome was reached.",
+      "points": [
+        "A real outcome, not just correct sentences",
+        "The focus is on meaning",
+        "Learners use their own language resources"
+      ]
+    },
+    {
+      "id": "task-based-language-teaching--2",
+      "concept": "task-based-language-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A community college is designing a Japanese course for nursing students who will do clinical placements in Japan. Following Long's task-based approach, what should the designers do first?",
+      "choices": [
+        "Choose a textbook series and follow its grammar sequence",
+        "List the most frequent Japanese words and build units around them",
+        "Find out what nurses actually have to do in Japanese on a ward",
+        "Write a proficiency test to sort the students into levels"
+      ],
+      "answer": 2,
+      "why": "Long's design starts with a needs analysis that identifies real target tasks. A grammar sequence or a word list starts from the language, not from what learners need to do, and placement comes after you know what the course is for."
+    },
+    {
+      "id": "task-based-language-teaching--3",
+      "concept": "task-based-language-teaching",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the steps of designing a task-based course, as Long describes them, in order.",
+      "sequence": [
+        "Analyze what the learners will need to do in the language",
+        "Group those real-world tasks into task types",
+        "Design classroom tasks that build toward each type",
+        "Sequence the classroom tasks into a syllabus",
+        "Assess learners by how well they perform the tasks"
+      ],
+      "why": "The course is derived from needs, not from a list of grammar points. Each step works from the real world toward the classroom, and assessment closes the loop by asking whether learners can now do the tasks."
+    },
+    {
+      "id": "task-based-language-teaching--4",
+      "concept": "task-based-language-teaching",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "In Long's approach, course design begins with a ___ analysis of what learners will have to do in the language.",
+      "answers": [
+        "needs",
+        "need"
+      ],
+      "why": "A needs analysis identifies the target tasks. Everything else in the course is derived from it."
+    },
+    {
+      "id": "focus-on-form--1",
+      "concept": "focus-on-form",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain the difference between focus on forms, focus on meaning and focus on form.",
+      "answer": "Focus on forms teaches grammar points one at a time in a preset order. Focus on meaning relies on communication alone. Focus on form keeps communication central but briefly draws attention to a language feature when a need arises.",
+      "points": [
+        "Forms: a preset grammar syllabus",
+        "Meaning: communication only, no grammar",
+        "Form: brief attention to language inside communication"
+      ]
+    },
+    {
+      "id": "focus-on-form--2",
+      "concept": "focus-on-form",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "During a role play about returning a faulty phone, a teacher hears many students say \"I want my money back\" where a polite request is needed. Which response is focus on form?",
+      "choices": [
+        "Cancel the role play and schedule a full unit on modal verbs",
+        "Say nothing, because interrupting would damage the students' fluency",
+        "Hand out a worksheet on polite requests to complete as homework",
+        "Pause briefly, show \"Could I get a refund?\", then restart the role play"
+      ],
+      "answer": 3,
+      "why": "Focus on form is brief, tied to a need that just arose, and returns to communication. A full unit on modals is focus on forms, and saying nothing is focus on meaning."
+    },
+    {
+      "id": "focus-on-form--3",
+      "concept": "focus-on-form",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each approach to grammar with the classroom that shows it.",
+      "pairs": [
+        [
+          "Focus on forms",
+          "This week is the present perfect; next week, the passive"
+        ],
+        [
+          "Focus on meaning",
+          "Students read and discuss all term; grammar is never mentioned"
+        ],
+        [
+          "Focus on form",
+          "Mid-discussion, the teacher takes a minute on an error many made"
+        ]
+      ],
+      "why": "The three differ in where a lesson starts. Forms starts from a list of structures, meaning starts and ends with communication, and form starts from communication and visits language when needed."
+    },
+    {
+      "id": "focus-on-form--4",
+      "concept": "focus-on-form",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Focus on form means following a planned sequence of grammar points.",
+      "answer": false,
+      "why": "That describes focus on forms, with an s. Focus on form starts from communication and attends to language only when a need comes up. The one-letter difference is the classic trap."
+    },
+    {
+      "id": "corrective-feedback-types--1",
+      "concept": "corrective-feedback-types",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A new tutor says she corrects errors by repeating the sentence back correctly, but her student keeps making the same mistakes. What would you tell her?",
+      "answer": "She is using recasts, which are easy to miss because they can sound like agreement. She could try prompts, such as a hint or a pause that invites the student to self-correct, which make the correction more noticeable.",
+      "points": [
+        "Names the move as a recast",
+        "Recasts can go unnoticed",
+        "Prompts push the learner to self-correct"
+      ]
+    },
+    {
+      "id": "corrective-feedback-types--2",
+      "concept": "corrective-feedback-types",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student says, \"I goed there last year.\" The teacher replies, \"Last year I...?\" and waits for the student to continue. Which type of feedback is this?",
+      "choices": [
+        "Elicitation",
+        "Recast",
+        "Explicit correction",
+        "Repetition"
+      ],
+      "answer": 0,
+      "why": "The teacher starts the sentence and pauses so that the student has to supply the form, which is elicitation. A recast would give the correct sentence, explicit correction would name the error and fix it, and repetition would echo the error itself."
+    },
+    {
+      "id": "corrective-feedback-types--3",
+      "concept": "corrective-feedback-types",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "A learner says, \"She have two cat.\" Match each feedback type to the teacher's reply.",
+      "pairs": [
+        [
+          "Recast",
+          "\"Oh, she has two cats.\""
+        ],
+        [
+          "Explicit correction",
+          "\"No, we say she has two cats.\""
+        ],
+        [
+          "Metalinguistic feedback",
+          "\"Remember the ending for he and she.\""
+        ],
+        [
+          "Clarification request",
+          "\"Sorry, could you say that again?\""
+        ],
+        [
+          "Repetition",
+          "\"She HAVE two CAT?\""
+        ]
+      ],
+      "why": "Recasts and explicit correction supply the right form. The other three hold it back: one gives a clue about the rule, one signals a problem without saying where, and one replays the error."
+    },
+    {
+      "id": "corrective-feedback-types--4",
+      "concept": "corrective-feedback-types",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Feedback moves that withhold the correct form and push the learner to self-correct are grouped together as ___.",
+      "answers": [
+        "prompts",
+        "prompt"
+      ],
+      "why": "Prompts include clarification requests, metalinguistic feedback, elicitation and repetition. They contrast with recasts and explicit correction, which hand the learner the correct form."
+    }
+  ]
+}

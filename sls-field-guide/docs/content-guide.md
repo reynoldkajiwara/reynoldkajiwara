@@ -173,6 +173,42 @@ They are how the reader actually learns, so they deserve as much care as the ent
 ]
 ```
 
+The two remaining item types look like this:
+
+```json
+[
+  {
+    "id": "oral-corrective-feedback--3",
+    "concept": "oral-corrective-feedback",
+    "type": "match",
+    "difficulty": 2,
+    "prompt": "A learner says \"She go to school.\" Match each teacher response to its feedback type.",
+    "pairs": [
+      ["\"She goes to school?\"", "Recast"],
+      ["\"She... ?\" (pausing)", "Elicitation"],
+      ["\"Remember the third person -s.\"", "Metalinguistic feedback"]
+    ],
+    "why": "A recast supplies the correct form. Elicitation and metalinguistic feedback are prompts: they withhold the form so the learner repairs it."
+  },
+  {
+    "id": "skill-acquisition-theory--2",
+    "concept": "skill-acquisition-theory",
+    "type": "order",
+    "difficulty": 1,
+    "prompt": "Put the stages of skill acquisition in order, from first to last.",
+    "sequence": ["Declarative knowledge of the rule", "Proceduralization through practice", "Automatic use"],
+    "why": "Knowledge starts as something you can state, becomes something you can do with effort, and ends as something you do without thinking."
+  }
+]
+```
+
+Field reference for a concept (all required unless marked optional): `id`, `strand`, `title`, `aka` (optional list),
+`tier`, `order`, `gist`, `explain` (list of 2 to 4 paragraphs), `example`, `whyItMatters`, `sayIt`,
+`misconceptions` (optional), `terms` (optional), `people` (optional list of full names), `sources`
+(1 to 4 of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
+`prereqs` (optional), `related`, `hawaii` (optional), `confidence` (`"high"` or `"medium"`).
+Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type.
+
 ## Checking your work
 
 Concepts are drafted in parts (`content/_parts/<strand>.<part>.json`) against the plan in

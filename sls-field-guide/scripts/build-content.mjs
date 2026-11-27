@@ -1,13 +1,49 @@
 #!/usr/bin/env node
 // Bundle /content into public/content.json, the one file the app loads.
 // Fails on validation errors unless --force is passed (useful while content is still being written).
-import { writeFileSync, mkdirSync } from 'node:fs';
-import { join } from 'node:path';
+//   node scripts/build-content.mjs                 bundle /content
+//   node scripts/build-content.mjs --dir <path>    bundle another content directory (relative to the project root)
+//   node scripts/build-content.mjs --fixture       shorthand for --dir tests/fixtures/content
+// With no --dir or --fixture, if /content holds fewer than MIN_REAL_CONCEPTS concepts the fixture set is
+// bundled instead (with a note), so `npm run dev` works before the real content is written.
+// Pass --dir content to bundle /content exactly as it is.
+import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join, resolve, relative } from 'node:path';
 import { createHash } from 'node:crypto';
-import { ROOT, loadContent, validate, slug, STRAND_IDS } from './content-lib.mjs';
+import { ROOT, CONTENT_DIR, loadContent, validate, slug, STRAND_IDS } from './content-lib.mjs';
 
-const force = process.argv.includes('--force');
-const c = loadContent();
+const FIXTURE_DIR = 'tests/fixtures/content';
+const MIN_REAL_CONCEPTS = 20;
+
+const args = process.argv.slice(2);
+const force = args.includes('--force');
+
+// Which content directory: /content unless --dir or --fixture says otherwise.
+const dirIdx = args.indexOf('--dir');
+if (dirIdx >= 0 && (!args[dirIdx + 1] || args[dirIdx + 1].startsWith('--'))) {
+  console.error('--dir needs a path, for example --dir tests/fixtures/content');
+  process.exit(2);
+}
+const dirArg = dirIdx >= 0 ? args[dirIdx + 1] : args.includes('--fixture') ? FIXTURE_DIR : null;
+let dir = dirArg ? resolve(ROOT, dirArg) : CONTENT_DIR;
+if (dirArg && !existsSync(dir)) {
+  console.error(`No such content directory: ${relative(ROOT, dir) || '.'}`);
+  process.exit(2);
+}
+
+let c = loadContent(dir);
+if (!dirArg && c.concepts.length < MIN_REAL_CONCEPTS) {
+  const fixture = resolve(ROOT, FIXTURE_DIR);
+  if (existsSync(fixture)) {
+    console.log(
+      `NOTE: /content has ${c.concepts.length} concepts (fewer than ${MIN_REAL_CONCEPTS}), so the FIXTURE set in ${FIXTURE_DIR} is being bundled instead.\n` +
+      '      This is test data, not the real content. Pass --dir content to bundle /content as it is.',
+    );
+    dir = fixture;
+    c = loadContent(dir);
+  }
+}
+const dirLabel = relative(ROOT, dir) || '.';
 const { errors } = validate(c, { strict: true });
 if (errors.length && !force) {
   for (const e of errors.slice(0, 40)) console.error(`ERROR ${e}`);
@@ -71,4 +107,4 @@ const out = { version, builtAt: new Date().toISOString().slice(0, 10), ...body }
 mkdirSync(join(ROOT, 'public'), { recursive: true });
 writeFileSync(join(ROOT, 'public', 'content.json'), JSON.stringify(out));
 const kb = Math.round(Buffer.byteLength(JSON.stringify(out)) / 1024);
-console.log(`content.json ${version}: ${concepts.length} concepts, ${items.length} items, ${people.length} people, ${out.debates.length} debates, ${pathways.length} pathways (${kb} KB)${errors.length ? `, ${errors.length} errors ignored` : ''}`);
+console.log(`content.json ${version} from ${dirLabel}: ${concepts.length} concepts, ${items.length} items, ${people.length} people, ${out.debates.length} debates, ${pathways.length} pathways (${kb} KB)${errors.length ? `, ${errors.length} errors ignored` : ''}`);

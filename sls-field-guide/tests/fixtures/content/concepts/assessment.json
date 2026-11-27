@@ -1,0 +1,491 @@
+{
+  "concepts": [
+    {
+      "id": "validity",
+      "strand": "assessment",
+      "title": "Validity",
+      "tier": "core",
+      "order": 1,
+      "gist": "A test use is valid when the evidence supports what we conclude from the scores and what we do with them.",
+      "explain": [
+        "The older definition of validity was simple: a test is valid if it measures what it claims to measure. That is still a good first question. A speaking test made only of multiple-choice grammar questions has a problem, however consistent its scores are.",
+        "Samuel Messick reframed the idea. Validity is not a property of the test itself. It is a judgment about how well evidence and theory support the interpretations and actions based on the scores. The same test can be valid for one use, such as placing students into course levels, and not for another, such as deciding who may work as a nurse.",
+        "At the center is the construct, the ability the test is meant to capture. Two things threaten it. The test may miss important parts of the ability (construct underrepresentation), or scores may be pushed around by things that are not the ability, such as typing speed or cultural knowledge (construct-irrelevant variance). Messick also counted the consequences of using a test as part of judging its validity."
+      ],
+      "example": "Suppose a university uses a written grammar test to exempt students from its language requirement. A heritage speaker who converses fluently with her grandparents fails it, and a student who memorized verb charts passes without being able to hold a conversation. If the requirement is meant to certify the ability to use the language, the scores do not support that conclusion.",
+      "whyItMatters": "You act on test scores constantly: placement, exemptions, admissions, English requirements. Validity gives you the right question to ask of each one. Not whether it is a good test, but whether this score is good evidence for this decision about this student.",
+      "sayIt": "A test score is only as good as the decision it is used for. The question is always whether this test gives good evidence for this particular purpose.",
+      "misconceptions": [
+        {
+          "myth": "A test is either valid or it is not.",
+          "reality": "Validity belongs to a use of the scores and comes in degrees. A test can support one decision well and another badly, so the evidence has to be weighed for each purpose."
+        }
+      ],
+      "terms": [
+        {
+          "term": "construct",
+          "def": "The ability or trait a test is intended to measure, such as academic listening ability."
+        },
+        {
+          "term": "construct underrepresentation",
+          "def": "A threat to validity in which a test leaves out important parts of the ability it claims to measure."
+        },
+        {
+          "term": "construct-irrelevant variance",
+          "def": "Differences in scores caused by something other than the ability being measured."
+        }
+      ],
+      "people": [
+        "Samuel Messick"
+      ],
+      "sources": [
+        {
+          "cite": "Messick, S. (1989). Validity. In R. L. Linn (Ed.), Educational measurement (3rd ed., pp. 13–103). American Council on Education and Macmillan.",
+          "year": 1989,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Bachman, L. F., & Palmer, A. S. (1996). Language testing in practice. Oxford University Press.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "Hughes, A. (2003). Testing for language teachers (2nd ed.). Cambridge University Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "reliability",
+        "washback",
+        "norm-and-criterion-referenced-tests"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reliability",
+      "strand": "assessment",
+      "title": "Reliability",
+      "tier": "core",
+      "order": 2,
+      "gist": "Reliability is the consistency of scores: how far a result would stay the same on another day, another form or with another rater.",
+      "explain": [
+        "No measurement is perfectly steady. A student's score reflects their ability plus some error: a bad night's sleep, a lucky guess, an unusually strict rater. Reliability describes how much of the score is signal and how little is noise. It is usually reported as a coefficient between 0 and 1, where higher means more consistent.",
+        "There are several ways to check it. Give the same test twice and compare (test-retest). Compare two versions of the test (parallel forms). Check whether the items within one test agree with each other (internal consistency). For speaking and writing, compare the scores different raters give the same performance (inter-rater reliability).",
+        "Reliability is necessary for validity but not enough for it. A bathroom scale that always reads five pounds heavy is reliable and wrong. In language testing the two can pull against each other: multiple-choice items are easy to score consistently, while the essays and interviews that best show real ability depend on human judgment. Rater training and clear rating scales are how programs narrow that gap."
+      ],
+      "example": "Suppose two instructors each rate the same thirty placement essays on a six-point scale. On twenty-two essays they agree. On the other eight they differ by two points or more, enough to put a student in a different course. Before changing the test, the program holds a norming session, where raters score sample essays together and talk through differences until their judgments converge.",
+      "whyItMatters": "When a student says the placement test got them wrong, reliability is half of the answer (validity is the other half). It tells you how much a single score should be trusted, and why borderline cases deserve a second look and not a rigid cutoff.",
+      "sayIt": "Every test score has some wobble in it. A good test keeps the wobble small, but if you are right on the line between two levels, it is fair to ask for a second look.",
+      "misconceptions": [
+        {
+          "myth": "A reliable test is a good test.",
+          "reality": "Reliability only means the scores are consistent. A test can be consistently measuring the wrong thing, so reliability has to be paired with evidence of validity."
+        }
+      ],
+      "terms": [
+        {
+          "term": "inter-rater reliability",
+          "def": "The degree to which different raters give the same score to the same performance."
+        },
+        {
+          "term": "internal consistency",
+          "def": "The degree to which the items in one test agree with each other in what they measure."
+        },
+        {
+          "term": "measurement error",
+          "def": "The part of a score caused by something other than the ability being tested."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Bachman, L. F. (1990). Fundamental considerations in language testing. Oxford University Press.",
+          "year": 1990,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment (New ed.). McGraw-Hill.",
+          "year": 2005,
+          "kind": "book"
+        },
+        {
+          "cite": "Hughes, A. (2003). Testing for language teachers (2nd ed.). Cambridge University Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "norm-and-criterion-referenced-tests",
+        "washback"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "washback",
+      "strand": "assessment",
+      "title": "Washback",
+      "aka": [
+        "backwash",
+        "test impact"
+      ],
+      "tier": "extended",
+      "order": 3,
+      "gist": "Washback is the effect a test has on teaching and learning, for better or worse, before anyone even takes it.",
+      "explain": [
+        "Tests reach backward into classrooms. When an exam matters, teachers teach toward it and students study what it rewards. This effect is called washback. If a university entrance exam tests only reading and grammar, high schools tend to drop speaking practice, whatever the official curriculum says.",
+        "Washback can be harmful or helpful. Narrow tests can narrow teaching into drills on test formats. A test that requires real speaking and writing can pull classroom time toward those skills. Arthur Hughes's advice follows from this: test the abilities you want to encourage, and test them directly.",
+        "Charles Alderson and Dianne Wall cautioned that washback should be studied, not assumed. In their research on a new English exam in Sri Lanka, the exam changed what teachers taught but had little effect on how they taught. A better test does not improve teaching by itself. Teacher training, materials and beliefs all shape what a test ends up doing."
+      ],
+      "example": "Suppose a language program replaces its multiple-choice final with a five-minute recorded conversation. Within a semester, instructors are spending more class time on pair work, and students are forming speaking groups before the exam. Nothing in the syllabus changed. The test told everyone what mattered.",
+      "whyItMatters": "Every requirement you administer sends a signal. If a placement test or exit requirement rewards only grammar, students will study only grammar. When you sit on a committee choosing an assessment, washback is the reason to ask what the test will teach students to value.",
+      "sayIt": "People study what the test rewards. So a good test is one where preparing for it is the same thing as actually getting better at the language.",
+      "misconceptions": [
+        {
+          "myth": "Washback is always a bad thing, another word for teaching to the test.",
+          "reality": "Washback can be positive. If a test asks for the real skill, such as holding a conversation, then preparing for it means practicing that skill."
+        }
+      ],
+      "terms": [
+        {
+          "term": "washback",
+          "def": "The influence of a test on teaching and learning."
+        },
+        {
+          "term": "high-stakes test",
+          "def": "A test whose results carry serious consequences, such as admission, graduation or employment."
+        },
+        {
+          "term": "direct testing",
+          "def": "Testing a skill by having the person perform it, such as testing writing with an essay."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Alderson, J. C., & Wall, D. (1993). Does washback exist? Applied Linguistics, 14(2), 115–129.",
+          "year": 1993,
+          "kind": "article"
+        },
+        {
+          "cite": "Wall, D., & Alderson, J. C. (1993). Examining washback: The Sri Lankan impact study. Language Testing, 10(1), 41–69.",
+          "year": 1993,
+          "kind": "article"
+        },
+        {
+          "cite": "Messick, S. (1996). Validity and washback in language testing. Language Testing, 13(3), 241–256.",
+          "year": 1996,
+          "kind": "article"
+        },
+        {
+          "cite": "Hughes, A. (2003). Testing for language teachers (2nd ed.). Cambridge University Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "norm-and-criterion-referenced-tests",
+        "communicative-language-teaching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "norm-and-criterion-referenced-tests",
+      "strand": "assessment",
+      "title": "Norm- and Criterion-Referenced Tests",
+      "aka": [
+        "NRT and CRT"
+      ],
+      "tier": "core",
+      "order": 4,
+      "gist": "A norm-referenced test ranks people against each other, while a criterion-referenced test checks each person against a defined standard.",
+      "explain": [
+        "The two kinds of test answer different questions. A norm-referenced test asks how this person compares with others. Scores are reported as percentiles or ranks, and the test is built to spread people out. A criterion-referenced test asks whether this person can do a specific thing. Scores are read against a stated standard, and in principle everyone can pass.",
+        "Robert Glaser drew the distinction in 1963, and James Dean Brown and Thom Hudson developed it for language programs. They tie test purpose to test type. Proficiency and placement decisions usually call for norm-referenced tests, because the aim is to sort a wide range of people. Diagnostic and achievement decisions call for criterion-referenced tests, because the aim is to see who has learned what the course taught.",
+        "Mixing them up causes familiar problems. Grading on a curve treats an achievement test as if it were norm-referenced, so some students must do poorly however much everyone learned. Using a broad proficiency test as a course final tells you little about what the course achieved, because it was not built around the course objectives."
+      ],
+      "example": "A driving test is criterion-referenced: you pass by parking, signaling and stopping correctly, no matter how other drivers did that day. A university entrance exam is norm-referenced: your percentile depends on everyone else who took it. In a language program, the placement test at the start sorts students into levels, and the unit test at the end checks the unit's objectives.",
+      "whyItMatters": "It explains why a student can do well in class and still receive a middling standardized score, and why those are not contradictory. It also gives you a clean way to explain placement results: the test sorted you, it did not grade you.",
+      "sayIt": "Some tests compare you with other people, and some check whether you can do a specific thing. A placement test sorts you into the right level. It is not a grade.",
+      "misconceptions": [
+        {
+          "myth": "A score of 70 percent means the same thing on any test.",
+          "reality": "On a criterion-referenced test it means you met 70 percent of a defined standard. On a norm-referenced test the raw percentage means little until it is compared with how others scored."
+        }
+      ],
+      "terms": [
+        {
+          "term": "norm-referenced test",
+          "def": "A test designed to rank test takers relative to one another."
+        },
+        {
+          "term": "criterion-referenced test",
+          "def": "A test designed to show whether each test taker has met a defined standard or objective."
+        },
+        {
+          "term": "percentile",
+          "def": "The percentage of test takers who scored at or below a given score."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Glaser, R. (1963). Instructional technology and the measurement of learning outcomes: Some questions. American Psychologist, 18(8), 519–521.",
+          "year": 1963,
+          "kind": "article"
+        },
+        {
+          "cite": "Brown, J. D., & Hudson, T. (2002). Criterion-referenced language testing. Cambridge University Press.",
+          "year": 2002,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment (New ed.). McGraw-Hill.",
+          "year": 2005,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "reliability",
+        "washback"
+      ],
+      "hawaii": "James Dean Brown and Thom Hudson did their work on criterion-referenced language testing as faculty members in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "validity--1",
+      "concept": "validity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Messick say that validity is not a property of a test?",
+      "answer": "Because what gets validated is the interpretation and use of scores. The same test can give good evidence for one decision and poor evidence for another, so validity is a judgment made for each purpose from the evidence.",
+      "points": [
+        "Validity concerns interpretations and uses of scores",
+        "The same test can be valid for one use and not another",
+        "It is a judgment from evidence, and a matter of degree"
+      ]
+    },
+    {
+      "id": "validity--2",
+      "concept": "validity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An airline uses a general English reading test to decide which pilots may fly international routes, where the job requires rapid radio communication. Scores are highly consistent. What is the main problem?",
+      "choices": [
+        "Reliability, because the pilots' scores will change from day to day",
+        "Washback, because the pilots will stop studying reading",
+        "Norm-referencing, because the pilots are compared with each other",
+        "Validity, because the test leaves out the ability the decision depends on"
+      ],
+      "answer": 3,
+      "why": "The scores are consistent, so reliability is fine. The problem is construct underrepresentation: a reading test gives little evidence about listening and speaking on the radio, so the scores do not support the decision being made."
+    },
+    {
+      "id": "validity--3",
+      "concept": "validity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A test that gives very consistent scores must be valid.",
+      "answer": false,
+      "why": "Consistency is reliability. A test can measure the wrong thing very consistently. Reliability is needed for validity but does not guarantee it."
+    },
+    {
+      "id": "validity--4",
+      "concept": "validity",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The ability a test is intended to measure, such as academic writing ability, is called the ___.",
+      "answers": [
+        "construct"
+      ],
+      "why": "Everything in validity comes back to the construct: does the test capture enough of it, and is anything else leaking into the scores?"
+    },
+    {
+      "id": "reliability--1",
+      "concept": "reliability",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain, with an example, how a test can be reliable without being valid.",
+      "answer": "Reliable means consistent, not correct. A grammar quiz used to certify speaking ability might give the same scores every time, yet those scores say little about speaking. Consistency is needed for a sound decision, but it does not make the test fit its purpose.",
+      "points": [
+        "Reliability is the consistency of scores",
+        "Validity is the fit between scores and the decision",
+        "An example of consistent scores that measure the wrong thing"
+      ]
+    },
+    {
+      "id": "reliability--2",
+      "concept": "reliability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "On a speaking exam, one examiner passes most candidates and another fails most, although candidates were assigned to them at random. Which kind of reliability is the problem, and what is the usual remedy?",
+      "choices": [
+        "Test-retest reliability; give the exam a second time",
+        "Inter-rater reliability; train raters on a shared scale",
+        "Internal consistency; add more items to the exam",
+        "Parallel-forms reliability; write a second version"
+      ],
+      "answer": 1,
+      "why": "The inconsistency is between raters judging comparable performances. The standard fix is rater training and a clear rating scale. The other choices address consistency across time, items or forms, none of which is the issue here."
+    },
+    {
+      "id": "reliability--3",
+      "concept": "reliability",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each kind of reliability to the question it answers.",
+      "pairs": [
+        [
+          "Test-retest",
+          "Would the same person get the same score next week?"
+        ],
+        [
+          "Parallel forms",
+          "Do two versions of the test give the same result?"
+        ],
+        [
+          "Internal consistency",
+          "Do the items within the test agree with each other?"
+        ],
+        [
+          "Inter-rater",
+          "Do different raters give one performance the same score?"
+        ]
+      ],
+      "why": "Each kind checks consistency across something different: time, versions, items or raters. Naming the source of the inconsistency is the first step to fixing it."
+    },
+    {
+      "id": "reliability--4",
+      "concept": "reliability",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Reliability is necessary for validity.",
+      "answer": true,
+      "why": "If scores bounce around for reasons unrelated to ability, they cannot support any conclusion about that ability. The reverse does not hold: consistent scores can still measure the wrong thing."
+    },
+    {
+      "id": "washback--1",
+      "concept": "washback",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A committee wants to replace an oral interview with a cheaper multiple-choice grammar test. Using the idea of washback, what would you ask them to consider?",
+      "answer": "The test tells teachers and students what counts. If only grammar is tested, class time and study will shift toward grammar and away from speaking. The saving in cost may be paid for in what students actually learn.",
+      "points": [
+        "Tests shape what is taught and studied",
+        "A grammar-only test pulls effort away from speaking",
+        "Weigh the effect on learning, not only the cost"
+      ]
+    },
+    {
+      "id": "washback--2",
+      "concept": "washback",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A ministry of education replaces a translation-based English exam with one that includes a speaking section. A year later, observers find teachers covering speaking topics but still lecturing in the old way. What does this illustrate?",
+      "choices": [
+        "Washback can change what is taught without changing how it is taught",
+        "Washback happens only with low-stakes tests given by classroom teachers",
+        "The new exam must be unreliable, since teaching did not improve",
+        "Speaking is a skill that cannot be tested directly in an exam"
+      ],
+      "answer": 0,
+      "why": "This matches what Alderson and Wall found in Sri Lanka: the exam shifted content but not method. A test can push in a direction, but teachers' training and beliefs decide how far classrooms move."
+    },
+    {
+      "id": "washback--3",
+      "concept": "washback",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Washback refers only to the harmful effects of testing on teaching.",
+      "answer": false,
+      "why": "Washback can be positive or negative. A test that calls for real use of the language can pull teaching toward real use."
+    },
+    {
+      "id": "washback--4",
+      "concept": "washback",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The effect that a test has on teaching and learning is called ___.",
+      "answers": [
+        "washback",
+        "backwash"
+      ],
+      "why": "Washback (also called backwash) is why test design is a teaching decision as well as a measurement decision."
+    },
+    {
+      "id": "norm-and-criterion-referenced-tests--1",
+      "concept": "norm-and-criterion-referenced-tests",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student placed into the intermediate course says, \"So I got a C on the placement test.\" What would you explain?",
+      "answer": "A placement test is norm-referenced: it sorts students across levels and does not grade them. Landing in the middle of the range means intermediate is the right starting point, not that she earned a C on anything.",
+      "points": [
+        "Placement tests sort; they do not grade",
+        "They are norm-referenced, built to spread people out",
+        "A middle score indicates a level, not a judgment of quality"
+      ]
+    },
+    {
+      "id": "norm-and-criterion-referenced-tests--2",
+      "concept": "norm-and-criterion-referenced-tests",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An instructor writes a final exam on the course's twelve objectives. Every student scores above 90 percent. The department chair says the exam was too easy, because it failed to spread students out. Whose reasoning fits the purpose of the test?",
+      "choices": [
+        "The chair's, because any good test produces a wide range of scores",
+        "The chair's, because high scores always signal low reliability",
+        "The instructor's, because an achievement test checks mastery of objectives",
+        "The instructor's, because final exams should be norm-referenced"
+      ],
+      "answer": 2,
+      "why": "A course final is an achievement test, which is criterion-referenced. If everyone met the objectives, high scores are the intended result. Expecting a spread applies norm-referenced logic to the wrong kind of test."
+    },
+    {
+      "id": "norm-and-criterion-referenced-tests--3",
+      "concept": "norm-and-criterion-referenced-tests",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each kind of test to the decision it serves.",
+      "pairs": [
+        [
+          "Proficiency test",
+          "How much of the language does this person command overall?"
+        ],
+        [
+          "Placement test",
+          "Which level of our program should this student enter?"
+        ],
+        [
+          "Diagnostic test",
+          "Which course objectives does this student still need to work on?"
+        ],
+        [
+          "Achievement test",
+          "Did this student learn what the course set out to teach?"
+        ]
+      ],
+      "why": "Brown groups proficiency and placement tests as norm-referenced, because they sort people, and diagnostic and achievement tests as criterion-referenced, because they check specific objectives."
+    },
+    {
+      "id": "norm-and-criterion-referenced-tests--4",
+      "concept": "norm-and-criterion-referenced-tests",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "On a criterion-referenced test, it is possible for every test taker to pass.",
+      "answer": true,
+      "why": "Each person is measured against the standard, not against other people. If everyone meets it, everyone passes. On a norm-referenced test, by design, someone is always at the bottom."
+    }
+  ]
+}

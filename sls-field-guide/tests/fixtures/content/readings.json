@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lightbown-2021-how-languages",
+    "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+    "year": 2021,
+    "why": "The friendliest introduction to second language acquisition, written for teachers.",
+    "level": "start",
+    "strand": "learning"
+  },
+  {
+    "id": "ortega-2009-understanding",
+    "cite": "Ortega, L. (2009). Understanding second language acquisition. Hodder Education.",
+    "year": 2009,
+    "why": "A fuller, research-rich survey once the basics are familiar.",
+    "level": "next",
+    "strand": "learning"
+  },
+  {
+    "id": "long-2015-tblt",
+    "cite": "Long, M. H. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.",
+    "year": 2015,
+    "why": "The most complete case for building courses around tasks. Demanding.",
+    "level": "deep",
+    "strand": "teaching"
+  },
+  {
+    "id": "larsen-freeman-2011-techniques",
+    "cite": "Larsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching (3rd ed.). Oxford University Press.",
+    "year": 2011,
+    "why": "Each teaching method shown through a classroom scene, then explained.",
+    "level": "start",
+    "strand": "teaching"
+  },
+  {
+    "id": "sakoda-2003-pidgin-grammar",
+    "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+    "year": 2003,
+    "why": "A short, readable grammar of Pidgin that shows how systematic it is.",
+    "level": "start",
+    "strand": "society"
+  },
+  {
+    "id": "brown-2005-testing",
+    "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment. McGraw-Hill.",
+    "year": 2005,
+    "why": "A practical guide to building and judging language tests.",
+    "level": "next",
+    "strand": "assessment"
+  }
+]

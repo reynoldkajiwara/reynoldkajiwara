@@ -1,0 +1,483 @@
+{
+  "concepts": [
+    {
+      "id": "input-hypothesis",
+      "strand": "learning",
+      "title": "The Input Hypothesis",
+      "aka": [
+        "comprehensible input",
+        "i + 1"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "We acquire a language by understanding messages that are just a little beyond what we can already handle.",
+      "explain": [
+        "Stephen Krashen proposed that languages are acquired in one way: by understanding input, meaning the language we hear and read. The input that matters most is comprehensible input pitched slightly above the learner's current level, which he wrote as i + 1. Context, pictures and what we already know about the world fill the gap.",
+        "On this view, speaking is a result of acquisition and not its cause, and studying rules only gives a conscious monitor for checking what we say. Krashen added an affective filter: anxiety, low motivation or low confidence can keep input from getting through, even when it is understood.",
+        "The hypothesis reshaped teaching by putting large amounts of listening and reading at the center. Researchers have criticized it as hard to test, since i + 1 is never defined precisely, and learners in input-rich immersion programs still show lasting gaps in grammar. Most of the field now treats comprehensible input as necessary but not sufficient."
+      ],
+      "example": "A beginner in Spanish watches a cooking video. She does not know the words for chop or onion, but she sees the knife, the onion and the action while the cook describes it. She understands the message, and the new words ride in on that understanding. Krashen would say this is acquisition happening, with no drill and no rule.",
+      "whyItMatters": "Students often arrive believing that grammar study is the whole job, or that shows and music are enough. This idea, and the criticism of it, lets you give a balanced answer: lots of understandable listening and reading is essential, and it is not the whole story.",
+      "sayIt": "You need a lot of listening and reading that you mostly understand, with a little stretch. That is the fuel. Most researchers think you also need to speak, get feedback and pay attention to how the language works.",
+      "misconceptions": [
+        {
+          "myth": "Krashen showed that immersion alone makes people fluent and accurate.",
+          "reality": "He argued that input is the cause of acquisition, but research on immersion students found strong comprehension alongside persistent grammar errors. Input is the base, and most researchers add interaction, output and attention to form."
+        }
+      ],
+      "terms": [
+        {
+          "term": "comprehensible input",
+          "def": "Language a learner can understand, even if it contains some words or structures they have not yet acquired."
+        },
+        {
+          "term": "affective filter",
+          "def": "Krashen's name for the emotional barrier, such as anxiety or low confidence, that can stop understood input from being acquired."
+        },
+        {
+          "term": "i + 1",
+          "def": "Krashen's shorthand for input one step beyond the learner's current level, which he wrote as i."
+        }
+      ],
+      "people": [
+        "Stephen Krashen"
+      ],
+      "sources": [
+        {
+          "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon Press.",
+          "year": 1982,
+          "kind": "book"
+        },
+        {
+          "cite": "Krashen, S. D. (1985). The input hypothesis: Issues and implications. Longman.",
+          "year": 1985,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "output-hypothesis",
+        "interaction-hypothesis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "interaction-hypothesis",
+      "strand": "learning",
+      "title": "The Interaction Hypothesis",
+      "aka": [
+        "negotiation of meaning"
+      ],
+      "tier": "core",
+      "order": 2,
+      "gist": "Conversation drives learning, because when communication breaks down, people adjust their talk in ways that make language understandable and noticeable.",
+      "explain": [
+        "Michael Long observed that when a learner and another speaker fail to understand each other, they stop and repair the problem. They ask for clarification, check what was meant, repeat and rephrase. Long called this negotiation of meaning, and argued that it tailors input to the learner's level better than any prepared simplification.",
+        "In his 1996 version, Long gave negotiation a second job. It connects input, the learner's attention and output in one moment. A learner who has just been misunderstood is primed to notice the corrected version that comes back. That makes feedback during conversation unusually useful, including recasts (a correct rewording of what the learner just said).",
+        "The evidence is strong by the standards of the field. A 2007 meta-analysis by Alison Mackey and Jaemyung Goo found that learners who took part in interaction clearly outperformed those who did not, with the clearest short-term gains in vocabulary. What is less settled is how much each ingredient (negotiation, feedback, modified output) contributes."
+      ],
+      "example": "A learner tells a classmate, \"Yesterday I buy a new, um, vacuum.\" The classmate asks, \"A what?\" The learner tries again: \"Vacuum. For cleaning the floor.\" \"Oh, you bought a vacuum cleaner.\" \"Yes, I bought a vacuum cleaner.\" In ten seconds the learner has been pushed to clarify, has heard a corrected version, and has repeated it.",
+      "whyItMatters": "It is the research case for small classes, pair work, conversation partners and study abroad done actively. When a student asks why they cannot just use an app, this is a large part of the answer: apps rarely misunderstand you and make you try again.",
+      "sayIt": "The moments when someone does not understand you and you have to try again are not failures. They are where a lot of the learning happens, so look for real conversations.",
+      "misconceptions": [
+        {
+          "myth": "Any conversation practice helps equally.",
+          "reality": "The benefit comes from negotiation and feedback. Smooth small talk where nothing is ever misunderstood, or where partners politely ignore problems, offers far fewer of the moments the hypothesis depends on."
+        }
+      ],
+      "terms": [
+        {
+          "term": "negotiation of meaning",
+          "def": "The back-and-forth work two speakers do to repair a breakdown in understanding."
+        },
+        {
+          "term": "clarification request",
+          "def": "A signal that something was not understood, such as \"Sorry?\" or \"What do you mean?\""
+        },
+        {
+          "term": "confirmation check",
+          "def": "Repeating or rephrasing what the other person said to make sure you understood it."
+        },
+        {
+          "term": "comprehension check",
+          "def": "Asking whether your own message got through, such as \"Do you follow?\""
+        }
+      ],
+      "people": [
+        "Michael Long"
+      ],
+      "sources": [
+        {
+          "cite": "Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In W. C. Ritchie & T. K. Bhatia (Eds.), Handbook of second language acquisition (pp. 413–468). Academic Press.",
+          "year": 1996,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Long, M. H. (1981). Input, interaction, and second language acquisition. Annals of the New York Academy of Sciences, 379, 259–278.",
+          "year": 1981,
+          "kind": "article"
+        },
+        {
+          "cite": "Mackey, A., & Goo, J. (2007). Interaction research in SLA: A meta-analysis and research synthesis. In A. Mackey (Ed.), Conversational interaction in second language acquisition (pp. 407–452). Oxford University Press.",
+          "year": 2007,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "input-hypothesis"
+      ],
+      "related": [
+        "output-hypothesis",
+        "noticing-hypothesis",
+        "corrective-feedback-types"
+      ],
+      "hawaii": "Long was on the faculty of the University of Hawaiʻi at Mānoa for many years, and his 1996 statement of the hypothesis dates from that time.",
+      "confidence": "high"
+    },
+    {
+      "id": "noticing-hypothesis",
+      "strand": "learning",
+      "title": "The Noticing Hypothesis",
+      "tier": "core",
+      "order": 3,
+      "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
+      "explain": [
+        "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
+        "The idea pushed back against the view that adults pick up languages the way children seem to, entirely without awareness. It gave teachers a reason to draw attention to form inside meaningful communication, for example by highlighting endings in a text or reformulating what a student just said.",
+        "Critics ask how much awareness is really required and whether some learning happens below it. Schmidt himself softened the claim over time: more noticing leads to more learning, and noticing may not be strictly necessary for every kind of knowledge. Attention is still treated as central."
+      ],
+      "example": "Schmidt kept a diary while learning Portuguese in Brazil and recorded his own conversations. Comparing the two, he found that the verb forms he started using were almost always ones he had written about noticing in what people said to him. Forms that had been present in the input for months, but that he never remarked on, did not appear in his speech.",
+      "whyItMatters": "It explains why years of living abroad or watching shows does not guarantee accuracy, and why good language classes mix real communication with moments of attention to form. It is a quick, honest answer to a student who asks why they should take a class at all.",
+      "sayIt": "You can hear something a thousand times and still not learn it. What changes things is the moment you actually notice it, and good teaching is built to create those moments.",
+      "misconceptions": [
+        {
+          "myth": "If you get enough exposure, the grammar takes care of itself.",
+          "reality": "Exposure is necessary but not sufficient. Adults often plateau with fluent, inaccurate speech unless something directs their attention to the forms they are missing."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intake",
+          "def": "The part of the input that a learner actually registers and can use for learning."
+        },
+        {
+          "term": "noticing the gap",
+          "def": "Becoming aware of a difference between what you say and what proficient speakers say."
+        }
+      ],
+      "people": [
+        "Richard Schmidt"
+      ],
+      "sources": [
+        {
+          "cite": "Schmidt, R. W. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.",
+          "year": 1990,
+          "kind": "article"
+        },
+        {
+          "cite": "Schmidt, R. W., & Frota, S. N. (1986). Developing basic conversational ability in a second language: A case study of an adult learner of Portuguese. In R. R. Day (Ed.), Talking to learn: Conversation in second language acquisition (pp. 237–326). Newbury House.",
+          "year": 1986,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "input-hypothesis"
+      ],
+      "related": [
+        "focus-on-form",
+        "interaction-hypothesis"
+      ],
+      "hawaii": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
+      "confidence": "high"
+    },
+    {
+      "id": "output-hypothesis",
+      "strand": "learning",
+      "title": "The Output Hypothesis",
+      "aka": [
+        "comprehensible output",
+        "pushed output"
+      ],
+      "tier": "core",
+      "order": 4,
+      "gist": "Producing language, especially when pushed to be precise, does things for learning that understanding alone cannot.",
+      "explain": [
+        "Merrill Swain studied children in Canadian French immersion schools. After years of lessons taught in French they understood the language very well, but their speaking and writing still had basic grammatical errors. They had received plenty of comprehensible input. What they had rarely had to do was produce exact, extended French.",
+        "Swain concluded that understanding and producing make different demands. A listener can get the message from key words and context and skip the grammar. A speaker cannot. Being pushed to say something clearly and accurately forces the learner to work out how the language actually puts the meaning together.",
+        "She later named three functions of output. It makes learners notice what they cannot yet say. It lets them test a guess about the language and see how listeners react. And talking about language with others, which she later called languaging, helps them reflect on it and gain control of it."
+      ],
+      "example": "Picture a grade 8 immersion student who follows a science lesson in French with ease. Asked to explain the experiment to a visitor, she gets the idea across with simple verbs and wrong endings. She has always been understood, so nobody has pushed her further. When the teacher asks her to say it again more exactly, she starts searching for the verb forms.",
+      "whyItMatters": "It is why programs build in speaking and writing with real demands, not only listening and reading, and why conversation hours, tutoring and presentations are worth a student's time. It also explains the confident listener who freezes when asked to speak.",
+      "sayIt": "Understanding is not the same as being able to say it. When you have to explain something clearly, you find the holes in what you know, and finding them is how you start to fill them.",
+      "misconceptions": [
+        {
+          "myth": "Speaking is only practice for what you have already learned.",
+          "reality": "Swain's point is that output is part of learning itself. Trying to say something exactly exposes gaps, tests guesses and prompts reflection in ways that listening does not."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pushed output",
+          "def": "Speech or writing in which the learner is nudged to go beyond getting the message across and to be precise, coherent and appropriate."
+        },
+        {
+          "term": "languaging",
+          "def": "Swain's later term for using language, often in talk with others, to think through a language problem."
+        }
+      ],
+      "people": [
+        "Merrill Swain"
+      ],
+      "sources": [
+        {
+          "cite": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In S. M. Gass & C. G. Madden (Eds.), Input in second language acquisition (pp. 235–253). Newbury House.",
+          "year": 1985,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Swain, M. (1995). Three functions of output in second language learning. In G. Cook & B. Seidlhofer (Eds.), Principle and practice in applied linguistics: Studies in honour of H. G. Widdowson (pp. 125–144). Oxford University Press.",
+          "year": 1995,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "input-hypothesis"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "noticing-hypothesis",
+        "communicative-language-teaching"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "input-hypothesis--1",
+      "concept": "input-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says she will just watch Korean dramas with the subtitles off until she is fluent. What would Krashen approve of in that plan, and what would later researchers add?",
+      "answer": "Krashen would approve of large amounts of input, provided she can mostly understand it. Later researchers would add that input alone tends to leave gaps in accuracy, so she also needs chances to speak, get feedback and notice forms.",
+      "points": [
+        "Input has to be comprehensible, not just present",
+        "Krashen sees input as the cause of acquisition",
+        "Most researchers say input is necessary but not sufficient"
+      ]
+    },
+    {
+      "id": "input-hypothesis--2",
+      "concept": "input-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher of beginning Japanese tells a simple story using pictures, gestures and repetition. Students understand almost everything, though several of the verb forms are new to them. Which idea is the teacher applying most directly?",
+      "choices": [
+        "The Output Hypothesis: learners are pushed to produce precise language",
+        "The Input Hypothesis: learners understand messages a little beyond their level",
+        "The Noticing Hypothesis: learners are led to consciously register a form",
+        "The Interaction Hypothesis: learners negotiate meaning when talk breaks down"
+      ],
+      "answer": 1,
+      "why": "The teacher is making input understandable while it contains some new language, which is i + 1. No one is pushed to speak (output), nothing draws attention to the verb forms (noticing), and there is no breakdown to negotiate (interaction)."
+    },
+    {
+      "id": "input-hypothesis--3",
+      "concept": "input-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Krashen's account, speaking practice is the main cause of acquisition.",
+      "answer": false,
+      "why": "Krashen held that speaking emerges as a result of acquisition, which comes from understanding input. The view that producing language itself drives learning belongs to Swain's Output Hypothesis."
+    },
+    {
+      "id": "input-hypothesis--4",
+      "concept": "input-hypothesis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Krashen proposed that anxiety or low confidence raises the ___ filter, which keeps input from being acquired.",
+      "answers": [
+        "affective"
+      ],
+      "why": "The affective filter is the emotional side of the theory: input can be understood and still not be taken in if the learner is anxious or unmotivated."
+    },
+    {
+      "id": "interaction-hypothesis--1",
+      "concept": "interaction-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Long think conversation with breakdowns in it can be better for learning than smooth, carefully simplified input?",
+      "answer": "Because a breakdown forces both speakers to adjust. The input gets tuned to exactly what this learner did not understand, the learner's attention is on the problem, and a corrected version arrives right when it can be noticed and reused.",
+      "points": [
+        "Negotiation tailors input to the individual learner",
+        "Attention is focused on the trouble spot",
+        "Feedback and modified output happen in the same moment"
+      ]
+    },
+    {
+      "id": "interaction-hypothesis--2",
+      "concept": "interaction-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program is choosing between two speaking activities. In A, pairs read a scripted dialogue aloud. In B, each partner holds half of the information needed to plan a trip, so they must ask, check and clarify. Why would the Interaction Hypothesis favor B?",
+      "choices": [
+        "B exposes learners to more accurate models of the language than a script does",
+        "B lowers anxiety, so more of the input passes the affective filter",
+        "B creates gaps that partners must negotiate, producing adjusted input and feedback",
+        "B lets learners rehearse correct sentences until they become automatic"
+      ],
+      "answer": 2,
+      "why": "An information gap makes misunderstanding likely and repair necessary, which is where negotiation happens. The script in A is actually the more accurate model, and nothing in B is about anxiety or rehearsal."
+    },
+    {
+      "id": "interaction-hypothesis--3",
+      "concept": "interaction-hypothesis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each conversational move to an example of it.",
+      "pairs": [
+        [
+          "Clarification request",
+          "\"Sorry, what do you mean by that?\""
+        ],
+        [
+          "Confirmation check",
+          "\"You mean the bus was late?\""
+        ],
+        [
+          "Comprehension check",
+          "\"Does that make sense so far?\""
+        ],
+        [
+          "Recast",
+          "\"Oh, you went to the bank.\""
+        ]
+      ],
+      "why": "A clarification request says I did not understand. A confirmation check tests my understanding of you. A comprehension check tests your understanding of me. A recast quietly gives back a corrected version."
+    },
+    {
+      "id": "interaction-hypothesis--4",
+      "concept": "interaction-hypothesis",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the steps of a typical negotiation of meaning in order.",
+      "sequence": [
+        "The learner says something the listener cannot follow",
+        "The listener signals the problem, for example with \"Sorry?\"",
+        "The learner rephrases or repairs the message",
+        "The listener shows understanding and the conversation moves on"
+      ],
+      "why": "Negotiation is a repair loop: trouble, signal, repair, resolution. The learning opportunity sits in the middle two steps, where the learner has to rework the message and may hear a better version."
+    },
+    {
+      "id": "noticing-hypothesis--1",
+      "concept": "noticing-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student has lived in Tokyo for three years, chats easily, and still drops particles constantly. How would the Noticing Hypothesis explain that?",
+      "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and what is not noticed is not learned.",
+      "points": [
+        "Input is not the same as intake",
+        "Learning needs conscious attention to the form",
+        "Low-salience forms are easy to never notice"
+      ]
+    },
+    {
+      "id": "noticing-hypothesis--2",
+      "concept": "noticing-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
+      "choices": [
+        "It makes a form more likely to be noticed while students stay focused on meaning",
+        "It lowers anxiety so that more input gets through to the learner",
+        "It forces learners to produce the form, which tests their hypotheses",
+        "It delays the form until learners are developmentally ready for it"
+      ],
+      "answer": 0,
+      "why": "Bolding is input enhancement: it raises the odds of noticing without stopping communication. The second choice describes the affective filter, the third describes output, and the fourth describes teachability."
+    },
+    {
+      "id": "noticing-hypothesis--3",
+      "concept": "noticing-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to the Noticing Hypothesis, adults acquire grammar mainly without being aware of it, as long as they get enough comprehensible input.",
+      "answer": false,
+      "why": "That is the position Schmidt was arguing against. He held that learners must consciously register a form for it to become intake."
+    },
+    {
+      "id": "noticing-hypothesis--4",
+      "concept": "noticing-hypothesis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Schmidt called the portion of input that a learner consciously registers ___.",
+      "answers": [
+        "intake"
+      ],
+      "why": "Input is everything the learner is exposed to. Intake is the part that is noticed and so becomes available for learning."
+    },
+    {
+      "id": "output-hypothesis--1",
+      "concept": "output-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Immersion students in Canada understood French very well after years of schooling but still made basic errors when speaking. How did Swain explain the gap?",
+      "answer": "Comprehension lets you rely on context and key words, so grammar can be skipped. The students had plenty of input but were rarely pushed to produce precise French, and it is production that forces attention to how meanings are put into grammar.",
+      "points": [
+        "Comprehension can bypass grammar; production cannot",
+        "The students had plenty of comprehensible input",
+        "What they lacked was pushed output"
+      ]
+    },
+    {
+      "id": "output-hypothesis--2",
+      "concept": "output-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student has listened to Mandarin podcasts for two years and follows them well. In her first conversation class she cannot build a sentence about her weekend. Which explanation fits the Output Hypothesis?",
+      "choices": [
+        "Her affective filter was too high during two years of listening",
+        "The podcasts were above her level, so the input was not comprehensible",
+        "She has not yet reached the stage where those structures are learnable",
+        "She has rarely had to turn her own meanings into exact language"
+      ],
+      "answer": 3,
+      "why": "She clearly understood the input, so comprehensibility and the filter are not the issue. What she has missed is production, which demands grammatical processing that listening lets a learner skip."
+    },
+    {
+      "id": "output-hypothesis--3",
+      "concept": "output-hypothesis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each function of output that Swain described to what it looks like.",
+      "pairs": [
+        [
+          "Noticing",
+          "A learner realizes mid-sentence that she does not know how to say it"
+        ],
+        [
+          "Hypothesis testing",
+          "A learner tries a new form to see whether listeners accept it"
+        ],
+        [
+          "Reflecting on language",
+          "Two learners talk through why one wording is right"
+        ]
+      ],
+      "why": "Output can reveal a gap, serve as an experiment, or become something to discuss. All three depend on the learner actually producing language."
+    },
+    {
+      "id": "output-hypothesis--4",
+      "concept": "output-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to Swain, a learner can understand a message well without fully processing its grammar.",
+      "answer": true,
+      "why": "Context and key words are often enough for comprehension. That is exactly why Swain argued that comprehension alone does not push grammatical development, and that production adds something."
+    }
+  ]
+}

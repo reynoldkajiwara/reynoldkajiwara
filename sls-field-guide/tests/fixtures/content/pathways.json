@@ -1,0 +1,113 @@
+[
+  {
+    "id": "teach-abroad-programs",
+    "title": "Teaching English abroad",
+    "family": "teach",
+    "summary": "One or two years as an assistant or co-teacher in schools abroad through a government program.",
+    "work": "You plan and teach conversation-focused lessons alongside a local teacher, run clubs, and represent your home culture. Most programs are cultural exchange first and teaching second.",
+    "entry": "A bachelor's degree in any field. Most programs require citizenship of specific countries, and some ask for a teaching certificate.",
+    "titles": [
+      "Assistant Language Teacher",
+      "English Teaching Assistant"
+    ],
+    "employers": [
+      "JET Program",
+      "EPIK",
+      "Fulbright English Teaching Assistant Program"
+    ],
+    "draws": [
+      "teaching",
+      "learning"
+    ],
+    "concepts": [
+      "communicative-language-teaching",
+      "task-based-language-teaching",
+      "corrective-feedback-types",
+      "input-hypothesis"
+    ],
+    "firstSteps": [
+      "Get tutoring or classroom hours now.",
+      "Study the host language.",
+      "Start the application a year ahead."
+    ],
+    "caveats": "Placements are fixed term and mostly assistant level, with citizenship limits.",
+    "links": [
+      {
+        "label": "JET Program USA",
+        "url": "https://jetprogramusa.org/"
+      }
+    ]
+  },
+  {
+    "id": "language-assessment",
+    "title": "Language testing and assessment",
+    "family": "build",
+    "summary": "Designing, scoring and researching language tests.",
+    "work": "You write and review test items, train raters, analyze score data and document evidence that a test measures what it claims to.",
+    "entry": "Entry roles exist with a bachelor's degree, but most specialist positions ask for a master's degree in applied linguistics or measurement.",
+    "titles": [
+      "Assessment specialist",
+      "Test developer",
+      "Rater"
+    ],
+    "employers": [
+      "Testing organizations",
+      "University language programs"
+    ],
+    "draws": [
+      "assessment",
+      "research"
+    ],
+    "concepts": [
+      "validity",
+      "reliability",
+      "washback",
+      "norm-and-criterion-referenced-tests"
+    ],
+    "firstSteps": [
+      "Take a language testing course.",
+      "Volunteer as a rater or item reviewer."
+    ],
+    "links": [
+      {
+        "label": "International Language Testing Association",
+        "url": "https://www.iltaonline.com/"
+      }
+    ]
+  },
+  {
+    "id": "academic-advising",
+    "title": "Academic advising and student services",
+    "family": "serve",
+    "summary": "Guiding students through a degree and toward what comes after it.",
+    "work": "You meet students one to one, explain options, connect them to resources and keep records. Multilingual and international students are a large share of the work at many universities.",
+    "entry": "A bachelor's degree for entry roles. Many universities prefer a master's degree in education, counseling or a related field.",
+    "titles": [
+      "Academic advisor",
+      "Student services specialist"
+    ],
+    "employers": [
+      "Universities",
+      "Community colleges"
+    ],
+    "draws": [
+      "society",
+      "learner"
+    ],
+    "concepts": [
+      "native-speakerism",
+      "language-ideology",
+      "world-englishes"
+    ],
+    "firstSteps": [
+      "Work as a peer advisor or mentor.",
+      "Learn the campus resources well."
+    ],
+    "links": [
+      {
+        "label": "NACADA",
+        "url": "https://nacada.ksu.edu/"
+      }
+    ]
+  }
+]
