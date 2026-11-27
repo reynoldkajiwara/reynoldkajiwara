@@ -82,7 +82,8 @@ describe('todayPlan: what to learn next', () => {
   });
 
   it('has nothing to suggest, and says so, once everything is learned', () => {
-    const plan = todayPlan(ix, stateWith(ids(ix.concepts)), NOW);
+    const all = ids(ix.concepts);
+    const plan = todayPlan(ix, withCards(ix, stateWith(all), all, { due: T + 5, last: T - 1 }), NOW);
     expect(plan.next).toEqual([]);
     expect(plan.doneForToday).toBe(true);
   });
@@ -115,9 +116,20 @@ describe('todayPlan: what is due', () => {
     const plan = todayPlan(ix, s, NOW);
     expect(plan.due).toHaveLength(64);
     expect(plan.reviewMinutes).toBe(32);
-    const one = stateWith(['validity']);
+    const one = stateWith(['validity'], NOW.getTime());
     one.cards['validity--1'] = card({ due: T });
     expect(todayPlan(ix, one, NOW).reviewMinutes).toBe(1);
+  });
+
+  it('adds the unseen questions of a concept from the day after it was learned', () => {
+    const today = stateWith(['validity'], NOW.getTime());
+    today.cards['validity--1'] = card({ due: T + 3 });
+    expect(todayPlan(ix, today, NOW).due).toEqual([]);
+    const earlier = stateWith(['validity']);
+    earlier.cards['validity--1'] = card({ due: T + 3 });
+    const due = todayPlan(ix, earlier, NOW).due;
+    expect(due).not.toContain('validity--1');
+    expect(due).toEqual(ix.itemsByConcept['validity'].map((i) => i.id).filter((id) => id !== 'validity--1').sort());
   });
 });
 
