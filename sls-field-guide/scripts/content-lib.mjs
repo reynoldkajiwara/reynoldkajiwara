@@ -44,7 +44,9 @@ export function loadContent(dir = CONTENT_DIR) {
   };
   const conceptFiles = fromDir('concepts');
   const debateFiles = fromDir('debates');
+  const plan = opt('_plan/taxonomy.json', null);
   return {
+    planned: new Set((plan?.concepts || []).map((x) => x.id)),
     strands: opt('strands.json', []),
     conceptFiles,
     concepts: conceptFiles.flatMap((f) => f.data.concepts || []),
@@ -156,7 +158,11 @@ export function validate(c, { strict = true } = {}) {
     unique(where, v);
     for (const id of v) {
       if (id === self) err(where, 'refers to itself');
-      else if (!conceptIds.has(id)) ref(where, `unknown concept "${id}"`);
+      else if (!conceptIds.has(id)) {
+        // Planned but not written yet: fine while the content set is still growing (the bundler drops the link).
+        if (c.planned?.has(id)) warn(where, `concept "${id}" is planned but not written yet`);
+        else ref(where, `unknown concept "${id}"`);
+      }
     }
   };
   const pathwayRefs = (where, v) => {

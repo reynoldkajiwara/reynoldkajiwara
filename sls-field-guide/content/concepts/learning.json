@@ -1,0 +1,2017 @@
+{
+  "concepts": [
+    {
+      "id": "second-foreign-language-contexts",
+      "strand": "learning",
+      "title": "Second and Foreign Language Learning Contexts",
+      "aka": [
+        "naturalistic vs. instructed learning"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "Where you learn a language (surrounded by it, only in a classroom, or in immersion) shapes how much input, interaction and real need to communicate you get.",
+      "explain": [
+        "A second language context is one where the language is used in daily life around the learner, such as English for a newcomer to Honolulu. A foreign language context is one where the language is mostly met in a classroom, such as French in a high school in Ohio. Learning without lessons, by living in the language, is called naturalistic. Learning with the help of teaching is called instructed.",
+        "The difference matters because of what each setting supplies: input (the language a learner hears and reads), interaction, and a real need to communicate. Someone living in the language may hear it for hours a day and must use it to get things done. A student in a foreign language class may get three or four hours a week, mostly from one teacher. Immersion schooling, where school subjects are taught through the language, and study abroad are designed to raise all three.",
+        "The categories are tidy. Real lives are not. A study abroad student can spend the semester with friends from home. An immigrant can work and live almost entirely in the first language. Online media now puts English, Korean or Japanese in the pocket of a learner anywhere. So researchers increasingly describe the exposure and use a learner actually has, and they are careful about carrying findings from one setting to another."
+      ],
+      "example": "Two students finish second-year Japanese. Kai keeps taking class four hours a week in Honolulu and uses Japanese almost nowhere else. Mina spends a year with a host family in Osaka, ordering food, texting friends and sitting through dinners she half understands. A year later Mina is far more fluent and at ease. Kai may still beat her on a written grammar test. Same language, same starting point, different contexts, different strengths.",
+      "whyItMatters": "Students ask whether a class, an immersion program or a year abroad is \"best.\" Each offers different amounts of input, interaction and feedback. Knowing this helps you advise on study abroad, explain why classroom learners progress the way they do, and read research with the right question: where were these learners?",
+      "sayIt": "It is not just how long you study, it is where and how you meet the language. A class gives you structure and feedback. Living in the language gives you hours and a reason to speak. The strongest learners get both.",
+      "misconceptions": [
+        {
+          "myth": "Living in the country is all you need. You will just pick the language up.",
+          "reality": "Living there gives opportunity, not a guarantee. Many long-term residents plateau, and study abroad results vary widely with how much learners actually use the language. Instruction tends to help accuracy."
+        },
+        {
+          "myth": "Classroom learning is not real language learning.",
+          "reality": "Instructed learners pass through much the same developmental stages as naturalistic ones, and instruction usually speeds progress and improves accuracy. What classrooms often lack is sheer quantity of input and practice."
+        }
+      ],
+      "terms": [
+        {
+          "term": "second language context",
+          "def": "A setting where the language being learned is widely used in the surrounding community."
+        },
+        {
+          "term": "foreign language context",
+          "def": "A setting where the language is mainly encountered in class, not in daily life outside it."
+        },
+        {
+          "term": "naturalistic learning",
+          "def": "Picking up a language through everyday use and exposure, without formal teaching."
+        },
+        {
+          "term": "instructed learning",
+          "def": "Learning a language with the help of teaching, usually in a classroom."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Collentine, J., & Freed, B. F. (2004). Learning context and its effects on second language acquisition: Introduction. Studies in Second Language Acquisition, 26(2), 153–171.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263104262015"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "teaching-contexts-esl-efl",
+        "study-abroad-outcomes",
+        "immersion-education",
+        "instructed-sla-effectiveness"
+      ],
+      "hawaii": "Hawaiian immersion schooling, from Pūnana Leo preschools to Kula Kaiapuni programs in public schools, is a clear immersion context: children learn their school subjects through Hawaiian while English dominates much of life outside school.",
+      "confidence": "high"
+    },
+    {
+      "id": "behaviorism-contrastive-analysis",
+      "strand": "learning",
+      "title": "Behaviorism and the Contrastive Analysis Hypothesis",
+      "aka": [
+        "CAH",
+        "habit formation"
+      ],
+      "tier": "core",
+      "order": 2,
+      "gist": "In the 1950s, language learning was seen as habit formation, and learners' difficulties were predicted by comparing their first language with the new one.",
+      "explain": [
+        "Behaviorism, the dominant psychology of the mid-twentieth century, treated learning as habit formation: a response that is rewarded gets repeated until it is automatic. B. F. Skinner gave the best-known behaviorist account of language. On that view a first language is a set of deeply practiced habits, and learning a second one means building new habits while the old ones get in the way.",
+        "Charles Fries and, after him, Robert Lado built a teaching program on this view. Compare the learner's first language with the target language (the one being learned), point by point. Where the two match, learning should be easy (positive transfer). Where they differ, the old habit should intrude and cause errors (negative transfer, or interference). Materials should then drill the differences. This is the Contrastive Analysis Hypothesis, and it underpinned the Audiolingual Method.",
+        "The prediction was only partly right. Many predicted errors never showed up, and many real errors looked like those of children learning the language, whatever the learner's first language. Some differences turned out to be easy, and subtle similarities hard. Meanwhile Chomsky's critique of Skinner undercut the habit account itself. What survives is the solid finding that the first language matters, now studied as crosslinguistic influence: real, but selective, and not a simple matter of difference equals difficulty."
+      ],
+      "example": "Spanish puts most adjectives after the noun (la casa blanca), so contrastive analysis predicts a Spanish speaker will say \"the house white\" in English. That does happen. But the theory also predicts that English speakers learning French will misplace object pronouns (\"Je vois les\" for \"Je les vois\") and that French speakers learning English will do the mirror image (\"I them see\"). The first error is common. The second is rare. Same difference, unequal difficulty.",
+      "whyItMatters": "Students, and plenty of teachers, still assume every mistake is \"your first language interfering.\" Knowing the history lets you give a truer account: the first language is one influence among several. It also explains where drill-heavy teaching came from and why the field moved on.",
+      "sayIt": "Your first language does shape how you learn the next one, but it does not explain every mistake. Plenty of errors are just a normal part of building a new system, and speakers of very different languages make the same ones.",
+      "misconceptions": [
+        {
+          "myth": "The more two languages differ at some point, the harder that point will be to learn.",
+          "reality": "Difference does not equal difficulty. Some big differences are learned quickly, and close similarities can cause lasting confusion. Overall distance between languages does slow learning, but point-by-point error prediction failed."
+        },
+        {
+          "myth": "Contrastive analysis was wrong, so the first language does not matter.",
+          "reality": "The strong predictive claim failed, not the idea of transfer. First language influence is well documented in pronunciation, vocabulary, grammar and pragmatics. It is studied today as crosslinguistic influence."
+        }
+      ],
+      "terms": [
+        {
+          "term": "behaviorism",
+          "def": "A school of psychology that explains learning as habits formed through stimulus, response and reinforcement."
+        },
+        {
+          "term": "contrastive analysis",
+          "def": "A systematic comparison of two languages to find their similarities and differences."
+        },
+        {
+          "term": "negative transfer",
+          "def": "A first language pattern carried into the second language where it does not fit, causing an error. Also called interference."
+        },
+        {
+          "term": "positive transfer",
+          "def": "A first language pattern that happens to work in the second language, making that feature easier."
+        }
+      ],
+      "people": [
+        "Robert Lado",
+        "Charles Fries",
+        "B. F. Skinner"
+      ],
+      "sources": [
+        {
+          "cite": "Lado, R. (1957). Linguistics across cultures: Applied linguistics for language teachers. University of Michigan Press.",
+          "year": 1957,
+          "kind": "book"
+        },
+        {
+          "cite": "Wardhaugh, R. (1970). The contrastive analysis hypothesis. TESOL Quarterly, 4(2), 123–130.",
+          "year": 1970,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3586182"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "second-foreign-language-contexts"
+      ],
+      "related": [
+        "audiolingual-method",
+        "crosslinguistic-influence",
+        "error-analysis",
+        "innatism-universal-grammar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "innatism-universal-grammar",
+      "strand": "learning",
+      "title": "Innatism and Universal Grammar",
+      "aka": [
+        "UG",
+        "generative SLA",
+        "nativism"
+      ],
+      "tier": "core",
+      "order": 3,
+      "gist": "Chomsky argued that humans are born with knowledge specific to language. Second language research asks whether adult learners can still draw on it.",
+      "explain": [
+        "Noam Chomsky argued that children could not learn language by imitation and reinforcement alone. They end up knowing far more than the speech around them could teach, including what is impossible in their language, and they do it quickly and without lessons. This gap is called the poverty of the stimulus. His answer was that humans are born with Universal Grammar (UG), an innate set of principles that limits what a human language can be.",
+        "For second language acquisition, the question is whether adults still have that endowment. Positions range from full access (UG still guides learning, as in a child) through partial access or access only by way of the first language, to no access (adults rely on general problem solving). Researchers such as Lydia White test this by asking whether learners know subtle things about the second language that neither their first language nor their classes could have taught them.",
+        "The field is divided. Generative researchers, who work in Chomsky's tradition, report cases where learners do show such knowledge. Usage-based researchers argue that general learning mechanisms working on rich input can explain acquisition without a language-specific endowment. UG research also says little about vocabulary, fluency or classroom teaching, and was never meant to. It remains an active tradition, and one side of a real, unresolved debate."
+      ],
+      "example": "English allows \"What did Mary say that John bought?\" but not \"What did Mary hear the rumor that John bought?\" Nobody teaches this, and nobody says the bad version, so it never gets corrected. Researchers ask learners which sentences sound possible. If speakers of Korean or Chinese, languages that leave question words in place, still reject the bad English sentences, generative researchers take that as a sign Universal Grammar is at work. Results have been mixed, which keeps the debate alive.",
+      "whyItMatters": "This is the root of the field's biggest argument: is language a special, inborn faculty or the product of general learning? Scholars line up on both sides. Knowing the terms lets you follow talks in the generative tradition and explain why linguistics courses spend so long on what speakers know without being taught.",
+      "sayIt": "Children seem to know things about their language that nobody taught them. One explanation is that we are born with a blueprint for language. A big question in our field is whether that blueprint still helps adults.",
+      "misconceptions": [
+        {
+          "myth": "Universal Grammar means all languages share the same grammar rules.",
+          "reality": "UG is a claim about abstract limits on possible grammars, not a list of shared rules. Languages differ enormously on the surface. The claim is that they vary within inborn bounds."
+        },
+        {
+          "myth": "Chomsky's theory tells teachers how to teach languages.",
+          "reality": "UG is a theory of what speakers know, not of teaching. Chomsky himself told language teachers he was skeptical that linguistics and psychology had much to offer them. The effect on teaching was indirect, mainly by discrediting the habit-formation view behind drills."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Universal Grammar",
+          "def": "The proposed innate knowledge of language that all humans share and that limits what a human grammar can look like."
+        },
+        {
+          "term": "poverty of the stimulus",
+          "def": "The argument that speakers know more about their language than the input they received could have taught them."
+        },
+        {
+          "term": "access to UG",
+          "def": "The question of whether second language learners can still use Universal Grammar, fully, partly or not at all."
+        },
+        {
+          "term": "generative linguistics",
+          "def": "The research tradition, begun by Chomsky, that models the unconscious grammatical knowledge in a speaker's mind."
+        }
+      ],
+      "people": [
+        "Noam Chomsky",
+        "Lydia White"
+      ],
+      "sources": [
+        {
+          "cite": "Chomsky, N. (1959). Review of Verbal behavior, by B. F. Skinner. Language, 35(1), 26–58.",
+          "year": 1959,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/411334"
+        },
+        {
+          "cite": "White, L. (2003). Second language acquisition and Universal Grammar. Cambridge University Press.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511815065"
+        },
+        {
+          "cite": "Mitchell, R., Myles, F., & Marsden, E. (2019). Second language learning theories (4th ed.). Routledge.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315617046"
+        }
+      ],
+      "prereqs": [
+        "behaviorism-contrastive-analysis"
+      ],
+      "related": [
+        "fundamental-difference-hypothesis",
+        "usage-based-approaches",
+        "critical-period-hypothesis",
+        "sla-elicitation-tasks"
+      ],
+      "hawaii": "Two well-known positions in this debate belong to scholars in Second Language Studies at the University of Hawaiʻi at Mānoa. Robert Bley-Vroman, now emeritus, wrote \"The logical problem of foreign language learning.\" Bonnie D. Schwartz, a professor in the department, developed the Full Transfer/Full Access model with Rex Sprouse.",
+      "confidence": "high"
+    },
+    {
+      "id": "interlanguage",
+      "strand": "learning",
+      "title": "Interlanguage",
+      "aka": [
+        "learner language"
+      ],
+      "tier": "core",
+      "order": 5,
+      "gist": "A learner's developing language is its own rule-governed, changing system, not a broken copy of the target language or a replay of the first.",
+      "explain": [
+        "Larry Selinker coined the term interlanguage for the language system a learner builds on the way to a new language. Building on S. Pit Corder's argument that learner errors are evidence of an internal system, he proposed that what learners say is neither random nor a patchwork of the first and target languages. It follows rules, even when those rules are the learner's own.",
+        "Selinker described processes that shape this system, among them transfer from the first language, overgeneralization of target language rules (\"goed,\" \"childs\"), effects of how the language was taught, and strategies for learning and for getting a message across. An interlanguage is systematic, but it is also variable and constantly revised as the learner takes in more of the language. It can also stop changing in some areas, which Selinker called fossilization.",
+        "The idea reset the field. Researchers began describing what learners do, on its own terms, instead of only counting departures from a native norm. Later critics pushed further. Robert Bley-Vroman warned of a comparative fallacy, judging a learner's system only against the target language. Others note that \"inter\" implies a one-way trip toward a native endpoint, a picture that fits poorly with multilingual speakers whose languages work together as one repertoire."
+      ],
+      "example": "A learner of English says \"I no like it,\" then some months later \"He don't like it,\" and only much later \"He doesn't like it.\" The early versions are not taught in any class, and speakers of many different first languages produce them. Each reflects the rule the learner is working with at that moment: first \"put no before the verb,\" then \"don't is the negative word.\" The errors change because the system is changing.",
+      "whyItMatters": "It changes how you read a student's mistakes. Errors are often signs of progress and of a mind testing rules, not of carelessness. That is a reassuring, accurate thing to tell an anxious student, and it is the working assumption behind most research on learner language.",
+      "sayIt": "Right now you are speaking your own version of the language, and it has its own logic. It is supposed to be imperfect. Every time it changes, even into a new kind of mistake, that usually means you are learning.",
+      "misconceptions": [
+        {
+          "myth": "Learner language is just the target language with mistakes in it.",
+          "reality": "Learner language is patterned. The same learner makes the same kind of error for a reason, and when the underlying rule changes, the errors change with it."
+        },
+        {
+          "myth": "Interlanguage is a mix of the first language and the new one.",
+          "reality": "Transfer is only one ingredient. Much of an interlanguage comes from rules the learner constructs from the target language itself, such as stretching -ed to produce \"goed.\""
+        }
+      ],
+      "terms": [
+        {
+          "term": "interlanguage",
+          "def": "The systematic, evolving language system a learner constructs while acquiring a new language."
+        },
+        {
+          "term": "overgeneralization",
+          "def": "Applying a target language rule too widely, as in \"goed\" or \"two childs.\""
+        },
+        {
+          "term": "fossilization",
+          "def": "Selinker's term for parts of a learner's system that stop developing short of the target."
+        },
+        {
+          "term": "comparative fallacy",
+          "def": "Describing learner language only by how it differs from the target language, instead of by its own logic."
+        }
+      ],
+      "people": [
+        "Larry Selinker",
+        "S. Pit Corder"
+      ],
+      "sources": [
+        {
+          "cite": "Selinker, L. (1972). Interlanguage. International Review of Applied Linguistics in Language Teaching, 10(1–4), 209–231.",
+          "year": 1972,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/iral.1972.10.1-4.209"
+        },
+        {
+          "cite": "Bley-Vroman, R. (1983). The comparative fallacy in interlanguage studies: The case of systematicity. Language Learning, 33(1), 1–17.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1983.tb00983.x"
+        },
+        {
+          "cite": "Ortega, L. (2009). Understanding second language acquisition. Hodder Education.",
+          "year": 2009,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "error-analysis"
+      ],
+      "related": [
+        "fossilization",
+        "developmental-sequences",
+        "crosslinguistic-influence",
+        "monolingual-bias-multicompetence"
+      ],
+      "hawaii": "Robert Bley-Vroman, emeritus in Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies,\" which the department lists among his most influential papers.",
+      "confidence": "high"
+    },
+    {
+      "id": "developmental-sequences",
+      "strand": "learning",
+      "title": "Developmental Sequences and Acquisition Orders",
+      "aka": [
+        "natural order",
+        "morpheme studies"
+      ],
+      "tier": "core",
+      "order": 6,
+      "gist": "Learners from different first languages and classrooms acquire many structures in broadly similar orders and stages, which teaching can speed up but rarely skip.",
+      "explain": [
+        "In the 1970s researchers made a surprising discovery. Roger Brown had shown that children learning English as a first language master a set of grammatical morphemes (small meaningful pieces such as plural -s and past -ed) in a consistent order. Heidi Dulay and Marina Burt then found that children learning English as a second language, whether from Spanish or Chinese backgrounds, also showed a shared order, though not quite the one Brown found. Stephen Krashen and colleagues found a similar one in adults.",
+        "Typically progressive -ing, plural -s and the copula (\"is\") come early, while third person -s and possessive 's come late, even though they are taught in the first weeks. Beyond morphemes, learners move through stages in building negatives, questions and relative clauses. A developmental sequence is this series of stages for one structure. An acquisition order ranks different structures by when they are mastered.",
+        "The picture has been refined. The morpheme studies measured accuracy at one point in time, not learning over time, and the first language does shift the order somewhat: speakers of languages without articles, such as Japanese, tend to acquire English articles later. How noticeable and how frequent a form is explains much of the order. Instruction helps learners move faster and further, but it rarely lets them leap over stages."
+      ],
+      "example": "Learners of English questions tend to pass through stages. First comes rising intonation on a statement: \"You like pizza?\" Then a question word or \"do\" stuck on the front: \"Where you are going?\" or \"Do you can swim?\" Later comes inversion: \"Where is the bus?\" Only near the end do they manage questions inside a longer sentence: \"Can you tell me where the bus is?\" A learner who says \"Do you can swim?\" has moved forward, not backward.",
+      "whyItMatters": "It explains the most common frustration in language classes: \"I studied this, why do I still get it wrong?\" Some forms come late for everyone. It also gives teachers and curriculum planners a reason for patience, and it underlies ideas you will meet later, such as teachability.",
+      "sayIt": "Some parts of a language come late for everybody, no matter how early they are taught. If you still drop the third person -s, that does not mean you are a bad learner. It means you are on the usual road.",
+      "misconceptions": [
+        {
+          "myth": "Learners acquire grammar in the order the textbook teaches it.",
+          "reality": "Teaching order and learning order often differ. Third person -s is taught in the first weeks and usually mastered much later. Instruction works best when it fits what the learner is ready to learn next."
+        },
+        {
+          "myth": "The order is identical for everyone, so the first language is irrelevant.",
+          "reality": "The orders are similar, not identical. The first language can delay or speed particular forms, and individuals vary in pace. \"Broadly shared\" is the accurate claim."
+        }
+      ],
+      "terms": [
+        {
+          "term": "morpheme",
+          "def": "The smallest unit of meaning or grammar in a language, such as the plural -s in \"cats.\""
+        },
+        {
+          "term": "acquisition order",
+          "def": "The sequence in which different structures, such as -ing, plural -s and past -ed, are mastered."
+        },
+        {
+          "term": "developmental sequence",
+          "def": "The stages a learner passes through on the way to mastering one structure, such as questions or negation."
+        }
+      ],
+      "people": [
+        "Heidi Dulay",
+        "Marina Burt",
+        "Stephen Krashen",
+        "Roger Brown"
+      ],
+      "sources": [
+        {
+          "cite": "Dulay, H. C., & Burt, M. K. (1974). Natural sequences in child second language acquisition. Language Learning, 24(1), 37–53.",
+          "year": 1974,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1974.tb00234.x"
+        },
+        {
+          "cite": "Brown, R. (1973). A first language: The early stages. Harvard University Press.",
+          "year": 1973,
+          "kind": "book"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "interlanguage"
+      ],
+      "related": [
+        "processability-theory",
+        "monitor-model",
+        "instructed-sla-effectiveness",
+        "morphemes-inflection-and-derivation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "monitor-model",
+      "strand": "learning",
+      "title": "Krashen's Monitor Model and Comprehensible Input",
+      "aka": [
+        "Input Hypothesis",
+        "i+1"
+      ],
+      "tier": "core",
+      "order": 9,
+      "gist": "Krashen claimed we acquire languages one way, by understanding messages slightly beyond our level, and that conscious grammar study only helps us edit.",
+      "explain": [
+        "Stephen Krashen's Monitor Model, set out in the late 1970s and early 1980s, links five hypotheses. Acquisition (subconscious picking up through use) and learning (conscious study of rules) are separate, and learning never becomes acquisition. Learned rules act only as a monitor, an editor that checks output when there is time. Grammar is acquired in a natural order.",
+        "The fourth is the input hypothesis: we acquire by understanding input that is a little beyond our current level, written i+1. The fifth is the affective filter: anxiety, low motivation or low confidence can block input from reaching the part of the mind that acquires. The practical message was to flood learners with interesting, understandable language, keep stress low, and stop drilling grammar.",
+        "The model was enormously influential and heavily criticized. Its terms are hard to test: nobody can measure i or show which knowledge was acquired and which learned. Canadian immersion students, with years of comprehensible input, still made persistent grammatical errors. Research since has shown that instruction, interaction and output all help, and many researchers think explicit knowledge can support acquisition. What lasts is the consensus that large amounts of understandable input are essential, though not enough."
+      ],
+      "example": "A Spanish teacher inspired by Krashen stops opening class with verb charts. She tells a story about her dog using gestures, drawings and words the class mostly knows, checks understanding with quick questions, and sends students home with easy readers. Nobody is forced to speak before they are ready. Her students come to understand a great deal and enjoy class. Their own speech and writing, though fluent, keep many agreement errors, the pattern critics pointed to.",
+      "whyItMatters": "Krashen's ideas are the folk theory of language learning: \"just get input\" is all over video channels and app marketing. Students will quote it to you. You can affirm the part that holds, that lots of understandable listening and reading matters, and add what it leaves out: attention, interaction, output and feedback.",
+      "sayIt": "Read and listen to as much as you can at a level you mostly understand. That is the foundation. But input alone leaves gaps, so you also need to speak, write, get feedback and pay attention to how the language works.",
+      "misconceptions": [
+        {
+          "myth": "Research has shown that grammar teaching is useless and input is all you need.",
+          "reality": "That was Krashen's claim, not the field's conclusion. Reviews of instructed learning find that attention to form helps, especially alongside meaningful communication. Input is necessary, not sufficient."
+        },
+        {
+          "myth": "Krashen was simply wrong, so comprehensible input does not matter.",
+          "reality": "No serious theory doubts that learners need large amounts of input they can understand. The disputes are over whether input is enough and whether conscious learning can feed acquisition."
+        }
+      ],
+      "terms": [
+        {
+          "term": "comprehensible input",
+          "def": "Language a learner can understand, even if it contains some words and structures not yet mastered."
+        },
+        {
+          "term": "i+1",
+          "def": "Krashen's shorthand for input one step beyond the learner's current level (i)."
+        },
+        {
+          "term": "affective filter",
+          "def": "Krashen's image for emotions such as anxiety that keep input from being taken in."
+        },
+        {
+          "term": "acquisition-learning distinction",
+          "def": "Krashen's claim that picking up a language subconsciously and studying it consciously are separate and do not connect."
+        }
+      ],
+      "people": [
+        "Stephen Krashen"
+      ],
+      "sources": [
+        {
+          "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon Press.",
+          "year": 1982,
+          "kind": "book"
+        },
+        {
+          "cite": "Krashen, S. D. (1985). The input hypothesis: Issues and implications. Longman.",
+          "year": 1985,
+          "kind": "book"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "developmental-sequences"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "output-hypothesis",
+        "implicit-explicit-knowledge",
+        "humanistic-and-comprehension-methods"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "interaction-hypothesis",
+      "strand": "learning",
+      "title": "The Interaction Hypothesis and Negotiation for Meaning",
+      "aka": [
+        "interactionist approach",
+        "negotiation of meaning"
+      ],
+      "tier": "core",
+      "order": 10,
+      "gist": "Conversation drives learning because, when understanding breaks down, speakers work to repair it, which makes input comprehensible and delivers feedback at the moment it is useful.",
+      "explain": [
+        "Michael Long accepted Krashen's point that learners need comprehensible input and asked how input becomes comprehensible. His answer, in the early 1980s, was interaction. Comparing conversations between native speakers with conversations between native speakers and learners, he found that the grammar of the speech differed little. What changed was the structure of the conversation: far more checking, repeating and rephrasing.",
+        "This work to fix or prevent misunderstanding is negotiation for meaning. Its typical moves are clarification requests (\"Sorry, what?\"), confirmation checks (\"The red one?\") and comprehension checks (\"Do you follow?\"). Teresa Pica and colleagues showed that learners understood directions better when they could negotiate them than when the directions were simplified in advance.",
+        "Long's 1996 revision made a broader claim. Negotiation helps because it links input, the learner's attention and output at once. The learner hears a corrected or clearer version, often as a recast (a correct rewording of what the learner just said), exactly when the meaning is in mind and the gap is noticeable. Susan Gass, Alison Mackey and others then tested the link to learning directly, and meta-analyses (studies that pool many studies) find that interaction does promote acquisition.",
+        "The limits are real. Negotiation is better at fixing vocabulary and meaning than fine points of grammar, learners can fake understanding to save face, and much of the evidence comes from pair tasks in laboratories. Researchers in social and conversation-analytic traditions add that talk does far more than transfer information. The approach is still a main pillar of task-based language teaching."
+      ],
+      "example": "Two students do a spot-the-difference task. One says, \"In my picture the man have a, um, glass on his face.\" Her partner asks, \"A glass? Like for water?\" She tries again: \"No, for eyes, to see.\" \"Oh, glasses! He's wearing glasses.\" \"Yes, he wearing glasses.\" In ten seconds she has been pushed to rephrase, heard the word and the verb she needed, and used them. Nobody stopped to teach.",
+      "whyItMatters": "This is the research case for pair work, conversation partners, tutoring and well-planned study abroad. When a student says a speaking class feels like \"just chatting,\" you can explain what good tasks are doing: creating moments where learners must make themselves understood and get feedback on the spot.",
+      "sayIt": "The moments when someone does not understand you are not failures. They are where a lot of learning happens. When you have to rephrase, or the other person says it back a better way, you are getting exactly the feedback you need.",
+      "misconceptions": [
+        {
+          "myth": "Any conversation practice leads to learning, so just get students talking.",
+          "reality": "The hypothesis is about a specific kind of talk: exchanges where meaning has to be worked out and learners get feedback. Tasks with a real information gap produce more of it than open chat."
+        },
+        {
+          "myth": "Learners working in pairs just pick up each other's mistakes.",
+          "reality": "Studies of learner-to-learner tasks find plenty of useful negotiation and little adoption of partners' errors. Peers give less accurate feedback than teachers do, but far more chances to speak and repair."
+        }
+      ],
+      "terms": [
+        {
+          "term": "negotiation for meaning",
+          "def": "The back-and-forth work speakers do to repair or prevent a breakdown in understanding."
+        },
+        {
+          "term": "clarification request",
+          "def": "A move that asks the speaker to say something again or more clearly, such as \"Sorry?\""
+        },
+        {
+          "term": "confirmation check",
+          "def": "A move that checks you understood correctly, often by repeating with rising intonation: \"The red one?\""
+        },
+        {
+          "term": "recast",
+          "def": "A response that restates what the learner meant in a correct form without interrupting the conversation."
+        }
+      ],
+      "people": [
+        "Michael Long",
+        "Susan Gass",
+        "Alison Mackey",
+        "Teresa Pica"
+      ],
+      "sources": [
+        {
+          "cite": "Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In W. C. Ritchie & T. K. Bhatia (Eds.), Handbook of second language acquisition (pp. 413–468). Academic Press.",
+          "year": 1996,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-012589042-7/50015-3"
+        },
+        {
+          "cite": "Long, M. H. (1983). Native speaker/non-native speaker conversation and the negotiation of comprehensible input. Applied Linguistics, 4(2), 126–141.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/4.2.126"
+        },
+        {
+          "cite": "Ortega, L. (2009). Understanding second language acquisition. Hodder Education.",
+          "year": 2009,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "monitor-model"
+      ],
+      "related": [
+        "output-hypothesis",
+        "oral-corrective-feedback",
+        "task-based-language-teaching",
+        "noticing-hypothesis"
+      ],
+      "hawaii": "Michael Long spent more than 20 years at the University of Hawaiʻi, where he helped build one of the world's leading programs in second language acquisition. He was also especially influential in task-based language teaching.",
+      "confidence": "high"
+    },
+    {
+      "id": "output-hypothesis",
+      "strand": "learning",
+      "title": "The Output Hypothesis",
+      "aka": [
+        "Comprehensible output",
+        "Pushed output"
+      ],
+      "tier": "core",
+      "order": 11,
+      "gist": "Understanding a language is not enough: having to speak or write it pushes learners to notice what they cannot yet say and to work out the grammar.",
+      "explain": [
+        "Merrill Swain studied children in Canadian French immersion, who had been taught largely in French for years. They came to understand it almost as well as native-speaking peers, yet their speaking and writing stayed noticeably inaccurate. Swain concluded that comprehensible input, the centerpiece of Krashen's Monitor Model, could not be the whole story. What these students lacked was pushed output: being required to say exactly what they meant, clearly and correctly.",
+        "Her reasoning is that you can understand a sentence by leaning on vocabulary and context and skipping the grammar. You cannot produce one that way. Swain named three jobs that output does. It makes learners notice a gap between what they want to say and what they can say. It lets them test a hypothesis and see how listeners react. And it invites reflection, talking about the language itself to solve a problem.",
+        "The field now treats output as one ingredient among several, not a rival to input. Krashen replied that learners produce too little pushed output for it to matter, and studies suggest speaking practice helps most when it comes with feedback. Swain later recast the idea in sociocultural terms as languaging: using talk to think a language problem through, often with a partner."
+      ],
+      "example": "Two eighth graders in French immersion are rebuilding a short story they have just heard, writing it together. One starts a sentence about a girl waking up and stops: is it 'elle a réveillé' or 'elle s'est réveillée'? They argue, try both, remember the reflexive pronoun, and settle on the second. While listening, neither had any trouble understanding that sentence. Only writing it showed them what they did not know.",
+      "whyItMatters": "It explains why students who understand a heritage or immersion language well can still struggle to speak or write it, and why a class full of speaking and writing tasks is not wasted time. It also gives you a reason to steer quiet students toward courses that make them produce.",
+      "sayIt": "Understanding lets you skip the grammar. Speaking and writing do not. Every time you have to say exactly what you mean, you find out what you are missing, and that is where learning starts.",
+      "misconceptions": [
+        {
+          "myth": "Speaking is just showing what you have already learned from listening and reading.",
+          "reality": "Swain's point is that producing language is itself a learning process. Struggling to phrase something reveals gaps, sets off a search for the form, and prepares you to notice it the next time it appears in input."
+        },
+        {
+          "myth": "The Output Hypothesis says input does not matter.",
+          "reality": "Swain never denied the role of input. Her claim is that input alone leaves grammar underdeveloped, and that learners also need chances to produce language under some pressure to be precise."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pushed output",
+          "def": "Speech or writing in which the learner is required to get the message across precisely and accurately, not just roughly."
+        },
+        {
+          "term": "comprehensible output",
+          "def": "Swain's original name for output that a learner has had to shape until others can understand it exactly."
+        },
+        {
+          "term": "languaging",
+          "def": "Using language, aloud or in writing, to think through a problem about language, alone or with a partner."
+        }
+      ],
+      "people": [
+        "Merrill Swain"
+      ],
+      "sources": [
+        {
+          "cite": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In S. M. Gass & C. G. Madden (Eds.), Input in second language acquisition (pp. 235–253). Newbury House.",
+          "year": 1985,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Swain, M. (1995). Three functions of output in second language learning. In G. Cook & B. Seidlhofer (Eds.), Principle and practice in applied linguistics: Studies in honour of H. G. Widdowson (pp. 125–144). Oxford University Press.",
+          "year": 1995,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "monitor-model"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "noticing-hypothesis",
+        "immersion-education",
+        "task-based-language-teaching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "noticing-hypothesis",
+      "strand": "learning",
+      "title": "The Noticing Hypothesis",
+      "tier": "core",
+      "order": 12,
+      "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
+      "explain": [
+        "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
+        "The idea pushed back against the view that adults pick up languages the way children seem to, entirely without awareness. It gave teachers a reason to draw attention to form inside meaningful communication, for example by highlighting endings in a text or reformulating what a student just said.",
+        "Critics ask how much awareness is really required and whether some learning happens below it. Schmidt himself softened the claim over time: more noticing leads to more learning, and noticing may not be strictly necessary for every kind of knowledge. Attention is still treated as central."
+      ],
+      "example": "Schmidt kept a diary while learning Portuguese in Brazil and recorded his own conversations. Comparing the two, he found that the verb forms he started using were almost always ones he had written about noticing in what people said to him. Forms that had been present in the input for months, but that he never remarked on, did not appear in his speech.",
+      "whyItMatters": "It explains why years of living abroad or watching shows does not guarantee accuracy, and why good language classes mix real communication with moments of attention to form. It is a quick, honest answer to a student who asks why they should take a class at all.",
+      "sayIt": "You can hear something a thousand times and still not learn it. What changes things is the moment you actually notice it, and good teaching is built to create those moments.",
+      "misconceptions": [
+        {
+          "myth": "If you get enough exposure, the grammar takes care of itself.",
+          "reality": "Exposure is necessary but not sufficient. Adults often plateau with fluent, inaccurate speech unless something directs their attention to the forms they are missing."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intake",
+          "def": "The part of the input that a learner actually registers and can use for learning."
+        },
+        {
+          "term": "noticing the gap",
+          "def": "Becoming aware of a difference between what you say and what proficient speakers say."
+        }
+      ],
+      "people": [
+        "Richard Schmidt"
+      ],
+      "sources": [
+        {
+          "cite": "Schmidt, R. W. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/11.2.129"
+        },
+        {
+          "cite": "Schmidt, R. W., & Frota, S. N. (1986). Developing basic conversational ability in a second language: A case study of an adult learner of Portuguese. In R. R. Day (Ed.), Talking to learn: Conversation in second language acquisition (pp. 237–326). Newbury House.",
+          "year": 1986,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "monitor-model"
+      ],
+      "related": [
+        "focus-on-form",
+        "interaction-hypothesis",
+        "implicit-explicit-knowledge"
+      ],
+      "hawaii": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
+      "confidence": "high"
+    },
+    {
+      "id": "implicit-explicit-knowledge",
+      "strand": "learning",
+      "title": "Implicit and Explicit Knowledge",
+      "aka": [
+        "Implicit vs. explicit learning",
+        "The interface debate"
+      ],
+      "tier": "core",
+      "order": 13,
+      "gist": "Knowing a rule well enough to explain it is different from knowing a language well enough to use it fluently without thinking.",
+      "explain": [
+        "Explicit knowledge is what you can state: 'add -s in the third person.' You are aware of it and can call it up when you have time. Implicit knowledge is what you just use, quickly and without awareness, the way native speakers know a sentence sounds wrong without being able to say why. Fluent conversation runs mostly on the second kind, because there is no time to consult rules.",
+        "Researchers also separate two kinds of learning. In Jan Hulstijn's widely used definitions, explicit learning is deliberate: you set out to find the regularity and work out the rule. Implicit learning happens without intention or awareness, as the mind tallies patterns in what it hears. Children rely heavily on the implicit route. Adults can still learn implicitly, but it is slow and tends to miss small, redundant features such as word endings.",
+        "The live debate is the interface: can explicit knowledge become implicit? Stephen Krashen said no. Robert DeKeyser argues that practice turns stated rules into fast, automatic skill. Nick Ellis and Rod Ellis hold a middle view: explicit knowledge does not transform, but it helps learners notice forms so that implicit learning can do its work. Most researchers now accept some version of an interface.",
+        "Measuring the difference is hard. Rod Ellis showed that timed tasks with attention on meaning, such as repeating sentences aloud, pattern differently from untimed tests of rules. Critics reply that fast tests may tap automatized explicit knowledge, which behaves much like implicit knowledge in use. For a learner, the practical difference may be small."
+      ],
+      "example": "Mai aced every grammar quiz in her English classes in Hanoi. She can explain the present perfect better than her American roommate can. In conversation, though, she says 'I live here since August' and only catches it afterward. Her roommate cannot explain the rule at all and never gets it wrong. Mai has explicit knowledge of the form. Her roommate has implicit knowledge of it.",
+      "whyItMatters": "Students often arrive with high test scores and halting speech, or fluent speech and shaky writing, and feel like frauds. This distinction names what is happening. It also explains why programs need both rule-focused work and large amounts of meaningful practice.",
+      "sayIt": "Knowing the rule and being able to use it on the fly are two different kinds of knowing. You are not bad at the language. You have built one kind, and now we build the other.",
+      "misconceptions": [
+        {
+          "myth": "If you can explain the grammar rule, you have learned it.",
+          "reality": "Stating a rule shows explicit knowledge. Using the form correctly in fast, unplanned speech is a separate achievement that takes extensive practice and exposure, and many learners have the first without the second."
+        },
+        {
+          "myth": "Explicit grammar study is useless because real language use is implicit.",
+          "reality": "Most researchers think explicit knowledge helps, either by becoming automatic through practice or by pointing attention at forms the learner would otherwise miss. What it cannot do is replace practice in real use."
+        }
+      ],
+      "terms": [
+        {
+          "term": "interface",
+          "def": "The question of whether, and how, explicit knowledge of a rule can lead to implicit knowledge of it."
+        },
+        {
+          "term": "automatization",
+          "def": "The speeding up of knowledge through practice until it can be used with little effort or attention."
+        },
+        {
+          "term": "metalinguistic knowledge",
+          "def": "Knowledge about language that you can put into words, such as rules and grammatical terms."
+        }
+      ],
+      "people": [
+        "Rod Ellis",
+        "Nick Ellis",
+        "Robert DeKeyser",
+        "Jan Hulstijn",
+        "Stephen Krashen"
+      ],
+      "sources": [
+        {
+          "cite": "Ellis, R. (2005). Measuring implicit and explicit knowledge of a second language: A psychometric study. Studies in Second Language Acquisition, 27(2), 141–172.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263105050096"
+        },
+        {
+          "cite": "Hulstijn, J. H. (2005). Theoretical and empirical issues in the study of implicit and explicit second-language learning: Introduction. Studies in Second Language Acquisition, 27(2), 129–140.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263105050084"
+        },
+        {
+          "cite": "DeKeyser, R. M. (2003). Implicit and explicit learning. In C. J. Doughty & M. H. Long (Eds.), The handbook of second language acquisition. Blackwell.",
+          "year": 2003,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1002/9780470756492.ch11"
+        }
+      ],
+      "prereqs": [
+        "noticing-hypothesis"
+      ],
+      "related": [
+        "skill-acquisition-theory",
+        "monitor-model",
+        "explicit-grammar-instruction",
+        "sla-elicitation-tasks"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "instructed-sla-effectiveness",
+      "strand": "learning",
+      "title": "Does Instruction Make a Difference?",
+      "aka": [
+        "Instructed second language acquisition",
+        "ISLA"
+      ],
+      "tier": "core",
+      "order": 18,
+      "gist": "Yes: decades of studies show that teaching aimed at specific language features speeds learning and the gains last, though how we test them shapes the answer.",
+      "explain": [
+        "In the 1970s and 1980s some scholars, following Krashen, doubted that teaching grammar added anything to what exposure would do anyway. Michael Long reviewed the early studies in 1983 and found that learners who received instruction did better than those with exposure alone. Later work settled on a careful version: instruction does not seem to change the route learners follow through developmental stages, but it speeds them along and takes them further.",
+        "The landmark is a 2000 meta-analysis by John Norris and Lourdes Ortega. A meta-analysis pools the results of many experiments. Across 49 studies, instructed groups outperformed comparison groups by a large margin, roughly one standard deviation, and the gains were still there on delayed tests. Explicit instruction, where rules are explained or learners are told to look for them, came out ahead of implicit instruction.",
+        "Norris and Ortega added a warning that matters as much as the result. The great majority of the tests in those studies were short, focused exercises such as fill-in-the-blank, which favor explicit knowledge. Few asked learners to speak or write freely. So part of the advantage for explicit teaching may come from how learning was measured. Later meta-analyses, including one by Nina Spada and Yasuyo Tomita in 2010, still found an explicit advantage, but the caution stands.",
+        "Today the question is less whether instruction works than which kind, for which feature, for whom, and when. The broad consensus is that the best results come from combining plenty of meaningful communication with well-timed attention to form."
+      ],
+      "example": "Two sections of second-year Spanish read and discuss the same stories for a month. In one, the teacher also spends ten minutes a day on the difference between the two past tenses, using examples from the stories and giving feedback on students' own sentences. On the unit test, and again six weeks later, that section uses the tenses more accurately. How big the gap looks depends on whether the test is a worksheet or a free retelling.",
+      "whyItMatters": "This is the evidence base for the whole enterprise of language teaching. When a student or parent asks why anyone should take a class instead of using an app or moving abroad, the honest answer is that well-designed instruction measurably speeds learning and improves accuracy.",
+      "sayIt": "The research is clear that good teaching makes a difference. It will not change the order you learn things in, but it gets you there faster and takes you further than exposure alone.",
+      "misconceptions": [
+        {
+          "myth": "Research proved that explicit grammar teaching is simply better than implicit teaching.",
+          "reality": "Explicit teaching scored higher, but mostly on tests that reward rule knowledge, and implicit approaches may need more time than short studies allow. The fair reading is that explicit attention helps inside a course rich in communication."
+        },
+        {
+          "myth": "Classroom learning cannot match picking a language up naturally.",
+          "reality": "Instructed learners generally progress faster and reach higher accuracy than learners with exposure alone. Instruction does not override the natural order of development, but it speeds learners through it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "instructed SLA",
+          "def": "The study of how teaching of any kind affects second language acquisition (SLA), the learning of an additional language."
+        },
+        {
+          "term": "meta-analysis",
+          "def": "A study that combines the numerical results of many separate studies to estimate an overall effect."
+        },
+        {
+          "term": "effect size",
+          "def": "A number showing how big a difference or relationship is, not just whether one exists."
+        },
+        {
+          "term": "explicit instruction",
+          "def": "Teaching that explains a rule or directs learners to work one out."
+        }
+      ],
+      "people": [
+        "John Norris",
+        "Lourdes Ortega",
+        "Michael Long",
+        "Nina Spada"
+      ],
+      "sources": [
+        {
+          "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00136"
+        },
+        {
+          "cite": "Long, M. H. (1983). Does second language instruction make a difference? A review of research. TESOL Quarterly, 17(3), 359–382.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3586253"
+        },
+        {
+          "cite": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-9922.2010.00562.x"
+        },
+        {
+          "cite": "Loewen, S. (2020). Introduction to instructed second language acquisition (2nd ed.). Routledge.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "implicit-explicit-knowledge",
+        "monitor-model"
+      ],
+      "related": [
+        "focus-on-form",
+        "research-synthesis-meta-analysis",
+        "explicit-grammar-instruction",
+        "effect-size-confidence-intervals"
+      ],
+      "hawaii": "Michael Long, whose 1983 review posed the question, spent over twenty years at the University of Hawaiʻi at Mānoa. John Norris and Lourdes Ortega, authors of the 2000 meta-analysis, are both listed among the PhD alumni of its Department of Second Language Studies.",
+      "confidence": "high"
+    },
+    {
+      "id": "usage-based-approaches",
+      "strand": "learning",
+      "title": "Usage-Based Approaches to Language Learning",
+      "aka": [
+        "Emergentism",
+        "Frequency effects"
+      ],
+      "tier": "core",
+      "order": 19,
+      "gist": "We learn a language from the language we actually experience: the mind tracks how often words and patterns occur and builds grammar out of them.",
+      "explain": [
+        "Usage-based approaches hold that grammar is not a set of abstract rules waiting in the mind. It grows out of experience. Each time you hear or use a phrase, your memory of it strengthens, and across thousands of examples the mind finds patterns. Following Adele Goldberg, the basic unit is the construction, a pairing of form and meaning that can be as small as a word ending or as large as a frame like 'the more you X, the more you Y.'",
+        "Frequency does much of the work. Nick Ellis reviewed a large body of evidence that people are sensitive to how often sounds, words and sequences occur. Joan Bybee showed that very frequent forms are stored whole, which is why 'went' stays irregular. Michael Tomasello traced how children begin with specific memorized chunks and slowly generalize. This challenges the innatist view that input is too thin to learn from without a built-in Universal Grammar. General abilities, such as finding patterns and reading intentions, are said to be enough.",
+        "If frequency were everything, adults with years of exposure would be accurate, and many are not. Ellis's answer is learned attention. A first language trains you to rely on certain cues and overlook others. A learner who already gets the time from 'yesterday' has little reason to notice the '-ed' on the verb. So usage-based researchers still see a role for explicit instruction in redirecting attention.",
+        "Generative linguists reply that some subtle knowledge is hard to trace to the input, and that argument continues. Within second language research, usage-based thinking is now one of the leading approaches."
+      ],
+      "example": "Listen to how learners first use 'give'. In everyday English, 'give' turns up far more often than any other verb in the pattern verb + person + thing: 'give me that', 'give her a call'. Children and adult learners tend to pick up the pattern with 'give' first, then extend it to 'send', 'show' and 'tell'. One very frequent, typical example acts as the anchor for the whole construction.",
+      "whyItMatters": "It gives the research case for advice you already offer by instinct: read widely, listen a lot, learn phrases and not just single words. It also underlies the corpus tools and frequency lists used in course design, and much current research assumes it.",
+      "sayIt": "Your brain is a pattern counter. The more real language you read and hear, the more patterns it picks up. So volume matters, and learning whole phrases beats memorizing lone words.",
+      "misconceptions": [
+        {
+          "myth": "Usage-based theory is behaviorism again: learning by repetition and habit.",
+          "reality": "Both stress experience, but usage-based learners are active. They read speakers' intentions, group examples into categories and generalize to new sentences. Repetition without meaning is not what the theory describes."
+        },
+        {
+          "myth": "If frequency drives learning, the most frequent forms should be learned first.",
+          "reality": "Not always. Third person '-s' is extremely frequent and often learned late, because it is hard to hear, carries little meaning, and competes with cues the learner's first language has taught them to prefer."
+        }
+      ],
+      "terms": [
+        {
+          "term": "construction",
+          "def": "A learned pairing of form with meaning or function, from a word ending to a whole sentence pattern."
+        },
+        {
+          "term": "token frequency",
+          "def": "How often one specific item, such as 'went', occurs."
+        },
+        {
+          "term": "type frequency",
+          "def": "How many different items occur in a pattern, such as the number of verbs that take '-ed'. High type frequency makes a pattern productive."
+        },
+        {
+          "term": "learned attention",
+          "def": "The habit, formed by your first language, of attending to some cues and ignoring others."
+        }
+      ],
+      "people": [
+        "Nick Ellis",
+        "Michael Tomasello",
+        "Joan Bybee",
+        "Adele Goldberg"
+      ],
+      "sources": [
+        {
+          "cite": "Ellis, N. C. (2002). Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition. Studies in Second Language Acquisition, 24(2), 143–188.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263102002024"
+        },
+        {
+          "cite": "Tomasello, M. (2003). Constructing a language: A usage-based theory of language acquisition. Harvard University Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, N. C., & Wulff, S. (2020). Usage-based approaches to L2 acquisition. In B. VanPatten, G. D. Keating, & S. Wulff (Eds.), Theories in second language acquisition: An introduction (3rd ed., pp. 63–82). Routledge.",
+          "year": 2020,
+          "kind": "chapter",
+          "url": "https://doi.org/10.4324/9780429503986-4"
+        }
+      ],
+      "prereqs": [
+        "innatism-universal-grammar",
+        "implicit-explicit-knowledge"
+      ],
+      "related": [
+        "construction-grammar",
+        "formulaic-language-and-collocation",
+        "corpus-basics",
+        "complex-dynamic-systems-theory"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sociocultural-theory",
+      "strand": "learning",
+      "title": "Sociocultural Theory",
+      "aka": [
+        "SCT",
+        "Vygotskian theory"
+      ],
+      "tier": "core",
+      "order": 20,
+      "gist": "Learning starts between people before it lives inside one person: we learn through interaction, using language and other cultural tools to think.",
+      "explain": [
+        "Sociocultural Theory comes from the Russian psychologist Lev Vygotsky, who wrote in the 1920s and 1930s. His central claim is that higher mental abilities begin in social interaction and only later become individual. A child first solves a problem with a parent, talking it through, and later can do it alone. The talk does not just carry the thinking. It becomes the thinking.",
+        "The key idea is mediation. Humans rarely act on the world directly. We use tools, and the most powerful tool is language. Learners move from being regulated by other people toward regulating themselves. You can hear the process in private speech, the muttering people do when a task gets hard, which eventually goes silent as inner speech. Internalization is the name for making what was shared your own.",
+        "James Lantolf brought these ideas into second language research, later with Steven Thorne. In this view interaction is not just a source of input, as in the Interaction Hypothesis. It is where learning happens. The theory has shaped collaborative tasks, dynamic assessment (testing that includes help), and concept-based instruction, which teaches grammar as meaningful concepts to think with.",
+        "Critics say the theory describes moments of assisted performance better than it explains the long-term acquisition of grammar, and that its studies are small. Supporters answer that it was never meant to be a model of input processing. The two traditions now borrow from each other more than they once did."
+      ],
+      "example": "Leilani, a second-year Spanish student, is writing about her childhood. Alone at her desk she whispers, half in English: 'When I was little... fui? No, era. It was ongoing, so era.' Nobody is listening. She is using speech, including her first language, as a tool to steer her own thinking. A year earlier she needed her teacher to ask those questions. Now she asks them herself.",
+      "whyItMatters": "It is the theory behind much of what good classrooms look like: pair work, tutoring, peer review, teachers who give just enough help. It also gives a principled reason not to ban students' first languages, since learners use them as tools for thinking.",
+      "sayIt": "You do not learn a language alone in your head and then go use it with people. You learn it with people first, and what you can do together today you can do alone later.",
+      "misconceptions": [
+        {
+          "myth": "Sociocultural Theory just means that learning is social and group work is good.",
+          "reality": "It makes a stronger claim: thinking itself is shaped by the tools and interactions we take part in. Group work helps only when the help offered is tuned to what the learner is ready to do next."
+        },
+        {
+          "myth": "Talking to yourself in your first language is a bad habit to stamp out.",
+          "reality": "Private speech, often in the first language, is a sign of a learner managing a hard task. It tends to fade as the task gets easier, without anyone banning it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "mediation",
+          "def": "The use of tools, above all language, to carry out and control mental activity."
+        },
+        {
+          "term": "internalization",
+          "def": "The process by which something first done with others becomes something a person can do alone."
+        },
+        {
+          "term": "private speech",
+          "def": "Speech directed at oneself, aloud or whispered, used to guide one's own thinking."
+        },
+        {
+          "term": "self-regulation",
+          "def": "Being able to manage a task on your own, without relying on other people to guide you."
+        }
+      ],
+      "people": [
+        "Lev Vygotsky",
+        "James Lantolf",
+        "Steven Thorne"
+      ],
+      "sources": [
+        {
+          "cite": "Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Lantolf, J. P., & Thorne, S. L. (2006). Sociocultural theory and the genesis of second language development. Oxford University Press.",
+          "year": 2006,
+          "kind": "book"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "interaction-hypothesis"
+      ],
+      "related": [
+        "zpd-scaffolding",
+        "dynamic-assessment",
+        "language-socialization",
+        "l1-use-in-the-classroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "social-turn-firth-wagner",
+      "strand": "learning",
+      "title": "The Social Turn in Second Language Acquisition",
+      "aka": [
+        "The Firth and Wagner debate"
+      ],
+      "tier": "core",
+      "order": 23,
+      "gist": "Since the late 1990s, many researchers treat language learning as taking part in social life, not only as an individual mind processing input.",
+      "explain": [
+        "For its first decades, second language acquisition (SLA) research mostly pictured the learner as an individual mind taking in input and building a mental grammar. Success meant getting closer to a native speaker. In 1997 Alan Firth and Johannes Wagner argued in The Modern Language Journal that this picture was lopsided. It treated people as learners and nonnative speakers first, and so as defective communicators, ignoring everything else they were and did.",
+        "They pointed to people who use a second language at work and in daily life and get things done skillfully with limited grammar. Studied in a lab, the same people look like a list of errors. Firth and Wagner called for attention to context and interaction, for the participants' own point of view, and for data from outside classrooms and experiments.",
+        "The replies were sharp. Michael Long and others answered that SLA is about acquisition, the change in what a person knows, and that studying language use, however well, does not explain it. Even so, the critique landed alongside new work on identity, language socialization and sociocultural theory. David Block named the shift the social turn in his 2003 book.",
+        "Today most of the field accepts that learning is both cognitive and social, though researchers still disagree about which to put at the center. The 2016 Douglas Fir Group framework is one attempt to hold the two together. The native speaker is no longer the unquestioned yardstick."
+      ],
+      "example": "Firth studied business phone calls between Danish export managers and their overseas customers, all using English as a lingua franca. Their grammar was far from textbook, and a traditional analysis would count the mistakes. But they negotiated prices, sorted out problems with orders and kept the relationship friendly. They let unclear bits pass when the meaning did not matter and worked on them when it did. These were competent business people, not failed native speakers.",
+      "whyItMatters": "It explains why courses in this field range from psycholinguistics to identity, policy and conversation analysis: the field itself widened. It also shapes how you talk about students. A multilingual student is a capable language user with a life, not a deficient version of a native speaker.",
+      "sayIt": "The field used to study learners mostly as minds soaking up grammar. Now it also asks who people are, what they do with the language and who they do it with. Both sides matter.",
+      "misconceptions": [
+        {
+          "myth": "The social turn replaced cognitive research on language learning.",
+          "reality": "Cognitive research is thriving. What changed is that it is no longer the only approach, and most researchers now accept that a full account needs both the mind and the social world."
+        },
+        {
+          "myth": "Firth and Wagner said grammar and accuracy do not matter.",
+          "reality": "Their complaint was about balance and labels. They objected to defining people by what they lack and to ignoring how successfully second language users communicate in real settings."
+        }
+      ],
+      "terms": [
+        {
+          "term": "social turn",
+          "def": "The broadening of SLA from the late 1990s to include social, cultural and identity-based accounts of learning."
+        },
+        {
+          "term": "emic perspective",
+          "def": "An analysis based on how the participants themselves understand what they are doing, not on categories the researcher brings in."
+        },
+        {
+          "term": "deficit view",
+          "def": "Treating second language users mainly in terms of what they lack compared with native speakers."
+        },
+        {
+          "term": "lingua franca",
+          "def": "A language used for communication between people who do not share a first language."
+        }
+      ],
+      "people": [
+        "Alan Firth",
+        "Johannes Wagner",
+        "David Block",
+        "Michael Long"
+      ],
+      "sources": [
+        {
+          "cite": "Firth, A., & Wagner, J. (1997). On discourse, communication, and (some) fundamental concepts in SLA research. The Modern Language Journal, 81(3), 285–300.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1997.tb05480.x"
+        },
+        {
+          "cite": "Firth, A. (1996). The discursive accomplishment of normality: On 'lingua franca' English and conversation analysis. Journal of Pragmatics, 26(2), 237–259.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/0378-2166(96)00014-8"
+        },
+        {
+          "cite": "Block, D. (2003). The social turn in second language acquisition. Edinburgh University Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Ortega, L. (2009). Understanding second language acquisition. Hodder Education.",
+          "year": 2009,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "interaction-hypothesis",
+        "sociocultural-theory"
+      ],
+      "related": [
+        "ca-sla-interactional-competence",
+        "identity-investment",
+        "monolingual-bias-multicompetence",
+        "douglas-fir-transdisciplinary-framework"
+      ],
+      "hawaii": "Two of the published replies to Firth and Wagner came from scholars tied to the University of Hawaiʻi at Mānoa: Michael Long, who spent over twenty years there, and Gabriele Kasper, now a retired professor there, known for conversation analysis of social interaction.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "second-foreign-language-contexts--1",
+      "concept": "second-foreign-language-contexts",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I'll just move to Seoul for a year. That beats any class.\" What does a second language context offer her, and what does it not guarantee?",
+      "answer": "Living in Seoul can supply far more input, interaction and need to use Korean than a class of a few hours a week. But that is opportunity, not a guarantee. Results depend on how much she actually uses Korean, and instruction still helps, especially with accuracy.",
+      "points": [
+        "More input, interaction and need to communicate are available",
+        "Opportunity is not a guarantee: it depends on actual use",
+        "Instruction still helps, especially with accuracy"
+      ]
+    },
+    {
+      "id": "second-foreign-language-contexts--2",
+      "concept": "second-foreign-language-contexts",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that adult immigrants in Toronto improved their English listening quickly without classes. A high school teacher in rural Japan concludes that her students do not need listening instruction either. What is the main problem with her conclusion?",
+      "choices": [
+        "Adults and teenagers are known to acquire listening skills in different orders",
+        "Her students get far less input and have little need to use English outside class",
+        "Listening ability develops only through explicit teaching of listening strategies",
+        "Findings about learning English in Canada can never apply to learners in Asia"
+      ],
+      "answer": 1,
+      "why": "The immigrants were in a second language context, with hours of daily exposure and a real need to understand. Her students are in a foreign language context, where class may be nearly all the English they hear. The last choice is the trap: the issue is the amount and kind of exposure, not geography."
+    },
+    {
+      "id": "second-foreign-language-contexts--3",
+      "concept": "second-foreign-language-contexts",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each learner to the best description of the learning context.",
+      "pairs": [
+        [
+          "A nurse picking up English on the job in Honolulu, no classes",
+          "Naturalistic, second language"
+        ],
+        [
+          "A college student in Ohio taking French three hours a week",
+          "Instructed, foreign language"
+        ],
+        [
+          "A first grader taught math and reading through Hawaiian at school",
+          "Immersion schooling"
+        ],
+        [
+          "A Japanese major spending a semester at a university in Kyoto",
+          "Study abroad"
+        ]
+      ],
+      "why": "Two questions sort the cases: is the language used in the community around the learner, and is anyone teaching it? Immersion and study abroad are arranged settings meant to raise input and the need to communicate."
+    },
+    {
+      "id": "second-foreign-language-contexts--4",
+      "concept": "second-foreign-language-contexts",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A learner in a foreign language context has no realistic way to get substantial input outside the classroom.",
+      "answer": false,
+      "why": "Online media, streaming and messaging put many languages within reach anywhere. That is one reason researchers now look at the exposure and use a learner actually has, and not only at the label on the setting."
+    },
+    {
+      "id": "behaviorism-contrastive-analysis--1",
+      "concept": "behaviorism-contrastive-analysis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain what the Contrastive Analysis Hypothesis predicted, and give two reasons the field stopped relying on it.",
+      "answer": "It predicted that features matching the first language would be easy and features that differ would be hard, so errors could be forecast by comparing the two languages. But many predicted errors never appeared, difficulty was not symmetrical, many real errors were shared by learners from different first languages, and the behaviorist habit account behind it lost credibility.",
+      "points": [
+        "Difference predicts difficulty, similarity predicts ease",
+        "Many predicted errors never occurred, and difficulty was not symmetrical",
+        "Many errors were shared across first languages",
+        "The behaviorist account of learning was undermined"
+      ]
+    },
+    {
+      "id": "behaviorism-contrastive-analysis--2",
+      "concept": "behaviorism-contrastive-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher notices that her Korean, Arabic and Portuguese speaking students all write \"She goed home\" at about the same stage. Why is this a problem for the strong Contrastive Analysis Hypothesis?",
+      "choices": [
+        "It shows the students were not drilled enough on irregular verb forms",
+        "It proves the first language has no effect on learning a second language",
+        "The same error from three unrelated first languages cannot be put down to transfer",
+        "It shows negative transfer is stronger than positive transfer in grammar"
+      ],
+      "answer": 2,
+      "why": "\"Goed\" stretches the English -ed rule too far. Learners from unrelated languages all do it, so comparing languages would never predict it. The trap is the opposite overclaim: transfer is still real, it is just not the only source of error."
+    },
+    {
+      "id": "behaviorism-contrastive-analysis--3",
+      "concept": "behaviorism-contrastive-analysis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The research that followed contrastive analysis showed that a learner's first language has little or no influence on learning a second.",
+      "answer": false,
+      "why": "Only the strong claim failed, that comparing two languages predicts all difficulty. First language influence is well documented and is studied today as crosslinguistic influence."
+    },
+    {
+      "id": "behaviorism-contrastive-analysis--4",
+      "concept": "behaviorism-contrastive-analysis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a first language pattern is carried into the second language and causes an error, the result is called negative ___.",
+      "answers": [
+        "transfer"
+      ],
+      "why": "Negative transfer, also called interference, is the old pattern getting in the way. Positive transfer is the helpful case, where the first language pattern happens to work in the new language."
+    },
+    {
+      "id": "innatism-universal-grammar--1",
+      "concept": "innatism-universal-grammar",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What is the poverty of the stimulus argument, and why did it lead Chomsky to propose Universal Grammar?",
+      "answer": "Children end up knowing more about their language than the speech they hear could teach them, including which sentences are impossible, and they get there fast and without lessons. Imitation and reinforcement cannot explain that, so Chomsky proposed that part of the knowledge is inborn: Universal Grammar.",
+      "points": [
+        "Speakers know more than the input could teach",
+        "That includes knowing what is impossible, which is never modeled or corrected",
+        "So some knowledge specific to language must be innate"
+      ]
+    },
+    {
+      "id": "innatism-universal-grammar--2",
+      "concept": "innatism-universal-grammar",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher finds that adult Japanese learners of English reliably reject certain ungrammatical English questions that are never taught, never corrected, and work differently in Japanese. Which position does this finding best support?",
+      "choices": [
+        "Adult learners still have some access to Universal Grammar",
+        "Adult learners build grammar only by transfer from the first language",
+        "Adult learners acquire from input just above their current level",
+        "Adult learners form second language habits through reinforcement"
+      ],
+      "answer": 0,
+      "why": "Knowledge that could not come from the first language or from teaching is the classic evidence for continued access to UG. Usage-based researchers would look for cues in the input instead, so the interpretation is debated, but of these choices only access fits the finding."
+    },
+    {
+      "id": "innatism-universal-grammar--3",
+      "concept": "innatism-universal-grammar",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Universal Grammar is a list of grammar rules that every human language shares, such as a fixed word order.",
+      "answer": false,
+      "why": "UG is a claim about abstract limits on what a grammar can be, not about shared surface rules. Languages differ widely in word order and much else. The name invites the mistake."
+    },
+    {
+      "id": "innatism-universal-grammar--4",
+      "concept": "innatism-universal-grammar",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each position on adult access to Universal Grammar with what it claims.",
+      "pairs": [
+        [
+          "Full access",
+          "UG guides adult learners much as it guides children"
+        ],
+        [
+          "Access through the first language",
+          "Adults can use only the parts of UG already at work in their first language"
+        ],
+        [
+          "No access",
+          "Adults learn with general problem solving, not UG"
+        ]
+      ],
+      "why": "The positions differ on how much of the inborn endowment is still available after childhood. Which one is right is still argued, and usage-based researchers question whether a language-specific endowment exists at all."
+    },
+    {
+      "id": "interlanguage--1",
+      "concept": "interlanguage",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A tutor complains that a student who used to say \"went\" has started saying \"goed.\" Using the idea of interlanguage, explain why this may be good news.",
+      "answer": "\"Went\" was probably a memorized item. \"Goed\" shows the learner has worked out the regular past tense rule and is applying it too widely. The learner's system has been reorganized around a rule, which is progress, and the irregular form should return as the rule is refined.",
+      "points": [
+        "Learner language is rule-governed, not random",
+        "\"Goed\" is overgeneralization of a rule the learner has built",
+        "A new kind of error can signal a developing system"
+      ]
+    },
+    {
+      "id": "interlanguage--2",
+      "concept": "interlanguage",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher scores learner essays only by counting every place the English differs from what a native speaker would write. Which criticism from interlanguage research applies most directly?",
+      "choices": [
+        "It ignores the natural order in which grammatical morphemes are acquired",
+        "It assumes that errors come mainly from the learner's first language",
+        "It treats learner language as a failed copy and misses the learner's own rules",
+        "It measures consciously learned rules instead of acquired knowledge"
+      ],
+      "answer": 2,
+      "why": "This is the comparative fallacy: describing a learner's system only by its distance from the target hides the system's own logic. The other choices name real ideas (acquisition orders, contrastive analysis, Krashen's distinction) that are not what this method gets wrong."
+    },
+    {
+      "id": "interlanguage--3",
+      "concept": "interlanguage",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to the idea of interlanguage, a learner's errors are often systematic and reflect rules the learner has constructed.",
+      "answer": true,
+      "why": "That is the core claim. It is tempting to see errors as random slips, but they pattern because they come from a system, which is why a learner keeps making the same kind of error until the underlying rule changes."
+    },
+    {
+      "id": "interlanguage--4",
+      "concept": "interlanguage",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example of learner English to the idea from Selinker's account that fits it best.",
+      "pairs": [
+        [
+          "\"I have 25 years\" from a Spanish speaker (tengo 25 años)",
+          "First language transfer"
+        ],
+        [
+          "\"Two childs are playing\"",
+          "Overgeneralization of a target language rule"
+        ],
+        [
+          "Calling a corkscrew \"the thing for open wine\"",
+          "Communication strategy"
+        ],
+        [
+          "The same error persisting unchanged after decades of daily use",
+          "Fossilization"
+        ]
+      ],
+      "why": "Transfer borrows from the first language. Overgeneralization stretches a rule of the new language. A communication strategy gets the message across without the needed word. Fossilization is when part of the system stops developing."
+    },
+    {
+      "id": "developmental-sequences--1",
+      "concept": "developmental-sequences",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"We learned third person -s in the first month of English. Why do I still forget it after six years?\" Answer using what you know about acquisition orders.",
+      "answer": "Being taught a form early does not mean acquiring it early. Learners from many backgrounds master English morphemes in a broadly similar order, and third person -s comes late for nearly everyone. It is hard to notice and carries little meaning. Instruction can speed things up, but it rarely lets learners skip ahead.",
+      "points": [
+        "Teaching order is not acquisition order",
+        "Third person -s is late for learners in general",
+        "Low noticeability helps explain why",
+        "Instruction speeds progress but rarely skips stages"
+      ]
+    },
+    {
+      "id": "developmental-sequences--2",
+      "concept": "developmental-sequences",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these learner questions in the order they typically emerge, from earliest to latest.",
+      "sequence": [
+        "\"You like pizza?\"",
+        "\"Where you are going?\"",
+        "\"Where is the bus?\"",
+        "\"Can you tell me where the bus is?\""
+      ],
+      "why": "Learners start with a statement plus rising intonation, then put a question word or \"do\" in front without changing word order, then invert, and only late handle questions inside a longer sentence. The second stage is full of errors, but it is a step forward."
+    },
+    {
+      "id": "developmental-sequences--3",
+      "concept": "developmental-sequences",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher's beginners ask questions like \"You like pizza?\" She spends two weeks drilling \"Can you tell me where the bus is?\" They pass the unit test, but a month later none of them use the form in conversation. What does research on developmental sequences suggest?",
+      "choices": [
+        "The drills raised their anxiety, which blocked the input from being acquired",
+        "Their first languages lack embedded questions, so negative transfer took over",
+        "They needed far more comprehensible input and no grammar teaching at all",
+        "The form was several stages ahead of them, and teaching rarely skips stages"
+      ],
+      "answer": 3,
+      "why": "The learners were at the first stage of question formation and the target was near the last. They could memorize it for a test but not use it. The other choices borrow from the affective filter, contrastive analysis and the input hypothesis, none of which explains the stage gap."
+    },
+    {
+      "id": "developmental-sequences--4",
+      "concept": "developmental-sequences",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Learners whose first languages are very different, such as Spanish and Chinese, have been found to acquire English grammatical morphemes in broadly similar orders.",
+      "answer": true,
+      "why": "This was the surprise of the morpheme studies, because contrastive analysis predicted very different paths. The orders are similar, not identical: the first language still nudges particular forms, such as articles."
+    },
+    {
+      "id": "developmental-sequences--5",
+      "concept": "developmental-sequences",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The series of stages a learner passes through in mastering one structure, such as questions or negation, is called a developmental ___.",
+      "answers": [
+        "sequence",
+        "sequences"
+      ],
+      "why": "A developmental sequence tracks one structure through its stages. An acquisition order is different: it ranks several structures, such as -ing and third person -s, by when each is mastered."
+    },
+    {
+      "id": "monitor-model--1",
+      "concept": "monitor-model",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Which of Krashen's claims do most researchers still accept, and which two have they largely rejected or qualified?",
+      "answer": "Accepted: learners need large amounts of input they can understand. Rejected or qualified: that input alone is enough (immersion students kept making errors, and interaction, output and instruction help), and that consciously learned rules can never contribute to acquisition. The key terms, such as i+1, are also hard to test.",
+      "points": [
+        "Comprehensible input is necessary",
+        "Input alone is not sufficient",
+        "The strict wall between learning and acquisition is doubted",
+        "i+1 and the filter are hard to measure"
+      ]
+    },
+    {
+      "id": "monitor-model--2",
+      "concept": "monitor-model",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each of Krashen's five hypotheses to its claim.",
+      "pairs": [
+        [
+          "Acquisition-learning",
+          "Picking up a language and studying it are separate"
+        ],
+        [
+          "Monitor",
+          "Learned rules only edit what you say or write"
+        ],
+        [
+          "Natural order",
+          "Grammar is acquired in a predictable sequence"
+        ],
+        [
+          "Input",
+          "We acquire by understanding language slightly beyond our level"
+        ],
+        [
+          "Affective filter",
+          "Anxiety and low confidence can block input"
+        ]
+      ],
+      "why": "The five fit together: acquisition does the real work, it is fed only by comprehensible input, it follows its own order, emotions can block it, and conscious learning is left with the small job of editing."
+    },
+    {
+      "id": "monitor-model--3",
+      "concept": "monitor-model",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An app advertises: \"Forget grammar and speaking practice. Watch 1,000 hours of videos you understand and you will be fluent and accurate.\" Which response best reflects current research?",
+      "choices": [
+        "It is sound, because input alone reliably produces accurate speech",
+        "Massive input is essential, but accuracy usually also needs output and feedback",
+        "It is mistaken, because adults must study rules before input can help",
+        "It is mistaken, because video raises the affective filter and blocks input"
+      ],
+      "answer": 1,
+      "why": "The ad is Krashen's position at full strength. The field kept the first half (lots of understandable input) and dropped \"input is enough,\" since learners with years of input still show gaps. The third choice overcorrects, and nothing suggests video blocks input."
+    },
+    {
+      "id": "monitor-model--4",
+      "concept": "monitor-model",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Krashen held that grammar rules studied in class gradually turn into acquired knowledge with enough practice.",
+      "answer": false,
+      "why": "That is the position he rejected. In his model learning and acquisition never connect, and learned rules serve only as a monitor. The idea that practice turns stated rules into automatic skill belongs to other theories and is one of the main points on which researchers disagree with him."
+    },
+    {
+      "id": "monitor-model--5",
+      "concept": "monitor-model",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Krashen's image for the way anxiety or low confidence keeps input from being taken in is the affective ___.",
+      "answers": [
+        "filter"
+      ],
+      "why": "When the filter is \"up,\" input may be understood but does not reach the part of the mind that acquires. It is the reason his approach stresses low-stress classrooms. Critics note that it is a metaphor nobody has found a way to measure."
+    },
+    {
+      "id": "interaction-hypothesis--1",
+      "concept": "interaction-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "According to Long, why can a conversation in which you are sometimes misunderstood teach you more than listening to a clear lecture?",
+      "answer": "When understanding breaks down, speakers negotiate: they ask, check, repeat and rephrase. That tunes the input to exactly what this learner needs, pushes the learner to say it another way, and supplies feedback such as recasts at the moment the learner has the meaning in mind and can notice the gap.",
+      "points": [
+        "Breakdowns trigger negotiation for meaning",
+        "Negotiation makes input comprehensible for that learner",
+        "Feedback arrives when attention is on the gap",
+        "The learner is pushed to rephrase"
+      ]
+    },
+    {
+      "id": "interaction-hypothesis--2",
+      "concept": "interaction-hypothesis",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each line from a conversation to the move it performs.",
+      "pairs": [
+        [
+          "\"Sorry, I didn't catch that. Can you say it again?\"",
+          "Clarification request"
+        ],
+        [
+          "\"The bookstore? You mean where you buy books?\"",
+          "Confirmation check"
+        ],
+        [
+          "\"Turn left at the banyan tree. Does that make sense?\"",
+          "Comprehension check"
+        ],
+        [
+          "Learner: \"He go yesterday.\" Partner: \"Oh, he went yesterday. Where?\"",
+          "Recast"
+        ]
+      ],
+      "why": "A clarification request asks the other person to try again. A confirmation check tests your own understanding of them. A comprehension check tests their understanding of you. A recast quietly supplies the correct form and keeps the talk going."
+    },
+    {
+      "id": "interaction-hypothesis--3",
+      "concept": "interaction-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher wants more negotiation for meaning during pair work. Which activity is most likely to produce it?",
+      "choices": [
+        "Each partner holds half of a bus timetable, and together they must plan a trip",
+        "Partners take turns reading a model dialogue aloud from the textbook",
+        "Partners chat freely about whatever they did over the weekend",
+        "Partners each complete a grammar worksheet and then compare answers"
+      ],
+      "answer": 0,
+      "why": "An information gap makes each learner depend on what the other knows, so they have to check and clarify. Free chat lets speakers skip anything hard. Reading aloud and worksheets involve no exchange of unknown meaning."
+    },
+    {
+      "id": "interaction-hypothesis--4",
+      "concept": "interaction-hypothesis",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Long found that native speakers make themselves understood to learners mainly by simplifying their grammar, not by changing how the conversation unfolds.",
+      "answer": false,
+      "why": "He found the opposite. The grammar of the talk differed little. What changed was the interaction itself, with many more checks, repetitions and rephrasings. That finding is what moved attention from simplified input to conversation."
+    },
+    {
+      "id": "interaction-hypothesis--5",
+      "concept": "interaction-hypothesis",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which of these is a recognized limit of negotiation for meaning as a route to learning?",
+      "choices": [
+        "It works only between a learner and a native speaker, never between two learners",
+        "It raises anxiety so much that most of the input fails to be taken in",
+        "It simplifies the input so far that learners never meet any new language",
+        "It tends to resolve vocabulary and meaning problems more than fine grammar"
+      ],
+      "answer": 3,
+      "why": "Speakers negotiate until they understand each other, and understanding rarely hinges on a missing -s. That is one reason researchers added attention to form and corrective feedback. Learner pairs do negotiate usefully, so the first choice is wrong."
+    },
+    {
+      "id": "output-hypothesis--1",
+      "concept": "output-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A heritage speaker of Korean understands her grandparents perfectly but freezes when asked to write a short email in Korean. Use the Output Hypothesis to explain what is going on and what would help.",
+      "answer": "She has had years of comprehensible input but little need to produce precise Korean. Comprehension lets her lean on words and context, so the grammar was never fully worked out. Tasks that push her to speak and write accurately, with feedback, would expose and fill the gaps.",
+      "points": [
+        "Comprehension can bypass grammar; production cannot",
+        "She has had input without pushed output",
+        "Producing reveals gaps and prompts noticing",
+        "What helps: speaking and writing tasks that demand precision, with feedback"
+      ]
+    },
+    {
+      "id": "output-hypothesis--2",
+      "concept": "output-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a conversation task a learner says, 'Yesterday I go to the... the place for the books.' Her partner looks puzzled, so she tries again: 'I went to the library.' Which function of output does her second attempt show most clearly?",
+      "choices": [
+        "Automatization: she repeats a known rule until she can use it without thinking",
+        "Input enhancement: she highlights a form so that her partner will notice it",
+        "Hypothesis testing: she tries another version and checks her listener's reaction",
+        "Monitoring: she applies a memorized rule to edit her speech before she says it"
+      ],
+      "answer": 2,
+      "why": "Reformulating after a puzzled look is testing a hypothesis about how to say it. Automatization belongs to Skill Acquisition Theory, input enhancement is something a teacher does to input, and the Monitor edits with a rule already known. Here she is finding out."
+    },
+    {
+      "id": "output-hypothesis--3",
+      "concept": "output-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The immersion students who prompted the Output Hypothesis understood French well; the weakness Swain found was in their speaking and writing.",
+      "answer": true,
+      "why": "Their comprehension was strong after years of input. The puzzle was that production stayed inaccurate anyway, which is what led Swain to look at output. It is easy to assume the problem was a lack of understanding."
+    },
+    {
+      "id": "output-hypothesis--4",
+      "concept": "output-hypothesis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each of Swain's functions of output to what the learner is doing.",
+      "pairs": [
+        [
+          "Noticing function",
+          "Realizing mid-sentence that you do not know how to say something"
+        ],
+        [
+          "Hypothesis-testing function",
+          "Trying out a form to see whether listeners accept it"
+        ],
+        [
+          "Metalinguistic function",
+          "Discussing with a partner which form is right and why"
+        ]
+      ],
+      "why": "All three happen only when you produce language. Noticing is the private discovery of a gap, hypothesis testing is the experiment, and the metalinguistic function is reflection on the language itself."
+    },
+    {
+      "id": "noticing-hypothesis--1",
+      "concept": "noticing-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student has lived in Tokyo for three years, chats easily, and still drops particles constantly. How would the Noticing Hypothesis explain that?",
+      "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and what is not noticed is not learned.",
+      "points": [
+        "Input is not the same as intake",
+        "Learning needs conscious attention to the form",
+        "Low-salience forms are easy to never notice"
+      ]
+    },
+    {
+      "id": "noticing-hypothesis--2",
+      "concept": "noticing-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
+      "choices": [
+        "It makes a form more likely to be noticed while students stay focused on meaning",
+        "It lowers anxiety so that more input gets through to the learner",
+        "It forces learners to produce the form, which tests their hypotheses",
+        "It delays the form until learners are developmentally ready for it"
+      ],
+      "answer": 0,
+      "why": "Bolding is input enhancement: it raises the odds of noticing without stopping communication. The second choice describes the affective filter, the third describes output, and the fourth describes teachability."
+    },
+    {
+      "id": "noticing-hypothesis--3",
+      "concept": "noticing-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to the Noticing Hypothesis, adults acquire grammar mainly without being aware of it, as long as they get enough comprehensible input.",
+      "answer": false,
+      "why": "That is the position Schmidt was arguing against. He held that learners must consciously register a form for it to become intake."
+    },
+    {
+      "id": "noticing-hypothesis--4",
+      "concept": "noticing-hypothesis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Schmidt called the portion of input that a learner consciously registers ___.",
+      "answers": [
+        "intake"
+      ],
+      "why": "Input is everything the learner is exposed to. Intake is the part that is noticed and so becomes available for learning."
+    },
+    {
+      "id": "implicit-explicit-knowledge--1",
+      "concept": "implicit-explicit-knowledge",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says: 'I got an A in Japanese grammar but I can't hold a conversation. Was the class a waste?' Answer using the implicit/explicit distinction.",
+      "answer": "No. The class built explicit knowledge: rules she can state and apply when she has time. Conversation needs implicit or automatized knowledge, which comes from a lot of practice in real use. Her explicit knowledge is a head start, because it helps her notice forms and can be speeded up through practice.",
+      "points": [
+        "Explicit knowledge can be stated but needs time to apply",
+        "Fluent speech needs implicit or automatized knowledge",
+        "What is missing is practice in meaningful use",
+        "Explicit knowledge still helps, through noticing or automatization"
+      ]
+    },
+    {
+      "id": "implicit-explicit-knowledge--2",
+      "concept": "implicit-explicit-knowledge",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which activity is most likely to draw on implicit knowledge of a language?",
+      "choices": [
+        "Correcting the errors in a paragraph with no time limit at all",
+        "Chatting with a friend in real time, focused on what to say",
+        "Explaining to a classmate why a sentence is ungrammatical",
+        "Filling in verb endings on a worksheet with a rule chart nearby"
+      ],
+      "answer": 1,
+      "why": "Time pressure and a focus on meaning leave no room to consult rules, so performance reflects implicit (or fully automatized) knowledge. The other three give time and a focus on form, which invite explicit knowledge."
+    },
+    {
+      "id": "implicit-explicit-knowledge--3",
+      "concept": "implicit-explicit-knowledge",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each scholar to a position on whether explicit knowledge can become implicit.",
+      "pairs": [
+        [
+          "Stephen Krashen",
+          "No interface: learned rules never become acquired knowledge"
+        ],
+        [
+          "Robert DeKeyser",
+          "Strong interface: practice turns stated rules into automatic skill"
+        ],
+        [
+          "Nick Ellis",
+          "Weak interface: explicit knowledge guides attention so implicit learning can work"
+        ]
+      ],
+      "why": "The three positions differ on what explicit knowledge is good for: nothing but editing (Krashen), the starting point of skill (DeKeyser), or a spotlight for implicit learning (Nick Ellis). Most of the field sits between the last two."
+    },
+    {
+      "id": "implicit-explicit-knowledge--4",
+      "concept": "implicit-explicit-knowledge",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Adults can still learn a language implicitly from exposure, though the process is slow and tends to miss small, redundant features such as word endings.",
+      "answer": true,
+      "why": "Implicit learning does not switch off in adulthood. It gets slower and develops blind spots. That is an argument for adding explicit help, not for giving up on exposure, and not for teaching everything as rules."
+    },
+    {
+      "id": "implicit-explicit-knowledge--5",
+      "concept": "implicit-explicit-knowledge",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program director wants to know whether a new course builds knowledge students can use in real conversation, not just knowledge of rules. Which measure fits that goal best?",
+      "choices": [
+        "An untimed test where students mark sentences as correct or incorrect",
+        "A quiz that asks students to state the rule behind each correction",
+        "A fill-in-the-blank exercise on the verb endings taught in the course",
+        "A timed task where students repeat sentences they hear, focused on meaning"
+      ],
+      "answer": 3,
+      "why": "Timed, meaning-focused tasks such as repeating sentences leave little chance to consult rules. Untimed judgments, rule statements and fill-in exercises let explicit knowledge do the work, so students can look good on them even when fluent use is weak."
+    },
+    {
+      "id": "instructed-sla-effectiveness--1",
+      "concept": "instructed-sla-effectiveness",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent asks: 'Why should my daughter pay for Japanese classes when she could just watch anime and spend a summer in Tokyo?' What does the research on instructed second language acquisition let you say?",
+      "answer": "Exposure helps, but studies comparing instructed and uninstructed learners show that instruction speeds learning and leads to higher accuracy, and the gains last. The best results come from combining lots of meaningful use with attention to specific forms, which is what a good class provides.",
+      "points": [
+        "Instructed learners outperform exposure-only learners",
+        "Gains are large and they last",
+        "Instruction changes speed and end point, not the developmental route",
+        "Best mix: communication plus attention to form"
+      ]
+    },
+    {
+      "id": "instructed-sla-effectiveness--2",
+      "concept": "instructed-sla-effectiveness",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A colleague reads a study in which a class taught grammar rules beat a class that only did communicative tasks. The test was a fill-in-the-blank worksheet. What is the most important caution?",
+      "choices": [
+        "The sample was probably too small for the result to reach significance",
+        "Communicative tasks only work when the teacher corrects every single error",
+        "Adults cannot really learn grammar rules, so the result must be an error",
+        "The test rewards rule knowledge, so it may overstate the explicit advantage"
+      ],
+      "answer": 3,
+      "why": "This is Norris and Ortega's own warning: most outcome measures were focused exercises that favor explicit knowledge. Sample size is a fair worry in general, but nothing in the description points to it."
+    },
+    {
+      "id": "instructed-sla-effectiveness--3",
+      "concept": "instructed-sla-effectiveness",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Instruction can change the order in which learners acquire grammatical structures, as long as it is explicit enough.",
+      "answer": false,
+      "why": "Instruction affects how fast learners move and how far they get, not the route. The tempting error is to assume that if teaching works, it can teach anything at any time."
+    },
+    {
+      "id": "instructed-sla-effectiveness--4",
+      "concept": "instructed-sla-effectiveness",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A study that pools the numerical results of many separate experiments to estimate an overall effect is called a ___.",
+      "answers": [
+        "meta-analysis",
+        "meta analysis",
+        "metaanalysis",
+        "quantitative meta-analysis"
+      ],
+      "why": "Single classroom studies are small and pull in different directions. Norris and Ortega's meta-analysis mattered because pooling them showed the overall pattern."
+    },
+    {
+      "id": "instructed-sla-effectiveness--5",
+      "concept": "instructed-sla-effectiveness",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Norris and Ortega's meta-analysis, the gains from focused instruction were still visible on tests given some time after the teaching ended.",
+      "answer": true,
+      "why": "Durability was one of the key findings. It answers the common worry that taught grammar is forgotten as soon as the unit is over."
+    },
+    {
+      "id": "usage-based-approaches--1",
+      "concept": "usage-based-approaches",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks whether reading novels for pleasure in Korean counts as 'real studying'. Use the usage-based view to explain why it does, and name one thing reading alone may not fix.",
+      "answer": "Language knowledge is built from experience with real usage. Reading supplies thousands of encounters with words and constructions, and the mind tallies how often they occur and extracts patterns. But forms that are hard to notice, or that the first language has taught the learner to ignore, may still be missed, so some explicit attention helps.",
+      "points": [
+        "Knowledge is built from experienced examples",
+        "Frequency of encounters strengthens words and patterns",
+        "Learners generalize constructions from many examples",
+        "Limit: learned attention means some forms need explicit focus"
+      ]
+    },
+    {
+      "id": "usage-based-approaches--2",
+      "concept": "usage-based-approaches",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which statement best captures the usage-based view of grammar?",
+      "choices": [
+        "Grammar is an innate system that input merely switches on in the learner",
+        "Grammar is a set of habits stamped in by repetition and by reinforcement",
+        "Grammar emerges as learners generalize over the examples they experience",
+        "Grammar is learned as stated rules that practice then makes automatic"
+      ],
+      "answer": 2,
+      "why": "Usage-based approaches see grammar as emerging from experience through pattern-finding. The others are innatism, behaviorism and Skill Acquisition Theory. Behaviorism is the closest trap: usage-based learners categorize and generalize, they do not just repeat."
+    },
+    {
+      "id": "usage-based-approaches--3",
+      "concept": "usage-based-approaches",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Mandarin-speaking student has lived in Honolulu for six years, hears past-tense '-ed' many times a day, and still says 'Yesterday I walk to work.' Which usage-based explanation fits best?",
+      "choices": [
+        "She gets the time from words like 'yesterday', so the ending goes unattended",
+        "She has not yet had enough total input for frequency effects to begin at all",
+        "Her innate grammar closed after childhood, so new endings cannot be acquired",
+        "She knows the rule well but lacks the motivation to apply it when speaking"
+      ],
+      "answer": 0,
+      "why": "This is learned attention. The adverb already gives the time, and '-ed' is short, unstressed and redundant, so it is overlooked despite its frequency. More raw exposure will not fix it; drawing attention to the form can. The third option is a critical-period argument, not a usage-based one."
+    },
+    {
+      "id": "usage-based-approaches--4",
+      "concept": "usage-based-approaches",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each usage-based term to its example.",
+      "pairs": [
+        [
+          "Token frequency",
+          "The single form 'went' occurring thousands of times"
+        ],
+        [
+          "Type frequency",
+          "Hundreds of different verbs all taking '-ed'"
+        ],
+        [
+          "Construction",
+          "The frame 'the more you X, the more you Y'"
+        ],
+        [
+          "Learned attention",
+          "Relying on 'yesterday' and missing the verb ending"
+        ]
+      ],
+      "why": "Token frequency entrenches one item, which is why 'went' survives as an irregular. Type frequency makes a pattern productive, which is why new verbs take '-ed'. The two are easy to swap."
+    },
+    {
+      "id": "sociocultural-theory--1",
+      "concept": "sociocultural-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How does Sociocultural Theory see the role of interaction differently from the Interaction Hypothesis?",
+      "answer": "In the Interaction Hypothesis, interaction matters because it makes input comprehensible and supplies feedback that an individual mind then processes. In Sociocultural Theory, the interaction is itself where learning happens: abilities appear first between people, mediated by language, and are then internalized.",
+      "points": [
+        "Interaction Hypothesis: interaction supplies input and feedback for the individual mind",
+        "Sociocultural Theory: learning originates in the interaction itself",
+        "Language and other tools mediate thinking",
+        "Internalization moves ability from shared to individual"
+      ]
+    },
+    {
+      "id": "sociocultural-theory--2",
+      "concept": "sociocultural-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "During a hard listening task, a teacher notices a student quietly repeating phrases and whispering 'okay, wait, so that means...' in Tagalog. From a sociocultural view, what is the best reading?",
+      "choices": [
+        "She is using private speech to regulate her own thinking through the task",
+        "She is off task and should be reminded to use only English during class",
+        "She is translating word for word, a habit that will hold back her fluency",
+        "She has a high affective filter and needs a much less stressful activity"
+      ],
+      "answer": 0,
+      "why": "Private speech, often in the first language, is a tool for self-regulation when a task is hard. Treating it as misbehavior or interference misses its function. The affective filter belongs to Krashen's model, not this one."
+    },
+    {
+      "id": "sociocultural-theory--3",
+      "concept": "sociocultural-theory",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these in the order Sociocultural Theory expects as a learner gains control of a task, from first to last.",
+      "sequence": [
+        "Social speech: working through the task aloud with someone else",
+        "Private speech: talking yourself through the task",
+        "Inner speech: silent verbal thought"
+      ],
+      "why": "This is internalization. What begins as talk between people becomes talk to oneself and finally silent thought. The trap is to see private speech as a step backward; it is the middle of the path."
+    },
+    {
+      "id": "sociocultural-theory--4",
+      "concept": "sociocultural-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Sociocultural Theory, language is mainly a channel that delivers input to the learner's mind.",
+      "answer": false,
+      "why": "That is closer to an input-processing view. For Vygotsky, language is a tool for thinking. It mediates mental activity; it does not just carry messages."
+    },
+    {
+      "id": "sociocultural-theory--5",
+      "concept": "sociocultural-theory",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Vygotsky's term for the use of tools such as language to carry out and control mental activity is ___.",
+      "answers": [
+        "mediation",
+        "semiotic mediation"
+      ],
+      "why": "Mediation is the core of the theory: humans think with tools, and language is the most important one. Internalization is what happens to that mediated activity over time."
+    },
+    {
+      "id": "social-turn-firth-wagner--1",
+      "concept": "social-turn-firth-wagner",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What were Firth and Wagner's main complaints about mainstream second language acquisition research, and what did they want instead?",
+      "answer": "They said the field treated people as isolated minds and as deficient nonnative speakers measured against native speakers, studied mostly in classrooms and labs. They wanted research to attend to context and interaction, take the participants' own perspective, and look at real-world language use.",
+      "points": [
+        "Too individual and cognitive; social context ignored",
+        "Learners framed as deficient against a native-speaker norm",
+        "Call for the participants' own (emic) perspective",
+        "Call for data from everyday settings outside classrooms and labs"
+      ]
+    },
+    {
+      "id": "social-turn-firth-wagner--2",
+      "concept": "social-turn-firth-wagner",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records a nurse in Honolulu, who grew up speaking Ilokano, explaining a medication plan to an elderly patient. Her English has frequent article and tense errors, and the patient understands and follows the plan. Which analysis fits the social turn best?",
+      "choices": [
+        "Count her errors per clause to estimate her distance from native-like accuracy",
+        "Test her afterward to see which grammar rules she can state when given time",
+        "Describe how she and the patient reach understanding, and her role in the exchange",
+        "Compare her speech with a monolingual nurse's to find her remaining deficits"
+      ],
+      "answer": 2,
+      "why": "The social turn asks what people accomplish with the language and how, from their own point of view. Error counts and native-speaker comparisons are the deficit framing Firth and Wagner criticized. They are not worthless, but they miss her competence."
+    },
+    {
+      "id": "social-turn-firth-wagner--3",
+      "concept": "social-turn-firth-wagner",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Critics of Firth and Wagner argued that studying how people use a second language is not the same as explaining how they acquire it.",
+      "answer": true,
+      "why": "That was the core of Michael Long's reply. It is a fair point the field still debates, and it is one reason the social turn widened the field instead of replacing cognitive work."
+    },
+    {
+      "id": "social-turn-firth-wagner--4",
+      "concept": "social-turn-firth-wagner",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "After the social turn, cognitive approaches to second language acquisition were largely abandoned.",
+      "answer": false,
+      "why": "Cognitive research remains strong. The field became plural: most researchers now see learning as both cognitive and social and disagree mainly about emphasis."
+    }
+  ]
+}
