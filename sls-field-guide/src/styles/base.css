@@ -1,0 +1,312 @@
+/*
+ * Base: reset additions, typography, links, focus, selection, scrollbars, the page wrapper and
+ * gutters required by docs/hosting-contract.md, motion handling, strand scoping, a few utilities.
+ * Component rules live in ui-*.css; the app chrome in shell.css. No literal colors anywhere.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(env(safe-area-inset-top, 0px) + var(--sp-7));
+  /* The artifact host pads the root by the safe-area insets. Same values here for the plain site. */
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: var(--surface-page);
+  color: var(--ink-body);
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  line-height: var(--leading-ui);
+  font-weight: var(--weight-regular);
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+/* Paints the band above a sticky header on phones with a notch (hosting contract). */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: var(--z-sticky);
+  background: var(--surface-page);
+}
+
+#app {
+  min-height: 100%;
+}
+
+/* ── Typography ── */
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-display);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
+h4 {
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+}
+
+/* The shell moves focus to the page heading after navigation; it is not a control. */
+h1[tabindex="-1"]:focus {
+  outline: none;
+}
+
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+b,
+strong {
+  font-weight: var(--weight-bold);
+  color: var(--ink-strong);
+}
+
+small {
+  font-size: var(--text-sm);
+}
+
+code,
+kbd,
+samp {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0 0.35em;
+  border: var(--rule) solid var(--line-strong);
+  border-bottom-width: var(--rule-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  text-align: center;
+}
+
+hr {
+  height: 0;
+  margin: var(--sp-5) 0;
+  border: 0;
+  border-top: var(--rule) solid var(--line);
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+button {
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+/* ── Links ── */
+
+a {
+  color: var(--accent-ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  transition: text-decoration-color var(--dur-1) var(--ease-out);
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ── Focus ── */
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── Selection: the highlighter ── */
+
+::selection {
+  background: var(--hl);
+  color: var(--on-hl);
+}
+
+/* ── Scrollbars ── */
+
+html {
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+.u-scroll-x {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+/* ── Page wrapper (see src/ui/README.md, "Page skeleton") ── */
+
+.ui-page {
+  width: 100%;
+  max-width: calc(var(--w-page) + 2rem);
+  min-width: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: var(--sp-5) var(--sp-7);
+}
+
+.ui-page--wide {
+  max-width: calc(var(--w-wide) + 2rem);
+}
+
+@media (min-width: 60rem) {
+  /* Pages hang from the left, like text from a margin. They are never centered (focus mode excepted). */
+  .ui-page {
+    margin-left: clamp(var(--sp-4), 4vw, var(--sp-8));
+    padding-block: var(--sp-7) var(--sp-8);
+  }
+}
+
+/* ── Strand scoping: put data-strand on any element, then use --s, --s-ink, --s-wash inside it ── */
+
+[data-strand="learning"] { --s: var(--strand-learning); --s-ink: var(--strand-learning-ink); --s-wash: var(--strand-learning-wash); }
+[data-strand="learner"] { --s: var(--strand-learner); --s-ink: var(--strand-learner-ink); --s-wash: var(--strand-learner-wash); }
+[data-strand="teaching"] { --s: var(--strand-teaching); --s-ink: var(--strand-teaching-ink); --s-wash: var(--strand-teaching-wash); }
+[data-strand="system"] { --s: var(--strand-system); --s-ink: var(--strand-system-ink); --s-wash: var(--strand-system-wash); }
+[data-strand="society"] { --s: var(--strand-society); --s-ink: var(--strand-society-ink); --s-wash: var(--strand-society-wash); }
+[data-strand="multilingual"] { --s: var(--strand-multilingual); --s-ink: var(--strand-multilingual-ink); --s-wash: var(--strand-multilingual-wash); }
+[data-strand="assessment"] { --s: var(--strand-assessment); --s-ink: var(--strand-assessment-ink); --s-wash: var(--strand-assessment-wash); }
+[data-strand="research"] { --s: var(--strand-research); --s-ink: var(--strand-research-ink); --s-wash: var(--strand-research-wash); }
+[data-strand="technology"] { --s: var(--strand-technology); --s-ink: var(--strand-technology-ink); --s-wash: var(--strand-technology-wash); }
+
+/* ── Utilities (kept few) ── */
+
+.u-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.u-read {
+  font-family: var(--font-read);
+}
+
+.u-mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-label);
+  font-variant-numeric: tabular-nums;
+}
+
+.u-muted {
+  color: var(--ink-muted);
+}
+
+.u-nowrap {
+  white-space: nowrap;
+}
+
+/* ── Motion: quiet, and off on request ── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* The in-app calm setting (prefs.calm) puts .calm on <html>. */
+.calm *,
+.calm *::before,
+.calm *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  animation-delay: 0s !important;
+  transition-duration: 0.01ms !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}

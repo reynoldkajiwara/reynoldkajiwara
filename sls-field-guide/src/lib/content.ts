@@ -1,0 +1,204 @@
+/** Loads content.json and builds every lookup the interface needs. */
+import { signal } from '@preact/signals';
+import type { ReadonlySignal } from '@preact/signals';
+import type { ContentIndex, ContentModule, GlossaryEntry } from './contract';
+import { STRAND_IDS } from './types';
+import type {
+  Concept, Content, Course, Debate, Item, Person, Reading, StrandId, TimelineEvent,
+} from './types';
+import { fold, isRecord } from './util';
+
+/** kebab-case, accent- and ʻokina-insensitive. The same algorithm as scripts/content-lib.mjs slug(). */
+export function slug(s: string): string {
+  return String(s)
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[ʻ'’‘`]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+const byStrand = <T>(make: () => T): Record<StrandId, T> => {
+  const out = {} as Record<StrandId, T>;
+  for (const id of STRAND_IDS) out[id] = make();
+  return out;
+};
+
+function push<T>(map: Record<string, T[]>, key: string, value: T): void {
+  (map[key] ||= []).push(value);
+}
+
+const list = <T>(x: unknown): T[] => (Array.isArray(x) ? (x as T[]) : []);
+
+/** What an entry is filed under: no leading ʻokina, no leading "the". */
+function sortKey(term: string): string {
+  return fold(term).replace(/^(?:the|a|an) (?=\S)/, '');
+}
+
+const LEVEL_RANK: Record<Reading['level'], number> = { start: 0, next: 1, deep: 2 };
+
+/** Pure: build the index from a bundle. */
+export function indexContent(c: Content): ContentIndex {
+  const strands = list<Content['strands'][number]>(c.strands);
+  const concepts = list<Concept>(c.concepts);
+  const items = list<Item>(c.items);
+  const people = list<Person>(c.people);
+  const timeline = list<TimelineEvent>(c.timeline);
+  const debates = list<Debate>(c.debates);
+  const pathways = list<Content['pathways'][number]>(c.pathways);
+  const scenarios = list<Content['scenarios'][number]>(c.scenarios);
+  const courses = list<Course>(c.courses);
+  const readings = list<Reading>(c.readings);
+
+  const strandById = {} as ContentIndex['strandById'];
+  for (const s of strands) strandById[s.id] = s;
+
+  const conceptById: Record<string, Concept> = {};
+  const conceptsByStrand = byStrand<Concept[]>(() => []);
+  for (const x of concepts) {
+    conceptById[x.id] = x;
+    (conceptsByStrand[x.strand] ||= []).push(x);
+  }
+  for (const id of Object.keys(conceptsByStrand) as StrandId[]) {
+    conceptsByStrand[id].sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+  }
+
+  const itemById: Record<string, Item> = {};
+  const itemsByConcept: Record<string, Item[]> = {};
+  for (const x of concepts) itemsByConcept[x.id] = [];
+  for (const it of items) {
+    itemById[it.id] = it;
+    push(itemsByConcept, it.concept, it);
+  }
+
+  const personById: Record<string, Person> = {};
+  for (const p of people) personById[p.id] = p;
+  const peopleByConcept: Record<string, Person[]> = {};
+  for (const x of concepts) {
+    const found: Person[] = [];
+    for (const name of x.people ?? []) {
+      const p = personById[slug(name)];
+      if (p && !found.includes(p)) found.push(p);
+    }
+    for (const p of people) {
+      if (list<string>(p.concepts).includes(x.id) && !found.includes(p)) found.push(p);
+    }
+    peopleByConcept[x.id] = found;
+  }
+
+  const pathwayById: ContentIndex['pathwayById'] = {};
+  for (const p of pathways) pathwayById[p.id] = p;
+
+  const debateById: Record<string, Debate> = {};
+  const debatesByConcept: Record<string, Debate[]> = {};
+  for (const d of debates) {
+    debateById[d.id] = d;
+    for (const id of list<string>(d.concepts)) push(debatesByConcept, id, d);
+  }
+
+  const scenarioById: ContentIndex['scenarioById'] = {};
+  for (const s of scenarios) scenarioById[s.id] = s;
+
+  const courseBySlug: Record<string, Course> = {};
+  const coursesByConcept: Record<string, Course[]> = {};
+  for (const k of courses) {
+    courseBySlug[slug(k.code)] = k;
+    for (const id of list<string>(k.concepts)) push(coursesByConcept, id, k);
+  }
+
+  const unlocks: Record<string, Concept[]> = {};
+  for (const x of concepts) {
+    for (const pre of x.prereqs ?? []) {
+      if (conceptById[pre]) push(unlocks, pre, x);
+    }
+  }
+
+  // Glossary: defined terms first, then titles and other names, which borrow the gist.
+  const seen = new Set<string>();
+  const glossary: GlossaryEntry[] = [];
+  const add = (term: string, def: string, concept: string) => {
+    const key = slug(term);
+    if (!key || !def || seen.has(key)) return;
+    seen.add(key);
+    glossary.push({ term, def, concept });
+  };
+  for (const x of concepts) for (const t of x.terms ?? []) add(t.term, t.def, x.id);
+  for (const x of concepts) {
+    add(x.title, x.gist, x.id);
+    for (const a of x.aka ?? []) add(a, x.gist, x.id);
+  }
+  glossary.sort(
+    (a, b) =>
+      sortKey(a.term).localeCompare(sortKey(b.term), 'en', { sensitivity: 'base', numeric: true }) ||
+      a.term.localeCompare(b.term, 'en'),
+  );
+
+  const readingsByStrand = byStrand<Reading[]>(() => []);
+  for (const r of readings) (readingsByStrand[r.strand] ||= []).push(r);
+  for (const id of Object.keys(readingsByStrand) as StrandId[]) {
+    readingsByStrand[id].sort((a, b) => LEVEL_RANK[a.level] - LEVEL_RANK[b.level] || a.year - b.year);
+  }
+
+  const decades = new Map<number, TimelineEvent[]>();
+  for (const e of [...timeline].sort((a, b) => a.year - b.year)) {
+    const decade = Math.floor(e.year / 10) * 10;
+    const bucket = decades.get(decade);
+    if (bucket) bucket.push(e);
+    else decades.set(decade, [e]);
+  }
+  const timelineByDecade = [...decades.entries()]
+    .sort((a, b) => a[0] - b[0])
+    .map(([decade, events]) => ({ decade, events }));
+
+  return {
+    version: String(c.version ?? ''),
+    builtAt: String(c.builtAt ?? ''),
+    strands, concepts, items, people, timeline, debates, pathways, scenarios, courses, readings,
+    strandById, conceptById, conceptsByStrand, itemById, itemsByConcept, personById, peopleByConcept,
+    pathwayById, debateById, debatesByConcept, scenarioById, courseBySlug, coursesByConcept, unlocks,
+    glossary, readingsByStrand, timelineByDecade,
+  };
+}
+
+const _content = signal<ContentIndex | null>(null);
+const _status = signal<'loading' | 'ready' | 'error'>('loading');
+
+/** null until loaded. */
+export const content: ReadonlySignal<ContentIndex | null> = _content;
+export const contentStatus: ReadonlySignal<'loading' | 'ready' | 'error'> = _status;
+
+let inflight: Promise<void> | null = null;
+
+/** Fetch ./content.json (relative URL), index it, set the signals. Safe to call twice; a call after a failure tries again. */
+export function loadContent(): Promise<void> {
+  if (_status.peek() === 'ready') return Promise.resolve();
+  if (inflight) return inflight;
+  _status.value = 'loading';
+  inflight = (async () => {
+    try {
+      const res = await fetch('./content.json');
+      if (!res.ok) throw new Error(`content.json answered ${res.status}`);
+      const raw: unknown = await res.json();
+      if (!isRecord(raw) || !Array.isArray(raw.concepts) || !Array.isArray(raw.strands)) {
+        throw new Error('content.json is not a content bundle');
+      }
+      _content.value = indexContent(raw as unknown as Content);
+      _status.value = 'ready';
+    } catch (e) {
+      console.error('Could not load content.json', e);
+      _status.value = 'error';
+    } finally {
+      inflight = null;
+    }
+  })();
+  return inflight;
+}
+
+/** For tests and previews: put an already-built bundle in place of the fetch. */
+export function setContent(c: Content | null): void {
+  _content.value = c ? indexContent(c) : null;
+  _status.value = c ? 'ready' : 'loading';
+}
+
+({ content, contentStatus, loadContent, indexContent, slug }) satisfies ContentModule;
