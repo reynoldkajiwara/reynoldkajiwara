@@ -1,5 +1,5 @@
 import type { ComponentChildren } from 'preact';
-import { saving } from '../lib/store';
+import { deviceStorage, saving } from '../lib/store';
 import { Icon, type IconName } from './Icon';
 
 function cx(...parts: (string | false | null | undefined)[]): string {
@@ -92,7 +92,7 @@ export function Ring({ value, label, size = 72, children, tone = 'accent', stran
           />
         ) : null}
       </svg>
-      <span class="ui-ring__value" aria-hidden="true">
+      <span class="ui-ring__value" aria-hidden="true" style={{ fontSize: `${Math.max(12, Math.round(size * 0.25))}px` }}>
         {children ?? (
           <>
             {pct}
@@ -165,6 +165,8 @@ const SAVE: Record<'device' | 'syncing' | 'account' | 'offline', { icon: IconNam
   offline: { icon: 'warning', text: 'Not synced, will retry' },
 };
 
+const NOT_KEPT: { icon: IconName; text: string } = { icon: 'warning', text: 'Not saved in this browser' };
+
 export interface SaveStatusProps {
   class?: string;
 }
@@ -172,9 +174,11 @@ export interface SaveStatusProps {
 /** Where the learner's progress is being kept, read from store.saving. Quiet; never an alarm. */
 export function SaveStatus({ class: cls }: SaveStatusProps) {
   const s = saving.value;
-  const { icon, text } = SAVE[s] ?? SAVE.device;
+  // "On this device" is only true when the browser lets us write. Say so plainly when it does not.
+  const unkept = s === 'device' && !deviceStorage.value;
+  const { icon, text } = unkept ? NOT_KEPT : (SAVE[s] ?? SAVE.device);
   return (
-    <p class={cx('ui-save', `ui-save--${s}`, cls)} role="status">
+    <p class={cx('ui-save', `ui-save--${unkept ? 'offline' : s}`, cls)} role="status">
       <Icon name={icon} size={14} />
       <span>{text}</span>
     </p>

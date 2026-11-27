@@ -13,7 +13,7 @@ export interface SheetProps {
   children: ComponentChildren;
   /** Buttons pinned to the bottom edge, primary last. */
   footer?: ComponentChildren;
-  /** 'md' (default) about 32rem wide on large screens, 'lg' about 44rem. On phones it is always a bottom sheet. */
+  /** 'md' (default) about 34rem wide on large screens, 'lg' about 46rem. On phones it is always a bottom sheet. */
   size?: 'md' | 'lg';
 }
 
@@ -61,6 +61,24 @@ export function Sheet({ open, onClose, title, lede, children, footer, size = 'md
       onCancel={(e) => {
         e.preventDefault();
         onClose();
+      }}
+      onKeyDown={(e) => {
+        // Wrap Tab at both ends so focus never leaves the sheet, even for a moment.
+        if (e.key !== 'Tab') return;
+        const els = Array.from(
+          ref.current?.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])') ?? [],
+        ).filter((el) => el.offsetParent !== null);
+        if (!els.length) return;
+        const first = els[0];
+        const last = els[els.length - 1];
+        const at = document.activeElement;
+        if (e.shiftKey && (at === first || !ref.current?.contains(at))) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && at === last) {
+          e.preventDefault();
+          first.focus();
+        }
       }}
       onClick={(e) => {
         // A click on the dialog element itself is a click on the scrim.

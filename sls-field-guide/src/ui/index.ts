@@ -37,3 +37,17 @@ export type {
 export { searchOpen, openSearch, closeSearch } from './search-state';
 export { focusBar, useFocusBar } from './focus-state';
 export type { FocusBarState } from './focus-state';
+
+export { ItemPlayer } from './ItemPlayer';
+export type { ItemPlayerProps, ItemResult } from './ItemPlayer';
+export { ConfidenceCheck } from './ConfidenceCheck';
+export type { ConfidenceCheckProps } from './ConfidenceCheck';
+export { AskClaude, useAiAction } from './AskClaude';
+export type { AskClaudeProps, AiAction, AiActionStatus } from './AskClaude';
+export { FeedbackCard, AiNote } from './FeedbackCard';
+export type { FeedbackCardProps } from './FeedbackCard';
+export { ListenButton } from './ListenButton';
+export type { ListenButtonProps } from './ListenButton';
+export { DictateButton } from './DictateButton';
+export type { DictateButtonProps } from './DictateButton';
+export { SearchPalette } from './SearchPalette';

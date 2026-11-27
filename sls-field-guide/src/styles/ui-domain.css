@@ -1,0 +1,570 @@
+/* ui: strand marks and tabs, mastery marks, concept rows and links, people, sources, terms,
+   the highlighter, example and say-it blocks, callouts. */
+
+/* ── StrandMark ── */
+
+.ui-strand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-width: 0;
+  color: var(--s-ink);
+  vertical-align: middle;
+}
+
+.ui-strand__name {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: 1.2;
+}
+
+.ui-strand-mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--s);
+}
+
+.ui-strand-mark--md,
+.ui-strand-mark--lg {
+  background: var(--s-wash);
+  color: var(--s-ink);
+}
+
+.ui-strand-mark--md {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.ui-strand-mark--lg {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+}
+
+/* ── StrandTabs, strip layout: tabs standing on the top edge of what they control ── */
+
+.ui-strandtabs {
+  min-width: 0;
+  border-bottom: var(--rule) solid var(--line-strong);
+}
+
+.ui-strandtabs__list {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  margin-bottom: -1px;
+  padding: 3px 3px 0;
+  scrollbar-width: none;
+}
+
+.ui-strandtabs__list::-webkit-scrollbar {
+  display: none;
+}
+
+.ui-strandtabs__item {
+  flex: none;
+}
+
+.ui-strandtabs__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 2.75rem;
+  padding: 0 var(--sp-3);
+  border: var(--rule) solid transparent;
+  border-bottom: 0;
+  border-radius: var(--radius-tab) var(--radius-tab) 0 0;
+  background: var(--s-wash, var(--surface-sunken));
+  color: var(--s-ink, var(--ink-muted));
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: min-height var(--dur-2) var(--ease-out), background-color var(--dur-1) var(--ease-out);
+}
+
+.ui-strandtabs__tab .ui-strand-mark {
+  color: var(--s-ink, currentColor);
+}
+
+.ui-strandtabs__tab:hover {
+  min-height: 2.9375rem;
+}
+
+.ui-strandtabs__tab:focus-visible {
+  outline-offset: -2px;
+  border-radius: var(--radius-tab) var(--radius-tab) 0 0;
+}
+
+/* The chosen tab is cut from the page itself and stands a little taller. */
+.ui-strandtabs__tab[aria-current="true"],
+.ui-strandtabs__tab[aria-pressed="true"] {
+  min-height: 3.125rem;
+  border-color: var(--line-strong);
+  background: var(--surface-page);
+  box-shadow: inset 0 3px 0 var(--s, var(--ink-strong));
+  color: var(--ink-strong);
+  font-weight: var(--weight-bold);
+}
+
+.ui-strandtabs__note {
+  color: inherit;
+  opacity: 0.85;
+}
+
+/* ── StrandTabs, index layout: the thumb index down the page edge ── */
+
+.ui-strandindex {
+  min-width: 0;
+}
+
+.ui-strandindex__list {
+  border-top: var(--rule) solid var(--line);
+}
+
+.ui-strandindex__item {
+  border-bottom: var(--rule) solid var(--line);
+}
+
+.ui-strandindex__row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: 3.5rem;
+  padding: var(--sp-3) calc(2.5rem + var(--sp-3)) var(--sp-3) 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ui-strandindex__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ui-strandindex__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.ui-strandindex__sub {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.ui-strandindex__note {
+  flex: none;
+  color: var(--ink-muted);
+}
+
+/* The thumb cut: a half-round notch on the page edge carrying the strand's mark. */
+.ui-strandindex__tab {
+  position: absolute;
+  top: 4px;
+  right: 0;
+  bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  border-radius: var(--radius-pill) 0 0 var(--radius-pill);
+  background: var(--s-wash);
+  transition: width var(--dur-2) var(--ease-out), background-color var(--dur-1) var(--ease-out);
+}
+
+.ui-strandindex__tab .ui-strand-mark {
+  color: var(--s-ink);
+}
+
+.ui-strandindex__row:hover .ui-strandindex__tab {
+  width: 3rem;
+}
+
+.ui-strandindex__row:hover .ui-strandindex__title {
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+.ui-strandindex__row:focus-visible {
+  outline-offset: -2px;
+}
+
+.ui-strandindex__item.is-current .ui-strandindex__tab {
+  width: 3rem;
+  background: var(--s);
+}
+
+.ui-strandindex__item.is-current .ui-strandindex__tab .ui-strand-mark {
+  color: var(--surface-page);
+}
+
+/* ── MasteryMark ── */
+
+.ui-mastery {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4em;
+  color: var(--mastery-new);
+  vertical-align: middle;
+}
+
+.ui-mastery--learning { color: var(--mastery-learning); }
+.ui-mastery--familiar { color: var(--mastery-familiar); }
+.ui-mastery--solid { color: var(--mastery-solid); }
+
+.ui-mastery__check {
+  stroke: var(--surface-page);
+}
+
+.ui-mastery__label {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+/* ── ConceptRow ── */
+
+.ui-concept-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  min-height: var(--tap);
+  padding: var(--sp-3) 0;
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ui-concept-row__mastery {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  height: calc(var(--text-lg) * var(--leading-snug));
+}
+
+.ui-concept-row__main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ui-concept-row__title {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.ui-concept-row__gist {
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.45;
+}
+
+.ui-concept-row__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-3);
+  margin-top: var(--sp-1);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+/* Set like a dictionary's part-of-speech label. */
+.ui-concept-row__tier {
+  font-family: var(--font-read);
+  font-style: italic;
+}
+
+.ui-concept-row__note {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.ui-concept-row__go {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  height: calc(var(--text-lg) * var(--leading-snug));
+  color: var(--ink-faint);
+  transition: transform var(--dur-2) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+
+.ui-concept-row:hover .ui-concept-row__title {
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+.ui-concept-row:hover .ui-concept-row__go {
+  color: var(--accent-ink);
+  transform: translateX(3px);
+}
+
+.ui-concept-row:focus-visible {
+  outline-offset: 2px;
+}
+
+/* ── ConceptLink ── */
+
+.ui-concept-link {
+  color: var(--accent-ink);
+  font-weight: var(--weight-medium);
+}
+
+/* ── PersonChip ── */
+
+.ui-person {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-height: 2.25rem;
+  padding: 0.35rem var(--sp-3);
+  border: var(--rule) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+a.ui-person::after {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
+}
+
+a.ui-person:hover {
+  border-color: var(--ink-strong);
+}
+
+.ui-person__years {
+  color: var(--ink-muted);
+}
+
+/* ── SourceList: a reference list ── */
+
+.ui-sources {
+  display: grid;
+  gap: var(--sp-3);
+  max-width: var(--w-measure);
+}
+
+.ui-sources__item {
+  padding-left: 1.75em;
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  text-indent: -1.75em;
+}
+
+.ui-sources__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  text-indent: 0;
+  white-space: nowrap;
+}
+
+/* ── TermList: run-in dictionary entries ── */
+
+.ui-terms {
+  display: grid;
+  gap: var(--sp-3);
+  max-width: var(--w-measure);
+}
+
+.ui-terms__entry {
+  padding-left: 1.25em;
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: 1.5;
+  text-indent: -1.25em;
+}
+
+.ui-terms__term {
+  display: inline;
+  color: var(--ink-strong);
+  font-weight: var(--weight-bold);
+}
+
+.ui-terms__term::after {
+  content: "\2002";
+}
+
+.ui-terms__def {
+  display: inline;
+  color: var(--ink-body);
+}
+
+/* ── Highlight: one stroke of the ʻilima-gold highlighter ── */
+
+.ui-hl {
+  padding: 0 0.12em;
+  margin: 0 -0.12em;
+  border-radius: 0.2em 0.35em 0.25em 0.3em;
+  background: linear-gradient(to bottom, transparent 14%, var(--hl) 14%, var(--hl) 90%, transparent 90%);
+  color: var(--on-hl);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ── ExampleBlock: a field note on ruled paper ── */
+
+.ui-example {
+  --row: 1.875rem;
+  max-width: calc(var(--w-measure) + 2rem);
+  padding: var(--sp-2) var(--sp-4) 0;
+  border-left: 3px double var(--line-strong);
+  background: var(--surface-raised);
+}
+
+.ui-example__label {
+  display: block;
+  color: var(--ink-muted);
+  line-height: var(--row);
+}
+
+.ui-example__body {
+  padding-bottom: var(--row);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--row) - 1px),
+    var(--line) calc(var(--row) - 1px),
+    var(--line) var(--row)
+  );
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--row);
+}
+
+.ui-example__body > * + * {
+  margin-top: var(--row);
+}
+
+/* ── SayIt ── */
+
+.ui-sayit {
+  max-width: calc(var(--w-measure) + 2rem);
+  padding-left: var(--sp-4);
+  border-left: 3px solid var(--accent);
+}
+
+.ui-sayit__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  min-height: 1.75rem;
+}
+
+.ui-sayit__label {
+  color: var(--accent-ink);
+}
+
+.ui-sayit__quote {
+  color: var(--ink-strong);
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  quotes: "\201C" "\201D" "\2018" "\2019";
+}
+
+.ui-sayit__quote > p::before {
+  content: open-quote;
+}
+
+.ui-sayit__quote > p::after {
+  content: close-quote;
+}
+
+/* ── Callout ── */
+
+.ui-callout {
+  max-width: calc(var(--w-measure) + 2rem);
+  padding: var(--sp-3) var(--sp-4);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: var(--accent-wash);
+  color: var(--ink-body);
+}
+
+.ui-callout__title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-1);
+  color: var(--accent-ink);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
+.ui-callout__body {
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.55;
+}
+
+.ui-callout__body > * + * {
+  margin-top: var(--sp-2);
+}
+
+.ui-callout--hawaii {
+  border-left-color: var(--hl-ink);
+  background: var(--hl-wash);
+}
+
+.ui-callout--hawaii .ui-callout__title {
+  color: var(--hl-ink);
+}
+
+.ui-callout--myth {
+  border-left-color: var(--wrong-line);
+  background: var(--wrong-wash);
+}
+
+.ui-callout--myth .ui-callout__title {
+  color: var(--wrong-ink);
+}
+
+.ui-callout--caution {
+  border-left-color: var(--caution-line);
+  background: var(--caution-wash);
+}
+
+.ui-callout--caution .ui-callout__title {
+  color: var(--caution-ink);
+}

@@ -19,8 +19,14 @@ export function slug(s: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
+/**
+ * A lookup table with no inherited keys, so an id taken from a URL (say "constructor" or
+ * "__proto__") can only ever find a real record or nothing.
+ */
+const dict = <T>(): Record<string, T> => Object.create(null) as Record<string, T>;
+
 const byStrand = <T>(make: () => T): Record<StrandId, T> => {
-  const out = {} as Record<StrandId, T>;
+  const out = dict<T>() as Record<StrandId, T>;
   for (const id of STRAND_IDS) out[id] = make();
   return out;
 };
@@ -33,7 +39,7 @@ const list = <T>(x: unknown): T[] => (Array.isArray(x) ? (x as T[]) : []);
 
 /** What an entry is filed under: no leading ʻokina, no leading "the". */
 function sortKey(term: string): string {
-  return fold(term).replace(/^(?:the|a|an) (?=\S)/, '');
+  return fold(term).replace(/^the (?=\S)/, '');
 }
 
 const LEVEL_RANK: Record<Reading['level'], number> = { start: 0, next: 1, deep: 2 };
@@ -51,10 +57,10 @@ export function indexContent(c: Content): ContentIndex {
   const courses = list<Course>(c.courses);
   const readings = list<Reading>(c.readings);
 
-  const strandById = {} as ContentIndex['strandById'];
+  const strandById = dict() as ContentIndex['strandById'];
   for (const s of strands) strandById[s.id] = s;
 
-  const conceptById: Record<string, Concept> = {};
+  const conceptById = dict<Concept>();
   const conceptsByStrand = byStrand<Concept[]>(() => []);
   for (const x of concepts) {
     conceptById[x.id] = x;
@@ -64,17 +70,17 @@ export function indexContent(c: Content): ContentIndex {
     conceptsByStrand[id].sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
   }
 
-  const itemById: Record<string, Item> = {};
-  const itemsByConcept: Record<string, Item[]> = {};
+  const itemById = dict<Item>();
+  const itemsByConcept = dict<Item[]>();
   for (const x of concepts) itemsByConcept[x.id] = [];
   for (const it of items) {
     itemById[it.id] = it;
     push(itemsByConcept, it.concept, it);
   }
 
-  const personById: Record<string, Person> = {};
+  const personById = dict<Person>();
   for (const p of people) personById[p.id] = p;
-  const peopleByConcept: Record<string, Person[]> = {};
+  const peopleByConcept = dict<Person[]>();
   for (const x of concepts) {
     const found: Person[] = [];
     for (const name of x.people ?? []) {
@@ -87,27 +93,27 @@ export function indexContent(c: Content): ContentIndex {
     peopleByConcept[x.id] = found;
   }
 
-  const pathwayById: ContentIndex['pathwayById'] = {};
+  const pathwayById: ContentIndex['pathwayById'] = dict();
   for (const p of pathways) pathwayById[p.id] = p;
 
-  const debateById: Record<string, Debate> = {};
-  const debatesByConcept: Record<string, Debate[]> = {};
+  const debateById = dict<Debate>();
+  const debatesByConcept = dict<Debate[]>();
   for (const d of debates) {
     debateById[d.id] = d;
     for (const id of list<string>(d.concepts)) push(debatesByConcept, id, d);
   }
 
-  const scenarioById: ContentIndex['scenarioById'] = {};
+  const scenarioById: ContentIndex['scenarioById'] = dict();
   for (const s of scenarios) scenarioById[s.id] = s;
 
-  const courseBySlug: Record<string, Course> = {};
-  const coursesByConcept: Record<string, Course[]> = {};
+  const courseBySlug = dict<Course>();
+  const coursesByConcept = dict<Course[]>();
   for (const k of courses) {
     courseBySlug[slug(k.code)] = k;
     for (const id of list<string>(k.concepts)) push(coursesByConcept, id, k);
   }
 
-  const unlocks: Record<string, Concept[]> = {};
+  const unlocks = dict<Concept[]>();
   for (const x of concepts) {
     for (const pre of x.prereqs ?? []) {
       if (conceptById[pre]) push(unlocks, pre, x);

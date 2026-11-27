@@ -219,7 +219,8 @@ function mergeMaps<T extends { at: number }>(
   join: (x: T | undefined, y: T | undefined) => T | undefined = newer,
 ): Record<string, T> {
   const out: Record<string, T> = {};
-  const alive = (r: T | undefined) => (r && r.at > floor ? r : undefined);
+  // With no reset on record nothing is too old, not even a record that carries no timestamp.
+  const alive = (r: T | undefined) => (r && (floor === 0 || r.at > floor) ? r : undefined);
   for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) {
     const r = join(alive(a[k]), alive(b[k]));
     if (r) out[k] = r;
@@ -272,7 +273,7 @@ export function mergeStates(a: UserState, b: UserState): UserState {
   }
   const notes = new Map<string, FieldNote>();
   for (const n of [...a.notes, ...b.notes]) {
-    if (n.at <= floor || (gone[n.id] ?? 0) >= n.at) continue;
+    if ((floor > 0 && n.at <= floor) || (gone[n.id] !== undefined && gone[n.id] >= n.at)) continue;
     notes.set(n.id, newer(notes.get(n.id), n) as FieldNote);
   }
 
@@ -304,6 +305,13 @@ export const ready: ReadonlySignal<boolean> = _ready;
 /** Where state is being kept. */
 export const saving: ReadonlySignal<'device' | 'syncing' | 'account' | 'offline'> = _saving;
 
+const _deviceStorage = signal(true);
+/**
+ * False when this browser refuses local storage (blocked site data, some private windows, embedded
+ * pages with storage partitioned away). Then `saving === 'device'` keeps nothing past this visit.
+ */
+export const deviceStorage: ReadonlySignal<boolean> = _deviceStorage;
+
 const env: { now: () => number; storage: StorageLike } = {
   now: () => Date.now(),
   storage: safeStorage('localStorage'),
@@ -333,6 +341,15 @@ export function flushLocal(): void {
 function scheduleLocal(): void {
   if (localTimer) clearTimeout(localTimer);
   localTimer = setTimeout(saveLocal, LOCAL_DEBOUNCE_MS);
+}
+
+/** Write, read back and remove a probe key. safeStorage swallows the throw, so a refusal reads as null. */
+function probeStorage(): boolean {
+  const key = `${STORAGE_KEY}.probe`;
+  env.storage.setItem(key, '1');
+  const ok = env.storage.getItem(key) === '1';
+  env.storage.removeItem(key);
+  return ok;
 }
 
 function loadLocal(): UserState {
@@ -633,6 +650,7 @@ function update(fn: (s: UserStateX) => UserStateX): void {
 export function initStore(): Promise<void> {
   if (started) return started;
   _state.value = loadLocal();
+  _deviceStorage.value = probeStorage();
   _ready.value = true;
   started = Promise.resolve();
 
@@ -644,6 +662,10 @@ export function initStore(): Promise<void> {
     window.addEventListener('pagehide', hidden);
     window.addEventListener('online', () => {
       if (cloud && DOCS.some(isDirty)) scheduleCloud();
+      // The first read failed while offline: now is the time to try it once more.
+      else if (!cloud && !attaching && readFailed && platform.can.peek().cloud && platform.cloud) {
+        void attachCloud(platform.cloud);
+      }
     });
     window.addEventListener('storage', (e: StorageEvent) => {
       // The same learner in another tab of this browser.
@@ -866,11 +888,12 @@ export const storeTestHooks = {
     _state.value = defaultState();
     _ready.value = false;
     _saving.value = 'device';
+    _deviceStorage.value = true;
   },
 };
 
 ({
-  state, ready, saving, initStore, setPrefs, recordAnswer, markSeen, markLearned, toggleStar, setNote,
+  state, ready, saving, deviceStorage, initStore, setPrefs, recordAnswer, markSeen, markLearned, toggleStar, setNote,
   setTeachBack, logLesson, saveFieldNote, deleteFieldNote, setStance, setDeskAnswer, exportState,
   importState, resetAll, defaultState, mergeStates,
 }) satisfies StoreModule;
