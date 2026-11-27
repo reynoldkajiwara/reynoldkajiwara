@@ -6,15 +6,51 @@
     "concepts": []
   },
   {
+    "id": "adrian-holliday",
+    "name": "Adrian Holliday",
+    "knownFor": "The term native-speakerism, for the belief that native-speaker teachers represent the ideal of English and of how to teach it.",
+    "concepts": []
+  },
+  {
+    "id": "alan-davies",
+    "name": "Alan Davies",
+    "knownFor": "Critical examination of the native speaker concept in applied linguistics, and work in language testing.",
+    "concepts": []
+  },
+  {
     "id": "alan-firth",
     "name": "Alan Firth",
     "knownFor": "With Johannes Wagner, the 1997 call for second language acquisition research to take social context and interaction seriously.",
     "concepts": []
   },
   {
+    "id": "alan-waters",
+    "name": "Alan Waters",
+    "knownFor": "With Tom Hutchinson, a learning-centred approach to English for specific purposes.",
+    "concepts": []
+  },
+  {
+    "id": "alastair-pennycook",
+    "name": "Alastair Pennycook",
+    "knownFor": "Critical applied linguistics, and critical work on the cultural politics of English as an international language.",
+    "concepts": []
+  },
+  {
     "id": "alison-mackey",
     "name": "Alison Mackey",
     "knownFor": "Experimental research linking conversational interaction and feedback to second language development.",
+    "concepts": []
+  },
+  {
+    "id": "anna-mauranen",
+    "name": "Anna Mauranen",
+    "knownFor": "Research on English as a lingua franca in academic settings, including the ELFA corpus.",
+    "concepts": []
+  },
+  {
+    "id": "annick-de-houwer",
+    "name": "Annick De Houwer",
+    "knownFor": "Research on bilingual first language acquisition and on how family language input shapes whether children come to speak both languages.",
     "concepts": []
   },
   {
@@ -25,10 +61,87 @@
     "concepts": []
   },
   {
+    "id": "bambi-schieffelin",
+    "name": "Bambi Schieffelin",
+    "knownFor": "With Elinor Ochs, founding language socialization research; co-editor of a foundational volume on language ideologies.",
+    "concepts": []
+  },
+  {
+    "id": "barbara-seidlhofer",
+    "name": "Barbara Seidlhofer",
+    "knownFor": "Research on English as a lingua franca, including the VOICE corpus of spoken interaction.",
+    "concepts": []
+  },
+  {
+    "id": "batia-laufer",
+    "name": "Batia Laufer",
+    "knownFor": "Vocabulary research, including lexical coverage thresholds for reading and, with Jan Hulstijn, the Involvement Load Hypothesis.",
+    "concepts": []
+  },
+  {
+    "id": "ben-rampton",
+    "name": "Ben Rampton",
+    "knownFor": "The concept of language crossing, and the proposal to replace the term native speaker with expertise, affiliation and inheritance.",
+    "concepts": []
+  },
+  {
+    "id": "bernard-spolsky",
+    "name": "Bernard Spolsky",
+    "years": "1932–2022",
+    "knownFor": "A model of language policy as practices, beliefs and management, and foundational work in educational linguistics and language testing.",
+    "concepts": []
+  },
+  {
+    "id": "bonny-norton",
+    "name": "Bonny Norton",
+    "knownFor": "The concepts of investment and identity in language learning, including imagined communities.",
+    "concepts": []
+  },
+  {
+    "id": "braj-kachru",
+    "name": "Braj Kachru",
+    "years": "1932–2016",
+    "knownFor": "The Three Circles model of World Englishes: the Inner, Outer and Expanding Circles.",
+    "concepts": []
+  },
+  {
+    "id": "carol-myers-scotton",
+    "name": "Carol Myers-Scotton",
+    "knownFor": "The Matrix Language Frame model of the grammar of code-switching and the Markedness Model of its social motivations.",
+    "concepts": []
+  },
+  {
+    "id": "catherine-doughty",
+    "name": "Catherine Doughty",
+    "knownFor": "Research on focus on form, including the 1998 volume edited with Jessica Williams, and on instructed second language acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "cen-williams",
+    "name": "Cen Williams",
+    "knownFor": "Coining the Welsh term trawsieithu (translanguaging) in the 1990s for the planned classroom use of two languages.",
+    "concepts": []
+  },
+  {
+    "id": "charlene-sato",
+    "name": "Charlene Sato",
+    "years": "1951–1996",
+    "knownFor": "Research on second language acquisition and on Hawaiʻi Creole (Pidgin), and advocacy against discrimination toward its speakers in Hawaiʻi.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Associate professor at the University of Hawaiʻi at Mānoa for 14 years; chaired its PhD program in second language acquisition."
+  },
+  {
     "id": "charles-fries",
     "name": "Charles Fries",
     "years": "1887–1967",
     "knownFor": "Structural linguistics applied to language teaching, and the comparison of languages as a basis for teaching materials.",
+    "concepts": []
+  },
+  {
+    "id": "colin-baker",
+    "name": "Colin Baker",
+    "knownFor": "A standard textbook on bilingual education and bilingualism, and the English rendering of the Welsh term for translanguaging.",
     "concepts": []
   },
   {
@@ -38,10 +151,107 @@
     "concepts": []
   },
   {
+    "id": "david-wilkins",
+    "name": "David Wilkins",
+    "knownFor": "The notional-functional syllabus and the distinction between synthetic and analytic syllabuses.",
+    "concepts": []
+  },
+  {
+    "id": "dell-hymes",
+    "name": "Dell Hymes",
+    "years": "1927–2009",
+    "knownFor": "The concept of communicative competence, the ethnography of communication and the SPEAKING model.",
+    "concepts": []
+  },
+  {
+    "id": "derek-bickerton",
+    "name": "Derek Bickerton",
+    "years": "1926–2018",
+    "knownFor": "The Language Bioprogram Hypothesis, built largely on Hawaiʻi Creole: the claim that children create creoles from pidgin input using an innate blueprint.",
+    "concepts": []
+  },
+  {
+    "id": "do-coyle",
+    "name": "Do Coyle",
+    "knownFor": "Content and language integrated learning (CLIL), including the 4Cs framework of content, communication, cognition and culture.",
+    "concepts": []
+  },
+  {
+    "id": "donna-brinton",
+    "name": "Donna Brinton",
+    "knownFor": "With Marguerite Ann Snow and Marjorie Wesche, the standard account of content-based instruction and its theme-based, sheltered and adjunct models.",
+    "concepts": []
+  },
+  {
+    "id": "einar-haugen",
+    "name": "Einar Haugen",
+    "years": "1906–1994",
+    "knownFor": "A model of language planning (selection, codification, implementation, elaboration) and the idea of the ecology of language.",
+    "concepts": []
+  },
+  {
+    "id": "ellen-bialystok",
+    "name": "Ellen Bialystok",
+    "knownFor": "Research on bilingualism and cognition, including the claim that managing two languages strengthens executive control.",
+    "concepts": []
+  },
+  {
+    "id": "francois-grosjean",
+    "name": "François Grosjean",
+    "knownFor": "The holistic view of bilingualism: a bilingual is not two monolinguals in one person, and uses each language for different purposes (the complementarity principle).",
+    "concepts": []
+  },
+  {
+    "id": "fred-genesee",
+    "name": "Fred Genesee",
+    "knownFor": "Research on French immersion education in Canada and on early bilingual development, including evidence that young bilinguals differentiate their languages.",
+    "concepts": []
+  },
+  {
+    "id": "graham-crookes",
+    "name": "Graham Crookes",
+    "knownFor": "Critical language pedagogy, language teachers' philosophies of teaching, and second language teaching methodology and teacher development.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa."
+  },
+  {
+    "id": "guadalupe-valdes",
+    "name": "Guadalupe Valdés",
+    "knownFor": "Research on heritage language learners, including a widely cited definition of the heritage speaker, and on Spanish-speaking students in United States schools.",
+    "concepts": []
+  },
+  {
+    "id": "h-samy-alim",
+    "name": "H. Samy Alim",
+    "knownFor": "Work on raciolinguistics and Hip Hop language, and with Django Paris on culturally sustaining pedagogy.",
+    "concepts": []
+  },
+  {
     "id": "heidi-dulay",
     "name": "Heidi Dulay",
     "knownFor": "With Marina Burt, the morpheme order studies showing that child second language learners acquire English forms in a similar order.",
     "concepts": []
+  },
+  {
+    "id": "henry-widdowson",
+    "name": "Henry Widdowson",
+    "knownFor": "Foundational thinking in communicative language teaching, including the distinction between usage and use, and the argument that English is owned by all its users.",
+    "concepts": []
+  },
+  {
+    "id": "howard-giles",
+    "name": "Howard Giles",
+    "knownFor": "Communication accommodation theory and, with Richard Bourhis and Donald Taylor, the concept of ethnolinguistic vitality.",
+    "concepts": []
+  },
+  {
+    "id": "james-dean-brown",
+    "name": "James Dean Brown",
+    "knownFor": "Work on language testing, curriculum development, needs analysis and program evaluation, and on research methods for language teachers.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa."
   },
   {
     "id": "james-lantolf",
@@ -50,9 +260,51 @@
     "concepts": []
   },
   {
+    "id": "james-milroy",
+    "name": "James Milroy",
+    "knownFor": "With Lesley Milroy, the account of standardization as an ideology, set out in Authority in Language.",
+    "concepts": []
+  },
+  {
     "id": "jan-hulstijn",
     "name": "Jan Hulstijn",
     "knownFor": "Research on implicit and explicit learning, and on incidental and intentional vocabulary learning.",
+    "concepts": []
+  },
+  {
+    "id": "jane-willis",
+    "name": "Jane Willis",
+    "knownFor": "A framework for task-based learning with pre-task, task cycle and language focus stages.",
+    "concepts": []
+  },
+  {
+    "id": "jeff-macswan",
+    "name": "Jeff MacSwan",
+    "knownFor": "Critiques of the idea of semilingualism, work on the grammar of code-switching, and a multilingual perspective on translanguaging that keeps a place for distinct languages.",
+    "concepts": []
+  },
+  {
+    "id": "jeff-siegel",
+    "name": "Jeff Siegel",
+    "knownFor": "Research on pidgins and creoles, including Hawaiʻi Creole: how they emerge and how they can be used in education.",
+    "concepts": []
+  },
+  {
+    "id": "jennifer-jenkins",
+    "name": "Jennifer Jenkins",
+    "knownFor": "Research on English as a lingua franca, including the Lingua Franca Core for pronunciation teaching.",
+    "concepts": []
+  },
+  {
+    "id": "jessica-williams",
+    "name": "Jessica Williams",
+    "knownFor": "With Catherine Doughty, the 1998 volume Focus on Form in Classroom Second Language Acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "jim-cummins",
+    "name": "Jim Cummins",
+    "knownFor": "The distinction between conversational and academic language proficiency (BICS and CALP), the interdependence hypothesis and common underlying proficiency.",
     "concepts": []
   },
   {
@@ -68,6 +320,31 @@
     "concepts": []
   },
   {
+    "id": "john-baugh",
+    "name": "John Baugh",
+    "knownFor": "Research on linguistic profiling, showing discrimination based on how a voice sounds, and on African American English.",
+    "concepts": []
+  },
+  {
+    "id": "john-gumperz",
+    "name": "John Gumperz",
+    "years": "1922–2013",
+    "knownFor": "Interactional sociolinguistics, including contextualization cues and, with Jan-Petter Blom, the distinction between situational and metaphorical code-switching.",
+    "concepts": []
+  },
+  {
+    "id": "john-levis",
+    "name": "John Levis",
+    "knownFor": "Pronunciation teaching research, including the contrast between the nativeness principle and the intelligibility principle.",
+    "concepts": []
+  },
+  {
+    "id": "john-munby",
+    "name": "John Munby",
+    "knownFor": "Communicative Syllabus Design (1978), a detailed model for specifying the needs of learners in their target situation.",
+    "concepts": []
+  },
+  {
     "id": "john-norris",
     "name": "John Norris",
     "knownFor": "Research synthesis in the field, including the 2000 meta-analysis of instruction with Lourdes Ortega, and work on assessment and program evaluation.",
@@ -76,9 +353,108 @@
     "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies."
   },
   {
+    "id": "john-swales",
+    "name": "John Swales",
+    "knownFor": "Genre analysis in English for academic purposes, including the CARS model of research article introductions and the concept of discourse community.",
+    "concepts": []
+  },
+  {
+    "id": "jonathan-rosa",
+    "name": "Jonathan Rosa",
+    "knownFor": "With Nelson Flores, the concept of raciolinguistic ideologies, in which racialized speakers are heard as deficient whatever they say.",
+    "concepts": []
+  },
+  {
+    "id": "joshua-fishman",
+    "name": "Joshua Fishman",
+    "years": "1926–2015",
+    "knownFor": "Founding the sociology of language: domains of language use, extended diglossia, and the Graded Intergenerational Disruption Scale for reversing language shift.",
+    "concepts": []
+  },
+  {
+    "id": "judith-irvine",
+    "name": "Judith Irvine",
+    "knownFor": "With Susan Gal, the semiotic processes of language ideology: iconization, fractal recursivity and erasure.",
+    "concepts": []
+  },
+  {
+    "id": "jurgen-meisel",
+    "name": "Jürgen Meisel",
+    "knownFor": "Research on bilingual first language acquisition showing early separation of two grammars, and on differences between first and second language acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "kathryn-woolard",
+    "name": "Kathryn Woolard",
+    "knownFor": "Language ideology as a field of inquiry, and research on Catalan and Castilian in Catalonia.",
+    "concepts": []
+  },
+  {
+    "id": "kauanoe-kamana",
+    "name": "Kauanoe Kamanā",
+    "knownFor": "With William H. Wilson, a founder of the ʻAha Pūnana Leo and a leader in Hawaiian-medium schooling.",
+    "concepts": []
+  },
+  {
+    "id": "ken-hale",
+    "name": "Ken Hale",
+    "years": "1934–2001",
+    "knownFor": "Fieldwork on Indigenous languages of Australia and the Americas, and the argument that language loss is a loss of human intellectual diversity.",
+    "concepts": []
+  },
+  {
+    "id": "ken-hyland",
+    "name": "Ken Hyland",
+    "knownFor": "Research on academic writing and English for academic purposes, including metadiscourse, stance and disciplinary differences.",
+    "concepts": []
+  },
+  {
+    "id": "kenneth-paap",
+    "name": "Kenneth Paap",
+    "knownFor": "Large studies and reviews challenging the claim of a bilingual advantage in executive function.",
+    "concepts": []
+  },
+  {
+    "id": "kent-sakoda",
+    "name": "Kent Sakoda",
+    "knownFor": "With Jeff Siegel, Pidgin Grammar, an introduction to the structure of Hawaiʻi Creole.",
+    "concepts": []
+  },
+  {
+    "id": "larry-kimura",
+    "name": "Larry Kimura",
+    "knownFor": "A leading figure in the revitalization of Hawaiian and a founder of the ʻAha Pūnana Leo language nests.",
+    "concepts": []
+  },
+  {
     "id": "larry-selinker",
     "name": "Larry Selinker",
     "knownFor": "Naming interlanguage, the learner's own developing language system, and describing fossilization.",
+    "concepts": []
+  },
+  {
+    "id": "leanne-hinton",
+    "name": "Leanne Hinton",
+    "knownFor": "Work on language revitalization, including the Master-Apprentice program for California languages and the Breath of Life workshops.",
+    "concepts": []
+  },
+  {
+    "id": "leila-ranta",
+    "name": "Leila Ranta",
+    "knownFor": "With Roy Lyster, the 1997 taxonomy of corrective feedback types, including recasts and elicitation, and the study of learner uptake.",
+    "concepts": []
+  },
+  {
+    "id": "leonard-bloomfield",
+    "name": "Leonard Bloomfield",
+    "years": "1887–1949",
+    "knownFor": "American structural linguistics, and an early definition of bilingualism as native-like control of two languages.",
+    "concepts": []
+  },
+  {
+    "id": "lesley-milroy",
+    "name": "Lesley Milroy",
+    "knownFor": "Social network analysis in sociolinguistics, from her Belfast study, and with James Milroy the account of standard language ideology.",
     "concepts": []
   },
   {
@@ -86,6 +462,18 @@
     "name": "Lev Vygotsky",
     "years": "1896–1934",
     "knownFor": "A theory of learning as socially mediated, including the zone of proximal development.",
+    "concepts": []
+  },
+  {
+    "id": "li-wei",
+    "name": "Li Wei",
+    "knownFor": "Translanguaging as a theory of language practice, including the notion of translanguaging space.",
+    "concepts": []
+  },
+  {
+    "id": "lily-wong-fillmore",
+    "name": "Lily Wong Fillmore",
+    "knownFor": "Research on child second language learning and on the loss of the home language when immigrant children shift to English.",
     "concepts": []
   },
   {
@@ -103,6 +491,24 @@
     "concepts": []
   },
   {
+    "id": "marguerite-ann-snow",
+    "name": "Marguerite Ann Snow",
+    "knownFor": "With Donna Brinton and Marjorie Wesche, the standard account of content-based instruction, and work on integrating language and content objectives.",
+    "concepts": []
+  },
+  {
+    "id": "mari-matsuda",
+    "name": "Mari Matsuda",
+    "knownFor": "The 1991 law review article Voices of America, which argues that accent discrimination should be treated as a civil rights issue.",
+    "concepts": []
+  },
+  {
+    "id": "maria-polinsky",
+    "name": "Maria Polinsky",
+    "knownFor": "Linguistic research on heritage languages and the grammars of heritage speakers.",
+    "concepts": []
+  },
+  {
     "id": "marina-burt",
     "name": "Marina Burt",
     "knownFor": "With Heidi Dulay, the morpheme order studies of child second language learners.",
@@ -115,6 +521,19 @@
     "concepts": []
   },
   {
+    "id": "michael-canale",
+    "name": "Michael Canale",
+    "knownFor": "With Merrill Swain, the 1980 framework of communicative competence: grammatical, sociolinguistic and strategic competence, with discourse competence added later.",
+    "concepts": []
+  },
+  {
+    "id": "michael-krauss",
+    "name": "Michael Krauss",
+    "years": "1934–2019",
+    "knownFor": "The 1992 warning that most of the world's languages could be lost within a century, and documentation of Alaska Native languages.",
+    "concepts": []
+  },
+  {
     "id": "michael-long",
     "name": "Michael Long",
     "years": "1945–2021",
@@ -124,9 +543,46 @@
     "manoaNote": "Spent more than twenty years at the University of Hawaiʻi at Mānoa and was especially influential in task-based language teaching."
   },
   {
+    "id": "michael-silverstein",
+    "name": "Michael Silverstein",
+    "years": "1945–2020",
+    "knownFor": "Founding work on language ideology and indexicality in linguistic anthropology, including indexical order.",
+    "concepts": []
+  },
+  {
     "id": "michael-tomasello",
     "name": "Michael Tomasello",
     "knownFor": "Usage-based accounts of how children build language from the speech they hear.",
+    "concepts": []
+  },
+  {
+    "id": "michel-degraff",
+    "name": "Michel DeGraff",
+    "knownFor": "The critique of creole exceptionalism, and advocacy for Haitian Creole as a language of schooling in Haiti.",
+    "concepts": []
+  },
+  {
+    "id": "murray-munro",
+    "name": "Murray Munro",
+    "knownFor": "With Tracey Derwing, research showing that a strong foreign accent does not necessarily reduce intelligibility.",
+    "concepts": []
+  },
+  {
+    "id": "n-s-prabhu",
+    "name": "N. S. Prabhu",
+    "knownFor": "The Bangalore Communicational Teaching Project and the procedural syllabus, an early form of task-based teaching.",
+    "concepts": []
+  },
+  {
+    "id": "nancy-hornberger",
+    "name": "Nancy Hornberger",
+    "knownFor": "The continua of biliteracy, the ethnography of language policy, and with Thomas Ricento the onion metaphor for layers of language policy.",
+    "concepts": []
+  },
+  {
+    "id": "nelson-flores",
+    "name": "Nelson Flores",
+    "knownFor": "With Jonathan Rosa, the concept of raciolinguistic ideologies and a critique of appropriateness-based approaches to language education.",
     "concepts": []
   },
   {
@@ -149,6 +605,56 @@
     "concepts": []
   },
   {
+    "id": "norbert-schmitt",
+    "name": "Norbert Schmitt",
+    "knownFor": "Research on second language vocabulary acquisition, teaching and testing, including formulaic language.",
+    "concepts": []
+  },
+  {
+    "id": "ofelia-garcia",
+    "name": "Ofelia García",
+    "knownFor": "Developing translanguaging as a theory of bilingual practice and pedagogy, and the idea of dynamic bilingualism.",
+    "concepts": []
+  },
+  {
+    "id": "paul-nation",
+    "name": "Paul Nation",
+    "knownFor": "Research on vocabulary learning and teaching, including word frequency levels, vocabulary size tests and the four strands of a balanced course.",
+    "concepts": []
+  },
+  {
+    "id": "paulo-freire",
+    "name": "Paulo Freire",
+    "years": "1921–1997",
+    "knownFor": "Pedagogy of the Oppressed: the critique of the banking model of education and the case for dialogue, problem-posing and critical consciousness.",
+    "concepts": []
+  },
+  {
+    "id": "peter-auer",
+    "name": "Peter Auer",
+    "knownFor": "A conversation-analytic approach to code-switching that studies how switches work in the sequence of talk.",
+    "concepts": []
+  },
+  {
+    "id": "peter-skehan",
+    "name": "Peter Skehan",
+    "knownFor": "A cognitive approach to task-based learning that measures performance as complexity, accuracy and fluency, and research on language aptitude.",
+    "concepts": []
+  },
+  {
+    "id": "randolph-quirk",
+    "name": "Randolph Quirk",
+    "years": "1920–2017",
+    "knownFor": "The Survey of English Usage and major reference grammars of English; in debate with Braj Kachru, he defended a single standard for teaching English.",
+    "concepts": []
+  },
+  {
+    "id": "richard-bourhis",
+    "name": "Richard Bourhis",
+    "knownFor": "With Howard Giles and Donald Taylor, the 1977 concept of ethnolinguistic vitality.",
+    "concepts": []
+  },
+  {
     "id": "richard-schmidt",
     "name": "Richard Schmidt",
     "years": "1941–2017",
@@ -156,6 +662,20 @@
     "concepts": [],
     "manoa": true,
     "manoaNote": "Professor at the University of Hawaiʻi at Mānoa and director of its National Foreign Language Resource Center from 1994 to 2012."
+  },
+  {
+    "id": "robert-bley-vroman",
+    "name": "Robert Bley-Vroman",
+    "knownFor": "The Fundamental Difference Hypothesis, that adult second language learning differs in kind from child first language acquisition, and the comparative fallacy in interlanguage studies.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa and a former chancellor of the campus."
+  },
+  {
+    "id": "robert-cooper",
+    "name": "Robert Cooper",
+    "knownFor": "Language Planning and Social Change (1989), which added acquisition planning to status planning and corpus planning.",
+    "concepts": []
   },
   {
     "id": "robert-dekeyser",
@@ -168,6 +688,12 @@
     "name": "Robert Lado",
     "years": "1915–1995",
     "knownFor": "Linguistics Across Cultures (1957) and the contrastive analysis approach to predicting learner difficulty.",
+    "concepts": []
+  },
+  {
+    "id": "robert-phillipson",
+    "name": "Robert Phillipson",
+    "knownFor": "Linguistic Imperialism (1992), which argues that the global spread of English teaching sustains inequality between English and other languages.",
     "concepts": []
   },
   {
@@ -184,10 +710,58 @@
     "concepts": []
   },
   {
+    "id": "rosina-lippi-green",
+    "name": "Rosina Lippi-Green",
+    "knownFor": "English with an Accent, which describes standard language ideology and accent-based discrimination in the United States.",
+    "concepts": []
+  },
+  {
+    "id": "roy-lyster",
+    "name": "Roy Lyster",
+    "knownFor": "With Leila Ranta, the 1997 study of corrective feedback and uptake in immersion classrooms; also the counterbalanced approach to integrating language and content.",
+    "concepts": []
+  },
+  {
     "id": "s-pit-corder",
     "name": "S. Pit Corder",
     "years": "1918–1990",
     "knownFor": "The 1967 argument that learner errors are evidence of a developing system, which launched error analysis.",
+    "concepts": []
+  },
+  {
+    "id": "salikoko-mufwene",
+    "name": "Salikoko Mufwene",
+    "knownFor": "An ecological, feature-pool account of creole formation, and the argument that creoles are not a structurally exceptional type of language.",
+    "concepts": []
+  },
+  {
+    "id": "sam-l-noeau-warner",
+    "name": "Sam L. Noʻeau Warner",
+    "knownFor": "Hawaiian language revitalization and immersion education, and the 1999 argument that Hawaiians hold the kuleana, the right and responsibility, to decide for their language.",
+    "concepts": []
+  },
+  {
+    "id": "sandra-savignon",
+    "name": "Sandra Savignon",
+    "knownFor": "Early classroom research on communicative competence and a leading voice for communicative language teaching.",
+    "concepts": []
+  },
+  {
+    "id": "shana-poplack",
+    "name": "Shana Poplack",
+    "knownFor": "Variationist studies of code-switching among Spanish-English bilinguals in New York, including proposed grammatical constraints on where switches occur.",
+    "concepts": []
+  },
+  {
+    "id": "shirley-brice-heath",
+    "name": "Shirley Brice Heath",
+    "knownFor": "Ways with Words (1983), an ethnography showing that home language and literacy practices differ across communities and fit school expectations unevenly.",
+    "concepts": []
+  },
+  {
+    "id": "silvina-montrul",
+    "name": "Silvina Montrul",
+    "knownFor": "Research on heritage speakers, including the idea of incomplete acquisition and comparisons with second language learners.",
     "concepts": []
   },
   {
@@ -198,9 +772,27 @@
     "concepts": []
   },
   {
+    "id": "stephen-may",
+    "name": "Stephen May",
+    "knownFor": "Work on language rights and minority language education, and the edited volume that named a multilingual turn in the field.",
+    "concepts": []
+  },
+  {
     "id": "steven-thorne",
     "name": "Steven Thorne",
     "knownFor": "Sociocultural approaches to second language development and research on language learning in digital settings.",
+    "concepts": []
+  },
+  {
+    "id": "suresh-canagarajah",
+    "name": "Suresh Canagarajah",
+    "knownFor": "Work on resisting linguistic imperialism in periphery classrooms, and on translingual practice.",
+    "concepts": []
+  },
+  {
+    "id": "susan-gal",
+    "name": "Susan Gal",
+    "knownFor": "A study of language shift in Oberwart, Austria, and with Judith Irvine the semiotic processes of language ideology.",
     "concepts": []
   },
   {
@@ -213,6 +805,57 @@
     "id": "teresa-pica",
     "name": "Teresa Pica",
     "knownFor": "Research on negotiation for meaning and on communication tasks in language classrooms.",
+    "concepts": []
+  },
+  {
+    "id": "thomas-ricento",
+    "name": "Thomas Ricento",
+    "knownFor": "Histories and theory of language policy research, and with Nancy Hornberger the onion metaphor for layers of language policy.",
+    "concepts": []
+  },
+  {
+    "id": "tom-hutchinson",
+    "name": "Tom Hutchinson",
+    "knownFor": "With Alan Waters, English for Specific Purposes: A Learning-Centred Approach (1987).",
+    "concepts": []
+  },
+  {
+    "id": "tracey-derwing",
+    "name": "Tracey Derwing",
+    "knownFor": "With Murray Munro, research separating accent, comprehensibility and intelligibility in second language speech.",
+    "concepts": []
+  },
+  {
+    "id": "vivian-cook",
+    "name": "Vivian Cook",
+    "years": "1940–2021",
+    "knownFor": "Multi-competence: the idea that knowledge of more than one language in one mind forms a whole system, so second language users should not be judged against native speakers.",
+    "concepts": []
+  },
+  {
+    "id": "wallace-lambert",
+    "name": "Wallace Lambert",
+    "years": "1922–2009",
+    "knownFor": "With Elizabeth Peal, the 1962 study reporting cognitive advantages for bilingual children; also additive and subtractive bilingualism, the matched-guise technique and the St. Lambert immersion study.",
+    "concepts": []
+  },
+  {
+    "id": "wesley-leonard",
+    "name": "Wesley Leonard",
+    "knownFor": "The concept of language reclamation, grounded in work on myaamia (Miami), and the challenge to calling sleeping languages extinct.",
+    "concepts": []
+  },
+  {
+    "id": "william-h-wilson",
+    "name": "William H. Wilson",
+    "knownFor": "With Kauanoe Kamanā, a founder of the ʻAha Pūnana Leo and a leader in Hawaiian-medium education.",
+    "concepts": []
+  },
+  {
+    "id": "william-labov",
+    "name": "William Labov",
+    "years": "1927–2024",
+    "knownFor": "Founding variationist sociolinguistics, with studies of New York City speech and African American English showing that nonstandard varieties are rule-governed.",
     "concepts": []
   }
 ]

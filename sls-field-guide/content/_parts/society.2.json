@@ -4,12 +4,16 @@
       "id": "hawaii-creole-pidgin",
       "strand": "society",
       "title": "Hawaiʻi Creole, the Language Called Pidgin",
-      "aka": ["Pidgin", "Hawaiʻi Creole English", "HCE"],
+      "aka": [
+        "Pidgin",
+        "Hawaiʻi Creole English",
+        "HCE"
+      ],
       "tier": "core",
       "order": 11,
       "gist": "What Hawaiʻi calls Pidgin is a creole: a full language born on the plantations, with mostly English words and a grammar of its own.",
       "explain": [
-        "In the late 1800s, sugar plantations brought workers to Hawaiʻi from China, Portugal, Japan, Korea, the Philippines and elsewhere, to work alongside Hawaiians. With no shared language, they first got by with pidgins, simplified contact languages that nobody speaks natively. One early pidgin drew its words from Hawaiian, a later one from English. When children born in Hawaiʻi grew up using the English-based pidgin as their main language, it expanded into a creole, a complete native language.",
+        "From the mid-1800s into the early 1900s, sugar plantations brought workers to Hawaiʻi from China, Portugal, Japan, Korea, the Philippines and elsewhere, to work alongside Hawaiians. With no shared language, they first got by with pidgins, simplified contact languages with no native speakers. One early pidgin drew its words from Hawaiian, a later one from English. When children born in Hawaiʻi grew up using the English-based pidgin as their main language, it expanded into a creole, a complete native language.",
         "Most of the vocabulary comes from English, the lexifier (the language that supplies the words). The grammar does not. Linguists such as Kent Sakoda and Jeff Siegel trace many patterns to the languages the plantation generation spoke. \"Stay\" marks location and ongoing action, much like Portuguese estar. \"Get\" means both \"have\" and \"there is\", as one verb does in Cantonese. Words like pau (finished) come straight from Hawaiian.",
         "Where creole grammar comes from is a live debate, and Hawaiʻi is at its center. Derek Bickerton argued that children built the creole in one generation from an inborn blueprint, his language bioprogram hypothesis. Later archival work found a slower emergence and more influence from the parents' languages, and few creolists now accept the strong version. Bickerton's claim still made creoles matter to anyone asking how language works.",
         "Pidgin today is a first language for many people raised in Hawaiʻi, heard in homes and used in comedy, poetry and fiction. Many speakers shift between Pidgin and English depending on the setting. Charlene Sato documented both the language and the discrimination its speakers faced."
@@ -28,20 +32,54 @@
         }
       ],
       "terms": [
-        { "term": "lexifier", "def": "The language that supplies most of the vocabulary of a pidgin or creole. For Hawaiʻi Creole, that is English." },
-        { "term": "substrate", "def": "The languages spoken by the community that created a creole, which often shape its grammar and sounds. In Hawaiʻi these include Hawaiian, Cantonese, Portuguese and Japanese." },
-        { "term": "language bioprogram hypothesis", "def": "Bickerton's claim that children create creole grammar from an innate blueprint when the language around them is too limited. The strong version is widely doubted today." }
+        {
+          "term": "lexifier",
+          "def": "The language that supplies most of the vocabulary of a pidgin or creole. For Hawaiʻi Creole, that is English."
+        },
+        {
+          "term": "substrate",
+          "def": "The languages spoken by the community that created a creole, which often shape its grammar and sounds. In Hawaiʻi these include Hawaiian, Cantonese and Portuguese."
+        },
+        {
+          "term": "language bioprogram hypothesis",
+          "def": "Bickerton's claim that children create creole grammar from an innate blueprint when the language around them is too limited. The strong version is widely doubted today."
+        }
       ],
-      "people": ["Charlene Sato", "Kent Sakoda", "Jeff Siegel", "Derek Bickerton"],
+      "people": [
+        "Charlene Sato",
+        "Kent Sakoda",
+        "Jeff Siegel",
+        "Derek Bickerton"
+      ],
       "sources": [
-        { "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.", "year": 2003, "kind": "book" },
-        { "cite": "Sato, C. J. (1985). Linguistic inequality in Hawaii: The post-creole dilemma. In N. Wolfson & J. Manes (Eds.), Language of inequality. Mouton.", "year": 1985, "kind": "chapter" },
-        { "cite": "Bickerton, D. (1981). Roots of language. Karoma.", "year": 1981, "kind": "book" }
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Sato, C. J. (1985). Linguistic inequality in Hawaii: The post-creole dilemma. In N. Wolfson & J. Manes (Eds.), Language of inequality (pp. 255–272). Mouton.",
+          "year": 1985,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1515/9783110857320.255"
+        },
+        {
+          "cite": "Bickerton, D. (1981). Roots of language. Karoma.",
+          "year": 1981,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["pidgins-and-creoles"],
-      "related": ["creole-continuum", "pidgin-in-hawaii-schools", "language-attitudes-prestige", "descriptive-vs-prescriptive-grammar"],
+      "prereqs": [
+        "pidgins-and-creoles"
+      ],
+      "related": [
+        "creole-continuum",
+        "pidgin-in-hawaii-schools",
+        "language-attitudes-prestige",
+        "descriptive-vs-prescriptive-grammar"
+      ],
       "hawaii": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "world-englishes-three-circles",
@@ -56,7 +94,7 @@
         "Most of the field sided with Kachru on legitimacy, and the model is still where discussion starts. Its limits are well known. It sorts by nation and colonial history, not by what individual people do with English. It cannot place a Dutch engineer who uses English all day, or a multilingual migrant. And it still puts the Inner Circle in the middle. Later work on English as a lingua franca grew partly out of those gaps."
       ],
       "example": "An Indian manager emails that Friday's meeting has been \"preponed\" to Thursday. A sign in a Manila mall points to the \"comfort room\". Neither is a mistake. \"Prepone\" (the opposite of postpone) and \"comfort room\" (restroom) are established words in Indian and Philippine English, used by educated speakers and printed in newspapers. A British reader may need a second to adjust, just as an American does on meeting \"fortnight\".",
-      "whyItMatters": "Your students will teach, and be taught by, speakers of many Englishes. The model gives you words to explain why a Singaporean or Filipino classmate is not a learner of English, and why \"which English?\" is a real question in every teaching job.",
+      "whyItMatters": "Your students will teach, and be taught by, speakers of many Englishes. The model gives you words to explain why a Singaporean or Filipino classmate may not be a learner of English at all, and why \"which English?\" is a real question in every teaching job.",
       "sayIt": "There isn't one English, there are many. Indian English and Nigerian English aren't broken versions of British English. They're varieties with their own norms, the same way American English became one.",
       "misconceptions": [
         {
@@ -69,26 +107,64 @@
         }
       ],
       "terms": [
-        { "term": "norm-providing", "def": "Kachru's label for the Inner Circle, whose usage has traditionally been treated as the model for everyone else." },
-        { "term": "norm-developing", "def": "Kachru's label for the Outer Circle, where local standards of English are taking shape and gaining acceptance." },
-        { "term": "norm-dependent", "def": "Kachru's label for the Expanding Circle, where learners have traditionally looked to Inner Circle models for correctness." },
-        { "term": "nativization", "def": "The process by which English takes on local sounds, words, grammar and ways of speaking as a community makes it its own." }
+        {
+          "term": "norm-providing",
+          "def": "Kachru's label for the Inner Circle, whose usage has traditionally been treated as the model for everyone else."
+        },
+        {
+          "term": "norm-developing",
+          "def": "Kachru's label for the Outer Circle, where local standards of English are taking shape and gaining acceptance."
+        },
+        {
+          "term": "norm-dependent",
+          "def": "Kachru's label for the Expanding Circle, where learners have traditionally looked to Inner Circle models for correctness."
+        },
+        {
+          "term": "nativization",
+          "def": "The process by which English takes on local sounds, words, grammar and ways of speaking as a community makes it its own."
+        }
       ],
-      "people": ["Braj Kachru", "Randolph Quirk"],
+      "people": [
+        "Braj Kachru",
+        "Randolph Quirk"
+      ],
       "sources": [
-        { "cite": "Kachru, B. B. (1985). Standards, codification and sociolinguistic realism: The English language in the outer circle. In R. Quirk & H. G. Widdowson (Eds.), English in the world: Teaching and learning the language and literatures (pp. 11–30). Cambridge University Press.", "year": 1985, "kind": "chapter" },
-        { "cite": "Quirk, R. (1990). Language varieties and standard language. English Today, 6(1), 3–10.", "year": 1990, "kind": "article" },
-        { "cite": "Jenkins, J. (2015). Global Englishes: A resource book for students (3rd ed.). Routledge.", "year": 2015, "kind": "book" }
+        {
+          "cite": "Kachru, B. B. (1985). Standards, codification and sociolinguistic realism: The English language in the outer circle. In R. Quirk & H. G. Widdowson (Eds.), English in the world: Teaching and learning the language and literatures. Cambridge University Press.",
+          "year": 1985,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Quirk, R. (1990). Language varieties and standard language. English Today, 6(1), 3–10.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0266078400004454"
+        },
+        {
+          "cite": "Jenkins, J. (2015). Global Englishes: A resource book for students (3rd ed.). Routledge.",
+          "year": 2015,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["language-variation"],
-      "related": ["english-as-lingua-franca", "native-speakerism", "standard-language-ideology", "pronunciation-intelligibility-principle"],
+      "prereqs": [
+        "language-variation"
+      ],
+      "related": [
+        "english-as-lingua-franca",
+        "native-speakerism",
+        "standard-language-ideology",
+        "pronunciation-intelligibility-principle"
+      ],
       "confidence": "high"
     },
     {
       "id": "english-as-lingua-franca",
       "strand": "society",
       "title": "English as a Lingua Franca",
-      "aka": ["ELF", "Global Englishes"],
+      "aka": [
+        "ELF",
+        "Global Englishes"
+      ],
       "tier": "core",
       "order": 15,
       "gist": "English is now used worldwide between people who share no first language, and ELF research asks what makes that talk work and whose norms teaching should follow.",
@@ -112,20 +188,56 @@
         }
       ],
       "terms": [
-        { "term": "lingua franca", "def": "A language used for communication between people who do not share a first language." },
-        { "term": "Lingua Franca Core", "def": "Jenkins's list of pronunciation features that her data suggested are needed for mutual intelligibility among non-native speakers of English." },
-        { "term": "accommodation", "def": "Adjusting your speech to your listener, for example by slowing down, rephrasing or avoiding idioms." },
-        { "term": "Global Englishes", "def": "An umbrella term for research on world Englishes, English as a lingua franca, and the worldwide spread and diversity of English." }
+        {
+          "term": "lingua franca",
+          "def": "A language used for communication between people who do not share a first language."
+        },
+        {
+          "term": "Lingua Franca Core",
+          "def": "Jenkins's list of pronunciation features that her data suggested are needed for mutual intelligibility among non-native speakers of English."
+        },
+        {
+          "term": "accommodation",
+          "def": "Adjusting your speech to your listener, for example by slowing down, rephrasing or avoiding idioms."
+        },
+        {
+          "term": "Global Englishes",
+          "def": "An umbrella term for research on world Englishes, English as a lingua franca, and the worldwide spread and diversity of English."
+        }
       ],
-      "people": ["Jennifer Jenkins", "Barbara Seidlhofer", "Anna Mauranen"],
+      "people": [
+        "Jennifer Jenkins",
+        "Barbara Seidlhofer",
+        "Anna Mauranen"
+      ],
       "sources": [
-        { "cite": "Jenkins, J. (2000). The phonology of English as an international language. Oxford University Press.", "year": 2000, "kind": "book" },
-        { "cite": "Seidlhofer, B. (2011). Understanding English as a lingua franca. Oxford University Press.", "year": 2011, "kind": "book" },
-        { "cite": "Jenkins, J., Cogo, A., & Dewey, M. (2011). Review of developments in research into English as a lingua franca. Language Teaching, 44(3), 281–315.", "year": 2011, "kind": "article" }
+        {
+          "cite": "Jenkins, J. (2000). The phonology of English as an international language. Oxford University Press.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Seidlhofer, B. (2011). Understanding English as a lingua franca. Oxford University Press.",
+          "year": 2011,
+          "kind": "book"
+        },
+        {
+          "cite": "Jenkins, J., Cogo, A., & Dewey, M. (2011). Review of developments in research into English as a lingua franca. Language Teaching, 44(3), 281–315.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444811000115"
+        }
       ],
-      "prereqs": ["world-englishes-three-circles"],
-      "related": ["pronunciation-intelligibility-principle", "native-speakerism", "clil-emi", "superdiversity-globalization"],
-      "confidence": "medium"
+      "prereqs": [
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "pronunciation-intelligibility-principle",
+        "native-speakerism",
+        "clil-emi",
+        "superdiversity-globalization"
+      ],
+      "confidence": "high"
     },
     {
       "id": "linguistic-imperialism",
@@ -136,11 +248,11 @@
       "gist": "Robert Phillipson argued that English did not spread by accident: its dominance is kept in place by unequal power, and the English teaching profession helps maintain it.",
       "explain": [
         "The usual story says English spread because it is useful, and that teaching it is simple generosity. In 1992 Robert Phillipson told a different story. He argued that the dominance of English is built and kept up by inequalities between English and other languages: more money, more school hours, more prestige. Governments and agencies in Britain and the United States promoted English teaching abroad as policy, and a profitable industry of textbooks, tests and teachers grew around it.",
-        "Phillipson named five beliefs that he traced to a 1961 conference at Makerere, Uganda, and called them fallacies: English is best taught only in English, the ideal teacher is a native speaker, the earlier the better, the more the better, and using other languages lowers standards. Each belief, he argued, lacks solid evidence and steers jobs and money toward Inner Circle countries while pushing local languages and local teachers aside.",
-        "Critics said the thesis treats people as passive. Parents and governments often choose English for sound reasons. Suresh Canagarajah showed teachers and students in Sri Lanka reshaping English to their own purposes, and Alastair Pennycook argued for a view between celebration and conspiracy. Most scholars now hold both points: the spread of English is not neutral, and people take up English and make it theirs. How to weigh structure against choice is still argued."
+        "Phillipson named five beliefs that he traced to a 1961 conference at Makerere, Uganda, and called them fallacies: English is best taught only in English, the ideal teacher is a native speaker, the earlier the better, the more the better, and using other languages lowers standards. Each belief, he argued, lacks solid evidence and steers jobs and money toward countries like Britain and the United States while pushing local languages and local teachers aside.",
+        "Critics said the thesis treats people as passive. Parents and governments often choose English for sound reasons. Suresh Canagarajah showed teachers and students in Sri Lanka reshaping English to their own purposes, and Alastair Pennycook stressed that English, though never neutral, gets taken up and remade locally. Most scholars now hold both points: power shaped the spread of English, and people make English their own. How to weigh structure against choice is still argued."
       ],
       "example": "Picture a ministry of education that moves all schooling into English from first grade. A foreign-funded project supplies the textbooks, and visiting native-speaker advisers train the teachers. Children who speak another language at home now meet reading and math in a language they do not know. Phillipson would ask who gains: the publishers, the advisers, and families already fluent in English. A critic would add that many parents asked for this.",
-      "whyItMatters": "Your department trains English teachers, and many will work abroad. This idea asks them to see that the job has a politics. It also explains where the field's suspicion of English-only rules and native-speaker hiring preferences comes from.",
+      "whyItMatters": "Your department trains English teachers, and many will work abroad. This idea asks them to see that the job has a politics. It also helps explain where the field's suspicion of English-only rules and native-speaker hiring preferences comes from.",
       "sayIt": "English didn't spread just because it's handy. Governments and industries pushed it, and that had costs for other languages. Good teachers know that history and still help people get the English they want.",
       "misconceptions": [
         {
@@ -153,20 +265,55 @@
         }
       ],
       "terms": [
-        { "term": "linguistic imperialism", "def": "Phillipson's term for the dominance of one language being established and maintained through structural and cultural inequalities between it and other languages." },
-        { "term": "monolingual fallacy", "def": "The belief that English is best taught entirely through English, with learners' other languages kept out of the classroom." },
-        { "term": "native speaker fallacy", "def": "The belief that the ideal teacher of English is a native speaker." },
-        { "term": "appropriation", "def": "Taking up a dominant language and reshaping it for local purposes and identities." }
+        {
+          "term": "linguistic imperialism",
+          "def": "Phillipson's term for the dominance of one language being established and maintained through structural and cultural inequalities between it and other languages."
+        },
+        {
+          "term": "monolingual fallacy",
+          "def": "The belief that English is best taught entirely through English, with learners' other languages kept out of the classroom."
+        },
+        {
+          "term": "native speaker fallacy",
+          "def": "The belief that the ideal teacher of English is a native speaker."
+        },
+        {
+          "term": "appropriation",
+          "def": "Taking up a dominant language and reshaping it for local purposes and identities."
+        }
       ],
-      "people": ["Robert Phillipson", "Alastair Pennycook", "Suresh Canagarajah"],
+      "people": [
+        "Robert Phillipson",
+        "Alastair Pennycook",
+        "Suresh Canagarajah"
+      ],
       "sources": [
-        { "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.", "year": 1992, "kind": "book" },
-        { "cite": "Canagarajah, A. S. (1999). Resisting linguistic imperialism in English teaching. Oxford University Press.", "year": 1999, "kind": "book" },
-        { "cite": "Pennycook, A. (1994). The cultural politics of English as an international language. Longman.", "year": 1994, "kind": "book" }
+        {
+          "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.",
+          "year": 1992,
+          "kind": "book"
+        },
+        {
+          "cite": "Canagarajah, A. S. (1999). Resisting linguistic imperialism in English teaching. Oxford University Press.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Pennycook, A. (1994). The cultural politics of English as an international language. Longman.",
+          "year": 1994,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["world-englishes-three-circles"],
-      "related": ["linguistic-human-rights", "critical-applied-linguistics", "l1-use-in-the-classroom", "decolonial-southern-perspectives"],
-      "confidence": "medium"
+      "prereqs": [
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "linguistic-human-rights",
+        "critical-applied-linguistics",
+        "l1-use-in-the-classroom",
+        "decolonial-southern-perspectives"
+      ],
+      "confidence": "high"
     },
     {
       "id": "native-speakerism",
@@ -195,27 +342,75 @@
         }
       ],
       "terms": [
-        { "term": "native-speakerism", "def": "Holliday's term for the ideology that native-speaker teachers represent the ideals of both the language and the way it should be taught." },
-        { "term": "expertise", "def": "In Rampton's scheme, what a person can actually do with a language. It is learned, partial and open to assessment." },
-        { "term": "affiliation", "def": "In Rampton's scheme, a person's felt attachment to a language, whether or not they grew up with it." },
-        { "term": "inheritance", "def": "In Rampton's scheme, being born into a family or community associated with a language." }
+        {
+          "term": "native-speakerism",
+          "def": "Holliday's term for the ideology that native-speaker teachers represent the ideals of both the language and the way it should be taught."
+        },
+        {
+          "term": "expertise",
+          "def": "In Rampton's scheme, what a person can actually do with a language. It is learned, partial and open to assessment."
+        },
+        {
+          "term": "affiliation",
+          "def": "In Rampton's scheme, a person's felt attachment to a language, whether or not they grew up with it."
+        },
+        {
+          "term": "inheritance",
+          "def": "In Rampton's scheme, being born into a family or community associated with a language."
+        }
       ],
-      "people": ["Adrian Holliday", "Ben Rampton", "Alan Davies", "Vivian Cook"],
+      "people": [
+        "Adrian Holliday",
+        "Ben Rampton",
+        "Alan Davies",
+        "Vivian Cook"
+      ],
       "sources": [
-        { "cite": "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4), 385–387.", "year": 2006, "kind": "article" },
-        { "cite": "Rampton, M. B. H. (1990). Displacing the 'native speaker': Expertise, affiliation, and inheritance. ELT Journal, 44(2), 97–101.", "year": 1990, "kind": "article" },
-        { "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2), 185–209.", "year": 1999, "kind": "article" }
+        {
+          "cite": "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4), 385–387.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/ccl030"
+        },
+        {
+          "cite": "Rampton, M. B. H. (1990). Displacing the 'native speaker': Expertise, affiliation, and inheritance. ELT Journal, 44(2), 97–101.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/44.2.97"
+        },
+        {
+          "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2).",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587717"
+        },
+        {
+          "cite": "Davies, A. (2003). The native speaker: Myth and reality. Multilingual Matters.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853596247"
+        }
       ],
-      "prereqs": ["standard-language-ideology", "world-englishes-three-circles"],
-      "related": ["nnest-movement", "monolingual-bias-multicompetence", "raciolinguistics", "english-as-lingua-franca"],
-      "hawaii": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against native speakers.",
+      "prereqs": [
+        "standard-language-ideology",
+        "world-englishes-three-circles"
+      ],
+      "related": [
+        "nnest-movement",
+        "monolingual-bias-multicompetence",
+        "raciolinguistics",
+        "english-as-lingua-franca"
+      ],
+      "hawaii": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
       "confidence": "high"
     },
     {
       "id": "language-policy-planning",
       "strand": "society",
       "title": "Language Policy and Planning",
-      "aka": ["LPP"],
+      "aka": [
+        "LPP"
+      ],
       "tier": "core",
       "order": 19,
       "gist": "Language policy and planning studies how governments, schools, families and communities try to shape which languages are used, how they are written, and who learns them.",
@@ -238,21 +433,59 @@
         }
       ],
       "terms": [
-        { "term": "status planning", "def": "Decisions about the roles a language plays, such as official language or language of schooling." },
-        { "term": "corpus planning", "def": "Work on the form of a language itself: writing system, spelling, vocabulary and standard grammar." },
-        { "term": "acquisition planning", "def": "Efforts to increase the number of users of a language, mainly through teaching it." },
-        { "term": "language management", "def": "Spolsky's term for any deliberate attempt by a person or group to change other people's language practices or beliefs." }
+        {
+          "term": "status planning",
+          "def": "Decisions about the roles a language plays, such as official language or language of schooling."
+        },
+        {
+          "term": "corpus planning",
+          "def": "Work on the form of a language itself: writing system, spelling, vocabulary and standard grammar."
+        },
+        {
+          "term": "acquisition planning",
+          "def": "Efforts to increase the number of users of a language, mainly through teaching it."
+        },
+        {
+          "term": "language management",
+          "def": "Spolsky's term for any deliberate attempt by a person or group to change other people's language practices or beliefs."
+        }
       ],
-      "people": ["Einar Haugen", "Robert Cooper", "Bernard Spolsky", "Thomas Ricento", "Nancy Hornberger"],
+      "people": [
+        "Einar Haugen",
+        "Robert Cooper",
+        "Bernard Spolsky",
+        "Thomas Ricento",
+        "Nancy Hornberger"
+      ],
       "sources": [
-        { "cite": "Cooper, R. L. (1989). Language planning and social change. Cambridge University Press.", "year": 1989, "kind": "book" },
-        { "cite": "Spolsky, B. (2004). Language policy. Cambridge University Press.", "year": 2004, "kind": "book" },
-        { "cite": "Ricento, T. K., & Hornberger, N. H. (1996). Unpeeling the onion: Language planning and policy and the ELT professional. TESOL Quarterly, 30(3), 401–427.", "year": 1996, "kind": "article" }
+        {
+          "cite": "Cooper, R. L. (1989). Language planning and social change. Cambridge University Press.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Spolsky, B. (2004). Language policy. Cambridge University Press.",
+          "year": 2004,
+          "kind": "book"
+        },
+        {
+          "cite": "Ricento, T. K., & Hornberger, N. H. (1996). Unpeeling the onion: Language planning and policy and the ELT professional. TESOL Quarterly, 30(3), 401–427.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587691"
+        }
       ],
-      "prereqs": ["language-ideologies"],
-      "related": ["orientations-language-planning", "family-language-policy", "us-bilingual-education-policy", "indigenous-language-rights-policy"],
-      "hawaii": "Hawaiʻi shows all three types. Hawaiian is an official language of the state alongside English (status). The ʻokina and kahakō are standard in written Hawaiian (corpus). Hawaiian immersion schools teach new generations through the language (acquisition).",
-      "confidence": "medium"
+      "prereqs": [
+        "language-ideologies"
+      ],
+      "related": [
+        "orientations-language-planning",
+        "family-language-policy",
+        "us-bilingual-education-policy",
+        "indigenous-language-rights-policy"
+      ],
+      "hawaii": "Hawaiʻi shows all three types. The state constitution makes English and Hawaiian the official languages (status). Modern written Hawaiian marks the ʻokina and kahakō (corpus). Ka Papahana Kaiapuni, the public schools' Hawaiian immersion program, teaches through the language (acquisition).",
+      "confidence": "high"
     },
     {
       "id": "critical-applied-linguistics",
@@ -262,7 +495,7 @@
       "order": 22,
       "gist": "Critical applied linguistics holds that language teaching, testing and policy are never neutral, and asks how each one upholds or challenges inequality.",
       "explain": [
-        "\"Critical\" here does not mean negative, and it means more than thinking carefully. It comes from critical theory, a tradition that asks how power and inequality are built into everyday arrangements. Alastair Pennycook, who gave the approach its name and fullest statement, argued that applied linguistics had treated teaching, testing and policy as technical problems. A critical approach asks a further question of each one: who benefits, who is left out, and what could be different?",
+        "\"Critical\" here does not mean negative, and it means more than thinking carefully. It draws on critical theory and related traditions, which ask how power and inequality are built into everyday arrangements. Alastair Pennycook, who gave the approach its name and fullest statement, argued that applied linguistics had treated teaching, testing and policy as technical problems. A critical approach asks a further question of each one: who benefits, who is left out, and what could be different?",
         "Two habits define it. The first is linking the small to the large: a classroom exchange, a test item or a textbook picture is read against class, race, gender, colonial history and the economy. The second is what Pennycook calls problematizing practice, a steady refusal to take categories for granted, one's own included. Terms like \"native speaker\", \"standard English\" and \"proficiency\" get examined as human decisions with consequences.",
         "The approach is a family of projects: critical pedagogy, critical language testing, critical discourse analysis, critical work on language policy. Critics such as Henry Widdowson objected that it brings a political agenda into scholarship and risks finding the oppression it sets out to find. Pennycook's answer is that no position is neutral, so it is better to state yours and test it. Many once-marginal critical questions are now mainstream, though how activist research should be remains disputed."
       ],
@@ -280,20 +513,53 @@
         }
       ],
       "terms": [
-        { "term": "problematizing practice", "def": "Pennycook's phrase for continually questioning the assumptions and categories of the field, including one's own." },
-        { "term": "critical theory", "def": "A tradition of social thought that examines how power and inequality are produced and kept in place, with the aim of changing them." },
-        { "term": "gatekeeping", "def": "Using language requirements or tests to control who gets access to education, jobs or citizenship." }
+        {
+          "term": "problematizing practice",
+          "def": "Pennycook's phrase for continually questioning the assumptions and categories of the field, including one's own."
+        },
+        {
+          "term": "critical theory",
+          "def": "A tradition of social thought that examines how power and inequality are produced and kept in place, with the aim of changing them."
+        },
+        {
+          "term": "gatekeeping",
+          "def": "Using language requirements or tests to control who gets access to education, jobs or citizenship."
+        }
       ],
-      "people": ["Alastair Pennycook", "Henry Widdowson"],
+      "people": [
+        "Alastair Pennycook",
+        "Henry Widdowson"
+      ],
       "sources": [
-        { "cite": "Pennycook, A. (1990). Towards a critical applied linguistics for the 1990s. Issues in Applied Linguistics, 1(1), 8–28.", "year": 1990, "kind": "article" },
-        { "cite": "Pennycook, A. (2001). Critical applied linguistics: A critical introduction. Lawrence Erlbaum Associates.", "year": 2001, "kind": "book" },
-        { "cite": "Pennycook, A. (2021). Critical applied linguistics: A critical re-introduction (2nd ed.). Routledge.", "year": 2021, "kind": "book" }
+        {
+          "cite": "Pennycook, A. (1990). Towards a critical applied linguistics for the 1990s. Issues in Applied Linguistics, 1(1).",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.5070/l411004991"
+        },
+        {
+          "cite": "Pennycook, A. (2001). Critical applied linguistics: A critical introduction. Lawrence Erlbaum Associates.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Pennycook, A. (2021). Critical applied linguistics: A critical re-introduction (2nd ed.). Routledge.",
+          "year": 2021,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["language-ideologies", "linguistic-imperialism"],
-      "related": ["critical-language-pedagogy", "critical-language-testing", "raciolinguistics", "research-paradigms"],
-      "hawaii": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa, showed what engaged scholarship can look like. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
-      "confidence": "medium"
+      "prereqs": [
+        "language-ideologies",
+        "linguistic-imperialism"
+      ],
+      "related": [
+        "critical-language-pedagogy",
+        "critical-language-testing",
+        "raciolinguistics",
+        "research-paradigms"
+      ],
+      "hawaii": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "confidence": "high"
     }
   ],
   "items": [
@@ -304,7 +570,11 @@
       "difficulty": 2,
       "prompt": "A parent tells you Pidgin is \"just bad English\" and worries it will hold their child back. Using what linguists know, how would you describe what Pidgin actually is?",
       "answer": "Pidgin is a creole, a full language with native speakers, not a careless version of English. Most of its words come from English, but its grammar follows its own rules, shaped by the languages of the plantation era such as Hawaiian, Cantonese and Portuguese.",
-      "points": ["It is a creole: a complete language with native speakers", "English supplied most words, but the grammar has its own rules", "It grew out of plantation-era contact among many languages"]
+      "points": [
+        "It is a creole: a complete language with native speakers",
+        "English supplied most words, but the grammar has its own rules",
+        "It grew out of plantation-era contact among many languages"
+      ]
     },
     {
       "id": "hawaii-creole-pidgin--2",
@@ -338,10 +608,22 @@
       "difficulty": 2,
       "prompt": "Match each feature of Pidgin to the language linguists most often connect it with.",
       "pairs": [
-        ["\"Stay\" for location and ongoing action", "Portuguese"],
-        ["\"Get\" meaning both \"have\" and \"there is\"", "Cantonese"],
-        ["Pau, meaning finished", "Hawaiian"],
-        ["Most everyday vocabulary", "English"]
+        [
+          "\"Stay\" for location and ongoing action",
+          "Portuguese"
+        ],
+        [
+          "\"Get\" meaning both \"have\" and \"there is\"",
+          "Cantonese"
+        ],
+        [
+          "Pau, meaning finished",
+          "Hawaiian"
+        ],
+        [
+          "Most everyday vocabulary",
+          "English"
+        ]
       ],
       "why": "English is the lexifier, the source of most words. The grammar and some vocabulary show the substrate, the languages of the people who created the creole."
     },
@@ -367,9 +649,18 @@
       "difficulty": 2,
       "prompt": "Match each group of countries to the label Kachru gave its circle.",
       "pairs": [
-        ["United States, Britain, Australia", "Norm-providing"],
-        ["India, Nigeria, Singapore", "Norm-developing"],
-        ["China, Japan, Brazil", "Norm-dependent"]
+        [
+          "United States, Britain, Australia",
+          "Norm-providing"
+        ],
+        [
+          "India, Nigeria, Singapore",
+          "Norm-developing"
+        ],
+        [
+          "China, Japan, Brazil",
+          "Norm-dependent"
+        ]
       ],
       "why": "The Inner Circle has traditionally supplied the models, the Outer Circle is building accepted local standards, and the Expanding Circle has looked outward for its norms. The key claim is the middle one: Outer Circle Englishes develop norms of their own."
     },
@@ -380,7 +671,11 @@
       "difficulty": 2,
       "prompt": "A student says her roommate from the Philippines \"speaks English really well for a foreigner.\" Using the Three Circles, what would you gently point out?",
       "answer": "The Philippines is an Outer Circle country, where English has long had official and everyday roles. Her roommate may have used English since childhood and speaks Philippine English, an established variety with its own norms. She is not a learner approximating American English.",
-      "points": ["The Philippines is Outer Circle: English has institutional, everyday roles", "Philippine English is a legitimate variety with its own norms", "Differences from American English are not learner errors"]
+      "points": [
+        "The Philippines is Outer Circle: English has institutional, everyday roles",
+        "Philippine English is a legitimate variety with its own norms",
+        "Differences from American English are not learner errors"
+      ]
     },
     {
       "id": "world-englishes-three-circles--3",
@@ -414,7 +709,11 @@
       "difficulty": 2,
       "prompt": "Explain how Jenkins arrived at the Lingua Franca Core, and what it suggests a pronunciation course should prioritize.",
       "answer": "She recorded learners from different first languages talking to each other and tracked which pronunciation features actually caused breakdowns. Some mattered a lot, such as most consonants, vowel length and stress on the key word. Others, like the \"th\" sounds, rarely did. A course should put its time into what affects intelligibility, not into sounding native.",
-      "points": ["Based on real breakdowns between non-native speakers", "Some features matter for intelligibility and others rarely do", "Priority is being understood, not matching a native accent"]
+      "points": [
+        "Based on real breakdowns between non-native speakers",
+        "Some features matter for intelligibility and others rarely do",
+        "Priority is being understood, not matching a native accent"
+      ]
     },
     {
       "id": "english-as-lingua-franca--2",
@@ -447,7 +746,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Slowing down, rephrasing and avoiding idioms to suit your listener are all examples of ___.",
-      "answers": ["accommodation", "accommodating", "accommodation skills"],
+      "answers": [
+        "accommodation",
+        "accommodating",
+        "accommodation skills"
+      ],
       "why": "Accommodation means adjusting your speech to the person in front of you. ELF research finds it does more for mutual understanding than native-like accuracy does, and native speakers often need to learn it too."
     },
     {
@@ -457,7 +760,11 @@
       "difficulty": 2,
       "prompt": "Phillipson and his critics disagree about why English spread around the world. Summarize both sides, and say where most of the field has landed.",
       "answer": "Phillipson argued that English dominance was built and is maintained by unequal power and resources, promoted by governments and an industry that benefits. Critics replied that this treats people as passive, when learners and communities choose English and reshape it. Most scholars accept both: the spread is not neutral, and people also appropriate English for their own ends.",
-      "points": ["Phillipson: dominance is maintained by structural inequality and promotion", "Critics: people choose English and appropriate it", "Field today holds both, and still argues over the balance"]
+      "points": [
+        "Phillipson: dominance is maintained by structural inequality and promotion",
+        "Critics: people choose English and appropriate it",
+        "Field today holds both, and still argues over the balance"
+      ]
     },
     {
       "id": "linguistic-imperialism--2",
@@ -506,7 +813,12 @@
       "difficulty": 2,
       "prompt": "A sophomore who grew up in Japan says, \"I could never teach English. I'm not a native speaker.\" What would you tell her, drawing on this concept?",
       "answer": "\"Native speaker\" is a fuzzy social label, not a teaching qualification. What makes a good teacher is training and expertise in the language, and both can be earned. Having learned English herself is a strength, because she knows the road her students are on. The hiring bias is real, and it has a name.",
-      "points": ["Native speaker is a blurry social category, not a qualification", "Good teaching rests on training and expertise", "Having learned the language is itself a strength", "The bias exists in the job market and can be named"]
+      "points": [
+        "Native speaker is a blurry social category, not a qualification",
+        "Good teaching rests on training and expertise",
+        "Having learned the language is itself a strength",
+        "The bias exists in the job market and can be named"
+      ]
     },
     {
       "id": "native-speakerism--2",
@@ -515,9 +827,18 @@
       "difficulty": 2,
       "prompt": "Match each description to the term Rampton proposed in place of \"native speaker\".",
       "pairs": [
-        ["How well a person can actually use the language", "Expertise"],
-        ["How attached a person feels to the language", "Affiliation"],
-        ["Being born into a community tied to the language", "Inheritance"]
+        [
+          "How well a person can actually use the language",
+          "Expertise"
+        ],
+        [
+          "How attached a person feels to the language",
+          "Affiliation"
+        ],
+        [
+          "Being born into a community tied to the language",
+          "Inheritance"
+        ]
       ],
       "why": "The single label \"native speaker\" bundles these three together. Pulling them apart shows that someone can inherit a language without expertise in it, or gain expertise and affiliation without inheritance."
     },
@@ -556,7 +877,7 @@
         "A school pays more to teachers who hold a recognized teaching certificate",
         "A teacher corrects the errors that make a student's speech hard to follow",
         "A learner decides she would like to sound like her favorite film actor",
-        "A school hires an untrained American over a qualified local teacher"
+        "A school hires an untrained native speaker over a trained local teacher"
       ],
       "answer": 3,
       "why": "Native-speakerism is the assumption that being a native speaker makes someone the better teacher, whatever their training. Paying for qualifications and correcting unclear speech are about expertise, and a learner's personal goal is her own choice, not an ideology imposed on others."
@@ -568,9 +889,18 @@
       "difficulty": 2,
       "prompt": "Match each action to the type of language planning it represents.",
       "pairs": [
-        ["A constitution names a language official", "Status planning"],
-        ["A committee coins new words for technology", "Corpus planning"],
-        ["A state funds immersion preschools", "Acquisition planning"]
+        [
+          "A constitution names a language official",
+          "Status planning"
+        ],
+        [
+          "A committee coins new words for technology",
+          "Corpus planning"
+        ],
+        [
+          "A state funds immersion preschools",
+          "Acquisition planning"
+        ]
       ],
       "why": "Status planning concerns a language's roles, corpus planning concerns its form, and acquisition planning concerns who learns it. Revitalization efforts usually need all three at once."
     },
@@ -581,7 +911,12 @@
       "difficulty": 2,
       "prompt": "Explain Spolsky's three components of language policy, and why they can pull apart.",
       "answer": "Practices are what people actually do with languages, beliefs are what they think about them, and management is any deliberate attempt to change the other two. They pull apart because a rule or law is only management. If people's habits and beliefs point elsewhere, as with Irish in Ireland, the official policy and the real one differ.",
-      "points": ["Practices: what people actually do", "Beliefs: what people think about languages", "Management: deliberate efforts to change practices or beliefs", "Official management often fails to move practices"]
+      "points": [
+        "Practices: what people actually do",
+        "Beliefs: what people think about languages",
+        "Management: deliberate efforts to change practices or beliefs",
+        "Official management often fails to move practices"
+      ]
     },
     {
       "id": "language-policy-planning--3",
@@ -614,7 +949,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Robert Cooper added a third type of language planning, concerned with who learns a language and how: ___ planning.",
-      "answers": ["acquisition", "acquisition planning"],
+      "answers": [
+        "acquisition",
+        "acquisition planning",
+        "language acquisition"
+      ],
       "why": "Status and corpus planning came first. Cooper argued that efforts to spread a language through teaching deserve their own category, which matters for anyone working in language education."
     },
     {
@@ -624,7 +963,11 @@
       "difficulty": 2,
       "prompt": "What does \"critical\" mean in critical applied linguistics, and what two habits of mind define the approach?",
       "answer": "It refers to critical theory's concern with power and inequality, not to being negative or merely careful. The first habit is connecting small language events, such as a test item or a classroom exchange, to larger social structures. The second is problematizing practice: continually questioning taken-for-granted categories, including your own.",
-      "points": ["Critical refers to power and inequality, not negativity", "Links small language events to larger social structures", "Keeps questioning taken-for-granted categories, its own included"]
+      "points": [
+        "Critical refers to power and inequality, not negativity",
+        "Links small language events to larger social structures",
+        "Keeps questioning taken-for-granted categories, its own included"
+      ]
     },
     {
       "id": "critical-applied-linguistics--2",

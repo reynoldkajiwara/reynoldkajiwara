@@ -1,0 +1,752 @@
+{
+  "concepts": [
+    {
+      "id": "defining-bilingualism",
+      "strand": "multilingual",
+      "title": "Who Counts as Bilingual",
+      "aka": ["The holistic view of bilingualism"],
+      "tier": "core",
+      "order": 1,
+      "gist": "A bilingual is someone who uses two or more languages in everyday life, not someone who has two perfect, equal languages.",
+      "explain": [
+        "Ask ten people who counts as bilingual and most will describe someone who speaks two languages perfectly. Early linguists said much the same: Leonard Bloomfield defined bilingualism as native-like control of two languages. By that test almost nobody qualifies. François Grosjean proposed a definition based on use instead: bilinguals are people who use two or more languages, or dialects, in their everyday lives. By that definition bilingualism is ordinary, and in much of the world it is the norm.",
+        "Grosjean called the older picture the fractional view, as if a bilingual were two monolinguals in one person, each to be judged against a monolingual. His holistic view treats the bilingual as one whole speaker with a distinct mix of languages. The key idea is the complementarity principle: bilinguals acquire and use their languages for different purposes, with different people, in different areas of life. Someone may do math in one language, pray in another, and argue well in both.",
+        "It follows that bilingualism is a continuum, not a yes-or-no label. Proficiency differs by skill and by topic, and the stronger language can change over a lifetime as people move, marry, study and work. The practical warning is about measurement. Test a bilingual in one language only, against monolingual norms, and you will see gaps that are really the uneven division of labor between two languages. How to assess bilinguals fairly is still an open, practical problem."
+      ],
+      "example": "Marites, a nurse in Honolulu, grew up speaking Ilokano at home and went to school in English. She can explain a medication schedule only in English, because she learned nursing in English. She tells family stories, jokes with her aunties and comforts older patients in Ilokano. Asked which language is her better one, she says it depends what for. That answer is the complementarity principle in everyday form.",
+      "whyItMatters": "Students often say \"I'm not really bilingual\" because their languages are uneven. The holistic view lets you correct that kindly and help them name real skills on a résumé or in an interview. It also explains why a heritage speaker can be fluent at home and still benefit from a class.",
+      "sayIt": "Being bilingual does not mean being perfect in two languages. It means you use both in your life. Almost everyone is stronger in one language for some things and in the other for others, and that is normal.",
+      "misconceptions": [
+        {
+          "myth": "A real bilingual speaks both languages equally well, with no accent in either.",
+          "reality": "Balanced, accent-free bilinguals are rare. Most bilinguals have a stronger language for particular topics and settings, and an accent mostly reflects when and how a language was learned, not how well it is known."
+        },
+        {
+          "myth": "If you test a bilingual child in the school language, you have measured what the child knows.",
+          "reality": "You have measured one part. Vocabulary and knowledge are spread across both languages, so a one-language test can make a capable child look behind."
+        }
+      ],
+      "terms": [
+        { "term": "complementarity principle", "def": "Grosjean's observation that bilinguals use each language for different purposes, people and areas of life, so their skills in each are rarely the same." },
+        { "term": "holistic view", "def": "The view that a bilingual is one integrated speaker with a distinct language profile, not the sum of two monolinguals." },
+        { "term": "language dominance", "def": "Which language is stronger or more used overall. It can differ by topic and shift over a lifetime." }
+      ],
+      "people": ["François Grosjean", "Leonard Bloomfield"],
+      "sources": [
+        { "cite": "Grosjean, F. (1989). Neurolinguists, beware! The bilingual is not two monolinguals in one person. Brain and Language, 36(1), 3–15.", "year": 1989, "kind": "article", "url": "https://doi.org/10.1016/0093-934x(89)90048-5" },
+        { "cite": "Grosjean, F. (2010). Bilingual: Life and reality. Harvard University Press.", "year": 2010, "kind": "book" },
+        { "cite": "Bloomfield, L. (1933). Language. Henry Holt.", "year": 1933, "kind": "book" }
+      ],
+      "prereqs": [],
+      "related": ["monolingual-bias-multicompetence", "speech-community-repertoire", "heritage-language-learners", "multilingual-assessment"],
+      "confidence": "high"
+    },
+    {
+      "id": "simultaneous-sequential-bilingualism",
+      "strand": "multilingual",
+      "title": "Two Languages from Birth or in Sequence",
+      "aka": ["Bilingual first language acquisition", "Early second language acquisition"],
+      "tier": "core",
+      "order": 2,
+      "gist": "Children can learn two languages from birth or add a second one later, and neither path confuses them or delays their language development.",
+      "explain": [
+        "Simultaneous bilinguals hear two languages from birth, which Annick De Houwer calls bilingual first language acquisition. Sequential (or successive) bilinguals start with one language and add another later, often when they enter preschool or school. Researchers draw the line in different places. De Houwer reserves the first term for exposure from birth, while a common rule of thumb puts the boundary at around age three. Either way, both groups are developing normally.",
+        "In the 1970s some researchers proposed that bilingual babies start with one fused system and only slowly pull their languages apart. Work by Fred Genesee, Jürgen Meisel, De Houwer and others overturned that. From their earliest word combinations, children use the word order and endings that belong to each language, and two-year-olds already adjust which language they use to the person in front of them. Mixing words from both languages is normal and often fills a vocabulary gap.",
+        "Bilingual children reach the big milestones, such as first words and first word combinations, within the same age range as monolinguals. Their vocabulary in each single language is often smaller, but counted across both languages it is comparable. What is not guaranteed is the outcome. How much a child hears and needs each language matters a great deal, and many children raised with two languages end up understanding the home language without speaking it much."
+      ],
+      "example": "In Montreal, Genesee and colleagues recorded two-year-olds from French-English homes playing with each parent. The children used more French with the French-speaking parent and more English with the English-speaking one. In a follow-up, a stranger who spoke only one of the languages played with them, and each child shifted toward that language to some degree, as far as vocabulary allowed. Children who could not tell their languages apart could not do that.",
+      "whyItMatters": "Parents, and students who plan to become parents or teachers, still hear that two languages will confuse a child or cause a speech delay. That advice has cost many families their home language. You can say plainly that the research does not support it.",
+      "sayIt": "Babies are built to handle more than one language. Kids growing up with two keep them apart from very early on and hit the same milestones. What they need is plenty of real interaction in both.",
+      "misconceptions": [
+        {
+          "myth": "Hearing two languages confuses young children and causes speech delay.",
+          "reality": "Bilingual children reach language milestones in the same age range as monolinguals. Bilingualism does not cause language disorders, and a bilingual child with a true disorder shows it in both languages."
+        },
+        {
+          "myth": "When a toddler mixes two languages in one sentence, she cannot tell them apart.",
+          "reality": "Mixing is normal and patterned. Children mix more when they lack a word in one language, and they still choose the right language for each listener most of the time."
+        }
+      ],
+      "terms": [
+        { "term": "simultaneous bilingualism", "def": "Acquiring two languages from birth or very early childhood. Also called bilingual first language acquisition." },
+        { "term": "sequential bilingualism", "def": "Adding a second language after the first is already underway, typically at preschool or school." },
+        { "term": "language differentiation", "def": "A young bilingual child's ability to keep two languages apart, in grammar and in choosing a language for each listener." },
+        { "term": "conceptual vocabulary", "def": "A count of the concepts a bilingual child has a word for in either language, a fairer measure than one language alone." }
+      ],
+      "people": ["Annick De Houwer", "Fred Genesee", "Jürgen Meisel"],
+      "sources": [
+        { "cite": "Genesee, F. (1989). Early bilingual development: One language or two? Journal of Child Language, 16(1), 161–179.", "year": 1989, "kind": "article", "url": "https://doi.org/10.1017/s0305000900013490" },
+        { "cite": "Genesee, F., Nicoladis, E., & Paradis, J. (1995). Language differentiation in early bilingual development. Journal of Child Language, 22(3), 611–631.", "year": 1995, "kind": "article", "url": "https://doi.org/10.1017/s0305000900009971" },
+        { "cite": "Genesee, F., Boivin, I., & Nicoladis, E. (1996). Talking with strangers: A study of bilingual children's communicative competence. Applied Psycholinguistics, 17(4), 427–442.", "year": 1996, "kind": "article", "url": "https://doi.org/10.1017/s0142716400008183" },
+        { "cite": "De Houwer, A. (2009). Bilingual first language acquisition. Multilingual Matters.", "year": 2009, "kind": "book", "url": "https://doi.org/10.21832/9781847691507" }
+      ],
+      "prereqs": ["defining-bilingualism"],
+      "related": ["family-language-policy", "code-switching", "critical-period-hypothesis", "heritage-language-learners"],
+      "confidence": "high"
+    },
+    {
+      "id": "code-switching",
+      "strand": "multilingual",
+      "title": "Code-Switching",
+      "aka": ["Codeswitching", "Language alternation"],
+      "tier": "core",
+      "order": 4,
+      "gist": "Bilinguals who switch languages mid-conversation or mid-sentence are following grammatical and social patterns, not showing a weak grip on either language.",
+      "explain": [
+        "Code-switching is the use of two languages in the same conversation, either between sentences or inside a single sentence. For a long time teachers, and even bilinguals themselves, read it as laziness or a sign of knowing neither language properly. Research since the 1970s points the other way. Switching is orderly, it takes skill, and speakers do it for reasons.",
+        "Start with the grammar. Shana Poplack recorded Puerto Rican New Yorkers and found that switches almost never broke the rules of Spanish or English. They fell where the two word orders line up, and the most intricate switching inside sentences came from the speakers strongest in both languages. Carol Myers-Scotton later argued that one language, the matrix language, supplies the grammatical frame while the other contributes words and phrases. No single rule fits every language pair, but the orderliness is not in doubt.",
+        "The social side owes most to John Gumperz, who showed that a switch works like a change of tone. It can quote someone, add emphasis, soften a request, or signal that we belong to the same group. Peter Auer added that you have to read each switch in its place in the conversation, turn by turn, to see what it is doing.",
+        "Two cautions. Translanguaging scholars question whether a bilingual has two separate codes to switch between at all, and that debate is live. And in U.S. schools the word is also used loosely for moving between a home dialect and classroom English, which is a related but different idea."
+      ],
+      "example": "Poplack took her article title from one speaker's remark: \"Sometimes I'll start a sentence in Spanish y termino en español\" (and I finish in Spanish). The switch falls between two clauses, a point where English and Spanish are built the same way. By contrast, people rarely switch between a noun and its adjective, because Spanish usually says casa blanca and English says white house, so the two orders collide.",
+      "whyItMatters": "Students who grew up switching often feel ashamed of it, and some teachers still penalize it. Knowing the research lets you treat switching as evidence of ability in two languages. It also prepares you for conversations with faculty about translanguaging, which builds on this work and argues with it.",
+      "sayIt": "Mixing your languages is not broken language. You only switch at spots where both grammars allow it, and you do it for a reason, like making a point or showing closeness. That takes real skill in both.",
+      "misconceptions": [
+        {
+          "myth": "People code-switch because they do not know either language well enough to finish a sentence.",
+          "reality": "Poplack found the opposite. Smooth switching inside a sentence was most common among the most proficient bilinguals, because it requires handling two grammars at once."
+        },
+        {
+          "myth": "Code-switching is random mixing.",
+          "reality": "Switches cluster at particular grammatical points and do recognizable social work, such as quoting, emphasizing or marking solidarity. Bilinguals can tell a natural switch from an impossible one."
+        }
+      ],
+      "terms": [
+        { "term": "intersentential switching", "def": "Changing languages between sentences or clauses." },
+        { "term": "intrasentential switching", "def": "Changing languages inside a single sentence, the kind that demands the most grammatical skill." },
+        { "term": "matrix language", "def": "In Myers-Scotton's model, the language that supplies the grammatical frame of a mixed sentence." },
+        { "term": "borrowing", "def": "A word taken from another language that has become part of the borrowing language, like taco in English. Using it is not a switch." }
+      ],
+      "people": ["John Gumperz", "Shana Poplack", "Carol Myers-Scotton", "Peter Auer"],
+      "sources": [
+        { "cite": "Poplack, S. (1980). Sometimes I'll start a sentence in Spanish y termino en español: Toward a typology of code-switching. Linguistics, 18(7–8), 581–618.", "year": 1980, "kind": "article", "url": "https://doi.org/10.1515/ling.1980.18.7-8.581" },
+        { "cite": "Gumperz, J. J. (1982). Discourse strategies. Cambridge University Press.", "year": 1982, "kind": "book" },
+        { "cite": "Gardner-Chloros, P. (2009). Code-switching. Cambridge University Press.", "year": 2009, "kind": "book" },
+        { "cite": "Drager, K. (2012). Pidgin and Hawai‘i English: An overview. International Journal of Language, Translation and Intercultural Communication, 1.", "year": 2012, "kind": "article", "url": "https://doi.org/10.12681/ijltic.10" }
+      ],
+      "prereqs": ["defining-bilingualism"],
+      "related": ["translanguaging", "bilingual-language-processing", "speech-community-repertoire", "l1-use-in-the-classroom"],
+      "hawaii": "Many people in Hawaiʻi speak both Pidgin and English and freely mix or switch between them, as linguists who study Pidgin have described. It is the everyday behavior this entry is about.",
+      "confidence": "high"
+    },
+    {
+      "id": "bilingual-advantage-debate",
+      "strand": "multilingual",
+      "title": "The Bilingual Advantage Debate",
+      "tier": "core",
+      "order": 6,
+      "gist": "Bilingualism does not harm thinking, but the claim that it sharpens mental control is contested, and the best current evidence finds that edge small or unreliable.",
+      "explain": [
+        "The story has three turns. In the early twentieth century, studies reported that bilingual children scored lower on intelligence tests. Those studies compared poor immigrant children, often tested in their weaker language, with better-off monolinguals. In 1962 Elizabeth Peal and Wallace Lambert matched French-English bilingual and monolingual children in Montreal on family background and found the bilinguals did as well or better. The deficit view collapsed.",
+        "From the 2000s Ellen Bialystok and colleagues made a stronger claim. Because both languages stay active in a bilingual's mind, choosing one and holding back the other is constant exercise for executive control, the mental skills used to focus, ignore distraction and switch tasks. Studies reported bilingual children and older adults doing better on such tasks, and a Toronto memory clinic study found bilingual patients showed dementia symptoms roughly four years later than monolinguals.",
+        "Then replication got harder. Kenneth Paap and others ran large studies and found no consistent advantage. Angela de Bruin and colleagues showed that studies finding an advantage were more likely to be published than studies finding none. A 2018 meta-analysis of adult studies by Minna Lehtonen and colleagues found that, once this publication bias was corrected for, the advantage disappeared.",
+        "Where things stand: there is no reliable, general boost to executive control in young adults. Whether particular kinds of bilingual experience matter, and whether bilingualism delays dementia symptoms, are still argued, with results differing by study design. One point is agreed. Bilingualism does no cognitive harm, and its real benefits (more people to talk to, access to family, culture and work) never depended on brain training."
+      ],
+      "example": "In the Simon task you press a left key for a red square and a right key for a blue one. Sometimes the red square appears on the right, and everyone slows down a little. Early studies found bilinguals slowed down less, as if better at ignoring the misleading position. When later labs tested much larger groups on the same kind of task, the gap between bilinguals and monolinguals usually shrank to nothing.",
+      "whyItMatters": "Students and parents quote \"bilingualism makes you smarter,\" and program brochures do too. If you repeat it, a psychology major may correct you. The honest pitch is stronger anyway: languages open jobs, relationships and communities. It is also a clear example of how a field corrects itself.",
+      "sayIt": "You may have heard that being bilingual trains your brain. The evidence for that is shaky. What is solid is that it does no harm, and it gives you people, places and jobs you would not otherwise reach.",
+      "misconceptions": [
+        {
+          "myth": "Science has proven that bilingual people have better attention and mental control.",
+          "reality": "Early studies suggested it, but larger studies and meta-analyses find the effect small or absent once publication bias is taken into account. It is an open question, not a proven fact."
+        },
+        {
+          "myth": "If the advantage is not real, bilingualism has no benefits.",
+          "reality": "The disputed claim is narrow: a general boost to executive control. The social, cultural, educational and career benefits of knowing two languages are not in question."
+        }
+      ],
+      "terms": [
+        { "term": "executive control", "def": "The mental skills for focusing attention, ignoring distraction and switching between tasks. Also called executive function." },
+        { "term": "publication bias", "def": "The tendency for studies with positive results to be published more often than studies that find nothing, which inflates an effect." },
+        { "term": "Simon task", "def": "A reaction-time task in which a stimulus sometimes appears on the side opposite the correct key, used to measure how well people ignore irrelevant information." }
+      ],
+      "people": ["Ellen Bialystok", "Wallace Lambert", "Kenneth Paap"],
+      "sources": [
+        { "cite": "Peal, E., & Lambert, W. E. (1962). The relation of bilingualism to intelligence. Psychological Monographs: General and Applied, 76(27), 1–23.", "year": 1962, "kind": "article", "url": "https://doi.org/10.1037/h0093840" },
+        { "cite": "Bialystok, E., Craik, F. I. M., & Freedman, M. (2007). Bilingualism as a protection against the onset of symptoms of dementia. Neuropsychologia, 45(2), 459–464.", "year": 2007, "kind": "article", "url": "https://doi.org/10.1016/j.neuropsychologia.2006.10.009" },
+        { "cite": "Paap, K. R., & Greenberg, Z. I. (2013). There is no coherent evidence for a bilingual advantage in executive processing. Cognitive Psychology, 66(2), 232–258.", "year": 2013, "kind": "article", "url": "https://doi.org/10.1016/j.cogpsych.2012.12.002" },
+        { "cite": "Lehtonen, M., Soveri, A., Laine, A., Järvenpää, J., de Bruin, A., & Antfolk, J. (2018). Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review. Psychological Bulletin, 144(4), 394–425.", "year": 2018, "kind": "article", "url": "https://doi.org/10.1037/bul0000142" }
+      ],
+      "prereqs": ["defining-bilingualism"],
+      "related": ["bilingual-language-processing", "replication-open-science", "research-synthesis-meta-analysis", "working-memory-l2"],
+      "confidence": "high"
+    },
+    {
+      "id": "additive-subtractive-bilingualism",
+      "strand": "multilingual",
+      "title": "Additive and Subtractive Bilingualism",
+      "tier": "core",
+      "order": 7,
+      "gist": "A second language can be added to a person's first or can replace it, and which one happens depends mostly on how school and society value each language.",
+      "explain": [
+        "Wallace Lambert coined the pair in the 1970s after studying French immersion in Montreal. English-speaking children there were taught mostly in French. They gained a second language and lost nothing, because English stayed strong at home, in the media and in the wider society. He called that additive bilingualism: a new language joins the repertoire at no cost to the first.",
+        "Minority-language children often face the reverse. When school runs only in the dominant language and the home language carries little prestige, the new language gradually pushes the first one out. Lambert called this subtractive bilingualism. The difference is not in the children or in the languages. It lies in status and support. Lily Wong Fillmore documented the cost in U.S. immigrant families: children who shifted to English early often lost the language they shared with their parents and grandparents.",
+        "The distinction still guides program design, where the usual goal is to make schooling additive for every child. It has critics. Ofelia García argues that adding and subtracting treats languages as separate, countable boxes, and prefers to speak of dynamic bilingualism, in which a speaker's languages develop together and shift with use. Others note that additive programs can still judge minoritized students against a standard-language yardstick. The core warning has held up: schooling can take a language away."
+      ],
+      "example": "Two eight-year-olds start school in a new language. Emma, from an English-speaking family in Montreal, enters French immersion. By high school she speaks both, and her English never slipped. Minh, from a Vietnamese-speaking family in California, enters an English-only classroom. By high school his English is strong, he answers his grandmother in English, and he cannot read Vietnamese. Same age, same effort, opposite results, because only one child's first language was supported.",
+      "whyItMatters": "Many students you advise lived the subtractive version and feel it as a personal failure. The concept moves the cause from the family to the conditions. It also explains what heritage language courses and immersion programs are for: making bilingualism additive.",
+      "sayIt": "Losing your first language was not your fault. When school and everything around you run in one language and nothing supports the other, the home language gets pushed out. Good programs add a language without taking one away.",
+      "misconceptions": [
+        {
+          "myth": "Children have to give up the home language to learn the school language well.",
+          "reality": "The two are not in competition. Children can keep developing the home language while learning the school language, and those who do tend to do as well or better in school."
+        },
+        {
+          "myth": "Whether a child keeps the home language comes down to the child's talent or the parents' effort.",
+          "reality": "It depends mainly on the status of the languages and on whether school and community support the home language. Determined families still struggle against an environment that rewards only one language."
+        }
+      ],
+      "terms": [
+        { "term": "additive bilingualism", "def": "Gaining a second language while the first continues to develop." },
+        { "term": "subtractive bilingualism", "def": "Gaining a second language at the expense of the first, which weakens or is lost." },
+        { "term": "language shift", "def": "A family's or community's move, over time, from using one language to using another." },
+        { "term": "dynamic bilingualism", "def": "García's term for bilingualism seen as interrelated language practices that develop and change together, not two separate languages added up." }
+      ],
+      "people": ["Wallace Lambert", "Lily Wong Fillmore", "Ofelia García"],
+      "sources": [
+        { "cite": "Lambert, W. E. (1975). Culture and language as factors in learning and education. In A. Wolfgang (Ed.), Education of immigrant students: Issues and answers. Ontario Institute for Studies in Education.", "year": 1975, "kind": "chapter" },
+        { "cite": "Wong Fillmore, L. (1991). When learning a second language means losing the first. Early Childhood Research Quarterly, 6(3), 323–346.", "year": 1991, "kind": "article", "url": "https://doi.org/10.1016/s0885-2006(05)80059-6" },
+        { "cite": "Baker, C., & Wright, W. E. (2021). Foundations of bilingual education and bilingualism (7th ed.). Multilingual Matters.", "year": 2021, "kind": "book", "url": "https://doi.org/10.21832/baker9899" }
+      ],
+      "prereqs": ["defining-bilingualism"],
+      "related": ["language-maintenance-shift", "language-attrition", "immersion-education", "heritage-language-learners"],
+      "hawaii": "An 1896 law made English the only medium of instruction in Hawaiʻi's schools, and Hawaiian did not return as a language of public school instruction until the late 1980s: subtraction on the scale of a whole people. Hawaiian immersion schooling aims at the additive kind, Hawaiian and English both.",
+      "confidence": "high"
+    },
+    {
+      "id": "bics-calp",
+      "strand": "multilingual",
+      "title": "Conversational Fluency and Academic Language",
+      "aka": ["BICS and CALP"],
+      "tier": "core",
+      "order": 8,
+      "gist": "A learner can sound fluent in conversation within about two years but often needs five or more to handle the language of schoolwork.",
+      "explain": [
+        "Jim Cummins drew the line in 1979. Basic interpersonal communicative skills (BICS) are the language of everyday talk: the playground, the lunch table, the group chat. Cognitive academic language proficiency (CALP) is the language of school: textbooks, essays, word problems, lab reports. Everyday talk comes with help from faces, gestures and a shared situation. Academic language uses rarer words and denser sentences, and often has to be understood from the text alone.",
+        "The evidence was about time. Reanalyzing data on immigrant students in Toronto, Cummins found that they took, on average, five to seven years to approach grade norms on academic measures in English. Teachers and school psychologists, meanwhile, often took such children to be fluent after about two years of conversation. Later North American studies reported similar ranges for academic English. So fluent-sounding children were being moved out of language support too soon, or sent for special education testing, when what they needed was more time.",
+        "The distinction is widely taught and criticized. Some scholars argue that CALP is less a language ability than familiarity with school ways of talking and testing, and that calling it cognitive implies the home language is a lesser tool for thinking. Raciolinguistic critics add that academic language is often judged by who is speaking, not by what is said. Cummins replies that he meant a difference of register and time, not of worth. The timeline finding stands. What academic language is remains argued."
+      ],
+      "example": "Sana arrived from Pakistan in grade 4. Two years later she jokes with friends in quick, easy English, and her teacher assumes the language hurdle is behind her. Then she fails a science test built on sentences like \"The rate of evaporation increases as temperature rises.\" The teacher wonders about a learning disability. Cummins would say Sana is on a normal schedule: her conversational English has arrived, and her academic English is two years into a five-year job.",
+      "whyItMatters": "It explains the international or immigrant student who chats easily in your office and is failing a reading-heavy course. That student is not lazy or weak. It also explains why English for academic purposes courses exist and why a conversational impression is a poor guide to placement.",
+      "sayIt": "Sounding fluent and reading a textbook are two different jobs. The first usually takes a couple of years. The second can take five or more. If you are fluent and still find academic work hard, you are on schedule.",
+      "misconceptions": [
+        {
+          "myth": "A student who speaks English fluently in conversation no longer needs language support.",
+          "reality": "Conversational fluency arrives years before academic language. Students who sound fluent may still need support with reading, writing and subject vocabulary for several more years."
+        },
+        {
+          "myth": "BICS is simple language and CALP is intelligent language.",
+          "reality": "Conversation is complex and takes real skill. The two differ in context, vocabulary and practice, not in the intelligence they require. Critics fault the labels for inviting exactly this misreading."
+        }
+      ],
+      "terms": [
+        { "term": "BICS", "def": "Basic interpersonal communicative skills: the language of everyday face-to-face conversation." },
+        { "term": "CALP", "def": "Cognitive academic language proficiency: the language needed to learn, and to show learning, in school subjects." },
+        { "term": "context-embedded language", "def": "Language supported by cues such as gestures, objects and a shared situation, which makes it easier to understand." },
+        { "term": "register", "def": "A variety of language tied to a situation or purpose, such as casual talk or a lab report." }
+      ],
+      "people": ["Jim Cummins"],
+      "sources": [
+        { "cite": "Cummins, J. (1979). Cognitive/academic language proficiency, linguistic interdependence, the optimum age question and some other matters. Working Papers on Bilingualism, 19.", "year": 1979, "kind": "article" },
+        { "cite": "Cummins, J. (1981). Age on arrival and immigrant second language learning in Canada: A reassessment. Applied Linguistics, 2(2), 132–149.", "year": 1981, "kind": "article", "url": "https://doi.org/10.1093/applin/2.2.132" },
+        { "cite": "Cummins, J. (2008). BICS and CALP: Empirical and theoretical status of the distinction. In B. Street & N. H. Hornberger (Eds.), Encyclopedia of language and education (2nd ed., Vol. 2). Springer.", "year": 2008, "kind": "chapter", "url": "https://doi.org/10.1007/978-0-387-30424-3_36" }
+      ],
+      "prereqs": ["defining-bilingualism"],
+      "related": ["english-learner-labels", "english-for-specific-purposes", "genre-and-register", "raciolinguistics"],
+      "confidence": "high"
+    },
+    {
+      "id": "linguistic-interdependence-cup",
+      "strand": "multilingual",
+      "title": "Interdependence and Common Underlying Proficiency",
+      "aka": ["Linguistic interdependence hypothesis", "CUP", "Dual iceberg model"],
+      "tier": "core",
+      "order": 9,
+      "gist": "What a child learns through one language, especially literacy and concepts, carries over to another, because both languages draw on one shared underlying proficiency.",
+      "explain": [
+        "Jim Cummins contrasted two pictures of the bilingual mind. In the separate underlying proficiency picture, each language sits in its own balloon, and time spent filling one is time taken from the other. In the common underlying proficiency (CUP) picture, the languages are two peaks of one iceberg. They look separate on the surface, with different sounds, words and spelling, but they share a base of concepts, literacy skills and learning strategies.",
+        "The interdependence hypothesis follows. Teaching that builds academic skills in one language also builds the base for the other. A child who has learned to read, to summarize or to understand fractions in Spanish does not learn those things again in English. She needs the English words and forms for what she already knows. Cummins added conditions: transfer depends on enough exposure to the second language and motivation to learn it.",
+        "The evidence is mostly indirect but consistent. Reading ability in the first and second language is related, and reviews such as the U.S. National Literacy Panel report found that students taught partly through their home language learned to read English at least as well as those taught only in English, despite less time in it. Transfer is not uniform. Sound awareness, reading strategies and concepts carry over more readily than vocabulary and grammar do, and related languages or shared scripts make it easier."
+      ],
+      "example": "Two thirteen-year-olds arrive from Korea with almost no English. Jiwoo reads novels and writes essays in Korean. Minjun's schooling was interrupted for years. In the first months they sound alike in English. Two years on, Jiwoo is reading her science textbook with a dictionary, because she already knows what a hypothesis is and how a textbook chapter works. Minjun is learning English and learning to do school at the same time.",
+      "whyItMatters": "It is the research answer to \"shouldn't they just use English?\" Students who keep reading and studying in their first language are also building the second. It also reminds you that strong prior schooling in any language is an asset, not a detour.",
+      "sayIt": "Keep reading and thinking in your first language. What you learn there is not locked inside that language. The ideas and the study skills come with you, and then you mostly need the new words for them.",
+      "misconceptions": [
+        {
+          "myth": "Every hour spent in the home language is an hour lost for English.",
+          "reality": "This time-on-task idea assumes separate tanks. Reviews of bilingual programs find that less time in English does not mean lower English achievement when the other language is used to build literacy and knowledge."
+        },
+        {
+          "myth": "Transfer happens automatically, so the second language needs no teaching.",
+          "reality": "Concepts and strategies carry over, but vocabulary, grammar and often the writing system must still be learned. Cummins made transfer conditional on real exposure to the second language and motivation to learn it."
+        }
+      ],
+      "terms": [
+        { "term": "common underlying proficiency", "def": "The shared base of concepts, literacy and learning skills that Cummins argued supports all of a bilingual's languages." },
+        { "term": "separate underlying proficiency", "def": "The view Cummins rejected, in which each language is stored and developed apart, so one grows at the other's expense." },
+        { "term": "time-on-task assumption", "def": "The belief that school success in a language depends mainly on the amount of instruction time spent in it." },
+        { "term": "transfer", "def": "The carrying over of knowledge or skills from one language to another." }
+      ],
+      "people": ["Jim Cummins"],
+      "sources": [
+        { "cite": "Cummins, J. (1979). Linguistic interdependence and the educational development of bilingual children. Review of Educational Research, 49(2), 222–251.", "year": 1979, "kind": "article", "url": "https://doi.org/10.3102/00346543049002222" },
+        { "cite": "Cummins, J. (1981). The role of primary language development in promoting educational success for language minority students. In California State Department of Education (Ed.), Schooling and language minority students: A theoretical framework. Evaluation, Dissemination and Assessment Center, California State University, Los Angeles.", "year": 1981, "kind": "chapter" },
+        { "cite": "August, D., & Shanahan, T. (Eds.). (2006). Developing literacy in second-language learners: Report of the National Literacy Panel on Language-Minority Children and Youth. Lawrence Erlbaum.", "year": 2006, "kind": "report" }
+      ],
+      "prereqs": ["bics-calp"],
+      "related": ["crosslinguistic-influence", "translanguaging", "dual-language-education", "writing-systems-and-orthographic-depth"],
+      "confidence": "medium"
+    },
+    {
+      "id": "bilingual-education-models",
+      "strand": "multilingual",
+      "title": "Weak and Strong Forms of Bilingual Education",
+      "aka": ["Models of bilingual education", "Bilingual program types"],
+      "tier": "core",
+      "order": 10,
+      "gist": "Programs for bilingual children differ most in their goal: some move children into the majority language, others build lasting bilingualism and biliteracy.",
+      "explain": [
+        "\"Bilingual education\" covers very different things, so the first question to ask of any program is what it is for. Colin Baker sorted programs into weak and strong forms. Weak forms have bilingual children in them but aim at the majority language only. Strong forms aim at two languages, in speech and in writing, and use both as languages of instruction over the years of schooling.",
+        "The main weak forms are submersion, where minority-language children are placed in mainstream classes and left to sink or swim, sometimes with pull-out English lessons, and transitional bilingual education, where the home language is used for a few years as a bridge and then dropped. The main strong forms are maintenance or heritage language programs (Indigenous-language schooling among them), immersion for majority-language children, and dual language programs that mix both groups.",
+        "The types predict outcomes. Weak forms tend toward subtractive bilingualism. Strong forms, where well run, produce bilingual and biliterate students whose majority-language achievement matches or exceeds that of peers taught only in that language, though usually not in the first few years. Program quality matters as much as the label, and comparing programs fairly is hard because families choose them.",
+        "Ofelia García argues the tidy types reflect a twentieth-century view of two separate languages and two kinds of student. In classrooms with many home languages she finds it more useful to ask how flexibly a program lets students use all their languages. The older typology remains the standard starting vocabulary."
+      ],
+      "example": "Three schools enroll the same Spanish-speaking six-year-old. In the first, she sits in an all-English class with thirty minutes of pull-out English a day (submersion). In the second, she learns to read in Spanish and moves to all-English classes by grade 3 (transitional). In the third, half her lessons are in Spanish and half in English through grade 5, alongside English-speaking classmates learning Spanish (dual language). Only the third is designed for her to finish school bilingual.",
+      "whyItMatters": "Students who want to teach will meet these program names in job listings, and they are not interchangeable. Being able to ask \"what is this program's goal for the home language?\" helps you match a student to a placement, and helps students make sense of their own schooling.",
+      "sayIt": "Not every program with two languages is trying to make kids bilingual. Ask what happens to the home language by the end. Dropped means a weak form. Kept and built up means a strong one.",
+      "misconceptions": [
+        {
+          "myth": "Bilingual education means teaching children in their home language instead of English.",
+          "reality": "Strong programs teach through both languages and hold students to full achievement in the majority language. Many programs called bilingual use the home language only briefly, as a bridge."
+        },
+        {
+          "myth": "Immersion and submersion are the same thing: put the child in and let them absorb it.",
+          "reality": "Immersion is planned for learners of the language, with trained teachers and continued support for the first language. Submersion offers none of that and puts the home language at risk."
+        }
+      ],
+      "terms": [
+        { "term": "submersion", "def": "Placing minority-language children in mainstream majority-language classes with little or no language support." },
+        { "term": "transitional bilingual education", "def": "Temporary use of the home language for instruction, phased out as children move into majority-language classes." },
+        { "term": "maintenance bilingual education", "def": "Programs that keep developing the home language alongside the majority language throughout schooling. Also called developmental or heritage language programs." },
+        { "term": "biliteracy", "def": "The ability to read and write in two languages." }
+      ],
+      "people": ["Colin Baker", "Ofelia García"],
+      "sources": [
+        { "cite": "Baker, C. (1993). Foundations of bilingual education and bilingualism. Multilingual Matters.", "year": 1993, "kind": "book" },
+        { "cite": "Baker, C., & Wright, W. E. (2021). Foundations of bilingual education and bilingualism (7th ed.). Multilingual Matters.", "year": 2021, "kind": "book", "url": "https://doi.org/10.21832/baker9899" },
+        { "cite": "García, O. (2009). Bilingual education in the 21st century: A global perspective. Wiley-Blackwell.", "year": 2009, "kind": "book" }
+      ],
+      "prereqs": ["additive-subtractive-bilingualism"],
+      "related": ["immersion-education", "dual-language-education", "hawaiian-language-revitalization", "content-based-instruction-and-clil"],
+      "hawaii": "Hawaiian-medium education, from the Pūnana Leo preschools to the public schools' Hawaiian language immersion program, Ka Papahana Kaiapuni, is a strong form. Kaiapuni teaches entirely in Hawaiian, brings in English from grade 5, and expects graduates to be proficient in both languages.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "defining-bilingualism--1",
+      "concept": "defining-bilingualism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"I'm not really bilingual. I speak Korean with my parents but I couldn't write an essay in it.\" Using the holistic view, how would you answer?",
+      "answer": "She is bilingual, because bilingualism is defined by using two languages in everyday life, not by equal or perfect command. Her Korean and English do different jobs (home versus school), which is the complementarity principle, and uneven skills across languages are the normal bilingual profile.",
+      "points": ["Bilingualism is defined by regular use, not perfect or equal mastery", "Complementarity principle: each language serves different purposes, people and domains", "Uneven skills are the normal bilingual profile, not a failure"]
+    },
+    {
+      "id": "defining-bilingualism--2",
+      "concept": "defining-bilingualism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school screens a seven-year-old who speaks Tagalog at home with an English-only vocabulary test and concludes that her vocabulary is well below average. What does the holistic view say is wrong with that conclusion?",
+      "choices": [
+        "Children her age are too young for vocabulary scores to be reliable in any language",
+        "The test counted only the words she knows in one of her two languages",
+        "Her home language is interfering with her ability to store new English words",
+        "She has probably passed the critical period for learning English vocabulary"
+      ],
+      "answer": 1,
+      "why": "A bilingual's words and knowledge are spread across both languages, so one language measured against monolingual norms shows only part of the picture. The interference and critical period answers treat the home language as the problem, which is the fractional view."
+    },
+    {
+      "id": "defining-bilingualism--3",
+      "concept": "defining-bilingualism",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Under Grosjean's definition, a person must have native-like command of both languages to be called bilingual.",
+      "answer": false,
+      "why": "That is the older definition Grosjean set aside. He defines bilinguals by regular use of two or more languages, whatever their level in each."
+    },
+    {
+      "id": "defining-bilingualism--4",
+      "concept": "defining-bilingualism",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Grosjean's ___ principle says bilinguals use their languages for different purposes, with different people, in different areas of life.",
+      "answers": ["complementarity", "complementarity principle"],
+      "why": "Because the languages complement each other across areas of life, a bilingual is rarely equally strong in both for every topic."
+    },
+    {
+      "id": "simultaneous-sequential-bilingualism--1",
+      "concept": "simultaneous-sequential-bilingualism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent says the pediatrician told them to drop Cantonese at home because their two-year-old mixes it with English and \"must be confused.\" What does the research say?",
+      "answer": "Young bilingual children keep their languages apart from early on, in grammar and in choosing a language for each listener. Mixing is normal and often fills a vocabulary gap. Two languages do not delay milestones or cause disorders, and dropping Cantonese risks losing it without helping English.",
+      "points": ["Children differentiate their two languages from early on", "Mixing is normal and often fills a vocabulary gap", "Bilingual exposure does not delay milestones or cause disorders", "Dropping the home language risks losing it"]
+    },
+    {
+      "id": "simultaneous-sequential-bilingualism--2",
+      "concept": "simultaneous-sequential-bilingualism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A three-year-old raised with Spanish and English knows fewer English words than her monolingual cousin, and fewer Spanish words than a monolingual child in Mexico. What is the fairest reading?",
+      "choices": [
+        "She is behind in both languages and should be referred for a language evaluation",
+        "She still has one fused system and has not yet separated her two sets of words",
+        "Her vocabulary is split across two languages and should be counted across both",
+        "She is past the age at which a second language can be added without a delay"
+      ],
+      "answer": 2,
+      "why": "A bilingual child's vocabulary in each single language is often smaller, but counted across both it is comparable to a monolingual's. The trap is comparing each language separately with monolingual norms. The fused-system idea was overturned decades ago."
+    },
+    {
+      "id": "simultaneous-sequential-bilingualism--3",
+      "concept": "simultaneous-sequential-bilingualism",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research supports the idea that bilingual infants begin with a single fused language system and only later learn to separate their two languages.",
+      "answer": false,
+      "why": "That was a 1970s proposal. Later studies showed children use each language's own grammar from their first word combinations and match their language to the listener by about age two."
+    },
+    {
+      "id": "simultaneous-sequential-bilingualism--4",
+      "concept": "simultaneous-sequential-bilingualism",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each situation to the term that describes it.",
+      "pairs": [
+        ["A baby hears Japanese and English at home from birth", "Simultaneous bilingualism"],
+        ["A child speaks Samoan at home and starts English in kindergarten", "Sequential bilingualism"],
+        ["A two-year-old uses French with Papa and English with Mom", "Language differentiation"],
+        ["A toddler puts an English word into a Korean sentence", "Language mixing"]
+      ],
+      "why": "The first two terms describe when the languages arrive. Differentiation and mixing describe what children do with them, and both are normal: children can keep languages apart and still borrow a word to fill a gap."
+    },
+    {
+      "id": "code-switching--1",
+      "concept": "code-switching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher complains that her Spanish-English students \"can't finish a sentence in one language.\" What two kinds of research evidence would you point to in reply?",
+      "answer": "Grammatical evidence: switches fall at points both grammars allow, and the most intricate switching comes from the most proficient bilinguals. Social evidence: switches do conversational work, such as quoting, emphasizing or showing solidarity. Switching shows skill in two languages, not a gap in both.",
+      "points": ["Switches follow the grammar of both languages", "The most complex switching comes from the most proficient bilinguals", "Switches do social and conversational work, such as emphasis or solidarity"]
+    },
+    {
+      "id": "code-switching--2",
+      "concept": "code-switching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two coworkers are chatting in English. One lowers her voice, says \"Don't tell the boss\" in Tagalog, then returns to English. Which account explains the switch best?",
+      "choices": [
+        "She lacked the English vocabulary to express that idea at that moment",
+        "Tagalog was supplying the grammatical frame, so the switch was required",
+        "Her two languages are fused and cannot be kept apart under pressure",
+        "The switch does social work, marking the remark as private and in-group"
+      ],
+      "answer": 3,
+      "why": "This is Gumperz's point: a switch can work like a change of tone, here signaling confidentiality and shared membership. She plainly could have said it in English, so the vocabulary-gap reading, the usual trap, does not fit."
+    },
+    {
+      "id": "code-switching--3",
+      "concept": "code-switching",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Studies of bilingual communities find that switching languages inside a sentence is most common among speakers with weak command of both languages.",
+      "answer": false,
+      "why": "Poplack found the reverse. Switching inside a sentence means fitting two grammars together on the fly, and the most balanced bilinguals did it most."
+    },
+    {
+      "id": "code-switching--4",
+      "concept": "code-switching",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each utterance by a Spanish-English bilingual to the best description.",
+      "pairs": [
+        ["\"I'll call you later. Mañana hablamos.\"", "Intersentential switch"],
+        ["\"I'll call you mañana por la tarde.\"", "Intrasentential switch"],
+        ["\"Let's get tacos for lunch.\"", "Established borrowing"]
+      ],
+      "why": "The first changes language between sentences and the second inside one. Taco has been part of English for a long time, so using it is borrowing, not switching, and monolinguals do it too."
+    },
+    {
+      "id": "code-switching--5",
+      "concept": "code-switching",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "In Myers-Scotton's model, the language that supplies the grammatical frame of a mixed sentence is called the ___ language.",
+      "answers": ["matrix", "matrix language"],
+      "why": "The matrix language sets the word order and grammatical endings, and the other language contributes words and phrases that fit into that frame."
+    },
+    {
+      "id": "bilingual-advantage-debate--1",
+      "concept": "bilingual-advantage-debate",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A language program brochure says, \"Science shows bilingual brains are sharper.\" What would a careful summary of the research say instead?",
+      "answer": "Old claims that bilingualism harms intelligence fell apart once groups were fairly matched. A later claim of better executive control has not replicated reliably, and publication bias inflated the early picture. Bilingualism does no harm, and its social, cultural and career benefits are not in dispute.",
+      "points": ["Early deficit claims were overturned once groups were fairly matched", "An executive control advantage was reported but has not replicated reliably", "Publication bias inflated the early picture", "No cognitive harm, and the other benefits are not in dispute"]
+    },
+    {
+      "id": "bilingual-advantage-debate--2",
+      "concept": "bilingual-advantage-debate",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher finds that most published studies report a bilingual advantage. She then finds many conference papers that found no effect and were never published. What does this suggest?",
+      "choices": [
+        "The unpublished studies must have tested weaker bilinguals than the published ones",
+        "The published record overstates the effect because null results appeared less often",
+        "The advantage is real but only shows up when a study uses a very small sample",
+        "The conference papers confirm the older view that bilingualism slows thinking"
+      ],
+      "answer": 1,
+      "why": "This is publication bias: positive findings get into journals more easily, so the literature looks more one-sided than the evidence is. A null result is not evidence of harm, which is the trap in the last choice."
+    },
+    {
+      "id": "bilingual-advantage-debate--3",
+      "concept": "bilingual-advantage-debate",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Many early studies that linked bilingualism to lower intelligence compared groups that differed in family income and tested the bilingual children in their weaker language.",
+      "answer": true,
+      "why": "Poor immigrant children, often tested in their weaker language, were compared with better-off monolinguals. Once Peal and Lambert matched the groups, the deficit disappeared."
+    },
+    {
+      "id": "bilingual-advantage-debate--4",
+      "concept": "bilingual-advantage-debate",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these stages of the research on bilingualism and cognition in historical order, from earliest to most recent.",
+      "sequence": [
+        "Studies claim bilingual children score lower on intelligence tests",
+        "A matched comparison in Montreal finds bilingual children do as well or better",
+        "Researchers report a bilingual advantage in executive control",
+        "Large replications and meta-analyses find the advantage small or unreliable"
+      ],
+      "why": "The field moved from a deficit view, to no deficit, to a claimed advantage, to doubt about that advantage. Only the first position has been firmly rejected."
+    },
+    {
+      "id": "bilingual-advantage-debate--5",
+      "concept": "bilingual-advantage-debate",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "The claimed bilingual advantage concerns ___ control, the mental skills for focusing attention, ignoring distraction and switching tasks.",
+      "answers": ["executive", "executive control", "cognitive"],
+      "why": "The idea was that managing two active languages exercises executive control. The claim was never about general intelligence or language ability."
+    },
+    {
+      "id": "additive-subtractive-bilingualism--1",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did French immersion in Montreal produce additive bilingualism for English-speaking children, while English-only schooling often produces subtractive bilingualism for immigrant children?",
+      "answer": "The immersion children's first language, English, had high status and constant support outside school, so French was added at no cost. Immigrant children's home languages often have little prestige or support, so the school language replaces them. The difference lies in social conditions, not in the children or the languages.",
+      "points": ["The immersion children's first language had status and support outside school", "The immigrant children's home language had little support or prestige", "The difference lies in social conditions, not in the children or the languages"]
+    },
+    {
+      "id": "additive-subtractive-bilingualism--2",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district places Spanish-speaking kindergartners in English-only classes and tells parents to use English at home. By grade 5 most of the children no longer speak Spanish with their grandparents. Which term fits?",
+      "choices": [
+        "Sequential bilingualism, because the second language came after the first",
+        "Additive bilingualism, because the children gained fluent English",
+        "Subtractive bilingualism, because the new language replaced the first",
+        "Balanced bilingualism, because both languages were in use for a time"
+      ],
+      "answer": 2,
+      "why": "The second language came at the cost of the first, which is the definition of subtractive bilingualism. Sequential describes timing, not outcome, and gaining English is only additive if the first language keeps developing."
+    },
+    {
+      "id": "additive-subtractive-bilingualism--3",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Lambert's account, being schooled in a second language can lead to additive or subtractive bilingualism depending on the status of the child's first language in society.",
+      "answer": true,
+      "why": "English speakers schooled in French kept their English because it was secure everywhere else. Minority-language children schooled only in the dominant language often lose theirs. People tend to blame the family or the child instead of the setting."
+    },
+    {
+      "id": "additive-subtractive-bilingualism--4",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a second language is learned at the cost of the first, the result is called ___ bilingualism.",
+      "answers": ["subtractive"],
+      "why": "Subtractive bilingualism replaces the first language. Additive bilingualism keeps it growing alongside the new one."
+    },
+    {
+      "id": "bics-calp--1",
+      "concept": "bics-calp",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An instructor emails you: \"This student talks to me in perfect English, so her failing essays can't be a language issue.\" How would you respond using Cummins's distinction?",
+      "answer": "Conversational fluency and academic language develop on different timelines. Conversation is carried by context, while academic reading and writing use rarer vocabulary and denser sentences with few cues. Academic language commonly takes five or more years, so sounding fluent does not show that support is no longer needed.",
+      "points": ["Conversational fluency and academic language develop on different timelines", "Conversation is supported by context; academic text mostly is not", "Academic language commonly takes five or more years", "Sounding fluent is not evidence that support is no longer needed"]
+    },
+    {
+      "id": "bics-calp--2",
+      "concept": "bics-calp",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A fifth grader who arrived three years ago sounds fluent, but scores far below grade level on an English-only reading test. What would Cummins caution the school psychologist?",
+      "choices": [
+        "Three years is within the normal time needed to develop academic English",
+        "Low scores this long after arrival almost certainly mean a learning disability",
+        "The home language is blocking the development of English reading skills",
+        "The child should stop using the home language until reading scores improve"
+      ],
+      "answer": 0,
+      "why": "Academic language commonly takes five years or more, so a gap at three years is expected. Cummins developed the distinction partly because fluent-sounding children were being misdiagnosed. The last two choices treat the home language as the obstacle, which the evidence does not support."
+    },
+    {
+      "id": "bics-calp--3",
+      "concept": "bics-calp",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to Cummins, conversational fluency in a second language usually develops faster than the ability to handle academic language.",
+      "answer": true,
+      "why": "Conversational fluency often arrives in about two years, academic language in five or more. Mistaking the first for the second is the error the distinction was meant to prevent."
+    },
+    {
+      "id": "bics-calp--4",
+      "concept": "bics-calp",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Everyday conversation is easier to follow partly because it is context-___: gestures, faces and the shared situation support the meaning.",
+      "answers": ["embedded"],
+      "why": "Context-embedded language comes with outside cues. Academic text usually has few, so the reader has to get the meaning from the words alone."
+    },
+    {
+      "id": "bics-calp--5",
+      "concept": "bics-calp",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which statement best captures a main criticism of the BICS and CALP distinction?",
+      "choices": [
+        "It underestimates how fast children pick up playground language from peers",
+        "It can rank everyday and home language as cognitively lesser than school language",
+        "It ignores evidence that academic language is learned faster than conversation",
+        "It was based only on adult learners and cannot be applied to schoolchildren"
+      ],
+      "answer": 1,
+      "why": "Critics say the labels invite a deficit reading, as if everyday language were simple and school language were where thinking happens. The timeline finding itself is widely accepted, and it came from studies of schoolchildren."
+    },
+    {
+      "id": "linguistic-interdependence-cup--1",
+      "concept": "linguistic-interdependence-cup",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A father says the school told him to stop reading to his daughter in Mandarin so she can \"focus on English.\" What would Cummins's interdependence hypothesis say?",
+      "answer": "Literacy and concepts built in Mandarin feed a common underlying proficiency that English also draws on, so reading in Mandarin supports her English. More time in English does not by itself mean better English. She still needs good English exposure at school, because transfer is not automatic.",
+      "points": ["Literacy and concepts built in one language support the other", "Both languages draw on a common underlying proficiency", "More time in English does not by itself mean better English", "Transfer still depends on good exposure to English"]
+    },
+    {
+      "id": "linguistic-interdependence-cup--2",
+      "concept": "linguistic-interdependence-cup",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two newcomers start grade 8 with no English. One was a strong reader in Arabic. The other had little schooling. After two years the first is far ahead in English reading. Which idea explains the gap best?",
+      "choices": [
+        "The first student received more comprehensible input in English outside school",
+        "The first student arrived before the critical period for reading had closed",
+        "The first student has a lower affective filter and takes more risks in class",
+        "The first student's literacy skills and concepts carried over from Arabic"
+      ],
+      "answer": 3,
+      "why": "Knowing how reading works, how texts are organized and what school concepts mean transfers across languages, even when the script is different and decoding has to be learned again. The other choices are real ideas, but nothing in the scenario points to them."
+    },
+    {
+      "id": "linguistic-interdependence-cup--3",
+      "concept": "linguistic-interdependence-cup",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The interdependence hypothesis predicts that students in bilingual programs will fall behind in English because they spend less school time in it.",
+      "answer": false,
+      "why": "That prediction comes from the time-on-task assumption, which the hypothesis rejects. Skills built through the home language support English, so less time in English does not mean lower English achievement."
+    },
+    {
+      "id": "linguistic-interdependence-cup--4",
+      "concept": "linguistic-interdependence-cup",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Cummins pictured a bilingual's two languages as the two visible peaks of a single ___, joined below the surface.",
+      "answers": ["iceberg"],
+      "why": "In the dual iceberg image, the surface features of each language look separate, while the base of concepts and literacy skills below the waterline is shared."
+    },
+    {
+      "id": "bilingual-education-models--1",
+      "concept": "bilingual-education-models",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"My elementary school had a bilingual program, but I can't read Spanish.\" How could the weak and strong distinction explain that?",
+      "answer": "Programs differ in their goal for the home language. Hers was probably transitional: Spanish was used for a few years as a bridge and then dropped. Weak forms like that aim at the majority language and tend to be subtractive. Only strong forms aim at bilingualism and biliteracy.",
+      "points": ["Programs differ in their goal for the home language", "Transitional programs use the home language briefly, then drop it", "Weak forms aim at the majority language and tend to be subtractive", "Strong forms aim at bilingualism and biliteracy"]
+    },
+    {
+      "id": "bilingual-education-models--2",
+      "concept": "bilingual-education-models",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to the program type.",
+      "pairs": [
+        ["Mainstream classes in the majority language, with little or no support", "Submersion"],
+        ["Home language used for a few years, then phased out", "Transitional bilingual education"],
+        ["Majority-language children taught most subjects through a second language", "Immersion"],
+        ["Two language groups learn together through both languages", "Dual language education"]
+      ],
+      "why": "The first two are weak forms, aimed at the majority language. The last two are strong forms, aimed at bilingualism. Immersion and submersion sound alike, but only immersion is planned for language learners and protects the first language."
+    },
+    {
+      "id": "bilingual-education-models--3",
+      "concept": "bilingual-education-models",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district advertises a \"bilingual program\" in which Vietnamese-speaking children are taught in Vietnamese in kindergarten and grade 1, then move to all-English classes from grade 2. How would Baker classify it?",
+      "choices": [
+        "A strong form, because the home language is used as a language of instruction",
+        "A weak form, because the aim is to move children into the majority language",
+        "A strong form, because the children end up using two languages in daily life",
+        "A weak form, because young children cannot learn school content in two languages"
+      ],
+      "answer": 1,
+      "why": "This is transitional bilingual education. What decides weak or strong is the goal, and here Vietnamese is a temporary bridge to English. Using the home language for a while, the trap in the first choice, does not make a program strong."
+    },
+    {
+      "id": "bilingual-education-models--4",
+      "concept": "bilingual-education-models",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Baker's typology, any program that uses a child's home language in the classroom counts as a strong form of bilingual education.",
+      "answer": false,
+      "why": "Transitional programs use the home language and are still weak forms, because they aim at the majority language only. Strong forms aim at bilingualism and biliteracy."
+    },
+    {
+      "id": "bilingual-education-models--5",
+      "concept": "bilingual-education-models",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The ability to read and write in two languages, a goal of strong forms of bilingual education, is called ___.",
+      "answers": ["biliteracy"],
+      "why": "Strong forms aim past spoken bilingualism to literacy in both languages, which is what lets students use both for study and work."
+    }
+  ]
+}

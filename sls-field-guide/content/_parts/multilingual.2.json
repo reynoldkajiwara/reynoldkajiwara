@@ -1,0 +1,1019 @@
+{
+  "concepts": [
+    {
+      "id": "monolingual-bias-multicompetence",
+      "strand": "multilingual",
+      "title": "The Monolingual Bias and Multicompetence",
+      "aka": [
+        "multilingual turn",
+        "bilingual turn",
+        "multi-competence"
+      ],
+      "tier": "core",
+      "order": 16,
+      "gist": "A bilingual is not two monolinguals in one head, so judging learners against an idealized monolingual native speaker measures the wrong thing.",
+      "explain": [
+        "For most of its history, research on second language learning compared learners with monolingual native speakers and tended to count each difference as a shortfall. Critics call this the monolingual bias: the habit of treating one-language speakers as the normal case and everyone else as an imperfect copy. By that yardstick almost no adult learner ever succeeds, which says more about the yardstick than about learners.",
+        "Vivian Cook offered an alternative he called multicompetence: knowledge of more than one language in the same mind. The languages are not sealed off from each other. Learning a second language changes how people use and even process their first, so a bilingual's knowledge of either language differs from a monolingual's. François Grosjean made a similar point: a bilingual is not two monolinguals in one person. Cook proposed judging people as second language users in their own right, not as failed native speakers.",
+        "This argument later widened into what Stephen May, Lourdes Ortega and others call the multilingual turn (Ortega also says bilingual turn). It asks researchers to compare learners with skilled bilinguals, or with themselves over time, and to treat multilingualism as the ordinary human condition. The native speaker has not vanished from research or testing, though. Many studies still use monolingual baselines, and scholars disagree about when such comparisons are fair or useful."
+      ],
+      "example": "A Korean exchange student speaks fluent, slightly accented English and worries that she will never sound American. Under the monolingual bias she is a permanent near miss. Under multicompetence she can do things no monolingual can: read sources in two languages, interpret for her lab group, shift styles for different audiences. Studies of people like her also find small changes in the first language under the influence of the second. Her mind holds one connected system, not two separate copies.",
+      "whyItMatters": "Students often arrive believing the goal is to pass for a native speaker, and they read every accent or pause as failure. This idea lets you reset the goal to becoming a capable user of several languages. It also explains why faculty object to job ads that ask for native speakers.",
+      "sayIt": "You are not a broken native speaker. You are someone adding a language to the ones you already have, and that makes you able to do things a person with one language cannot.",
+      "misconceptions": [
+        {
+          "myth": "The goal of language learning is to become indistinguishable from a native speaker.",
+          "reality": "Very few adult learners reach that, and they do not need to. The realistic and more useful goal is to be an effective user of the language alongside the others you know."
+        },
+        {
+          "myth": "Rejecting the monolingual bias means accuracy no longer matters.",
+          "reality": "It changes the comparison, not the ambition. Learners still aim to be clear, appropriate and effective. What changes is who counts as a fair model: skilled multilingual users, not an imagined speaker who has only ever known one language."
+        }
+      ],
+      "terms": [
+        {
+          "term": "monolingual bias",
+          "def": "Treating the speaker of one language as the norm and measuring bilinguals and learners by how far they fall from it."
+        },
+        {
+          "term": "multicompetence",
+          "def": "Vivian Cook's term for knowledge of more than one language in the same mind, seen as one connected system."
+        },
+        {
+          "term": "L2 user",
+          "def": "Cook's term for a person who uses a second language in real life, as opposed to a learner defined by what is still missing."
+        },
+        {
+          "term": "comparative fallacy",
+          "def": "Robert Bley-Vroman's name for the mistake of describing a learner's language only by how it differs from the target language."
+        }
+      ],
+      "people": [
+        "Vivian Cook",
+        "Stephen May",
+        "Lourdes Ortega",
+        "François Grosjean",
+        "Robert Bley-Vroman"
+      ],
+      "sources": [
+        {
+          "cite": "Cook, V. J. (1992). Evidence for multicompetence. Language Learning, 42(4), 557–591.",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1992.tb01044.x"
+        },
+        {
+          "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2), 185–209.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587717"
+        },
+        {
+          "cite": "May, S. (Ed.). (2014). The multilingual turn: Implications for SLA, TESOL and bilingual education. Routledge.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "native-speakerism",
+        "translanguaging",
+        "interlanguage",
+        "bilingual-language-processing"
+      ],
+      "hawaii": "Robert Bley-Vroman, professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies,\" an early warning against this bias. Lourdes Ortega, a leading voice for the bilingual turn, earned her PhD in the same department.",
+      "confidence": "high"
+    },
+    {
+      "id": "translanguaging",
+      "strand": "multilingual",
+      "title": "Translanguaging",
+      "tier": "core",
+      "order": 17,
+      "gist": "Translanguaging means using all of your languages together to make meaning and learn, and it names both a theory of the bilingual mind and a way of teaching.",
+      "explain": [
+        "The word began in Wales. The Welsh educator Cen Williams coined the term trawsieithu for a planned classroom practice: students take in content in one language and produce work in the other, for example reading in English and then discussing or writing in Welsh. Colin Baker brought the idea into English as translanguaging. The aim was deeper understanding of the subject and stronger skills in both languages.",
+        "Ofelia García and Li Wei widened the term into a theory. On their account, bilinguals do not carry two separate language boxes. They have one linguistic repertoire, a single pool of words, sounds and structures, and they select from it to suit the moment. Named languages such as English and Spanish are real as social and political categories, on this view, but they are not how the mind is divided.",
+        "As pedagogy, translanguaging means deliberately letting students use everything they know: reading in one language, taking notes in another, comparing how each expresses an idea. Supporters see this as fairer and more effective for minoritized students whose home languages schools once punished. It differs from code-switching mainly in viewpoint. Code-switching describes movement between two systems, while translanguaging starts from the speaker's single repertoire.",
+        "Two debates are live. Jeff MacSwan and others accept the pedagogy but argue that the evidence from code-switching shows bilinguals do have distinct, interacting grammars. And scholars of minority languages, including Jasone Cenoz and Durk Gorter, warn that where one language is far more powerful, the weaker language may still need protected space. Immersion programs for languages such as Welsh, Basque or Hawaiian separate languages for that reason."
+      ],
+      "example": "In a ninth-grade biology class in New York, newcomers from the Dominican Republic read about photosynthesis in English. In small groups they talk through the process in Spanish, check key terms in both languages, and then write a lab summary in English. The teacher planned each step. Spanish is not a break from learning here. It is how the students get to the science, and to the English, faster.",
+      "whyItMatters": "Students training to teach will meet this word constantly, often used loosely to mean any mixing. Knowing the Welsh origin, the theory and the open debates lets you explain it accurately, and helps a multilingual student see their home language as a study tool and not a bad habit.",
+      "sayIt": "You do not have to switch off the languages you already know to learn a new one. Used with a plan, they are some of the best tools you have.",
+      "misconceptions": [
+        {
+          "myth": "Translanguaging is a new word for code-switching.",
+          "reality": "They overlap in what you hear, but the claims differ. Code-switching research describes movement between two language systems. Translanguaging theory says the speaker has one repertoire, and the word also names a planned teaching approach."
+        },
+        {
+          "myth": "Translanguaging means anything goes, so the target language gets less attention.",
+          "reality": "As first designed in Wales it was tightly planned, with one language for input and another for output. Good translanguaging pedagogy is purposeful, and the goal still includes strong ability in the target language."
+        }
+      ],
+      "terms": [
+        {
+          "term": "linguistic repertoire",
+          "def": "Everything a person knows how to do with language, across all the languages, dialects and styles they use."
+        },
+        {
+          "term": "named language",
+          "def": "A language as society labels and bounds it, such as English or Hawaiian, as distinct from an individual's own mental repertoire."
+        },
+        {
+          "term": "trawsieithu",
+          "def": "The original Welsh term, coined by Cen Williams, for planned use of two languages within one lesson."
+        },
+        {
+          "term": "pedagogical translanguaging",
+          "def": "Planned teaching that draws on students' whole repertoire to build both subject knowledge and the target language."
+        }
+      ],
+      "people": [
+        "Cen Williams",
+        "Ofelia García",
+        "Li Wei",
+        "Colin Baker",
+        "Jeff MacSwan"
+      ],
+      "sources": [
+        {
+          "cite": "Lewis, G., Jones, B., & Baker, C. (2012). Translanguaging: Origins and development from school to street and beyond. Educational Research and Evaluation, 18(7), 641–654.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/13803611.2012.718488"
+        },
+        {
+          "cite": "García, O., & Li Wei. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.",
+          "year": 2014,
+          "kind": "book"
+        },
+        {
+          "cite": "MacSwan, J. (2017). A multilingual perspective on translanguaging. American Educational Research Journal, 54(1), 167–201.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/0002831216683935"
+        }
+      ],
+      "prereqs": [
+        "code-switching",
+        "monolingual-bias-multicompetence"
+      ],
+      "related": [
+        "l1-use-in-the-classroom",
+        "multilingual-assessment",
+        "speech-community-repertoire",
+        "linguistic-interdependence-cup"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "heritage-language-learners",
+      "strand": "multilingual",
+      "title": "Heritage Speakers and Heritage Language Learners",
+      "tier": "core",
+      "order": 19,
+      "gist": "Heritage speakers grew up with a home language different from the society's main one, so they bring strong everyday skills and different needs from classroom beginners.",
+      "explain": [
+        "A heritage speaker is someone raised in a home where a language other than the society's dominant one was spoken, and who speaks or at least understands it. Guadalupe Valdés's definition, written for the United States, adds that the person is to some degree bilingual in that language and English. A wider definition, associated with Joshua Fishman, counts anyone with a family or ancestral tie to a language, even with no ability in it yet.",
+        "The typical profile is uneven. Heritage speakers usually understand well, sound close to native in pronunciation, and handle family talk with ease. They have often had little schooling in the language, so reading, writing, formal vocabulary and polite registers lag. Their grammar can also differ from that of speakers raised where the language is dominant, especially in features learned late or used rarely, such as case endings or the subjunctive.",
+        "How to describe those differences is debated. Silvina Montrul and Maria Polinsky documented them in detail, and earlier work spoke of incomplete acquisition or attrition (loss after learning). Critics including Ricardo Otheguy, Tanja Kupisch and Jason Rothman argue that \"incomplete\" is a deficit label. A child who gets less input, and no schooling in the language, acquires a complete but different variety. Many researchers now prefer terms such as divergent or differential acquisition.",
+        "For teaching, the point is that heritage learners are neither beginners nor typical foreign language learners. A first-year textbook bores them and can shame the way their family speaks. Good programs offer separate heritage tracks, or differentiated work, that start from what students can do and add literacy, formal registers and knowledge about the language."
+      ],
+      "example": "Maria grew up in Los Angeles speaking Spanish with her grandmother. In Spanish 101 she understands everything the teacher says and tells stories fluently, but she writes \"aser\" for \"hacer\" and has never needed formal \"usted\" in an email. Her classmate Josh aces the spelling quiz and cannot follow a conversation. One placement test and one syllabus cannot serve them both.",
+      "whyItMatters": "Placement is advising work. A heritage speaker put in a beginner class is bored and sometimes shamed, and one put in an advanced literature class may drown in the reading. Knowing the profile helps you route students to the right course and tell them their home language is an asset.",
+      "sayIt": "You are not starting from zero and you are not behind. You already have what classroom learners work years for. A heritage track builds the reading, writing and formal side on top of that.",
+      "misconceptions": [
+        {
+          "myth": "Heritage speakers will get an easy A in a beginner class, so that is the right place for them.",
+          "reality": "They may coast on listening while the course never touches what they actually need: literacy, formal registers and confidence. Beginner classes can also teach them that their home variety is wrong."
+        },
+        {
+          "myth": "Heritage speakers speak a broken or incomplete version of the language.",
+          "reality": "Their language reflects the input and schooling they had. Many researchers now describe it as a different outcome of acquisition, not a failed one, and community varieties are legitimate ways of speaking."
+        }
+      ],
+      "terms": [
+        {
+          "term": "heritage speaker",
+          "def": "A person raised with a home language other than the society's dominant one, who has some ability in it."
+        },
+        {
+          "term": "heritage language learner",
+          "def": "A person studying a language they have a family or community connection to, whatever their current ability."
+        },
+        {
+          "term": "receptive bilingual",
+          "def": "Someone who understands a language well but speaks it little or not at all. Common among heritage speakers."
+        },
+        {
+          "term": "differential acquisition",
+          "def": "A term for heritage grammars that differ from the homeland norm because of different input, without calling them incomplete."
+        }
+      ],
+      "people": [
+        "Guadalupe Valdés",
+        "Maria Polinsky",
+        "Silvina Montrul",
+        "Joshua Fishman"
+      ],
+      "sources": [
+        {
+          "cite": "Valdés, G. (2001). Heritage language students: Profiles and possibilities. In J. K. Peyton, D. A. Ranard, & S. McGinnis (Eds.), Heritage languages in America: Preserving a national resource (pp. 37–77). Center for Applied Linguistics and Delta Systems.",
+          "year": 2001,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Polinsky, M., & Kagan, O. (2007). Heritage languages: In the 'wild' and in the classroom. Language and Linguistics Compass, 1(5), 368–395.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1749-818x.2007.00022.x"
+        },
+        {
+          "cite": "Kupisch, T., & Rothman, J. (2018). Terminology matters! Why difference is not incompleteness and how early child bilinguals are heritage speakers. International Journal of Bilingualism, 22(5), 564–582.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/1367006916654355"
+        }
+      ],
+      "prereqs": [
+        "simultaneous-sequential-bilingualism"
+      ],
+      "related": [
+        "language-attrition",
+        "language-maintenance-shift",
+        "family-language-policy",
+        "difference-not-deficit"
+      ],
+      "hawaii": "Hawaiʻi's plantation and immigration history means many local students have a family tie to Japanese, Ilokano, Korean, Chinese, Samoan or other languages, and Hawaiian is a heritage language for many Native Hawaiian students who did not grow up speaking it.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-maintenance-shift",
+      "strand": "multilingual",
+      "title": "Language Maintenance and Language Shift",
+      "tier": "core",
+      "order": 21,
+      "gist": "Language shift is a community's gradual move to a more powerful language, often within three generations, and maintenance is what keeps the home language being passed on.",
+      "explain": [
+        "Joshua Fishman defined this field in the 1960s with a plain question: when groups that speak different languages come into contact, what happens to each group's habitual language use over time? When a community keeps using its language across generations, that is maintenance. When it gradually replaces that language with another, usually the language of school, work and government, that is shift.",
+        "Among immigrant groups in the United States, shift has typically taken about three generations. The immigrant generation stays dominant in the home language. Their children grow up bilingual and usually become stronger in English. The grandchildren are often English monolinguals who may understand a few words. Indigenous communities have shifted too, often under direct pressure from schools that punished their languages.",
+        "Why do some groups hold on longer? Howard Giles, Richard Bourhis and Donald Taylor proposed ethnolinguistic vitality: a group's strength in demography (numbers, concentration, birth rate), institutional support (schools, media, religion, government) and status (economic, social and historical prestige). Higher vitality predicts maintenance. Fishman stressed one factor above the rest: whether parents and grandparents still use the language with children at home and in the neighborhood.",
+        "Shift is not simply a free choice. Families respond to real pressures, such as jobs, schooling and stigma, and many later regret the loss. The three-generation pattern is also a tendency, not a law. Large, concentrated communities with their own schools, media and steady new arrivals can maintain a language far longer."
+      ],
+      "example": "A woman leaves Ilocos Norte for Hawaiʻi and speaks Ilokano all her life. Her son speaks Ilokano with her and English everywhere else, and with his own children he uses English so they will do well in school. Her granddaughter understands a few phrases at family parties and little more. Nobody decided to give the language up. It slipped away one household decision at a time.",
+      "whyItMatters": "Many students carry this story in their own families, and some feel guilty or embarrassed about not speaking a grandparent's language. Understanding shift as a social pattern, not a personal failing, helps you talk with them and explains why heritage language courses fill a real need.",
+      "sayIt": "Not speaking your grandparents' language is not your fault or theirs. Families shift for reasons bigger than any one household, and a class is one way to pick the thread back up.",
+      "misconceptions": [
+        {
+          "myth": "Immigrants today refuse to learn English and hold on to their languages.",
+          "reality": "Research consistently finds the opposite problem. Shift to English is fast, largely complete by the third generation, and what is lost along the way is the home language."
+        },
+        {
+          "myth": "If a community loses its language, the speakers simply chose a more useful one.",
+          "reality": "Choices are made under pressure from schools, employers and stigma. Where the dominant language is the only route to education and work, \"choice\" describes the outcome poorly."
+        }
+      ],
+      "terms": [
+        {
+          "term": "language shift",
+          "def": "A community's gradual replacement of its habitual language with another over generations."
+        },
+        {
+          "term": "language maintenance",
+          "def": "Continued use of a language by a community across generations despite pressure from a more powerful language."
+        },
+        {
+          "term": "ethnolinguistic vitality",
+          "def": "A group's strength in demography, institutional support and status, which helps predict whether its language will be maintained."
+        },
+        {
+          "term": "intergenerational transmission",
+          "def": "Passing a language from parents and grandparents to children through everyday use at home."
+        }
+      ],
+      "people": [
+        "Joshua Fishman",
+        "Howard Giles",
+        "Richard Bourhis"
+      ],
+      "sources": [
+        {
+          "cite": "Fishman, J. A. (1964). Language maintenance and language shift as a field of inquiry: A definition of the field and suggestions for its further development. Linguistics, 2(9), 32–70.",
+          "year": 1964,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/ling.1964.2.9.32"
+        },
+        {
+          "cite": "Giles, H., Bourhis, R. Y., & Taylor, D. M. (1977). Towards a theory of language in ethnic group relations. In H. Giles (Ed.), Language, ethnicity and intergroup relations (pp. 307–348). Academic Press.",
+          "year": 1977,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Pauwels, A. (2016). Language maintenance and shift. Cambridge University Press.",
+          "year": 2016,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "additive-subtractive-bilingualism"
+      ],
+      "related": [
+        "gids-reversing-language-shift",
+        "heritage-language-learners",
+        "family-language-policy",
+        "language-attitudes-prestige"
+      ],
+      "hawaii": "Hawaiʻi shows both sides. Across the twentieth century, families who spoke Hawaiian and immigrant languages such as Japanese, Ilokano and Portuguese shifted toward English and Pidgin, while Hawaiian is now the site of one of the best-known efforts to reverse a shift.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-endangerment",
+      "strand": "multilingual",
+      "title": "Language Endangerment",
+      "tier": "core",
+      "order": 22,
+      "gist": "A language is endangered when children stop learning it, and a large share of the world's roughly 7,000 languages are in that position today.",
+      "explain": [
+        "A language does not need to have few speakers to be in danger. The key question is whether children are still learning it at home. A language spoken only by adults is called moribund: it will fall silent when they do unless something changes. By that test a large share of the world's roughly 7,000 languages are at risk, and most of them are spoken by small Indigenous communities.",
+        "The issue reached the wider field in 1992, when the journal Language published a set of papers organized by Ken Hale. In it Michael Krauss warned that, at the rate things were going, the coming century could see the death or doom of 90 percent of languages. Later surveys are more cautious. Ethnologue, a standard catalog, currently classes about 45 percent of living languages as endangered. No serious estimate is small.",
+        "Languages rarely vanish because speakers freely prefer another. The usual causes are colonization, loss of land, schools that punished children for speaking their language, and economies that reward only the dominant one. This is why many scholars and communities avoid the words death and extinction, which make the loss sound natural. They speak of languages being silenced, and of languages with no current speakers as sleeping or dormant.",
+        "What is lost is more than words. Each language holds a community's knowledge of place, plants, kinship and history, and its verbal art, and for linguists each one is evidence of what human language can be. For the community the stakes are identity and wellbeing, which is why the response has moved from documenting languages for science toward supporting speakers who want to keep or reclaim them."
+      ],
+      "example": "Picture a village language with 800 speakers, every one of them over fifty. Parents stopped using it with children a generation ago, after a boarding school punished them for speaking it. On paper 800 sounds healthy. In practice no child is learning it, so it is moribund. A neighboring language with only 300 speakers of all ages, used in every home, is in far better shape.",
+      "whyItMatters": "Endangerment is why documentation and revitalization exist as career paths, and why Hawaiian-medium education matters beyond Hawaiʻi. It also gives you a clear answer when a student asks why anyone should care about small languages: the loss was imposed, and communities are working to undo it.",
+      "sayIt": "A language is in trouble when kids stop learning it, not when the number of speakers looks small. And languages do not just fade away. Most were pushed out, which is why people are working to bring them back.",
+      "misconceptions": [
+        {
+          "myth": "Languages die out naturally because speakers choose more useful ones.",
+          "reality": "Most endangered languages were pushed aside by colonization, punitive schooling and economic pressure. Speakers adapted to survive. Calling that a free choice hides the cause."
+        },
+        {
+          "myth": "The number of speakers tells you how safe a language is.",
+          "reality": "Transmission matters more. A language with thousands of elderly speakers and no child learners is in greater danger than a small language that every child in the community still learns at home."
+        }
+      ],
+      "terms": [
+        {
+          "term": "endangered language",
+          "def": "A language at risk of falling out of use because fewer children are learning it."
+        },
+        {
+          "term": "moribund",
+          "def": "Describes a language that children are no longer learning as a mother tongue."
+        },
+        {
+          "term": "sleeping language",
+          "def": "A language with no current first-language speakers that a community may reawaken from records. Many prefer it to \"extinct.\""
+        },
+        {
+          "term": "language vitality",
+          "def": "How strongly a language is being used and passed on, judged by factors such as transmission to children and the settings where it is used."
+        }
+      ],
+      "people": [
+        "Michael Krauss",
+        "Ken Hale"
+      ],
+      "sources": [
+        {
+          "cite": "Hale, K., Krauss, M., Watahomigie, L. J., Yamamoto, A. Y., Craig, C., Jeanne, L. M., & England, N. C. (1992). Endangered languages. Language, 68(1), 1–42.",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.1353/lan.1992.0052"
+        },
+        {
+          "cite": "Krauss, M. (1992). The world's languages in crisis. Language, 68(1), 4–10.",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.1353/lan.1992.0075"
+        },
+        {
+          "cite": "Crystal, D. (2000). Language death. Cambridge University Press.",
+          "year": 2000,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-maintenance-shift"
+      ],
+      "related": [
+        "language-documentation-conservation",
+        "gids-reversing-language-shift",
+        "linguistic-human-rights",
+        "language-revitalization-approaches"
+      ],
+      "hawaii": "Hawaiian is a widely cited case. Within a few generations of being removed from schools it had very few child speakers, and it is now one of the best-known examples of a community reversing that course.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-revitalization-approaches",
+      "strand": "multilingual",
+      "title": "Language Revitalization and Reclamation Approaches",
+      "tier": "core",
+      "order": 24,
+      "gist": "Communities bring languages back by creating new speakers through language nests, immersion schools, mentor pairings with elders, and reclamation from archived records.",
+      "explain": [
+        "Revitalization means reversing a language's decline by creating new speakers and new places to use the language. The method depends on who still speaks it. Where grandparents are fluent but parents are not, the language nest fits. Fluent elders care for preschool children entirely in the language, so the children hear it the way a first language is heard. The model began with the Māori Kōhanga Reo in the early 1980s.",
+        "Nests lead naturally to immersion schools, where all subjects are taught through the language so that children keep growing in it. Where only a handful of elderly speakers remain, the Master-Apprentice program developed in California with Leanne Hinton pairs one elder with one committed adult learner. They spend many hours a week together doing everyday things, such as cooking or driving, using only the language.",
+        "Some languages have no living speakers at all. Their communities work from documentation: old wordlists, recordings, letters and linguists' field notes. The Myaamia (Miami) language was brought back into homes and classrooms this way. Wesley Leonard, a Miami linguist, calls such languages sleeping, not extinct, and prefers the word reclamation: a community-led effort to claim its right to speak its language and to set its own goals for it.",
+        "No method works alone. Programs need teachers, materials, new vocabulary for modern life, and above all homes where the language is used again. There is also a real debate about the target. Learners inevitably speak somewhat differently from the last traditional speakers. Some argue for holding to the elders' speech, others that a living language must be allowed to change in the mouths of its new speakers."
+      ],
+      "example": "Picture a tribe in northern California with one fluent elder, aged 84. A school is impossible. So a 30-year-old learner spends many hours every week with her: making breakfast, sorting acorns, driving to town, all in the language, with no English and no grammar lessons. After three years the learner can hold long conversations and begins teaching children. One speaker has become several.",
+      "whyItMatters": "Revitalization is a real career path for Second Language Studies graduates: immersion teaching, curriculum and materials writing, teacher training, program evaluation. It draws directly on what the field knows about immersion, adult language learning and assessment, so it shows students where their coursework can lead.",
+      "sayIt": "Bringing a language back means making new speakers. Depending on who still speaks it, that might be a preschool run by elders, an immersion school, one elder mentoring one adult, or rebuilding from old records.",
+      "misconceptions": [
+        {
+          "myth": "Once the last native speaker dies, the language is gone for good.",
+          "reality": "If records exist, a community can learn from them and use the language again. Myaamia had no speakers and is now used in families and taught to young people."
+        },
+        {
+          "myth": "Teaching a language as a school subject is enough to save it.",
+          "reality": "A class a few hours a week rarely produces speakers. Revitalization that works creates immersion, where the language is the medium of daily life, and gets it back into homes."
+        }
+      ],
+      "terms": [
+        {
+          "term": "language nest",
+          "def": "A preschool where fluent speakers, often elders, care for young children entirely in the endangered language."
+        },
+        {
+          "term": "Master-Apprentice program",
+          "def": "One-on-one immersion that pairs a fluent elder with an adult learner through shared everyday activities in the language."
+        },
+        {
+          "term": "language reclamation",
+          "def": "As Wesley Leonard defines it, a community-led effort to claim the right to speak a language and to set its own goals for it."
+        },
+        {
+          "term": "sleeping language",
+          "def": "A language with no living speakers that can be reawakened from documentation."
+        }
+      ],
+      "people": [
+        "Leanne Hinton",
+        "Ken Hale",
+        "Wesley Leonard"
+      ],
+      "sources": [
+        {
+          "cite": "Hinton, L., & Hale, K. (Eds.). (2001). The green book of language revitalization in practice. Academic Press.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Leonard, W. Y. (2012). Reframing language reclamation programmes for everybody's empowerment. Gender and Language, 6(2), 339–367.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1558/genl.v6i2.339"
+        },
+        {
+          "cite": "Hinton, L., Huss, L., & Roche, G. (Eds.). (2018). The Routledge handbook of language revitalization. Routledge.",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315561271"
+        }
+      ],
+      "prereqs": [
+        "language-endangerment"
+      ],
+      "related": [
+        "hawaiian-language-revitalization",
+        "new-speakers",
+        "immersion-education",
+        "technology-for-language-revitalization"
+      ],
+      "hawaii": "The Hawaiian Pūnana Leo preschools, opened in the 1980s and named in honor of the Māori Kōhanga Reo, are among the best-known language nests in the world and a model that many other Indigenous communities have studied.",
+      "confidence": "high"
+    },
+    {
+      "id": "hawaiian-language-revitalization",
+      "strand": "multilingual",
+      "title": "Hawaiian Language Revitalization",
+      "aka": [
+        "ʻŌlelo Hawaiʻi revitalization"
+      ],
+      "tier": "core",
+      "order": 25,
+      "gist": "After a century of English-only schooling nearly ended it, families rebuilt Hawaiian through Pūnana Leo preschools and Kaiapuni immersion schools, from preschool to the doctorate.",
+      "explain": [
+        "In the nineteenth-century Hawaiian Kingdom, ʻŌlelo Hawaiʻi was the language of government, newspapers and a large school system. After the overthrow of the kingdom, an 1896 law of the Republic of Hawaiʻi made English the only medium of instruction in public and private schools. Children were punished for speaking Hawaiian, families turned to English or Pidgin, and by the early 1980s very few children outside the small Niʻihau community were growing up with the language.",
+        "The turn came out of the Hawaiian cultural renaissance of the 1970s. In 1978 a constitutional amendment, proposed by that year's convention and approved by voters, made Hawaiian an official language of the state alongside English. In 1983 a group of Hawaiian language educators, among them Larry Kimura, Kauanoe Kamanā and William (Pila) Wilson, founded the ʻAha Pūnana Leo. Inspired by the Māori Kōhanga Reo, they opened the first Pūnana Leo (nest of voices) preschool in Kekaha, Kauaʻi, in 1984.",
+        "The preschools at first faced legal barriers. Families lobbied the legislature, which in 1986 lifted the ninety-year ban on Hawaiian as a medium of instruction. In 1987 the Department of Education began Hawaiian immersion classes in public schools. The program is now called Ka Papahana Kaiapuni, and its schools are known as Kula Kaiapuni. In 1999 the first Kaiapuni students graduated from high school, the first in over a century to be schooled through Hawaiian.",
+        "Today Hawaiian-medium education runs from infant programs to university degrees, including a master's and a doctorate at the University of Hawaiʻi at Hilo's college of Hawaiian language. Challenges remain: enough teachers, materials, new vocabulary, and Hawaiian in more homes. People also discuss how the Hawaiian of new second language speakers relates to that of elders and the Niʻihau community. Sam L. Noʻeau Warner argued that such decisions belong to Hawaiians themselves."
+      ],
+      "example": "Picture a family in Hilo. The grandmother was scolded at school for speaking Hawaiian and raised her children in English. Her daughter learned Hawaiian in college, as a second language. Her grandson attended a Pūnana Leo at age three, then a Kaiapuni school, and now studies in Hawaiian at university and speaks it with his own baby. In three generations the direction of language shift has turned around.",
+      "whyItMatters": "This is the local story every Second Language Studies student in Hawaiʻi should know, and one the wider field treats as a leading model of Indigenous language revitalization. It connects coursework on immersion, bilingual education and language policy to schools down the road and to careers in Hawaiian-medium education.",
+      "sayIt": "Hawaiian was nearly lost because schools were made English-only. Families brought it back by starting preschools and then whole schools taught in Hawaiian. It is one of the best-known language revivals in the world.",
+      "misconceptions": [
+        {
+          "myth": "Hawaiian faded because Hawaiians lost interest in speaking it.",
+          "reality": "An 1896 law removed Hawaiian from schools as a medium of instruction, and children were punished for speaking it. Families shifted under that pressure. The revival was led by Hawaiian families and educators themselves."
+        },
+        {
+          "myth": "Hawaiian immersion students fall behind in English.",
+          "reality": "Kaiapuni schools aim for graduates proficient in both official languages of the state, and English is taught as a subject. Immersion research generally finds that the societal language develops well, since it surrounds children outside school."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Pūnana Leo",
+          "def": "\"Nest of voices.\" Hawaiian-medium preschools run by the nonprofit ʻAha Pūnana Leo, inspired by the Māori Kōhanga Reo."
+        },
+        {
+          "term": "Kula Kaiapuni",
+          "def": "Hawaiian language immersion schools, where subjects are taught through Hawaiian. The public school program is Ka Papahana Kaiapuni."
+        },
+        {
+          "term": "Kōhanga Reo",
+          "def": "The Māori language nest preschools of Aotearoa New Zealand, which inspired the Pūnana Leo."
+        },
+        {
+          "term": "Hawaiian-medium education",
+          "def": "Schooling in which Hawaiian is the language of instruction for all subjects, not only a subject of study."
+        }
+      ],
+      "people": [
+        "Larry Kimura",
+        "William H. Wilson",
+        "Kauanoe Kamanā",
+        "Sam L. Noʻeau Warner"
+      ],
+      "sources": [
+        {
+          "cite": "Wilson, W. H., & Kamanā, K. (2001). \"Mai loko mai o ka ʻiʻini: Proceeding from a dream\": The ʻAha Pūnana Leo connection in Hawaiian language revitalization. In L. Hinton & K. Hale (Eds.), The green book of language revitalization in practice (pp. 147–176). Academic Press.",
+          "year": 2001,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/B978-012349353-8/50020-0"
+        },
+        {
+          "cite": "Warner, S. L. N. (2001). The movement to revitalize Hawaiian language and culture. In L. Hinton & K. Hale (Eds.), The green book of language revitalization in practice. Academic Press.",
+          "year": 2001,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/B978-012349353-8/50019-4"
+        },
+        {
+          "cite": "Warner, S. L. N. (1999). \"Kuleana\": The right, responsibility, and authority of indigenous peoples to speak and make decisions for themselves in language and cultural revitalization. Anthropology & Education Quarterly, 30(1), 68–93.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1525/aeq.1999.30.1.68"
+        }
+      ],
+      "prereqs": [
+        "language-revitalization-approaches"
+      ],
+      "related": [
+        "immersion-education",
+        "indigenous-language-rights-policy",
+        "new-speakers",
+        "pidgin-in-hawaii-schools"
+      ],
+      "hawaii": "This is Hawaiʻi's own story. The first Pūnana Leo opened in Kekaha, Kauaʻi, in 1984, and the first public Kaiapuni classes began in 1987 at Keaukaha Elementary in Hilo and Waiau Elementary in Pearl City.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "monolingual-bias-multicompetence--1",
+      "concept": "monolingual-bias-multicompetence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I have studied Japanese for six years and I still do not sound native, so I have failed.\" Use the idea of multicompetence to respond.",
+      "answer": "Sounding like a monolingual native speaker is the wrong yardstick. The student now has two languages in one mind, which is a different kind of knowledge from a monolingual's, not a faulty copy of it. The fair question is how well they can use Japanese for what they need, alongside their other languages.",
+      "points": [
+        "The monolingual native speaker is the wrong comparison",
+        "Two languages in one mind form a connected system that differs from a monolingual's",
+        "Success means being an effective L2 user, not passing as native"
+      ]
+    },
+    {
+      "id": "monolingual-bias-multicompetence--2",
+      "concept": "monolingual-bias-multicompetence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher tests adult learners of Spanish on a grammar task and reports that they \"fail to reach native levels\" because their scores differ from those of monolinguals in Madrid. Which criticism does the multilingual turn make of this design?",
+      "choices": [
+        "The learners needed more years of exposure before they were tested at all",
+        "The fair comparison group is skilled bilinguals, not one-language speakers",
+        "The task should have measured implicit knowledge and not explicit rules",
+        "The learners were past the critical period, so comparing them is pointless"
+      ],
+      "answer": 1,
+      "why": "The multilingual turn objects to the baseline itself. Any bilingual differs from a monolingual, so the difference shows bilingualism, not failure. The other choices raise exposure, implicit knowledge and age, which are real topics but leave the monolingual yardstick in place."
+    },
+    {
+      "id": "monolingual-bias-multicompetence--3",
+      "concept": "monolingual-bias-multicompetence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Multicompetence holds that a person's first language stays unchanged while a second language is added beside it.",
+      "answer": false,
+      "why": "Cook's point is that the languages share one mind and affect each other. Learning a second language subtly changes how people use and process their first, which is why a bilingual is not two monolinguals in one person."
+    },
+    {
+      "id": "monolingual-bias-multicompetence--4",
+      "concept": "monolingual-bias-multicompetence",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Vivian Cook's term for knowledge of more than one language in the same mind is ___.",
+      "answers": [
+        "multicompetence",
+        "multi-competence",
+        "multi competence"
+      ],
+      "why": "Multicompetence treats the bilingual mind as one connected system to be explained in its own right. It is the positive alternative to the monolingual bias."
+    },
+    {
+      "id": "translanguaging--1",
+      "concept": "translanguaging",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "The word \"translanguaging\" refers to two different things. Explain both, and say where the term came from.",
+      "answer": "It began in Welsh bilingual classrooms, where Cen Williams used it for planned lessons with input in one language and output in the other. García and Li Wei extended it into a theory that bilinguals have one integrated repertoire, not two separate systems. So it names both a pedagogy and a claim about the bilingual mind.",
+      "points": [
+        "Origin in Welsh bilingual education with Cen Williams",
+        "A theory: one integrated linguistic repertoire",
+        "A pedagogy: planned use of all a student's languages for learning"
+      ]
+    },
+    {
+      "id": "translanguaging--2",
+      "concept": "translanguaging",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Basque-medium school is considering letting students use Spanish freely in every lesson, citing translanguaging. Which caution from the research is most relevant to this decision?",
+      "choices": [
+        "Mixing languages confuses students and slows their thinking in every subject",
+        "Students past the critical period cannot benefit from using two languages",
+        "The weaker language may need protected space when the other dominates society",
+        "Translanguaging was designed only for English learners in American schools"
+      ],
+      "answer": 2,
+      "why": "Scholars of minority languages warn that when one language is far more powerful, open mixing can let it take over the space the weaker one needs. The first choice is an old myth about bilingual confusion, and translanguaging itself began in Wales, not the United States."
+    },
+    {
+      "id": "translanguaging--3",
+      "concept": "translanguaging",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to García and Li Wei, a bilingual's mind holds two separate language systems, and translanguaging is the act of moving between them.",
+      "answer": false,
+      "why": "That describes the code-switching view. García and Li Wei argue for one integrated repertoire from which speakers select. Whether the mind really has one system or two interacting ones is exactly what critics such as MacSwan dispute."
+    },
+    {
+      "id": "translanguaging--4",
+      "concept": "translanguaging",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to the idea it names.",
+      "pairs": [
+        [
+          "Code-switching",
+          "Alternating between two language systems in one conversation"
+        ],
+        [
+          "Translanguaging as theory",
+          "Selecting from one integrated repertoire"
+        ],
+        [
+          "Translanguaging as pedagogy",
+          "Planned use of all a student's languages for learning"
+        ],
+        [
+          "Named language",
+          "A socially labeled language, such as English or Welsh"
+        ]
+      ],
+      "why": "The first two describe the same behavior from different viewpoints: two systems or one repertoire. The pedagogy is a deliberate classroom design. A named language is a social and political category, which the theory separates from how the mind is organized."
+    },
+    {
+      "id": "translanguaging--5",
+      "concept": "translanguaging",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which statement best describes Jeff MacSwan's critique of translanguaging theory?",
+      "choices": [
+        "He supports the pedagogy but argues bilinguals have distinct, interacting grammars",
+        "He rejects any use of home languages in class as harmful to learning English",
+        "He argues translanguaging is simply the grammar-translation method renamed",
+        "He claims the idea fits only Welsh schools and cannot travel to other settings"
+      ],
+      "answer": 0,
+      "why": "MacSwan's disagreement is with the claim of a single undivided system, not with using students' languages in class. The trap is assuming that anyone who criticizes the theory must oppose multilingual teaching."
+    },
+    {
+      "id": "heritage-language-learners--1",
+      "concept": "heritage-language-learners",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A heritage speaker of Korean and a classroom learner with three years of Korean both test into \"intermediate.\" Describe how their strengths and gaps are likely to differ.",
+      "answer": "The heritage speaker probably understands fast speech, sounds close to native and handles family conversation easily, but has gaps in reading, writing, formal vocabulary and polite registers. The classroom learner likely knows the writing system, spelling and textbook grammar, but struggles to follow natural conversation or speak fluently. The same score hides opposite profiles.",
+      "points": [
+        "Heritage speaker: strong listening, pronunciation and everyday speech",
+        "Heritage speaker: weaker literacy and formal register",
+        "Classroom learner: stronger literacy and explicit grammar, weaker real-time conversation"
+      ]
+    },
+    {
+      "id": "heritage-language-learners--2",
+      "concept": "heritage-language-learners",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Vietnamese American student speaks Vietnamese at home but cannot read it. The department offers a beginner course, a heritage track and an advanced literature seminar. Which advice fits the research best?",
+      "choices": [
+        "The beginner course, since she cannot read and has to start from the alphabet",
+        "The literature seminar, since her fluent speech shows advanced proficiency",
+        "The heritage track, since it builds literacy on her existing spoken ability",
+        "No course at all, since home speakers have already acquired the language"
+      ],
+      "answer": 2,
+      "why": "Heritage tracks start from what the student can already do and add literacy and formal registers. The beginner course wastes her listening and speaking, the seminar assumes reading she does not have, and skipping instruction ignores real gaps."
+    },
+    {
+      "id": "heritage-language-learners--3",
+      "concept": "heritage-language-learners",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Heritage speakers typically have stronger reading and writing than listening and speaking in their home language.",
+      "answer": false,
+      "why": "It is the reverse. They learned the language by ear at home, usually with little schooling in it, so listening and everyday speech are strong while literacy and formal registers lag. Classroom learners tend to show the opposite pattern."
+    },
+    {
+      "id": "heritage-language-learners--4",
+      "concept": "heritage-language-learners",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why do critics object to the label \"incomplete acquisition\" for heritage speakers' grammar?",
+      "choices": [
+        "It ignores that heritage speakers always lose the language in adulthood",
+        "It assumes heritage speakers learned the language only in a classroom",
+        "It overlooks that heritage speakers match homeland speakers in every way",
+        "It treats a different outcome of different input as a failure to finish"
+      ],
+      "answer": 3,
+      "why": "Critics accept that heritage grammars differ. Their objection is to the deficit framing: a child with less input and no schooling in the language acquires a complete system that is simply different. The third choice overcorrects by denying any difference."
+    },
+    {
+      "id": "heritage-language-learners--5",
+      "concept": "heritage-language-learners",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A person who understands their family's language well but rarely speaks it is called a ___ bilingual.",
+      "answers": [
+        "receptive",
+        "passive"
+      ],
+      "why": "Receptive bilinguals have real knowledge of the language even if they do not speak it. It is a common heritage profile and a strong starting point for a class."
+    },
+    {
+      "id": "language-maintenance-shift--1",
+      "concept": "language-maintenance-shift",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Name the three components of ethnolinguistic vitality and explain how each helps a community keep its language.",
+      "answer": "Demography: enough speakers, living close together, means daily chances to use the language. Institutional support: schools, media, religious and government services give the language public roles. Status: economic, social and historical prestige makes the language worth passing on. The stronger a group is on all three, the more likely maintenance becomes.",
+      "points": [
+        "Demography: numbers and concentration",
+        "Institutional support: schools, media, religion, government",
+        "Status: prestige of the group and its language",
+        "Higher vitality predicts maintenance"
+      ]
+    },
+    {
+      "id": "language-maintenance-shift--2",
+      "concept": "language-maintenance-shift",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two immigrant communities arrive in the same decade. Group A is small and scattered across a large city. Group B is large, lives in one district, runs weekend schools, a radio station and a temple, and keeps receiving newcomers. Which prediction fits the research?",
+      "choices": [
+        "Group A maintains longer, since being scattered protects each family's habits",
+        "Both shift at the same rate, since the three-generation pattern is a fixed law",
+        "Neither shifts, since adults keep the language they learned in childhood",
+        "Group B maintains longer, since its numbers and institutions give higher vitality"
+      ],
+      "answer": 3,
+      "why": "Group B is strong in demography and institutional support, two parts of ethnolinguistic vitality, and new arrivals keep renewing the speaker base. The three-generation pattern is a tendency, not a law, and shift is about what children learn, not what adults forget."
+    },
+    {
+      "id": "language-maintenance-shift--3",
+      "concept": "language-maintenance-shift",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the typical three-generation pattern of immigrant language shift in order, from first to last.",
+      "sequence": [
+        "Immigrant generation: dominant in the home language",
+        "Second generation: bilingual, stronger in the societal language",
+        "Third generation: mostly monolingual in the societal language"
+      ],
+      "why": "The bilingual middle generation is the hinge. When those bilingual parents use mainly the societal language with their own children, transmission stops and the shift is complete."
+    },
+    {
+      "id": "language-maintenance-shift--4",
+      "concept": "language-maintenance-shift",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "For Fishman, the most important sign that a language is being maintained is that it is taught as a subject in school.",
+      "answer": false,
+      "why": "Fishman put intergenerational transmission first: parents and grandparents using the language with children at home and in the neighborhood. School classes help, but they rarely make up for a language that is no longer spoken at home."
+    },
+    {
+      "id": "language-endangerment--1",
+      "concept": "language-endangerment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why is the number of speakers a poor guide to whether a language is endangered? What is a better indicator?",
+      "answer": "A count says nothing about the future. If all the speakers are older adults, the language will fall silent with them however many there are. The better indicator is whether children are still learning the language at home. A small language that every child learns is safer than a large one that none do.",
+      "points": [
+        "Speaker counts hide the age of the speakers",
+        "The key test is whether children are learning it",
+        "A language with no child learners is moribund"
+      ]
+    },
+    {
+      "id": "language-endangerment--2",
+      "concept": "language-endangerment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A news story says a small Indigenous language \"died out naturally as young people chose English.\" Which response best reflects how the field understands language loss?",
+      "choices": [
+        "It hides the cause, since loss usually follows colonization and punitive schooling",
+        "It is fair, since speakers weigh costs and benefits and languages compete freely",
+        "It is wrong, since a language cannot be lost once it has been written down",
+        "It overstates things, since any language with living elders is still safe"
+      ],
+      "answer": 0,
+      "why": "Words like \"naturally\" and \"chose\" erase the pressure that produced the shift. Writing a language down does not keep it spoken, and a language with only elderly speakers is moribund, not safe."
+    },
+    {
+      "id": "language-endangerment--3",
+      "concept": "language-endangerment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A language with 5,000 speakers is always safer than a language with 500 speakers.",
+      "answer": false,
+      "why": "Safety depends on transmission. If the 5,000 are all elderly and the 500 include every child in the community, the smaller language has the better future. Raw counts are the classic trap."
+    },
+    {
+      "id": "language-endangerment--4",
+      "concept": "language-endangerment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A language that children are no longer learning as a mother tongue is described as ___.",
+      "answers": [
+        "moribund"
+      ],
+      "why": "Moribund languages still have speakers, sometimes many, but no new generation of them. The term marks the point where a language will fall silent unless transmission restarts."
+    },
+    {
+      "id": "language-revitalization-approaches--1",
+      "concept": "language-revitalization-approaches",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does the right revitalization method depend on who still speaks the language? Give two examples of matching a method to a situation.",
+      "answer": "Each method needs a different kind of speaker base. If grandparents are fluent and parents are not, a language nest lets elders raise preschoolers in the language. If only a few elderly speakers remain, Master-Apprentice pairing gets the most from each one by immersing a committed adult. If no speakers remain, the community reclaims the language from documentation.",
+      "points": [
+        "Methods depend on how many speakers remain and how old they are",
+        "Language nest: fluent elders plus young children",
+        "Master-Apprentice: very few elders, committed adult learners",
+        "No speakers: reclamation from records"
+      ]
+    },
+    {
+      "id": "language-revitalization-approaches--2",
+      "concept": "language-revitalization-approaches",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A community has three fluent speakers, all in their eighties, and a dozen adults eager to learn. There are no children's programs and no trained teachers. Which first step fits best?",
+      "choices": [
+        "Open a full immersion school with the three elders as its classroom teachers",
+        "Wait for linguists to finish a full grammar before anyone tries to learn it",
+        "Pair each elder with committed adults for regular one-on-one immersion",
+        "Add a weekly language class to the local high school's list of electives"
+      ],
+      "answer": 2,
+      "why": "With so few elderly speakers, the urgent job is to create new adult speakers who can later teach, which is what Master-Apprentice pairing does. Three elders cannot staff a school, a weekly class rarely produces speakers, and waiting wastes the time the elders have."
+    },
+    {
+      "id": "language-revitalization-approaches--3",
+      "concept": "language-revitalization-approaches",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each situation to the approach best suited to it.",
+      "pairs": [
+        [
+          "Fluent grandparents, non-speaking parents, young children",
+          "Language nest"
+        ],
+        [
+          "A few elderly speakers and motivated adults",
+          "Master-Apprentice pairing"
+        ],
+        [
+          "No living speakers, but archives of recordings and notes",
+          "Reclamation from documentation"
+        ],
+        [
+          "Children leaving a language nest at age five",
+          "Immersion school"
+        ]
+      ],
+      "why": "The approaches form a toolkit, not a ranking. Each one fits a different speaker base, and successful programs usually chain them, for example nests feeding immersion schools."
+    },
+    {
+      "id": "language-revitalization-approaches--4",
+      "concept": "language-revitalization-approaches",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A language with no living speakers cannot be revived, because nobody is left to teach it.",
+      "answer": false,
+      "why": "Communities have reawakened sleeping languages from wordlists, recordings and field notes, as the Myaamia case shows. That is why many people avoid the word \"extinct,\" which suggests the loss is final."
+    },
+    {
+      "id": "hawaiian-language-revitalization--1",
+      "concept": "hawaiian-language-revitalization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain how Hawaiian came close to being lost, and the main steps by which Hawaiian-medium education was rebuilt.",
+      "answer": "An 1896 law made English the only medium of instruction, children were punished for speaking Hawaiian, and families shifted until few children learned it. In the 1980s Hawaiian educators and families opened Pūnana Leo language nest preschools, inspired by the Māori Kōhanga Reo. They got the ban lifted, public Kaiapuni immersion schools followed, and the system now reaches university level.",
+      "points": [
+        "English-only schooling law and punishment caused the shift",
+        "Pūnana Leo preschools, inspired by Kōhanga Reo, restarted child speakers",
+        "Families lobbied to lift the ban on Hawaiian-medium instruction",
+        "Kaiapuni immersion schools and university programs extended it upward"
+      ]
+    },
+    {
+      "id": "hawaiian-language-revitalization--2",
+      "concept": "hawaiian-language-revitalization",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these steps in the history of Hawaiian in order, from earliest to latest.",
+      "sequence": [
+        "English becomes the only medium of instruction in schools",
+        "Hawaiian becomes an official language of the state",
+        "The first Pūnana Leo preschool opens",
+        "The ban on Hawaiian-medium instruction is lifted",
+        "Immersion classes begin in public schools"
+      ],
+      "why": "The order shows the logic of the movement. Official status alone changed little in classrooms. Families opened preschools first, then changed the law, and only then could public schools teach through Hawaiian."
+    },
+    {
+      "id": "hawaiian-language-revitalization--3",
+      "concept": "hawaiian-language-revitalization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A visitor from a community whose language is spoken mostly by elders asks what the Hawaiian case teaches. Which lesson best fits the history?",
+      "choices": [
+        "Begin with a required high school class, since teenagers learn fastest",
+        "Begin with young children in immersion, then build schooling upward with them",
+        "Begin with a complete dictionary and grammar before opening any program",
+        "Begin by winning official status, since law alone brings the language back"
+      ],
+      "answer": 1,
+      "why": "The Pūnana Leo started with preschoolers hearing only Hawaiian, and the schools grew a grade at a time as those children got older. Official status came years earlier without restoring child speakers, and a subject class rarely produces them."
+    },
+    {
+      "id": "hawaiian-language-revitalization--4",
+      "concept": "hawaiian-language-revitalization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Hawaiian declined in the twentieth century mainly because Hawaiian families lost interest in the language.",
+      "answer": false,
+      "why": "The decline followed a law that removed Hawaiian as a medium of schooling and the punishment of children who spoke it. Families shifted under pressure, and Hawaiian families and educators later led the revival."
+    },
+    {
+      "id": "hawaiian-language-revitalization--5",
+      "concept": "hawaiian-language-revitalization",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each name to what it refers to.",
+      "pairs": [
+        [
+          "Pūnana Leo",
+          "Hawaiian-medium preschools, the \"nest of voices\""
+        ],
+        [
+          "Kula Kaiapuni",
+          "Hawaiian immersion schools, including public programs"
+        ],
+        [
+          "Kōhanga Reo",
+          "Māori language nests that inspired the Hawaiian model"
+        ],
+        [
+          "ʻAha Pūnana Leo",
+          "The nonprofit organization that runs the preschools"
+        ]
+      ],
+      "why": "Pūnana Leo are the preschools and ʻAha Pūnana Leo is the organization behind them. Kula Kaiapuni carry immersion on through the school years. Kōhanga Reo is the Māori model that came first."
+    }
+  ]
+}
