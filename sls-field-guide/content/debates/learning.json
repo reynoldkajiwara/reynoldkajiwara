@@ -1,0 +1,175 @@
+[
+  {
+    "id": "debate-interface-explicit-implicit",
+    "strand": "learning",
+    "question": "Can explicitly learned rules turn into the implicit knowledge needed for fluent, spontaneous use?",
+    "stakes": "Much classroom time goes to explaining and practicing rules. If that knowledge never feeds spontaneous speech, the time is largely wasted. If it does, the student who knows a rule but cannot use it needs a different kind of practice, not less grammar.",
+    "positions": [
+      {
+        "label": "No interface",
+        "claim": "Consciously learned rules and unconsciously acquired competence are separate systems. Learned knowledge can edit what you say when you have time and are thinking about form, but it never becomes the system that produces fluent speech. Only understanding messages builds that.",
+        "evidence": "Learners who can state a rule, such as the English third person -s, go on missing it in conversation for years. Instruction does not seem to change the order in which structures emerge. Neurolinguistic work adds that knowing about language (declarative memory) and using it automatically (procedural memory) draw on different brain systems.",
+        "voices": ["Stephen Krashen", "Michel Paradis"]
+      },
+      {
+        "label": "Strong interface",
+        "claim": "Language is a skill like any other. Knowledge that starts as an explicit rule can, through a lot of meaningful practice, become fast and effortless enough to do the job of implicit knowledge. Explanation followed by the right practice is a legitimate route to fluency.",
+        "evidence": "DeKeyser taught adults the rules of a miniature language, then had them practice for weeks. Speed and accuracy improved along the same curve seen in other skills, and mostly for the skill practiced: comprehension practice helped comprehension, production practice helped production. Meta-analyses also find that explicit instruction produces large and lasting gains.",
+        "voices": ["Robert DeKeyser"]
+      },
+      {
+        "label": "Weak interface",
+        "claim": "Explicit knowledge does not turn into implicit knowledge, but it helps it grow. Knowing a rule makes learners more likely to notice the form in what they hear and to notice their own errors, and that noticing feeds the slow, implicit learning that fluent use depends on.",
+        "evidence": "Tests designed to tap the two kinds of knowledge separately show they are distinct but related. Instruction speeds learners through developmental stages without letting them skip any, which fits an indirect effect. Research on attention shows that adults often overlook hard-to-hear, redundant forms until something points them out.",
+        "voices": ["Rod Ellis", "Nick Ellis"]
+      }
+    ],
+    "whereItStands": "Few researchers now hold the strict no-interface view, because instruction studies keep showing that explicit teaching helps, including on freer speaking and writing tasks. Some version of the weak interface is probably the most common position. What stays open is measurement: tests of \"implicit\" knowledge may really pick up fast, automatized explicit knowledge. Recent longitudinal work finds explicit knowledge predicting later implicit knowledge, but nobody has cleanly shown one becoming the other.",
+    "reflect": "A student aces every quiz on Japanese particles and still drops them in conversation. Would you tell her to keep the rules and get far more speaking practice, or to set them aside and read and listen more? Why?",
+    "concepts": ["implicit-explicit-knowledge", "monitor-model", "skill-acquisition-theory", "noticing-hypothesis", "instructed-sla-effectiveness", "developmental-sequences"],
+    "sources": [
+      { "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon.", "year": 1982, "kind": "book" },
+      { "cite": "DeKeyser, R. M. (1997). Beyond explicit rule learning: Automatizing second language morphosyntax. Studies in Second Language Acquisition, 19(2), 195–221.", "year": 1997, "kind": "article" },
+      { "cite": "Ellis, N. C. (2005). At the interface: Dynamic interactions of explicit and implicit language knowledge. Studies in Second Language Acquisition, 27(2), 305–352.", "year": 2005, "kind": "article" },
+      { "cite": "Ellis, R. (2005). Measuring implicit and explicit knowledge of a second language: A psychometric study. Studies in Second Language Acquisition, 27(2), 141–172.", "year": 2005, "kind": "article" },
+      { "cite": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308.", "year": 2010, "kind": "article" },
+      { "cite": "Suzuki, Y., & DeKeyser, R. (2017). The interface of explicit and implicit knowledge in a second language: Insights from individual differences in cognitive aptitudes. Language Learning, 67(4), 747–790.", "year": 2017, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-nature-vs-usage",
+    "strand": "learning",
+    "question": "Does language learning depend on an innate, language-specific endowment, or does it emerge from general learning mechanisms working on input?",
+    "stakes": "The answer decides what teachers think they are working with. If learners carry a built-in grammar, input mainly triggers it. If grammar is built from experience, then the amount, frequency and quality of the language learners meet is the whole game, and course design matters more.",
+    "positions": [
+      {
+        "label": "Innate grammar (generative)",
+        "claim": "Learners end up knowing things about a language that the input alone could not have taught them. The best explanation is an inborn, language-specific capacity, Universal Grammar, that constrains the grammars a human mind can build, in first languages and in second languages too.",
+        "evidence": "English speakers learning Japanese or Spanish come to respect subtle limits on how pronouns can be interpreted. Those limits are not taught, do not hold in English, and are very hard to infer from examples, since input shows what is said, not what is impossible. Similar findings recur across languages and structures.",
+        "voices": ["Lydia White", "Bonnie Schwartz"]
+      },
+      {
+        "label": "Usage-based and emergentist",
+        "claim": "Grammar is learned from use, with no inborn, language-specific blueprint. Learners store the phrases they meet and generalize patterns from them, using abilities that serve all learning: memory, categorization, attention, sensitivity to frequency and the pressure to process speech efficiently.",
+        "evidence": "Frequency shapes learning at every level, from sounds to sentence patterns. Infants can track statistical regularities in a stream of speech after minutes of exposure. Learners' early grammar is built around a few very frequent verbs and stock phrases, and the features adults struggle with most are those that are hard to hear and redundant in the input.",
+        "voices": ["Nick Ellis", "Michael Tomasello", "William O'Grady"]
+      },
+      {
+        "label": "Fundamental difference",
+        "claim": "Both are partly right, at different ages. Children acquire language through a dedicated capacity. Adults no longer can, so they learn a second language with their first language and general problem-solving, which is why adult learning looks so different.",
+        "evidence": "Every typical child succeeds at a first language. Adult outcomes vary enormously, rarely reach nativelike levels, often plateau, and depend on motivation, instruction and correction in ways child acquisition does not. That pattern looks like general skill learning, not like the unfolding of an inborn system.",
+        "voices": ["Robert Bley-Vroman"]
+      }
+    ],
+    "whereItStands": "Usage-based approaches have gained steadily since the 1990s and now frame much mainstream research on second language learning. Generative research remains active, especially on subtle knowledge learners were never taught, and Chomsky's later work claims far less is innate than it once did, which narrows the gap. Still open: whether learning from input can explain how learners know what is impossible in a language.",
+    "reflect": "A student asks whether an adult can still \"pick up\" a language the way a child does. Which position would your answer rest on, and what would it lead you to tell her to do?",
+    "concepts": ["innatism-universal-grammar", "usage-based-approaches", "fundamental-difference-hypothesis", "construction-grammar", "developmental-sequences"],
+    "sources": [
+      { "cite": "White, L. (2003). Second language acquisition and Universal Grammar. Cambridge University Press.", "year": 2003, "kind": "book" },
+      { "cite": "Schwartz, B. D., & Sprouse, R. A. (1996). L2 cognitive states and the Full Transfer/Full Access model. Second Language Research, 12(1), 40–72.", "year": 1996, "kind": "article" },
+      { "cite": "Ellis, N. C. (2002). Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition. Studies in Second Language Acquisition, 24(2), 143–188.", "year": 2002, "kind": "article" },
+      { "cite": "Tomasello, M. (2003). Constructing a language: A usage-based theory of language acquisition. Harvard University Press.", "year": 2003, "kind": "book" },
+      { "cite": "O'Grady, W. (2005). Syntactic carpentry: An emergentist approach to syntax. Lawrence Erlbaum.", "year": 2005, "kind": "book" },
+      { "cite": "Bley-Vroman, R. (1989). What is the logical problem of foreign language learning? In S. M. Gass & J. Schachter (Eds.), Linguistic perspectives on second language acquisition (pp. 41–68). Cambridge University Press.", "year": 1989, "kind": "chapter" }
+    ]
+  },
+  {
+    "id": "debate-cognitive-vs-social",
+    "strand": "learning",
+    "question": "Is second language acquisition fundamentally a cognitive process inside the individual mind or a social process of participation?",
+    "stakes": "It decides where you look when learning stalls. One view sends you to the learner's knowledge, input and practice. The other sends you to the learner's relationships: who talks to them, how they are treated, and whether they are allowed to take part as a legitimate speaker.",
+    "positions": [
+      {
+        "label": "Cognitive",
+        "claim": "Acquisition is a change in what an individual knows and can do with a language. Social settings matter a great deal, because they supply input and opportunity, but the thing to be explained is mental, and the theory must be about mental processes.",
+        "evidence": "Learners with different first languages, ages and settings, in classrooms and on the street, pass through strikingly similar stages in areas such as questions and negation. No social account predicts that regularity. Findings on input, interaction and feedback have also held up across many controlled studies, which a purely contextual view struggles to explain.",
+        "voices": ["Michael Long", "Susan Gass"]
+      },
+      {
+        "label": "Social",
+        "claim": "Language is learned by taking part in social life, and cannot be separated from it. Who a learner is allowed to be, and who will speak with them, shapes what they learn. Treating people only as deficient \"non-native learners\" misses most of what they do with language.",
+        "evidence": "Firth and Wagner showed that second language users doing real business by phone communicated successfully in ways that \"learner\" research would count as flawed. Norton's study of immigrant women in Canada found the same person could be silent in one setting and assertive in another, depending on how she was positioned, not on a fixed level of motivation.",
+        "voices": ["Alan Firth", "Johannes Wagner", "Bonny Norton"]
+      },
+      {
+        "label": "Integrated (transdisciplinary)",
+        "claim": "Asking which one is fundamental is the wrong question. Learning happens in minds, in face-to-face interaction, and inside institutions and belief systems, all at once. A useful account has to connect those levels instead of choosing among them.",
+        "evidence": "Each tradition explains what the other cannot. Cognitive models do not say why two learners with similar aptitude and input end up far apart. Social models do not say why learners in very different worlds pass through similar stages. In 2016, fifteen scholars with different theoretical commitments, writing as the Douglas Fir Group, published a joint framework on these lines.",
+        "voices": ["Dwight Atkinson", "Diane Larsen-Freeman"]
+      }
+    ],
+    "whereItStands": "The social turn widened the field: identity, context and multilingual use are now mainstream topics, and few cognitive researchers claim context is irrelevant. Cognitive work on input, interaction and instruction remains productive, and its defenders still hold that acquisition itself is mental. The two traditions mostly ask different questions with different methods, and studies that truly combine them are rare. Open question: whether the 2016 framework is a working theory or a polite truce.",
+    "reflect": "An international student with strong test scores barely speaks in her discussion sections. Do you first suspect a gap in what she knows, or something about how she is positioned in that room? What would you check first?",
+    "concepts": ["social-turn-firth-wagner", "sociocultural-theory", "interaction-hypothesis", "identity-investment", "douglas-fir-transdisciplinary-framework", "developmental-sequences"],
+    "sources": [
+      { "cite": "Firth, A., & Wagner, J. (1997). On discourse, communication, and (some) fundamental concepts in SLA research. The Modern Language Journal, 81(3), 285–300.", "year": 1997, "kind": "article" },
+      { "cite": "Long, M. H. (1997). Construct validity in SLA research: A response to Firth and Wagner. The Modern Language Journal, 81(3), 318–323.", "year": 1997, "kind": "article" },
+      { "cite": "Gass, S. (1998). Apples and oranges: Or, why apples are not orange and don't need to be. A response to Firth and Wagner. The Modern Language Journal, 82(1), 83–90.", "year": 1998, "kind": "article" },
+      { "cite": "Norton Peirce, B. (1995). Social identity, investment, and language learning. TESOL Quarterly, 29(1), 9–31.", "year": 1995, "kind": "article" },
+      { "cite": "Zuengler, J., & Miller, E. R. (2006). Cognitive and sociocultural perspectives: Two parallel SLA worlds? TESOL Quarterly, 40(1), 35–58.", "year": 2006, "kind": "article" },
+      { "cite": "The Douglas Fir Group. (2016). A transdisciplinary framework for SLA in a multilingual world. The Modern Language Journal, 100(S1), 19–47.", "year": 2016, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-input-sufficiency",
+    "strand": "learning",
+    "question": "Is comprehensible input enough, or are output, interaction and instruction necessary?",
+    "stakes": "Students constantly ask whether they can skip classes and just read, watch and listen. Programs ask how much time to give to speaking practice and grammar. Both questions turn on whether understanding a lot of language is enough, by itself, to make someone accurate and fluent.",
+    "positions": [
+      {
+        "label": "Input is sufficient",
+        "claim": "We acquire language in one way: by understanding messages a little beyond our current level, in a low-anxiety setting. Speaking emerges as a result of acquisition, not as its cause, and grammar teaching adds only a thin layer of conscious knowledge.",
+        "evidence": "Programs built on large amounts of reading and listening produce real gains without grammar lessons. In the Fiji \"book flood\", children given many storybooks outperformed children taught by the usual structure-drilling program on reading tests, and later on grammar and writing. Nobody has ever acquired a language without input, while some people reach high levels with very little speaking.",
+        "voices": ["Stephen Krashen", "Beniko Mason"]
+      },
+      {
+        "label": "Necessary, not sufficient",
+        "claim": "Nobody learns without plenty of comprehensible input. But learners can understand a message without processing its grammar. They also need to be pushed to produce precise language, to negotiate meaning with others, and to have their attention drawn to form.",
+        "evidence": "Canadian French immersion students get years of rich, comprehensible French. Their listening and reading approach native levels, yet their speaking and writing keep persistent grammatical errors. Schmidt's case study of Wes showed fluent communication with little grammatical growth after years of living in English. Meta-analyses find that instruction adds substantially to exposure alone.",
+        "voices": ["Merrill Swain", "Michael Long", "Richard Schmidt"]
+      }
+    ],
+    "whereItStands": "Half of Krashen's claim is now common ground: large amounts of understandable input are essential, and many classrooms still provide too little. The other half, that input alone is enough, has little support among researchers, given the immersion findings and the instruction meta-analyses. Still open: how much output and instruction add for which features, and Krashen's objection that many instruction studies test conscious knowledge instead of spontaneous use.",
+    "reflect": "A student plans to skip third-year Korean and \"just watch dramas and read webtoons\" for a year instead. What would she gain, what would she probably miss, and what would you advise?",
+    "concepts": ["monitor-model", "output-hypothesis", "interaction-hypothesis", "noticing-hypothesis", "instructed-sla-effectiveness", "immersion-education"],
+    "sources": [
+      { "cite": "Krashen, S. D. (1985). The input hypothesis: Issues and implications. Longman.", "year": 1985, "kind": "book" },
+      { "cite": "Elley, W. B., & Mangubhai, F. (1983). The impact of reading on second language learning. Reading Research Quarterly, 19(1), 53–67.", "year": 1983, "kind": "article" },
+      { "cite": "Krashen, S. (1998). Comprehensible output? System, 26(2), 175–182.", "year": 1998, "kind": "article" },
+      { "cite": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In S. M. Gass & C. G. Madden (Eds.), Input in second language acquisition (pp. 235–253). Newbury House.", "year": 1985, "kind": "chapter" },
+      { "cite": "Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In W. C. Ritchie & T. K. Bhatia (Eds.), Handbook of second language acquisition (pp. 413–468). Academic Press.", "year": 1996, "kind": "chapter" },
+      { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-native-speaker-benchmark",
+    "strand": "learning",
+    "question": "Should learners be measured against monolingual native speakers at all?",
+    "stakes": "Almost every learner eventually asks \"will I ever sound native?\" and many feel like failures when the answer is no. Tests, job ads and research designs carry the same yardstick. Whether it is the right one affects how millions of capable bilinguals are judged.",
+    "positions": [
+      {
+        "label": "Drop the monolingual yardstick",
+        "claim": "Someone who uses two languages is a different kind of speaker, not a failed copy of a monolingual. Measuring them against people who know only one language guarantees a verdict of deficiency and hides what they can do. Compare them with successful bilinguals.",
+        "evidence": "Learning a second language changes the first: bilinguals' pronunciation, word meanings and grammatical judgments in their first language shift measurably. So bilinguals, even those raised with both languages, differ from monolinguals in small but real ways, and a standard that cannot be met by definition tells us little. It also describes learner language by what it lacks, not by its own logic.",
+        "voices": ["Vivian Cook", "Robert Bley-Vroman", "Lourdes Ortega"]
+      },
+      {
+        "label": "Keep it as a reference point",
+        "claim": "Comparison with native speakers is a research tool, not a verdict on anyone's worth. To ask whether age or first language limits what can be learned, you need a baseline for what full acquisition looks like. Many learners also choose that target for themselves.",
+        "evidence": "Questions about age and ultimate attainment cannot be tested without some baseline. When Abrahamsson and Hyltenstam examined learners who passed as native speakers of Swedish in everyday listening, detailed testing still found differences, most clearly among those who started later. That tells us something about how learning works, and it is visible only through comparison.",
+        "voices": ["Niclas Abrahamsson", "Kenneth Hyltenstam"]
+      }
+    ],
+    "whereItStands": "The case against treating monolingual native speakers as the measure of success is widely accepted in principle. The Council of Europe removed \"native speaker\" from its proficiency descriptors in its updated Companion Volume. Practice lags: most studies and tests still default to native baselines. Open questions: what replaces them, since \"successful bilingual\" is harder to define, and whether native comparison stays legitimate for specific questions such as age effects.",
+    "reflect": "A graduating senior speaks fluent, accented Mandarin with occasional errors and worries she is \"still not native\". What standard would you tell her to judge herself by, and how would you describe her level to an employer?",
+    "concepts": ["monolingual-bias-multicompetence", "interlanguage", "native-speakerism", "critical-period-hypothesis", "defining-bilingualism", "fossilization"],
+    "sources": [
+      { "cite": "Bley-Vroman, R. (1983). The comparative fallacy in interlanguage studies: The case of systematicity. Language Learning, 33(1), 1–17.", "year": 1983, "kind": "article" },
+      { "cite": "Cook, V. (1999). Going beyond the native speaker in language teaching. TESOL Quarterly, 33(2), 185–209.", "year": 1999, "kind": "article" },
+      { "cite": "Ortega, L. (2013). SLA for the 21st century: Disciplinary progress, transdisciplinary relevance, and the bi/multilingual turn. Language Learning, 63(S1), 1–24.", "year": 2013, "kind": "article" },
+      { "cite": "Abrahamsson, N., & Hyltenstam, K. (2009). Age of onset and nativelikeness in a second language: Listener perception versus linguistic scrutiny. Language Learning, 59(2), 249–306.", "year": 2009, "kind": "article" },
+      { "cite": "Davies, A. (2003). The native speaker: Myth and reality. Multilingual Matters.", "year": 2003, "kind": "book" },
+      { "cite": "Council of Europe. (2020). Common European Framework of Reference for Languages: Learning, teaching, assessment. Companion volume. Council of Europe Publishing.", "year": 2020, "kind": "report" }
+    ]
+  }
+]

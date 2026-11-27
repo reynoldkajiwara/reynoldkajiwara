@@ -1,0 +1,186 @@
+[
+  {
+    "id": "debate-teach-standard-or-challenge-it",
+    "strand": "society",
+    "question": "Should schools teach students to switch into \"standard\" English for academic settings, or does that approach itself reproduce discrimination?",
+    "stakes": "Students who speak Pidgin, African American English or other minoritized varieties are often marked down and corrected, and have at times been placed in remedial classes. What a school decides to do about \"standard\" English shapes their grades, their sense of belonging and their chances with later gatekeepers.",
+    "positions": [
+      {
+        "label": "Teach the codes of power",
+        "claim": "Home varieties are fully valid. But exams, colleges and employers reward the standard, and children from privileged homes arrive already knowing it. Schools owe every other child explicit teaching of those conventions. Withholding them in the name of respect leaves the gate locked.",
+        "evidence": "Delpit reported that many Black parents and teachers wanted direct instruction in the conventions their children would be judged by, and saw reluctance to teach them as another way of keeping power. Small classroom studies of contrastive analysis, where students compare home and school patterns side by side, report better standard written English than correction alone.",
+        "voices": ["Lisa Delpit", "Rebecca Wheeler", "John Rickford"]
+      },
+      {
+        "label": "Challenge the listener",
+        "claim": "Asking minoritized students to switch treats their language as the problem. What counts as \"standard\" depends on who is speaking: racialized speakers are heard as deficient even when they use the approved forms. The thing to change is how institutions listen, not how students speak.",
+        "evidence": "In Rubin's experiment, students heard the same lecture recorded by a native speaker of American English. Those shown a photo of an Asian face rated the speech as more accented and understood less of it. Flores and Rosa point to students praised or faulted for the same bilingual practices depending on their race. Decades of teaching the standard have not ended the discrimination.",
+        "voices": ["Nelson Flores", "Jonathan Rosa", "April Baker-Bell"]
+      },
+      {
+        "label": "Critical language awareness",
+        "claim": "Do both, openly. Teach the conventions gatekeepers expect, and teach students to examine where those conventions came from and whose interests they serve, while their own varieties do real academic work in class. Then switching becomes an informed choice, not a rule.",
+        "evidence": "Students face tests and interviews now, before any institution changes, so access cannot wait. But access taught without critique confirms the hierarchy it is meant to help students past. Alim describes projects in which high school students research language use and attitudes in their own communities, which suggests the combination is workable in ordinary classrooms.",
+        "voices": ["H. Samy Alim", "Geneva Smitherman"]
+      }
+    ],
+    "whereItStands": "Linguists agree that every variety is systematic and none is deficient. That part is settled. The dispute is over what schools should do. Since 2015 the raciolinguistic critique has reshaped scholarly discussion and made \"appropriateness\" a contested word, while most classroom practice and policy still follow the access model. Outcome evidence is thin on every side. Open: whether the critique can become practice that also gets students past today's gatekeepers.",
+    "reflect": "A first-year student from a Pidgin-speaking family gets a paper back marked \"not academic English\". What do you say to the student, and what, if anything, do you say to the instructor?",
+    "concepts": ["standard-language-ideology", "raciolinguistics", "difference-not-deficit", "accent-bias-linguistic-discrimination", "language-variation", "culturally-sustaining-pedagogy-talk-story"],
+    "sources": [
+      { "cite": "Delpit, L. D. (1988). The silenced dialogue: Power and pedagogy in educating other people's children. Harvard Educational Review, 58(3).", "year": 1988, "kind": "article" },
+      { "cite": "Wheeler, R. S., & Swords, R. (2006). Code-switching: Teaching Standard English in urban classrooms. National Council of Teachers of English.", "year": 2006, "kind": "book" },
+      { "cite": "Flores, N., & Rosa, J. (2015). Undoing appropriateness: Raciolinguistic ideologies and language diversity in education. Harvard Educational Review, 85(2), 149–171.", "year": 2015, "kind": "article" },
+      { "cite": "Rubin, D. L. (1992). Nonlanguage factors affecting undergraduates' judgments of nonnative English-speaking teaching assistants. Research in Higher Education, 33(4), 511–531.", "year": 1992, "kind": "article" },
+      { "cite": "Baker-Bell, A. (2020). Linguistic justice: Black language, literacy, identity, and pedagogy. Routledge.", "year": 2020, "kind": "book" },
+      { "cite": "Alim, H. S. (2005). Critical language awareness in the United States: Revisiting issues and revising pedagogies in a resegregated society. Educational Researcher, 34(7), 24–31.", "year": 2005, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-native-speaker-norms-as-target",
+    "strand": "society",
+    "question": "Should learners of English be taught toward native-speaker norms, or toward intelligibility in international use?",
+    "stakes": "Non-native users of English now far outnumber native speakers, so many learners will use it mostly with each other. Whether they should spend years chasing a British or American accent and idiom affects what teachers teach, what tests reward, and which teachers schools want to hire.",
+    "positions": [
+      {
+        "label": "Intelligibility in international use",
+        "claim": "English now belongs to everyone who uses it. Teaching should concentrate on what keeps international communication working, including the skill of adjusting to different listeners, and should stop treating every difference from British or American usage as an error.",
+        "evidence": "Jenkins recorded learners from different language backgrounds talking to one another and traced where understanding broke down. Most breakdowns came from a limited set of pronunciation features, such as certain consonants, vowel length and misplaced sentence stress. Other classroom staples, such as the \"th\" sounds and weak forms, rarely caused trouble.",
+        "voices": ["Jennifer Jenkins", "Barbara Seidlhofer"]
+      },
+      {
+        "label": "A standard native model",
+        "claim": "Learners need a clear, stable, well-described target, and the standard native varieties are the ones with grammars, dictionaries, materials and wide recognition. Offering learners anything else, however well meant, risks giving them a variety that gatekeepers will mark down.",
+        "evidence": "When asked, many learners say they want to approach native-like norms, as Timmis found in a survey of students and teachers across many countries. Major tests, publishers and employers still work to standard norms. Lingua franca English is, by its researchers' own account, fluid and variable, which makes it hard to turn into a syllabus or a fair test.",
+        "voices": ["Randolph Quirk"]
+      },
+      {
+        "label": "Local varieties (World Englishes)",
+        "claim": "There is no single target. In places such as India, Singapore and Nigeria, English has been used for generations and has its own educated norms. For learners there, the local educated variety is the natural and legitimate model.",
+        "evidence": "These varieties are systematic, are used in courts, schools and literature, and increasingly have their own dictionaries and grammars. Native speakers are also not automatically the easiest to understand: in a study with listeners in many Asian countries, Smith and Rafiqzad found the native speaker was among the least intelligible of the speakers tested.",
+        "voices": ["Braj Kachru", "Larry Smith"]
+      }
+    ],
+    "whereItStands": "For pronunciation the field has largely moved: being understood, not sounding native, is the accepted goal. For grammar and vocabulary, standard norms still dominate materials and tests, and learners' own preferences are mixed. Lingua franca researchers now describe flexible practice more than a teachable variety, so the proposal is closer to a change of priorities than a new syllabus. Open: what a fair test without native norms looks like.",
+    "reflect": "A student preparing to teach English in Japan asks whether she should correct her future students toward American pronunciation. What would you tell her to work on, and what would you tell her to leave alone?",
+    "concepts": ["english-as-lingua-franca", "world-englishes-three-circles", "native-speakerism", "pronunciation-intelligibility-principle", "standard-language-ideology", "nnest-movement"],
+    "sources": [
+      { "cite": "Jenkins, J. (2000). The phonology of English as an international language. Oxford University Press.", "year": 2000, "kind": "book" },
+      { "cite": "Seidlhofer, B. (2011). Understanding English as a lingua franca. Oxford University Press.", "year": 2011, "kind": "book" },
+      { "cite": "Quirk, R. (1990). Language varieties and standard language. English Today, 6(1), 3–10.", "year": 1990, "kind": "article" },
+      { "cite": "Kachru, B. B. (1991). Liberation linguistics and the Quirk concern. English Today, 7(1), 3–13.", "year": 1991, "kind": "article" },
+      { "cite": "Timmis, I. (2002). Native-speaker norms and International English: A classroom view. ELT Journal, 56(3), 240–249.", "year": 2002, "kind": "article" },
+      { "cite": "Smith, L. E., & Rafiqzad, K. (1979). English for cross-cultural communication: The question of intelligibility. TESOL Quarterly, 13(3), 371–380.", "year": 1979, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-english-spread-imperialism-or-choice",
+    "strand": "society",
+    "question": "Is the global spread of English linguistic imperialism, or the result of people choosing and appropriating a useful language?",
+    "stakes": "Governments switch whole school systems into English, and families spend heavily on it. Second Language Studies graduates often go abroad to teach it. Whether that work widens opportunity or deepens inequality, and for whom, is a question every English teacher eventually has to answer.",
+    "positions": [
+      {
+        "label": "Linguistic imperialism",
+        "claim": "The dominance of English was built and is maintained by unequal power. Britain and the United States promoted it as policy, for political and commercial benefit, and English teaching has carried assumptions that favor the center and push other languages aside.",
+        "evidence": "Phillipson documents how British and American agencies treated English teaching as an instrument of foreign policy and trade. He shows that tenets spread through aid-funded teaching, such as English-only classrooms and the ideal native-speaker teacher, had little research behind them. Where English is the school language, many children are taught in a language they do not yet understand.",
+        "voices": ["Robert Phillipson", "Tove Skutnabb-Kangas"]
+      },
+      {
+        "label": "Choice and demand",
+        "claim": "English spread mainly because people around the world wanted it, for trade, science, mobility and contact with each other. They were not tricked. To describe them as victims of imposition denies their judgment about their own interests.",
+        "evidence": "Brutt-Griffler's archival work found that British colonial authorities often restricted English education to a small elite, and that colonized people pressed for wider access. English has also grown strongly in places that were never British or American colonies, such as China and much of Europe. Spolsky argues that the spread owes more to worldwide demand than to deliberate planning by English-speaking governments.",
+        "voices": ["Janina Brutt-Griffler", "Bernard Spolsky"]
+      },
+      {
+        "label": "Appropriation and resistance",
+        "claim": "Power and choice are both real. English arrives carrying unequal relations, and people on the receiving end push back, bargain and remake the language and its teaching for their own ends. What matters is what happens in particular places.",
+        "evidence": "In Canagarajah's study of classrooms in a Tamil community in Sri Lanka, students and teachers quietly reworked imported textbooks and methods, mixing languages and adding their own commentary. Neither imposition nor free choice describes that. The many local Englishes of the world are themselves evidence that speakers do not simply receive the language as delivered.",
+        "voices": ["Suresh Canagarajah", "Alastair Pennycook"]
+      }
+    ],
+    "whereItStands": "Phillipson changed the field: few scholars now describe English teaching as politically neutral, and institutional promotion of English is well documented. His stronger claim, that the spread is driven mainly from the center, is widely seen as too one-directional. Most current work sits near the third position and studies power and agency case by case. Unresolved: English-medium schooling in low-income countries, where parents often demand it and learning outcomes are often poor.",
+    "reflect": "A graduate is offered a job teaching English in a rural school abroad where the children's home language is not used in class. Is she helping, harming, or both? What would you want her to think through before she goes?",
+    "concepts": ["linguistic-imperialism", "world-englishes-three-circles", "language-policy-planning", "linguistic-human-rights", "language-commodification", "decolonial-southern-perspectives"],
+    "sources": [
+      { "cite": "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.", "year": 1992, "kind": "book" },
+      { "cite": "Pennycook, A. (1994). The cultural politics of English as an international language. Longman.", "year": 1994, "kind": "book" },
+      { "cite": "Canagarajah, A. S. (1999). Resisting linguistic imperialism in English teaching. Oxford University Press.", "year": 1999, "kind": "book" },
+      { "cite": "Brutt-Griffler, J. (2002). World English: A study of its development. Multilingual Matters.", "year": 2002, "kind": "book" },
+      { "cite": "Crystal, D. (2003). English as a global language (2nd ed.). Cambridge University Press.", "year": 2003, "kind": "book" },
+      { "cite": "Spolsky, B. (2004). Language policy. Cambridge University Press.", "year": 2004, "kind": "book" }
+    ]
+  },
+  {
+    "id": "debate-pidgin-in-the-classroom",
+    "strand": "society",
+    "question": "Should Pidgin (Hawaiʻi Creole) have a recognized place in Hawaiʻi classrooms?",
+    "stakes": "Many of Hawaiʻi's children grow up speaking Pidgin. How teachers respond when it is spoken in class shapes whether those children take part, how they see themselves as learners, and how well they go on to learn academic English.",
+    "positions": [
+      {
+        "label": "Keep school for standard English",
+        "claim": "Pidgin is a real language, and children already learn it at home and with friends. School is where many of them get their only sustained practice in the English that tests, colleges and employers require, so class time should be used for that.",
+        "evidence": "Standard English remains a gate for testing, college and many jobs, and many local parents, including Pidgin speakers, say they want school to prioritize it. Because Pidgin and English share most of their vocabulary, students can find it hard to see where one ends and the other begins, a difficulty that researchers who favor using Pidgin in class also acknowledge."
+      },
+      {
+        "label": "A resource for learning",
+        "claim": "Children learn best when school builds on the language they bring. Let students use Pidgin to think and talk, teach how Pidgin and English differ, and add academic English to it. Banning or shaming Pidgin silences students without improving their English.",
+        "evidence": "Siegel's reviews of programs that use or acknowledge creoles and dialects in class found none where this slowed learning of the standard, and several where students did better. In Hawaiʻi, the Kamehameha Early Education Program reported better reading scores for Native Hawaiian children after changes including discussion modeled on talk story. Evaluations of Project Holopono and Project Akamai, which included lessons contrasting Pidgin with English, reported gains in standard English.",
+        "voices": ["Charlene Sato", "Jeff Siegel", "Kent Sakoda"]
+      },
+      {
+        "label": "A language in its own right",
+        "claim": "Pidgin deserves a place in school for what it is: a language with its own grammar, literature and history, central to local identity. Using it only as a bridge to English keeps the old ranking in place. Students should study it and create in it.",
+        "evidence": "Pidgin has a described grammar, a published literature and a Bible translation. When Hawaiʻi high school students researched and filmed documentaries about Pidgin, Higgins and colleagues found they came to question the stigma they had absorbed. The historical record, including the English Standard schools that sorted children by speech, suggests the harm has come from that stigma, not from the language.",
+        "voices": ["Christina Higgins"]
+      }
+    ],
+    "whereItStands": "Among linguists, whether Pidgin is a real, rule-governed language is not in question. It is. The available studies find no harm and some benefit from acknowledging it in class, but the Hawaiʻi studies are few, small and mostly decades old. A 1987 Board of Education proposal to restrict Pidgin in classrooms was softened after public protest, and practice varies by teacher. What remains open is largely about values: bridge to English, or subject and medium too.",
+    "reflect": "A teacher new to Hawaiʻi tells you she plans a \"no Pidgin in my classroom\" rule so her students will be ready for college. What would you say to her, and what would you suggest she do instead, if anything?",
+    "concepts": ["hawaii-creole-pidgin", "pidgin-in-hawaii-schools", "difference-not-deficit", "standard-language-ideology", "culturally-sustaining-pedagogy-talk-story", "creole-continuum"],
+    "sources": [
+      { "cite": "Sato, C. J. (1989). A nonstandard approach to Standard English. TESOL Quarterly, 23(2), 259–282.", "year": 1989, "kind": "article" },
+      { "cite": "Siegel, J. (1999). Stigmatized and standardized varieties in the classroom: Interference or separation? TESOL Quarterly, 33(4), 701–728.", "year": 1999, "kind": "article" },
+      { "cite": "Au, K. H. (1980). Participation structures in a reading lesson with Hawaiian children: Analysis of a culturally appropriate instructional event. Anthropology & Education Quarterly, 11(2), 91–115.", "year": 1980, "kind": "article" },
+      { "cite": "Da Pidgin Coup. (1999). Pidgin and education: A position paper. University of Hawaiʻi at Mānoa.", "year": 1999, "kind": "report" },
+      { "cite": "Tamura, E. H. (1996). Power, status, and Hawaiʻi Creole English: An example of linguistic intolerance in American history. Pacific Historical Review, 65(3), 431–454.", "year": 1996, "kind": "article" },
+      { "cite": "Higgins, C., Nettell, R., Furukawa, G., & Sakoda, K. (2012). Beyond contrastive analysis and codeswitching: Student documentary filmmaking as a challenge to linguicism in Hawaiʻi. Linguistics and Education, 23(1), 49–61.", "year": 2012, "kind": "article" }
+    ]
+  },
+  {
+    "id": "debate-creole-origins",
+    "strand": "society",
+    "question": "Where does creole grammar come from: an innate bioprogram, the substrate languages, or ordinary language change?",
+    "stakes": "This is partly about what the human mind brings to language. It is also about respect. On every one of these accounts, a creole such as Pidgin is a complete language with a history, never \"broken English\". The accounts differ on who gets the credit.",
+    "positions": [
+      {
+        "label": "Language bioprogram",
+        "claim": "Creoles are created by children. When the only shared language around them is an unstable pidgin, children build a full grammar from an inborn blueprint. That is why creoles with unrelated source languages around the world share core grammatical features.",
+        "evidence": "Bickerton compared elderly immigrants in Hawaiʻi who spoke a variable pidgin with locally born speakers. The locally born shared a consistent grammar, including ways of marking tense and aspect, that the immigrants' speech lacked. He argued that the same features appear in Caribbean creoles whose speakers had no contact with Hawaiʻi and whose ancestral languages were entirely different.",
+        "voices": ["Derek Bickerton"]
+      },
+      {
+        "label": "Substrate languages",
+        "claim": "Creole grammar largely continues the grammatical habits of the languages its creators already spoke (the substrate), expressed with words taken from the dominant language. Adults and bilingual children carried those patterns over. Creoles resemble each other where their ancestral languages did.",
+        "evidence": "Lefebvre showed detailed matches between Haitian Creole grammar and Fongbe, a West African language. Siegel traced Hawaiʻi Creole features to models in Cantonese, Portuguese and Hawaiian: \"stay\" works much like Portuguese \"estar\", and \"get\" covers both \"have\" and \"there is\", as Cantonese \"yáuh\" does. Roberts's archival work found the creole took shape over two generations, among locally born children who also spoke their parents' languages.",
+        "voices": ["Claire Lefebvre", "Jeff Siegel"]
+      },
+      {
+        "label": "Ordinary language change",
+        "claim": "Creoles grew out of the everyday, non-standard European speech of colonial settlers and changed through the same contact processes that shape all languages. There is no special creole kind of grammar. \"Creole\" names a history of colonization and slavery, not a linguistic type.",
+        "evidence": "Many creole features can be traced to regional and working-class dialects of the European languages that settlers actually spoke. DeGraff argues that no structural test reliably separates creoles from other languages, that Haitian Creole word structure is richer than usually claimed, and that the idea of creoles as uniquely simple or new descends from colonial-era prejudice more than from data.",
+        "voices": ["Salikoko Mufwene", "Michel DeGraff", "Robert Chaudenson"]
+      }
+    ],
+    "whereItStands": "The strong bioprogram hypothesis has few defenders today. Historical work in Hawaiʻi undercut its key case, and substrate parallels proved extensive. Most creolists now accept several sources at once: ancestral languages, the dominant language, and general processes of language learning, in proportions that differ from creole to creole. Still sharply disputed: whether creoles form a structurally distinct class at all. John McWhorter argues that they do, Michel DeGraff that they do not.",
+    "reflect": "A student says Pidgin is \"just English that plantation workers never learned properly\". Using whichever origin account you find most convincing, how would you answer in two or three sentences?",
+    "concepts": ["pidgins-and-creoles", "hawaii-creole-pidgin", "creole-continuum", "innatism-universal-grammar", "crosslinguistic-influence", "difference-not-deficit"],
+    "sources": [
+      { "cite": "Bickerton, D. (1984). The language bioprogram hypothesis. Behavioral and Brain Sciences, 7(2), 173–188.", "year": 1984, "kind": "article" },
+      { "cite": "Roberts, S. J. (2000). Nativization and the genesis of Hawaiian Creole. In J. McWhorter (Ed.), Language change and language contact in pidgins and creoles (pp. 257–300). John Benjamins.", "year": 2000, "kind": "chapter" },
+      { "cite": "Siegel, J. (2000). Substrate influence in Hawaiʻi Creole English. Language in Society, 29(2), 197–236.", "year": 2000, "kind": "article" },
+      { "cite": "Lefebvre, C. (1998). Creole genesis and the acquisition of grammar: The case of Haitian creole. Cambridge University Press.", "year": 1998, "kind": "book" },
+      { "cite": "Mufwene, S. S. (2001). The ecology of language evolution. Cambridge University Press.", "year": 2001, "kind": "book" },
+      { "cite": "DeGraff, M. (2005). Linguists' most dangerous myth: The fallacy of Creole Exceptionalism. Language in Society, 34(4), 533–591.", "year": 2005, "kind": "article" }
+    ]
+  }
+]
