@@ -686,3 +686,10 @@
     font-size: var(--text-lg);
   }
 }
+
+/* Mid widths only: share the page by ratio, so the entry keeps the wider column. */
+@media (min-width: 37.5rem) and (max-width: 59.99rem) {
+  .field-concept {
+    grid-template-columns: var(--split-a, minmax(0, 1.6fr)) minmax(11rem, 1fr);
+  }
+}

@@ -25,10 +25,12 @@ set in `tests/fixtures/content`. To force the fixture set: `node scripts/build-c
     npm run contrast   # checks every color pair in tokens.css, light and dark
     npm run e2e        # route smoke test in a real browser, against dist/
     npm run e2e:mutations  # breaks content.json in a dozen ways and checks the app still stands
+    npm run e2e:pwa    # the Home Screen app: manifest, icons, service worker, offline reloads, update toast
 
 `npm run e2e` builds nothing, so run `npm run build` first. It needs Playwright with Chromium
 (`npm i -D playwright && npx playwright install chromium` if it is not already on the machine).
-It opens every route at phone and desktop size, in light and dark, and prints a pass or fail table.
+It opens every route at phone and desktop size, in light and dark, and at the folding-phone sizes
+(466x678 closed, 626x890 and 890x626 open) in light, and prints a pass or fail table.
 It checks for console errors, exactly one h1, no sideways scroll, nothing hidden under the tab bar,
 and a not-found state for unknown ids. Options: `--only today,field`, `--shots <folder>`, `--verbose`.
 
@@ -57,11 +59,12 @@ record from breaking the whole guide:
 
     npm run build
 
-This writes four files to `dist/`:
+This writes these files to `dist/`:
 
 - `index.html`: a complete page, for any static host or `npm run preview`.
 - `page.html`: the same app as a fragment, for the claude.ai artifact host.
 - `app.js` and `content.json`: loaded by both pages from the same folder.
+- `manifest.webmanifest`, `sw.js` and `icons/`: the Home Screen app, used by `index.html` only.
 
 ## Publish it
 
@@ -70,6 +73,30 @@ This writes four files to `dist/`:
 
 The artifact host has firm rules (no dialogs, one-word hash routes, color tokens only, and so on).
 They are listed in `docs/hosting-contract.md`. Read it before changing the shell, routing or styles.
+
+## On an iPhone
+
+The plain site (`dist/index.html`) is also a Home Screen app that works offline. The artifact page
+never is: `page.html` carries no manifest and registers no service worker.
+
+- **Deploy to Vercel.** Import the repository and set the project's Root Directory to
+  `sls-field-guide`. `vercel.json` there sets the build (`npm run build`), the output folder (`dist`)
+  and the cache headers: `index.html` and `sw.js` are always revalidated, `app.js`, `app.css` and
+  `content.json` for at most five minutes.
+- **Add it to the Home Screen.** Open the site in Safari, tap Share, then Add to Home Screen. Today
+  shows that hint once in a Safari tab until it is dismissed, and never inside the installed app.
+- **Where progress lives.** On the iPhone, in that app's own storage, and nowhere else: the Home
+  Screen app and a Safari tab do not share it. After the first finished lesson the app asks the
+  browser to keep that storage. Use Preferences > Your data > Save a backup file now and then; that
+  file is what survives removing the app or changing phones, and "Restore from a backup" merges it back.
+- **How updates arrive.** Each build stamps a new cache name into `sw.js` (content version plus a hash
+  of the code). The app checks for it on opening and when it comes back to the front, downloads it in
+  the background and shows "A new version is ready". Reload switches to it; otherwise it is used the
+  next time the app starts. Once loaded, the app opens offline.
+
+On the folding iPhone the layout goes by width only: closed it is the phone layout, open (about
+600 to 900 points, either way up) the screens use two columns with a wide gap down the middle. If
+the browser ever reports two viewport segments, that gap is laid over the fold.
 
 ## Where things live
 

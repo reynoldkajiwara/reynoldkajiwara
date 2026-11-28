@@ -15,7 +15,8 @@
     "contrast": "node scripts/check-contrast.mjs",
     "e2e": "node tests/e2e/smoke.cjs dist",
     "e2e:full": "node tests/e2e/smoke.cjs dist --full",
-    "e2e:mutations": "node tests/e2e/mutations.cjs dist"
+    "e2e:mutations": "node tests/e2e/mutations.cjs dist",
+    "e2e:pwa": "node tests/e2e/pwa.cjs dist"
   },
   "dependencies": {
     "@preact/signals": "^2.11.4",

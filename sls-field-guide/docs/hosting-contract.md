@@ -30,6 +30,9 @@ blank, unreadable or broken for the viewer, usually with no visible error.
   `downloads` capability (see `platform.saveFile`).
 - `mailto:`, `tel:` links: unreliable. Show the address as selectable text.
 - Service workers, WebRTC. Camera, microphone, location without a declared capability.
+  (The plain site's Home Screen app, `dist/index.html`, has a manifest and a service worker. They are
+  switched on by `<meta name="ao-standalone">`, which only index.html carries; `scripts/build-pages.mjs`
+  fails the build if page.html would contain a manifest link, `serviceWorker`, `sw.js` or Home Screen tags.)
 - `window.open` may return null. Use real `<a href="https://…" target="_blank" rel="noopener">` links.
 - Reading the clipboard. (Writing works inside a click handler; catch its rejection.)
 
