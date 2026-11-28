@@ -1,0 +1,379 @@
+[
+  {
+    "id": "debate-critical-period",
+    "strand": "learner",
+    "question": "Is there a biological critical period for second languages, or do age effects come from differences in input, identity and circumstances?",
+    "stakes": "Parents ask whether their child must start a language in kindergarten. Adults ask whether it is too late for them. Schools decide when to begin language programs. The answer shapes budgets, hopes, and how adult learners judge their own progress.",
+    "positions": [
+      {
+        "label": "A maturational limit",
+        "claim": "The brain's capacity for learning language declines with maturation. People who start after childhood can become highly proficient, but full nativelike command of grammar and accent becomes very rare, whatever their effort or opportunity.",
+        "evidence": "Johnson and Newport (1989) found grammar scores fell with age of arrival until puberty, then stopped tracking age. Abrahamsson and Hyltenstam (2009) found that among people who passed as native, no late starter and only a few early starters stayed in the native range across detailed tests. Hartshorne and colleagues (2018), using online data from about 670,000 people, estimated that grammar-learning ability stays high until about 17, then falls.",
+        "voices": [
+          "Robert DeKeyser",
+          "Kenneth Hyltenstam",
+          "Niclas Abrahamsson"
+        ]
+      },
+      {
+        "label": "A slope, not a window",
+        "claim": "Age matters, but the decline is gradual and continues across adulthood. There is no point where a window closes, and some late learners reach nativelike performance. That pattern fits general aging better than a special language period.",
+        "evidence": "Hakuta, Bialystok and Wiley (2003) used United States census data on about 2.3 million immigrants and found proficiency fell steadily with age of arrival, with no clear break at puberty. Education level also mattered. Birdsong and Molis (2001) repeated Johnson and Newport's test with Spanish speakers and found scores kept falling with age into adulthood, and a few late learners scored in the native range.",
+        "voices": [
+          "David Birdsong",
+          "Ellen Bialystok",
+          "Kenji Hakuta"
+        ]
+      },
+      {
+        "label": "Context explains most of it",
+        "claim": "Younger and older starters live different language lives. Children usually get more input, schooling and peer contact in the new language, and less pull from the first. Remove those differences and much of the age effect shrinks.",
+        "evidence": "In school foreign-language programs with a few hours a week, older starters learn faster, and early starters do not clearly pull ahead years later (Muñoz, 2008, drawing on the Barcelona Age Factor project). In speech research, Flege, Frieda and Nozawa (1997) found that immigrants who used their first language more had stronger accents than others with the same age of arrival.",
+        "voices": [
+          "Carmen Muñoz",
+          "David Singleton",
+          "James Flege"
+        ]
+      }
+    ],
+    "whereItStands": "Almost no one disputes that age of onset predicts ultimate attainment in immigrant settings, or that nativelike results become rarer with later starts. The live question is why. Many researchers accept that input, use and identity explain part of the decline. Whether a maturational mechanism explains the rest, and whether there is a clear break, remains contested: a 2021 reanalysis of the Hartshorne data found a steady decline instead. In classrooms, older beginners learn faster at first.",
+    "reflect": "A school board in your area wants to cut a high school language program and fund a kindergarten one instead, citing the critical period. What would you tell them?",
+    "concepts": [
+      "critical-period-hypothesis",
+      "age-rate-vs-attainment",
+      "fundamental-difference-hypothesis",
+      "individual-differences",
+      "second-foreign-language-contexts"
+    ],
+    "sources": [
+      {
+        "cite": "Johnson, J. S., & Newport, E. L. (1989). Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language. Cognitive Psychology, 21(1), 60–99.",
+        "year": 1989,
+        "kind": "article"
+      },
+      {
+        "cite": "Abrahamsson, N., & Hyltenstam, K. (2009). Age of onset and nativelikeness in a second language: Listener perception versus linguistic scrutiny. Language Learning, 59(2), 249–306.",
+        "year": 2009,
+        "kind": "article"
+      },
+      {
+        "cite": "Hartshorne, J. K., Tenenbaum, J. B., & Pinker, S. (2018). A critical period for second language acquisition: Evidence from 2/3 million English speakers. Cognition, 177, 263–277.",
+        "year": 2018,
+        "kind": "article"
+      },
+      {
+        "cite": "Hakuta, K., Bialystok, E., & Wiley, E. (2003). Critical evidence: A test of the critical-period hypothesis for second-language acquisition. Psychological Science, 14(1), 31–38.",
+        "year": 2003,
+        "kind": "article"
+      },
+      {
+        "cite": "Birdsong, D., & Molis, M. (2001). On the evidence for maturational constraints in second-language acquisition. Journal of Memory and Language, 44(2), 235–249.",
+        "year": 2001,
+        "kind": "article"
+      },
+      {
+        "cite": "Muñoz, C. (2008). Symmetries and asymmetries of age effects in naturalistic and instructed L2 learning. Applied Linguistics, 29(4), 578–596.",
+        "year": 2008,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-aptitude-fixed-or-trainable",
+    "strand": "learner",
+    "question": "Is language aptitude a fixed trait, and does it matter for implicit learning as well as explicit learning?",
+    "stakes": "Students who struggle in a language course often conclude they \"have no gift for languages\" and quit. Programs sometimes use aptitude tests to select people for expensive training. Whether aptitude is fixed, and what kind of learning it predicts, decides whether those conclusions are fair.",
+    "positions": [
+      {
+        "label": "A stable predictor",
+        "claim": "Aptitude is a relatively stable set of abilities, such as hearing and remembering new sounds and spotting grammatical patterns. It predicts how quickly people learn, especially in classroom instruction, and resists short-term training.",
+        "evidence": "John Carroll's Modern Language Aptitude Test, built in the 1950s, predicted success in intensive government language courses for decades, and Carroll regarded aptitude as fairly stable and hard to change through training. Li's meta-analysis (2016) found full-length aptitude tests to be strong predictors of general proficiency, though weak ones for vocabulary learning and writing.",
+        "voices": [
+          "John B. Carroll",
+          "Peter Skehan"
+        ]
+      },
+      {
+        "label": "Implicit aptitude is different",
+        "claim": "Traditional tests measure aptitude for explicit, rule-focused learning. A separate set of abilities, such as picking up statistical patterns without awareness and remembering sequences, matters more for learning from immersion and for reaching very high levels.",
+        "evidence": "Robinson (2005) argued that different conditions draw on different aptitude complexes. Studies of implicit learning tasks often find weak correlations with older aptitude tests. Linck and colleagues (2013) built the Hi-LAB battery, including memory and implicit-learning measures, to predict who reaches high-level proficiency, and found that some of these components did.",
+        "voices": [
+          "Peter Robinson",
+          "Gisela Granena",
+          "Catherine Doughty"
+        ]
+      },
+      {
+        "label": "Aptitude develops",
+        "claim": "Aptitude is not fixed at birth. It grows with literacy, schooling and earlier language learning, so it partly reflects experience. Calling it a gift can become a self-fulfilling label.",
+        "evidence": "Experienced multilinguals tend to score higher on aptitude tests than monolinguals, which fits the idea that learning languages builds the abilities the tests measure. Aptitude scores also track first-language literacy skills. On the other hand, training working memory directly has shown little transfer to other skills (Melby-Lervåg and Hulme, 2013), so aptitude may grow through real learning rather than drills."
+      }
+    ],
+    "whereItStands": "Aptitude reliably predicts success in instructed settings, and its link to grammar learning is stronger under explicit than implicit instruction (Li, 2015). The field now treats it as several components rather than one gift. Evidence on implicit aptitude is growing, but its measures are still unsettled. A common view is that aptitude is shaped by experience over years but not easily trained in weeks. Whether good teaching can offset low aptitude is a promising, open question.",
+    "reflect": "A freshman tells you she scored low on an aptitude test in high school and wants to avoid the language requirement. What would you say to her, and would you want the score?",
+    "concepts": [
+      "language-aptitude",
+      "working-memory-l2",
+      "aptitude-treatment-interaction",
+      "implicit-explicit-knowledge",
+      "individual-differences"
+    ],
+    "sources": [
+      {
+        "cite": "Carroll, J. B., & Sapon, S. M. (1959). Modern Language Aptitude Test. Psychological Corporation.",
+        "year": 1959,
+        "kind": "book"
+      },
+      {
+        "cite": "Robinson, P. (2005). Aptitude and second language acquisition. Annual Review of Applied Linguistics, 25, 46–73.",
+        "year": 2005,
+        "kind": "article"
+      },
+      {
+        "cite": "Li, S. (2015). The associations between language aptitude and second language grammar acquisition: A meta-analytic review of five decades of research. Applied Linguistics, 36(3), 385–408.",
+        "year": 2015,
+        "kind": "article"
+      },
+      {
+        "cite": "Li, S. (2016). The construct validity of language aptitude: A meta-analysis. Studies in Second Language Acquisition, 38(4), 801–842.",
+        "year": 2016,
+        "kind": "article"
+      },
+      {
+        "cite": "Linck, J. A., Hughes, M. M., Campbell, S. G., Silbert, N. H., Tare, M., Jackson, S. R., Smith, B. K., Bunting, M. F., & Doughty, C. J. (2013). Hi-LAB: A new measure of aptitude for high-level language proficiency. Language Learning, 63(3), 530–566.",
+        "year": 2013,
+        "kind": "article"
+      },
+      {
+        "cite": "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291.",
+        "year": 2013,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-anxiety-cause-or-consequence",
+    "strand": "learner",
+    "question": "Does anxiety cause poor language learning, or is it mostly a consequence of underlying difficulty with language?",
+    "stakes": "If anxiety causes poor learning, teachers should lower it and students should get support for nerves. If it mostly follows from difficulty, the fix is better help with the language itself, and some students may need screening for a learning difference.",
+    "positions": [
+      {
+        "label": "Anxiety is a cause",
+        "claim": "Foreign language anxiety is a distinct kind of situational anxiety, tied to speaking, being evaluated and feeling less competent in a new language. It interferes with attention and memory, so anxious learners take in, process and produce less.",
+        "evidence": "Horwitz, Horwitz and Cope (1986) described the construct and built the Foreign Language Classroom Anxiety Scale from students' own accounts. MacIntyre and Gardner (1994) found anxiety linked to poorer performance at the input, processing and output stages of learning. A meta-analysis by Teimouri, Goetze and Plonsky (2019) found a consistent moderate negative relation between anxiety and achievement.",
+        "voices": [
+          "Elaine Horwitz"
+        ]
+      },
+      {
+        "label": "Anxiety is a symptom",
+        "claim": "Students who feel anxious in language class often have weaker first-language skills in sound and spelling. Their anxiety is an accurate response to real difficulty. Treating the nerves without the language problem misses the cause.",
+        "evidence": "Sparks and Ganschow proposed the Linguistic Coding Deficit Hypothesis, linking second-language trouble to subtle first-language weaknesses. In their studies, high-anxiety students scored lower on first-language literacy and aptitude measures years before taking a foreign language (for example, Sparks and Patton, 2013). That timing makes it hard to say anxiety came first.",
+        "voices": [
+          "Richard Sparks",
+          "Leonore Ganschow"
+        ]
+      },
+      {
+        "label": "A two-way spiral",
+        "claim": "Anxiety and performance feed each other. Early difficulty raises anxiety, and anxiety then makes further learning harder. Anxiety also rises and falls within a single lesson, so it should be studied as a changing state, not only a fixed trait.",
+        "evidence": "MacIntyre's later work, including moment-to-moment rating studies, shows anxiety shifting with task, audience and topic. Horwitz (2000) answered Sparks and Ganschow by pointing out that many strong learners, including advanced students and teachers, report high anxiety, which a pure deficit account cannot explain.",
+        "voices": [
+          "Peter MacIntyre",
+          "Tammy Gregersen"
+        ]
+      }
+    ],
+    "whereItStands": "Few scholars now hold either one-way view in pure form. The negative link between anxiety and achievement is well established, but most studies are correlational, so direction is hard to prove. The reciprocal view is the most widely accepted. The live disagreement is about weight: how much of the link comes from underlying language difficulty, and how much from the classroom itself.",
+    "reflect": "A student says she freezes every time her Japanese teacher calls on her, and her grades are slipping. Would you first suggest strategies for managing anxiety, tutoring in the language, or a learning-difference screening? Why?",
+    "concepts": [
+      "foreign-language-anxiety",
+      "specific-learning-differences",
+      "language-aptitude",
+      "willingness-to-communicate",
+      "foreign-language-enjoyment",
+      "individual-differences"
+    ],
+    "sources": [
+      {
+        "cite": "Horwitz, E. K., Horwitz, M. B., & Cope, J. (1986). Foreign language classroom anxiety. The Modern Language Journal, 70(2), 125–132.",
+        "year": 1986,
+        "kind": "article"
+      },
+      {
+        "cite": "Sparks, R. L., & Ganschow, L. (1991). Foreign language learning differences: Affective or native language aptitude differences? The Modern Language Journal, 75(1), 3–16.",
+        "year": 1991,
+        "kind": "article"
+      },
+      {
+        "cite": "MacIntyre, P. D., & Gardner, R. C. (1994). The subtle effects of language anxiety on cognitive processing in the second language. Language Learning, 44(2), 283–305.",
+        "year": 1994,
+        "kind": "article"
+      },
+      {
+        "cite": "Horwitz, E. K. (2000). It ain't over 'til it's over: On foreign language anxiety, first language deficits, and the confounding of variables. The Modern Language Journal, 84(2), 256–259.",
+        "year": 2000,
+        "kind": "article"
+      },
+      {
+        "cite": "Sparks, R. L., & Patton, J. (2013). Relationship of L1 skills and L2 aptitude to L2 anxiety on the Foreign Language Classroom Anxiety Scale. Language Learning, 63(4), 870–895.",
+        "year": 2013,
+        "kind": "article"
+      },
+      {
+        "cite": "Teimouri, Y., Goetze, J., & Plonsky, L. (2019). Second language anxiety and achievement: A meta-analysis. Studies in Second Language Acquisition, 41(2), 363–387.",
+        "year": 2019,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-strategies-construct",
+    "strand": "learner",
+    "question": "Are \"learning strategies\" a coherent construct, and does teaching them to learners actually work?",
+    "stakes": "Many programs and study-skills workshops teach students how to learn a language: flashcard methods, guessing from context, planning and self-testing. If the idea behind them is vague or the training does little, that time could go to the language itself.",
+    "positions": [
+      {
+        "label": "Coherent and teachable",
+        "claim": "Strategies are the deliberate actions learners take to learn and use a language, such as planning, monitoring, rehearsing and asking for help. Good learners use more of them, more flexibly, and they can be taught explicitly to others.",
+        "evidence": "Studies of the \"good language learner\" (Rubin, 1975) and taxonomies by Oxford (1990) and O'Malley and Chamot (1990) gave the field shared categories. Plonsky's 2011 meta-analysis of strategy instruction studies found a modest positive overall effect, larger for some strategy types, skills and contexts than others.",
+        "voices": [
+          "Rebecca Oxford",
+          "Anna Uhl Chamot",
+          "Andrew Cohen"
+        ]
+      },
+      {
+        "label": "Too fuzzy to measure",
+        "claim": "\"Strategy\" has never been defined in a way that separates it from ordinary learning behavior. Popular questionnaires mix very different things and add frequency scores as if more were always better. Research should instead study self-regulation, the learner's capacity to manage their own learning.",
+        "evidence": "Dörnyei (2005) argued that the construct had never been defined precisely enough to separate strategic from ordinary learning, and that the items in inventories such as the Strategy Inventory for Language Learning were too varied to be added into one score. Tseng, Dörnyei and Schmitt (2006) proposed a self-regulation measure for vocabulary learning in its place.",
+        "voices": [
+          "Zoltán Dörnyei",
+          "Norbert Schmitt"
+        ]
+      },
+      {
+        "label": "Narrow and situate it",
+        "claim": "The concept is useful but has been stretched. It works when defined tightly as a specific goal-directed action in a specific task, and when researchers study how strategies combine in clusters rather than counting how often they are used.",
+        "evidence": "Macaro (2006) proposed that a strategy be defined by its goal, situation and mental action, and that its value lies in how it combines with others in a task. Task-specific research, such as work on listening or vocabulary strategies, tends to give clearer results than general inventories.",
+        "voices": [
+          "Ernesto Macaro"
+        ]
+      }
+    ],
+    "whereItStands": "The critique largely landed: few researchers now rely on a single general inventory or treat more strategy use as automatically better, and self-regulation language is common. Strategy instruction still shows moderate benefits, especially when tied to a specific skill and task. Open questions remain about which strategies, for whom, and how long effects last.",
+    "reflect": "Your department is choosing between a one-credit \"How to Learn a Language\" workshop and adding an extra hour of conversation practice. Which would you argue for, and what evidence would change your mind?",
+    "concepts": [
+      "language-learning-strategies",
+      "learner-autonomy-self-regulation",
+      "learner-beliefs-mindsets",
+      "individual-differences",
+      "learning-styles-critique"
+    ],
+    "sources": [
+      {
+        "cite": "Oxford, R. L. (1990). Language learning strategies: What every teacher should know. Newbury House.",
+        "year": 1990,
+        "kind": "book"
+      },
+      {
+        "cite": "O'Malley, J. M., & Chamot, A. U. (1990). Learning strategies in second language acquisition. Cambridge University Press.",
+        "year": 1990,
+        "kind": "book"
+      },
+      {
+        "cite": "Dörnyei, Z. (2005). The psychology of the language learner: Individual differences in second language acquisition. Lawrence Erlbaum.",
+        "year": 2005,
+        "kind": "book"
+      },
+      {
+        "cite": "Tseng, W.-T., Dörnyei, Z., & Schmitt, N. (2006). A new approach to assessing strategic learning: The case of self-regulation in vocabulary acquisition. Applied Linguistics, 27(1), 78–102.",
+        "year": 2006,
+        "kind": "article"
+      },
+      {
+        "cite": "Macaro, E. (2006). Strategies for language learning and for language use: Revising the theoretical framework. The Modern Language Journal, 90(3), 320–337.",
+        "year": 2006,
+        "kind": "article"
+      },
+      {
+        "cite": "Plonsky, L. (2011). The effectiveness of second language strategy instruction: A meta-analysis. Language Learning, 61(4), 993–1038.",
+        "year": 2011,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-traits-vs-identity",
+    "strand": "learner",
+    "question": "Are learner differences best understood as individual psychological traits, or as positions people take up and are given in social settings?",
+    "stakes": "Calling a student \"unmotivated\" or \"shy\" puts the problem inside the student. Saying a classroom silences her puts it in the setting. Which lens a teacher or advisor uses changes what they try to fix, and who gets blamed when things go wrong.",
+    "positions": [
+      {
+        "label": "Measurable traits",
+        "claim": "Learners differ in fairly stable characteristics, such as motivation, aptitude, anxiety and personality. These can be measured reliably and used to predict and explain outcomes across large groups, which helps teachers and programs plan.",
+        "evidence": "Decades of survey research, beginning with Gardner's socio-educational model, link measured motivation and attitudes to achievement across many countries. Questionnaire measures show reasonable reliability, and large-sample studies allow comparisons that case studies cannot. Without some stable constructs, the field could not generalize at all.",
+        "voices": [
+          "Robert Gardner"
+        ]
+      },
+      {
+        "label": "Socially constructed",
+        "claim": "Motivation and confidence are not fixed inside a person. They depend on power, on how others position a learner, and on whether she can claim the right to speak. Learners invest in a language when it serves the identities and communities they want.",
+        "evidence": "Norton Peirce (1995) followed immigrant women in Canada. They were highly motivated, yet often silent: Eva said little at work, where co-workers treated her as an outsider, until she found ways to claim the right to speak. Motivation alone could not explain the silence. Later work on investment (Darvin and Norton, 2015) adds ideology and capital to the picture.",
+        "voices": [
+          "Bonny Norton",
+          "Ron Darvin",
+          "David Block"
+        ]
+      },
+      {
+        "label": "Person in context",
+        "claim": "Both lenses capture something real. Learner characteristics are real but not fixed: they interact with each other and with the setting, and they change over time. The unit of study should be a particular person in a particular context.",
+        "evidence": "Ushioda (2009) proposed a \"person-in-context relational view\" of motivation. Dörnyei, once a leading trait researcher, moved toward dynamic systems accounts in which learner variables shift with the situation, and studies using repeated measurements show motivation and anxiety changing within days and even within a lesson.",
+        "voices": [
+          "Ema Ushioda",
+          "Zoltán Dörnyei",
+          "Diane Larsen-Freeman"
+        ]
+      }
+    ],
+    "whereItStands": "The field has moved away from treating learner differences as fixed and context-free. The social turn is now mainstream, and even survey researchers stress context and change. Real disagreements remain about method: whether qualitative identity research can generalize, and whether dynamic models can be tested. Many scholars now combine questionnaires with interviews or repeated measures rather than choosing one lens.",
+    "reflect": "A teacher tells you a heritage-speaker student \"just isn't motivated\" in Korean class. What questions would you ask before accepting that description?",
+    "concepts": [
+      "individual-differences",
+      "identity-investment",
+      "l2-motivational-self-system",
+      "socio-educational-model-motivation",
+      "learner-agency",
+      "motivation-dynamics-dmc"
+    ],
+    "sources": [
+      {
+        "cite": "Gardner, R. C. (1985). Social psychology and second language learning: The role of attitudes and motivation. Edward Arnold.",
+        "year": 1985,
+        "kind": "book"
+      },
+      {
+        "cite": "Norton Peirce, B. (1995). Social identity, investment, and language learning. TESOL Quarterly, 29(1), 9–31.",
+        "year": 1995,
+        "kind": "article"
+      },
+      {
+        "cite": "Darvin, R., & Norton, B. (2015). Identity and a model of investment in applied linguistics. Annual Review of Applied Linguistics, 35, 36–56.",
+        "year": 2015,
+        "kind": "article"
+      },
+      {
+        "cite": "Ushioda, E. (2009). A person-in-context relational view of emergent motivation, self and identity. In Z. Dörnyei & E. Ushioda (Eds.), Motivation, language identity and the L2 self (pp. 215–228). Multilingual Matters.",
+        "year": 2009,
+        "kind": "chapter"
+      },
+      {
+        "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+        "year": 2015,
+        "kind": "book"
+      }
+    ]
+  }
+]

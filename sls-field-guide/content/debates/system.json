@@ -1,0 +1,365 @@
+[
+  {
+    "id": "debate-rules-vs-constructions",
+    "strand": "system",
+    "question": "Is grammar a system of abstract rules, or an inventory of constructions learned from experience?",
+    "stakes": "The answer shapes what a grammar class is for. If grammar is a small set of rules, teach the rules. If it is thousands of patterns learned from use, then reading, listening and meeting chunks like \"Would you mind...\" again and again matter more than any rule chart.",
+    "positions": [
+      {
+        "label": "Abstract rules",
+        "claim": "Speakers know an abstract system of categories and rules that goes far beyond anything they have heard. Part of that system reflects a human capacity for language, and second language learners can come to know subtle constraints that no teacher or textbook ever stated.",
+        "evidence": "Children and adult learners reliably reject sentences they have never been told are wrong, and accept new sentences they have never heard. Studies in the Universal Grammar tradition report learners who know restrictions absent from both their first language and their lessons, which is hard to explain by imitation of input alone.",
+        "voices": [
+          "Noam Chomsky",
+          "Lydia White",
+          "Bonnie Schwartz"
+        ]
+      },
+      {
+        "label": "Constructions from use",
+        "claim": "Grammar is a large network of form and meaning pairings, from fixed phrases to general patterns such as \"the X-er, the Y-er\". Learners build it gradually from the language they meet, generalizing from specific items, with frequency shaping what is learned first and best.",
+        "evidence": "Young children's early grammar is tied to particular words before it becomes general. Frequency effects appear everywhere in processing and learning. Corpus research shows how much of fluent speech is prefabricated, and argument structure patterns carry meaning of their own, as when \"She sneezed the napkin off the table\" is instantly understood.",
+        "voices": [
+          "Adele Goldberg",
+          "Michael Tomasello",
+          "Nick Ellis"
+        ]
+      },
+      {
+        "label": "Both, by area",
+        "claim": "The mind uses both. Some parts of grammar, such as regular past tense \"-ed\", behave like rules applied to any word, while irregular forms and many phrases are stored and retrieved from memory like words.",
+        "evidence": "Speakers add \"-ed\" to brand new verbs without hesitation, yet irregular forms such as \"went\" and \"brought\" show strong frequency effects, as stored items do. Some neurolinguistic work links the two kinds of knowledge to different memory systems.",
+        "voices": [
+          "Steven Pinker",
+          "Michael T. Ullman"
+        ]
+      }
+    ],
+    "whereItStands": "Usage-based and construction approaches have grown steadily in SLA and pedagogical grammar, and almost everyone now accepts that frequency, chunks and form-meaning pairings matter. The generative tradition remains active and has answers to many usage-based findings. What is still open is whether general learning from input can account for everything learners come to know, and how far adult learners can generalize beyond what they have met.",
+    "reflect": "A student can say \"I'm gonna\" and \"Can I get a coffee?\" perfectly but cannot explain any rule. Do they know English grammar, and what would you teach them next?",
+    "concepts": [
+      "construction-grammar",
+      "innatism-universal-grammar",
+      "usage-based-approaches",
+      "formulaic-language-and-collocation",
+      "pedagogical-grammar-form-meaning-use"
+    ],
+    "sources": [
+      {
+        "cite": "Goldberg, A. E. (2006). Constructions at work: The nature of generalization in language. Oxford University Press.",
+        "year": 2006,
+        "kind": "book"
+      },
+      {
+        "cite": "Tomasello, M. (2003). Constructing a language: A usage-based theory of language acquisition. Harvard University Press.",
+        "year": 2003,
+        "kind": "book"
+      },
+      {
+        "cite": "Ellis, N. C. (2002). Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition. Studies in Second Language Acquisition, 24(2), 143–188.",
+        "year": 2002,
+        "kind": "article"
+      },
+      {
+        "cite": "White, L. (2003). Second language acquisition and Universal Grammar. Cambridge University Press.",
+        "year": 2003,
+        "kind": "book"
+      },
+      {
+        "cite": "Pinker, S. (1999). Words and rules: The ingredients of language. Basic Books.",
+        "year": 1999,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-segmentals-vs-suprasegmentals",
+    "strand": "system",
+    "question": "Which matters more for being understood: individual sounds, or stress, rhythm and intonation?",
+    "stakes": "Pronunciation time in class is short. A teacher who drills \"th\" for weeks while a student's word stress makes them hard to follow has spent that time badly. For a student facing job interviews or teaching assistant screenings, the choice decides what gets practiced.",
+    "positions": [
+      {
+        "label": "Prosody first",
+        "claim": "Stress, rhythm and intonation (suprasegmentals, the features that stretch across syllables and phrases) do more for intelligibility than individual sounds. They organize speech for the listener, so teaching them first gives the biggest gain for the time spent.",
+        "evidence": "In an influential study, listeners' ratings of accented speech were tied more strongly to prosody than to individual sound errors. A later classroom study found that learners taught with a broad prosodic focus improved in spontaneous speech, while those taught only segmentals improved mainly in reading sentences aloud.",
+        "voices": [
+          "Judy B. Gilbert"
+        ]
+      },
+      {
+        "label": "Sounds matter most",
+        "claim": "Many breakdowns in understanding come from individual consonants and vowels, especially in conversations between second language speakers. Much of native-speaker prosody, such as weak forms and stress-timed rhythm, is not needed for international intelligibility.",
+        "evidence": "Jenkins's analysis of interactions among speakers of English as a lingua franca found that most breakdowns traced to consonants, vowel length and misplaced main stress in a phrase, which she listed in a \"Lingua Franca Core\". Many other prosodic features rarely caused problems.",
+        "voices": [
+          "Jennifer Jenkins"
+        ]
+      },
+      {
+        "label": "Prioritize by impact",
+        "claim": "The question is badly posed. Some sounds and some prosodic features matter a great deal and others barely matter. Teachers should prioritize whatever most harms this learner's intelligibility with these listeners.",
+        "evidence": "Errors in sound contrasts that distinguish many words (high functional load) hurt comprehension more than low-load errors. Misplaced word stress can derail listeners badly. Accent strength and intelligibility are only partly related, so a strong accent can still be easy to understand.",
+        "voices": [
+          "John Levis",
+          "Murray Munro",
+          "Tracey Derwing"
+        ]
+      }
+    ],
+    "whereItStands": "The field has largely moved past an either-or answer. The older belief that prosody always comes first has been qualified, and the evidence now points to prioritizing features by their effect on intelligibility, including high-functional-load sounds and word stress. Agreement is strong that intelligibility, not a native accent, is the right goal. Which features matter most for which listeners, and in which contexts, remains an active research question.",
+    "reflect": "A graduate student from Seoul has clear vowels but often stresses the wrong syllable in long words. With four tutoring sessions before a teaching screening, what would you work on?",
+    "concepts": [
+      "stress-rhythm-and-intonation",
+      "phonemes-and-allophones",
+      "functional-load",
+      "pronunciation-intelligibility-principle",
+      "english-as-lingua-franca"
+    ],
+    "sources": [
+      {
+        "cite": "Anderson-Hsieh, J., Johnson, R., & Koehler, K. (1992). The relationship between native speaker judgments of nonnative pronunciation and deviance in segmentals, prosody, and syllable structure. Language Learning, 42(4), 529–555.",
+        "year": 1992,
+        "kind": "article"
+      },
+      {
+        "cite": "Derwing, T. M., Munro, M. J., & Wiebe, G. (1998). Evidence in favor of a broad framework for pronunciation instruction. Language Learning, 48(3), 393–410.",
+        "year": 1998,
+        "kind": "article"
+      },
+      {
+        "cite": "Jenkins, J. (2000). The phonology of English as an international language. Oxford University Press.",
+        "year": 2000,
+        "kind": "book"
+      },
+      {
+        "cite": "Munro, M. J., & Derwing, T. M. (2006). The functional load principle in ESL pronunciation instruction: An exploratory study. System, 34(4), 520–531.",
+        "year": 2006,
+        "kind": "article"
+      },
+      {
+        "cite": "Field, J. (2005). Intelligibility and the listener: The role of lexical stress. TESOL Quarterly, 39(3), 399–423.",
+        "year": 2005,
+        "kind": "article"
+      },
+      {
+        "cite": "Levis, J. M. (2018). Intelligibility, oral communication, and the teaching of pronunciation. Cambridge University Press.",
+        "year": 2018,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-whose-norms",
+    "strand": "system",
+    "question": "Whose usage should a teaching grammar describe: the edited written standard, native-speaker conversation, or English as multilingual speakers actually use it?",
+    "stakes": "Students are marked right or wrong against some model. If the model is the written standard, everyday speech looks like error. If it is native-speaker talk, most of the world's English users look deficient. The choice affects grades, confidence and who counts as a good speaker.",
+    "positions": [
+      {
+        "label": "The written standard",
+        "claim": "Learners need the variety that carries the most weight in education, publishing and international business: standard written English. It is stable, well described and widely understood, and teaching anything less shortchanges learners who will be judged by it.",
+        "evidence": "Gatekeeping tests, academic writing and professional documents reward the standard. Quirk argued that teachers outside the native-speaking world owe their students this common standard, and that local varieties should not be presented as equivalent models.",
+        "voices": [
+          "Randolph Quirk"
+        ]
+      },
+      {
+        "label": "Real spoken English",
+        "claim": "Grammars built on writing misdescribe how people speak. Teaching grammars should describe conversation as it is, including features like heads (\"That house, it's huge\"), tails and vague language, so learners can understand and take part in everyday talk.",
+        "evidence": "Large spoken corpora show patterns that written-based grammars ignore or label wrong, used constantly by educated speakers. Corpus-based reference grammars now describe spoken and written English side by side, and many textbooks have adopted their findings.",
+        "voices": [
+          "Ronald Carter",
+          "Michael McCarthy",
+          "Douglas Biber"
+        ]
+      },
+      {
+        "label": "Multilingual users' English",
+        "claim": "People who learned English as an additional language now far outnumber those who grew up with it. Their successful usage, and established varieties such as Indian or Nigerian English, are legitimate models, and native-speaker norms should not be the yardstick.",
+        "evidence": "Research on English as a lingua franca documents features, such as uncounted \"informations\" or a single question tag \"isn't it?\", that recur without hurting understanding. Kachru argued that Outer Circle varieties have their own norms and should not be judged as failed native English.",
+        "voices": [
+          "Braj Kachru",
+          "Barbara Seidlhofer",
+          "Jennifer Jenkins"
+        ]
+      }
+    ],
+    "whereItStands": "There is now wide agreement that spoken and written grammar differ and that teaching materials should reflect real usage, so the second position has largely been absorbed. The written standard still governs high-stakes writing, and few argue against teaching it for that purpose. The live dispute is about the third position: whether lingua franca usage forms describable norms, and whether teaching toward it serves learners or limits them.",
+    "reflect": "A student from Manila writes \"I will be the one to fetch you later\" in an email to a professor. Would you mark it, discuss it, or leave it, and why?",
+    "concepts": [
+      "descriptive-vs-prescriptive-grammar",
+      "spoken-and-written-grammar",
+      "pedagogical-grammar-form-meaning-use",
+      "english-as-lingua-franca",
+      "world-englishes-three-circles",
+      "standard-language-ideology"
+    ],
+    "sources": [
+      {
+        "cite": "Quirk, R. (1990). Language varieties and standard language. English Today, 6(1), 3–10.",
+        "year": 1990,
+        "kind": "article"
+      },
+      {
+        "cite": "Kachru, B. B. (1991). Liberation linguistics and the Quirk concern. English Today, 7(1), 3–13.",
+        "year": 1991,
+        "kind": "article"
+      },
+      {
+        "cite": "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (1999). Longman grammar of spoken and written English. Longman.",
+        "year": 1999,
+        "kind": "book"
+      },
+      {
+        "cite": "Carter, R., & McCarthy, M. (2006). Cambridge grammar of English: A comprehensive guide. Cambridge University Press.",
+        "year": 2006,
+        "kind": "book"
+      },
+      {
+        "cite": "Seidlhofer, B. (2011). Understanding English as a lingua franca. Oxford University Press.",
+        "year": 2011,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-politeness-universals",
+    "strand": "system",
+    "question": "Are the categories of politeness and speech act theory universal, or built on Western, individualist assumptions?",
+    "stakes": "Pragmatics teaching tells learners how to request, refuse and apologize. If the framework is universal, it can be taught anywhere. If it smuggles in one culture's idea of a person, learners from other traditions may be taught that their own polite behavior is a mistake.",
+    "positions": [
+      {
+        "label": "Universal framework",
+        "claim": "All societies orient to face, a person's public self-image, with a wish to be approved of and a wish not to be imposed on. Languages differ in how they weigh these, but the same strategies of indirectness and mitigation appear everywhere.",
+        "evidence": "Brown and Levinson found closely parallel politeness strategies in unrelated languages, including English, Tamil and Tzeltal. Large cross-cultural studies of requests and apologies found that a shared set of strategy categories could code data from many languages, with differences mainly in frequency and choice.",
+        "voices": [
+          "Penelope Brown",
+          "Stephen C. Levinson"
+        ]
+      },
+      {
+        "label": "Culturally grounded",
+        "claim": "The model treats the individual's freedom from imposition as basic, which reflects Western values. In many societies, politeness is mainly about recognizing one's place in relationships and following social convention, not about managing individual wants.",
+        "evidence": "Matsumoto argued that Japanese face concerns acceptance within a group, and that honorifics are required by social relations even when nothing is imposed. Ide described discernment, the obligatory choice of forms by social position, as a kind of politeness the model neglects. Similar critiques came from Chinese and Igbo scholars.",
+        "voices": [
+          "Yoshiko Matsumoto",
+          "Sachiko Ide",
+          "Anna Wierzbicka"
+        ]
+      },
+      {
+        "label": "Judged in interaction",
+        "claim": "Politeness is not a fixed property of words or strategies. It is something participants evaluate, and argue about, in particular interactions. Theory should study how people themselves judge behavior as polite, rude or appropriate.",
+        "evidence": "The same utterance can be heard as polite, overly formal or sarcastic depending on the relationship and the history of the talk. Close analyses of real interaction show speakers contesting what counts as polite, which a fixed list of strategies cannot capture.",
+        "voices": [
+          "Gino Eelen",
+          "Richard J. Watts"
+        ]
+      }
+    ],
+    "whereItStands": "Brown and Levinson remains the most used framework, especially for coding data, and speech act categories are still a practical starting point. But the culture-bound critique is widely accepted as at least partly right, and much current research takes an interactional view in which politeness is judged in context. Whether some core of face is universal, beneath the cultural variation, is still debated.",
+    "reflect": "A Japanese exchange student emails a professor with long apologies before a short request, and an American classmate calls it \"too much\". Is anything wrong, and what would you tell each of them?",
+    "concepts": [
+      "politeness-and-face",
+      "speech-acts",
+      "l2-pragmatics-and-pragmatic-failure",
+      "implicature-and-the-cooperative-principle"
+    ],
+    "sources": [
+      {
+        "cite": "Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.",
+        "year": 1987,
+        "kind": "book"
+      },
+      {
+        "cite": "Blum-Kulka, S., House, J., & Kasper, G. (Eds.). (1989). Cross-cultural pragmatics: Requests and apologies. Ablex.",
+        "year": 1989,
+        "kind": "book"
+      },
+      {
+        "cite": "Matsumoto, Y. (1988). Reexamination of the universality of face: Politeness phenomena in Japanese. Journal of Pragmatics, 12(4), 403–426.",
+        "year": 1988,
+        "kind": "article"
+      },
+      {
+        "cite": "Ide, S. (1989). Formal forms and discernment: Two neglected aspects of universals of linguistic politeness. Multilingua, 8(2–3), 223–248.",
+        "year": 1989,
+        "kind": "article"
+      },
+      {
+        "cite": "Watts, R. J. (2003). Politeness. Cambridge University Press.",
+        "year": 2003,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-metalanguage-for-teachers-and-learners",
+    "strand": "system",
+    "question": "How much explicit knowledge about language, including grammatical terminology, do teachers and learners need?",
+    "stakes": "Teacher preparation programs decide how many linguistics courses to require, and textbooks decide whether to say \"present perfect\" or just show examples. For a student, it can mean hours memorizing labels or hours using the language.",
+    "positions": [
+      {
+        "label": "Knowledge is a resource",
+        "claim": "Teachers need deep, explicit knowledge of how language works to explain, diagnose errors and choose materials. Learners also benefit from explicit knowledge and some shared terminology, which make attention to form faster and more precise.",
+        "evidence": "Meta-analyses of instructed SLA find explicit instruction generally more effective than implicit instruction, at least on the measures used. Research on teacher language awareness shows that teachers with weak knowledge of grammar give vague or wrong explanations and avoid hard questions.",
+        "voices": [
+          "Lily Wong Fillmore",
+          "Catherine Snow",
+          "Stephen Andrews"
+        ]
+      },
+      {
+        "label": "Use matters, not labels",
+        "claim": "Being able to state a rule is a different thing from being able to use the language. Time spent on terminology and analysis is time not spent on meaningful input and practice, which is what builds fluent ability.",
+        "evidence": "A study of British university learners of French found their ability to name and explain grammar was only moderately related to their proficiency. Krashen argued that consciously learned rules serve only as a monitor for editing, not as the source of fluent speech. Many fluent speakers know almost no terminology.",
+        "voices": [
+          "Stephen Krashen"
+        ]
+      },
+      {
+        "label": "Functional metalanguage",
+        "claim": "The useful question is what kind. A small, purposeful metalanguage tied to meaning, used to talk about how a text achieves its effect, helps learners read and write, while isolated labeling exercises do not.",
+        "evidence": "A large randomized trial in English schools found that grammar taught in context, linked to writing choices, improved students' writing, with the largest gains for stronger writers. Work based on systemic functional linguistics shows young English learners using such talk to analyze and write academic texts.",
+        "voices": [
+          "Debra Myhill",
+          "Mary Schleppegrell"
+        ]
+      }
+    ],
+    "whereItStands": "There is broad agreement that teachers need substantial knowledge about language, even if they use little terminology with students. For learners the picture is more mixed: explicit knowledge helps, especially for adults and for writing, but labels alone do not produce use. Current evidence favors purposeful, meaning-linked metalanguage over both no terminology and rule memorization. How much explicit knowledge turns into fluent use remains contested.",
+    "reflect": "A student planning to teach English abroad asks whether she needs the linguistics course or can skip it for more practicum hours. What would you advise, and why?",
+    "concepts": [
+      "implicit-explicit-knowledge",
+      "explicit-grammar-instruction",
+      "pedagogical-grammar-form-meaning-use",
+      "systemic-functional-linguistics",
+      "monitor-model"
+    ],
+    "sources": [
+      {
+        "cite": "Andrews, S. (2007). Teacher language awareness. Cambridge University Press.",
+        "year": 2007,
+        "kind": "book"
+      },
+      {
+        "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+        "year": 2000,
+        "kind": "article"
+      },
+      {
+        "cite": "Alderson, J. C., Clapham, C., & Steel, D. (1997). Metalinguistic knowledge, language aptitude and language proficiency. Language Teaching Research, 1(2), 93–121.",
+        "year": 1997,
+        "kind": "article"
+      },
+      {
+        "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon.",
+        "year": 1982,
+        "kind": "book"
+      },
+      {
+        "cite": "Myhill, D. A., Jones, S. M., Lines, H., & Watson, A. (2012). Re-thinking grammar: The impact of embedded grammar teaching on students' writing and students' metalinguistic understanding. Research Papers in Education, 27(2), 139–166.",
+        "year": 2012,
+        "kind": "article"
+      }
+    ]
+  }
+]

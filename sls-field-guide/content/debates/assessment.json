@@ -1,0 +1,362 @@
+[
+  {
+    "id": "debate-consequences-in-validity",
+    "strand": "assessment",
+    "question": "Are the social consequences of using a test part of its validity, or a separate question?",
+    "stakes": "Tests decide who is admitted, placed, hired or allowed to stay in a country. If harm done by a test counts against its validity, test makers must answer for it. If not, someone else has to, and it is not always clear who.",
+    "positions": [
+      {
+        "label": "Consequences are part of validity",
+        "claim": "Validity is about the meaning of scores and the actions taken on them. If using a test leads to harmful effects that trace back to flaws in what it measures, that undermines its validity, not just its politics.",
+        "evidence": "Samuel Messick's unified view (1989) built consequences into validity alongside score meaning, and it shaped the professional Standards. In language testing, McNamara and Roever (2006) showed how tests used for citizenship and immigration carry social values that a purely technical analysis cannot see.",
+        "voices": [
+          "Samuel Messick",
+          "Tim McNamara",
+          "Elana Shohamy"
+        ]
+      },
+      {
+        "label": "Keep validity narrow",
+        "claim": "Validity should mean whether a test measures what it claims to measure. Consequences matter greatly, but folding them into validity makes the concept so broad it cannot guide practice. Evaluate test use separately, as a question of fairness or policy.",
+        "evidence": "Popham (1997) argued that consequential validity was \"right concern, wrong concept\" and confused test developers about their responsibilities. Borsboom, Mellenbergh and van Heerden (2004) argued that a test is valid if the attribute exists and causes variation in scores, a definition that leaves consequences out entirely.",
+        "voices": [
+          "W. James Popham",
+          "Denny Borsboom"
+        ]
+      },
+      {
+        "label": "Build an argument for the use",
+        "claim": "The practical answer is to stop arguing over the word. Whoever proposes a test use must lay out explicit claims, including claims that its consequences are beneficial, and back each with evidence. Consequences are then always examined, under a clear name.",
+        "evidence": "Kane's argument-based approach (2013) asks for an interpretation and use argument. Bachman and Palmer (2010) built an Assessment Use Argument for language tests that begins with intended consequences and works back to score meaning. This framework is now widely used in language test validation.",
+        "voices": [
+          "Michael Kane",
+          "Lyle Bachman",
+          "Adrian Palmer"
+        ]
+      }
+    ],
+    "whereItStands": "In language testing, the argument-based approach has largely become the working consensus, and consequences are routinely examined as part of justifying a use. The conceptual disagreement has not gone away, especially in psychometrics, where many still prefer a narrow definition. Both sides agree consequences matter. The open question is who is responsible for them: test developers, institutions that use scores, or both.",
+    "reflect": "A graduate program uses an English test cut score that excludes many applicants who later prove successful elsewhere. Is that a problem with the test, with the program, or both?",
+    "concepts": [
+      "validity",
+      "argument-based-validation",
+      "washback",
+      "critical-language-testing",
+      "test-fairness-and-bias"
+    ],
+    "sources": [
+      {
+        "cite": "Messick, S. (1989). Validity. In R. L. Linn (Ed.), Educational measurement (3rd ed., pp. 13–103). American Council on Education and Macmillan.",
+        "year": 1989,
+        "kind": "chapter"
+      },
+      {
+        "cite": "Popham, W. J. (1997). Consequential validity: Right concern, wrong concept. Educational Measurement: Issues and Practice, 16(2), 9–13.",
+        "year": 1997,
+        "kind": "article"
+      },
+      {
+        "cite": "Borsboom, D., Mellenbergh, G. J., & van Heerden, J. (2004). The concept of validity. Psychological Review, 111(4), 1061–1071.",
+        "year": 2004,
+        "kind": "article"
+      },
+      {
+        "cite": "Kane, M. T. (2013). Validating the interpretations and uses of test scores. Journal of Educational Measurement, 50(1), 1–73.",
+        "year": 2013,
+        "kind": "article"
+      },
+      {
+        "cite": "Bachman, L. F., & Palmer, A. S. (2010). Language assessment in practice. Oxford University Press.",
+        "year": 2010,
+        "kind": "book"
+      },
+      {
+        "cite": "McNamara, T., & Roever, C. (2006). Language testing: The social dimension. Blackwell.",
+        "year": 2006,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-task-vs-construct-interpretation",
+    "strand": "assessment",
+    "question": "When someone performs well on a real-world task in a test, can we conclude anything beyond \"they can do that task\"?",
+    "stakes": "Programs increasingly assess students with realistic tasks: giving directions, writing a complaint email, leading a meeting. Employers and admissions offices then read the results as general ability. Whether that leap is justified decides how much a task score should be trusted beyond the task itself.",
+    "positions": [
+      {
+        "label": "Interpret the task",
+        "claim": "Task-based assessment should tell us how well someone can do the tasks they will face in real life. The inference is to performance on similar tasks, judged by real-world success, not to a hidden ability behind the scores.",
+        "evidence": "Work at the University of Hawaiʻi at Mānoa (Norris, Brown, Hudson and Yoshioka, 1998) designed performance assessments around tasks students actually needed and judged them by task success. Supporters argue that teachers, employers and learners care about what someone can do, and that task outcomes are easier for them to understand than abstract scale points.",
+        "voices": [
+          "John Norris",
+          "Michael Long",
+          "James Dean Brown"
+        ]
+      },
+      {
+        "label": "Interpret the construct",
+        "claim": "Scores are only useful if they generalize. Real life holds endless tasks, and no test can sample them all. To predict performance on tasks not tested, we need a defined construct, an ability such as grammatical or pragmatic knowledge, that underlies many tasks.",
+        "evidence": "Bachman (2002) argued that task-based tests face a sampling problem: performance varies across tasks in ways task features do not reliably predict, so without a construct we cannot say what a score means for the next task. McNamara (1996) distinguished \"strong\" performance tests, scored on task completion, from \"weak\" ones, scored on language, and argued most real tests are the weak kind.",
+        "voices": [
+          "Lyle Bachman",
+          "Tim McNamara"
+        ]
+      },
+      {
+        "label": "Ability in context",
+        "claim": "The two cannot be separated. What we measure is ability as it is used in a particular kind of context, so construct definitions should name both the knowledge involved and the situations it is used in.",
+        "evidence": "Chapelle (1998) set out an interactionalist approach in which the construct includes the learner's abilities together with features of the context of use. This lets a test report both what a learner can do and why, and it guides decisions about how far to generalize.",
+        "voices": [
+          "Carol Chapelle"
+        ]
+      }
+    ],
+    "whereItStands": "Most language testers now accept some version of the interactionalist view: claims about ability should be tied to defined kinds of context. Pure task-only interpretation is rare in high-stakes testing, while purely abstract constructs are seen as too detached from use. The live disagreement is practical: how far one can generalize from a handful of tasks, and how to describe task difficulty well enough to predict it.",
+    "reflect": "A student aces a test in which she orders food and asks for directions in Spanish. Would you write in a recommendation that she can manage university courses taught in Spanish? Why or why not?",
+    "concepts": [
+      "performance-assessment",
+      "construct-definition",
+      "task-based-language-teaching",
+      "validity",
+      "argument-based-validation"
+    ],
+    "sources": [
+      {
+        "cite": "Norris, J. M., Brown, J. D., Hudson, T., & Yoshioka, J. (1998). Designing second language performance assessments (Technical Report No. 18). University of Hawaiʻi at Mānoa, Second Language Teaching & Curriculum Center.",
+        "year": 1998,
+        "kind": "report"
+      },
+      {
+        "cite": "McNamara, T. F. (1996). Measuring second language performance. Longman.",
+        "year": 1996,
+        "kind": "book"
+      },
+      {
+        "cite": "Bachman, L. F. (2002). Some reflections on task-based language performance assessment. Language Testing, 19(4), 453–476.",
+        "year": 2002,
+        "kind": "article"
+      },
+      {
+        "cite": "Chapelle, C. A. (1998). Construct definition and validity inquiry in SLA research. In L. F. Bachman & A. D. Cohen (Eds.), Interfaces between second language acquisition and language testing research (pp. 32–70). Cambridge University Press.",
+        "year": 1998,
+        "kind": "chapter"
+      },
+      {
+        "cite": "Norris, J. M. (2016). Current uses for task-based language assessment. Annual Review of Applied Linguistics, 36, 230–244.",
+        "year": 2016,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-proficiency-scales",
+    "strand": "assessment",
+    "question": "Do proficiency scales such as ACTFL and the CEFR describe how language ability actually develops, or are they useful administrative fictions?",
+    "stakes": "Job ads ask for \"B2 English.\" Teacher licenses require \"Advanced Low.\" Study-abroad programs and course syllabi are built around scale levels. If the levels do not reflect real development, decisions about people's careers rest on agreed labels rather than learning.",
+    "positions": [
+      {
+        "label": "Grounded descriptions",
+        "claim": "The scales were built carefully from experienced teachers' and testers' judgments and refined over decades. They capture real, observable differences in what learners can do with a language, and give everyone a shared, practical language for levels.",
+        "evidence": "North (2000) built the CEFR's illustrative descriptors by having teachers rate learners against many statements, then using Rasch measurement to place descriptors on a single scale. Descriptors that did not behave consistently were dropped. ACTFL's guidelines draw on decades of rated oral interviews. Both frameworks have since been revised in light of use.",
+        "voices": [
+          "Brian North"
+        ]
+      },
+      {
+        "label": "Administrative constructs",
+        "claim": "The scales describe what experts believe learners at each level can do, not how learners actually develop. They were not derived from acquisition data, and they are now used to harmonize systems and set policy far beyond what their evidence supports.",
+        "evidence": "Lantolf and Frawley (1985) argued the oral proficiency guidelines defined levels by reference to themselves rather than to learner data. Fulcher (2004) argued that the CEFR was being used politically to impose common standards. Hulstijn (2007) noted that the higher levels mix language ability with education and intellect, so many native speakers would not reach them.",
+        "voices": [
+          "Glenn Fulcher",
+          "James Lantolf",
+          "Jan Hulstijn"
+        ]
+      },
+      {
+        "label": "Useful but testable",
+        "claim": "Treat the scales as hypotheses about development. Keep them for communication, and test their levels against corpus and learner data to find the linguistic features that actually separate one level from the next.",
+        "evidence": "The English Profile program studied large learner corpora to identify \"criterial features,\" grammar and vocabulary that typically appear at each CEFR level (Hawkins and Filipović, 2012). Work of this kind has given the levels linguistic content and found both matches and mismatches with the descriptors.",
+        "voices": [
+          "John A. Hawkins"
+        ]
+      }
+    ],
+    "whereItStands": "Almost everyone agrees the scales are useful for communication and planning, and that they were not derived from acquisition research. The critique that they are not developmental sequences is widely accepted, including by many who use them. The live question is how far learner-corpus research can give the levels empirical content, and whether high-stakes uses such as migration and licensure have outrun the evidence.",
+    "reflect": "An employer asks you whether a graduate who self-reports \"CEFR B2 in Japanese\" can handle client phone calls in Japanese. How would you answer?",
+    "concepts": [
+      "proficiency-frameworks-actfl-cefr",
+      "rasch-and-item-response-theory",
+      "standard-setting-and-cut-scores",
+      "construct-definition",
+      "learner-corpora"
+    ],
+    "sources": [
+      {
+        "cite": "Council of Europe. (2001). Common European Framework of Reference for Languages: Learning, teaching, assessment. Cambridge University Press.",
+        "year": 2001,
+        "kind": "book"
+      },
+      {
+        "cite": "North, B. (2000). The development of a common framework scale of language proficiency. Peter Lang.",
+        "year": 2000,
+        "kind": "book"
+      },
+      {
+        "cite": "Lantolf, J. P., & Frawley, W. (1985). Oral proficiency testing: A critical analysis. The Modern Language Journal, 69(4), 337–345.",
+        "year": 1985,
+        "kind": "article"
+      },
+      {
+        "cite": "Fulcher, G. (2004). Deluded by artifices? The Common European Framework and harmonization. Language Assessment Quarterly, 1(4), 253–266.",
+        "year": 2004,
+        "kind": "article"
+      },
+      {
+        "cite": "Hulstijn, J. H. (2007). The shaky ground beneath the CEFR: Quantitative and qualitative dimensions of language proficiency. The Modern Language Journal, 91(4), 663–667.",
+        "year": 2007,
+        "kind": "article"
+      },
+      {
+        "cite": "Hawkins, J. A., & Filipović, L. (2012). Criterial features in L2 English: Specifying the reference levels of the Common European Framework. Cambridge University Press.",
+        "year": 2012,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-monolingual-testing-of-multilinguals",
+    "strand": "assessment",
+    "question": "Should language and content tests allow multilingual test takers to use all of their languages?",
+    "stakes": "Millions of students are tested only in the school language. A science test in English may then measure English more than science, and a bilingual child may look weaker than she is. Getting this wrong affects placement, graduation and how schools are judged.",
+    "positions": [
+      {
+        "label": "Test the whole repertoire",
+        "claim": "Multilinguals think and communicate with all their languages together. A test that bans all but one measures only part of what they know, and reflects a monolingual norm. Tests should invite translanguaging, the flexible use of a whole language repertoire.",
+        "evidence": "Shohamy (2011) reported Israeli research in which immigrant students from the former Soviet Union scored higher on mathematics tests given in both Hebrew and Russian than on Hebrew-only versions, suggesting the monolingual test underestimated their knowledge. García and Li Wei (2014) argue that bilinguals draw on one integrated repertoire, which monolingual tests cannot capture.",
+        "voices": [
+          "Elana Shohamy",
+          "Ofelia García",
+          "Li Wei"
+        ]
+      },
+      {
+        "label": "Separate content from language",
+        "claim": "For tests of mathematics, science or history, language should not get in the way, so bilingual versions, glossaries and other supports are justified. For tests whose purpose is to certify ability in one language, the construct requires that language alone.",
+        "evidence": "A review of accommodations for English learners (Abedi, Hofstetter and Lord, 2004) found that some, such as simplifying the English of test items or providing glossaries, raised English learners' scores with little effect on other students. That suggests they removed construct-irrelevant difficulty. The same logic, applied to a test of English, would remove the thing being measured.",
+        "voices": [
+          "Jamal Abedi"
+        ]
+      },
+      {
+        "label": "Score users need one language",
+        "claim": "Many decisions depend on ability in a specific language: whether a nurse can understand a patient in English, or whether a student can follow lectures in Japanese. A test that mixes languages cannot answer those questions, however fair it seems.",
+        "evidence": "The argument rests on validity for a stated use. If a score will be used to predict performance in a setting that runs in one language, evidence from other languages adds noise. Translanguaging assessments so far are mostly classroom-based and have little evidence for high-stakes decisions."
+      }
+    ],
+    "whereItStands": "There is broad agreement that content tests often underestimate multilingual students and that supports can help. Classroom and formative uses of translanguaging assessment are growing fast. For high-stakes tests of a named language, most testers still hold that the construct requires that language, though some argue the construct itself should change. The open problem is designing and scoring multilingual tests reliably at scale.",
+    "reflect": "A Hawaiʻi elementary school serves many children who speak Ilokano, Chuukese or Marshallese at home. Should its third-grade math test be offered with home-language support? Should its English reading test?",
+    "concepts": [
+      "multilingual-assessment",
+      "translanguaging",
+      "test-fairness-and-bias",
+      "construct-definition",
+      "english-learner-labels",
+      "monolingual-bias-multicompetence"
+    ],
+    "sources": [
+      {
+        "cite": "Shohamy, E. (2011). Assessing multilingual competencies: Adopting construct valid assessment policies. The Modern Language Journal, 95(3), 418–429.",
+        "year": 2011,
+        "kind": "article"
+      },
+      {
+        "cite": "García, O., & Li Wei. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.",
+        "year": 2014,
+        "kind": "book"
+      },
+      {
+        "cite": "Abedi, J., Hofstetter, C. H., & Lord, C. (2004). Assessment accommodations for English language learners: Implications for policy-based empirical research. Review of Educational Research, 74(1), 1–28.",
+        "year": 2004,
+        "kind": "article"
+      },
+      {
+        "cite": "Schissel, J. L., Leung, C., & Chalhoub-Deville, M. (2019). The construct of multilingualism in language testing. Language Assessment Quarterly, 16(4–5), 373–378.",
+        "year": 2019,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-at-home-ai-scored-tests",
+    "strand": "assessment",
+    "question": "Are short, at-home, computer-adaptive, machine-scored tests an acceptable basis for high-stakes university admission?",
+    "stakes": "Many international students now apply to universities with a short online English test taken at home. It is cheaper and easier to reach than traditional tests. If it predicts poorly, students may arrive underprepared, or able students may be turned away.",
+    "positions": [
+      {
+        "label": "Acceptable with evidence",
+        "claim": "A test does not need to be long or human-scored to be valid. Adaptive tests target each person's level efficiently, machine scoring is consistent, and remote testing widens access for students far from test centers. The evidence should decide, not the format.",
+        "evidence": "Developers of the Duolingo English Test described machine-learning methods for building and scoring items (Settles, LaFlair and Hagiwara, 2020) and report correlations with older tests and with academic outcomes. Earlier work on automated speaking tests (Bernstein, Van Moere and Cheng, 2010) showed machine scores agreeing closely with human ratings for some kinds of speech.",
+        "voices": [
+          "Burr Settles",
+          "Geoffrey LaFlair",
+          "Jared Bernstein"
+        ]
+      },
+      {
+        "label": "Construct too narrow",
+        "claim": "Short, machine-scored tasks capture what machines can score, not the extended academic speaking, listening and writing university demands. Agreement with other test scores is not the same as measuring the same ability, and at-home testing raises security concerns.",
+        "evidence": "Wagner's 2020 review of the Duolingo English Test found its tasks had little in common with university language tasks, noted a lack of independent validation research, and concluded its scores could not be recommended for admission. Xi (2010) and others warned that automated scoring tends to reward features it can count, such as length and vocabulary, which narrows the construct and invites gaming.",
+        "voices": [
+          "Elvis Wagner",
+          "Xiaoming Xi"
+        ]
+      },
+      {
+        "label": "Depends on the decision",
+        "claim": "No test is acceptable or unacceptable in general. Each university should check what kind of evidence backs the use it makes, combine scores with other information, and monitor how admitted students do.",
+        "evidence": "Isbell and Kremmel (2020) compared at-home options during the pandemic and found they differed widely in the validity evidence available and in security. They concluded that suitability depends on the decision, and recommended that institutions treat such scores cautiously and look at local outcomes.",
+        "voices": [
+          "Daniel R. Isbell",
+          "Benjamin Kremmel"
+        ]
+      }
+    ],
+    "whereItStands": "Short, at-home tests are now widely accepted, a shift the pandemic sped up. Independent research has grown but still lags behind the developers' own studies. Most testers take the middle view: the format is not disqualifying, but evidence for academic admission must be shown, and institutions should check local outcomes. Concerns about construct breadth and at-home security remain live, and new generative AI tools add fresh ones.",
+    "reflect": "Your university is deciding whether to accept a 60-minute at-home English test for graduate admission. What one piece of evidence would you most want to see first?",
+    "concepts": [
+      "standardized-proficiency-tests",
+      "automated-speaking-assessment",
+      "automated-writing-evaluation",
+      "validity",
+      "construct-definition",
+      "test-fairness-and-bias"
+    ],
+    "sources": [
+      {
+        "cite": "Settles, B., LaFlair, G. T., & Hagiwara, M. (2020). Machine learning–driven language assessment. Transactions of the Association for Computational Linguistics, 8, 247–263.",
+        "year": 2020,
+        "kind": "article"
+      },
+      {
+        "cite": "Wagner, E. (2020). Duolingo English Test, revised version July 2019. Language Assessment Quarterly, 17(3), 300–315.",
+        "year": 2020,
+        "kind": "article"
+      },
+      {
+        "cite": "Isbell, D. R., & Kremmel, B. (2020). Test review: Current options in at-home language proficiency tests for making high-stakes decisions. Language Testing, 37(4), 600–619.",
+        "year": 2020,
+        "kind": "article"
+      },
+      {
+        "cite": "Xi, X. (2010). Automated scoring and feedback systems: Where are we and where are we heading? Language Testing, 27(3), 291–300.",
+        "year": 2010,
+        "kind": "article"
+      },
+      {
+        "cite": "Bernstein, J., Van Moere, A., & Cheng, J. (2010). Validating automated speaking tests. Language Testing, 27(3), 355–377.",
+        "year": 2010,
+        "kind": "article"
+      }
+    ]
+  }
+]

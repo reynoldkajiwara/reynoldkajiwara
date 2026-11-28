@@ -1,0 +1,365 @@
+[
+  {
+    "id": "debate-paradigm-compatibility",
+    "strand": "research",
+    "question": "Can quantitative and qualitative research be genuinely combined, or do they rest on incompatible assumptions about knowledge?",
+    "stakes": "Graduate students are increasingly told to use mixed methods, and grant panels often favor them. If the combination is incoherent, students are being trained to produce studies that are neither good statistics nor good ethnography. If it works, single-method training leaves them underprepared.",
+    "positions": [
+      {
+        "label": "Incompatible paradigms",
+        "claim": "Quantitative and qualitative research rest on different beliefs about reality and knowledge. One seeks general laws that an outside observer can measure; the other holds that meaning is constructed by people in context. Mixing them produces studies that quietly adopt one view and use the other as decoration.",
+        "evidence": "The two traditions judge quality by different criteria, such as statistical validity versus credibility and transferability, so one study cannot meet both sets at once. Lincoln and Guba set out naturalistic inquiry as a coherent alternative paradigm with its own criteria, not a supplement to measurement.",
+        "voices": [
+          "Yvonna Lincoln",
+          "Egon Guba"
+        ]
+      },
+      {
+        "label": "Pragmatic combination",
+        "claim": "Research questions, not philosophical commitments, should decide methods. Numbers and words answer different parts of a question, and combining them gives a fuller, better checked picture than either alone.",
+        "evidence": "Many real questions have both parts: whether a program raised test scores, and why some students thrived while others did not. Pragmatism, a philosophical tradition that judges ideas by their consequences, offers a coherent basis. Many well regarded applied linguistics studies combine a quasi-experiment with interviews or observation.",
+        "voices": [
+          "R. Burke Johnson",
+          "Anthony J. Onwuegbuzie",
+          "Zoltán Dörnyei"
+        ]
+      },
+      {
+        "label": "Productive tension",
+        "claim": "The paradigms do differ, and that is the reason to combine them. Putting different ways of knowing side by side, and taking seriously where they disagree, yields insight that neither gives alone.",
+        "evidence": "When survey results and interviews conflict, the conflict itself often reveals something, such as a questionnaire item that participants understood differently than the researchers did. Greene's dialectical stance treats such divergence as a finding to explain rather than an error to smooth over.",
+        "voices": [
+          "Jennifer C. Greene"
+        ]
+      }
+    ],
+    "whereItStands": "The \"paradigm wars\" of the 1980s have cooled, and mixed methods is now a recognized approach with its own journals and textbooks, including in applied linguistics. Even Guba and Lincoln later allowed that some paradigms can be combined. The live criticism has shifted from whether combining is possible to how well it is done: reviews find that many studies place the two strands side by side without truly integrating them.",
+    "reflect": "A thesis student plans a pre-test and post-test study, then adds three interviews \"to make it mixed methods\". Is that a mixed methods study, and what would make it one?",
+    "concepts": [
+      "research-paradigms",
+      "mixed-methods-research",
+      "trustworthiness-triangulation-reflexivity",
+      "internal-external-validity",
+      "qualitative-coding-thematic-analysis"
+    ],
+    "sources": [
+      {
+        "cite": "Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.",
+        "year": 1985,
+        "kind": "book"
+      },
+      {
+        "cite": "Johnson, R. B., & Onwuegbuzie, A. J. (2004). Mixed methods research: A research paradigm whose time has come. Educational Researcher, 33(7), 14–26.",
+        "year": 2004,
+        "kind": "article"
+      },
+      {
+        "cite": "Greene, J. C. (2007). Mixed methods in social inquiry. Jossey-Bass.",
+        "year": 2007,
+        "kind": "book"
+      },
+      {
+        "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.",
+        "year": 2007,
+        "kind": "book"
+      },
+      {
+        "cite": "Riazi, A. M., & Candlin, C. N. (2014). Mixed-methods research in language teaching and learning: Opportunities, issues and challenges. Language Teaching, 47(2), 135–173.",
+        "year": 2014,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-significance-testing",
+    "strand": "research",
+    "question": "Should applied linguistics move away from p-values and null hypothesis significance testing?",
+    "stakes": "Whether a teaching method \"works\" is often announced on the basis of p < .05. If that threshold misleads, teachers and programs adopt methods with tiny effects, or drop useful ones that missed the cutoff in a small study. Readers of research need to know what the numbers really say.",
+    "positions": [
+      {
+        "label": "Report effects instead",
+        "claim": "A p-value says nothing about how large or important an effect is, and a yes-or-no threshold invites misreading. Research should report effect sizes with confidence intervals and build knowledge across studies through meta-analysis.",
+        "evidence": "Reviews of second language research found heavy reliance on significance tests with small samples and frequent misinterpretation, such as reading a non-significant result as proof of no effect. Field-specific benchmarks now exist for interpreting effect sizes, and the American Statistical Association issued a formal warning about misuse of p-values.",
+        "voices": [
+          "Luke Plonsky",
+          "John Norris",
+          "Geoff Cumming"
+        ]
+      },
+      {
+        "label": "Keep it, use it well",
+        "claim": "The problem is misuse, not the tool. Significance tests control how often researchers are fooled by chance, which effect sizes alone do not. Better practice means adequate power, justified thresholds, preregistration and reporting effect sizes alongside tests.",
+        "evidence": "Without some error control, flexible analysis lets researchers find a pattern in almost any data. Proposals to justify or tighten alpha, and equivalence tests that can show an effect is too small to matter, address the main complaints while keeping a clear decision procedure that reviewers and readers can check.",
+        "voices": [
+          "Daniël Lakens"
+        ]
+      },
+      {
+        "label": "Go Bayesian",
+        "claim": "Bayesian methods answer the question researchers actually want answered: given the data, how strong is the evidence for one hypothesis over another, and how plausible are different effect sizes? They can also show evidence for no effect.",
+        "evidence": "Bayes factors can distinguish \"evidence of no difference\" from \"not enough data\", which a non-significant p-value cannot. Accessible software and tutorials written for second language researchers have made these analyses practical.",
+        "voices": [
+          "Eric-Jan Wagenmakers",
+          "Reza Norouzian"
+        ]
+      }
+    ],
+    "whereItStands": "There is near consensus that p-values alone are not enough: effect sizes, confidence intervals and attention to power are now expected in major applied linguistics journals. Few call for an outright ban. Significance testing remains the most common practice, now usually alongside effect sizes. Whether Bayesian methods should become standard is still open, and their uptake in the field is growing but limited.",
+    "reflect": "A study of 24 students finds a new vocabulary app beat flashcards, p = .04. A program director asks you if they should buy it. What else would you want to know?",
+    "concepts": [
+      "null-hypothesis-significance-testing",
+      "effect-size-confidence-intervals",
+      "research-synthesis-meta-analysis",
+      "replication-open-science",
+      "sampling-generalizability"
+    ],
+    "sources": [
+      {
+        "cite": "Norris, J. M. (2015). Statistical significance testing in second language research: Basic problems and suggestions for reform. Language Learning, 65(S1), 97–126.",
+        "year": 2015,
+        "kind": "article"
+      },
+      {
+        "cite": "Plonsky, L., & Oswald, F. L. (2014). How big is \"big\"? Interpreting effect sizes in L2 research. Language Learning, 64(4), 878–912.",
+        "year": 2014,
+        "kind": "article"
+      },
+      {
+        "cite": "Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129–133.",
+        "year": 2016,
+        "kind": "article"
+      },
+      {
+        "cite": "Cumming, G. (2014). The new statistics: Why and how. Psychological Science, 25(1), 7–29.",
+        "year": 2014,
+        "kind": "article"
+      },
+      {
+        "cite": "Lakens, D., Adolfi, F. G., Albers, C. J., Anvari, F., Apps, M. A. J., Argamon, S. E., et al. (2018). Justify your alpha. Nature Human Behaviour, 2(3), 168–171.",
+        "year": 2018,
+        "kind": "article"
+      },
+      {
+        "cite": "Norouzian, R., de Miranda, M., & Plonsky, L. (2018). The Bayesian revolution in second language research: An applied approach. Language Learning, 68(4), 1032–1075.",
+        "year": 2018,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-replication-fit",
+    "strand": "research",
+    "question": "Is replication a sensible standard for a field that studies people in particular contexts?",
+    "stakes": "Teachers and policymakers often act on a single study. If findings would not hold up when repeated, that is risky. But if every classroom is different, demanding identical results may undervalue careful work on one community, school or group of learners.",
+    "positions": [
+      {
+        "label": "Replicate far more",
+        "claim": "A finding that has been shown once is a hypothesis, not knowledge. Second language research replicates very little, so many widely cited claims rest on a single small study. Close and conceptual replications should be routine and valued.",
+        "evidence": "A systematic review estimated one published replication for every 400 second language research articles, and found that replications usually changed many features of the original at once, which makes their results hard to interpret. In psychology, a large coordinated project reproduced well under half of the effects it tested, a warning for neighboring fields that use similar methods.",
+        "voices": [
+          "Emma Marsden",
+          "Graeme Porte",
+          "Kara Morgan-Short"
+        ]
+      },
+      {
+        "label": "Context is the point",
+        "claim": "Much research on language learning and use aims to understand a particular setting in depth, not to produce laws that hold everywhere. Judging it by replicability misreads its purpose. Readers should judge whether insights transfer to their own setting.",
+        "evidence": "Classrooms, communities and histories cannot be recreated, so a second study is always a different study. Lincoln and Guba proposed criteria such as credibility and transferability for interpretive research. Even in psychology, a reanalysis found that effects judged more sensitive to context were less likely to replicate.",
+        "voices": [
+          "Yvonna Lincoln",
+          "Egon Guba"
+        ]
+      },
+      {
+        "label": "Replication maps context",
+        "claim": "Replication and context are allies. Repeating a study deliberately in new settings, with new learners or languages, shows which findings travel and which depend on local conditions. A failed replication is information about context, not just a failure.",
+        "evidence": "Planned series of replications across settings, and coordinated multi-site studies, can test whether an effect holds for different first languages, ages or proficiency levels. Guides to replication in applied linguistics present it as a way to explore the limits of a finding."
+      }
+    ],
+    "whereItStands": "The open science movement has made the case for more replication widely accepted in quantitative second language research, and journals now publish replications and offer preregistered report formats. Most researchers accept that interpretive, qualitative work has different aims and should be judged by different criteria. The live question is practical: which findings most need replicating, and how to read results that differ across contexts.",
+    "reflect": "A famous study found that a feedback technique helped university learners in Canada. Your local high school wants to adopt it. How much should that one study count?",
+    "concepts": [
+      "replication-open-science",
+      "sampling-generalizability",
+      "internal-external-validity",
+      "trustworthiness-triangulation-reflexivity",
+      "case-study-research"
+    ],
+    "sources": [
+      {
+        "cite": "Marsden, E., Morgan-Short, K., Thompson, S., & Abugaber, D. (2018). Replication in second language research: Narrative and systematic reviews and recommendations for the field. Language Learning, 68(2), 321–391.",
+        "year": 2018,
+        "kind": "article"
+      },
+      {
+        "cite": "Porte, G. (Ed.). (2012). Replication research in applied linguistics. Cambridge University Press.",
+        "year": 2012,
+        "kind": "book"
+      },
+      {
+        "cite": "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349(6251), aac4716.",
+        "year": 2015,
+        "kind": "article"
+      },
+      {
+        "cite": "Van Bavel, J. J., Mende-Siedlecki, P., Brady, W. J., & Reinero, D. A. (2016). Contextual sensitivity in scientific reproducibility. Proceedings of the National Academy of Sciences, 113(23), 6454–6459.",
+        "year": 2016,
+        "kind": "article"
+      },
+      {
+        "cite": "Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.",
+        "year": 1985,
+        "kind": "book"
+      }
+    ]
+  },
+  {
+    "id": "debate-research-practice-gap",
+    "strand": "research",
+    "question": "Should SLA research be expected to tell teachers what to do?",
+    "stakes": "Teachers are told to use \"evidence-based\" methods, and programs cite research to justify curricula. If research cannot deliver clear guidance, those claims are inflated. If it can, teachers who ignore it may be shortchanging students.",
+    "positions": [
+      {
+        "label": "Yes, offer principles",
+        "claim": "Decades of research on instructed second language acquisition have produced findings robust enough to guide teaching. Researchers have a duty to distill them into principles that teachers can use, while leaving room for local adaptation.",
+        "evidence": "Meta-analyses show consistent effects for explicit instruction, corrective feedback and interaction. Researchers have drawn up lists of research-based principles for instructed learning, and Long built task-based language teaching on SLA findings.",
+        "voices": [
+          "Rod Ellis",
+          "Michael Long"
+        ]
+      },
+      {
+        "label": "No, teachers decide",
+        "claim": "Teaching is a local, situated practice. Findings from other settings cannot dictate what works in a particular classroom. Teachers are knowledge-makers, and their own inquiry into their classrooms deserves equal standing.",
+        "evidence": "Studies show many teachers rarely read research and find it remote from their conditions, such as large classes or set exams. The postmethod argument holds that no method fits all contexts, and practitioner research traditions show teachers producing useful understanding of their own classrooms.",
+        "voices": [
+          "Dick Allwright",
+          "B. Kumaravadivelu",
+          "Simon Borg"
+        ]
+      },
+      {
+        "label": "Inform, not dictate",
+        "claim": "Research cannot prescribe, but it can sharpen teachers' expectations, reveal what is likely to help or not, and supply options. Its usefulness grows when the research is classroom-based and done with teachers.",
+        "evidence": "Lightbown argued early on that SLA research should inform teachers' expectations rather than hand them methods, and later reviewed how classroom-based studies had become more relevant. Spada discussed how SLA findings have been misapplied to teaching, and why laboratory results do not always carry over to classrooms.",
+        "voices": [
+          "Patsy M. Lightbown",
+          "Nina Spada"
+        ]
+      }
+    ],
+    "whereItStands": "Most researchers now hold some version of the middle position: research should inform professional judgment, not replace it. The gap between research and classrooms is widely acknowledged as real, and efforts such as plain-language summaries and teacher-researcher partnerships aim to narrow it. Disagreement remains over how firm the evidence is for specific practices, and over whose knowledge counts.",
+    "reflect": "A new teacher reads that recasts work less well than prompts, but her students seem to respond well to recasts. Whose evidence should win, hers or the research's?",
+    "concepts": [
+      "instructed-sla-effectiveness",
+      "postmethod-condition",
+      "action-research",
+      "classroom-observation-research",
+      "reading-research-article"
+    ],
+    "sources": [
+      {
+        "cite": "Lightbown, P. M. (1985). Great expectations: Second-language acquisition research and classroom teaching. Applied Linguistics, 6(2), 173–189.",
+        "year": 1985,
+        "kind": "article"
+      },
+      {
+        "cite": "Ellis, R. (2005). Principles of instructed language learning. System, 33(2), 209–224.",
+        "year": 2005,
+        "kind": "article"
+      },
+      {
+        "cite": "Kumaravadivelu, B. (1994). The postmethod condition: (E)merging strategies for second/foreign language teaching. TESOL Quarterly, 28(1), 27–48.",
+        "year": 1994,
+        "kind": "article"
+      },
+      {
+        "cite": "Allwright, D. (2003). Exploratory practice: Rethinking practitioner research in language teaching. Language Teaching Research, 7(2), 113–141.",
+        "year": 2003,
+        "kind": "article"
+      },
+      {
+        "cite": "Borg, S. (2010). Language teacher research engagement. Language Teaching, 43(4), 391–429.",
+        "year": 2010,
+        "kind": "article"
+      },
+      {
+        "cite": "Spada, N. (2015). SLA research and L2 pedagogy: Misapplications and questions of relevance. Language Teaching, 48(1), 69–81.",
+        "year": 2015,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-objectivity-vs-advocacy",
+    "strand": "research",
+    "question": "Should researchers aim for neutrality, or is research with minoritized language communities properly a form of advocacy?",
+    "stakes": "Research on Pidgin, heritage languages and Indigenous languages is used in court cases, school policy and funding decisions. Whether a researcher is seen as neutral expert or committed ally shapes how findings are trusted, and whether communities benefit from work done on their languages.",
+    "positions": [
+      {
+        "label": "Objectivity, then commitment",
+        "claim": "Researchers serve communities best by producing findings that hold up under hostile scrutiny. Commitment matters, but it should follow from careful, objective work, because only results that opponents cannot dismiss as partisan can change courts and policy.",
+        "evidence": "In the 1979 Ann Arbor case on African American students' language, linguists' testimony carried weight because it rested on established research. Labov argued that objectivity and commitment are compatible, and that researchers who benefit from a community's data owe it a debt.",
+        "voices": [
+          "William Labov"
+        ]
+      },
+      {
+        "label": "Research as advocacy",
+        "claim": "No research on language and power is neutral. Researchers should be open about their commitments and do research \"for\" and \"with\" communities, using their expertise to challenge the disadvantages those communities face.",
+        "evidence": "Cameron and colleagues distinguished ethical research on a community, advocacy for it, and empowering research with it, and argued for the last two. Rickford showed that sociolinguists built careers on African American speech while giving back little, and called for active repayment.",
+        "voices": [
+          "Deborah Cameron",
+          "Ben Rampton",
+          "John Rickford"
+        ]
+      },
+      {
+        "label": "Community-led research",
+        "claim": "The neutrality question is posed from the outsider's side. In Indigenous and minoritized communities, research should be shaped and governed by the community: its questions, its consent processes and its control over data and knowledge.",
+        "evidence": "Smith's work showed how research has served colonial interests and how Indigenous communities can set their own research agendas. In language documentation, community-based models in which speakers are partners and decision-makers have become widely advocated.",
+        "voices": [
+          "Linda Tuhiwai Smith",
+          "Ewa Czaykowska-Higgins"
+        ]
+      }
+    ],
+    "whereItStands": "Few researchers who work with minoritized languages now defend detachment alone. Most accept obligations to the communities they study, and community-based and collaborative models are increasingly expected, especially in Indigenous language work. Real disagreement remains over how far commitment should shape research questions and interpretation, and how to preserve credibility with policymakers who distrust advocates.",
+    "reflect": "A school district asks a researcher who loves and speaks Pidgin to evaluate whether allowing Pidgin in classrooms helps literacy. Should she take the job, and how should she run it?",
+    "concepts": [
+      "research-ethics",
+      "decolonizing-community-based-research",
+      "critical-applied-linguistics",
+      "language-documentation-conservation",
+      "hawaii-creole-pidgin"
+    ],
+    "sources": [
+      {
+        "cite": "Labov, W. (1982). Objectivity and commitment in linguistic science: The case of the Black English trial in Ann Arbor. Language in Society, 11(2), 165–201.",
+        "year": 1982,
+        "kind": "article"
+      },
+      {
+        "cite": "Cameron, D., Frazer, E., Harvey, P., Rampton, M. B. H., & Richardson, K. (1992). Researching language: Issues of power and method. Routledge.",
+        "year": 1992,
+        "kind": "book"
+      },
+      {
+        "cite": "Rickford, J. R. (1997). Unequal partnership: Sociolinguistics and the African American speech community. Language in Society, 26(2), 161–197.",
+        "year": 1997,
+        "kind": "article"
+      },
+      {
+        "cite": "Smith, L. T. (1999). Decolonizing methodologies: Research and Indigenous peoples. Zed Books.",
+        "year": 1999,
+        "kind": "book"
+      },
+      {
+        "cite": "Czaykowska-Higgins, E. (2009). Research models, community engagement, and linguistic fieldwork: Reflections on working within Canadian Indigenous communities. Language Documentation & Conservation, 3(1), 15–50.",
+        "year": 2009,
+        "kind": "article"
+      }
+    ]
+  }
+]
