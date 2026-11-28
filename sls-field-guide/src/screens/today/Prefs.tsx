@@ -3,7 +3,7 @@ import { useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { content } from '../../lib/content';
 import { isoDay } from '../../lib/dates';
-import { isIosHomeScreenApp } from '../../lib/install';
+import { isSiteApp, isStandalone } from '../../lib/install';
 import { can, saveFile } from '../../lib/platform';
 import { go, href } from '../../lib/router';
 import { deviceStorage, exportState, importState, resetAll, setPrefs, state } from '../../lib/store';
@@ -41,8 +41,8 @@ export function Prefs() {
 
   const where = cloud
     ? 'Your progress, notes and settings are kept in your Claude account and on this device. Only you can see them.'
-    : deviceStorage.value && isIosHomeScreenApp()
-      ? 'Your progress, notes and settings are kept on this iPhone, inside this app, and nowhere else. Nothing is sent anywhere. Save a backup file now and then: it is what protects your progress if the app is removed or the iPhone is replaced.'
+    : deviceStorage.value && isSiteApp() && isStandalone()
+      ? 'Your progress, notes and settings are kept on this iPhone, inside this app, and nowhere else. Nothing is sent anywhere. Use “Save a backup file” now and then: that file is what protects your progress if the app is removed or the iPhone is replaced.'
       : deviceStorage.value
       ? 'Your progress, notes and settings are kept on this device, in this browser. Nothing is sent anywhere. A backup file is the way to move them or keep a spare copy.'
       : 'This browser is not letting the guide keep data, so progress lasts for this visit only. Save a backup file before you leave to keep it.';

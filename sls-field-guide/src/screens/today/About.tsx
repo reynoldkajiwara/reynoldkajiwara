@@ -1,6 +1,7 @@
 /** About: what this is, how learning works here, how the content was made and checked, and this copy's version. */
 import { APP_NAME } from '../../lib/brand';
 import { content } from '../../lib/content';
+import { can } from '../../lib/platform';
 import { href } from '../../lib/router';
 import { Callout, Page, PageHeader, Prose, Section, Stack, StatLine } from '../../ui';
 import { plural } from './shared';
@@ -89,7 +90,10 @@ export function About() {
           <Prose
             paragraphs={[
               'Program facts, such as courses and what they cover, come only from the department’s public pages and link back to them. This guide never states policy. Degree requirements live in the department handbook and the university catalog, and those are the places to check before advising anyone.',
-              'Answers and feedback from Claude, where they appear, are marked as such. They can be wrong too, and the sources on the entry stay the authority.',
+              // Only where Claude features exist (inside the claude.ai artifact); the plain site has none.
+              ...(can.value.ai
+                ? ['Answers and feedback from Claude, where they appear, are marked as such. They can be wrong too, and the sources on the entry stay the authority.']
+                : []),
             ]}
           />
         </Stack>
