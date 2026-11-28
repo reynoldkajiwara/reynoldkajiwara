@@ -27,6 +27,13 @@
   }
 }
 
+/* Mid widths only: the page is too narrow for a 40rem column plus a margin, so share it by ratio. */
+@media (min-width: 37.5rem) and (max-width: 59.99rem) {
+  .today-layout {
+    grid-template-columns: var(--split-a, minmax(0, 1.5fr)) minmax(11rem, 1fr);
+  }
+}
+
 /* The Add to Home Screen note: one quiet line, plain site in Safari on an iPhone only. */
 .today-install {
   display: flex;
