@@ -11,7 +11,8 @@
  * Either way it visits one unknown id per id-route kind, which must show a not-found state.
  * --only picks routes by name from the full list.
  *
- * The sample run checks every route at 390x844 and 1280x800 in both themes; --full checks 390x844 light
+ * The sample run checks every route at 390x844 and 1280x800 in both themes, and at the foldable sizes 466x678,
+ * 626x890 and 890x626 in light; --full checks 390x844 light
  * and 1280x800 dark. Each setting also opens #welcome and #today for a first-run learner (nothing stored),
  * which must both show Welcome. A real id must never show a not-found h1. The checks: no console
  * errors, page errors, unhandled rejections or failed requests; exactly one non-empty h1; no sideways
@@ -204,7 +205,14 @@ async function checkRoutes(browser, base, key, routes) {
   // The sample run is cheap, so it covers both themes at both sizes; --full keeps to two settings for time.
   const settings = [
     { name: 'phone-light', width: 390, height: 844, scheme: 'light' },
-    ...(full ? [] : [{ name: 'phone-dark', width: 390, height: 844, scheme: 'dark' }, { name: 'desk-light', width: 1280, height: 800, scheme: 'light' }]),
+    ...(full ? [] : [
+      { name: 'phone-dark', width: 390, height: 844, scheme: 'dark' },
+      { name: 'desk-light', width: 1280, height: 800, scheme: 'light' },
+      // A book-style foldable, by width range only: closed (a narrow phone), open upright, open on its side.
+      { name: 'fold-closed', width: 466, height: 678, scheme: 'light' },
+      { name: 'fold-open', width: 626, height: 890, scheme: 'light' },
+      { name: 'fold-side', width: 890, height: 626, scheme: 'light' },
+    ]),
     { name: 'desk-dark', width: 1280, height: 800, scheme: 'dark' },
   ];
   const failures = [];
@@ -290,7 +298,7 @@ async function checkRoutes(browser, base, key, routes) {
   const server = await serve(dist);
   const base = `http://127.0.0.1:${server.address().port}/index.html`;
   const browser = await chromium.launch();
-  console.log(`${full ? 'Full' : 'Sample'} run: ${content.concepts.length} concepts, ${routes.length} routes x 2 settings`);
+  console.log(`${full ? 'Full' : 'Sample'} run: ${content.concepts.length} concepts, ${routes.length} routes x ${full ? 2 : 7} settings`);
 
   const { settings, failures, byKind } = await checkRoutes(browser, base, key, routes);
   let flowResult = { checks: 0, failures: [], timings: [] };

@@ -53,11 +53,6 @@ export function isStandalone(): boolean {
   }
 }
 
-/** Running as the Home Screen app on an iPhone or iPad: where "kept on this iPhone" is true. */
-export function isIosHomeScreenApp(): boolean {
-  return isSiteApp() && iosStandaloneFlag() === true;
-}
-
 function hintWanted(): boolean {
   // In a Safari tab on iOS (navigator.standalone exists and is false), on the plain site, not dismissed.
   return isSiteApp() && iosStandaloneFlag() === false && !isStandalone() && local.getItem(HINT_KEY) !== '1';

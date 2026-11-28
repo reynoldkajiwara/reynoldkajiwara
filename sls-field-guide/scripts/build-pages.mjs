@@ -76,7 +76,7 @@ const shellCss = /\.boot\b/.test(css)
 // Theme colors come from the tokens (page paper, light and dark), so the status bar matches the page.
 const tokens = readFileSync(join(ROOT, 'src', 'styles', 'tokens.css'), 'utf8');
 const lightBlock = tokens.slice(tokens.indexOf(':root {'), tokens.indexOf('\n@media'));
-const darkBlock = tokens.slice(tokens.indexOf(':root[data-theme="dark"]'));
+const darkBlock = tokens.slice(tokens.lastIndexOf(':root[data-theme="dark"]')); // the last one: the first mention is in the header comment
 const tokenIn = (block, name) => new RegExp(`--${name}:\\s*(#[0-9A-Fa-f]{3,8})`).exec(block)?.[1];
 const PAPER_LIGHT = tokenIn(lightBlock, 'surface-page');
 const PAPER_DARK = tokenIn(darkBlock, 'surface-page');
