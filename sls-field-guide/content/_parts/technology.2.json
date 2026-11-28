@@ -9,10 +9,10 @@
       "gist": "Apps like Duolingo keep people practicing with streaks and points, and research finds real but modest gains, mostly in vocabulary, basic grammar, and reading, not conversation.",
       "explain": [
         "Commercial apps such as Duolingo, Babbel, and Busuu break a language into lessons of a few minutes. Most of the work is translating, matching, and filling gaps, with instant right-or-wrong feedback. Around the drills sits gamification, the use of game elements such as points, levels, leaderboards, and streaks (a count of days practiced in a row) in something that is not a game. The design goal is simple: get you to come back tomorrow.",
-        "Independent studies find that people who keep using an app do learn. Gains show up most clearly in vocabulary, basic grammar, and reading or listening, and learners who put in more time tend to gain more. Evidence on speaking is thinner and more mixed, because tapping word tiles is not the same as finding your own words in a live conversation. Studies run with the companies tend to report stronger results, so it is worth asking who funded a number.",
+        "Independent studies find that people who keep using an app do learn. Gains show up most clearly in vocabulary, basic grammar, and reading or listening, and learners who put in more time tend to gain more. Evidence on speaking is thinner and more mixed, because tapping word tiles is not the same as finding your own words in a live conversation. Studies commissioned by app companies have reported stronger results than independent ones, so it is worth asking who funded a number.",
         "The bigger problem is persistence. Many people who download an app stop within weeks, and studies lose participants along the way, so results describe those who stayed. Streaks can also shift the goal from learning to protecting the streak. Researchers such as Shawn Loewen treat apps as a useful supplement and a good on-ramp, not a replacement for sustained instruction and real interaction. Whether an app alone can produce communicative proficiency is still debated."
       ],
-      "example": "Loewen and colleagues followed nine adults who studied beginning Turkish on Duolingo for a semester and then took a test based on a first-semester university Turkish course. The group improved on the language measures, and those who logged more time tended to gain more. But participants also described flagging motivation and frustration with the teaching materials, and they liked the flexibility and game elements more than they trusted the app to get them speaking.",
+      "example": "Loewen and colleagues followed nine adults who studied beginning Turkish on Duolingo for a semester and tested them before and after. The group improved on the language measures, and those who logged more time tended to gain more. Participants liked the app's flexibility and game elements, but they also described motivation that came and went and frustration with the instructional materials.",
       "whyItMatters": "Students arrive with a long streak and ask whether they still need a class. You can honor the habit and still be honest: the app built vocabulary and routine, and a course adds interaction, feedback, and extended speaking and writing, which the app mostly cannot give.",
       "sayIt": "Keep the streak. It is real practice, and it is great for vocabulary. But an app mostly teaches you to recognize and rearrange language. A class is where you learn to produce it with other people.",
       "misconceptions": [
@@ -26,34 +26,70 @@
         }
       ],
       "terms": [
-        { "term": "gamification", "def": "Using game design elements such as points, levels, and streaks in an activity that is not a game, to keep people engaged." },
-        { "term": "streak", "def": "A running count of consecutive days on which a user completed at least one lesson." },
-        { "term": "dropout", "def": "The loss of users or study participants over time. When dropout is high, results describe only the people who stayed." }
+        {
+          "term": "gamification",
+          "def": "Using game design elements such as points, levels, and streaks in an activity that is not a game, to keep people engaged."
+        },
+        {
+          "term": "streak",
+          "def": "A running count of consecutive days on which a user completed at least one lesson."
+        },
+        {
+          "term": "dropout",
+          "def": "The loss of users or study participants over time. When dropout is high, results describe only the people who stayed."
+        }
       ],
-      "people": ["Shawn Loewen"],
+      "people": [
+        "Shawn Loewen"
+      ],
       "sources": [
-        { "cite": "Loewen, S., Crowther, D., Isbell, D. R., Kim, K. M., Maloney, J., Miller, Z. F., & Rawal, H. (2019). Mobile-assisted language learning: A Duolingo case study. ReCALL, 31(3), 293–311.", "year": 2019, "kind": "article" },
-        { "cite": "Loewen, S., Isbell, D. R., & Sporn, Z. (2020). The effectiveness of app-based language instruction for developing receptive linguistic knowledge and oral communicative ability. Foreign Language Annals, 53(2), 209–233.", "year": 2020, "kind": "article" },
-        { "cite": "Rosell-Aguilar, F. (2017). State of the app: A taxonomy and framework for evaluating language learning mobile applications. CALICO Journal, 34(2), 243–258.", "year": 2017, "kind": "article" }
+        {
+          "cite": "Loewen, S., Crowther, D., Isbell, D. R., Kim, K. M., Maloney, J., Miller, Z. F., & Rawal, H. (2019). Mobile-assisted language learning: A Duolingo case study. ReCALL, 31(3), 293–311.",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0958344019000065"
+        },
+        {
+          "cite": "Loewen, S., Isbell, D. R., & Sporn, Z. (2020). The effectiveness of app-based language instruction for developing receptive linguistic knowledge and oral communicative ability. Foreign Language Annals, 53(2), 209–233.",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/flan.12454"
+        },
+        {
+          "cite": "Rosell-Aguilar, F. (2017). State of the app: A taxonomy and framework for evaluating language learning mobile applications. CALICO Journal, 34(2), 243–258.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.1558/cj.27623"
+        }
       ],
-      "prereqs": ["mobile-assisted-language-learning"],
-      "related": ["spaced-repetition-systems", "self-determination-theory-l2", "vocabulary-instruction", "call-evaluation-criteria"],
-      "confidence": "medium"
+      "prereqs": [
+        "mobile-assisted-language-learning"
+      ],
+      "related": [
+        "spaced-repetition-systems",
+        "self-determination-theory-l2",
+        "vocabulary-instruction",
+        "call-evaluation-criteria"
+      ],
+      "confidence": "high"
     },
     {
       "id": "digital-wilds-extramural-learning",
       "strand": "technology",
       "title": "Extramural Learning and the Digital Wilds",
-      "aka": ["extramural English", "informal digital learning"],
+      "aka": [
+        "extramural English",
+        "informal digital learning"
+      ],
       "tier": "core",
       "order": 17,
       "gist": "A great deal of language learning now happens outside class, through games, shows, fandoms, and social media that learners choose for themselves.",
       "explain": [
-        "Pia Sundqvist introduced the term extramural English (literally, English outside the walls) for any contact with the language outside the classroom that the learner starts, not the teacher. It covers gaming, streaming shows, music, video sites, fan communities, and social media. Shannon Sauro and Katerina Zourou call such spaces the digital wilds: online communities and networks that were never designed for teaching and that no school controls.",
+        "Pia Sundqvist introduced the term extramural English (literally, English outside the walls) for any contact with the language outside the classroom that the learner starts, not the teacher. It covers gaming, streaming shows, music, video sites, fan communities, and social media. Researchers such as Shannon Sauro and Katerina Zourou call such spaces the digital wilds: online communities and networks that were never designed for teaching and that no school controls.",
         "The evidence is strongest for vocabulary. In European countries where English-language media are everywhere, the time young people spend with English outside school is related to their vocabulary and often to their speaking and listening. Activities that make you act on the language, such as gaming, reading, and writing online, tend to show stronger links than background music. Steven Thorne and others also show that online communities draw learners into real registers and identities that textbooks rarely touch.",
         "Two cautions. Most of this research is correlational, so stronger learners may simply choose more English media. And the benefits are uneven: informal use builds fluency and everyday vocabulary faster than accuracy or academic writing, and it depends on access, time, and whether your language has much media at all. English is the easy case. The field now treats classroom and wild learning as partners, with teachers helping students carry each into the other."
       ],
-      "example": "For her dissertation, Sundqvist asked 80 Swedish ninth graders to keep diaries of everything they did in English outside school, then tested their speaking and vocabulary. Students who spent more time with extramural English scored higher on both, and the link was stronger for vocabulary. What they did mattered too: gaming, using the internet, and reading were more closely tied to scores than listening to music or watching TV and films.",
+      "example": "For her dissertation, Sundqvist had 80 Swedish ninth graders log their time on English activities outside school in two week-long diaries, then tested their speaking and vocabulary. Students who spent more time with extramural English scored higher on both, and the link was stronger for vocabulary. What they did mattered too: gaming, using the internet, and reading were more closely tied to scores than listening to music or watching TV and films.",
       "whyItMatters": "Many students' best language practice never shows up on a transcript. Asking what they play, watch, and read tells you a lot about their level and motivation, and it gives you something concrete to build on when you recommend courses or study abroad.",
       "sayIt": "The gaming and the shows count. They are probably where a lot of your vocabulary comes from. Class is where you get what the wild does not hand you: accuracy, feedback, and academic writing.",
       "misconceptions": [
@@ -67,34 +103,71 @@
         }
       ],
       "terms": [
-        { "term": "extramural English", "def": "English that learners meet and use outside the classroom on their own initiative, with no teacher involved." },
-        { "term": "digital wilds", "def": "Online spaces, communities, and networks not built for instruction where people still use and learn languages." },
-        { "term": "informal learning", "def": "Learning without a curriculum, teacher, or test, often as a by-product of doing something else." }
+        {
+          "term": "extramural English",
+          "def": "English that learners meet and use outside the classroom on their own initiative, with no teacher involved."
+        },
+        {
+          "term": "digital wilds",
+          "def": "Online spaces, communities, and networks not built for instruction where people still use and learn languages."
+        },
+        {
+          "term": "informal learning",
+          "def": "Learning without a curriculum, teacher, or test, often as a by-product of doing something else."
+        }
       ],
-      "people": ["Pia Sundqvist", "Shannon Sauro", "Steven Thorne"],
+      "people": [
+        "Pia Sundqvist",
+        "Shannon Sauro",
+        "Steven Thorne"
+      ],
       "sources": [
-        { "cite": "Sundqvist, P. (2009). Extramural English matters: Out-of-school English and its impact on Swedish ninth graders' oral proficiency and vocabulary [Doctoral dissertation, Karlstad University].", "year": 2009, "kind": "report" },
-        { "cite": "Sauro, S., & Zourou, K. (2019). What are the digital wilds? Language Learning & Technology, 23(1), 1–7.", "year": 2019, "kind": "article" },
-        { "cite": "Sundqvist, P., & Sylvén, L. K. (2016). Extramural English in teaching and learning: From theory and research to practice. Palgrave Macmillan.", "year": 2016, "kind": "book" }
+        {
+          "cite": "Sundqvist, P. (2009). Extramural English matters: Out-of-school English and its impact on Swedish ninth graders' oral proficiency and vocabulary [Doctoral dissertation, Karlstad University].",
+          "year": 2009,
+          "kind": "report"
+        },
+        {
+          "cite": "Sauro, S., & Zourou, K. (2019). What are the digital wilds? Language Learning & Technology, 23(1), 1–7.",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.64152/10125/44666"
+        },
+        {
+          "cite": "Sundqvist, P., & Sylvén, L. K. (2016). Extramural English in teaching and learning: From theory and research to practice. Palgrave Macmillan.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.1057/978-1-137-46048-6"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["incidental-intentional-learning", "digital-game-based-learning", "learner-autonomy-self-regulation", "language-socialization"],
-      "confidence": "medium"
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "incidental-intentional-learning",
+        "digital-game-based-learning",
+        "learner-autonomy-self-regulation",
+        "language-socialization"
+      ],
+      "confidence": "high"
     },
     {
       "id": "automated-writing-evaluation",
       "strand": "technology",
       "title": "Automated Essay Scoring and Writing Evaluation",
-      "aka": ["AES", "AWE"],
+      "aka": [
+        "AES",
+        "AWE"
+      ],
       "tier": "core",
       "order": 21,
       "gist": "Software can score essays and flag errors by measuring text features that track human ratings, which makes it consistent but not a reader of meaning.",
       "explain": [
         "Automated essay scoring (AES) assigns a score to a piece of writing. Automated writing evaluation (AWE) goes further and gives feedback, such as flagged grammar errors or comments on organization. The idea dates to the 1960s, when Ellis Page showed that a computer counting surface features such as essay length and word length could predict teachers' grades surprisingly well. Later systems such as e-rater, which Jill Burstein helped build at Educational Testing Service, use much richer language analysis.",
         "The logic is the same throughout. The system is trained on essays that humans have already scored, finds measurable features that go with high and low scores, and applies that pattern to new essays. Its agreement with human raters is often about as high as the agreement between two humans, and the machine never gets tired or moody. That is why large tests use automated scores, usually alongside a human rating.",
-        "The criticism is about validity, not consistency. The machine measures proxies for good writing: length, vocabulary range, error counts, linking words. It cannot tell whether an argument is true or makes sense, so long, fancy nonsense can score well, and writers can learn to game it. As feedback, AWE catches some error types well and misses or misflags others. Mark Warschauer, Jim Ranalli, and others find it helps most when teachers present it as one imperfect reader among several."
+        "The criticism is about validity, not consistency. The machine measures proxies for good writing: length, vocabulary range, error counts, linking words. It cannot tell whether an argument is true or makes sense, so long, fancy nonsense can score well, and writers can learn to game it. As feedback, AWE catches some error types well and misses or misflags others. Mark Warschauer, Jim Ranalli, and others argue that it helps most when teachers present it as one imperfect reader among several."
       ],
-      "example": "Ranalli and colleagues checked the feedback an AWE tool gave on essays by university English as a second language writers. Its flags were right often enough to be useful and wrong often enough to matter, and students could act on some kinds of feedback much more easily than others. Les Perelman made the validity point more bluntly. He and a group of students built a program that generates grammatical gibberish, and scoring engines gave it high marks.",
+      "example": "Ranalli and colleagues checked the feedback an AWE tool called Criterion gave on essays by university English as a second language writers. Its flags were right often enough to be useful and wrong often enough to matter, and students could act on some kinds of feedback much more easily than others. Les Perelman made the validity point more bluntly. He and a group of students built a program that generates grammatical gibberish, and scoring engines gave it high marks.",
       "whyItMatters": "Placement tests, admissions tests, and writing software that students already use rely on this technology. Knowing that the machine counts features, not ideas, helps you explain an odd score, and helps you tell a student why a clean grammar report is not the same as a good paper.",
       "sayIt": "The software counts things that usually go with good writing. It cannot tell whether your argument makes sense. Use it to catch slips, and get a human to read for meaning.",
       "misconceptions": [
@@ -108,30 +181,69 @@
         }
       ],
       "terms": [
-        { "term": "automated essay scoring", "def": "Software that assigns a score to writing, trained on essays that humans have already scored." },
-        { "term": "automated writing evaluation", "def": "Software that gives writers feedback, such as flagged errors, in addition to or instead of a score." },
-        { "term": "proxy", "def": "Something easy to measure that stands in for something hard to measure, as essay length can stand in for development of ideas." }
+        {
+          "term": "automated essay scoring",
+          "def": "Software that assigns a score to writing, trained on essays that humans have already scored."
+        },
+        {
+          "term": "automated writing evaluation",
+          "def": "Software that gives writers feedback, such as flagged errors, in addition to or instead of a score."
+        },
+        {
+          "term": "proxy",
+          "def": "Something easy to measure that stands in for something hard to measure, as essay length can stand in for development of ideas."
+        }
       ],
-      "people": ["Ellis Page", "Jill Burstein", "Mark Warschauer", "Jim Ranalli", "Les Perelman"],
+      "people": [
+        "Ellis Page",
+        "Jill Burstein",
+        "Mark Warschauer",
+        "Jim Ranalli",
+        "Les Perelman"
+      ],
       "sources": [
-        { "cite": "Page, E. B. (1966). The imminence of grading essays by computer. Phi Delta Kappan, 47(5), 238–243.", "year": 1966, "kind": "article" },
-        { "cite": "Warschauer, M., & Ware, P. (2006). Automated writing evaluation: Defining the classroom research agenda. Language Teaching Research, 10(2), 157–180.", "year": 2006, "kind": "article" },
-        { "cite": "Ranalli, J., Link, S., & Chukharev-Hudilainen, E. (2017). Automated writing evaluation for formative assessment of second language writing: Investigating the accuracy and usefulness of feedback as part of argument-based validation. Educational Psychology, 37(1), 8–25.", "year": 2017, "kind": "article" }
+        {
+          "cite": "Page, E. B. (1966). The imminence of grading essays by computer. Phi Delta Kappan, 47.",
+          "year": 1966,
+          "kind": "article"
+        },
+        {
+          "cite": "Warschauer, M., & Ware, P. (2006). Automated writing evaluation: Defining the classroom research agenda. Language Teaching Research, 10(2), 157–180.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1191/1362168806lr190oa"
+        },
+        {
+          "cite": "Ranalli, J., Link, S., & Chukharev-Hudilainen, E. (2017). Automated writing evaluation for formative assessment of second language writing: Investigating the accuracy and usefulness of feedback as part of argument-based validation. Educational Psychology, 37(1), 8–25.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/01443410.2015.1136407"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["written-corrective-feedback", "validity", "reliability", "automated-speaking-assessment"],
-      "confidence": "medium"
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "written-corrective-feedback",
+        "validity",
+        "reliability",
+        "automated-speaking-assessment"
+      ],
+      "confidence": "high"
     },
     {
       "id": "machine-translation-language-learning",
       "strand": "technology",
       "title": "Machine Translation in Language Learning",
-      "aka": ["MT", "machine translation literacy"],
+      "aka": [
+        "MT",
+        "machine translation literacy"
+      ],
       "tier": "core",
       "order": 23,
       "gist": "Machine translation is now good enough that students use it routinely, so the field is moving from banning it to teaching how to use it wisely.",
       "explain": [
-        "For years, online translators produced clumsy output that teachers could spot at a glance, and the standard policy was a ban. That changed in the mid-2010s, when services such as Google Translate moved to neural machine translation, which uses neural networks trained on huge collections of translated text to translate whole sentences in context. Output for major language pairs became fluent, often more accurate than a second-year student's own writing, and much harder to detect.",
+        "For years, online translators produced clumsy output that teachers could spot at a glance, and the standard policy was a ban. That changed in the mid-2010s, when services such as Google Translate moved to neural machine translation, which uses neural networks trained on huge collections of translated text to translate whole sentences in context. Output for major language pairs became fluent, often cleaner than a learner's own writing, and much harder to detect.",
         "Surveys keep finding that most language students use these tools, whatever the syllabus says. So many researchers now argue for machine translation literacy, a term associated with Lynne Bowker: knowing how the tools work, when they are appropriate, how to write input they handle well, and how to check and revise the output. Cynthia Ducar and Deborah Schocket make the classroom case: design tasks where pasting into a translator does not help, and teach students what it gets wrong.",
         "What it gets wrong is fairly predictable. Translators stumble on idioms, register (how formal or casual to be), cultural references, and anything that depends on who is speaking to whom. They work far less well for languages with little translated text online. The debate is not over. Some teachers hold that beginners who lean on translation skip the effort that builds their own system, and evidence on long-term learning is thin. Few now think an unenforceable ban is the answer."
       ],
@@ -149,26 +261,65 @@
         }
       ],
       "terms": [
-        { "term": "neural machine translation", "def": "Translation by neural networks trained on very large sets of human-translated text, producing fluent whole sentences." },
-        { "term": "machine translation literacy", "def": "Knowing how translation tools work, when to use them, and how to check and improve what they produce." },
-        { "term": "post-editing", "def": "Revising machine-translated text to fix errors and make it fit the audience and purpose." },
-        { "term": "back-translation", "def": "Translating output back into the original language as a rough check on whether the meaning survived." }
+        {
+          "term": "neural machine translation",
+          "def": "Translation by neural networks trained on very large sets of human-translated text, producing fluent whole sentences."
+        },
+        {
+          "term": "machine translation literacy",
+          "def": "Knowing how translation tools work, when to use them, and how to check and improve what they produce."
+        },
+        {
+          "term": "post-editing",
+          "def": "Revising machine-translated text to fix errors and make it fit the audience and purpose."
+        },
+        {
+          "term": "back-translation",
+          "def": "Translating output back into the original language as a rough check on whether the meaning survived."
+        }
       ],
-      "people": ["Lynne Bowker", "Cynthia Ducar", "Deborah Schocket"],
+      "people": [
+        "Lynne Bowker",
+        "Cynthia Ducar",
+        "Deborah Schocket"
+      ],
       "sources": [
-        { "cite": "Ducar, C., & Schocket, D. H. (2018). Machine translation and the L2 classroom: Pedagogical solutions for making peace with Google Translate. Foreign Language Annals, 51(4), 779–795.", "year": 2018, "kind": "article" },
-        { "cite": "Bowker, L., & Buitrago Ciro, J. (2019). Machine translation and global research: Towards improved machine translation literacy in the scholarly community. Emerald Publishing.", "year": 2019, "kind": "book" },
-        { "cite": "Jolley, J. R., & Maimone, L. (2022). Thirty years of machine translation in language teaching and learning: A review of the literature. L2 Journal, 14(1).", "year": 2022, "kind": "article" }
+        {
+          "cite": "Ducar, C., & Schocket, D. H. (2018). Machine translation and the L2 classroom: Pedagogical solutions for making peace with Google Translate. Foreign Language Annals, 51(4), 779–795.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/flan.12366"
+        },
+        {
+          "cite": "Bowker, L., & Buitrago Ciro, J. (2019). Machine translation and global research: Towards improved machine translation literacy in the scholarly community. Emerald Publishing.",
+          "year": 2019,
+          "kind": "book"
+        },
+        {
+          "cite": "Jolley, J. R., & Maimone, L. (2022). Thirty years of machine translation in language teaching and learning: A review of the literature. L2 Journal, 14(1).",
+          "year": 2022,
+          "kind": "article",
+          "url": "https://doi.org/10.5070/l214151760"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["l1-use-in-the-classroom", "generative-ai-language-learning", "multiliteracies-digital-literacies", "ai-detection-academic-integrity"],
-      "confidence": "medium"
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "l1-use-in-the-classroom",
+        "generative-ai-language-learning",
+        "multiliteracies-digital-literacies",
+        "ai-detection-academic-integrity"
+      ],
+      "confidence": "high"
     },
     {
       "id": "large-language-models-basics",
       "strand": "technology",
       "title": "How Large Language Models Work",
-      "aka": ["LLMs"],
+      "aka": [
+        "LLMs"
+      ],
       "tier": "core",
       "order": 24,
       "gist": "A large language model writes fluent text by predicting likely next words from enormous amounts of training text, which explains both its usefulness and its errors.",
@@ -191,32 +342,63 @@
         }
       ],
       "terms": [
-        { "term": "large language model", "def": "A neural network trained on vast amounts of text to predict the next token, which lets it generate fluent language." },
-        { "term": "token", "def": "The unit a model reads and writes: a word or a piece of a word." },
-        { "term": "hallucination", "def": "Fluent, confident output that is false or made up, such as a citation to an article that does not exist." },
-        { "term": "training data", "def": "The text a model learned from. Its gaps and biases show up in what the model produces." }
+        {
+          "term": "large language model",
+          "def": "A neural network trained on vast amounts of text to predict the next token, which lets it generate fluent language."
+        },
+        {
+          "term": "token",
+          "def": "The unit a model reads and writes: a word or a piece of a word."
+        },
+        {
+          "term": "hallucination",
+          "def": "Fluent, confident output that is false or made up, such as a citation to an article that does not exist."
+        },
+        {
+          "term": "training data",
+          "def": "The text a model learned from. Its gaps and biases show up in what the model produces."
+        }
       ],
-      "people": ["Emily M. Bender"],
+      "people": [
+        "Emily M. Bender"
+      ],
       "sources": [
-        { "cite": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30, 5998–6008.", "year": 2017, "kind": "article" },
-        { "cite": "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (pp. 610–623). Association for Computing Machinery.", "year": 2021, "kind": "chapter" }
+        {
+          "cite": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30.",
+          "year": 2017,
+          "kind": "article"
+        },
+        {
+          "cite": "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (pp. 610–623). Association for Computing Machinery.",
+          "year": 2021,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1145/3442188.3445922"
+        }
       ],
       "prereqs": [],
-      "related": ["usage-based-approaches", "corpus-basics", "standard-language-ideology", "generative-ai-language-learning"],
-      "confidence": "medium"
+      "related": [
+        "usage-based-approaches",
+        "corpus-basics",
+        "standard-language-ideology",
+        "generative-ai-language-learning"
+      ],
+      "confidence": "high"
     },
     {
       "id": "generative-ai-language-learning",
       "strand": "technology",
       "title": "Generative AI in Language Learning and Teaching",
-      "aka": ["GenAI", "AI chatbots"],
+      "aka": [
+        "GenAI",
+        "AI chatbots"
+      ],
       "tier": "core",
       "order": 25,
       "gist": "AI chatbots can act as conversation partners, feedback givers, and materials writers, but the evidence so far is short-term and says little about lasting proficiency.",
       "explain": [
         "Generative AI means systems that produce new text, speech, or images on request. For language learners, a chatbot offers three things that used to be scarce. It is a conversation partner that never tires or judges. It gives instant feedback on a draft, with explanations on demand. And it writes practice material to order: a dialogue at your level, about your interests, with a quiz attached. Teachers use the same tools to draft texts, questions, and rubrics.",
-        "There are sound reasons to expect benefit. Second language research values interaction, output, and feedback, and many learners get little of each, especially outside class. A patient partner may also ease anxiety about speaking. Lucas Kohnke, Benjamin Luke Moorhouse, and Di Zou set out these uses early, along with the new skills teachers and students need. Robert Godwin-Jones frames the relationship as a partnership in which the learner has to stay the one doing the thinking.",
-        "The evidence is young. Early studies are mostly small and short, often measure attitudes or a single revised text, and seldom check whether learners can perform later without the tool. So the open questions are the important ones. Does practice with a chatbot transfer to talking with people? Does AI feedback build skill or just better drafts? Over-reliance is the standing worry, since work the tool does is work the learner did not do. Accuracy and cultural fit are also weaker beyond major languages."
+        "There are sound reasons to expect benefit. Second language research values interaction, output, and feedback, and many learners get little of each, especially outside class. A patient partner may also ease anxiety about speaking. Lucas Kohnke, Benjamin Luke Moorhouse, and Di Zou set out these uses early, along with the new skills teachers and students need. Even before chatbots, Robert Godwin-Jones framed AI writing assistants as partners, useful only if the learner stays the one doing the thinking.",
+        "The evidence is young. Early studies have mostly been small and short, often measure attitudes or a single revised text, and seldom check whether learners can perform later without the tool. So the open questions are the important ones. Does practice with a chatbot transfer to talking with people? Does AI feedback build skill or just better drafts? Over-reliance is the standing worry, since work the tool does is work the learner did not do. Accuracy and cultural fit are also weaker beyond major languages."
       ],
       "example": "A second-year Korean student wants speaking practice before study abroad. She asks a chatbot to play a café worker in Seoul, to use only Korean at her level, and to save its corrections for the end. She gets twenty minutes of low-pressure practice at midnight, when no partner is available. Her instructor then asks the useful question: can she do the same thing next week, in class, with a classmate and no screen?",
       "whyItMatters": "Students will ask whether AI can replace a class or a tutor, and instructors' policies vary widely. You can give a balanced answer: it is a real source of practice and feedback, it works best when the learner still does the hard part, and its long-term effect is not yet known.",
@@ -232,31 +414,72 @@
         }
       ],
       "terms": [
-        { "term": "generative AI", "def": "Systems that produce new text, speech, or images in response to a prompt." },
-        { "term": "prompt", "def": "The instruction or question a user gives an AI system. Its wording strongly shapes the response." },
-        { "term": "over-reliance", "def": "Letting a tool do the mental work that learning requires, so performance improves while ability does not." },
-        { "term": "AI literacy", "def": "Knowing what AI tools can and cannot do, and how to use and check them responsibly." }
+        {
+          "term": "generative AI",
+          "def": "Systems that produce new text, speech, or images in response to a prompt."
+        },
+        {
+          "term": "prompt",
+          "def": "The instruction or question a user gives an AI system. Its wording strongly shapes the response."
+        },
+        {
+          "term": "over-reliance",
+          "def": "Letting a tool do the mental work that learning requires, so performance improves while ability does not."
+        },
+        {
+          "term": "AI literacy",
+          "def": "Knowing what AI tools can and cannot do, and how to use and check them responsibly."
+        }
       ],
-      "people": ["Robert Godwin-Jones", "Lucas Kohnke", "Benjamin Luke Moorhouse"],
+      "people": [
+        "Robert Godwin-Jones",
+        "Lucas Kohnke",
+        "Benjamin Luke Moorhouse"
+      ],
       "sources": [
-        { "cite": "Kohnke, L., Moorhouse, B. L., & Zou, D. (2023). ChatGPT for language teaching and learning. RELC Journal, 54(2), 537–550.", "year": 2023, "kind": "article" },
-        { "cite": "Godwin-Jones, R. (2022). Partnering with AI: Intelligent writing assistance and instructed language learning. Language Learning & Technology, 26(2), 5–24.", "year": 2022, "kind": "article" },
-        { "cite": "Kasneci, E., Sessler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., ... Kasneci, G. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. Learning and Individual Differences, 103, 102274.", "year": 2023, "kind": "article" }
+        {
+          "cite": "Kohnke, L., Moorhouse, B. L., & Zou, D. (2023). ChatGPT for language teaching and learning. RELC Journal, 54(2), 537–550.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/00336882231162868"
+        },
+        {
+          "cite": "Godwin-Jones, R. (2022). Partnering with AI: Intelligent writing assistance and instructed language learning. Language Learning & Technology, 26(2), 5–24.",
+          "year": 2022,
+          "kind": "article",
+          "url": "https://doi.org/10.64152/10125/73474"
+        },
+        {
+          "cite": "Kasneci, E., Sessler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., ... Kasneci, G. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. Learning and Individual Differences, 103, 102274.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.lindif.2023.102274"
+        }
       ],
-      "prereqs": ["large-language-models-basics"],
-      "related": ["intelligent-call", "interaction-hypothesis", "written-corrective-feedback", "foreign-language-anxiety"],
+      "prereqs": [
+        "large-language-models-basics"
+      ],
+      "related": [
+        "intelligent-call",
+        "interaction-hypothesis",
+        "written-corrective-feedback",
+        "foreign-language-anxiety"
+      ],
       "confidence": "medium"
     },
     {
       "id": "ai-detection-academic-integrity",
       "strand": "technology",
       "title": "AI Detectors, Academic Integrity, and Bias",
-      "aka": ["AI detection", "GPT detectors"],
+      "aka": [
+        "AI detection",
+        "GPT detectors"
+      ],
       "tier": "core",
       "order": 26,
       "gist": "Tools that claim to detect AI-written text are unreliable and have flagged honest writing by non-native English speakers as machine-made far more often, a real fairness risk.",
       "explain": [
-        "When chatbots made it easy to generate an essay, many schools turned to AI detectors, software that estimates whether a text was written by a machine. Most rely on predictability. Language models produce text in which each word is a likely one, so detectors measure how predictable a passage is (a quantity called perplexity) and treat very predictable writing as suspect. The result is a probability, not evidence of what a student actually did.",
+        "When chatbots made it easy to generate an essay, many schools turned to AI detectors, software that estimates whether a text was written by a machine. Many rely on predictability. Language models produce text in which each word is a likely one, so detectors measure how predictable a passage is (a quantity called perplexity) and treat very predictable writing as suspect. The result is a probability, not evidence of what a student actually did.",
         "That method has a built-in problem. People writing in a second language often draw on a smaller range of words and safer sentence patterns, so their honest writing is more predictable. Weixin Liang, James Zou, and colleagues ran seven detectors on essays written for the TOEFL, an English test for non-native speakers, and on essays by US eighth graders. The detectors were nearly perfect on the US essays and wrongly labeled more than half of the TOEFL essays as AI-generated.",
         "Broader tests point the same way. Debora Weber-Wulff and colleagues tried 14 detection tools and judged none of them accurate or reliable, and paraphrasing or light editing let machine text slip through. So detectors both accuse the innocent and miss the guilty. A detector score should not be treated as proof. Better ground is assignment design, drafts and process notes, a conversation with the student about the work, and clear rules on what AI use is allowed."
       ],
@@ -274,19 +497,53 @@
         }
       ],
       "terms": [
-        { "term": "AI detector", "def": "Software that estimates the probability that a text was generated by a language model." },
-        { "term": "perplexity", "def": "A measure of how surprising a text is to a language model. Low perplexity means highly predictable wording." },
-        { "term": "false positive", "def": "A wrong accusation: human-written text labeled as AI-generated." },
-        { "term": "false negative", "def": "A miss: AI-generated text labeled as human-written." }
+        {
+          "term": "AI detector",
+          "def": "Software that estimates the probability that a text was generated by a language model."
+        },
+        {
+          "term": "perplexity",
+          "def": "A measure of how surprising a text is to a language model. Low perplexity means highly predictable wording."
+        },
+        {
+          "term": "false positive",
+          "def": "A wrong accusation: human-written text labeled as AI-generated."
+        },
+        {
+          "term": "false negative",
+          "def": "A miss: AI-generated text labeled as human-written."
+        }
       ],
-      "people": ["Weixin Liang", "James Zou", "Debora Weber-Wulff"],
+      "people": [
+        "Weixin Liang",
+        "James Zou",
+        "Debora Weber-Wulff"
+      ],
       "sources": [
-        { "cite": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779.", "year": 2023, "kind": "article" },
-        { "cite": "Weber-Wulff, D., Anohina-Naumeca, A., Bjelobaba, S., Foltýnek, T., Guerrero-Dib, J., Popoola, O., Šigut, P., & Waddington, L. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, Article 26.", "year": 2023, "kind": "article" }
+        {
+          "cite": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.patter.2023.100779"
+        },
+        {
+          "cite": "Weber-Wulff, D., Anohina-Naumeca, A., Bjelobaba, S., Foltýnek, T., Guerrero-Dib, J., Popoola, O., Šigut, P., & Waddington, L. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, Article 26.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1007/s40979-023-00146-z"
+        }
       ],
-      "prereqs": ["large-language-models-basics", "machine-translation-language-learning"],
-      "related": ["test-fairness-and-bias", "native-speakerism", "automated-writing-evaluation", "generative-ai-language-learning"],
-      "confidence": "medium"
+      "prereqs": [
+        "large-language-models-basics",
+        "machine-translation-language-learning"
+      ],
+      "related": [
+        "test-fairness-and-bias",
+        "native-speakerism",
+        "automated-writing-evaluation",
+        "generative-ai-language-learning"
+      ],
+      "confidence": "high"
     }
   ],
   "items": [
@@ -297,7 +554,12 @@
       "difficulty": 2,
       "prompt": "A student says, 'I have a two-year Duolingo streak, so I can probably skip the beginning course.' What does the research support, and what does it not support?",
       "answer": "Sustained app use does produce learning, mainly vocabulary, basic grammar, and reading or listening, and more time goes with more gain. Evidence that it builds conversational speaking is thinner. So the streak is a real head start, but a placement test and a class with live interaction are still the sensible next step.",
-      "points": ["Gains are real, strongest in vocabulary, basic grammar, and receptive skills", "More time on the app goes with larger gains", "Speaking in real interaction is where the evidence is weakest", "Apps supplement instruction; they do not replace it"]
+      "points": [
+        "Gains are real, strongest in vocabulary, basic grammar, and receptive skills",
+        "More time on the app goes with larger gains",
+        "Speaking in real interaction is where the evidence is weakest",
+        "Apps supplement instruction; they do not replace it"
+      ]
     },
     {
       "id": "language-learning-apps--2",
@@ -330,7 +592,10 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Adding points, levels, leaderboards, and streaks to an activity that is not a game is called ___.",
-      "answers": ["gamification", "gamifying"],
+      "answers": [
+        "gamification",
+        "gamifying"
+      ],
       "why": "Gamification borrows game elements to keep people coming back. It supports practice, which is what produces learning, but the points themselves teach nothing."
     },
     {
@@ -340,7 +605,12 @@
       "difficulty": 2,
       "prompt": "A parent complains that their teenager 'wastes' hours gaming and watching videos in English. Using research on extramural learning, how would you respond, and what caution would you add?",
       "answer": "Self-chosen use of English outside school is linked to larger vocabularies and often better speaking and listening, especially for active pursuits like gaming and reading. The caution is that the evidence is correlational and the learning is uneven: it builds everyday vocabulary and fluency more than accuracy or academic writing, so it complements class.",
-      "points": ["Extramural use is linked to vocabulary and oral skills", "Active engagement shows stronger links than background listening", "The evidence is mostly correlational", "It complements instruction, which supplies accuracy and academic language"]
+      "points": [
+        "Extramural use is linked to vocabulary and oral skills",
+        "Active engagement shows stronger links than background listening",
+        "The evidence is mostly correlational",
+        "It complements instruction, which supplies accuracy and academic language"
+      ]
     },
     {
       "id": "digital-wilds-extramural-learning--2",
@@ -373,7 +643,10 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Sauro and Zourou use the phrase 'digital ___' for online spaces that were not designed for teaching but where language learning still happens.",
-      "answers": ["wilds", "wild"],
+      "answers": [
+        "wilds",
+        "wild"
+      ],
       "why": "The 'digital wilds' are fan sites, game communities, and social networks. Nobody built them for instruction, and no school controls them."
     },
     {
@@ -382,8 +655,13 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "Explain how an essay scoring engine can agree closely with human raters and still be criticized on validity grounds.",
-      "answer": "The engine is trained on human-scored essays and learns which countable features, such as length, vocabulary range, and error counts, go with high scores. That makes it consistent and usually close to human raters. But it scores proxies, not meaning, so it can reward long, polished nonsense and can be gamed. Agreement is evidence of reliability, not proof that it measures writing ability.",
-      "points": ["Trained on essays humans already scored", "Scores measurable proxies such as length and vocabulary", "Agreement with humans shows reliability", "It does not judge meaning or argument, so validity is in question"]
+      "answer": "The engine learns from human-scored essays which countable features, such as length, vocabulary range, and error counts, go with high scores. That makes it consistent and usually close to human raters. But it scores proxies, not meaning, so it can reward long, polished nonsense and be gamed. Agreement shows reliability, not that it measures writing ability.",
+      "points": [
+        "Trained on essays humans already scored",
+        "Scores measurable proxies such as length and vocabulary",
+        "Agreement with humans shows reliability",
+        "It does not judge meaning or argument, so validity is in question"
+      ]
     },
     {
       "id": "automated-writing-evaluation--2",
@@ -417,10 +695,22 @@
       "difficulty": 2,
       "prompt": "Match each term to what it describes.",
       "pairs": [
-        ["Automated essay scoring", "Software assigns a number to an essay"],
-        ["Automated writing evaluation", "Software gives the writer feedback on a draft"],
-        ["Reliability", "The same essay gets the same score each time"],
-        ["Validity", "The score reflects the ability it claims to measure"]
+        [
+          "Automated essay scoring",
+          "Software assigns a number to an essay"
+        ],
+        [
+          "Automated writing evaluation",
+          "Software gives the writer feedback on a draft"
+        ],
+        [
+          "Reliability",
+          "The same essay gets the same score each time"
+        ],
+        [
+          "Validity",
+          "The score reflects the ability it claims to measure"
+        ]
       ],
       "why": "Scoring and feedback are different jobs. Machines are strong on reliability. The live argument is about validity, because the score comes from proxies."
     },
@@ -439,8 +729,13 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "An instructor asks whether she should simply ban online translators. Why do many researchers now recommend teaching machine translation literacy instead, and what is the reasonable worry on the other side?",
-      "answer": "Neural translation is fluent and hard to detect, and most students use it anyway, so a ban is hard to enforce and teaches nothing. Literacy means knowing how the tools work, when they fit, and how to check and revise output. The worry is that learners, especially beginners, may skip the effort that builds their own ability, and long-term evidence is thin.",
-      "points": ["Output is now fluent and hard to detect", "Students use it regardless of policy", "Literacy covers when to use it, how to check it, and its limits", "Concern: it can replace the practice that builds the learner's own system"]
+      "answer": "Neural translation is fluent and hard to detect, and most students use it anyway, so a ban is hard to enforce and teaches nothing. Literacy means knowing how the tools work, when they fit, and how to check and revise output. The worry is that beginners may skip the effort that builds their own ability.",
+      "points": [
+        "Output is now fluent and hard to detect",
+        "Students use it regardless of policy",
+        "Literacy covers when to use it, how to check it, and its limits",
+        "Concern: it can replace the practice that builds the learner's own system"
+      ]
     },
     {
       "id": "machine-translation-language-learning--2",
@@ -463,9 +758,9 @@
       "concept": "machine-translation-language-learning",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Since neural machine translation arrived, instructors can still reliably identify machine-translated homework by its awkward errors.",
-      "answer": false,
-      "why": "That was true of older systems. Neural output for major languages is fluent and often cleaner than a learner's own writing, which is why policy has shifted from detection toward task design and teaching."
+      "prompt": "For major languages, neural machine translation output is often fluent enough that instructors cannot reliably tell it apart from a student’s own writing.",
+      "answer": true,
+      "why": "True. Older systems left awkward errors that were easy to spot, but neural output is fluent and often cleaner than a learner’s own writing. That is why policy has shifted from catching students toward task design and teaching."
     },
     {
       "id": "machine-translation-language-learning--4",
@@ -473,7 +768,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Revising machine-translated text so that it is accurate and fits its audience is called ___.",
-      "answers": ["post-editing", "postediting", "post editing"],
+      "answers": [
+        "post-editing",
+        "postediting",
+        "post editing"
+      ],
       "why": "Post-editing treats the machine's output as a draft to be checked and improved. It only works if the user knows enough of the language to see what is wrong."
     },
     {
@@ -483,7 +782,12 @@
       "difficulty": 2,
       "prompt": "A colleague says, 'I asked the chatbot for references and half of them do not exist. Is it broken?' Explain what is going on.",
       "answer": "It is working as designed. A language model generates likely next words from patterns in its training text. It does not look anything up. A plausible-looking citation is just a likely continuation, so it can be fluent, well formatted, and false. Anything that matters has to be checked against a real source.",
-      "points": ["The model predicts likely text; it does not retrieve facts", "Plausible is not the same as true", "Invented output of this kind is called hallucination", "Verify against a real source"]
+      "points": [
+        "The model predicts likely text; it does not retrieve facts",
+        "Plausible is not the same as true",
+        "Invented output of this kind is called hallucination",
+        "Verify against a real source"
+      ]
     },
     {
       "id": "large-language-models-basics--2",
@@ -516,7 +820,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "When a language model produces fluent, confident text that is false or invented, the output is often called a ___.",
-      "answers": ["hallucination", "hallucinations", "confabulation"],
+      "answers": [
+        "hallucination",
+        "hallucinations",
+        "confabulation"
+      ],
       "why": "The model generates what is plausible, not what it has verified. A made-up citation is the classic case."
     },
     {
@@ -540,7 +848,12 @@
       "difficulty": 2,
       "prompt": "A student asks, 'Can I just practice with a chatbot instead of taking the conversation course?' Give a balanced answer.",
       "answer": "A chatbot is a real source of extra practice: a patient partner, quick feedback, and material made to order, which fits what the field values about interaction, output, and feedback. But the studies so far are short and do not show lasting proficiency or transfer to talking with people, and over-reliance is a risk. Use it alongside the course.",
-      "points": ["Offers interaction, feedback, and tailored material on demand", "May lower anxiety about speaking", "Evidence is early, short-term, and thin on lasting proficiency", "Risk of over-reliance; best as a supplement"]
+      "points": [
+        "Offers interaction, feedback, and tailored material on demand",
+        "May lower anxiety about speaking",
+        "Evidence is early, short-term, and thin on lasting proficiency",
+        "Risk of over-reliance; best as a supplement"
+      ]
     },
     {
       "id": "generative-ai-language-learning--2",
@@ -565,9 +878,18 @@
       "difficulty": 2,
       "prompt": "Match each use of a chatbot to the role it is playing.",
       "pairs": [
-        ["Role-playing a job interview in Spanish", "Conversation partner"],
-        ["Explaining why a sentence in a draft is ungrammatical", "Feedback provider"],
-        ["Writing a short story that uses this week's vocabulary", "Materials generator"]
+        [
+          "Role-playing a job interview in Spanish",
+          "Conversation partner"
+        ],
+        [
+          "Explaining why a sentence in a draft is ungrammatical",
+          "Feedback provider"
+        ],
+        [
+          "Writing a short story that uses this week's vocabulary",
+          "Materials generator"
+        ]
       ],
       "why": "These are the three roles most often described for generative AI in language learning. Each supplies something learners often lack: interaction, feedback, or input at the right level."
     },
@@ -596,7 +918,12 @@
       "difficulty": 2,
       "prompt": "Explain in your own words why a detector built on predictability ends up flagging honest second language writers.",
       "answer": "Detectors treat highly predictable text as machine-like, because language models choose likely words. Second language writers often use a narrower range of words and safer sentence patterns, so their own writing is also predictable. The detector cannot tell the two apart and produces false positives. In the Liang study, more than half of the TOEFL essays were wrongly flagged.",
-      "points": ["Detectors measure predictability (low perplexity)", "Second language writing tends to use a narrower, safer range of language", "The result is false positives for honest writers", "A score is a probability, not proof"]
+      "points": [
+        "Detectors measure predictability (low perplexity)",
+        "Second language writing tends to use a narrower, safer range of language",
+        "The result is false positives for honest writers",
+        "A score is a probability, not proof"
+      ]
     },
     {
       "id": "ai-detection-academic-integrity--2",
@@ -630,9 +957,18 @@
       "difficulty": 2,
       "prompt": "Match each situation or description to the right term.",
       "pairs": [
-        ["A student's own essay is labeled AI-generated", "False positive"],
-        ["A paraphrased chatbot essay passes as human", "False negative"],
-        ["How predictable a text's wording is to a model", "Perplexity"]
+        [
+          "A student's own essay is labeled AI-generated",
+          "False positive"
+        ],
+        [
+          "A paraphrased chatbot essay passes as human",
+          "False negative"
+        ],
+        [
+          "How predictable a text's wording is to a model",
+          "Perplexity"
+        ]
       ],
       "why": "Detectors make both kinds of error. False positives harm honest students, and false negatives mean the tool does not even do its job. Perplexity is the measure most detectors lean on."
     }

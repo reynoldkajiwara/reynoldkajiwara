@@ -4,7 +4,10 @@
       "id": "null-hypothesis-significance-testing",
       "strand": "research",
       "title": "Significance Testing and p-Values",
-      "aka": ["NHST", "statistical significance"],
+      "aka": [
+        "NHST",
+        "statistical significance"
+      ],
       "tier": "core",
       "order": 12,
       "gist": "A p-value tells you how surprising a result would be if nothing were really going on, not how big or how important the result is.",
@@ -19,7 +22,7 @@
       "misconceptions": [
         {
           "myth": "A p-value of .03 means there is only a 3 percent chance the result is a fluke.",
-          "reality": "It means that if there were truly no effect, a result this large would turn up about 3 percent of the time. It describes the data under the null hypothesis, not the chance that the hypothesis is true."
+          "reality": "It means that if there were truly no effect, a result at least this large would turn up about 3 percent of the time. It describes the data under the null hypothesis, not the chance that the hypothesis is true."
         },
         {
           "myth": "A non-significant result shows that the teaching method does not work.",
@@ -27,21 +30,59 @@
         }
       ],
       "terms": [
-        { "term": "null hypothesis", "def": "The skeptical starting assumption that there is no difference between groups or no relationship between variables." },
-        { "term": "p-value", "def": "The probability of getting a result at least as extreme as the one observed, if the null hypothesis were true." },
-        { "term": "alpha", "def": "The cutoff chosen in advance for calling a result significant, by convention .05." },
-        { "term": "statistical power", "def": "The chance that a study will detect an effect that really exists. Small samples mean low power." }
+        {
+          "term": "null hypothesis",
+          "def": "The skeptical starting assumption that there is no difference between groups or no relationship between variables."
+        },
+        {
+          "term": "p-value",
+          "def": "The probability of getting a result at least as extreme as the one observed, if the null hypothesis were true."
+        },
+        {
+          "term": "alpha",
+          "def": "The cutoff chosen in advance for calling a result significant, by convention .05."
+        },
+        {
+          "term": "statistical power",
+          "def": "The chance that a study will detect an effect that really exists. Small samples mean low power."
+        }
       ],
-      "people": ["James Dean Brown", "John Norris", "Luke Plonsky"],
+      "people": [
+        "James Dean Brown",
+        "John Norris",
+        "Luke Plonsky"
+      ],
       "sources": [
-        { "cite": "Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129–133.", "year": 2016, "kind": "article" },
-        { "cite": "Norris, J. M. (2015). Statistical significance testing in second language research: Basic problems and suggestions for reform. Language Learning, 65(S1), 97–126.", "year": 2015, "kind": "article" },
-        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+        {
+          "cite": "Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129–133.",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/00031305.2016.1154108"
+        },
+        {
+          "cite": "Norris, J. M. (2015). Statistical significance testing in second language research: Basic problems and suggestions for reform. Language Learning, 65(S1), 97–126.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12114"
+        },
+        {
+          "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
+          "year": 1988,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["descriptive-statistics", "experimental-quasi-experimental-design"],
-      "related": ["effect-size-confidence-intervals", "replication-open-science", "correlation-regression-models", "reading-research-article"],
+      "prereqs": [
+        "descriptive-statistics",
+        "experimental-quasi-experimental-design"
+      ],
+      "related": [
+        "effect-size-confidence-intervals",
+        "replication-open-science",
+        "correlation-regression-models",
+        "reading-research-article"
+      ],
       "hawaii": "James Dean Brown, professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote widely used guides to reading statistical research on language learning, including Understanding Research in Second Language Learning.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "effect-size-confidence-intervals",
@@ -69,19 +110,52 @@
         }
       ],
       "terms": [
-        { "term": "Cohen's d", "def": "The difference between two group means divided by their standard deviation, so the gap is expressed in standard deviation units." },
-        { "term": "confidence interval", "def": "A range of values around an estimate that shows how precisely it was measured. Narrower means more precise." },
-        { "term": "practical significance", "def": "Whether an effect is large enough to matter for real decisions, as opposed to merely unlikely to be chance." }
+        {
+          "term": "Cohen's d",
+          "def": "The difference between two group means divided by their standard deviation, so the gap is expressed in standard deviation units."
+        },
+        {
+          "term": "confidence interval",
+          "def": "A range of values around an estimate that shows how precisely it was measured. Narrower means more precise."
+        },
+        {
+          "term": "practical significance",
+          "def": "Whether an effect is large enough to matter for real decisions, as opposed to merely unlikely to be chance."
+        }
       ],
-      "people": ["Jacob Cohen", "Luke Plonsky", "Frederick Oswald"],
+      "people": [
+        "Jacob Cohen",
+        "Luke Plonsky",
+        "Frederick Oswald"
+      ],
       "sources": [
-        { "cite": "Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum Associates.", "year": 1988, "kind": "book" },
-        { "cite": "Plonsky, L., & Oswald, F. L. (2014). How big is \"big\"? Interpreting effect sizes in L2 research. Language Learning, 64(4), 878–912.", "year": 2014, "kind": "article" },
-        { "cite": "Cumming, G. (2012). Understanding the new statistics: Effect sizes, confidence intervals, and meta-analysis. Routledge.", "year": 2012, "kind": "book" }
+        {
+          "cite": "Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum Associates.",
+          "year": 1988,
+          "kind": "book"
+        },
+        {
+          "cite": "Plonsky, L., & Oswald, F. L. (2014). How big is \"big\"? Interpreting effect sizes in L2 research. Language Learning, 64(4), 878–912.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12079"
+        },
+        {
+          "cite": "Cumming, G. (2012). Understanding the new statistics: Effect sizes, confidence intervals, and meta-analysis. Routledge.",
+          "year": 2012,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["null-hypothesis-significance-testing"],
-      "related": ["research-synthesis-meta-analysis", "instructed-sla-effectiveness", "replication-open-science", "descriptive-statistics"],
-      "confidence": "medium"
+      "prereqs": [
+        "null-hypothesis-significance-testing"
+      ],
+      "related": [
+        "research-synthesis-meta-analysis",
+        "instructed-sla-effectiveness",
+        "replication-open-science",
+        "descriptive-statistics"
+      ],
+      "confidence": "high"
     },
     {
       "id": "ethnography",
@@ -109,26 +183,71 @@
         }
       ],
       "terms": [
-        { "term": "participant observation", "def": "Collecting data by taking part in a group's everyday activities over time while systematically recording what happens." },
-        { "term": "emic and etic", "def": "Emic is the insider's understanding of what is going on. Etic is the outside analyst's framework." },
-        { "term": "field notes", "def": "The detailed written record an ethnographer keeps of what was seen, heard and experienced." }
+        {
+          "term": "participant observation",
+          "def": "Collecting data by taking part in a group's everyday activities over time while systematically recording what happens."
+        },
+        {
+          "term": "emic and etic",
+          "def": "Emic is the insider's understanding of what is going on. Etic is the outside analyst's framework."
+        },
+        {
+          "term": "field notes",
+          "def": "The detailed written record an ethnographer keeps of what was seen, heard and experienced."
+        }
       ],
-      "people": ["Karen Watson-Gegeo", "Shirley Brice Heath", "Kathryn Davis"],
+      "people": [
+        "Karen Watson-Gegeo",
+        "Shirley Brice Heath",
+        "Kathryn Davis"
+      ],
       "sources": [
-        { "cite": "Watson-Gegeo, K. A. (1988). Ethnography in ESL: Defining the essentials. TESOL Quarterly, 22(4), 575–592.", "year": 1988, "kind": "article" },
-        { "cite": "Heath, S. B. (1983). Ways with words: Language, life, and work in communities and classrooms. Cambridge University Press.", "year": 1983, "kind": "book" },
-        { "cite": "Davis, K. A. (1995). Qualitative theory and methods in applied linguistics research. TESOL Quarterly, 29(3), 427–453.", "year": 1995, "kind": "article" }
+        {
+          "cite": "Watson-Gegeo, K. A. (1988). Ethnography in ESL: Defining the essentials. TESOL Quarterly, 22(4), 575–592.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587257"
+        },
+        {
+          "cite": "Heath, S. B. (1983). Ways with words: Language, life, and work in communities and classrooms. Cambridge University Press.",
+          "year": 1983,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511841057"
+        },
+        {
+          "cite": "Davis, K. A. (1995). Qualitative theory and methods in applied linguistics research. TESOL Quarterly, 29(3), 427–453.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3588070"
+        },
+        {
+          "cite": "Watson-Gegeo, K. A., & Boggs, S. T. (1977). From verbal play to talk story: The role of routines in speech events among Hawaiian children. In S. Ervin-Tripp & C. Mitchell-Kernan (Eds.), Child discourse. Academic Press.",
+          "year": 1977,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-0-12-241950-8.50010-1"
+        }
       ],
-      "prereqs": ["research-paradigms"],
-      "related": ["language-socialization", "case-study-research", "classroom-observation-research", "culturally-sustaining-pedagogy-talk-story"],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "language-socialization",
+        "case-study-research",
+        "classroom-observation-research",
+        "culturally-sustaining-pedagogy-talk-story"
+      ],
       "hawaii": "Close observational studies of how Hawaiian children talk with family and friends, including Karen Watson-Gegeo and Stephen Boggs's work on talk story, informed reading lessons at the Kamehameha Early Education Program that were built around that familiar way of speaking.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "trustworthiness-triangulation-reflexivity",
       "strand": "research",
       "title": "Trustworthiness in Qualitative Research",
-      "aka": ["triangulation", "reflexivity", "positionality"],
+      "aka": [
+        "triangulation",
+        "reflexivity",
+        "positionality"
+      ],
       "tier": "core",
       "order": 22,
       "gist": "Qualitative studies earn confidence through several kinds of evidence, rich description, checking back with participants and honesty about the researcher's own role, not through large samples.",
@@ -151,26 +270,64 @@
         }
       ],
       "terms": [
-        { "term": "triangulation", "def": "Checking a finding against multiple data sources, methods or analysts." },
-        { "term": "member checking", "def": "Returning data or interpretations to participants to see whether they find them accurate." },
-        { "term": "thick description", "def": "An account detailed enough to convey not just what people did but what it meant in context." },
-        { "term": "positionality", "def": "Where the researcher stands in relation to the participants and topic, including identity, language, status and relationships." }
+        {
+          "term": "triangulation",
+          "def": "Checking a finding against multiple data sources, methods or analysts."
+        },
+        {
+          "term": "member checking",
+          "def": "Returning data or interpretations to participants to see whether they find them accurate."
+        },
+        {
+          "term": "thick description",
+          "def": "An account detailed enough to convey not just what people did but what it meant in context."
+        },
+        {
+          "term": "positionality",
+          "def": "Where the researcher stands in relation to the participants and topic, including identity, language, status and relationships."
+        }
       ],
-      "people": ["Yvonna Lincoln", "Egon Guba", "Clifford Geertz"],
+      "people": [
+        "Yvonna Lincoln",
+        "Egon Guba",
+        "Clifford Geertz"
+      ],
       "sources": [
-        { "cite": "Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.", "year": 1985, "kind": "book" },
-        { "cite": "Geertz, C. (1973). Thick description: Toward an interpretive theory of culture. In The interpretation of cultures: Selected essays (pp. 3–30). Basic Books.", "year": 1973, "kind": "chapter" },
-        { "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.", "year": 2007, "kind": "book" }
+        {
+          "cite": "Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.",
+          "year": 1985,
+          "kind": "book"
+        },
+        {
+          "cite": "Geertz, C. (1973). Thick description: Toward an interpretive theory of culture. In The interpretation of cultures: Selected essays (pp. 3–30). Basic Books.",
+          "year": 1973,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.",
+          "year": 2007,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["ethnography"],
-      "related": ["internal-external-validity", "qualitative-coding-thematic-analysis", "case-study-research", "decolonizing-community-based-research"],
+      "prereqs": [
+        "ethnography"
+      ],
+      "related": [
+        "internal-external-validity",
+        "qualitative-coding-thematic-analysis",
+        "case-study-research",
+        "decolonizing-community-based-research"
+      ],
       "confidence": "high"
     },
     {
       "id": "action-research",
       "strand": "research",
       "title": "Action Research and Practitioner Inquiry",
-      "aka": ["teacher research", "practitioner research"],
+      "aka": [
+        "teacher research",
+        "practitioner research"
+      ],
       "tier": "core",
       "order": 24,
       "gist": "In action research, teachers study their own classrooms in repeated cycles of planning, acting, observing and reflecting, to improve their practice and sometimes to change unfair conditions.",
@@ -193,18 +350,53 @@
         }
       ],
       "terms": [
-        { "term": "action research cycle", "def": "The repeating sequence of planning a change, acting on it, observing the results and reflecting, which leads to a new plan." },
-        { "term": "practitioner inquiry", "def": "An umbrella term for research carried out by teachers and other professionals on their own practice." },
-        { "term": "Exploratory Practice", "def": "Dick Allwright's approach, in which teachers and learners work together to understand puzzles of classroom life using normal classroom activities." }
+        {
+          "term": "action research cycle",
+          "def": "The repeating sequence of planning a change, acting on it, observing the results and reflecting, which leads to a new plan."
+        },
+        {
+          "term": "practitioner inquiry",
+          "def": "An umbrella term for research carried out by teachers and other professionals on their own practice."
+        },
+        {
+          "term": "Exploratory Practice",
+          "def": "Dick Allwright's approach, in which teachers and learners work together to understand puzzles of classroom life using normal classroom activities."
+        }
       ],
-      "people": ["Kurt Lewin", "Stephen Kemmis", "Anne Burns", "Graham Crookes", "Dick Allwright"],
+      "people": [
+        "Kurt Lewin",
+        "Stephen Kemmis",
+        "Anne Burns",
+        "Graham Crookes",
+        "Dick Allwright"
+      ],
       "sources": [
-        { "cite": "Kemmis, S., & McTaggart, R. (Eds.). (1988). The action research planner (3rd ed.). Deakin University Press.", "year": 1988, "kind": "book" },
-        { "cite": "Crookes, G. (1993). Action research for second language teachers: Going beyond teacher research. Applied Linguistics, 14(2), 130–144.", "year": 1993, "kind": "article" },
-        { "cite": "Burns, A. (2010). Doing action research in English language teaching: A guide for practitioners. Routledge.", "year": 2010, "kind": "book" }
+        {
+          "cite": "Kemmis, S., & McTaggart, R. (Eds.). (1988). The action research planner (3rd ed.). Deakin University Press.",
+          "year": 1988,
+          "kind": "book"
+        },
+        {
+          "cite": "Crookes, G. (1993). Action research for second language teachers: Going beyond teacher research. Applied Linguistics, 14(2), 130–144.",
+          "year": 1993,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/14.2.130"
+        },
+        {
+          "cite": "Burns, A. (2010). Doing action research in English language teaching: A guide for practitioners. Routledge.",
+          "year": 2010,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["research-paradigms"],
-      "related": ["classroom-observation-research", "critical-language-pedagogy", "postmethod-condition", "program-evaluation"],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "classroom-observation-research",
+        "critical-language-pedagogy",
+        "postmethod-condition",
+        "program-evaluation"
+      ],
       "confidence": "high"
     },
     {
@@ -233,20 +425,55 @@
         }
       ],
       "terms": [
-        { "term": "informed consent", "def": "A participant's voluntary agreement to take part, given after a clear explanation of the study, its risks and the right to withdraw." },
-        { "term": "Institutional Review Board", "def": "The committee at a U.S. institution that reviews and approves research with human participants before it begins." },
-        { "term": "confidentiality", "def": "The promise that what participants share will not be linked to their identity, usually kept through pseudonyms and secure storage." },
-        { "term": "microethics", "def": "The everyday ethical judgments a researcher makes during a study, beyond what formal review requires." }
+        {
+          "term": "informed consent",
+          "def": "A participant's voluntary agreement to take part, given after a clear explanation of the study, its risks and the right to withdraw."
+        },
+        {
+          "term": "Institutional Review Board",
+          "def": "The committee at a U.S. institution that reviews and approves research with human participants before it begins."
+        },
+        {
+          "term": "confidentiality",
+          "def": "The promise that what participants share will not be linked to their identity, usually kept through pseudonyms and secure storage."
+        },
+        {
+          "term": "microethics",
+          "def": "The everyday ethical judgments a researcher makes during a study, beyond what formal review requires."
+        }
       ],
-      "people": ["Peter De Costa", "Lourdes Ortega"],
+      "people": [
+        "Peter De Costa",
+        "Lourdes Ortega"
+      ],
       "sources": [
-        { "cite": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. (1979). The Belmont report: Ethical principles and guidelines for the protection of human subjects of research. U.S. Department of Health, Education, and Welfare.", "year": 1979, "kind": "report" },
-        { "cite": "Ortega, L. (2005). For what and for whom is our research? The ethical as transformative lens in instructed SLA. The Modern Language Journal, 89(3), 427–443.", "year": 2005, "kind": "article" },
-        { "cite": "De Costa, P. I. (Ed.). (2016). Ethics in applied linguistics research: Language researcher narratives. Routledge.", "year": 2016, "kind": "book" }
+        {
+          "cite": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. (1979). The Belmont report: Ethical principles and guidelines for the protection of human subjects of research. U.S. Department of Health, Education, and Welfare.",
+          "year": 1979,
+          "kind": "report"
+        },
+        {
+          "cite": "Ortega, L. (2005). For what and for whom is our research? The ethical as transformative lens in instructed SLA. The Modern Language Journal, 89(3), 427–443.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2005.00315.x"
+        },
+        {
+          "cite": "De Costa, P. I. (Ed.). (2016). Ethics in applied linguistics research: Language researcher narratives. Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["research-paradigms"],
-      "related": ["decolonizing-community-based-research", "trustworthiness-triangulation-reflexivity", "action-research", "language-documentation-conservation"],
-      "confidence": "medium"
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "decolonizing-community-based-research",
+        "trustworthiness-triangulation-reflexivity",
+        "action-research",
+        "language-documentation-conservation"
+      ],
+      "confidence": "high"
     },
     {
       "id": "research-synthesis-meta-analysis",
@@ -258,7 +485,7 @@
       "explain": [
         "One study rarely settles anything. Samples are small, settings differ, and results bounce around. A traditional literature review handles this by having an expert read and summarize, which leaves room for selective memory. A research synthesis is more disciplined: it states in advance how studies will be found and which will count, then codes each one the same way. Meta-analysis, a term coined by Gene Glass, adds the statistics: each result is converted to an effect size, and the effect sizes are averaged.",
         "The result is an overall estimate with a confidence interval, plus something a single study cannot give: a look at what makes effects larger or smaller. Researchers compare subsets of studies, for example short and long treatments, or children and adults. These comparisons are called moderator analyses.",
-        "John Norris and Lourdes Ortega made the approach standard in the field in 2000 with a synthesis of studies on second language instruction. It showed that focused instruction leads to large and lasting gains and that explicit instruction outperformed implicit, while warning that most of the tests used favored explicit knowledge. Meta-analyses of feedback, vocabulary, study abroad and much else have followed.",
+        "John Norris and Lourdes Ortega did much to make the approach standard in the field with a 2000 synthesis of studies on second language instruction. It showed that focused instruction leads to large and lasting gains and that explicit instruction outperformed implicit, while warning that most of the tests used favored explicit knowledge. Meta-analyses of feedback, vocabulary, study abroad and much else have followed.",
         "The limits are real. A synthesis is only as good as the studies in it. Journals publish significant results more readily, so the average can be inflated (publication bias). And averaging studies that measured different things can produce a tidy number that means little. Good syntheses check for these problems and report what they find."
       ],
       "example": "Norris and Ortega searched for experimental studies of second language instruction published from 1980 to 1998 and found about fifty with enough data to combine. Across them, taught groups outscored comparison groups by close to one standard deviation, a large effect. No single study in the set could have supported a claim that broad. The synthesis also exposed a gap: many studies had left out basic statistics, so they could not be included.",
@@ -275,21 +502,60 @@
         }
       ],
       "terms": [
-        { "term": "meta-analysis", "def": "A statistical method that combines effect sizes from many studies of the same question into an overall estimate." },
-        { "term": "publication bias", "def": "The tendency for studies with significant results to be published more often, which inflates the apparent effect." },
-        { "term": "moderator", "def": "A feature of studies, such as learner age or length of treatment, that is tested to see whether it changes the size of the effect." },
-        { "term": "inclusion criteria", "def": "The rules, set in advance, for deciding which studies a synthesis will count." }
+        {
+          "term": "meta-analysis",
+          "def": "A statistical method that combines effect sizes from many studies of the same question into an overall estimate."
+        },
+        {
+          "term": "publication bias",
+          "def": "The tendency for studies with significant results to be published more often, which inflates the apparent effect."
+        },
+        {
+          "term": "moderator",
+          "def": "A feature of studies, such as learner age or length of treatment, that is tested to see whether it changes the size of the effect."
+        },
+        {
+          "term": "inclusion criteria",
+          "def": "The rules, set in advance, for deciding which studies a synthesis will count."
+        }
       ],
-      "people": ["Gene Glass", "John Norris", "Lourdes Ortega"],
+      "people": [
+        "Gene Glass",
+        "John Norris",
+        "Lourdes Ortega"
+      ],
       "sources": [
-        { "cite": "Glass, G. V. (1976). Primary, secondary, and meta-analysis of research. Educational Researcher, 5(10), 3–8.", "year": 1976, "kind": "article" },
-        { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article" },
-        { "cite": "Norris, J. M., & Ortega, L. (Eds.). (2006). Synthesizing research on language learning and teaching. John Benjamins.", "year": 2006, "kind": "book" }
+        {
+          "cite": "Glass, G. V. (1976). Primary, secondary, and meta-analysis of research. Educational Researcher, 5(10), 3–8.",
+          "year": 1976,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/0013189x005010003"
+        },
+        {
+          "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00136"
+        },
+        {
+          "cite": "Norris, J. M., & Ortega, L. (Eds.). (2006). Synthesizing research on language learning and teaching. John Benjamins.",
+          "year": 2006,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.13"
+        }
       ],
-      "prereqs": ["effect-size-confidence-intervals", "reading-research-article"],
-      "related": ["instructed-sla-effectiveness", "replication-open-science", "explicit-grammar-instruction", "oral-corrective-feedback"],
-      "hawaii": "John Norris and Lourdes Ortega both earned their PhDs in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Their 2000 synthesis is the study most often credited with making meta-analysis a standard tool in the field.",
-      "confidence": "medium"
+      "prereqs": [
+        "effect-size-confidence-intervals",
+        "reading-research-article"
+      ],
+      "related": [
+        "instructed-sla-effectiveness",
+        "replication-open-science",
+        "explicit-grammar-instruction",
+        "oral-corrective-feedback"
+      ],
+      "hawaii": "John Norris and Lourdes Ortega both earned their PhDs in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Their 2000 synthesis is widely credited with making meta-analysis a standard tool in the field.",
+      "confidence": "high"
     }
   ],
   "items": [
@@ -300,7 +566,11 @@
       "difficulty": 2,
       "prompt": "A student tells you her thesis found \"no significant difference\" between two ways of teaching kanji, so the method clearly makes no difference. What would you want her to understand?",
       "answer": "Not significant means the study could not rule out chance. It does not show the effect is zero. With a small sample a real difference can easily fail the test, so she should look at how large the difference was and how precisely it was estimated before concluding anything.",
-      "points": ["Non-significant means chance was not ruled out, not that there is no effect", "Small samples often miss real effects", "Look at the size of the difference and its confidence interval"]
+      "points": [
+        "Non-significant means chance was not ruled out, not that there is no effect",
+        "Small samples often miss real effects",
+        "Look at the size of the difference and its confidence interval"
+      ]
     },
     {
       "id": "null-hypothesis-significance-testing--2",
@@ -333,7 +603,12 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "With a large enough ___, even a trivial difference between two groups will come out statistically significant.",
-      "answers": ["sample", "sample size", "number of participants", "n"],
+      "answers": [
+        "sample",
+        "sample size",
+        "number of participants",
+        "n"
+      ],
       "why": "A p-value reflects both the size of the effect and the amount of data. More participants shrink p even when the difference stays the same, which is why significance cannot stand in for importance."
     },
     {
@@ -343,10 +618,22 @@
       "difficulty": 2,
       "prompt": "Match each description to the term it defines.",
       "pairs": [
-        ["The assumption that there is no real difference", "Null hypothesis"],
-        ["How often chance alone would give a result this extreme", "p-value"],
-        ["The cutoff set in advance, usually .05", "Alpha"],
-        ["The chance a study detects an effect that exists", "Statistical power"]
+        [
+          "The assumption that there is no real difference",
+          "Null hypothesis"
+        ],
+        [
+          "How often chance alone would give a result this extreme",
+          "p-value"
+        ],
+        [
+          "The cutoff set in advance, usually .05",
+          "Alpha"
+        ],
+        [
+          "The chance a study detects an effect that exists",
+          "Statistical power"
+        ]
       ],
       "why": "The p-value is what the data give you. Alpha is the line you drew beforehand to compare it with. Power is about the study's ability to find a real effect, and it is low when samples are small."
     },
@@ -357,7 +644,11 @@
       "difficulty": 2,
       "prompt": "A flyer for a language program says a study found that it \"significantly improves speaking scores.\" What two further numbers would you ask for, and what would each tell you?",
       "answer": "The effect size, which says how large the improvement was, and the confidence interval, which says how precisely it was estimated. Significance alone depends on sample size and says nothing about how much learners gained.",
-      "points": ["Effect size: how large the improvement is", "Confidence interval: how precisely it was estimated", "Significance alone says nothing about magnitude"]
+      "points": [
+        "Effect size: how large the improvement is",
+        "Confidence interval: how precisely it was estimated",
+        "Significance alone says nothing about magnitude"
+      ]
     },
     {
       "id": "effect-size-confidence-intervals--2",
@@ -382,10 +673,22 @@
       "difficulty": 2,
       "prompt": "Match each statistic to the question it answers.",
       "pairs": [
-        ["p-value", "How surprising would this result be if there were no effect?"],
-        ["Cohen's d", "How far apart are two group averages, in standard deviation units?"],
-        ["Correlation r", "How strongly do two variables go together?"],
-        ["Confidence interval", "How precisely was the estimate pinned down?"]
+        [
+          "p-value",
+          "How surprising would this result be if there were no effect?"
+        ],
+        [
+          "Cohen's d",
+          "How far apart are two group averages, in standard deviation units?"
+        ],
+        [
+          "Correlation r",
+          "How strongly do two variables go together?"
+        ],
+        [
+          "Confidence interval",
+          "How precisely was the estimate pinned down?"
+        ]
       ],
       "why": "The p-value is about chance. Cohen's d and r are effect sizes: d for differences between groups, r for relationships. The confidence interval adds the margin of error."
     },
@@ -394,7 +697,7 @@
       "concept": "effect-size-confidence-intervals",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Typical effects in second language research are larger than in psychology generally, so the field's benchmarks for a \"small\" or \"large\" effect sit higher than Cohen's.",
+      "prompt": "Typical effects in second language research run larger than Cohen's general benchmarks assume, so the field's proposed benchmarks for a \"small\" or \"large\" effect sit higher than his.",
       "answer": true,
       "why": "Plonsky and Oswald proposed roughly 0.4, 0.7 and 1.0 for small, medium and large differences between groups, against Cohen's 0.2, 0.5 and 0.8. Applying Cohen's labels to language studies makes ordinary results look impressive."
     },
@@ -404,7 +707,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Cohen's d expresses the gap between two group averages in ___ units, which lets studies that used different tests be compared.",
-      "answers": ["standard deviation", "standard-deviation", "SD"],
+      "answers": [
+        "standard deviation",
+        "standard-deviation",
+        "SD"
+      ],
       "why": "Dividing the difference by the standard deviation removes the original test's scale. A d of 1.0 means the groups are one standard deviation apart, whatever the test was."
     },
     {
@@ -414,7 +721,11 @@
       "difficulty": 2,
       "prompt": "A classmate says, \"I observed an ESL class three times and interviewed the teacher, so my project is an ethnography.\" What is missing?",
       "answer": "Observation and interviews are tools, not the method. Ethnography needs sustained time in the setting, participation in its daily life, and an effort to explain what people do in its cultural context and from their own point of view.",
-      "points": ["Long-term, sustained time in the setting", "Participant observation and the insider (emic) view", "Explaining behavior within its wider cultural context"]
+      "points": [
+        "Long-term, sustained time in the setting",
+        "Participant observation and the insider (emic) view",
+        "Explaining behavior within its wider cultural context"
+      ]
     },
     {
       "id": "ethnography--2",
@@ -439,7 +750,7 @@
       "difficulty": 1,
       "prompt": "An ethnographer tries to stay detached from the group being studied, observing from the outside and avoiding taking part in its activities.",
       "answer": false,
-      "why": "That is the ideal of an experiment, not of ethnography. Ethnographers use participant observation: they join daily life over a long period, because the insider's view cannot be seen from the back of the room."
+      "why": "That describes detached, outside observation, not ethnography. Ethnographers use participant observation: they join daily life over a long period, because the insider's view cannot be seen from the back of the room."
     },
     {
       "id": "ethnography--4",
@@ -447,7 +758,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "The insider's own understanding of what is going on, which ethnography tries to capture, is called the ___ perspective.",
-      "answers": ["emic"],
+      "answers": [
+        "emic"
+      ],
       "why": "Emic is the view from inside the community. Etic is the outside analyst's framework. The two are easy to swap, so link emic with the members themselves."
     },
     {
@@ -457,7 +770,11 @@
       "difficulty": 2,
       "prompt": "A student says, \"My thesis only has six participants, so nobody will take it seriously.\" Using the idea of trustworthiness, how would you respond?",
       "answer": "Qualitative work is not judged by sample size. It is judged by how well the account is supported: several kinds of evidence that are checked against each other, interpretations taken back to participants, description rich enough for readers to judge, and openness about the researcher's own role.",
-      "points": ["Qualitative work is judged by trustworthiness, not sample size", "Triangulation, member checking and thick description build credibility", "Reflexivity lets readers weigh the researcher's influence"]
+      "points": [
+        "Qualitative work is judged by trustworthiness, not sample size",
+        "Triangulation, member checking and thick description build credibility",
+        "Reflexivity lets readers weigh the researcher's influence"
+      ]
     },
     {
       "id": "trustworthiness-triangulation-reflexivity--2",
@@ -466,11 +783,26 @@
       "difficulty": 2,
       "prompt": "Match each technique to what it does.",
       "pairs": [
-        ["Triangulation", "Checks a claim against several sources or methods"],
-        ["Member checking", "Takes interpretations back to the participants"],
-        ["Thick description", "Records context in enough detail for readers to judge transfer"],
-        ["Audit trail", "Documents how research decisions were made"],
-        ["Reflexivity", "Examines how the researcher shaped the study"]
+        [
+          "Triangulation",
+          "Checks a claim against several sources or methods"
+        ],
+        [
+          "Member checking",
+          "Takes interpretations back to the participants"
+        ],
+        [
+          "Thick description",
+          "Records context in enough detail for readers to judge transfer"
+        ],
+        [
+          "Audit trail",
+          "Documents how research decisions were made"
+        ],
+        [
+          "Reflexivity",
+          "Examines how the researcher shaped the study"
+        ]
       ],
       "why": "Triangulation and member checking both test an interpretation, one against other evidence and one against the people it describes. Thick description serves the reader, and the audit trail and reflexivity make the researcher's process visible."
     },
@@ -505,7 +837,9 @@
       "type": "cloze",
       "difficulty": 2,
       "prompt": "Lincoln and Guba's criterion that takes the place of generalizability, asking whether readers can apply findings to their own setting, is ___.",
-      "answers": ["transferability"],
+      "answers": [
+        "transferability"
+      ],
       "why": "A qualitative study does not claim its findings hold everywhere. It gives a thick description so readers can judge the fit with their own context. Credibility, the usual wrong answer, is about whether the account is believable."
     },
     {
@@ -515,7 +849,12 @@
       "difficulty": 2,
       "prompt": "A new teacher says, \"I think about my lessons every night, so I am already doing action research.\" What would need to be added?",
       "answer": "Reflection is only one step. Action research also needs a deliberately planned change, evidence collected systematically about what happened, a cycle that repeats in light of what was learned, and usually some sharing of the results.",
-      "points": ["A deliberate, planned change", "Systematic collection of evidence", "A repeating cycle: plan, act, observe, reflect", "Sharing what was learned"]
+      "points": [
+        "A deliberate, planned change",
+        "Systematic collection of evidence",
+        "A repeating cycle: plan, act, observe, reflect",
+        "Sharing what was learned"
+      ]
     },
     {
       "id": "action-research--2",
@@ -523,7 +862,12 @@
       "type": "order",
       "difficulty": 1,
       "prompt": "Put the steps of one action research cycle in order, from first to last.",
-      "sequence": ["Plan a change", "Act on the plan", "Observe and collect evidence", "Reflect on what happened"],
+      "sequence": [
+        "Plan a change",
+        "Act on the plan",
+        "Observe and collect evidence",
+        "Reflect on what happened"
+      ],
       "why": "The cycle runs plan, act, observe, reflect, and the reflection feeds the next plan. That is why it is drawn as a spiral and not a straight line."
     },
     {
@@ -558,7 +902,12 @@
       "difficulty": 2,
       "prompt": "An undergraduate wants to interview international students about discrimination for her honors thesis and plans to start next week. What should she do first, and what protections should her plan include?",
       "answer": "She needs IRB approval before collecting any data, because it cannot be granted afterward. Her plan should include informed and voluntary consent with the right to withdraw, confidentiality through pseudonyms and secure storage, and care about the harm a sensitive topic could cause.",
-      "points": ["IRB approval before any data are collected", "Informed, voluntary consent with the right to withdraw", "Confidentiality: pseudonyms and secure storage", "Minimizing harm on a sensitive topic"]
+      "points": [
+        "IRB approval before any data are collected",
+        "Informed, voluntary consent with the right to withdraw",
+        "Confidentiality: pseudonyms and secure storage",
+        "Minimizing harm on a sensitive topic"
+      ]
     },
     {
       "id": "research-ethics--2",
@@ -583,9 +932,18 @@
       "difficulty": 2,
       "prompt": "Match each Belmont Report principle to what it requires.",
       "pairs": [
-        ["Respect for persons", "People decide freely, with full information, whether to take part"],
-        ["Beneficence", "Harm is minimized and benefit is maximized"],
-        ["Justice", "The burdens and benefits of research are shared fairly"]
+        [
+          "Respect for persons",
+          "People decide freely, with full information, whether to take part"
+        ],
+        [
+          "Beneficence",
+          "Harm is minimized and benefit is maximized"
+        ],
+        [
+          "Justice",
+          "The burdens and benefits of research are shared fairly"
+        ]
       ],
       "why": "Respect for persons is the basis of informed consent. Beneficence is about weighing risk against benefit. Justice asks who carries the burden of being studied and who gains from the results."
     },
@@ -605,7 +963,12 @@
       "difficulty": 2,
       "prompt": "A student asks why she should trust a meta-analysis over the single study her professor assigned. What would you say, and what caution would you add?",
       "answer": "A meta-analysis combines many studies using a stated, repeatable procedure, so its estimate is steadier than any one result, and it can show what makes effects larger or smaller. The caution is that it is only as good as the studies in it, and publication bias can inflate the average.",
-      "points": ["Combines many studies, so the estimate is steadier than any single one", "Follows a stated, repeatable procedure for finding and including studies", "Can show what makes effects larger or smaller", "Only as good as its studies; publication bias can inflate it"]
+      "points": [
+        "Combines many studies, so the estimate is steadier than any single one",
+        "Follows a stated, repeatable procedure for finding and including studies",
+        "Can show what makes effects larger or smaller",
+        "Only as good as its studies; publication bias can inflate it"
+      ]
     },
     {
       "id": "research-synthesis-meta-analysis--2",
@@ -638,7 +1001,12 @@
       "type": "order",
       "difficulty": 2,
       "prompt": "Put the main steps of a meta-analysis in order, from first to last.",
-      "sequence": ["State the question and the inclusion criteria", "Search systematically for studies", "Code each study and compute its effect size", "Combine the effect sizes and test moderators"],
+      "sequence": [
+        "State the question and the inclusion criteria",
+        "Search systematically for studies",
+        "Code each study and compute its effect size",
+        "Combine the effect sizes and test moderators"
+      ],
       "why": "The rules for what counts are set before the search, so the authors cannot pick studies to suit a conclusion. Only after every study is coded the same way are the effect sizes combined."
     },
     {
@@ -647,7 +1015,11 @@
       "type": "cloze",
       "difficulty": 2,
       "prompt": "A feature of studies, such as learner age or length of treatment, that is tested to see whether it changes the size of an effect is called a ___.",
-      "answers": ["moderator", "moderator variable", "moderating variable"],
+      "answers": [
+        "moderator",
+        "moderator variable",
+        "moderating variable"
+      ],
       "why": "Moderator analyses are what let a synthesis say not only whether something works on average but for whom and under what conditions."
     }
   ]

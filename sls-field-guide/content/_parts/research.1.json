@@ -26,26 +26,63 @@
         }
       ],
       "terms": [
-        { "term": "paradigm", "def": "A shared set of assumptions about reality, knowledge and the purpose of research that shapes which questions and methods seem sensible." },
-        { "term": "postpositivism", "def": "The view that the world can be studied objectively through measurement and testing, while accepting that every finding is provisional and open to error." },
-        { "term": "interpretivism", "def": "The view that social reality is built from the meanings people give to events, so research must understand those meanings in context." },
-        { "term": "pragmatism", "def": "In research methods, the position that the question being asked, not a philosophical commitment, should decide which methods are used." }
+        {
+          "term": "paradigm",
+          "def": "A shared set of assumptions about reality, knowledge and the purpose of research that shapes which questions and methods seem sensible."
+        },
+        {
+          "term": "postpositivism",
+          "def": "The view that the world can be studied objectively through measurement and testing, while accepting that every finding is provisional and open to error."
+        },
+        {
+          "term": "interpretivism",
+          "def": "The view that social reality is built from the meanings people give to events, so research must understand those meanings in context."
+        },
+        {
+          "term": "pragmatism",
+          "def": "In research methods, the position that the question being asked, not a philosophical commitment, should decide which methods are used."
+        }
       ],
-      "people": ["Zoltán Dörnyei", "James Dean Brown", "Alison Mackey", "Susan Gass"],
+      "people": [
+        "Zoltán Dörnyei",
+        "James Dean Brown",
+        "Alison Mackey",
+        "Susan Gass"
+      ],
       "sources": [
-        { "cite": "Guba, E. G., & Lincoln, Y. S. (1994). Competing paradigms in qualitative research. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (pp. 105–117). Sage.", "year": 1994, "kind": "chapter" },
-        { "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.", "year": 2007, "kind": "book" },
-        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+        {
+          "cite": "Guba, E. G., & Lincoln, Y. S. (1994). Competing paradigms in qualitative research. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (pp. 105–117). Sage.",
+          "year": 1994,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.",
+          "year": 2007,
+          "kind": "book"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
       ],
       "prereqs": [],
-      "related": ["mixed-methods-research", "trustworthiness-triangulation-reflexivity", "critical-applied-linguistics", "social-turn-firth-wagner"],
+      "related": [
+        "mixed-methods-research",
+        "trustworthiness-triangulation-reflexivity",
+        "critical-applied-linguistics",
+        "social-turn-firth-wagner"
+      ],
       "confidence": "high"
     },
     {
       "id": "reading-research-article",
       "strand": "research",
       "title": "How to Read a Research Article",
-      "aka": ["IMRaD", "critical appraisal"],
+      "aka": [
+        "IMRaD",
+        "critical appraisal"
+      ],
       "tier": "core",
       "order": 2,
       "gist": "Empirical articles follow a set order, Introduction, Methods, Results and Discussion, and knowing each part's job lets you check whether the conclusions follow from the evidence.",
@@ -68,19 +105,53 @@
         }
       ],
       "terms": [
-        { "term": "IMRaD", "def": "The standard structure of an empirical article: Introduction, Methods, Results and Discussion." },
-        { "term": "research gap", "def": "The missing piece in existing knowledge that an introduction points to in order to justify the study." },
-        { "term": "critical appraisal", "def": "Judging a study by checking whether its design, data and analysis actually support the conclusions it draws." },
-        { "term": "limitations", "def": "The weaknesses of a study that its authors acknowledge, usually near the end of the discussion." }
+        {
+          "term": "IMRaD",
+          "def": "The standard structure of an empirical article: Introduction, Methods, Results and Discussion."
+        },
+        {
+          "term": "research gap",
+          "def": "The missing piece in existing knowledge that an introduction points to in order to justify the study."
+        },
+        {
+          "term": "critical appraisal",
+          "def": "Judging a study by checking whether its design, data and analysis actually support the conclusions it draws."
+        },
+        {
+          "term": "limitations",
+          "def": "The weaknesses of a study that its authors acknowledge, usually near the end of the discussion."
+        }
       ],
-      "people": ["John Swales"],
+      "people": [
+        "John Swales"
+      ],
       "sources": [
-        { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" },
-        { "cite": "Porte, G. K. (2002). Appraising research in second language learning: A practical approach to critical analysis of quantitative research. John Benjamins.", "year": 2002, "kind": "book" },
-        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+        {
+          "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.",
+          "year": 1990,
+          "kind": "book"
+        },
+        {
+          "cite": "Porte, G. K. (2002). Appraising research in second language learning: A practical approach to critical analysis of quantitative research. John Benjamins.",
+          "year": 2002,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.3"
+        },
+        {
+          "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
+          "year": 1988,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["research-paradigms"],
-      "related": ["genre-and-register", "internal-external-validity", "sampling-generalizability", "english-for-specific-purposes"],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "genre-and-register",
+        "internal-external-validity",
+        "sampling-generalizability",
+        "english-for-specific-purposes"
+      ],
       "confidence": "high"
     },
     {
@@ -109,25 +180,60 @@
         }
       ],
       "terms": [
-        { "term": "operationalization", "def": "Defining an abstract construct in terms of something observable and measurable, such as a test score or a count." },
-        { "term": "independent variable", "def": "The factor a researcher manipulates or compares to see whether it affects an outcome." },
-        { "term": "dependent variable", "def": "The outcome that is measured to see whether the independent variable made a difference." },
-        { "term": "moderating variable", "def": "A factor that changes the strength or direction of the relationship between the independent and dependent variables." }
+        {
+          "term": "operationalization",
+          "def": "Defining an abstract construct in terms of something observable and measurable, such as a test score or a count."
+        },
+        {
+          "term": "independent variable",
+          "def": "The factor a researcher manipulates or compares to see whether it affects an outcome."
+        },
+        {
+          "term": "dependent variable",
+          "def": "The outcome that is measured to see whether the independent variable made a difference."
+        },
+        {
+          "term": "moderating variable",
+          "def": "A factor that changes the strength or direction of the relationship between the independent and dependent variables."
+        }
       ],
       "sources": [
-        { "cite": "Cronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302.", "year": 1955, "kind": "article" },
-        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" },
-        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+        {
+          "cite": "Cronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302.",
+          "year": 1955,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/h0040957"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
+          "year": 1988,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["research-paradigms"],
-      "related": ["construct-definition", "validity", "survey-questionnaire-research", "socio-educational-model-motivation"],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "construct-definition",
+        "validity",
+        "survey-questionnaire-research",
+        "socio-educational-model-motivation"
+      ],
       "confidence": "high"
     },
     {
       "id": "sampling-generalizability",
       "strand": "research",
       "title": "Sampling and Who Research Speaks For",
-      "aka": ["sampling bias", "generalizability"],
+      "aka": [
+        "sampling bias",
+        "generalizability"
+      ],
       "tier": "core",
       "order": 4,
       "gist": "Who took part in a study decides whom its findings can speak for, and second language research has leaned heavily on university students.",
@@ -150,20 +256,59 @@
         }
       ],
       "terms": [
-        { "term": "population", "def": "The whole group a researcher wants to draw conclusions about." },
-        { "term": "convenience sample", "def": "Participants chosen because they are easy to reach, such as the researcher's own students." },
-        { "term": "sampling bias", "def": "A systematic difference between the people studied and the population the conclusions are meant to cover." },
-        { "term": "transferability", "def": "The qualitative counterpart of generalizability: how far findings from one richly described setting apply to another." }
+        {
+          "term": "population",
+          "def": "The whole group a researcher wants to draw conclusions about."
+        },
+        {
+          "term": "convenience sample",
+          "def": "Participants chosen because they are easy to reach, such as the researcher's own students."
+        },
+        {
+          "term": "sampling bias",
+          "def": "A systematic difference between the people studied and the population the conclusions are meant to cover."
+        },
+        {
+          "term": "transferability",
+          "def": "The qualitative counterpart of generalizability: how far findings from one richly described setting apply to another."
+        }
       ],
-      "people": ["Sible Andringa", "Aline Godfroid", "Luke Plonsky", "Elaine Tarone", "Martha Bigelow"],
+      "people": [
+        "Sible Andringa",
+        "Aline Godfroid",
+        "Luke Plonsky",
+        "Elaine Tarone",
+        "Martha Bigelow"
+      ],
       "sources": [
-        { "cite": "Andringa, S., & Godfroid, A. (2020). Sampling bias and the problem of generalizability in applied linguistics. Annual Review of Applied Linguistics, 40, 134–142.", "year": 2020, "kind": "article" },
-        { "cite": "Plonsky, L. (2013). Study quality in SLA: An assessment of designs, analyses, and reporting practices in quantitative L2 research. Studies in Second Language Acquisition, 35(4), 655–687.", "year": 2013, "kind": "article" },
-        { "cite": "Tarone, E., Bigelow, M., & Hansen, K. (2009). Literacy and second language oracy. Oxford University Press.", "year": 2009, "kind": "book" }
+        {
+          "cite": "Andringa, S., & Godfroid, A. (2020). Sampling bias and the problem of generalizability in applied linguistics. Annual Review of Applied Linguistics, 40, 134–142.",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190520000033"
+        },
+        {
+          "cite": "Plonsky, L. (2013). Study quality in SLA: An assessment of designs, analyses, and reporting practices in quantitative L2 research. Studies in Second Language Acquisition, 35(4), 655–687.",
+          "year": 2013,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263113000399"
+        },
+        {
+          "cite": "Tarone, E., Bigelow, M., & Hansen, K. (2009). Literacy and second language oracy. Oxford University Press.",
+          "year": 2009,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["constructs-variables-operationalization"],
-      "related": ["internal-external-validity", "replication-open-science", "heritage-language-learners", "decolonizing-community-based-research"],
-      "confidence": "medium"
+      "prereqs": [
+        "constructs-variables-operationalization"
+      ],
+      "related": [
+        "internal-external-validity",
+        "replication-open-science",
+        "heritage-language-learners",
+        "decolonizing-community-based-research"
+      ],
+      "confidence": "high"
     },
     {
       "id": "experimental-quasi-experimental-design",
@@ -191,19 +336,54 @@
         }
       ],
       "terms": [
-        { "term": "control group", "def": "The group that does not receive the treatment, used to show what happens without it." },
-        { "term": "random assignment", "def": "Placing each participant in a group by chance, so that the groups are equal on average before the treatment." },
-        { "term": "intact class", "def": "An existing class used as a group in a study, because students cannot be reshuffled at random." },
-        { "term": "delayed posttest", "def": "A test given weeks or months after the treatment ends to see whether gains have lasted." }
+        {
+          "term": "control group",
+          "def": "The group that does not receive the treatment, used to show what happens without it."
+        },
+        {
+          "term": "random assignment",
+          "def": "Placing each participant in a group by chance, so that the groups are equal on average before the treatment."
+        },
+        {
+          "term": "intact class",
+          "def": "An existing class used as a group in a study, because students cannot be reshuffled at random."
+        },
+        {
+          "term": "delayed posttest",
+          "def": "A test given weeks or months after the treatment ends to see whether gains have lasted."
+        }
       ],
-      "people": ["Donald Campbell", "Julian Stanley"],
+      "people": [
+        "Donald Campbell",
+        "Julian Stanley"
+      ],
       "sources": [
-        { "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.", "year": 1963, "kind": "chapter" },
-        { "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.", "year": 2002, "kind": "book" },
-        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+        {
+          "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.",
+          "year": 1963,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.",
+          "year": 2002,
+          "kind": "book"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["constructs-variables-operationalization", "sampling-generalizability"],
-      "related": ["internal-external-validity", "instructed-sla-effectiveness", "null-hypothesis-significance-testing", "classroom-observation-research"],
+      "prereqs": [
+        "constructs-variables-operationalization",
+        "sampling-generalizability"
+      ],
+      "related": [
+        "internal-external-validity",
+        "instructed-sla-effectiveness",
+        "null-hypothesis-significance-testing",
+        "classroom-observation-research"
+      ],
       "confidence": "high"
     },
     {
@@ -232,19 +412,53 @@
         }
       ],
       "terms": [
-        { "term": "history effect", "def": "An outside event during a study that could explain the results instead of the treatment." },
-        { "term": "maturation", "def": "Change in participants that comes simply from the passing of time, such as ordinary growth or continued exposure." },
-        { "term": "attrition", "def": "Loss of participants during a study, which can distort results if those who leave differ from those who stay." },
-        { "term": "ecological validity", "def": "How closely the tasks and conditions of a study resemble the real-world situations it is meant to inform." }
+        {
+          "term": "history effect",
+          "def": "An outside event during a study that could explain the results instead of the treatment."
+        },
+        {
+          "term": "maturation",
+          "def": "Change in participants that comes simply from the passing of time, such as ordinary growth or continued exposure."
+        },
+        {
+          "term": "attrition",
+          "def": "Loss of participants during a study, which can distort results if those who leave differ from those who stay."
+        },
+        {
+          "term": "ecological validity",
+          "def": "How closely the tasks and conditions of a study resemble the real-world situations it is meant to inform."
+        }
       ],
-      "people": ["Donald Campbell", "Julian Stanley"],
+      "people": [
+        "Donald Campbell",
+        "Julian Stanley"
+      ],
       "sources": [
-        { "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.", "year": 1963, "kind": "chapter" },
-        { "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.", "year": 2002, "kind": "book" },
-        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+        {
+          "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.",
+          "year": 1963,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.",
+          "year": 2002,
+          "kind": "book"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["experimental-quasi-experimental-design"],
-      "related": ["sampling-generalizability", "validity", "replication-open-science", "trustworthiness-triangulation-reflexivity"],
+      "prereqs": [
+        "experimental-quasi-experimental-design"
+      ],
+      "related": [
+        "sampling-generalizability",
+        "validity",
+        "replication-open-science",
+        "trustworthiness-triangulation-reflexivity"
+      ],
       "confidence": "high"
     },
     {
@@ -273,21 +487,57 @@
         }
       ],
       "terms": [
-        { "term": "mean", "def": "The arithmetic average: the sum of all scores divided by the number of scores." },
-        { "term": "median", "def": "The middle score when all scores are ranked from lowest to highest." },
-        { "term": "standard deviation", "def": "A measure of spread: roughly, the typical distance of scores from the mean." },
-        { "term": "skewed distribution", "def": "A set of scores bunched at one end with a long tail toward the other, which pulls the mean away from the typical score." }
+        {
+          "term": "mean",
+          "def": "The arithmetic average: the sum of all scores divided by the number of scores."
+        },
+        {
+          "term": "median",
+          "def": "The middle score when all scores are ranked from lowest to highest."
+        },
+        {
+          "term": "standard deviation",
+          "def": "A measure of spread: roughly, the typical distance of scores from the mean."
+        },
+        {
+          "term": "skewed distribution",
+          "def": "A set of scores bunched at one end with a long tail toward the other, which pulls the mean away from the typical score."
+        }
       ],
-      "people": ["James Dean Brown", "Jenifer Larson-Hall"],
+      "people": [
+        "James Dean Brown",
+        "Jenifer Larson-Hall"
+      ],
       "sources": [
-        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" },
-        { "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.", "year": 2016, "kind": "book" },
-        { "cite": "Larson-Hall, J., & Plonsky, L. (2015). Reporting and interpreting quantitative research findings: What gets reported and recommendations for the field. Language Learning, 65(S1), 127–159.", "year": 2015, "kind": "article" }
+        {
+          "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
+          "year": 1988,
+          "kind": "book"
+        },
+        {
+          "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315775661"
+        },
+        {
+          "cite": "Larson-Hall, J., & Plonsky, L. (2015). Reporting and interpreting quantitative research findings: What gets reported and recommendations for the field. Language Learning, 65(S1), 127–159.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12115"
+        }
       ],
-      "prereqs": ["constructs-variables-operationalization"],
-      "related": ["null-hypothesis-significance-testing", "effect-size-confidence-intervals", "norm-vs-criterion-referenced", "item-analysis"],
+      "prereqs": [
+        "constructs-variables-operationalization"
+      ],
+      "related": [
+        "null-hypothesis-significance-testing",
+        "effect-size-confidence-intervals",
+        "norm-vs-criterion-referenced",
+        "item-analysis"
+      ],
       "hawaii": "James Dean Brown, professor emeritus in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote guides that teach language teachers to read statistics, including Understanding Research in Second Language Learning.",
-      "confidence": "medium"
+      "confidence": "high"
     }
   ],
   "items": [
@@ -298,7 +548,12 @@
       "difficulty": 2,
       "prompt": "A student asks why the program makes her take both a statistics course and a qualitative methods course. Explain it using the idea of research paradigms.",
       "answer": "The field asks different kinds of questions. Quantitative work measures and compares to find patterns that generalize. Qualitative work looks closely at a few people to understand what an experience means in context. Critical work asks who benefits. Each needs its own tools, and a graduate should be able to read all of them.",
-      "points": ["Paradigms differ in what counts as knowledge, not just numbers versus words", "Quantitative: measure, compare, generalize", "Qualitative: interpret meaning in a particular context", "Different questions call for different methods"]
+      "points": [
+        "Paradigms differ in what counts as knowledge, not just numbers versus words",
+        "Quantitative: measure, compare, generalize",
+        "Qualitative: interpret meaning in a particular context",
+        "Different questions call for different methods"
+      ]
     },
     {
       "id": "research-paradigms--2",
@@ -323,9 +578,18 @@
       "difficulty": 2,
       "prompt": "Match each research question to the tradition it most naturally belongs to.",
       "pairs": [
-        ["Does captioned video raise vocabulary scores more than uncaptioned video?", "Quantitative"],
-        ["What does being labeled an English learner mean to five high schoolers?", "Qualitative"],
-        ["Whose interests does an English-only workplace rule serve?", "Critical"]
+        [
+          "Does captioned video raise vocabulary scores more than uncaptioned video?",
+          "Quantitative"
+        ],
+        [
+          "What does being labeled an English learner mean to five high schoolers?",
+          "Qualitative"
+        ],
+        [
+          "Whose interests does an English-only workplace rule serve?",
+          "Critical"
+        ]
       ],
       "why": "The first compares measured outcomes across groups. The second seeks the meaning of an experience for particular people. The third asks about power and who benefits, which is the mark of critical work."
     },
@@ -360,7 +624,12 @@
       "difficulty": 2,
       "prompt": "A student has 40 minutes to decide whether a research article is useful for her paper. What reading order would you suggest, and why does it work?",
       "answer": "Read the abstract, then the end of the introduction to find the research questions, then the tables and figures, then the methods, and the discussion last. It works because articles follow a predictable structure, so you can go straight to the part that answers each question you have.",
-      "points": ["Abstract first, for the overall claim", "Research questions sit at the end of the introduction", "Check the methods before trusting the discussion", "The fixed IMRaD structure is what makes skipping around possible"]
+      "points": [
+        "Abstract first, for the overall claim",
+        "Research questions sit at the end of the introduction",
+        "Check the methods before trusting the discussion",
+        "The fixed IMRaD structure is what makes skipping around possible"
+      ]
     },
     {
       "id": "reading-research-article--2",
@@ -369,10 +638,22 @@
       "difficulty": 1,
       "prompt": "Match each section of an empirical article to its job.",
       "pairs": [
-        ["Introduction", "States the gap and the research questions"],
-        ["Methods", "Describes participants, materials and procedure"],
-        ["Results", "Reports what was found, often in tables"],
-        ["Discussion", "Interprets the findings and admits limitations"]
+        [
+          "Introduction",
+          "States the gap and the research questions"
+        ],
+        [
+          "Methods",
+          "Describes participants, materials and procedure"
+        ],
+        [
+          "Results",
+          "Reports what was found, often in tables"
+        ],
+        [
+          "Discussion",
+          "Interprets the findings and admits limitations"
+        ]
       ],
       "why": "Each section answers one question: why the study was done, how, what turned up, and what it means. Knowing which is which tells you where to look."
     },
@@ -408,7 +689,12 @@
       "difficulty": 2,
       "prompt": "Two studies on whether anxiety hurts speaking reach opposite conclusions. Before deciding which one is right, what would you check, and why?",
       "answer": "Check how each study operationalized anxiety and speaking. One may have used a questionnaire and the other a heart-rate monitor. One may have scored speaking by accuracy and the other by fluency. If the measures differ, the studies may not be about the same construct, so they do not truly contradict each other.",
-      "points": ["A construct is abstract and must be operationalized", "Look at the instruments each study used", "The same word can stand for different measures", "Different operationalizations can produce different results"]
+      "points": [
+        "A construct is abstract and must be operationalized",
+        "Look at the instruments each study used",
+        "The same word can stand for different measures",
+        "Different operationalizations can produce different results"
+      ]
     },
     {
       "id": "constructs-variables-operationalization--2",
@@ -433,10 +719,22 @@
       "difficulty": 2,
       "prompt": "A study tests whether the type of written feedback affects essay accuracy, and whether the effect differs by proficiency level. All students write on the same topic. Match each element to its role.",
       "pairs": [
-        ["Type of written feedback", "Independent variable"],
-        ["Essay accuracy", "Dependent variable"],
-        ["Proficiency level", "Moderating variable"],
-        ["Essay topic", "Control variable"]
+        [
+          "Type of written feedback",
+          "Independent variable"
+        ],
+        [
+          "Essay accuracy",
+          "Dependent variable"
+        ],
+        [
+          "Proficiency level",
+          "Moderating variable"
+        ],
+        [
+          "Essay topic",
+          "Control variable"
+        ]
       ],
       "why": "Feedback type is what the researcher varies, and accuracy is the outcome. Proficiency may change how well feedback works. The topic is kept the same so that it cannot explain any difference."
     },
@@ -446,7 +744,12 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Deciding that fluency will be measured as syllables spoken per minute is an act of ___.",
-      "answers": ["operationalization", "operationalizing", "operationalisation", "operationalising"],
+      "answers": [
+        "operationalization",
+        "operationalizing",
+        "operationalisation",
+        "operationalising"
+      ],
       "why": "Operationalization turns an abstract construct into something that can be observed and counted. It is a choice, and a different choice, such as listener ratings, could give a different picture."
     },
     {
@@ -456,7 +759,12 @@
       "difficulty": 2,
       "prompt": "A dean cites a study showing that a grammar app works for language learners. The study used 40 volunteers from an honors Spanish class. What would you want to point out?",
       "answer": "The participants were a convenience sample of volunteers from an unusual group. Honors students who sign up for a study are likely more motivated and better schooled than most learners. The finding says something about learners like them. Whether it holds for other students would need to be tested with other groups.",
-      "points": ["It is a convenience sample of volunteers", "Honors students differ from the wider population of learners", "Findings speak for people like those studied", "Other groups would need their own studies"]
+      "points": [
+        "It is a convenience sample of volunteers",
+        "Honors students differ from the wider population of learners",
+        "Findings speak for people like those studied",
+        "Other groups would need their own studies"
+      ]
     },
     {
       "id": "sampling-generalizability--2",
@@ -489,7 +797,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Recruiting whoever happens to be available, such as the researcher's own students, produces a ___ sample.",
-      "answers": ["convenience"],
+      "answers": [
+        "convenience"
+      ],
       "why": "Convenience sampling is the norm in language research because it is practical. Its cost is that the findings may hold only for people like those who happened to be nearby."
     },
     {
@@ -499,7 +809,12 @@
       "difficulty": 2,
       "prompt": "A teacher tells you her new vocabulary routine works because her class's scores rose from September to December. What is missing from that evidence, and what would a stronger design add?",
       "answer": "There is no comparison group, so the gain could come from ordinary instruction, from four more months of exposure, or from practice with the test. A stronger design would pretest and posttest a similar class that did not use the routine, and test both again later to see whether the difference lasts.",
-      "points": ["No control or comparison group", "Gains could come from time, normal teaching or test practice", "Add a similar group without the routine, with pretest and posttest", "A delayed posttest shows whether learning lasted"]
+      "points": [
+        "No control or comparison group",
+        "Gains could come from time, normal teaching or test practice",
+        "Add a similar group without the routine, with pretest and posttest",
+        "A delayed posttest shows whether learning lasted"
+      ]
     },
     {
       "id": "experimental-quasi-experimental-design--2",
@@ -523,7 +838,12 @@
       "type": "order",
       "difficulty": 1,
       "prompt": "Put the steps of a typical classroom experiment in order, from first to last.",
-      "sequence": ["Pretest both groups", "Give the treatment to one group", "Posttest both groups", "Delayed posttest weeks later"],
+      "sequence": [
+        "Pretest both groups",
+        "Give the treatment to one group",
+        "Posttest both groups",
+        "Delayed posttest weeks later"
+      ],
       "why": "The pretest shows where the groups start. The posttest shows the immediate effect. The delayed posttest shows whether the learning lasted beyond the lesson."
     },
     {
@@ -541,7 +861,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "A test given weeks after the treatment ends, to see whether the learning lasted, is called a ___ posttest.",
-      "answers": ["delayed"],
+      "answers": [
+        "delayed"
+      ],
       "why": "An immediate posttest can catch knowledge that fades within days. The delayed posttest is the evidence that something was actually learned."
     },
     {
@@ -551,7 +873,12 @@
       "difficulty": 2,
       "prompt": "A school reports that reading scores rose after it adopted a new reading program. Explain what questions internal validity and external validity would each raise.",
       "answer": "Internal validity asks whether the program caused the rise. Other explanations include ordinary growth over the year, familiarity with the test, or a change in which students were tested. External validity asks whether the same result would appear in other schools, with other learners and teachers.",
-      "points": ["Internal: did the treatment cause the result?", "Rival explanations such as maturation, testing, selection or attrition", "External: would the result hold for other people and settings?", "A study can be strong on one and weak on the other"]
+      "points": [
+        "Internal: did the treatment cause the result?",
+        "Rival explanations such as maturation, testing, selection or attrition",
+        "External: would the result hold for other people and settings?",
+        "A study can be strong on one and weak on the other"
+      ]
     },
     {
       "id": "internal-external-validity--2",
@@ -560,11 +887,26 @@
       "difficulty": 2,
       "prompt": "Match each problem in a study to the threat to internal validity that it illustrates.",
       "pairs": [
-        ["A hit English-language drama airs during the study", "History"],
-        ["Children get older and read better anyway", "Maturation"],
-        ["Students remember items from the pretest", "Testing"],
-        ["Weaker students drop out of one group", "Attrition"],
-        ["The treatment class was the honors section", "Selection"]
+        [
+          "A hit English-language drama airs during the study",
+          "History"
+        ],
+        [
+          "Children get older and read better anyway",
+          "Maturation"
+        ],
+        [
+          "Students remember items from the pretest",
+          "Testing"
+        ],
+        [
+          "Weaker students drop out of one group",
+          "Attrition"
+        ],
+        [
+          "The treatment class was the honors section",
+          "Selection"
+        ]
       ],
       "why": "Each is a rival explanation for a gain. History is an outside event, maturation is change with time, testing is practice with the instrument, attrition is who leaves, and selection is who was in each group to begin with."
     },
@@ -615,7 +957,12 @@
       "difficulty": 2,
       "prompt": "A report says the average time to degree in a program is 5.5 years. What follow-up questions would you ask before drawing a conclusion, and why?",
       "answer": "Ask for the median, the spread and the number of students. A few students who took ten years would pull the mean up even if most finished in four. The standard deviation or range shows how varied the times are, and the count shows whether a handful of cases is driving the figure.",
-      "points": ["Ask for the median, because long cases skew the mean", "Ask for the spread: standard deviation or range", "Ask how many students the average is based on", "A mean alone can hide very different patterns"]
+      "points": [
+        "Ask for the median, because long cases skew the mean",
+        "Ask for the spread: standard deviation or range",
+        "Ask how many students the average is based on",
+        "A mean alone can hide very different patterns"
+      ]
     },
     {
       "id": "descriptive-statistics--2",
@@ -640,11 +987,26 @@
       "difficulty": 1,
       "prompt": "Match each statistic to what it tells you.",
       "pairs": [
-        ["Mean", "The arithmetic average of all scores"],
-        ["Median", "The middle score when scores are ranked"],
-        ["Mode", "The score that occurs most often"],
-        ["Standard deviation", "The typical distance of scores from the mean"],
-        ["Range", "The gap between the lowest and highest score"]
+        [
+          "Mean",
+          "The arithmetic average of all scores"
+        ],
+        [
+          "Median",
+          "The middle score when scores are ranked"
+        ],
+        [
+          "Mode",
+          "The score that occurs most often"
+        ],
+        [
+          "Standard deviation",
+          "The typical distance of scores from the mean"
+        ],
+        [
+          "Range",
+          "The gap between the lowest and highest score"
+        ]
       ],
       "why": "The first three describe the middle of the data in different ways. The last two describe how spread out the scores are."
     },
