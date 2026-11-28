@@ -1,0 +1,100 @@
+[
+ {
+  "id": "a2",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "Start with a whole text. A cover letter is a genre, with a shared purpose and expected stages.",
+  "sub": [
+   "Start with a whole text.",
+   "A cover letter is a genre, with a shared",
+   "purpose and expected stages."
+  ]
+ },
+ {
+  "id": "a3",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "Its register fits the situation: full sentences, no slang.",
+  "sub": [
+   "Its register fits the situation:",
+   "full sentences, no slang."
+  ]
+ },
+ {
+  "id": "b1",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "Cohesion is the visible wording that links sentences: pronouns, connectors, repeated words.",
+  "sub": [
+   "Cohesion is the visible wording",
+   "that links sentences: pronouns,",
+   "connectors, repeated words."
+  ]
+ },
+ {
+  "id": "b2",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "Coherence is whether the whole text makes sense. Linking words cannot create it.",
+  "sub": [
+   "Coherence is whether the whole text",
+   "makes sense. Linking words",
+   "cannot create it."
+  ]
+ },
+ {
+  "id": "c1",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "In a sentence, content words carry the message. Function words, like the, and of, hold it together.",
+  "asr": "In a sentence, content words carry the message. Function words, like the and of, hold it together.",
+  "sub": [
+   "In a sentence, content words",
+   "carry the message. Function words,",
+   "like “the” and “of,” hold it together."
+  ]
+ },
+ {
+  "id": "d1",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "In a word: morphemes, the smallest units of meaning. Unhelpful has three: prefix un, root help, suffix full.",
+  "sub": [
+   "In a word: morphemes, the smallest",
+   "units of meaning. “Unhelpful” has three:",
+   "prefix un-, root help, suffix -ful."
+  ]
+ },
+ {
+  "id": "e1",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "And one sound. A phoneme is a sound category that can change a word's meaning: light, right.",
+  "sub": [
+   "And one sound. A phoneme is",
+   "a sound category that can change",
+   "a word’s meaning: light, right."
+  ]
+ },
+ {
+  "id": "f1",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "A missing article, a dropped ending, furthermore everywhere: each sits at a different level.",
+  "sub": [
+   "A missing article, a dropped ending,",
+   "“furthermore” everywhere:",
+   "each sits at a different level."
+  ]
+ },
+ {
+  "id": "f2",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "text": "See the level, and you can point a student to the right help.",
+  "sub": [
+   "See the level, and you can point",
+   "a student to the right help."
+  ]
+ }
+]
