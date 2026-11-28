@@ -1,0 +1,909 @@
+{
+  "concepts": [
+    {
+      "id": "cross-sectional-longitudinal-designs",
+      "strand": "research",
+      "title": "Cross-sectional and longitudinal designs",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Cross-sectional studies compare different learners at different levels at one moment and infer development, while longitudinal studies follow the same learners over time and watch it happen.",
+      "explain": [
+        "A cross-sectional design (one snapshot of many people) might test beginning, intermediate and advanced learners in the same week and line up the results as if they were one learner growing. A longitudinal design (repeated observations of the same people) tracks one group, or even one person, across months or years. Both aim to describe development, but only the second actually observes it.",
+        "Cross-sectional studies are fast, cheap and can include many participants, so they dominate the field. Their weakness is the inference. The advanced group may differ from the beginners in age, first language, motivation or teaching, not just in time spent learning. Longitudinal studies avoid that problem and reveal paths, plateaus and backsliding that averages hide, which matters to dynamic and usage-based theories.",
+        "Following people is hard. Participants drop out, funding cycles are short, and repeated testing can itself change performance. Lourdes Ortega and Gina Iberri-Shea's review argued that the field has relied too heavily on snapshots and called for more, and better designed, longitudinal work. Many researchers now combine the two, for example by following several groups of learners over a shorter period."
+      ],
+      "example": "Suppose a researcher wants to know how English learners in Japan develop their use of articles. Cross-sectionally, she tests first-, second- and third-year university students in one afternoon and finds accuracy rising by year. Longitudinally, she tests the same first-year students every semester for three years. The second study might show that some students' accuracy dips before it climbs, a pattern the tidy cross-sectional averages could never reveal.",
+      "whyItMatters": "When a student or colleague cites a study about how learners develop, the first useful question is whether anyone was actually followed over time. It also explains why solid claims about long-term program outcomes are rare and expensive, and why tracking majors or alumni over years is real research, not just record-keeping.",
+      "sayIt": "A snapshot of beginners and advanced learners side by side is a guess about growth. Following the same people over time shows growth. Both are useful, but they answer slightly different questions.",
+      "misconceptions": [
+        {
+          "myth": "If advanced learners score higher than beginners, the study has shown how learners develop.",
+          "reality": "It has shown a difference between groups. The groups may differ in many ways besides time spent learning, so the developmental path is inferred, not observed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "cohort",
+          "def": "A group of participants who share a starting point, such as students who entered a program in the same year."
+        },
+        {
+          "term": "attrition",
+          "def": "The loss of participants over the course of a study, which can bias longitudinal results if those who leave differ from those who stay."
+        }
+      ],
+      "people": [
+        "Lourdes Ortega",
+        "Gina Iberri-Shea"
+      ],
+      "sources": [
+        {
+          "cite": "Ortega, L., & Iberri-Shea, G. (2005). Longitudinal research in second language acquisition: Recent trends and future directions. Annual Review of Applied Linguistics, 25, 26–45.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190505000024"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "experimental-quasi-experimental-design"
+      ],
+      "related": [
+        "complex-dynamic-systems-theory",
+        "developmental-sequences",
+        "internal-external-validity",
+        "study-abroad-outcomes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "survey-questionnaire-research",
+      "strand": "research",
+      "title": "Survey and questionnaire research",
+      "tier": "extended",
+      "order": 8,
+      "gist": "Questionnaires collect what many people report about their attitudes, beliefs and habits, and the numbers are only as trustworthy as the wording, piloting, consistency and response rate behind them.",
+      "explain": [
+        "A questionnaire is a fixed set of written items that many people answer in the same way. In Second Language Studies it is the standard tool for things that cannot be observed directly: motivation, anxiety, beliefs about learning, or how often students use a language outside class. A common format is the Likert scale, where people rate their agreement with a statement, say from 1 (strongly disagree) to 5 (strongly agree).",
+        "Its strength is reach. A researcher can survey hundreds of learners across several countries cheaply. Its weakness is that everything is self-report: people answer what they think, remember or want to be seen to think. Zoltán Dörnyei's guides stress the craft that limits these problems: short, clear items, several items per construct rather than one, careful translation, and a pilot run before the real thing.",
+        "Two numbers are worth checking in any survey study. Internal consistency, often reported as Cronbach's alpha, shows whether the items meant to measure one thing actually hang together. Response rate shows how many invited people answered; a low rate can mean the results represent only the keenest. Researchers still debate whether Likert ratings can be averaged like true measurements, and some now also check their scales with Rasch analysis."
+      ],
+      "example": "A department wants to know why students choose a Japanese minor. A first draft asks, 'Do you study Japanese for career and personal reasons?' That item asks two things at once, so an answer cannot be interpreted. After a pilot with ten students, it becomes two items, one about careers and one about personal interest, each joined by two or three similar items, so that each motive is measured by a small scale rather than a single question.",
+      "whyItMatters": "Advisors and coordinators run surveys all the time: exit surveys, alumni surveys, course evaluations. Knowing the basics of item writing and response rates helps you design better ones and read results honestly, including recognizing when a striking percentage rests on thirty replies from the most enthusiastic graduates.",
+      "sayIt": "A survey tells you what people say about themselves, which is valuable but not the same as what they do. Good surveys earn trust through careful wording, testing the questions first, and getting enough people to answer.",
+      "misconceptions": [
+        {
+          "myth": "Anyone can write a good questionnaire in an afternoon; it is just a list of questions.",
+          "reality": "Small wording choices change answers. Double-barreled, leading or vague items produce numbers that look precise but cannot be interpreted, which is why researchers pilot and revise items before collecting real data."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Likert scale",
+          "def": "A rating format in which respondents mark their level of agreement with a statement on a fixed scale, such as 1 to 5."
+        },
+        {
+          "term": "Cronbach's alpha",
+          "def": "A statistic, usually between 0 and 1, showing how consistently a set of items meant to measure the same construct are answered."
+        },
+        {
+          "term": "double-barreled item",
+          "def": "A question that asks about two things at once, so a single answer cannot be interpreted."
+        }
+      ],
+      "people": [
+        "Zoltán Dörnyei",
+        "James Dean Brown"
+      ],
+      "sources": [
+        {
+          "cite": "Likert, R. (1932). A technique for the measurement of attitudes. Archives of Psychology, 22(140).",
+          "year": 1932,
+          "kind": "article"
+        },
+        {
+          "cite": "Dörnyei, Z., & Taguchi, T. (2010). Questionnaires in second language research: Construction, administration, and processing (2nd ed.). Routledge.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203864739"
+        },
+        {
+          "cite": "Brown, J. D. (2001). Using surveys in language programs. Cambridge University Press.",
+          "year": 2001,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "constructs-variables-operationalization",
+        "sampling-generalizability"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "reliability",
+        "mixed-methods-research",
+        "program-evaluation"
+      ],
+      "hawaii": "James Dean Brown, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote a widely used practical guide to surveys in language programs, alongside his work on testing, curriculum and program evaluation.",
+      "confidence": "high"
+    },
+    {
+      "id": "sla-elicitation-tasks",
+      "strand": "research",
+      "title": "Elicitation tasks: judgments, imitation and discourse completion",
+      "tier": "extended",
+      "order": 9,
+      "gist": "Researchers draw out learner knowledge with tasks like judgment tests, elicited imitation and discourse completion, and because each taps different knowledge, the choice of task shapes the finding.",
+      "explain": [
+        "Researchers cannot see inside a learner's head, so they design tasks that make knowledge visible. In a grammaticality judgment test, learners decide whether sentences such as 'She don't like coffee' are acceptable. In elicited imitation, they hear a sentence and repeat it; they tend to rebuild it through their own grammar, so errors reveal what they know. In a discourse completion task, they read a short situation and write what they would say, such as a request to a professor.",
+        "The key insight is that tasks are not neutral. Rod Ellis and colleagues showed that time pressure and a focus on meaning push learners toward implicit knowledge (what they know without thinking about it), while untimed judgments invite them to apply rules they can state, which is explicit knowledge. Rosemary Erlam's work supported elicited imitation as a measure leaning toward implicit knowledge. So a learner can look strong on one task and weak on another.",
+        "Each tool has known limits. Judgment tests can measure test-taking strategy as much as grammar. Discourse completion tasks are efficient but capture what people think they would say, which often differs from what they say in real conversation. Debate continues over whether any timed task measures purely implicit knowledge. The practical lesson is to read the method before trusting a claim about what learners know."
+      ],
+      "example": "Suppose a study asks whether Korean learners of English have acquired the past tense. On an untimed written judgment test, they score very well, correctly rejecting 'Yesterday he walk home.' On an elicited imitation task, where they must repeat 'Yesterday he walked home slowly' right after hearing it, many say 'walk.' Both results are real. The first shows explicit, rule-based knowledge; the second suggests the form is not yet automatic.",
+      "whyItMatters": "Students reading SLA articles, and faculty presenting them, often say that learners do or do not know a structure. Understanding elicitation tasks lets you ask the sharp follow-up: known in what sense, and measured how? It also helps explain why test scores and real conversation can tell different stories about the same student.",
+      "sayIt": "How you ask is part of what you find. A learner might spot every error on a slow written test and still make them in speech, because the two tasks tap different kinds of knowledge.",
+      "misconceptions": [
+        {
+          "myth": "A grammaticality judgment test shows whether a learner can use a structure.",
+          "reality": "It shows whether the learner can recognize it as correct or incorrect under those conditions. Untimed judgments especially invite rule knowledge, which may not carry over to fast, spontaneous speech."
+        }
+      ],
+      "terms": [
+        {
+          "term": "grammaticality judgment test",
+          "def": "A task in which learners rate sentences as acceptable or unacceptable, sometimes under time pressure."
+        },
+        {
+          "term": "elicited imitation",
+          "def": "A task in which learners hear a sentence and repeat it, revealing their grammar through how they reconstruct it."
+        },
+        {
+          "term": "discourse completion task",
+          "def": "A written scenario that prompts learners to supply what they would say, widely used to study speech acts such as requests and apologies."
+        }
+      ],
+      "people": [
+        "Rod Ellis",
+        "Rosemary Erlam",
+        "Gabriele Kasper"
+      ],
+      "sources": [
+        {
+          "cite": "Blum-Kulka, S., House, J., & Kasper, G. (Eds.). (1989). Cross-cultural pragmatics: Requests and apologies. Ablex.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, R. (2005). Measuring implicit and explicit knowledge of a second language: A psychometric study. Studies in Second Language Acquisition, 27(2), 141–172.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263105050096"
+        },
+        {
+          "cite": "Erlam, R. (2006). Elicited imitation as a measure of L2 implicit knowledge: An empirical validation study. Applied Linguistics, 27(3), 464–491.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/aml001"
+        }
+      ],
+      "prereqs": [
+        "constructs-variables-operationalization"
+      ],
+      "related": [
+        "implicit-explicit-knowledge",
+        "l2-pragmatics-and-pragmatic-failure",
+        "speech-acts",
+        "construct-definition"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa known for work on speech act pragmatics, co-edited the 1989 cross-cultural study of requests and apologies, a landmark project that helped make the discourse completion task a standard research tool.",
+      "confidence": "high"
+    },
+    {
+      "id": "psycholinguistic-online-methods",
+      "strand": "research",
+      "title": "Online processing methods: reaction time, self-paced reading, eye-tracking",
+      "tier": "extended",
+      "order": 10,
+      "gist": "Online methods record what people do, millisecond by millisecond, while they read or listen, so researchers can infer what learners process automatically rather than what they can report.",
+      "explain": [
+        "Online here means during processing, not on the internet. In a reaction time task, a participant presses a button as fast as possible, for example to decide whether a letter string is a real word. In self-paced reading, a sentence appears one word or phrase at a time and each button press reveals the next, so the computer logs how long each piece took. In eye-tracking, a camera follows where the eyes land and how long they stay.",
+        "The logic is that difficulty shows up as delay. If a reader slows down at 'were' in 'The key to the cabinets were rusty', the agreement error has been registered, even if the reader never says so. These methods sidestep the reflection that judgment tests invite, which is why they are used to study implicit knowledge and automatic processing. Methods books by Nan Jiang and Aline Godfroid made them accessible to SLA researchers.",
+        "The inferences are indirect. A slowdown shows that something was harder, not exactly what or why, and results depend on careful design: matched sentences, enough items, and statistics that handle variation across people and items. A long-running debate asks whether adult learners process grammar in a shallower, less structure-driven way than native speakers, or simply more slowly. Eye-trackers are costly, though web-based reaction time tools have widened access."
+      ],
+      "example": "Nan Jiang used word-by-word self-paced reading to test Chinese-speaking learners of English on sentences such as 'The key to the cabinets were rusty.' Native readers slowed down when the verb did not agree in number with its subject. The learners generally did not, although they did slow down at other kinds of oddity in the sentences. Jiang read this as a sign that their knowledge of number marking was not yet part of their automatic processing during reading.",
+      "whyItMatters": "Much current SLA and bilingualism research happens in labs like these, and research talks often show reading-time graphs or eye-movement heat maps. Knowing the basic logic lets you follow those talks, describe a lab's work to prospective students, and explain why psycholinguistics courses involve programming and statistics.",
+      "sayIt": "Instead of asking learners what they know, these methods watch what they do in real time. A tiny slowdown at the right word can show that the brain noticed something the learner never mentions.",
+      "misconceptions": [
+        {
+          "myth": "Online methods means research done over the internet.",
+          "reality": "In psycholinguistics, online means measuring processing as it happens, during reading or listening. Offline measures, such as judgment tests or comprehension questions, collect a response after processing is complete."
+        }
+      ],
+      "terms": [
+        {
+          "term": "self-paced reading",
+          "def": "A task in which readers press a button to reveal each word or phrase in turn, so the time spent on every segment is recorded."
+        },
+        {
+          "term": "reaction time",
+          "def": "The time between a stimulus appearing and a participant's response, usually measured in milliseconds."
+        },
+        {
+          "term": "fixation",
+          "def": "In eye-tracking, a moment when the eyes rest on one point; longer or repeated fixations suggest more processing effort."
+        },
+        {
+          "term": "lexical decision",
+          "def": "A reaction time task in which participants judge as quickly as possible whether a string of letters is a real word."
+        }
+      ],
+      "people": [
+        "Nan Jiang",
+        "Aline Godfroid"
+      ],
+      "sources": [
+        {
+          "cite": "Just, M. A., Carpenter, P. A., & Woolley, J. D. (1982). Paradigms and processes in reading comprehension. Journal of Experimental Psychology: General, 111(2), 228–238.",
+          "year": 1982,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0096-3445.111.2.228"
+        },
+        {
+          "cite": "Jiang, N. (2004). Morphological insensitivity in second language processing. Applied Psycholinguistics, 25(4), 603–634.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0142716404001298"
+        },
+        {
+          "cite": "Jiang, N. (2012). Conducting reaction time research in second language studies. Routledge.",
+          "year": 2012,
+          "kind": "book"
+        },
+        {
+          "cite": "Godfroid, A. (2020). Eye tracking in second language acquisition and bilingualism: A research synthesis and methodological guide. Routledge.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "sla-elicitation-tasks"
+      ],
+      "related": [
+        "implicit-explicit-knowledge",
+        "bilingual-language-processing",
+        "working-memory-l2",
+        "introspective-methods"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "correlation-regression-models",
+      "strand": "research",
+      "title": "Correlation, regression and mixed-effects models",
+      "tier": "extended",
+      "order": 14,
+      "gist": "Correlation describes how two variables move together, regression predicts an outcome from several factors at once, and mixed-effects models handle data grouped by person or item; none alone proves cause.",
+      "explain": [
+        "A correlation coefficient, written r, runs from −1 to +1 and shows how closely two measures rise and fall together, such as hours of reading and vocabulary size. Zero means no straight-line relationship. Regression goes further: it predicts an outcome, such as a proficiency score, from several predictors at once, and estimates each one's contribution while holding the others constant.",
+        "The standing caution is that correlation does not show cause. Students who read more may know more words because reading teaches vocabulary, because knowing words makes reading easier, or because motivated students do both. Regression can control for measured variables but not for ones nobody measured. Causal claims need experiments, or at least strong designs and careful reasoning.",
+        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values."
+      ],
+      "example": "Suppose a study of 150 university learners of Spanish finds that time spent watching Spanish-language television correlates moderately with listening scores. A regression adds motivation and years of study as predictors and finds that television time still predicts listening, but less strongly. That is useful, but it is not proof that television causes better listening: stronger listeners may simply enjoy watching more. A study that assigned viewing time would be needed to settle it.",
+      "whyItMatters": "Correlational findings fill news stories and program reports: students who study abroad earn higher scores, for instance. Asking what else might explain the link, and whether anyone controlled for it, is a basic research literacy skill. It also helps students see why statistics courses matter for graduate study.",
+      "sayIt": "When two things go together, it is tempting to say one causes the other. Often a third thing drives both. Regression can account for some of those, but only an experiment can really test cause.",
+      "misconceptions": [
+        {
+          "myth": "A strong correlation proves that one variable causes the other.",
+          "reality": "Correlation shows association. The cause could run the other way, or a third variable could drive both. Causal claims need experimental designs or careful arguments that rule out alternatives."
+        },
+        {
+          "myth": "Mixed-effects models are just a fancier name for ordinary regression.",
+          "reality": "They add random effects that account for repeated responses from the same participants and to the same items. Ignoring that grouping can make results look more certain than they are."
+        }
+      ],
+      "terms": [
+        {
+          "term": "correlation coefficient",
+          "def": "A number from −1 to +1 showing the strength and direction of a straight-line relationship between two variables."
+        },
+        {
+          "term": "predictor",
+          "def": "A variable used in regression to estimate an outcome, also called an independent variable."
+        },
+        {
+          "term": "random effect",
+          "def": "In a mixed-effects model, a term that lets each participant or item vary from the average, accounting for grouped data."
+        },
+        {
+          "term": "confounding variable",
+          "def": "An uncontrolled factor that influences both variables in a relationship, creating a misleading association."
+        }
+      ],
+      "people": [
+        "Jenifer Larson-Hall",
+        "Ian Cunnings",
+        "Luke Plonsky"
+      ],
+      "sources": [
+        {
+          "cite": "Baayen, R. H., Davidson, D. J., & Bates, D. M. (2008). Mixed-effects modeling with crossed random effects for subjects and items. Journal of Memory and Language, 59(4), 390–412.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.jml.2007.12.005"
+        },
+        {
+          "cite": "Cunnings, I. (2012). An overview of mixed-effects statistical models for second language researchers. Second Language Research, 28(3), 369–382.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658312443651"
+        },
+        {
+          "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "effect-size-confidence-intervals"
+      ],
+      "related": [
+        "descriptive-statistics",
+        "null-hypothesis-significance-testing",
+        "individual-differences",
+        "psycholinguistic-online-methods"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "case-study-research",
+      "strand": "research",
+      "title": "Case study research",
+      "tier": "extended",
+      "order": 16,
+      "gist": "A case study examines one or a few learners, classrooms or programs in depth, usually over time, trading breadth for rich detail that can generate and challenge theories.",
+      "explain": [
+        "A case study looks closely at a bounded unit: one learner, a family, a classroom, a school program. Researchers gather many kinds of data, such as recordings, interviews, writing samples and field notes, often over months or years. The goal is to understand how and why things unfold in that case, in context, rather than to estimate an average across many people.",
+        "Some of the field's most influential ideas began this way. John Schumann's study of Alberto, an adult Spanish speaker whose English barely developed, fed the Acculturation Model. Richard Schmidt's study of Wes, a Japanese artist in Honolulu who became a confident communicator with little grammatical progress, helped lead to the Noticing Hypothesis. A single well-documented case can show that a widely assumed pattern does not always hold.",
+        "The usual objection is generalizability: what is true of one person may not be true of others. Patricia Duff, whose book is a standard guide, answers that case studies generalize to theory rather than to populations, and that their value depends on rigor: rich data, a clear description of the case, and attention to alternative explanations. Case studies are increasingly combined with larger studies."
+      ],
+      "example": "Schmidt followed Wes over a period of years, using recordings and conversations. Wes was sociable, motivated and willing to take risks, and by most social measures he was a successful communicator in English. Yet his grammar, including endings such as plural -s, changed very little. That mismatch challenged the idea that good attitudes and plenty of interaction are enough for accuracy, and it pushed Schmidt to think about the role of attention.",
+      "whyItMatters": "Case studies are a common choice for honors projects and MA theses because one researcher can carry them out. Knowing their strengths and limits helps you guide a student toward a well-bounded case and explain why a study of one learner can still be serious research that changes a field.",
+      "sayIt": "A case study goes deep instead of wide. One learner, followed carefully, can reveal things a survey of a thousand never would, and some of the most famous ideas in our field started that way.",
+      "misconceptions": [
+        {
+          "myth": "A study of only one or two learners is too small to count as real research.",
+          "reality": "Case studies aim at depth and theory, not population estimates. A single well-documented case can generate a hypothesis or show that a supposedly universal pattern has exceptions."
+        }
+      ],
+      "terms": [
+        {
+          "term": "bounded case",
+          "def": "The clearly defined person, group or program a case study focuses on, with limits set by the researcher."
+        },
+        {
+          "term": "analytic generalization",
+          "def": "Extending case study findings to a theory, rather than statistically to a larger population."
+        }
+      ],
+      "people": [
+        "Patricia Duff",
+        "Richard Schmidt",
+        "John Schumann"
+      ],
+      "sources": [
+        {
+          "cite": "Schumann, J. H. (1978). The pidginization process: A model for second language acquisition. Newbury House.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Schmidt, R. W. (1983). Interaction, acculturation, and the acquisition of communicative competence: A case study of an adult. In N. Wolfson & E. Judd (Eds.), Sociolinguistics and language acquisition. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Duff, P. A. (2008). Case study research in applied linguistics. Lawrence Erlbaum.",
+          "year": 2008,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "acculturation-model",
+        "ethnography",
+        "trustworthiness-triangulation-reflexivity"
+      ],
+      "hawaii": "Richard Schmidt, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, studied Wes, a Japanese artist living in Honolulu. The case became one of the best-known learner studies in the field and helped lead to the Noticing Hypothesis.",
+      "confidence": "medium"
+    },
+    {
+      "id": "interviews-narrative-inquiry",
+      "strand": "research",
+      "title": "Interviews and narrative inquiry",
+      "tier": "extended",
+      "order": 17,
+      "gist": "Interviews and life stories let researchers study experience, identity and belief through people's own accounts, but an interview is a conversation both sides shape, not a direct window onto facts.",
+      "explain": [
+        "Interviews are among the most common data sources in applied linguistics. A researcher might ask study abroad students about their friendships, or teachers about why they avoid students' first languages. Narrative inquiry goes further, treating the stories people tell about their lives, such as language learning histories, journals or autobiographies, as the core data, because stories show how people make sense of their experience over time.",
+        "Phil Benson, Gary Barkhuizen and Aneta Pavlenko helped establish narrative research in the field, showing how learner stories reveal identity, emotion and investment that tests miss. Pavlenko also cautioned that narratives are shaped by the language, audience and cultural conventions of the telling, so they need careful analysis, not just quotation.",
+        "Steven Talmy pushed this further. He distinguished interviews treated as a research instrument, which simply extract what people think, from interviews treated as social practice, where answers are co-constructed by interviewer and interviewee. On this view, what someone says depends on who is asking, how and why. Many researchers now analyze the interviewer's questions alongside the answers and report their own role, rather than presenting quotations as plain facts."
+      ],
+      "example": "A researcher interviews an international student about her English. Asked, 'Do you feel confident speaking in class?' she says, 'Yes, mostly.' Later, chatting about her roommate, she describes staying silent in seminars for months. The first answer was not a lie; it responded to a direct question from someone who might judge her. Reading the whole exchange as a conversation, rather than mining single quotations, gives a fuller and more honest picture.",
+      "whyItMatters": "Advisors hear life stories every day, and many student theses use interviews. Knowing that accounts are shaped by context helps you guide students to design better questions, report the interviewer's role, and read published interview studies critically. It also respects participants by taking their stories seriously as stories.",
+      "sayIt": "What people tell you is real data, but it is shaped by who is asking and why. Good interview research looks at the whole conversation, including the researcher's own questions.",
+      "misconceptions": [
+        {
+          "myth": "An interview simply records what a participant really thinks.",
+          "reality": "Answers are built in the moment, in response to a particular interviewer and question. They are valuable data about how people present and make sense of experience, but not a transparent record of inner states or past events."
+        }
+      ],
+      "terms": [
+        {
+          "term": "narrative inquiry",
+          "def": "Research that treats people's stories about their experiences, such as language learning histories, as the central data and unit of analysis."
+        },
+        {
+          "term": "co-construction",
+          "def": "The idea that meaning in an interview is produced jointly by interviewer and interviewee rather than simply transferred."
+        },
+        {
+          "term": "semi-structured interview",
+          "def": "An interview with prepared questions that the researcher can reorder, rephrase and follow up as the conversation develops."
+        }
+      ],
+      "people": [
+        "Gary Barkhuizen",
+        "Phil Benson",
+        "Aneta Pavlenko",
+        "Steven Talmy"
+      ],
+      "sources": [
+        {
+          "cite": "Pavlenko, A. (2007). Autobiographic narratives as data in applied linguistics. Applied Linguistics, 28(2), 163–188.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/amm008"
+        },
+        {
+          "cite": "Talmy, S. (2010). Qualitative interviews in applied linguistics: From research instrument to social practice. Annual Review of Applied Linguistics, 30, 128–148.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190510000085"
+        },
+        {
+          "cite": "Barkhuizen, G., Benson, P., & Chik, A. (2014). Narrative inquiry in language teaching and learning research. Routledge.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "identity-investment",
+        "qualitative-coding-thematic-analysis",
+        "trustworthiness-triangulation-reflexivity",
+        "conversation-discourse-analysis-methods"
+      ],
+      "hawaii": "Steven Talmy, whose argument that interviews are social practice rather than neutral instruments is widely cited, earned his PhD in Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "cross-sectional-longitudinal-designs--1",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A department finds that its seniors write more complex English sentences than its first-year students and concludes that the program builds writing complexity. What would a methodologist point out about this design?",
+      "answer": "It is cross-sectional, so development is inferred from a group difference. Seniors may differ from first-years in other ways: weaker students may have left, admissions may have changed, or seniors may have taken different courses. Following the same students over four years would show growth more directly.",
+      "points": [
+        "This compares different people at one moment",
+        "Group differences can come from things other than the program",
+        "Students who drop out can make later groups look stronger",
+        "A longitudinal design would track the same students"
+      ]
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--2",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher has one semester and wants to see whether individual learners' fluency grows smoothly or in jumps and setbacks. Which design fits best?",
+      "choices": [
+        "Test 200 learners at five proficiency levels once each",
+        "Record the same small group of learners every week",
+        "Survey teachers about how fluency usually develops",
+        "Pool the published averages from earlier studies"
+      ],
+      "answer": 1,
+      "why": "Only repeated observation of the same people can show an individual path with jumps and setbacks. A large one-time sample shows group averages by level, a survey gives perceptions, and pooling earlier averages smooths individual variation away."
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--3",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Cross-sectional designs are far more common in SLA research than longitudinal ones.",
+      "answer": true,
+      "why": "Snapshots are quicker and cheaper, so they dominate. That imbalance is exactly why reviewers such as Ortega and Iberri-Shea called for more longitudinal work."
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--4",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The loss of participants over the course of a longitudinal study is called ___.",
+      "answers": [
+        "attrition",
+        "participant attrition",
+        "dropout",
+        "drop-out"
+      ],
+      "why": "Attrition matters because the people who leave often differ from those who stay, for example by being less motivated, which can make the remaining group look better than the original one."
+    },
+    {
+      "id": "survey-questionnaire-research--1",
+      "concept": "survey-questionnaire-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An exit survey shows that almost all graduates who replied were satisfied with advising, but only 40 of 300 graduates replied. What would you want to know before quoting that result?",
+      "answer": "The response rate is low, so the 40 who answered may be the most satisfied or most engaged graduates. You would also want to see the exact wording of the item, whether it was leading or double-barreled, and whether satisfaction was measured by one item or several.",
+      "points": [
+        "A low response rate threatens representativeness",
+        "Item wording can push answers",
+        "One item is a weak measure of a construct",
+        "Self-report shows perception, not behavior"
+      ]
+    },
+    {
+      "id": "survey-questionnaire-research--2",
+      "concept": "survey-questionnaire-research",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which questionnaire item has the most serious design problem?",
+      "choices": [
+        "'I feel nervous when I speak English in class.'",
+        "'I enjoy and benefit from group work in class.'",
+        "'I use English outside class at least weekly.'",
+        "'I would like to live in an English-speaking country.'"
+      ],
+      "answer": 1,
+      "why": "The second item is double-barreled: a student could enjoy group work without benefiting from it, or the reverse, so one rating cannot be read. The others each ask about one thing, which is the first rule of item writing."
+    },
+    {
+      "id": "survey-questionnaire-research--3",
+      "concept": "survey-questionnaire-research",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A high Cronbach's alpha shows that a questionnaire measures what it claims to measure.",
+      "answer": false,
+      "why": "Alpha shows only that the items hang together. A set of items can be very consistent and still measure the wrong thing, which is a question of validity, not internal consistency."
+    },
+    {
+      "id": "survey-questionnaire-research--4",
+      "concept": "survey-questionnaire-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher translates an English motivation questionnaire into Vietnamese and plans to send it to 500 students next week. What is the most important missing step?",
+      "choices": [
+        "Piloting the translated version with a small group and revising it",
+        "Adding more items so that the alpha value is likely to rise",
+        "Switching from a five-point to a seven-point rating scale",
+        "Offering a prize to every student who completes the survey"
+      ],
+      "answer": 0,
+      "why": "A pilot catches confusing wording, translation problems and items that do not work before they spoil the main data. Adding items or changing scale length are minor choices, and incentives help the response rate but cannot fix bad items."
+    },
+    {
+      "id": "sla-elicitation-tasks--1",
+      "concept": "sla-elicitation-tasks",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A learner scores near-perfectly on an untimed written grammar judgment test but makes many errors with the same structures in a timed oral task. Explain how both results can be accurate.",
+      "answer": "The untimed judgment lets the learner reflect and apply rules they can state, so it draws heavily on explicit knowledge. The timed oral task leaves no time for that, so it shows implicit, automatic knowledge. The learner knows the rules explicitly but has not yet made them automatic.",
+      "points": [
+        "Untimed tasks invite explicit, rule-based knowledge",
+        "Time pressure pushes learners toward implicit knowledge",
+        "Different tasks measure different kinds of knowledge",
+        "Neither score alone shows what the learner knows"
+      ]
+    },
+    {
+      "id": "sla-elicitation-tasks--2",
+      "concept": "sla-elicitation-tasks",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each elicitation task to what the learner does.",
+      "pairs": [
+        [
+          "Grammaticality judgment test",
+          "Decides whether sentences are acceptable"
+        ],
+        [
+          "Elicited imitation",
+          "Hears a sentence and repeats it"
+        ],
+        [
+          "Discourse completion task",
+          "Writes what they would say in a described situation"
+        ]
+      ],
+      "why": "Judgments test recognition, imitation tests reconstruction under time pressure, and discourse completion asks for a self-produced response, usually to study speech acts."
+    },
+    {
+      "id": "sla-elicitation-tasks--3",
+      "concept": "sla-elicitation-tasks",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Elicited imitation mainly tests how well learners can memorize and repeat sounds.",
+      "answer": false,
+      "why": "When sentences are too long to hold as sounds alone, learners must rebuild them through their own grammar. That is why errors in repetition reveal grammatical knowledge rather than memory alone."
+    },
+    {
+      "id": "sla-elicitation-tasks--4",
+      "concept": "sla-elicitation-tasks",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher wants to know how Japanese learners of English actually refuse invitations from friends in everyday life, and plans to use a discourse completion task. What is the strongest objection?",
+      "choices": [
+        "It can only be used with advanced learners who write fluently",
+        "It measures implicit knowledge rather than pragmatic knowledge",
+        "It captures what people think they would say, not real talk",
+        "It cannot be scored, so groups cannot be compared at all"
+      ],
+      "answer": 2,
+      "why": "Discourse completion tasks are efficient and comparable, but responses are imagined and written, often shorter and more formulaic than real refusals. Recordings of natural or role-played talk would come closer. The other choices are not real limits of the method."
+    },
+    {
+      "id": "sla-elicitation-tasks--5",
+      "concept": "sla-elicitation-tasks",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Rod Ellis argued that tasks done under time pressure and with a focus on meaning are more likely to tap ___ knowledge.",
+      "answers": [
+        "implicit"
+      ],
+      "why": "With no time to consult rules, learners fall back on what they know automatically. Untimed, form-focused tasks invite explicit knowledge instead."
+    },
+    {
+      "id": "psycholinguistic-online-methods--1",
+      "concept": "psycholinguistic-online-methods",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why might a researcher studying implicit grammatical knowledge prefer self-paced reading to an untimed grammaticality judgment test?",
+      "answer": "Self-paced reading measures processing as it happens. A slowdown at an error shows sensitivity without asking learners to reflect, whereas an untimed judgment lets them consult rules they have studied, which taps explicit knowledge.",
+      "points": [
+        "Online measures capture processing in real time",
+        "Delays signal that something was registered or difficult",
+        "Untimed judgments invite rule-based reflection",
+        "Learners need not be aware of what the measure detects"
+      ]
+    },
+    {
+      "id": "psycholinguistic-online-methods--2",
+      "concept": "psycholinguistic-online-methods",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "In a self-paced reading study, readers spend much longer on 'were' in 'The key to the cabinets were rusty' than on 'was' in the correct version. What is the most reasonable inference?",
+      "choices": [
+        "Readers registered the agreement mismatch at that point",
+        "Readers could consciously state the agreement rule",
+        "The sentence was simply too long for the readers",
+        "Readers lost track of what the sentence meant"
+      ],
+      "answer": 0,
+      "why": "A slowdown at the critical word, compared with a matched correct sentence, shows the mismatch was registered. It does not show conscious rule knowledge. Both versions are the same length, and the meaning stays clear, so the other choices do not explain the difference."
+    },
+    {
+      "id": "psycholinguistic-online-methods--3",
+      "concept": "psycholinguistic-online-methods",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In psycholinguistics, an online measure is one collected while a person is still reading or listening.",
+      "answer": true,
+      "why": "The term contrasts with offline measures, such as comprehension questions or judgments, which are collected after processing is over. It has nothing to do with the internet, which is the common confusion."
+    },
+    {
+      "id": "psycholinguistic-online-methods--4",
+      "concept": "psycholinguistic-online-methods",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A lab finds that advanced learners of German do not slow down at case errors that slow native speakers down, yet the learners score perfectly on a grammar test. Which interpretation is most defensible?",
+      "choices": [
+        "The learners have no knowledge of German case at all",
+        "Reading times cannot be used with second language learners",
+        "They know the rule but may not use it automatically in reading",
+        "The grammar test must have been scored incorrectly"
+      ],
+      "answer": 2,
+      "why": "The two measures tap different things: the test shows explicit knowledge, and reading times show what is used during fast processing. Saying they know nothing ignores the test, and the other choices dismiss the evidence instead of interpreting it."
+    },
+    {
+      "id": "correlation-regression-models--1",
+      "concept": "correlation-regression-models",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A report says that students who use a vocabulary app more often have larger vocabularies, with a moderate positive correlation. A colleague concludes the app works. What should you say?",
+      "answer": "The correlation shows that app use and vocabulary go together, not that the app caused the gains. Students with bigger vocabularies may enjoy the app more, or motivated students may both use the app and study in other ways. An experiment that assigned app use would test the causal claim.",
+      "points": [
+        "Correlation is not causation",
+        "Cause could run in the reverse direction",
+        "A third variable such as motivation could drive both",
+        "An experiment or strong controls are needed for causal claims"
+      ]
+    },
+    {
+      "id": "correlation-regression-models--2",
+      "concept": "correlation-regression-models",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What does regression add that a simple correlation does not?",
+      "choices": [
+        "It proves that the predictors cause the outcome",
+        "It estimates each predictor's effect while holding others constant",
+        "It removes the need for a representative sample",
+        "It turns a weak relationship into a strong one"
+      ],
+      "answer": 1,
+      "why": "Regression lets several predictors compete, so you can see whether one still matters after accounting for the others. It cannot prove cause or fix a biased sample, and it reports only the strength the data show."
+    },
+    {
+      "id": "correlation-regression-models--3",
+      "concept": "correlation-regression-models",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A correlation of r = −.60 shows a weaker relationship than r = +.30.",
+      "answer": false,
+      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero."
+    },
+    {
+      "id": "correlation-regression-models--4",
+      "concept": "correlation-regression-models",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In an eye-tracking study, 40 learners each read the same 60 sentences. The researcher averages each learner's reading times and runs an ordinary regression on the 40 averages. Why might a reviewer ask for a mixed-effects model instead?",
+      "choices": [
+        "Averages cannot be computed for eye-tracking data",
+        "Mixed models always produce smaller p-values",
+        "Ordinary regression allows only one predictor",
+        "Mixed models treat learners and sentences as sources of variation"
+      ],
+      "answer": 3,
+      "why": "Averaging over items hides the fact that some sentences are harder than others, so the findings may not extend to new sentences. Mixed models include both participants and items as random effects. The other choices are false claims about the methods."
+    },
+    {
+      "id": "correlation-regression-models--5",
+      "concept": "correlation-regression-models",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A factor that influences both variables in a correlation and creates a misleading link between them is called a ___ variable.",
+      "answers": [
+        "confounding",
+        "confound",
+        "confounder",
+        "lurking",
+        "third"
+      ],
+      "why": "Motivation is a classic confound in language learning: it can raise both study time and test scores, making study time look more powerful than it is."
+    },
+    {
+      "id": "case-study-research--1",
+      "concept": "case-study-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An MA student wants to write a thesis on one exchange student's development of English requests over a semester, but worries that one person proves nothing. How would you reassure and advise them?",
+      "answer": "A case study aims at depth and theory, not population averages. One carefully documented learner can show how development unfolds and test whether general claims hold. The student should define the case clearly, collect several kinds of data over time, describe the context fully and consider alternative explanations.",
+      "points": [
+        "Case studies generalize to theory, not to populations",
+        "Depth and context are the point",
+        "Several data sources over time strengthen the study",
+        "Rigor comes from clear boundaries and weighing alternatives"
+      ]
+    },
+    {
+      "id": "case-study-research--2",
+      "concept": "case-study-research",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why was Schmidt's study of Wes so influential?",
+      "choices": [
+        "It proved statistically that adults cannot learn grammar",
+        "It compared hundreds of Japanese learners in Hawaiʻi",
+        "It showed that rich interaction did not guarantee accuracy",
+        "It showed that grammar lessons caused Wes's fluency"
+      ],
+      "answer": 2,
+      "why": "Wes communicated well but his grammar barely moved, which challenged the idea that social success and exposure are enough. A single case cannot prove a statistical claim, it was not a large comparison, and Wes's fluency did not come from grammar lessons."
+    },
+    {
+      "id": "case-study-research--3",
+      "concept": "case-study-research",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Case study findings are meant to generalize mainly to theory rather than statistically to a population.",
+      "answer": true,
+      "why": "This is the standard answer to the generalizability objection. A case can build, refine or challenge a theory, even though it cannot estimate how common something is."
+    },
+    {
+      "id": "case-study-research--4",
+      "concept": "case-study-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A coordinator wants to understand why a new peer tutoring program worked well in one dormitory and poorly in another. Which approach fits best?",
+      "choices": [
+        "A comparative case study of both dorms using interviews and observation",
+        "A large survey of all students on campus about tutoring in general",
+        "A laboratory reaction time experiment on vocabulary from tutoring",
+        "A meta-analysis of published tutoring studies from other countries"
+      ],
+      "answer": 0,
+      "why": "The question is how and why outcomes differed in two specific settings, which is exactly what case study research is designed for. A broad survey or meta-analysis loses the local context, and a lab task does not address the program at all."
+    },
+    {
+      "id": "interviews-narrative-inquiry--1",
+      "concept": "interviews-narrative-inquiry",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What does it mean to treat an interview as social practice rather than as a research instrument, and how would that change the way a study is reported?",
+      "answer": "As an instrument, the interview is assumed to extract views people already hold. As social practice, answers are co-constructed in the conversation, shaped by the interviewer, the questions and the setting. A study taking this view would include the interviewer's questions in excerpts, discuss the researcher's role, and analyze how things were said, not just what.",
+      "points": [
+        "Instrument view: interviews extract existing views",
+        "Practice view: answers are co-constructed",
+        "Report the interviewer's questions and role",
+        "Analyze the interaction, not just isolated quotations"
+      ]
+    },
+    {
+      "id": "interviews-narrative-inquiry--2",
+      "concept": "interviews-narrative-inquiry",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which study is the clearest example of narrative inquiry?",
+      "choices": [
+        "Counting how often teachers use recasts in recorded lessons",
+        "Analyzing the language learning autobiographies of ten heritage speakers",
+        "Surveying 400 students about their anxiety with a Likert scale",
+        "Measuring reading times on sentences with agreement errors"
+      ],
+      "answer": 1,
+      "why": "Narrative inquiry treats people's own stories as the data. Counting recasts is classroom observation, the Likert survey is questionnaire research, and reading times are an online processing method."
+    },
+    {
+      "id": "interviews-narrative-inquiry--3",
+      "concept": "interviews-narrative-inquiry",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "If an interview participant says something different from what they said earlier, one of the two answers must be false.",
+      "answer": false,
+      "why": "Accounts are shaped by the question, the moment and the listener. Different answers can each be honest responses to different conversational situations, which is why researchers analyze answers in context."
+    },
+    {
+      "id": "interviews-narrative-inquiry--4",
+      "concept": "interviews-narrative-inquiry",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher who is also the students' teacher interviews them about whether they enjoyed her new course, and every student praises it. What is the most important issue to address?",
+      "choices": [
+        "Her role probably shaped what students felt able to say",
+        "The interviews should have been longer to collect more talk",
+        "Praise cannot be coded in qualitative analysis at all",
+        "Students' stories are not valid data in applied linguistics"
+      ],
+      "answer": 0,
+      "why": "Interviews are co-constructed, and a teacher asking about her own course invites polite, positive answers. She should reflect on this, consider an independent interviewer, and report it. The other choices misread the problem or dismiss interview data altogether."
+    }
+  ]
+}

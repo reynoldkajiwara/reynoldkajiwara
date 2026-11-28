@@ -1,0 +1,880 @@
+{
+  "concepts": [
+    {
+      "id": "digital-game-based-learning",
+      "strand": "technology",
+      "title": "Digital Games and Place-Based Language Learning",
+      "tier": "extended",
+      "order": 16,
+      "gist": "Games can support language learning, whether they are commercial games used with a teacher's design or games built for learning, and some send learners into real places.",
+      "explain": [
+        "Researchers separate two uses. Game-enhanced learning takes commercial games, such as role-playing or simulation games, and builds language work around them. Game-based learning uses games designed from the start to teach a language. Jonathon Reinhardt and Julie Sykes also describe game-informed teaching, which borrows ideas from games (clear goals, feedback, safe failure) without using an actual game.",
+        "The case for games rests on what good games already do. James Paul Gee argued that games teach players through situated problems, just-in-time information and many low-risk chances to try again. In multiplayer games learners also read, chat and negotiate in the language with real people, which links games to research on interaction and online communities.",
+        "Place-based mobile games extend this outdoors. Using GPS and augmented reality (digital content layered over a live camera view or map), they send learners to real streets where clues, characters and tasks appear on a phone. The evidence is promising but mostly small case studies. Results depend heavily on the teacher's design around the game, and not every student enjoys games."
+      ],
+      "example": "In Mentira, a mobile game developed for Spanish learners at the University of New Mexico, students solved a murder mystery set in a historic Albuquerque neighborhood. Working in teams, they walked to real locations, met fictional characters on their phones, and had to read, ask and interpret carefully in Spanish, including polite and indirect requests, to collect clues and reach the solution.",
+      "whyItMatters": "Many students already spend hours in games, sometimes in English or Japanese. Knowing the difference between playing a game and learning from a designed experience helps you encourage that habit honestly and point interested students toward courses and research on games and language.",
+      "sayIt": "Games can really help, especially ones where you have to read and talk with other people. The trick is to play on purpose: notice the language, look things up, and talk about what happened.",
+      "misconceptions": [
+        {
+          "myth": "Playing any video game in a foreign language will make you fluent.",
+          "reality": "Games give rich exposure and motivation, but gains depend on the kind of game, how much language it demands, and whether the player pays attention to that language. Teacher design around the game usually makes the difference."
+        }
+      ],
+      "terms": [
+        {
+          "term": "game-enhanced learning",
+          "def": "Using commercial games, not built for teaching, as material for language learning activities."
+        },
+        {
+          "term": "game-based learning",
+          "def": "Using games designed specifically to teach a language or other content."
+        },
+        {
+          "term": "augmented reality",
+          "def": "Technology that layers digital information over a live view of the real world, usually through a phone camera or map."
+        }
+      ],
+      "people": [
+        "Jonathon Reinhardt",
+        "Julie Sykes",
+        "James Paul Gee"
+      ],
+      "sources": [
+        {
+          "cite": "Sykes, J. M., & Reinhardt, J. (2013). Language at play: Digital games in second and foreign language teaching and learning. Pearson.",
+          "year": 2013,
+          "kind": "book"
+        },
+        {
+          "cite": "Holden, C. L., & Sykes, J. M. (2011). Leveraging mobile games for place-based language learning. International Journal of Game-Based Learning, 1(2), 1–18.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.4018/ijgbl.2011040101"
+        },
+        {
+          "cite": "Reinhardt, J. (2019). Gameful second and foreign language teaching and learning: Theory, research, and practice. Palgrave Macmillan.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.1007/978-3-030-04729-0"
+        }
+      ],
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "digital-wilds-extramural-learning",
+        "language-learning-apps",
+        "mobile-assisted-language-learning",
+        "interaction-hypothesis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "multiliteracies-digital-literacies",
+      "strand": "technology",
+      "title": "Multiliteracies and Digital Literacies",
+      "tier": "extended",
+      "order": 18,
+      "gist": "Being literate today means making and reading meaning across many modes and media, such as video, image and links, not only reading and writing standard print.",
+      "explain": [
+        "In 1996 a group of scholars calling themselves the New London Group, including Bill Cope, Mary Kalantzis and Gunther Kress, proposed a pedagogy of multiliteracies. They argued that schools taught one narrow literacy, print in a single standard language, while real life demanded reading and producing texts that combine words, images, sound and layout across many languages and communities.",
+        "Their key idea is design. Writers and readers draw on available resources (modes, genres, languages) and remake them into something new. Kress developed this into a theory of multimodality, the study of how different modes, such as image, color and gesture, each carry meaning. Richard Kern brought these ideas into foreign language teaching, treating literacy as cultural and creative, not just decoding.",
+        "Digital literacies apply the same thinking to screens: writing a post for a specific audience, judging a source, remixing a video, moving through hypertext. Critics note that the framework can be hard to assess and to fit into crowded syllabi, and that print literacy still matters. Most scholars now see the two as complementary, not competing."
+      ],
+      "example": "A third-year Japanese class, instead of writing a traditional essay about a festival, produces a two-minute video guide for visitors. Students script narration in polite Japanese, choose images and subtitles, decide what to show versus say, and compare their video with professional tourism videos. The teacher grades language accuracy and also how well the words, images and sound work together for the audience.",
+      "whyItMatters": "Students increasingly produce podcasts, videos and websites in language and literature courses. This framework explains why those assignments are serious academic work, not filler, and it connects language majors to careers in media, communications, localization and content design.",
+      "sayIt": "Writing today is more than words on a page. When you make a video or a website in another language, you are choosing images, sound and words together, and learning to do that well is a real skill employers want.",
+      "misconceptions": [
+        {
+          "myth": "Multimodal projects like videos are an easy alternative to real writing.",
+          "reality": "Well designed multimodal tasks demand careful language choices plus decisions about how image, sound and text work together for an audience. They are assessed on both, and many students find them harder than an essay."
+        }
+      ],
+      "terms": [
+        {
+          "term": "multimodality",
+          "def": "Meaning made through several modes at once, such as speech, writing, image, sound, gesture and layout."
+        },
+        {
+          "term": "design",
+          "def": "In multiliteracies, the active process of reshaping available meaning-making resources into a new text."
+        }
+      ],
+      "people": [
+        "Bill Cope",
+        "Mary Kalantzis",
+        "Gunther Kress",
+        "Richard Kern"
+      ],
+      "sources": [
+        {
+          "cite": "New London Group. (1996). A pedagogy of multiliteracies: Designing social futures. Harvard Educational Review, 66(1), 60–93.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.17763/haer.66.1.17370n67v22j160u"
+        },
+        {
+          "cite": "Kern, R. (2000). Literacy and language teaching. Oxford University Press.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Cope, B., & Kalantzis, M. (Eds.). (2000). Multiliteracies: Literacy learning and the design of social futures. Routledge.",
+          "year": 2000,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "genre-and-register",
+        "teaching-writing-approaches",
+        "cmc-modes",
+        "critical-language-pedagogy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "capt-speech-recognition",
+      "strand": "technology",
+      "title": "Pronunciation Software and Speech Recognition",
+      "tier": "extended",
+      "order": 19,
+      "gist": "Speech recognition lets software give instant pronunciation feedback, which supports private practice, but it can misjudge speech that is accented yet perfectly intelligible.",
+      "explain": [
+        "Computer-assisted pronunciation training (CAPT) is software that helps learners practice the sounds, stress and intonation of a language. Early tools let learners record themselves and compare waveforms or pitch curves with a model. Modern tools use automatic speech recognition (ASR), technology that converts speech into text, to judge whether a word or sound was produced as expected and to flag problems immediately.",
+        "The benefits are real. Learners get many repetitions, private feedback without embarrassment, and practice outside class, which supports autonomy. Researchers such as Catia Cucchiarini and her colleagues showed that ASR-based feedback on targeted sounds can help, especially when the system focuses on errors that matter and gives clear, simple feedback.",
+        "The limits matter just as much. ASR is trained mostly on certain varieties and can reject accented speech that listeners understand easily, or accept errors it fails to detect. That can push learners toward native-like accuracy rather than intelligibility, the goal most pronunciation researchers, including John Levis, now recommend. Feedback is often a score without an explanation of what to change."
+      ],
+      "example": "A Korean-speaking student practices English with a dictation app. Each time she says \"rice,\" the app types \"lice,\" so she learns to work on the r/l contrast, a useful signal. But the app also mistranscribes \"comfortable\" whenever she uses a stress pattern that her classmates understand without trouble, and she starts to believe her speech is worse than it is.",
+      "whyItMatters": "Students often ask whether pronunciation apps work, and some become discouraged by low app scores. You can explain what the software does well, why its judgments are not the same as a listener's, and when a class or tutor adds what the machine cannot.",
+      "sayIt": "Apps are great for extra practice on specific sounds. Just remember the machine is not a person. If people understand you, a low app score does not mean your speech is a problem.",
+      "misconceptions": [
+        {
+          "myth": "If speech recognition software understands you, your pronunciation is good, and if it does not, your pronunciation is bad.",
+          "reality": "Recognition depends on the varieties the system was trained on. It can fail on intelligible accented speech and miss real errors, so it is a rough guide, not a judgment of intelligibility."
+        }
+      ],
+      "terms": [
+        {
+          "term": "automatic speech recognition",
+          "def": "Technology that converts spoken language into text, used in pronunciation software to judge what a learner said."
+        },
+        {
+          "term": "intelligibility",
+          "def": "How easily a listener can understand a speaker, regardless of how native-like the accent sounds."
+        }
+      ],
+      "people": [
+        "Catia Cucchiarini",
+        "John Levis",
+        "Shannon McCrocklin"
+      ],
+      "sources": [
+        {
+          "cite": "Neri, A., Cucchiarini, C., Strik, H., & Boves, L. (2002). The pedagogy-technology interface in computer assisted pronunciation training. Computer Assisted Language Learning, 15(5), 441–467.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1076/call.15.5.441.13473"
+        },
+        {
+          "cite": "Levis, J. (2007). Computer technology in teaching and researching pronunciation. Annual Review of Applied Linguistics, 27, 184–202.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190508070098"
+        },
+        {
+          "cite": "McCrocklin, S. M. (2016). Pronunciation learner autonomy: The potential of automatic speech recognition. System, 57, 25–42.",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.system.2015.12.013"
+        }
+      ],
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "pronunciation-intelligibility-principle",
+        "accent-bias-linguistic-discrimination",
+        "learner-autonomy-self-regulation",
+        "automated-speaking-assessment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "intelligent-call",
+      "strand": "technology",
+      "title": "Intelligent CALL and Tutoring Systems",
+      "tier": "extended",
+      "order": 20,
+      "gist": "Intelligent CALL uses language processing and a model of each learner to analyze what learners actually write and give feedback on their specific errors.",
+      "explain": [
+        "Computer-assisted language learning (CALL) software traditionally matched an answer against a stored correct answer: right or wrong. Intelligent CALL (ICALL) adds natural language processing, computer methods for analyzing grammar and meaning, so the program can parse a free sentence, find what went wrong, and explain it. Many systems also keep a learner model, a record of each learner's past errors, used to adjust feedback and choose practice.",
+        "Trude Heift and Mathias Schulze describe the tradition of parser-based systems, which test sentences against a grammar that includes rules for common learner errors. In Heift's studies with a German web tutor, learners corrected more of their errors when feedback explained the error than when it only flagged where the error was. Detmar Meurers and colleagues later built systems used in real foreign language courses.",
+        "The hard part has always been the language itself. Learner input is messy, many answers are acceptable, and systems that cope well usually restrict tasks to narrow exercises. Large language models now handle free input far more flexibly, but their corrections are not always accurate or explained, and they keep no learner model unless designed to. The older ICALL work still informs how feedback should be designed."
+      ],
+      "example": "A learner of German types \"Ich habe gestern nach Hause gegangen\" in an online exercise. A simple program would only say \"Incorrect.\" An ICALL tutor parses the sentence, recognizes that \"gehen\" forms its past with \"sein,\" and replies \"Check the helping verb: verbs of motion like gehen use sein.\" Its learner model notes that this learner has made the same choice before and schedules more practice.",
+      "whyItMatters": "Students now use AI tools that promise personal tutoring. Knowing this older research helps you explain what good feedback looks like, specific, explained and matched to the learner, and why a tool that only rewrites a sentence may teach less than one that points out the error.",
+      "sayIt": "The best tutoring software does not just mark you wrong. It tells you what kind of mistake you made and remembers your patterns. Look for tools that explain, not tools that only fix.",
+      "misconceptions": [
+        {
+          "myth": "Computer feedback on language was just right/wrong checking until generative AI arrived.",
+          "reality": "Intelligent CALL systems have analyzed free learner sentences and given error-specific feedback for decades, though usually within narrow, carefully designed tasks."
+        }
+      ],
+      "terms": [
+        {
+          "term": "natural language processing",
+          "def": "Computer methods for analyzing and generating human language, such as parsing grammar or identifying meaning."
+        },
+        {
+          "term": "learner model",
+          "def": "A record the system keeps of an individual learner's knowledge and errors, used to tailor feedback and practice."
+        },
+        {
+          "term": "parser",
+          "def": "A program that analyzes a sentence's grammatical structure against a set of rules."
+        }
+      ],
+      "people": [
+        "Trude Heift",
+        "Mathias Schulze",
+        "Detmar Meurers"
+      ],
+      "sources": [
+        {
+          "cite": "Heift, T., & Schulze, M. (2007). Errors and intelligence in computer-assisted language learning: Parsers and pedagogues. Routledge.",
+          "year": 2007,
+          "kind": "book"
+        },
+        {
+          "cite": "Amaral, L. A., & Meurers, D. (2011). On using intelligent computer-assisted language learning in real-life foreign language teaching and learning. ReCALL, 23(1), 4–24.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0958344010000261"
+        },
+        {
+          "cite": "Heift, T. (2004). Corrective feedback and learner uptake in CALL. ReCALL, 16(2), 416–431.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0958344004001120"
+        }
+      ],
+      "prereqs": [
+        "tutor-tool-framework"
+      ],
+      "related": [
+        "written-corrective-feedback",
+        "automated-writing-evaluation",
+        "large-language-models-basics",
+        "generative-ai-language-learning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "automated-speaking-assessment",
+      "strand": "technology",
+      "title": "Automated Speaking Assessment",
+      "tier": "extended",
+      "order": 22,
+      "gist": "Machine-scored speaking tests are fast, cheap and consistent, but critics ask whether their tasks capture the interactive ability we usually mean by speaking.",
+      "explain": [
+        "Automated speaking assessment uses speech recognition and statistical models to score recorded speech. Systems measure features such as fluency (speed, pauses), pronunciation, vocabulary and grammar, then predict the score trained human raters would give. Jared Bernstein helped develop tests built around tasks like reading aloud, repeating sentences and answering short questions, which machines can score reliably.",
+        "Supporters point to strong agreement between machine scores and human ratings, low cost, instant results and no rater fatigue or bias from a bad day. Some large testing programs combine human and machine scores so each checks the other, and machine-scored components appear in several widely used English tests.",
+        "The core debate is about the construct, what the test claims to measure. A machine can count pauses but not judge whether an argument made sense or a speaker handled a conversation well. Xiaoming Xi and others argue that validation must show what the scores actually reflect and how they are used. Scores may also be biased against accents the system rarely saw in training."
+      ],
+      "example": "An applicant takes a 20-minute computer-based English test for a job. She reads sentences aloud, repeats sentences she hears, and describes a picture. Her score arrives within minutes and correlates well with what human raters would have given. But the test never asked her to disagree politely, ask a follow-up question, or recover from a misunderstanding, which are things her new job requires every day.",
+      "whyItMatters": "Students and employers rely on these scores for admission, scholarships and hiring. Knowing what automated tests measure well, and what they leave out, helps you advise students on which test to take and interpret a score that seems surprising.",
+      "sayIt": "These tests are good at measuring how smoothly and clearly you speak. They are not as good at judging a real conversation. A score is useful information, but it is not the whole picture of your speaking.",
+      "misconceptions": [
+        {
+          "myth": "If machine scores agree closely with human scores, the test must be measuring real speaking ability.",
+          "reality": "Agreement shows consistency with raters on those tasks. Whether the tasks represent the speaking a student will need is a separate validity question that agreement alone cannot answer."
+        }
+      ],
+      "terms": [
+        {
+          "term": "construct",
+          "def": "The ability a test claims to measure, such as interactive speaking ability."
+        },
+        {
+          "term": "human-machine agreement",
+          "def": "How closely automated scores match the scores trained human raters give the same performances."
+        }
+      ],
+      "people": [
+        "Jared Bernstein",
+        "Xiaoming Xi"
+      ],
+      "sources": [
+        {
+          "cite": "Bernstein, J., Van Moere, A., & Cheng, J. (2010). Validating automated speaking tests. Language Testing, 27(3), 355–377.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0265532210364404"
+        },
+        {
+          "cite": "Xi, X. (2010). Automated scoring and feedback systems: Where are we and where are we heading? Language Testing, 27(3), 291–300.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0265532210364643"
+        },
+        {
+          "cite": "Chapelle, C. A., & Chung, Y.-R. (2010). The promise of NLP and speech processing technologies in language assessment. Language Testing, 27(3), 301–315.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0265532210364405"
+        }
+      ],
+      "prereqs": [
+        "capt-speech-recognition",
+        "automated-writing-evaluation"
+      ],
+      "related": [
+        "construct-definition",
+        "validity",
+        "standardized-proficiency-tests",
+        "ca-sla-interactional-competence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "digital-divide-critical-call",
+      "strand": "technology",
+      "title": "The Digital Divide and Critical Views of Technology",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Owning a device is only the first layer of inequality; skills, support, language coverage and privacy decide who actually benefits from educational technology.",
+      "explain": [
+        "The digital divide first meant a gap between people who had computers and internet access and people who did not. Mark Warschauer argued that this framing was too simple. Meaningful use also depends on skills, relevant content in one's own language, human support, and social networks. Handing out computers without those, he showed through cases from several countries, often changes little.",
+        "Later research describes layers: access, then skills and patterns of use, then outcomes. Students with the same device may use it very differently. One explores, creates and gets help at home; another mostly consumes content alone. For language learners, an extra layer is language coverage, since tools, interfaces and AI models work best in a few dominant languages.",
+        "Critical perspectives on technology add questions about power: who designs the tool, who profits, what data it collects, and whose language it treats as normal. This is not a rejection of technology. It is a habit of asking whether a tool widens or narrows existing gaps before assuming it helps everyone."
+      ],
+      "example": "A school gives every student a tablet with a language app. Two months later, a student whose parents speak English and help with settings is using it daily and has joined an online club. A student who shares a phone hotspot with siblings, and whose family speaks Ilocano, logs in rarely, and when she does, the app has no Ilocano support and asks for data permissions her family is unsure about.",
+      "whyItMatters": "Online and hybrid courses, required software and AI tools assume students have reliable devices, connections and know-how. Thinking in layers helps you spot students who are struggling for reasons that look like motivation but are really access, skills or support, and connect them to campus resources.",
+      "sayIt": "Having a laptop is only the start. If you are missing a good connection, a quiet place, or someone to show you the tools, tell us. Those are fixable problems, not signs that you are behind.",
+      "misconceptions": [
+        {
+          "myth": "Once every student has a device and internet, the digital divide is solved.",
+          "reality": "Access is the first layer. Differences in skills, support, time, content in one's language and patterns of use keep producing unequal outcomes even when everyone has the same device."
+        }
+      ],
+      "terms": [
+        {
+          "term": "digital divide",
+          "def": "Unequal access to and benefit from digital technology, from devices and connections to skills and outcomes."
+        },
+        {
+          "term": "digital inclusion",
+          "def": "Efforts to ensure people can use technology meaningfully, including skills, support and relevant content, not only hardware."
+        }
+      ],
+      "people": [
+        "Mark Warschauer"
+      ],
+      "sources": [
+        {
+          "cite": "Warschauer, M. (2003). Technology and social inclusion: Rethinking the digital divide. MIT Press.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.7551/mitpress/6699.001.0001"
+        },
+        {
+          "cite": "Warschauer, M., & Matuchniak, T. (2010). New technology and digital worlds: Analyzing evidence of equity in access, use, and outcomes. Review of Research in Education, 34(1), 179–225.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/0091732x09349791"
+        }
+      ],
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "online-blended-language-teaching",
+        "critical-applied-linguistics",
+        "linguistic-imperialism",
+        "generative-ai-language-learning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "technology-for-language-revitalization",
+      "strand": "technology",
+      "title": "Technology for Indigenous Language Revitalization",
+      "tier": "extended",
+      "order": 28,
+      "gist": "Indigenous communities use online dictionaries, archives, apps and social media to create new spaces where their languages are used, and Hawaiian was an early example.",
+      "explain": [
+        "A language stays alive when people use it in many parts of life, which linguists call domains. Indigenous communities whose languages have been pushed out of homes and schools use technology to open new domains: online dictionaries, digitized recordings and newspapers, learning apps, video channels, and social media where people chat in the language every day.",
+        "Hawaiian was an early case. In the 1990s, Leokī, a Hawaiian-language computer bulletin board system, let students and teachers in Hawaiian immersion schools across the islands send messages, share news and hold discussions entirely in Hawaiian. Mark Warschauer and Keola Donaghy described it as giving the language a modern, connected space at a time when speakers and learners were scattered across the islands.",
+        "Scholars such as Candace Galla stress that technology is a tool that supports a community's own efforts. Apps cannot replace people speaking to each other, especially elders and children. Communities also weigh who owns recordings, whether sacred knowledge should be online at all, and whether software supports their spelling and characters."
+      ],
+      "example": "A Hawaiian-medium middle school student texts her friends in ʻŌlelo Hawaiʻi, using a phone keyboard that types the ʻokina and kahakō. For homework she searches an online Hawaiian dictionary, then reads a nineteenth-century Hawaiian-language newspaper that has been digitized. On weekends she watches a Hawaiian-language video channel. None of these replaces her teachers, but together they make the language part of her ordinary day.",
+      "whyItMatters": "Students interested in Hawaiian, Indigenous languages or language technology can find meaningful work here, from building tools to archiving and teaching. It also shows that technology choices are community and ethical decisions, not only technical ones.",
+      "sayIt": "Technology can give a language new places to live, like texting, video and online dictionaries. But it works best when the community leads, and it never replaces people actually speaking the language together.",
+      "misconceptions": [
+        {
+          "myth": "Recording and posting a language online is enough to save it.",
+          "reality": "Archives and apps help, but a language survives when people use it with each other, especially across generations. Technology supports that use; it cannot substitute for it."
+        },
+        {
+          "myth": "Technology is neutral, so communities should put all their language materials online.",
+          "reality": "Communities decide what to share. Some knowledge is restricted, and questions of ownership, consent and control over recordings are central to responsible work."
+        }
+      ],
+      "terms": [
+        {
+          "term": "domain",
+          "def": "An area of life where a language is used, such as home, school, religion, media or online chat."
+        },
+        {
+          "term": "Leokī",
+          "def": "A Hawaiian-language computer bulletin board system of the 1990s that connected Hawaiian immersion students and teachers."
+        }
+      ],
+      "people": [
+        "Mark Warschauer",
+        "Keola Donaghy",
+        "Candace Galla"
+      ],
+      "sources": [
+        {
+          "cite": "Warschauer, M., Donaghy, K., & Kuamoʻo, H. (1997). Leokī: A powerful voice of Hawaiian language revitalization. Computer Assisted Language Learning, 10(4), 349–361.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/0958822970100405"
+        },
+        {
+          "cite": "Warschauer, M. (1998). Technology and indigenous language revitalization: Analyzing the experience of Hawai'i. Canadian Modern Language Review, 55(1), 139–159.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.3138/cmlr.55.1.139"
+        },
+        {
+          "cite": "Galla, C. K. (2016). Indigenous language revitalization, promotion, and education: Function of digital technology. Computer Assisted Language Learning, 29(7), 1137–1151.",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/09588221.2016.1166137"
+        }
+      ],
+      "prereqs": [
+        "call-history-phases",
+        "language-revitalization-approaches"
+      ],
+      "related": [
+        "hawaiian-language-revitalization",
+        "language-documentation-conservation",
+        "immersion-education",
+        "digital-divide-critical-call"
+      ],
+      "hawaii": "Leokī served Hawaiian immersion schools across the islands, and Warschauer, who earned his PhD in Second Language Studies at the University of Hawaiʻi at Mānoa, wrote about it with Keola Donaghy in 1997 and about Hawaiian language technology more broadly in 1998.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "digital-game-based-learning--1",
+      "concept": "digital-game-based-learning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says he learned a lot of Japanese from role-playing games, and asks whether that \"counts.\" How would you explain what games can and cannot do for language learning?",
+      "answer": "Games can give rich, motivating exposure, chances to try again safely, and real interaction with other players. But gains depend on how much language the game demands and whether he pays attention to it. Playing with purpose, or with a teacher's design around the game, usually turns play into learning.",
+      "points": [
+        "Games offer exposure, motivation and low-risk practice",
+        "Multiplayer games add real interaction",
+        "Gains depend on the game and on attention to the language",
+        "Design around the game matters"
+      ]
+    },
+    {
+      "id": "digital-game-based-learning--2",
+      "concept": "digital-game-based-learning",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each classroom practice to the term researchers use for it.",
+      "pairs": [
+        [
+          "Building vocabulary and discussion tasks around a commercial adventure game",
+          "Game-enhanced learning"
+        ],
+        [
+          "Using a game designed specifically to teach Spanish",
+          "Game-based learning"
+        ],
+        [
+          "Giving clear goals, points and second tries without any actual game",
+          "Game-informed teaching"
+        ]
+      ],
+      "why": "Game-enhanced uses games not made for teaching. Game-based uses games built to teach. Game-informed borrows game design ideas without a game. The labels are easy to confuse because all three involve games in some way."
+    },
+    {
+      "id": "digital-game-based-learning--3",
+      "concept": "digital-game-based-learning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Spanish teacher wants students to practice polite requests in realistic settings. She has them walk through a historic neighborhood, where a phone app shows characters at real locations who give clues only if asked appropriately. What best describes this design?",
+      "choices": [
+        "A place-based mobile game that ties language use to real locations",
+        "A spaced repetition system that schedules review of vocabulary items",
+        "A telecollaboration project linking students with partner classes abroad",
+        "A data-driven learning task using concordance lines from a corpus"
+      ],
+      "answer": 0,
+      "why": "Using GPS or augmented reality to place tasks in real streets is the hallmark of place-based mobile games. Spaced repetition, telecollaboration and data-driven learning are real technology approaches, but none sends learners into physical places."
+    },
+    {
+      "id": "digital-game-based-learning--4",
+      "concept": "digital-game-based-learning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research shows that playing any commercial video game in a foreign language reliably produces strong language gains on its own.",
+      "answer": false,
+      "why": "The evidence is promising but mostly small case studies, and gains depend on the game, the language it demands, the player's attention, and the teacher's design around it."
+    },
+    {
+      "id": "digital-game-based-learning--5",
+      "concept": "digital-game-based-learning",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Technology that layers digital content over a live camera view of the real world is called ___.",
+      "answers": [
+        "augmented reality",
+        "AR"
+      ],
+      "why": "Augmented reality adds digital characters, clues or text to a real scene, which is what lets place-based games put tasks on actual streets."
+    },
+    {
+      "id": "multiliteracies-digital-literacies--1",
+      "concept": "multiliteracies-digital-literacies",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A faculty member worries that letting students make videos instead of essays lowers standards. How would the multiliteracies framework answer that concern?",
+      "answer": "It argues that literacy today means designing meaning across modes, words, image, sound and layout, for real audiences. A good video task still demands accurate language and adds decisions about how modes work together, and it can be assessed on both. Print literacy still matters, so the two complement each other.",
+      "points": [
+        "Literacy includes multimodal meaning-making, not only print",
+        "Design: reshaping resources for an audience",
+        "Multimodal tasks can be demanding and assessed rigorously",
+        "Print and multimodal literacy are complementary"
+      ]
+    },
+    {
+      "id": "multiliteracies-digital-literacies--2",
+      "concept": "multiliteracies-digital-literacies",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A French instructor assigns students to analyze a news website: how headlines, photos, captions and links work together to persuade readers, then create their own page on a local issue. Which idea most directly underlies this task?",
+      "choices": [
+        "Multiliteracies, which treats meaning as designed across many modes and media",
+        "Grammar-Translation, which builds reading through translating literary texts",
+        "The Noticing Hypothesis, which holds that learners must register forms consciously",
+        "The Output Hypothesis, which says producing language pushes learners to process syntax"
+      ],
+      "answer": 0,
+      "why": "Analyzing and designing how image, text and links combine is multiliteracies thinking. Noticing and output are real SLA ideas about acquiring forms, and Grammar-Translation focuses on print translation, not multimodal design."
+    },
+    {
+      "id": "multiliteracies-digital-literacies--3",
+      "concept": "multiliteracies-digital-literacies",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The multiliteracies framework argues that schools should stop teaching print reading and writing.",
+      "answer": false,
+      "why": "It argues for widening literacy beyond print in one standard language, not abandoning print. Most scholars see print and multimodal literacies as complementary."
+    },
+    {
+      "id": "multiliteracies-digital-literacies--4",
+      "concept": "multiliteracies-digital-literacies",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The study of how meaning is made through several modes at once, such as image, sound and writing, is called ___.",
+      "answers": [
+        "multimodality"
+      ],
+      "why": "Multimodality, developed especially by Gunther Kress, is the idea that each mode carries meaning and that texts combine them."
+    },
+    {
+      "id": "capt-speech-recognition--1",
+      "concept": "capt-speech-recognition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student is upset because a pronunciation app keeps giving her low scores, though classmates understand her fine. What would you tell her?",
+      "answer": "Speech recognition is trained mostly on certain varieties and can reject accented speech that people understand easily. The app is useful for practicing specific sounds, but its score is not the same as intelligibility to listeners, which is the goal most pronunciation researchers recommend.",
+      "points": [
+        "ASR can misjudge accented but intelligible speech",
+        "Machine recognition is not a listener's judgment",
+        "Intelligibility, not native-like accent, is the usual goal",
+        "Apps are still useful for targeted practice"
+      ]
+    },
+    {
+      "id": "capt-speech-recognition--2",
+      "concept": "capt-speech-recognition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program director wants to replace all pronunciation instruction with an ASR app that gives each learner a score. Which concern is best supported by research?",
+      "choices": [
+        "The app may reject intelligible accented speech and rarely explains what to change",
+        "The app will raise learners' anxiety because speaking to a machine feels public",
+        "Speech recognition cannot detect any pronunciation errors in a learner's speech",
+        "Learners cannot practice outside class with apps, so autonomy is reduced"
+      ],
+      "answer": 0,
+      "why": "ASR can misjudge accented speech and often gives scores without explanation. The other choices reverse the evidence: private practice usually lowers embarrassment, ASR does detect some errors, and apps support practice outside class."
+    },
+    {
+      "id": "capt-speech-recognition--3",
+      "concept": "capt-speech-recognition",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "One real benefit of ASR-based pronunciation practice is that learners can get many repetitions with private feedback outside class.",
+      "answer": true,
+      "why": "Private, repeated practice is a genuine strength and supports autonomy. Someone focused only on ASR's flaws might wrongly reject it altogether."
+    },
+    {
+      "id": "capt-speech-recognition--4",
+      "concept": "capt-speech-recognition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "How easily a listener understands a speaker, regardless of how native-like the accent sounds, is called ___.",
+      "answers": [
+        "intelligibility"
+      ],
+      "why": "Intelligibility is the goal most pronunciation researchers now recommend, and ASR scores do not measure it directly."
+    },
+    {
+      "id": "intelligent-call--1",
+      "concept": "intelligent-call",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain what makes intelligent CALL different from a program that simply checks answers against a key, and why that difference matters for learning.",
+      "answer": "ICALL uses natural language processing to analyze free learner input and identify the specific error, and often a learner model to track each learner's patterns. It can then give explained, error-specific feedback, which research such as Heift's found led learners to correct more of their errors than feedback that only flagged them.",
+      "points": [
+        "Uses NLP to analyze free input",
+        "Gives error-specific feedback, not just right/wrong",
+        "A learner model tailors feedback and practice",
+        "Explained feedback helped learners correct more than flagging alone"
+      ]
+    },
+    {
+      "id": "intelligent-call--2",
+      "concept": "intelligent-call",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each component of an intelligent tutoring system to its job.",
+      "pairs": [
+        [
+          "Parser",
+          "Analyzes the grammatical structure of the learner's sentence"
+        ],
+        [
+          "Learner model",
+          "Keeps a record of this learner's past errors and progress"
+        ],
+        [
+          "Error-specific feedback",
+          "Tells the learner what kind of mistake was made"
+        ]
+      ],
+      "why": "The parser diagnoses the sentence, the learner model remembers the person, and feedback communicates the diagnosis. People often merge the parser and learner model, but one analyzes language and the other tracks a learner."
+    },
+    {
+      "id": "intelligent-call--3",
+      "concept": "intelligent-call",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student uses an AI chatbot that silently rewrites her German sentences into correct ones. Based on intelligent CALL research, what is the main limitation?",
+      "choices": [
+        "It fixes errors without diagnosing or explaining them, so she may not learn why",
+        "It gives too much metalinguistic explanation, which overloads her working memory",
+        "It cannot handle free input, so she is limited to multiple-choice exercises",
+        "It relies on a detailed learner model that makes its feedback overly repetitive"
+      ],
+      "answer": 0,
+      "why": "ICALL research favors explained, error-specific feedback. A silent rewrite gives the right form without telling her what went wrong. The other choices describe problems this chatbot does not have."
+    },
+    {
+      "id": "intelligent-call--4",
+      "concept": "intelligent-call",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Before generative AI, computer feedback on language learners' writing was limited to right/wrong answer matching.",
+      "answer": false,
+      "why": "Intelligent CALL systems analyzed free sentences and gave error-specific feedback for decades, usually within narrow, carefully designed tasks."
+    },
+    {
+      "id": "automated-speaking-assessment--1",
+      "concept": "automated-speaking-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks whether a machine-scored speaking test is \"as good as\" one with a human interviewer. Give a balanced answer.",
+      "answer": "Machine scoring is fast, cheap, consistent and agrees well with human raters on its tasks. But tasks like reading aloud and short answers may not capture conversation, argument or repair, so it depends on what the score is used for. Scores may also be less accurate for accents the system rarely saw.",
+      "points": [
+        "Strengths: speed, cost, consistency, agreement with raters",
+        "Construct question: tasks may miss interactive speaking",
+        "Validity depends on intended score use",
+        "Possible bias against less familiar accents"
+      ]
+    },
+    {
+      "id": "automated-speaking-assessment--2",
+      "concept": "automated-speaking-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A hospital wants to use a machine-scored test of read-aloud and sentence repetition to decide whether nurses can handle conversations with patients. What is the strongest objection?",
+      "choices": [
+        "The tasks may not represent the interactive speaking the job requires",
+        "Machine scores never agree with the scores given by trained human raters",
+        "Automated scoring is too slow and expensive for a hospital to use",
+        "Read-aloud tasks are unreliable because no two readings sound the same"
+      ],
+      "answer": 0,
+      "why": "This is a construct and validity concern: the tasks may not cover conversation with patients. Machine scores often agree well with raters, automated scoring is fast and cheap, and read-aloud tasks are scored quite reliably."
+    },
+    {
+      "id": "automated-speaking-assessment--3",
+      "concept": "automated-speaking-assessment",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "High agreement between machine scores and human scores is enough, by itself, to show that a test measures real-world speaking ability.",
+      "answer": false,
+      "why": "Agreement shows consistency on those tasks. Whether the tasks represent the speaking a person needs is a separate validity question."
+    },
+    {
+      "id": "automated-speaking-assessment--4",
+      "concept": "automated-speaking-assessment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The ability a test claims to measure, such as interactive speaking ability, is called its ___.",
+      "answers": [
+        "construct"
+      ],
+      "why": "The central debate about automated speaking tests is whether their tasks capture the construct people mean by speaking."
+    },
+    {
+      "id": "digital-divide-critical-call--1",
+      "concept": "digital-divide-critical-call",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A dean says the digital divide is solved because every student now gets a laptop. Using Warschauer's argument, explain why that is incomplete.",
+      "answer": "Access to a device is only the first layer. Meaningful use also needs skills, reliable connection, human support, time, and content in one's language. Students with the same laptop use it very differently, so outcomes can stay unequal.",
+      "points": [
+        "Access is only the first layer",
+        "Skills, support and relevant content matter",
+        "Patterns of use differ with the same device",
+        "Outcomes can stay unequal"
+      ]
+    },
+    {
+      "id": "digital-divide-critical-call--2",
+      "concept": "digital-divide-critical-call",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the layers of the digital divide in order, from the most basic to the final result.",
+      "sequence": [
+        "Access to devices and connection",
+        "Skills and patterns of use",
+        "Outcomes and benefits"
+      ],
+      "why": "Research describes access as the first layer, then the skills and uses people bring, and finally the outcomes that follow. Fixing the first layer does not guarantee the others."
+    },
+    {
+      "id": "digital-divide-critical-call--3",
+      "concept": "digital-divide-critical-call",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An online course requires an AI writing assistant. An instructor notices that students whose home language is less widely spoken get much less useful help from it. Which layer of inequality does this best illustrate?",
+      "choices": [
+        "Language coverage, since tools work best in a few dominant languages",
+        "Device access, since these students probably lack working computers",
+        "Learning styles, since these students prefer visual over verbal input",
+        "Motivation, since these students are less invested in the course"
+      ],
+      "answer": 0,
+      "why": "The problem is the tool's uneven language support, not the device. Learning styles matching is a discredited idea, and blaming motivation is exactly the mistake a layered view warns against."
+    },
+    {
+      "id": "digital-divide-critical-call--4",
+      "concept": "digital-divide-critical-call",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Critical perspectives on educational technology mean rejecting technology in language teaching.",
+      "answer": false,
+      "why": "They are a habit of asking who benefits, who controls the tool and what data it collects, so that technology does not widen existing gaps. They do not reject technology."
+    },
+    {
+      "id": "technology-for-language-revitalization--1",
+      "concept": "technology-for-language-revitalization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain how technology can help revitalize an Indigenous language, and what it cannot do.",
+      "answer": "It creates new domains where the language is used: online dictionaries, digitized archives, apps, video and social media, and it connects scattered speakers, as Leokī did for Hawaiian. It cannot replace people speaking with each other across generations, and it works best when the community controls what is shared.",
+      "points": [
+        "Opens new domains of language use",
+        "Connects dispersed speakers and learners",
+        "Cannot replace face-to-face, intergenerational use",
+        "Community control and ethics of sharing matter"
+      ]
+    },
+    {
+      "id": "technology-for-language-revitalization--2",
+      "concept": "technology-for-language-revitalization",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What was the main significance of Leokī for Hawaiian?",
+      "choices": [
+        "It gave students and teachers a networked space to communicate entirely in Hawaiian",
+        "It was the first printed dictionary to standardize Hawaiian spelling and grammar",
+        "It replaced Hawaiian immersion schools with self-paced online courses",
+        "It was a speech recognition app that scored learners' Hawaiian pronunciation"
+      ],
+      "answer": 0,
+      "why": "Leokī was a Hawaiian-language bulletin board system that connected immersion schools, creating a modern domain for the language. It was not a dictionary, did not replace schools, and was not a pronunciation tool."
+    },
+    {
+      "id": "technology-for-language-revitalization--3",
+      "concept": "technology-for-language-revitalization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A tech company offers a tribal nation a free app that will put all its elders' recordings online for anyone to use. Based on revitalization scholarship, what should the community weigh first?",
+      "choices": [
+        "Who owns and controls the recordings, and whether some knowledge should stay restricted",
+        "Whether the app uses enough game features to keep young learners motivated",
+        "Whether the recordings can be machine-translated into English for wider reach",
+        "Whether elders' speech meets a standard pronunciation for the language"
+      ],
+      "answer": 0,
+      "why": "Revitalization scholars stress community control, ownership and consent, including decisions about restricted knowledge. Gamification and translation are secondary, and imposing a standard pronunciation works against honoring elders' speech."
+    },
+    {
+      "id": "technology-for-language-revitalization--4",
+      "concept": "technology-for-language-revitalization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Recording a language and posting it online is, by itself, enough to keep the language alive.",
+      "answer": false,
+      "why": "Archives and apps help, but a language survives when people use it with each other, especially across generations. Technology supports that use rather than replacing it."
+    },
+    {
+      "id": "technology-for-language-revitalization--5",
+      "concept": "technology-for-language-revitalization",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "An area of life where a language is used, such as home, school, media or online chat, is called a ___.",
+      "answers": [
+        "domain",
+        "domain of use"
+      ],
+      "why": "Revitalization aims to restore and add domains, and technology can create new ones like texting and social media."
+    }
+  ]
+}

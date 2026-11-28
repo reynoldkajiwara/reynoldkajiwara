@@ -1,5 +1,11 @@
 [
   {
+    "id": "adam-brown",
+    "name": "Adam Brown",
+    "knownFor": "The application of functional load to deciding which English pronunciation contrasts matter most to teach.",
+    "concepts": []
+  },
+  {
     "id": "adele-goldberg",
     "name": "Adele Goldberg",
     "knownFor": "Construction grammar: the view that grammar is an inventory of form-meaning pairings learned from use.",
@@ -177,6 +183,13 @@
     "concepts": []
   },
   {
+    "id": "anselm-strauss",
+    "name": "Anselm Strauss",
+    "years": "1916–1996",
+    "knownFor": "With Barney Glaser, the founding of grounded theory, and later with Juliet Corbin a systematic coding procedure for it.",
+    "concepts": []
+  },
+  {
     "id": "anthony-j-onwuegbuzie",
     "name": "Anthony J. Onwuegbuzie",
     "knownFor": "With R. Burke Johnson, the case for mixed methods research as a research paradigm, and work on mixed methods design and analysis.",
@@ -198,6 +211,12 @@
     "id": "arthur-hughes",
     "name": "Arthur Hughes",
     "knownFor": "The teacher-oriented handbook Testing for Language Teachers, and early work on backwash, the effect of tests on teaching and learning.",
+    "concepts": []
+  },
+  {
+    "id": "averil-coxhead",
+    "name": "Averil Coxhead",
+    "knownFor": "The Academic Word List (2000), a list of word families frequent across academic texts.",
     "concepts": []
   },
   {
@@ -235,6 +254,13 @@
     "id": "barbara-seidlhofer",
     "name": "Barbara Seidlhofer",
     "knownFor": "Research on English as a lingua franca, including the VOICE corpus of spoken interaction.",
+    "concepts": []
+  },
+  {
+    "id": "barney-glaser",
+    "name": "Barney Glaser",
+    "years": "1930–2022",
+    "knownFor": "With Anselm Strauss, the founding of grounded theory in The Discovery of Grounded Theory (1967).",
     "concepts": []
   },
   {
@@ -308,6 +334,12 @@
     "concepts": []
   },
   {
+    "id": "bill-cope",
+    "name": "Bill Cope",
+    "knownFor": "With Mary Kalantzis and the New London Group, the pedagogy of multiliteracies.",
+    "concepts": []
+  },
+  {
     "id": "bill-vanpatten",
     "name": "Bill VanPatten",
     "knownFor": "Input processing theory and processing instruction, an approach that trains learners to attend to form-meaning connections in input.",
@@ -372,6 +404,12 @@
     "concepts": []
   },
   {
+    "id": "candace-galla",
+    "name": "Candace Galla",
+    "knownFor": "Research on Indigenous language revitalization and the use of digital technology by Indigenous language communities.",
+    "concepts": []
+  },
+  {
     "id": "carmen-munoz",
     "name": "Carmen Muñoz",
     "knownFor": "The Barcelona Age Factor project, which found that an earlier start in classroom foreign language learning does not by itself produce better outcomes.",
@@ -414,6 +452,12 @@
     "id": "catherine-snow",
     "name": "Catherine Snow",
     "knownFor": "With Marian Hoefnagel-Höhle, a 1978 study of English speakers learning Dutch in which older learners progressed faster at first, and research on child language and literacy development.",
+    "concepts": []
+  },
+  {
+    "id": "catia-cucchiarini",
+    "name": "Catia Cucchiarini",
+    "knownFor": "Research on automatic speech recognition for assessing and training second language pronunciation and fluency.",
     "concepts": []
   },
   {
@@ -507,6 +551,14 @@
     "name": "Colin Baker",
     "knownFor": "A standard textbook on bilingual education and bilingualism, and the English rendering of the Welsh term for translanguaging.",
     "concepts": []
+  },
+  {
+    "id": "craig-chaudron",
+    "name": "Craig Chaudron",
+    "knownFor": "Second language classroom research, including the book Second Language Classrooms: Research on Teaching and Learning (1988).",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Joined the University of Hawaiʻi at Mānoa SLS faculty in 1983 and chaired the department from 1990 to 1994."
   },
   {
     "id": "cynthia-ducar",
@@ -652,6 +704,12 @@
     "concepts": []
   },
   {
+    "id": "detmar-meurers",
+    "name": "Detmar Meurers",
+    "knownFor": "Applying natural language processing to language learning, including intelligent tutoring systems that give feedback on learner language.",
+    "concepts": []
+  },
+  {
     "id": "diane-larsen-freeman",
     "name": "Diane Larsen-Freeman",
     "knownFor": "Bringing complexity theory to second language development, and widely used work on teaching methods and grammar.",
@@ -692,6 +750,12 @@
     "id": "donna-brinton",
     "name": "Donna Brinton",
     "knownFor": "With Marguerite Ann Snow and Marjorie Wesche, the standard account of content-based instruction and its theme-based, sheltered and adjunct models.",
+    "concepts": []
+  },
+  {
+    "id": "dorothy-chun",
+    "name": "Dorothy Chun",
+    "knownFor": "Research on computer-assisted language learning, including multimedia glosses for reading and vocabulary and technology for teaching intonation.",
     "concepts": []
   },
   {
@@ -758,6 +822,13 @@
     "concepts": []
   },
   {
+    "id": "eleanor-rosch",
+    "name": "Eleanor Rosch",
+    "years": "b. 1938",
+    "knownFor": "Prototype theory: the finding that categories are organised around their most typical members rather than strict definitions.",
+    "concepts": []
+  },
+  {
     "id": "elena-cotos",
     "name": "Elena Cotos",
     "knownFor": "Research on automated writing evaluation and genre-based tools for academic writing.",
@@ -800,6 +871,13 @@
     "concepts": []
   },
   {
+    "id": "emanuel-schegloff",
+    "name": "Emanuel Schegloff",
+    "years": "b. 1937",
+    "knownFor": "Founding work in conversation analysis on turn-taking, sequence organisation and the organisation of repair in talk.",
+    "concepts": []
+  },
+  {
     "id": "emily-m-bender",
     "name": "Emily M. Bender",
     "knownFor": "Computational linguistics, and the critique of large language models as stochastic parrots.",
@@ -834,6 +912,13 @@
     "id": "ernesto-macaro",
     "name": "Ernesto Macaro",
     "knownFor": "Research on language learning strategies, the use of the first language in second language classrooms, and English medium instruction.",
+    "concepts": []
+  },
+  {
+    "id": "erving-goffman",
+    "name": "Erving Goffman",
+    "years": "1922–1982",
+    "knownFor": "Sociological work on face, the presentation of self and frame analysis in everyday interaction.",
     "concepts": []
   },
   {
@@ -899,6 +984,19 @@
     "manoaNote": "Retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa, listed among its affiliate graduate faculty."
   },
   {
+    "id": "gail-jefferson",
+    "name": "Gail Jefferson",
+    "years": "1938–2008",
+    "knownFor": "Co-founding conversation analysis and devising the transcription conventions that conversation analysts still use.",
+    "concepts": []
+  },
+  {
+    "id": "gary-barkhuizen",
+    "name": "Gary Barkhuizen",
+    "knownFor": "Narrative inquiry in language teaching and learning research, especially studies of language teacher identity.",
+    "concepts": []
+  },
+  {
     "id": "gary-simons",
     "name": "Gary Simons",
     "knownFor": "With M. Paul Lewis, the Expanded Graded Intergenerational Disruption Scale (EGIDS), and editorship of the Ethnologue.",
@@ -949,6 +1047,13 @@
     "concepts": []
   },
   {
+    "id": "george-lakoff",
+    "name": "George Lakoff",
+    "years": "b. 1941",
+    "knownFor": "With Mark Johnson, conceptual metaphor theory in Metaphors We Live By (1980).",
+    "concepts": []
+  },
+  {
     "id": "georgi-lozanov",
     "name": "Georgi Lozanov",
     "years": "1926–2012",
@@ -959,6 +1064,12 @@
     "id": "gilberte-furstenberg",
     "name": "Gilberte Furstenberg",
     "knownFor": "The Cultura project, a web-based telecollaborative approach to intercultural learning.",
+    "concepts": []
+  },
+  {
+    "id": "gina-iberri-shea",
+    "name": "Gina Iberri-Shea",
+    "knownFor": "Co-author with Lourdes Ortega of a 2005 review of longitudinal research designs and trends in second language acquisition.",
     "concepts": []
   },
   {
@@ -1030,6 +1141,13 @@
     "concepts": []
   },
   {
+    "id": "gunther-kress",
+    "name": "Gunther Kress",
+    "years": "1940–2019",
+    "knownFor": "Social semiotic theory of multimodality: meaning made through combinations of modes such as image, layout and writing.",
+    "concepts": []
+  },
+  {
     "id": "guy-cook",
     "name": "Guy Cook",
     "knownFor": "The argument for bringing translation and own-language use back into language teaching.",
@@ -1054,6 +1172,13 @@
     "concepts": []
   },
   {
+    "id": "harvey-sacks",
+    "name": "Harvey Sacks",
+    "years": "1935–1975",
+    "knownFor": "Founding conversation analysis, including the 1974 model of turn-taking in conversation with Emanuel Schegloff and Gail Jefferson.",
+    "concepts": []
+  },
+  {
     "id": "heidi-dulay",
     "name": "Heidi Dulay",
     "knownFor": "With Marina Burt, the morpheme order studies showing that child second language learners acquire English forms in a similar order.",
@@ -1072,6 +1197,13 @@
     "concepts": []
   },
   {
+    "id": "herbert-simon",
+    "name": "Herbert Simon",
+    "years": "1916–2001",
+    "knownFor": "Work on bounded rationality and problem solving, and with K. Anders Ericsson the method of protocol analysis using verbal reports.",
+    "concepts": []
+  },
+  {
     "id": "howard-giles",
     "name": "Howard Giles",
     "knownFor": "Communication accommodation theory and, with Richard Bourhis and Donald Taylor, the concept of ethnolinguistic vitality.",
@@ -1081,6 +1213,19 @@
     "id": "hugh-mehan",
     "name": "Hugh Mehan",
     "knownFor": "Learning Lessons (1979), which described the initiation, reply, evaluation sequence in classroom talk.",
+    "concepts": []
+  },
+  {
+    "id": "ian-cunnings",
+    "name": "Ian Cunnings",
+    "knownFor": "Research on second language sentence processing and memory retrieval, and on mixed-effects models for analysing language data.",
+    "concepts": []
+  },
+  {
+    "id": "j-c-catford",
+    "name": "J. C. Catford",
+    "years": "1917–2009",
+    "knownFor": "Phonetics and A Linguistic Theory of Translation (1965), which introduced the notion of translation shifts.",
     "concepts": []
   },
   {
@@ -1160,6 +1305,13 @@
     "concepts": []
   },
   {
+    "id": "james-j-gibson",
+    "name": "James J. Gibson",
+    "years": "1904–1979",
+    "knownFor": "Ecological psychology and the concept of affordances: what an environment offers an actor for action.",
+    "concepts": []
+  },
+  {
     "id": "james-lantolf",
     "name": "James Lantolf",
     "knownFor": "Bringing sociocultural theory, built on Vygotsky, into second language research.",
@@ -1169,6 +1321,13 @@
     "id": "james-milroy",
     "name": "James Milroy",
     "knownFor": "With Lesley Milroy, the account of standardization as an ideology, set out in Authority in Language.",
+    "concepts": []
+  },
+  {
+    "id": "james-paul-gee",
+    "name": "James Paul Gee",
+    "years": "b. 1948",
+    "knownFor": "Work on literacy and capital D Discourses, and on the learning principles built into good video games.",
     "concepts": []
   },
   {
@@ -1194,6 +1353,12 @@
     "id": "jan-hulstijn",
     "name": "Jan Hulstijn",
     "knownFor": "Research on implicit and explicit learning, and on incidental and intentional vocabulary learning.",
+    "concepts": []
+  },
+  {
+    "id": "jan-plass",
+    "name": "Jan Plass",
+    "knownFor": "Research on multimedia learning and games for learning, including studies with Dorothy Chun on multimedia glosses in second language reading.",
     "concepts": []
   },
   {
@@ -1367,6 +1532,12 @@
     "concepts": []
   },
   {
+    "id": "john-creswell",
+    "name": "John Creswell",
+    "knownFor": "Widely used textbooks on research design and, with Vicki Plano Clark, a typology of mixed methods research designs.",
+    "concepts": []
+  },
+  {
     "id": "john-field",
     "name": "John Field",
     "knownFor": "Second language listening, including a process approach that teaches the component skills of listening.",
@@ -1468,6 +1639,19 @@
     "concepts": []
   },
   {
+    "id": "jonathon-reinhardt",
+    "name": "Jonathon Reinhardt",
+    "knownFor": "Research on digital games and gameful approaches in second language learning and teaching.",
+    "concepts": []
+  },
+  {
+    "id": "joseph-greenberg",
+    "name": "Joseph Greenberg",
+    "years": "1915–2001",
+    "knownFor": "Language typology and implicational universals, such as correlations between basic word order and other grammatical features.",
+    "concepts": []
+  },
+  {
     "id": "joshua-fishman",
     "name": "Joshua Fishman",
     "years": "1926–2015",
@@ -1524,9 +1708,22 @@
     "concepts": []
   },
   {
+    "id": "julie-sykes",
+    "name": "Julie Sykes",
+    "knownFor": "Research on digital games and immersive environments for second language learning, especially of pragmatics.",
+    "concepts": []
+  },
+  {
     "id": "jurgen-meisel",
     "name": "Jürgen Meisel",
     "knownFor": "Research on bilingual first language acquisition showing early separation of two grammars, and on differences between first and second language acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "k-anders-ericsson",
+    "name": "K. Anders Ericsson",
+    "years": "1947–2020",
+    "knownFor": "With Herbert Simon, the method of protocol analysis using verbal reports as data, and research on deliberate practice and expertise.",
     "concepts": []
   },
   {
@@ -1584,6 +1781,13 @@
     "concepts": []
   },
   {
+    "id": "kathy-charmaz",
+    "name": "Kathy Charmaz",
+    "years": "1939–2020",
+    "knownFor": "Constructivist grounded theory, which treats categories as built by the researcher with participants rather than discovered in the data.",
+    "concepts": []
+  },
+  {
     "id": "kauanoe-kamana",
     "name": "Kauanoe Kamanā",
     "knownFor": "With William H. Wilson, a founder of the ʻAha Pūnana Leo and a leader in Hawaiian-medium schooling.",
@@ -1593,6 +1797,12 @@
     "id": "kees-de-bot",
     "name": "Kees de Bot",
     "knownFor": "With Marjolijn Verspoor and Wander Lowie, a dynamic systems theory approach to second language development.",
+    "concepts": []
+  },
+  {
+    "id": "keiko-koda",
+    "name": "Keiko Koda",
+    "knownFor": "Second language reading across writing systems and the cross-linguistic transfer of reading skills.",
     "concepts": []
   },
   {
@@ -1652,6 +1862,12 @@
     "concepts": []
   },
   {
+    "id": "keola-donaghy",
+    "name": "Keola Donaghy",
+    "knownFor": "Work on Hawaiian language and technology, including Hawaiian-language computing and online resources.",
+    "concepts": []
+  },
+  {
     "id": "kimberle-crenshaw",
     "name": "Kimberlé Crenshaw",
     "years": "b. 1959",
@@ -1662,6 +1878,12 @@
     "id": "kimberly-noels",
     "name": "Kimberly Noels",
     "knownFor": "Applying self-determination theory, with its intrinsic and extrinsic orientations, to language learning motivation, and co-authorship of the 1998 model of willingness to communicate.",
+    "concepts": []
+  },
+  {
+    "id": "kimi-kondo-brown",
+    "name": "Kimi Kondo-Brown",
+    "knownFor": "Research on Japanese heritage language learners and on second language assessment.",
     "concepts": []
   },
   {
@@ -1731,6 +1953,12 @@
     "name": "Leonard Bloomfield",
     "years": "1887–1949",
     "knownFor": "American structural linguistics, and an early definition of bilingualism as native-like control of two languages.",
+    "concepts": []
+  },
+  {
+    "id": "leonard-katz",
+    "name": "Leonard Katz",
+    "knownFor": "With Ram Frost, the orthographic depth hypothesis on how spelling-to-sound consistency shapes word reading.",
     "concepts": []
   },
   {
@@ -1876,6 +2104,12 @@
     "concepts": []
   },
   {
+    "id": "manulani-aluli-meyer",
+    "name": "Manulani Aluli Meyer",
+    "knownFor": "Work on Hawaiian epistemology: Native Hawaiian ways of knowing and their place in research and education.",
+    "concepts": []
+  },
+  {
     "id": "marguerite-ann-snow",
     "name": "Marguerite Ann Snow",
     "knownFor": "With Donna Brinton and Marjorie Wesche, the standard account of content-based instruction, and work on integrating language and content objectives.",
@@ -1926,9 +2160,23 @@
     "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies."
   },
   {
+    "id": "marta-gonzalez-lloret",
+    "name": "Marta González-Lloret",
+    "knownFor": "Technology-mediated task-based language teaching and research on second language pragmatics.",
+    "concepts": [],
+    "manoaAlum": true,
+    "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies (2008)."
+  },
+  {
     "id": "martha-bigelow",
     "name": "Martha Bigelow",
     "knownFor": "With Elaine Tarone, research on adolescent and adult second language learners with limited formal schooling and literacy.",
+    "concepts": []
+  },
+  {
+    "id": "mary-kalantzis",
+    "name": "Mary Kalantzis",
+    "knownFor": "With Bill Cope and the New London Group, the pedagogy of multiliteracies.",
     "concepts": []
   },
   {
@@ -1938,9 +2186,21 @@
     "concepts": []
   },
   {
+    "id": "mathias-schulze",
+    "name": "Mathias Schulze",
+    "knownFor": "Intelligent computer-assisted language learning and, with Trude Heift, the book Errors and Intelligence in Computer-Assisted Language Learning (2007).",
+    "concepts": []
+  },
+  {
     "id": "matthew-poehner",
     "name": "Matthew Poehner",
     "knownFor": "Development of dynamic assessment in second language education, grounded in Vygotskian sociocultural theory, often with James Lantolf.",
+    "concepts": []
+  },
+  {
+    "id": "melissa-bowles",
+    "name": "Melissa Bowles",
+    "knownFor": "Research on the reactivity of think-aloud protocols in second language research, and on heritage language learners.",
     "concepts": []
   },
   {
@@ -2040,6 +2300,13 @@
     "concepts": []
   },
   {
+    "id": "michael-west",
+    "name": "Michael West",
+    "years": "1888–1973",
+    "knownFor": "A General Service List of English Words (1953) and vocabulary-controlled readers for learners.",
+    "concepts": []
+  },
+  {
     "id": "michel-degraff",
     "name": "Michel DeGraff",
     "knownFor": "The critique of creole exceptionalism, and advocacy for Haitian Creole as a language of schooling in Haiti.",
@@ -2079,6 +2346,12 @@
     "id": "n-s-prabhu",
     "name": "N. S. Prabhu",
     "knownFor": "The Bangalore Communicational Teaching Project and the procedural syllabus, an early form of task-based teaching.",
+    "concepts": []
+  },
+  {
+    "id": "nan-jiang",
+    "name": "Nan Jiang",
+    "knownFor": "Psycholinguistic research on second language vocabulary and morphosyntax processing, and a model of how second language words become integrated in the lexicon.",
     "concepts": []
   },
   {
@@ -2163,6 +2436,13 @@
     "concepts": []
   },
   {
+    "id": "norman-fairclough",
+    "name": "Norman Fairclough",
+    "years": "b. 1941",
+    "knownFor": "Critical discourse analysis: a framework linking texts, discourse practices and social practice to show how language sustains power relations.",
+    "concepts": []
+  },
+  {
     "id": "numa-markee",
     "name": "Numa Markee",
     "knownFor": "Applying conversation analysis to second language acquisition and to classroom interaction.",
@@ -2211,6 +2491,13 @@
     "concepts": []
   },
   {
+    "id": "paul-grice",
+    "name": "Paul Grice",
+    "years": "1913–1988",
+    "knownFor": "The cooperative principle, the conversational maxims and the theory of conversational implicature.",
+    "concepts": []
+  },
+  {
     "id": "paul-kei-matsuda",
     "name": "Paul Kei Matsuda",
     "knownFor": "Establishing second language writing as an interdisciplinary field, and work on its history and on writer identity.",
@@ -2227,6 +2514,13 @@
     "id": "paul-nation",
     "name": "Paul Nation",
     "knownFor": "Research on vocabulary learning and teaching, including word frequency levels, vocabulary size tests and the four strands of a balanced course.",
+    "concepts": []
+  },
+  {
+    "id": "paul-pimsleur",
+    "name": "Paul Pimsleur",
+    "years": "1927–1976",
+    "knownFor": "Graduated interval recall, a spaced review schedule for vocabulary, and the Pimsleur Language Aptitude Battery.",
     "concepts": []
   },
   {
@@ -2332,6 +2626,12 @@
     "concepts": []
   },
   {
+    "id": "ram-frost",
+    "name": "Ram Frost",
+    "knownFor": "With Leonard Katz, the orthographic depth hypothesis on how spelling-to-sound consistency shapes word reading.",
+    "concepts": []
+  },
+  {
     "id": "randolph-quirk",
     "name": "Randolph Quirk",
     "years": "1920–2017",
@@ -2348,6 +2648,12 @@
     "id": "rebecca-wheeler",
     "name": "Rebecca Wheeler",
     "knownFor": "Code-switching pedagogy that uses contrastive analysis to teach standard English alongside home varieties.",
+    "concepts": []
+  },
+  {
+    "id": "regine-hampel",
+    "name": "Regine Hampel",
+    "knownFor": "Research on online language teaching and, with Ursula Stickler, a model of the skills online language tutors need (2005).",
     "concepts": []
   },
   {
@@ -2417,6 +2723,13 @@
     "id": "richard-kern",
     "name": "Richard Kern",
     "knownFor": "Literacy-based approaches to language teaching and the study of language, literacy and technology.",
+    "concepts": []
+  },
+  {
+    "id": "richard-mayer",
+    "name": "Richard Mayer",
+    "years": "b. 1947",
+    "knownFor": "The cognitive theory of multimedia learning and its design principles, such as learning better from words and pictures than words alone.",
     "concepts": []
   },
   {
@@ -2573,6 +2886,12 @@
     "concepts": []
   },
   {
+    "id": "rosemary-erlam",
+    "name": "Rosemary Erlam",
+    "knownFor": "Research on measuring implicit and explicit second language knowledge, including elicited imitation tests, and on corrective feedback.",
+    "concepts": []
+  },
+  {
     "id": "rosina-lippi-green",
     "name": "Rosina Lippi-Green",
     "knownFor": "English with an Accent, which describes standard language ideology and accent-based discrimination in the United States.",
@@ -2666,9 +2985,22 @@
     "concepts": []
   },
   {
+    "id": "sebastian-leitner",
+    "name": "Sebastian Leitner",
+    "years": "1919–1989",
+    "knownFor": "The Leitner system: a box of flashcards in which cards answered correctly move to compartments reviewed less often.",
+    "concepts": []
+  },
+  {
     "id": "shana-poplack",
     "name": "Shana Poplack",
     "knownFor": "Variationist studies of code-switching among Spanish-English bilinguals in New York, including proposed grammatical constraints on where switches occur.",
+    "concepts": []
+  },
+  {
+    "id": "shannon-mccrocklin",
+    "name": "Shannon McCrocklin",
+    "knownFor": "Research on using automatic speech recognition for second language pronunciation practice.",
     "concepts": []
   },
   {
@@ -2687,6 +3019,12 @@
     "id": "shawn-loewen",
     "name": "Shawn Loewen",
     "knownFor": "Instructed second language acquisition research, including work on corrective feedback and language learning apps.",
+    "concepts": []
+  },
+  {
+    "id": "shawn-wilson",
+    "name": "Shawn Wilson",
+    "knownFor": "Indigenous research methodology, especially the book Research Is Ceremony: Indigenous Research Methods (2008) and its idea of relational accountability.",
     "concepts": []
   },
   {
@@ -2769,6 +3107,14 @@
     "concepts": []
   },
   {
+    "id": "steven-talmy",
+    "name": "Steven Talmy",
+    "knownFor": "Critical ethnographic research on ESL in high schools and the argument that research interviews are social practices to be analysed as such.",
+    "concepts": [],
+    "manoaAlum": true,
+    "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies (2005)."
+  },
+  {
     "id": "steven-thorne",
     "name": "Steven Thorne",
     "knownFor": "Sociocultural approaches to second language development and research on language learning in digital settings.",
@@ -2817,6 +3163,12 @@
     "concepts": []
   },
   {
+    "id": "sylviane-granger",
+    "name": "Sylviane Granger",
+    "knownFor": "Founding learner corpus research, including the International Corpus of Learner English and Contrastive Interlanguage Analysis.",
+    "concepts": []
+  },
+  {
     "id": "tammy-gregersen",
     "name": "Tammy Gregersen",
     "knownFor": "Research on language anxiety and individual differences, and with Peter MacIntyre, positive psychology in language learning.",
@@ -2826,6 +3178,12 @@
     "id": "tanja-kupisch",
     "name": "Tanja Kupisch",
     "knownFor": "Research on heritage speakers and early bilingual acquisition, including arguments against the term incomplete acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "tatsuya-nakata",
+    "name": "Tatsuya Nakata",
+    "knownFor": "Research on flashcard learning, spacing and retrieval practice in second language vocabulary learning.",
     "concepts": []
   },
   {
@@ -2937,6 +3295,36 @@
     "name": "Tracy Terrell",
     "years": "1943–1991",
     "knownFor": "With Stephen Krashen, the Natural Approach, which puts comprehensible input and a low-anxiety classroom first.",
+    "concepts": []
+  },
+  {
+    "id": "trude-heift",
+    "name": "Trude Heift",
+    "knownFor": "Intelligent computer-assisted language learning and automated error feedback, including the book Errors and Intelligence in Computer-Assisted Language Learning (2007) with Mathias Schulze.",
+    "concepts": []
+  },
+  {
+    "id": "ursula-stickler",
+    "name": "Ursula Stickler",
+    "knownFor": "Research on online language teaching and, with Regine Hampel, a model of the skills online language tutors need (2005).",
+    "concepts": []
+  },
+  {
+    "id": "vicki-plano-clark",
+    "name": "Vicki Plano Clark",
+    "knownFor": "With John Creswell, a widely used typology and textbook on designing and conducting mixed methods research.",
+    "concepts": []
+  },
+  {
+    "id": "victoria-clarke",
+    "name": "Victoria Clarke",
+    "knownFor": "With Virginia Braun, the widely used six-phase approach to thematic analysis in qualitative research (2006).",
+    "concepts": []
+  },
+  {
+    "id": "virginia-braun",
+    "name": "Virginia Braun",
+    "knownFor": "With Victoria Clarke, the widely used six-phase approach to thematic analysis in qualitative research (2006).",
     "concepts": []
   },
   {
