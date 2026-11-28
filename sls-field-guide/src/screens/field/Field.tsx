@@ -68,7 +68,7 @@ export function Field() {
             </div>
           </div>
 
-          <div class="field-map">
+          <div class="field-map ui-split">
             {blocks.map((b) => (
               <StrandBlock key={b.strand.id} strand={b.strand} progress={b.progress} marks={b.marks} />
             ))}

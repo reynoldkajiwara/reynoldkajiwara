@@ -239,6 +239,52 @@ html {
   }
 }
 
+/*
+ * ── Mid widths: an open book-style foldable, a small tablet, a phone on its side ──
+ * From 37.5rem (600px) up to the 60rem rail the bottom tab bar stays, the page column is centered,
+ * and screens with natural pairs lay them side by side. Those layouts carry .ui-split, so the fold
+ * rules in shell.css can find them. Lists marked .ui-split become two columns of rows here.
+ * Nothing in here knows about a device: only widths (and, in shell.css, reported viewport segments).
+ */
+:root {
+  --split-gap: var(--sp-7);   /* the gap between the two columns; on a reported fold it is the fold */
+}
+
+@media (min-width: 37.5rem) and (max-width: 59.99rem) {
+  .ui-page {
+    margin-inline: auto;
+    padding-block: var(--sp-6) var(--sp-8);
+  }
+
+  /* One task at a time: the question or the step sits at a reading measure, centered. */
+  .shell--focus .ui-page {
+    max-width: calc(var(--w-measure) + 4rem);
+  }
+
+  ul.ui-split,
+  ol.ui-split,
+  dl.ui-split {
+    display: grid;
+    grid-template-columns: var(--split-a, minmax(0, 1fr)) minmax(0, 1fr);
+    column-gap: var(--split-gap);
+    align-content: start;
+  }
+
+  /* Rows keep their rules: the top rule moves from the list onto the first row of each column. */
+  .ui-rows.ui-split {
+    border-top: 0;
+  }
+
+  .ui-rows.ui-split > li:nth-child(-n + 2) {
+    border-top: var(--rule) solid var(--line);
+  }
+
+  dl.ui-split {
+    max-width: none;
+    row-gap: var(--sp-3);
+  }
+}
+
 /* ── Strand scoping: put data-strand on any element, then use --s, --s-ink, --s-wash inside it ── */
 
 [data-strand="learning"] { --s: var(--strand-learning); --s-ink: var(--strand-learning-ink); --s-wash: var(--strand-learning-wash); }

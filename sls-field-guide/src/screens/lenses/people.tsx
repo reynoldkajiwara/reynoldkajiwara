@@ -161,7 +161,7 @@ export function People() {
               action={<Button onClick={clear}>Show everyone</Button>}
             />
           ) : q.length > 0 ? (
-            <ul class="ui-rows">
+            <ul class="ui-rows ui-split">
               {shown.map((e) => (
                 <li key={e.person.id}>
                   <PersonRow person={e.person} />
@@ -176,7 +176,7 @@ export function People() {
                     <h2 class="lens-sticky__title">{g.letter}</h2>
                     <span class="lens-sticky__note">{plural(g.entries.length, 'person', 'people')}</span>
                   </div>
-                  <ul class="lens-rows">
+                  <ul class="lens-rows ui-split">
                     {g.entries.map((e) => (
                       <li key={e.person.id}>
                         <PersonRow person={e.person} />

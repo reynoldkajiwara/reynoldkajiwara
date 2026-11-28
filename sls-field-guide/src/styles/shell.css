@@ -411,3 +411,87 @@
   height: var(--rule);
   background: var(--line);
 }
+
+/*
+ * ── A reported fold: two side-by-side viewport segments ──
+ * Progressive enhancement. Where the browser reports `horizontal-viewport-segments: 2` (and the
+ * env(viewport-segment-*) values), the gap between the two columns of every .ui-split layout is laid
+ * exactly over the fold, and nothing else straddles it: one-column pages keep to the first segment,
+ * the tab bar leaves the fold empty, the phone chrome is used at any width. Where nothing is reported
+ * (today, every browser on an iPhone as far as we know), the mid layout's generous center gap is the
+ * fallback. No script, no device detection.
+ */
+@media (horizontal-viewport-segments: 2) {
+  :root {
+    --fold-start: env(viewport-segment-right 0 0, 50vw);
+    --fold-end: env(viewport-segment-left 1 0, 50vw);
+    --split-gap: calc(var(--fold-end) - var(--fold-start) + 2 * var(--sp-5));
+    /* The first column ends a gutter before the fold. The page starts at its left gutter. */
+    --split-a: calc(var(--fold-start) - max(16px, env(safe-area-inset-left, 0px)) - var(--sp-5));
+  }
+
+  /* Phone chrome at every width: a rail would put the page's columns off the fold. */
+  .shell-rail {
+    display: none !important;
+  }
+
+  .shell--full .shell-top {
+    display: flex !important;
+  }
+
+  .shell--full .shell-tabbar {
+    display: block !important;
+  }
+
+  .shell .shell-main {
+    margin-left: 0;
+  }
+
+  .shell--full .shell-main {
+    padding-bottom: calc(var(--h-tabbar) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .shell--full {
+    --toast-lift: calc(var(--h-tabbar) + var(--sp-3));
+  }
+
+  /* Pages with a two-column layout span both segments; every other page keeps to the first. */
+  .ui-page:has(.ui-split) {
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  .ui-page:not(:has(.ui-split)) {
+    max-width: var(--fold-start);
+    margin-inline: 0;
+  }
+
+  .ui-split {
+    display: grid !important;
+    grid-template-columns: var(--split-a) minmax(0, 1fr) !important;
+    justify-content: start !important;
+    column-gap: var(--split-gap) !important;
+  }
+
+  /* Tabs: three on the first segment, two on the second, none over the fold. */
+  .shell-tabbar__list {
+    grid-template-columns:
+      repeat(3, calc((var(--fold-start) - max(16px, env(safe-area-inset-left, 0px))) / 3))
+      calc(var(--fold-end) - var(--fold-start))
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .shell-tab:nth-child(4) {
+    grid-column: 5;
+  }
+
+  /* The focus bar and the masthead keep their text and controls on the first segment. */
+  .shell-focusbar__inner {
+    max-width: var(--fold-start);
+    margin-inline: 0;
+  }
+
+  .shell-top__status {
+    max-width: calc(var(--fold-start) - 8rem);
+  }
+}

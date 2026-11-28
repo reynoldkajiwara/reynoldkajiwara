@@ -9,6 +9,7 @@
  *
  * Publish page.html with app.js and content.json beside it.
  */
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -71,6 +72,51 @@ const shellCss = /\.boot\b/.test(css)
     'padding-right:max(16px,env(safe-area-inset-right,0px));text-align:center}' +
     '.boot-name{margin:0;font-size:2rem;line-height:1.2}.boot-note{margin:.5rem 0 0}';
 
+// ── the installable web app: plain site only, never the artifact ──
+// Theme colors come from the tokens (page paper, light and dark), so the status bar matches the page.
+const tokens = readFileSync(join(ROOT, 'src', 'styles', 'tokens.css'), 'utf8');
+const lightBlock = tokens.slice(tokens.indexOf(':root {'), tokens.indexOf('\n@media'));
+const darkBlock = tokens.slice(tokens.indexOf(':root[data-theme="dark"]'));
+const tokenIn = (block, name) => new RegExp(`--${name}:\\s*(#[0-9A-Fa-f]{3,8})`).exec(block)?.[1];
+const PAPER_LIGHT = tokenIn(lightBlock, 'surface-page');
+const PAPER_DARK = tokenIn(darkBlock, 'surface-page');
+if (!PAPER_LIGHT || !PAPER_DARK) fail('could not read --surface-page (light and dark) from src/styles/tokens.css.');
+
+const pwaFiles = ['sw.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-512-maskable.png', 'icons/favicon-32.png'];
+for (const f of pwaFiles) {
+  if (!existsSync(join(DIST, f))) fail(`dist/${f} is missing. It comes from public/ (icons: scripts/make-icons.mjs).`);
+}
+// The manifest's colors follow the tokens.
+const manifest = JSON.parse(readFileSync(join(DIST, 'manifest.webmanifest'), 'utf8'));
+manifest.background_color = PAPER_LIGHT;
+manifest.theme_color = PAPER_LIGHT;
+manifest.name = APP_TITLE;
+manifest.short_name = APP_NAME;
+writeFileSync(join(DIST, 'manifest.webmanifest'), JSON.stringify(manifest, null, 2) + '\n');
+
+// The service worker's cache is named for this build: the content version plus a hash of the code.
+const contentVersion = String(JSON.parse(readFileSync(join(DIST, 'content.json'), 'utf8')).version ?? 'dev').replace(/[^\w.-]/g, '');
+const codeHash = createHash('sha256').update(js).update(css).digest('hex').slice(0, 10);
+const SW_VERSION = `${contentVersion}-${codeHash}`;
+const sw = readFileSync(join(DIST, 'sw.js'), 'utf8');
+if (!sw.includes('__AO_VERSION__')) fail('dist/sw.js has no __AO_VERSION__ placeholder to stamp.');
+writeFileSync(join(DIST, 'sw.js'), sw.replace(/__AO_VERSION__/g, SW_VERSION));
+
+// Home Screen tags. <meta name="ao-standalone"> is what lets the app register the service worker:
+// it is written into index.html only, so the artifact page never registers one (hosting contract).
+const pwaHead = [
+  `<meta name="ao-standalone" content="${SW_VERSION}">`,
+  `<meta name="apple-mobile-web-app-capable" content="yes">`,
+  `<meta name="mobile-web-app-capable" content="yes">`,
+  `<meta name="apple-mobile-web-app-title" content="${esc(APP_NAME)}">`,
+  `<meta name="apple-mobile-web-app-status-bar-style" content="default">`,
+  `<meta name="theme-color" media="(prefers-color-scheme: light)" content="${PAPER_LIGHT}">`,
+  `<meta name="theme-color" media="(prefers-color-scheme: dark)" content="${PAPER_DARK}">`,
+  `<link rel="manifest" href="manifest.webmanifest">`,
+  `<link rel="apple-touch-icon" href="icons/icon-180.png">`,
+  `<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">`,
+].join('\n');
+
 // ── dist/index.html: a complete standalone document ──
 const indexHtml = `<!doctype html>
 <html lang="en">
@@ -78,6 +124,7 @@ const indexHtml = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(APP_TITLE)}</title>
+${pwaHead}
 ${fontLinks.join('\n')}
 <link rel="stylesheet" href="app.css">${shellCss ? `\n<style>${shellCss}\n</style>` : ''}
 <script defer src="app.js"></script>
@@ -104,6 +151,9 @@ ${inlineCss}
 // The fragment must stay a fragment, whatever the stylesheet or shell turn into later.
 const forbidden = /<!doctype|<html[\s>]|<head[\s>]|<body[\s>]|<\/html>|<\/head>|<\/body>/i.exec(pageHtml);
 if (forbidden) fail(`page.html would contain "${forbidden[0]}", which the artifact host does not allow in a page.`);
+// The artifact page is not an installable app: no manifest, no service worker, no Home Screen tags.
+const pwaLeak = /rel=["']?manifest|serviceWorker|sw\.js|ao-standalone|apple-mobile-web-app|apple-touch-icon/i.exec(pageHtml);
+if (pwaLeak) fail(`page.html would contain "${pwaLeak[0]}"; Home Screen and offline support belong to index.html only.`);
 if (!pageHtml.startsWith(`<title>${esc(APP_TITLE)}</title>`)) fail('page.html must start with the title.');
 if ((pageHtml.match(/<style>/g) ?? []).length !== 1 || (pageHtml.match(/<\/style>/g) ?? []).length !== 1) {
   fail('page.html must contain exactly one style block.');
@@ -115,5 +165,5 @@ writeFileSync(join(DIST, 'page.html'), pageHtml);
 const kb = (f) => `${(statSync(join(DIST, f)).size / 1024).toFixed(1)} KB`;
 console.log(
   `build-pages: index.html ${kb('index.html')}, page.html ${kb('page.html')} ` +
-    `(with app.js ${kb('app.js')}, content.json ${kb('content.json')}); ${fontStylesheets.length} font stylesheet link(s).`,
+    `(with app.js ${kb('app.js')}, content.json ${kb('content.json')}); ${fontStylesheets.length} font stylesheet link(s); sw ${SW_VERSION}.`,
 );
