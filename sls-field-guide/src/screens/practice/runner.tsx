@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
 import { content } from '../../lib/content';
 import type { Session } from '../../lib/contract';
 import { back, go, href } from '../../lib/router';
-import { answer, current, end, session, skip } from '../../lib/session';
+import { answer, current, drop, end, pruneMissing, session, skip } from '../../lib/session';
 import { state } from '../../lib/store';
 import { Button, Chip, ItemPlayer, Page, PageHeader, StrandMark, toast, useFocusBar } from '../../ui';
 import type { ItemResult } from '../../ui';
@@ -38,7 +38,9 @@ export function SessionRunner() {
   };
 
   const onDone = (r: ItemResult) => {
-    answer(r);
+    // An item the player could not show is passed over: no answer is recorded for it.
+    if (r.skipped) drop();
+    else answer(r);
     const after = session.peek();
     if (after && after.queue.length === 0) finish(after);
   };
@@ -59,6 +61,7 @@ export function SessionRunner() {
   useEffect(() => {
     if (summary || flags.current.leaving || flags.current.finished) return;
     if (s && s.queue.length === 0 && s.done.length > 0) finish(s);
+    else if (s && !item && s.queue.length > 0) pruneMissing();
     else if (s && !item) end();
     else if (!s) go('practice', undefined, { replace: true });
   }, [s, summary, item]);

@@ -39,6 +39,7 @@ export { focusBar, useFocusBar } from './focus-state';
 export type { FocusBarState } from './focus-state';
 
 export { ItemPlayer } from './ItemPlayer';
+export { ScreenBoundary } from './ScreenBoundary';
 export type { ItemPlayerProps, ItemResult } from './ItemPlayer';
 export { ConfidenceCheck } from './ConfidenceCheck';
 export type { ConfidenceCheckProps } from './ConfidenceCheck';

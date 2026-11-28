@@ -24,12 +24,34 @@ set in `tests/fixtures/content`. To force the fixture set: `node scripts/build-c
     npm run validate   # checks every content file against the rules
     npm run contrast   # checks every color pair in tokens.css, light and dark
     npm run e2e        # route smoke test in a real browser, against dist/
+    npm run e2e:mutations  # breaks content.json in a dozen ways and checks the app still stands
 
 `npm run e2e` builds nothing, so run `npm run build` first. It needs Playwright with Chromium
 (`npm i -D playwright && npx playwright install chromium` if it is not already on the machine).
 It opens every route at phone and desktop size, in light and dark, and prints a pass or fail table.
 It checks for console errors, exactly one h1, no sideways scroll, nothing hidden under the tab bar,
 and a not-found state for unknown ids. Options: `--only today,field`, `--shots <folder>`, `--verbose`.
+
+## Malformed content
+
+The build scripts refuse bad content, but the app does not rely on that. Three layers keep one bad
+record from breaking the whole guide:
+
+1. **Cleaned at load.** `sanitizeContent()` in `src/lib/sanitize.ts` reads `content.json` before
+   anything is indexed. A record that lacks what its page cannot do without (an id, the text of its
+   heading, a known strand, a question shape the player knows) is left out. A record with only a
+   broken list or optional field is kept, with that field fixed. Links to records that are gone are
+   removed. What was left out is listed once in the browser console as a warning. If no strands or
+   no concepts survive, the app shows its usual "did not load" page with "Try again".
+2. **A safety net per page.** If a page still fails while drawing, that page alone is replaced by
+   "This page hit a problem", with "Try again" and "Go to Today". Navigation, the close button in
+   focus mode, and everything saved are untouched, and the next page starts fresh.
+3. **A safety net per question.** A question the player cannot show becomes "This question could not
+   be shown" with Continue. It counts as skipped, never as a wrong answer, and a practice session
+   passes over questions that no longer exist.
+
+`npm run e2e:mutations` proves all three against a built `dist/`. It uses a test-only switch,
+`window.__AO_TEST_THROW__`, described in `src/app.tsx`, which nothing sets in normal use.
 
 ## Build it
 

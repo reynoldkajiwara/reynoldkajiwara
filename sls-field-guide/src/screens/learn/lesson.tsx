@@ -27,6 +27,8 @@ interface CheckResult {
   id: string;
   correct: boolean | 'partial';
   secs: number;
+  /** The question could not be shown; nothing was recorded for it. */
+  skipped?: boolean;
 }
 
 const autoMarked = (i: Item) => i.type !== 'recall';
@@ -157,8 +159,8 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
 
   const onCheckAnswer = (item: Item, r: ItemResult) => {
     if (results.some((x) => x.id === item.id)) return;
-    recordAnswer(item.id, { grade: r.grade ?? gradeFor(r.correct, r.sure), correct: r.correct, sure: r.sure, secs: r.secs });
-    const all = [...results, { id: item.id, correct: r.correct, secs: r.secs }];
+    if (!r.skipped) recordAnswer(item.id, { grade: r.grade ?? gradeFor(r.correct, r.sure), correct: r.correct, sure: r.sure, secs: r.secs });
+    const all = [...results, r.skipped ? { id: item.id, correct: false, secs: 0, skipped: true } : { id: item.id, correct: r.correct, secs: r.secs }];
     setResults(all);
     if (all.length >= check.length) completeCheck(all);
   };
@@ -278,8 +280,8 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
             <ul class="ui-rows learn-results">
               {results.map((r) => (
                 <li key={r.id} class="learn-result">
-                  <span class="learn-result__prompt">{ix.itemById[r.id]?.prompt.replace(/_{3,}/g, '…')}</span>
-                  {r.correct === true ? <Tag tone="right">right</Tag> : r.correct === 'partial' ? <Tag tone="caution">partly</Tag> : <Tag>back sooner</Tag>}
+                  <span class="learn-result__prompt">{String(ix.itemById[r.id]?.prompt ?? '').replace(/_{3,}/g, '…')}</span>
+                  {r.skipped ? <Tag>not shown</Tag> : r.correct === true ? <Tag tone="right">right</Tag> : r.correct === 'partial' ? <Tag tone="caution">partly</Tag> : <Tag>back sooner</Tag>}
                 </li>
               ))}
             </ul>

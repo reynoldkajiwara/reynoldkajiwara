@@ -268,6 +268,28 @@ export function skip(): void {
   session.value = { ...s, queue: [...s.queue.slice(1), s.queue[0]] };
 }
 
+/**
+ * Take the current item out of this session without recording an answer: for an item the player
+ * could not show. It does not come back, and the session's total shrinks by one.
+ */
+export function drop(): void {
+  const s = session.peek();
+  if (!s || s.queue.length === 0) return;
+  const item = s.queue[0];
+  const queue = s.queue.slice(1).filter((id) => id !== item);
+  session.value = { ...s, queue, total: Math.max(s.done.length, s.total - (s.queue.length - queue.length)) };
+}
+
+/** Take out every queued item that is not in the content (gone since the session started, or left out at load). */
+export function pruneMissing(): void {
+  const s = session.peek();
+  const ix = content.peek();
+  if (!s || !ix) return;
+  const queue = s.queue.filter((id) => Boolean(ix.itemById[id]));
+  if (queue.length === s.queue.length) return;
+  session.value = { ...s, queue, total: Math.max(s.done.length, s.total - (s.queue.length - queue.length)) };
+}
+
 export function end(): void {
   session.value = null;
 }
@@ -295,12 +317,15 @@ function readStored(ix: ContentIndex): Session | null {
   if (!isRecord(x) || !KINDS.includes(x.kind as SessionKind) || typeof x.label !== 'string') return null;
   if (!Array.isArray(x.queue) || !Array.isArray(x.done) || x.queue.length === 0) return null;
   if (typeof x.startedAt !== 'number' || !(env.now() - x.startedAt < STALE_MS)) return null;
-  // Content can change between visits. A session that refers to items that are gone is dropped whole.
+  // Content can change between visits, and a malformed item is left out at load. Items that are
+  // gone are skipped; a session with nothing left to ask is not resumed.
   const known = (id: unknown): id is string => typeof id === 'string' && Boolean(ix.itemById[id]);
-  if (!x.queue.every(known)) return null;
+  const queue = x.queue.filter(known);
+  if (queue.length === 0) return null;
   const done: SessionResult[] = [];
   for (const d of x.done) {
-    if (!isRecord(d) || !known(d.item) || !GRADES.includes(d.grade as Grade)) return null;
+    if (!isRecord(d) || !GRADES.includes(d.grade as Grade)) return null;
+    if (!known(d.item)) continue;
     const correct = d.correct === 'partial' ? 'partial' : d.correct === true;
     const entry: SessionResult = { item: d.item, correct, grade: d.grade as Grade, secs: typeof d.secs === 'number' ? d.secs : 0 };
     if (typeof d.sure === 'boolean') entry.sure = d.sure;
@@ -309,9 +334,9 @@ function readStored(ix: ContentIndex): Session | null {
   return {
     kind: x.kind as SessionKind,
     label: x.label,
-    queue: x.queue,
+    queue,
     done,
-    total: done.length + x.queue.length,
+    total: done.length + queue.length,
     startedAt: x.startedAt,
   };
 }

@@ -309,12 +309,28 @@ describe('resuming after a reload', () => {
     expect(reload()).toBeNull();
   });
 
-  it('drops a mirrored session whose items no longer exist', () => {
+  it('skips mirrored items that no longer exist, and drops a session with none left', () => {
     sess.startConcept('validity');
     const stored = JSON.parse(tab.getItem(SESSION_KEY)!);
     tab.setItem(SESSION_KEY, JSON.stringify({ ...stored, queue: [...stored.queue, 'removed-concept--1'] }));
+    const back = reload()!;
+    expect(back.queue).toEqual(stored.queue);
+    expect(back.total).toBe(stored.queue.length);
+    tab.setItem(SESSION_KEY, JSON.stringify({ ...stored, queue: ['removed-concept--1'] }));
     expect(reload()).toBeNull();
     expect(tab.getItem(SESSION_KEY)).toBeNull();
+  });
+
+  it('drop() takes the current item out without recording it', () => {
+    sess.startConcept('validity');
+    const before = sess.session.value!;
+    const answered = Object.keys(store.state.value.cards).length;
+    sess.drop();
+    const after = sess.session.value!;
+    expect(after.queue).toEqual(before.queue.slice(1));
+    expect(after.total).toBe(before.total - 1);
+    expect(after.done).toEqual([]);
+    expect(Object.keys(store.state.value.cards).length).toBe(answered);
   });
 
   it('drops a mirrored session that is stale or unreadable', () => {
