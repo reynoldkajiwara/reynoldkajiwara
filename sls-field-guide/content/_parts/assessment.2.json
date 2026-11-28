@@ -1,0 +1,682 @@
+{
+  "concepts": [
+    {
+      "id": "performance-assessment",
+      "strand": "assessment",
+      "title": "Performance and Task-Based Assessment",
+      "tier": "core",
+      "order": 11,
+      "gist": "Performance assessment judges learners by having them do something with the language, such as an interview or an email, instead of answering questions about it.",
+      "explain": [
+        "A multiple-choice grammar test shows what a learner knows about a language. A performance assessment asks the learner to use it: give a short presentation, write an email to a landlord, take part in an interview. Trained raters then judge the performance against a rating scale. The approach grew alongside communicative teaching, on the reasoning that if the goal is communication, the test should look like communication.",
+        "Tim McNamara drew a useful line between two senses. In the strong sense, the question is whether the task got done by real-world standards: did the nurse explain the medication clearly enough? In the weak sense, the task is just a way to draw out a sample of language, which is then rated for qualities like fluency and accuracy. Task-based language assessment, developed by John Norris and colleagues, leans toward the strong sense and pairs naturally with task-based teaching.",
+        "The costs are real. Performances take time to collect and score, raters disagree, and a learner who handles one task may stumble on another. That last point fuels a live debate. Some researchers, such as Lyle Bachman, argue that scores must be read as evidence of an underlying ability, or they mean little beyond the one task. Others reply that predicting success on the tasks people actually face is the point. Most testing programs now sample several tasks and train raters carefully."
+      ],
+      "example": "A hospital needs to know whether internationally trained nurses can work in English. Instead of a grammar test, candidates role-play explaining a new medication to a worried patient, played by a trained actor. Raters score each performance on a scale covering clarity, how the patient's questions were handled, and control of language. Each candidate does several role-plays, and two raters score each one, so that one unlucky task or one harsh rater does not decide the result.",
+      "whyItMatters": "Students meet performance assessment constantly: oral interviews, placement essays, teaching demonstrations, portfolio defenses. Knowing how it works lets you explain why these take longer to score, why a rubric and trained raters are involved, and why a speaking score says something a multiple-choice score cannot.",
+      "sayIt": "This test asks you to actually do something in the language, like a short interview. Trained people score it with a rubric, so the best preparation is practicing the real thing.",
+      "misconceptions": [
+        {
+          "myth": "Performance tests are subjective, so the scores cannot be trusted.",
+          "reality": "Human judgment is involved, but clear rating scales, rater training, and having two raters score each performance make scores consistent enough for serious decisions. The judgment is managed, not eliminated."
+        },
+        {
+          "myth": "If a test task looks like real life, the test must be valid.",
+          "reality": "Looking authentic is not enough. One task is a small sample, and performance varies from task to task. Validity depends on evidence that the scores support the decision being made."
+        }
+      ],
+      "terms": [
+        { "term": "task", "def": "An activity with a real communicative goal, such as booking an appointment, used to elicit language for scoring." },
+        { "term": "strong and weak performance assessment", "def": "McNamara's distinction between judging whether the real-world task was accomplished (strong) and using the task only to elicit language to be rated (weak)." },
+        { "term": "generalizability", "def": "How far a score on one task or occasion tells you how the person would do on others." }
+      ],
+      "people": ["Tim McNamara", "John Norris", "James Dean Brown", "Thom Hudson", "Lyle Bachman"],
+      "sources": [
+        { "cite": "McNamara, T. F. (1996). Measuring second language performance. Longman.", "year": 1996, "kind": "book" },
+        { "cite": "Norris, J. M., Brown, J. D., Hudson, T., & Yoshioka, J. (1998). Designing second language performance assessments (Technical Report No. 18). University of Hawaiʻi, Second Language Teaching & Curriculum Center.", "year": 1998, "kind": "report" },
+        { "cite": "Norris, J. M. (2016). Current uses for task-based language assessment. Annual Review of Applied Linguistics, 36, 230–244.", "year": 2016, "kind": "article", "url": "https://doi.org/10.1017/s0267190516000027" },
+        { "cite": "Bachman, L. F. (2002). Some reflections on task-based language performance assessment. Language Testing, 19(4), 453–476.", "year": 2002, "kind": "article", "url": "https://doi.org/10.1191/0265532202lt240oa" }
+      ],
+      "prereqs": ["construct-definition", "communicative-competence"],
+      "related": ["task-based-language-teaching", "rubrics-holistic-vs-analytic", "rater-effects-and-rater-training", "discrete-point-vs-integrative-testing"],
+      "hawaii": "James Dean Brown and Thom Hudson, both emeritus faculty in Second Language Studies at the University of Hawaiʻi at Mānoa, and John Norris, who earned his PhD in the department, co-authored Designing Second Language Performance Assessments (1998), published by the university's Second Language Teaching & Curriculum Center.",
+      "confidence": "high"
+    },
+    {
+      "id": "rubrics-holistic-vs-analytic",
+      "strand": "assessment",
+      "title": "Rating Scales: Holistic and Analytic Rubrics",
+      "tier": "core",
+      "order": 15,
+      "gist": "A holistic rubric gives one overall score for a piece of speaking or writing; an analytic rubric scores several criteria separately, trading speed for diagnostic detail.",
+      "explain": [
+        "When people score an essay or a speaking sample, they need a shared description of what each score level looks like. That description is a rating scale, or rubric. A holistic rubric asks for one score based on an overall impression. An analytic rubric breaks the judgment into criteria and asks for a score on each. A well-known early example, the ESL Composition Profile, scores content, organization, vocabulary, language use and mechanics.",
+        "Each choice has a price. Holistic scoring is fast, which matters when thousands of placement essays are waiting, and it resembles how readers actually respond to a text. But a single 4 hides whether the writer has strong ideas and shaky grammar or the reverse, an uneven profile common among second language writers. Analytic scoring shows that profile and gives students feedback they can use. It takes longer, and raters often let one strong impression color every criterion.",
+        "Sara Cushing Weigle weighs the two against a test's purpose and concludes that neither is better in general. Liz Hamp-Lyons has been more critical of holistic scoring for second language writers, because of those uneven profiles. A quick placement decision may need only one dependable number. A writing course that wants to guide revision needs the detail. Whatever the type, a rubric states what its designers think good writing or speaking is, so its wording deserves scrutiny, and raters need training with sample performances to apply it the same way."
+      ],
+      "example": "Two instructors read the same placement essay. Using a holistic six-point scale, each reads it once and gives a 4, in about two minutes. Using an analytic rubric, they give it 5 for content, 4 for organization and 2 for language use. The holistic 4 places the student in a course. The analytic profile tells the teacher of that course that this writer has plenty to say and needs help with sentence-level grammar.",
+      "whyItMatters": "Students ask what a score means and how to improve it. If you know whether a rubric is holistic or analytic, you know what the score can tell them. It also helps when a program designs its own placement essay or capstone rubric and has to choose between speed and detail.",
+      "sayIt": "One overall score tells you where you stand. Separate scores for content, organization and language tell you what to work on. Ask your instructor for the rubric before you write, not after.",
+      "misconceptions": [
+        {
+          "myth": "Analytic rubrics are always more accurate because they have more scores.",
+          "reality": "More scores are not automatically more precise. Raters often give similar marks across criteria because of one overall impression, the halo effect. The gain is in feedback, and only when raters are trained to treat criteria separately."
+        },
+        {
+          "myth": "A rubric makes scoring objective.",
+          "reality": "A rubric makes judgment more consistent and more open to inspection. Raters still interpret its wording, which is why programs train them with scored sample papers and check their agreement."
+        }
+      ],
+      "terms": [
+        { "term": "descriptor", "def": "The wording that says what performance at a given score level looks like." },
+        { "term": "halo effect", "def": "A rater's overall impression spilling over into the scores for every separate criterion." },
+        { "term": "primary trait scoring", "def": "Scoring a response only on how well it does the one thing the task asked for, such as persuading a reader." },
+        { "term": "benchmark samples", "def": "Sample performances with agreed scores, used to train raters and keep them aligned." }
+      ],
+      "people": ["Sara Cushing Weigle", "Liz Hamp-Lyons"],
+      "sources": [
+        { "cite": "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.", "year": 2002, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511732997" },
+        { "cite": "Hamp-Lyons, L. (1991). Scoring procedures for ESL contexts. In L. Hamp-Lyons (Ed.), Assessing second language writing in academic contexts. Ablex.", "year": 1991, "kind": "chapter" },
+        { "cite": "Jacobs, H. L., Zinkgraf, S. A., Wormuth, D. R., Hartfiel, V. F., & Hughey, J. B. (1981). Testing ESL composition: A practical approach. Newbury House.", "year": 1981, "kind": "book" },
+        { "cite": "Hamp-Lyons, L. (1995). Rating nonnative writing: The trouble with holistic scoring. TESOL Quarterly, 29(4).", "year": 1995, "kind": "article", "url": "https://doi.org/10.2307/3588173" }
+      ],
+      "prereqs": ["performance-assessment"],
+      "related": ["rater-effects-and-rater-training", "reliability", "teaching-writing-approaches", "formative-vs-summative-assessment"],
+      "confidence": "high"
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr",
+      "strand": "assessment",
+      "title": "Proficiency Frameworks: ACTFL, CEFR and ILR",
+      "tier": "core",
+      "order": 18,
+      "gist": "Proficiency frameworks describe what people can do with a language at successive levels, whatever course or textbook they used, so that results can be compared across programs.",
+      "explain": [
+        "A grade of A in Japanese 202 says how a student did in one course. A proficiency level tries to say what the student can do in the world. Three scales dominate. The US government's Interagency Language Roundtable (ILR) scale runs from 0 to 5 and grew out of the need to rate diplomats and other government staff. ACTFL adapted it for schools and colleges, with major levels from Novice through Intermediate, Advanced and Superior to Distinguished.",
+        "Europe's Common European Framework of Reference (CEFR) has six levels, from A1 and A2 (basic user) through B1 and B2 (independent user) to C1 and C2 (proficient user). It is built from can-do statements, for example that a B1 user can deal with most situations likely to come up while traveling. Brian North led the research that placed those descriptors on a common scale. A 2020 companion volume updated the framework and removed references to the native speaker from its descriptors.",
+        "The frameworks give teachers, employers and test makers a shared vocabulary, and their influence on curricula and textbooks is enormous. Researchers add a caution. The levels were built largely from the judgments of experienced teachers and testers, not from studies tracking how learners actually develop, so critics such as Glenn Fulcher and Jan Hulstijn warn against reading them as a map of acquisition. Matching one scale to another is also approximate. A level is a useful summary, not a law of nature."
+      ],
+      "example": "A student finishes four semesters of Spanish with good grades and applies for a summer job that asks for Advanced speaking on the ACTFL scale. She takes the Oral Proficiency Interview, a structured conversation with a certified tester, and is rated Intermediate Mid. Nothing went wrong. Her grades reported how well she met course goals. The rating reports that she handles everyday exchanges in sentences but cannot yet narrate and describe in connected paragraphs across past, present and future, which Advanced requires.",
+      "whyItMatters": "Job ads, teacher licensure rules, study abroad programs and graduate admissions quote these levels. Being able to put 'B2' or 'Advanced Low' into plain language, and to explain why course grades and proficiency levels are different things, is everyday advising and career work.",
+      "sayIt": "Your grade says how you did in the course. A proficiency level says what you can do with the language outside it. Employers usually ask about the second one, so it is worth getting rated.",
+      "misconceptions": [
+        {
+          "myth": "Each year of study moves you up one level.",
+          "reality": "The levels are not equal steps. Each higher level takes much more time than the one before, and progress depends on the language, the learner and the amount of real use. Seat time does not convert neatly into a level."
+        },
+        {
+          "myth": "The levels show the natural stages every learner passes through.",
+          "reality": "They describe what users can do, as judged by experienced teachers and testers. They were not derived from research following learners over time, and real learners often have uneven profiles, for example stronger reading than speaking."
+        }
+      ],
+      "terms": [
+        { "term": "can-do statement", "def": "A description of something a language user at a given level is able to do, such as order a meal or follow a lecture." },
+        { "term": "Oral Proficiency Interview (OPI)", "def": "ACTFL's structured conversation with a certified tester, used to assign a speaking level." },
+        { "term": "CEFR", "def": "The Council of Europe's six-level framework, A1 to C2, for describing language ability." },
+        { "term": "ILR scale", "def": "The US government's 0 to 5 scale for rating the language ability of its employees." }
+      ],
+      "people": ["Brian North", "Glenn Fulcher", "Jan Hulstijn"],
+      "sources": [
+        { "cite": "Council of Europe. (2001). Common European Framework of Reference for Languages: Learning, teaching, assessment. Cambridge University Press.", "year": 2001, "kind": "book" },
+        { "cite": "American Council on the Teaching of Foreign Languages. (2012). ACTFL proficiency guidelines 2012. ACTFL.", "year": 2012, "kind": "report" },
+        { "cite": "Fulcher, G. (2004). Deluded by artifices? The Common European Framework and harmonization. Language Assessment Quarterly, 1(4), 253–266.", "year": 2004, "kind": "article", "url": "https://doi.org/10.1207/s15434311laq0104_4" },
+        { "cite": "Hulstijn, J. H. (2007). The shaky ground beneath the CEFR: Quantitative and qualitative dimensions of language proficiency. The Modern Language Journal, 91(4), 663–667.", "year": 2007, "kind": "article", "url": "https://doi.org/10.1111/j.1540-4781.2007.00627_5.x" }
+      ],
+      "prereqs": ["norm-vs-criterion-referenced"],
+      "related": ["standard-setting-and-cut-scores", "standardized-proficiency-tests", "developmental-sequences", "native-speakerism"],
+      "confidence": "high"
+    },
+    {
+      "id": "standardized-proficiency-tests",
+      "strand": "assessment",
+      "title": "High-Stakes English Tests: TOEFL, IELTS and Duolingo",
+      "tier": "core",
+      "order": 19,
+      "gist": "TOEFL, IELTS and the Duolingo English Test all report English proficiency as a number, but they differ in what they measure, how, and how well that fits each decision.",
+      "explain": [
+        "Universities, employers and immigration authorities need a quick, comparable signal of English ability from applicants worldwide. Large-scale standardized tests supply it. The TOEFL iBT, from the testing organization ETS, was built around academic English and became known for integrated tasks, such as reading a passage, hearing a lecture, then writing about both. A January 2026 redesign shortened it, made parts adaptive and dropped that writing task. IELTS, co-owned by the British Council, IDP and Cambridge, has Academic and General Training versions and a live speaking interview with a human examiner.",
+        "The Duolingo English Test is newer and built differently. It is taken at home on a computer in about an hour, adapts its difficulty to the test taker, is scored by machine, and costs far less. Its use grew quickly when test centers closed during the COVID-19 pandemic. Reviewers in the field asked whether its short tasks covered enough of the extended listening, speaking and writing that university study demands. Duolingo has since added longer and more interactive tasks, and the debate continues.",
+        "So numbers that look alike rest on different choices. Each test has its own scale: IELTS reports bands up to 9, the Duolingo test runs from 10 to 160, and the TOEFL iBT reported totals up to 120 until a 2026 redesign moved it to bands from 1 to 6. Each institution sets its own minimum. Every score also carries measurement error, so landing just above or just below a cutoff is not a meaningful difference in ability."
+      ],
+      "example": "A graduate program lists minimum scores for all three tests, and two applicants clear the bar. One took IELTS and spoke face to face with an examiner. The other took the Duolingo test at her kitchen table, speaking to a laptop. Both scores are legitimate under the policy. But if the program needs teaching assistants who can lead discussion sections, it may want more evidence of live speaking than either number gives, such as an interview or a campus speaking test.",
+      "whyItMatters": "International applicants and their families treat these scores as verdicts. You can explain what a score does and does not show, why a school's minimum is a policy choice, and why a student who cleared it may still want language support in the first semester.",
+      "sayIt": "The score got you admitted. It was never meant to say you are done learning English. It is one snapshot from one kind of test, so use the support courses if lectures or writing feel hard.",
+      "misconceptions": [
+        {
+          "myth": "A score on one test converts exactly into a score on another.",
+          "reality": "Concordance tables are estimates published by the test makers. The tests use different tasks and measure somewhat different things, so two people with 'equivalent' scores can have quite different strengths."
+        },
+        {
+          "myth": "Meeting the minimum score means a student's English is good enough for any course.",
+          "reality": "A minimum is the lowest score an institution has decided to accept. Many students at or just above it still find heavy reading, fast seminars and long papers hard at first, and benefit from support."
+        }
+      ],
+      "terms": [
+        { "term": "integrated task", "def": "A test task that combines skills, for example reading and listening to sources and then writing about them." },
+        { "term": "computer-adaptive test", "def": "A test that chooses each next question based on how the test taker answered earlier ones." },
+        { "term": "remote proctoring", "def": "Supervising an at-home test through the test taker's camera, microphone and screen." },
+        { "term": "concordance table", "def": "A published table estimating which scores on two different tests are roughly comparable." }
+      ],
+      "sources": [
+        { "cite": "Chapelle, C. A., Enright, M. K., & Jamieson, J. M. (Eds.). (2008). Building a validity argument for the Test of English as a Foreign Language. Routledge.", "year": 2008, "kind": "book", "url": "https://doi.org/10.4324/9780203937891" },
+        { "cite": "Isbell, D. R., & Kremmel, B. (2020). Test review: Current options in at-home language proficiency tests for making high-stakes decisions. Language Testing, 37(4), 600–619.", "year": 2020, "kind": "article", "url": "https://doi.org/10.1177/0265532220943483" },
+        { "cite": "Wagner, E. (2020). Duolingo English Test, revised version July 2019. Language Assessment Quarterly, 17(3), 300–315.", "year": 2020, "kind": "article", "url": "https://doi.org/10.1080/15434303.2020.1771343" }
+      ],
+      "prereqs": ["test-purposes"],
+      "related": ["standard-setting-and-cut-scores", "automated-speaking-assessment", "washback", "argument-based-validation"],
+      "confidence": "high"
+    },
+    {
+      "id": "washback",
+      "strand": "assessment",
+      "title": "Washback and Test Impact",
+      "tier": "core",
+      "order": 20,
+      "gist": "Washback is the effect a test has on teaching and learning, helpful when preparing for it builds real ability and harmful when it narrows learning to test tricks.",
+      "explain": [
+        "Tests do not just measure learning. They steer it. When an important exam is coming, teachers adjust what they cover and students adjust what they study. Language testers call this washback (some writers say backwash). It is positive when the best way to prepare is to practice the real skill, as with a speaking test that pushes classes to spend time speaking. It is negative when preparation means drilling item formats and dropping whatever the test leaves out.",
+        "For years washback was assumed, not studied. In 1993 Charles Alderson and Dianne Wall asked whether it actually exists and called for classroom evidence. Their own study of a new national English exam in Sri Lanka found that the exam changed what teachers taught but hardly changed how they taught. Liying Cheng later found a similar pattern in Hong Kong. A test alone rarely reforms teaching. Teachers' beliefs, training and materials shape what the test ends up doing.",
+        "Impact is the wider term. It covers a test's effects beyond the classroom: on schools, publishers, hiring, immigration and what families spend on test preparation. Many testers, following Samuel Messick, count such consequences as part of judging whether a test is being used validly. Others prefer to keep validity for what scores mean and treat consequences as a separate question. Either way, test developers are now expected to anticipate washback and design for the positive kind."
+      ],
+      "example": "A country leaves speaking out of its university entrance exam in English because scoring speech for hundreds of thousands of students is expensive. In the final year of high school, teachers and students do the reasonable thing. They practice reading passages and grammar items and stop holding class discussions in English. Students arrive at university with high scores and little experience of speaking. Nobody behaved badly. The design of the test taught everyone what to value.",
+      "whyItMatters": "It explains why students arrive with strong test scores and uneven skills, and why some study for the test instead of the language. It also reminds a program that its own placement and exit tests send signals about what counts, intended or not.",
+      "sayIt": "Tests shape what people study. If your past exams never asked you to speak, it makes sense that speaking feels weaker. That is about what you practiced, not about your ability.",
+      "misconceptions": [
+        {
+          "myth": "Washback is always a bad thing, just teaching to the test.",
+          "reality": "Washback can be positive. If the test asks for real writing and speaking, preparing for it means writing and speaking. Arthur Hughes advised testers to test directly the abilities they want students to develop."
+        },
+        {
+          "myth": "Change the test and teaching will change with it.",
+          "reality": "Studies in Sri Lanka and Hong Kong found that new exams changed lesson content faster than teaching methods. Teachers need training, materials and reasons of their own before a test changes how they teach."
+        }
+      ],
+      "terms": [
+        { "term": "washback", "def": "The influence of a test on teaching and learning. Also called backwash." },
+        { "term": "impact", "def": "The wider effects of a test on individuals, institutions and society, beyond the classroom." },
+        { "term": "teaching to the test", "def": "Narrowing instruction to the content and formats that a test covers." }
+      ],
+      "people": ["Charles Alderson", "Dianne Wall", "Arthur Hughes", "Liying Cheng", "Kathleen Bailey", "Samuel Messick"],
+      "sources": [
+        { "cite": "Alderson, J. C., & Wall, D. (1993). Does washback exist? Applied Linguistics, 14(2), 115–129.", "year": 1993, "kind": "article", "url": "https://doi.org/10.1093/applin/14.2.115" },
+        { "cite": "Wall, D., & Alderson, J. C. (1993). Examining washback: The Sri Lankan Impact Study. Language Testing, 10(1), 41–69.", "year": 1993, "kind": "article", "url": "https://doi.org/10.1177/026553229301000103" },
+        { "cite": "Bailey, K. M. (1996). Working for washback: A review of the washback concept in language testing. Language Testing, 13(3), 257–279.", "year": 1996, "kind": "article", "url": "https://doi.org/10.1177/026553229601300303" },
+        { "cite": "Hughes, A. (2003). Testing for language teachers (2nd ed.). Cambridge University Press.", "year": 2003, "kind": "book" }
+      ],
+      "prereqs": ["validity"],
+      "related": ["critical-language-testing", "standardized-proficiency-tests", "language-curriculum-development", "test-usefulness-and-practicality"],
+      "confidence": "high"
+    },
+    {
+      "id": "test-fairness-and-bias",
+      "strand": "assessment",
+      "title": "Test Fairness, Bias and Accommodations",
+      "tier": "core",
+      "order": 24,
+      "gist": "A fair test gives every group a comparable chance to show the ability being measured, without unrelated barriers, and its scores are used equitably.",
+      "explain": [
+        "A test is biased when something other than the ability it targets systematically lowers the scores of one group. A listening passage about ice hockey can trip up strong listeners who have never seen the game. Different average scores between groups do not prove bias on their own, since groups can differ in real ability or in opportunity to learn. The question is whether people of equal ability have an equal chance on each item.",
+        "Testers check this in several ways. Review panels read items for content that could offend or advantage a group. A statistical procedure called differential item functioning (DIF) analysis flags items on which test takers matched for overall ability, but from different groups, perform differently. Flagged items are reviewed and may be dropped. Fairness also covers access: affordable fees, reachable test sites, familiar equipment and consistent administration.",
+        "Accommodations, such as extra time, large print or a screen reader, remove barriers for test takers with disabilities. The principle is to change the conditions without changing what is measured. Extra time is reasonable on a reading test unless reading speed is part of what the test is meant to measure.",
+        "Scholars draw the boundary of fairness in different places. Xiaoming Xi ties it to validity: scores should mean the same thing and support the same decisions for all relevant groups. Antony Kunnan's framework adds access, administration and social consequences. Tim McNamara and colleagues separate fairness, the technical quality of a test, from justice, whether the test should be used for that purpose at all. A language test for citizenship can be free of biased items and still be the wrong tool."
+      ],
+      "example": "A reading test for university admission includes a passage about tailgating before American football games. DIF analysis shows that international applicants score lower on its questions than domestic applicants with the same overall reading score. Reviewers conclude that the items reward familiarity with a US custom, not reading ability, and remove the passage. A passage on bird migration, where background knowledge is spread more evenly, shows no such gap and stays.",
+      "whyItMatters": "You are often the person a student asks about extra time, a quiet room, or a placement result that feels wrong. Understanding what fairness requires helps you route accommodation requests properly and take seriously a complaint that a test measured something besides language.",
+      "sayIt": "An accommodation does not make the test easier. It removes an obstacle that has nothing to do with what the test measures, so your score reflects your language ability. Let's get the request in early.",
+      "misconceptions": [
+        {
+          "myth": "If one group scores lower on average, the test is biased against that group.",
+          "reality": "A score gap is a reason to look, not proof. Bias means equally able people from different groups perform differently on an item for reasons unrelated to the ability measured. Gaps can also reflect unequal opportunity to learn."
+        },
+        {
+          "myth": "Treating everyone identically is what makes a test fair.",
+          "reality": "Identical conditions can be unfair. A test taker with low vision given standard print is being tested on eyesight as well as reading. Fairness means a comparable opportunity to show the ability, which sometimes requires different conditions."
+        }
+      ],
+      "terms": [
+        { "term": "differential item functioning (DIF)", "def": "When test takers of equal overall ability from different groups have different chances of answering an item correctly." },
+        { "term": "construct-irrelevant variance", "def": "Score differences caused by something other than the ability the test is meant to measure." },
+        { "term": "accommodation", "def": "A change in testing conditions, such as extra time, that removes a barrier without changing what is measured." },
+        { "term": "fairness review", "def": "A panel's check of test content for material that could offend or disadvantage a group." }
+      ],
+      "people": ["Antony Kunnan", "Tim McNamara", "Carsten Roever", "Xiaoming Xi"],
+      "sources": [
+        { "cite": "Kunnan, A. J. (2004). Test fairness. In M. Milanovic & C. Weir (Eds.), European language testing in a global context (pp. 27–48). Cambridge University Press.", "year": 2004, "kind": "chapter" },
+        { "cite": "Xi, X. (2010). How do we go about investigating test fairness? Language Testing, 27(2), 147–170.", "year": 2010, "kind": "article", "url": "https://doi.org/10.1177/0265532209349465" },
+        { "cite": "McNamara, T., & Roever, C. (2006). Language testing: The social dimension. Blackwell.", "year": 2006, "kind": "book" },
+        { "cite": "McNamara, T., & Ryan, K. (2011). Fairness versus justice in language testing: The place of English literacy in the Australian Citizenship Test. Language Assessment Quarterly, 8(2), 161–178.", "year": 2011, "kind": "article", "url": "https://doi.org/10.1080/15434303.2011.565438" }
+      ],
+      "prereqs": ["validity"],
+      "related": ["critical-language-testing", "item-analysis", "specific-learning-differences", "multilingual-assessment"],
+      "confidence": "high"
+    },
+    {
+      "id": "program-evaluation",
+      "strand": "assessment",
+      "title": "Language Program Evaluation",
+      "tier": "core",
+      "order": 27,
+      "gist": "Program evaluation is systematic inquiry into how well a language program works and for whom, done so that specific people can improve it or account for it.",
+      "explain": [
+        "A test asks how well a student is doing. An evaluation asks how well the program is doing: the curriculum, the teaching, the advising, the results. It draws on many kinds of information, such as student work, surveys, interviews, enrollment records and classroom observation. Evaluation done to improve a program while it runs is called formative. Evaluation done to judge its worth, often for a funder or an accreditor, is called summative.",
+        "Early language program evaluations tried to prove which teaching method was best by comparing test scores, and mostly came back inconclusive, because real classrooms differ in too many ways. The field shifted. Brian Lynch, James Dean Brown and others argued for studying how a program operates in its own context, using both numbers and qualitative evidence, and for asking why results come out as they do, not only whether scores rose.",
+        "The approach most associated with John Norris and colleagues is use-focused evaluation, adapted from what the evaluator Michael Quinn Patton called utilization-focused evaluation. It starts with people, not instruments. Who will use the findings? What do they need to know, and what will they do with the answer? Only then are questions and methods chosen. The reasoning is practical: reports nobody asked for sit on shelves, while faculty who helped frame the questions tend to act on the answers.",
+        "Evaluation is sometimes experienced as surveillance imposed from outside, and it can be exactly that. The use-focused reply is for programs to take ownership of it, so that it serves their own questions as well as accountability demands."
+      ],
+      "example": "A Japanese program notices that many students stop after the second year. The faculty decide who needs to know what: instructors want to know why students leave, and the chair must decide whether to change the third-year schedule. They survey current students, interview eight who left, and check enrollment records. The main reasons turn out to be a clash with required major courses and uncertainty about what advanced courses offer. The program moves one section and rewrites its course descriptions.",
+      "whyItMatters": "Program review, accreditation reports and assessment of learning outcomes all land on a coordinator's desk. Seeing them as evaluation with real users and real questions, instead of paperwork, is the difference between a report nobody reads and information that improves advising, scheduling and curriculum.",
+      "sayIt": "When we ask you to fill out an exit survey, we are not grading you. We are checking how well the program is serving students, and your answers go to the people who can change things.",
+      "misconceptions": [
+        {
+          "myth": "Evaluating a program means testing its students and averaging the scores.",
+          "reality": "Student results are one source of evidence. Evaluation also asks about curriculum, teaching, resources and student experience, and it uses surveys, interviews, documents and observation alongside test data to explain why results look the way they do."
+        },
+        {
+          "myth": "Evaluation is something done to a program by outsiders.",
+          "reality": "It can be external, and accountability reviews often are. But much useful evaluation is run by the people inside a program, who know which questions matter and are the ones able to act on the findings."
+        }
+      ],
+      "terms": [
+        { "term": "formative evaluation", "def": "Evaluation carried out to improve a program while it is running." },
+        { "term": "summative evaluation", "def": "Evaluation carried out to judge a program's overall worth, often for outside decision makers." },
+        { "term": "primary intended users", "def": "The specific people who will act on an evaluation's findings and whose questions should drive it." },
+        { "term": "stakeholders", "def": "Everyone with an interest in a program, including students, teachers, administrators and funders." }
+      ],
+      "people": ["John Norris", "Brian Lynch", "James Dean Brown", "Michael Quinn Patton"],
+      "sources": [
+        { "cite": "Patton, M. Q. (2008). Utilization-focused evaluation (4th ed.). Sage.", "year": 2008, "kind": "book" },
+        { "cite": "Norris, J. M., Davis, J. McE., Sinicrope, C., & Watanabe, Y. (Eds.). (2009). Toward useful program evaluation in college foreign language education. University of Hawaiʻi, National Foreign Language Resource Center.", "year": 2009, "kind": "book" },
+        { "cite": "Norris, J. M. (2016). Language program evaluation. The Modern Language Journal, 100(S1), 169–189.", "year": 2016, "kind": "article", "url": "https://doi.org/10.1111/modl.12307" }
+      ],
+      "prereqs": ["assessment-testing-evaluation"],
+      "related": ["student-learning-outcomes-assessment", "needs-analysis", "language-curriculum-development", "mixed-methods-research"],
+      "hawaii": "John Norris earned his PhD in Second Language Studies at the University of Hawaiʻi at Mānoa, and the university's National Foreign Language Resource Center published Toward Useful Program Evaluation in College Foreign Language Education (2009). The department lists program evaluation among the specialties of emeritus professor James Dean Brown.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "performance-assessment--1",
+      "concept": "performance-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague dismisses a role-play speaking test as 'just subjective'. Explain what testing programs do to make scores from human raters dependable.",
+      "answer": "They give raters a scale that describes each score level, train them on it, have more than one rater score each performance, and collect several tasks from each learner. Judgment is still involved, but it is managed so that one harsh rater or one unlucky task does not decide the result.",
+      "points": ["A rating scale with described levels", "Rater training", "More than one rater per performance", "Several tasks per learner"]
+    },
+    {
+      "id": "performance-assessment--2",
+      "concept": "performance-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A nursing board has candidates explain a medication to a simulated patient. Raters are told to judge only whether the patient would have understood and felt reassured, not grammar or vocabulary. In McNamara's terms, what is this?",
+      "choices": [
+        "Performance assessment in the weak sense, eliciting language to be rated",
+        "Performance assessment in the strong sense, judged by real-world success",
+        "Discrete-point testing, checking one element of language at a time",
+        "Norm-referenced testing, ranking the candidates against one another"
+      ],
+      "answer": 1,
+      "why": "In the strong sense, the criterion is whether the real-world task was accomplished. In the weak sense the task is only a vehicle for a language sample, which is then rated for qualities like accuracy. The trap is assuming every role-play test is the same kind of test."
+    },
+    {
+      "id": "performance-assessment--3",
+      "concept": "performance-assessment",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "If a learner does well on one realistic test task, we can safely assume they would do equally well on other real-world tasks.",
+      "answer": false,
+      "why": "Performance varies from task to task, and one task is a small sample. That is why programs use several tasks, and why researchers debate how far a task score can be generalized."
+    },
+    {
+      "id": "performance-assessment--4",
+      "concept": "performance-assessment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a task serves only to draw out a language sample that is then rated for qualities like fluency and accuracy, McNamara called it performance assessment in the ___ sense.",
+      "answers": ["weak"],
+      "why": "Weak does not mean worse. It means the task itself is not the criterion. In the strong sense, the question is whether the task was accomplished by real-world standards."
+    },
+    {
+      "id": "performance-assessment--5",
+      "concept": "performance-assessment",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each design feature of a performance test to the problem it addresses.",
+      "pairs": [
+        ["Several different tasks", "A learner's performance varies from one task to another"],
+        ["Two raters for each performance", "One rater may be harsher than another"],
+        ["A scale with described levels", "Raters need a shared picture of what each score means"]
+      ],
+      "why": "Each feature answers a different threat to dependable scores: too small a sample of tasks, differences between raters, and the lack of a common standard."
+    },
+    {
+      "id": "rubrics-holistic-vs-analytic--1",
+      "concept": "rubrics-holistic-vs-analytic",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A writing program must choose a rubric for two jobs: placing 900 new students in one week, and giving feedback in a composition course. What would you recommend for each, and why?",
+      "answer": "Holistic for placement: it is fast, and one dependable number is all the decision needs. Analytic for the course: separate scores for criteria such as content, organization and language show each writer's profile and tell them what to work on, which is worth the extra rating time.",
+      "points": ["Purpose decides, neither type is better in general", "Holistic is fast and enough for a single placement decision", "Analytic shows an uneven profile and supports feedback", "Analytic costs more rating time"]
+    },
+    {
+      "id": "rubrics-holistic-vs-analytic--2",
+      "concept": "rubrics-holistic-vs-analytic",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student receives a holistic 3 out of 6 on a placement essay and asks you what she should fix. Why can the score itself not answer her?",
+      "choices": [
+        "Holistic scores are always less consistent than analytic scores",
+        "Holistic scales rank students against each other, not a standard",
+        "One overall score does not show which aspects were strong or weak",
+        "A holistic scale judges only the main purpose of the writing task"
+      ],
+      "answer": 2,
+      "why": "A holistic score merges everything into one impression, so strong ideas with weak grammar and the reverse can earn the same 3. The fourth choice describes primary trait scoring, and the second confuses rubric type with norm-referencing."
+    },
+    {
+      "id": "rubrics-holistic-vs-analytic--3",
+      "concept": "rubrics-holistic-vs-analytic",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because an analytic rubric produces several scores, those scores can be taken as independent judgments of separate qualities.",
+      "answer": false,
+      "why": "Raters often let one overall impression color every criterion, the halo effect. Separate scores only carry separate information when raters are trained to judge each criterion on its own."
+    },
+    {
+      "id": "rubrics-holistic-vs-analytic--4",
+      "concept": "rubrics-holistic-vs-analytic",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each kind of scoring to what the rater produces.",
+      "pairs": [
+        ["Holistic", "One score for the overall impression"],
+        ["Analytic", "A separate score for each of several criteria"],
+        ["Primary trait", "One score for how well the response does what the task asked"]
+      ],
+      "why": "Holistic and primary trait scoring both give a single score, but for different things: overall quality versus success at the specific task. Analytic scoring is the one that yields a profile."
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr--1",
+      "concept": "proficiency-frameworks-actfl-cefr",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student with A grades through fourth-semester Korean is rated Intermediate on an ACTFL speaking interview and is upset. Explain why a grade and a proficiency rating can differ without either being wrong.",
+      "answer": "A grade reports how well she met the goals of particular courses. A proficiency level describes what she can do with the language in the world, independent of any course. The levels are also not equal steps, so reaching Advanced takes far more time and real use than four semesters usually provide.",
+      "points": ["Grades are tied to a course, levels are independent of any course", "A level describes what a person can do", "Levels are not equal steps and seat time does not convert neatly"]
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr--2",
+      "concept": "proficiency-frameworks-actfl-cefr",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student shows you a job ad from a company in Germany that asks for 'English at B2'. What is the best plain-language reading of that requirement?",
+      "choices": [
+        "A basic user who can manage simple and routine everyday exchanges",
+        "A proficient user who is at the very top level of the framework",
+        "Someone who has finished two full years of college language courses",
+        "An independent user, well past the basics but below the top two levels"
+      ],
+      "answer": 3,
+      "why": "On the CEFR, A levels are basic users, B levels are independent users and C levels are proficient users, so B2 is the upper independent level. The trap is the third choice: levels describe ability, not time spent in class."
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr--3",
+      "concept": "proficiency-frameworks-actfl-cefr",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The CEFR and ACTFL levels were derived from research that followed learners over time and recorded the stages they passed through.",
+      "answer": false,
+      "why": "The levels rest largely on the judgments of experienced teachers and testers about what users at each level can do. That is why critics warn against treating them as a map of how acquisition unfolds."
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr--4",
+      "concept": "proficiency-frameworks-actfl-cefr",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each framework to its scale.",
+      "pairs": [
+        ["ILR", "0 to 5, built to rate US government staff"],
+        ["ACTFL", "Novice to Distinguished, used in US schools and colleges"],
+        ["CEFR", "A1 to C2, built from can-do statements"]
+      ],
+      "why": "The ILR scale came first and ACTFL adapted it for education. The CEFR is the Council of Europe's separate six-level framework."
+    },
+    {
+      "id": "proficiency-frameworks-actfl-cefr--5",
+      "concept": "proficiency-frameworks-actfl-cefr",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the ACTFL major levels in order, from lowest to highest.",
+      "sequence": ["Novice", "Intermediate", "Advanced", "Superior", "Distinguished"],
+      "why": "The step that surprises people is Advanced. In everyday speech it sounds like the top, but two major levels sit above it."
+    },
+    {
+      "id": "standardized-proficiency-tests--1",
+      "concept": "standardized-proficiency-tests",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An applicant says her Duolingo English Test score 'equals' her friend's IELTS band because a conversion table says so. What should she understand about that claim?",
+      "answer": "Conversion tables are estimates published by the test makers. The tests use different tasks and measure somewhat different things, so equivalent scores can hide different strengths. Every score also carries measurement error, and each institution decides for itself which scores it accepts.",
+      "points": ["Concordance tables are approximations", "The tests differ in tasks and in what they measure", "Scores carry measurement error", "Each institution sets its own minimums"]
+    },
+    {
+      "id": "standardized-proficiency-tests--2",
+      "concept": "standardized-proficiency-tests",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A department wants evidence that incoming teaching assistants can handle live, unscripted discussion with students. Which feature of a test's design speaks most directly to that need?",
+      "choices": [
+        "A live speaking interview conducted by a human examiner",
+        "A computer-adaptive format that adjusts question difficulty",
+        "A short at-home sitting supervised by remote proctoring",
+        "A total score that is reported on a wider numerical scale"
+      ],
+      "answer": 0,
+      "why": "The decision is about interactive speaking, so the relevant evidence is a task that involves interactive speaking. Adaptivity, delivery and the width of the score scale are about efficiency and reporting, not about what is measured."
+    },
+    {
+      "id": "standardized-proficiency-tests--3",
+      "concept": "standardized-proficiency-tests",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "An applicant who scores just above a university's minimum has clearly demonstrated stronger English than one who scores just below it.",
+      "answer": false,
+      "why": "Every score carries measurement error, so a small gap around a cutoff is not a meaningful difference in ability. The cutoff is a policy line the institution has drawn."
+    },
+    {
+      "id": "standardized-proficiency-tests--4",
+      "concept": "standardized-proficiency-tests",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each test to a feature that sets it apart.",
+      "pairs": [
+        ["TOEFL iBT", "Built around academic English by the testing organization ETS"],
+        ["IELTS", "Academic and General Training versions, with a live interview"],
+        ["Duolingo English Test", "Designed to be taken at home in about an hour, scored by machine"]
+      ],
+      "why": "The three tests answer the same question for admissions offices, but with different designs. Those design choices are what sit behind the number."
+    },
+    {
+      "id": "standardized-proficiency-tests--5",
+      "concept": "standardized-proficiency-tests",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What concern did reviewers in language testing raise about using the Duolingo English Test for university admission?",
+      "choices": [
+        "Its human examiners were giving inconsistent speaking scores",
+        "It was offered only at test centers, which limited access",
+        "Its short tasks covered little of the extended language use study requires",
+        "Its scores were reported on a scale that universities could not read"
+      ],
+      "answer": 2,
+      "why": "The worry was about coverage of the construct: short, machine-scored tasks may not sample the long listening, speaking and writing that university work demands. The first two choices describe the opposite of the test's design, which is at home and machine-scored."
+    },
+    {
+      "id": "washback--1",
+      "concept": "washback",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A ministry replaces its grammar-based English exam with one that includes writing tasks, expecting classroom teaching to become communicative. Based on washback research, what would you predict, and why?",
+      "answer": "Lesson content will probably shift toward what the new exam covers, but teaching methods will change much less. Studies in Sri Lanka and Hong Kong found exactly that. A test alone rarely reforms teaching, because teachers' beliefs, training and materials shape how they respond to it.",
+      "points": ["Content changes faster than methods", "Evidence from Sri Lanka and Hong Kong", "Teacher beliefs, training and materials mediate the effect"]
+    },
+    {
+      "id": "washback--2",
+      "concept": "washback",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A language school's exit exam is entirely multiple-choice reading. Over two years, teachers quietly drop speaking activities from the final term. What is the best description of what happened?",
+      "choices": [
+        "Positive washback, because teaching came into line with the test",
+        "Negative washback, because the test narrowed what was taught",
+        "Test bias, because some groups of students were disadvantaged",
+        "Low reliability, because the exam results became inconsistent"
+      ],
+      "answer": 1,
+      "why": "Washback is negative when preparing for the test means dropping skills the test leaves out. Alignment alone is not positive washback: it is positive only when preparing for the test builds the real ability."
+    },
+    {
+      "id": "washback--3",
+      "concept": "washback",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Washback is, by definition, a harmful effect of testing on teaching.",
+      "answer": false,
+      "why": "Washback is any effect of a test on teaching and learning. It is positive when the best preparation is practicing the real skill, and negative when it narrows learning to test formats."
+    },
+    {
+      "id": "washback--4",
+      "concept": "washback",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The wider effects of a test on institutions and society, beyond the classroom, are called test ___.",
+      "answers": ["impact", "impacts"],
+      "why": "Washback is the effect on teaching and learning. Impact is the broader term, covering schools, publishers, hiring, immigration and families."
+    },
+    {
+      "id": "washback--5",
+      "concept": "washback",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which design choice is most likely to produce positive washback for speaking?",
+      "choices": [
+        "Testing pronunciation rules with multiple-choice questions",
+        "Keeping the test format secret until the day of the exam",
+        "Reporting results as ranks instead of described levels",
+        "Testing speaking directly, so that preparing means speaking"
+      ],
+      "answer": 3,
+      "why": "This is Hughes's advice: test directly the abilities you want students to develop. An indirect test of speaking invites students to study the indirect format instead of speaking."
+    },
+    {
+      "id": "test-fairness-and-bias--1",
+      "concept": "test-fairness-and-bias",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two groups of students get different average scores on a listening test, and a colleague says this proves the test is biased. How do you respond?",
+      "answer": "A gap is a reason to investigate, not proof. Groups can differ in real ability or in opportunity to learn. Bias means that people of equal ability from different groups perform differently for reasons unrelated to what the test measures, which is what DIF analysis and content review are designed to detect.",
+      "points": ["A score gap alone is not bias", "Bias is unequal performance at equal ability for irrelevant reasons", "DIF analysis matches test takers on overall ability", "Gaps can reflect ability or opportunity to learn"]
+    },
+    {
+      "id": "test-fairness-and-bias--2",
+      "concept": "test-fairness-and-bias",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student with dyslexia asks for extra time on a reading placement test. Under what condition is granting it consistent with fair testing?",
+      "choices": [
+        "When the student's earlier scores were lower than expected",
+        "When every other student is offered the same extra time",
+        "When reading speed is not part of what the test measures",
+        "When the test is being used only for low-stakes decisions"
+      ],
+      "answer": 2,
+      "why": "An accommodation changes the conditions without changing what is measured. If speed is not part of the construct, extra time removes an irrelevant barrier. The second choice reflects the myth that fairness means identical treatment."
+    },
+    {
+      "id": "test-fairness-and-bias--3",
+      "concept": "test-fairness-and-bias",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A test whose items show no statistical bias can still be used unjustly.",
+      "answer": true,
+      "why": "McNamara and colleagues separate fairness, the technical quality of the test, from justice, whether it should be used for that purpose at all. A technically clean test can still be the wrong tool for a decision."
+    },
+    {
+      "id": "test-fairness-and-bias--4",
+      "concept": "test-fairness-and-bias",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "When test takers matched for overall ability, but from different groups, perform differently on an item, the item shows differential item ___.",
+      "answers": ["functioning", "function"],
+      "why": "DIF is a statistical flag, not a verdict. A flagged item goes to reviewers, who decide whether the difference comes from something irrelevant to the ability being measured."
+    },
+    {
+      "id": "test-fairness-and-bias--5",
+      "concept": "test-fairness-and-bias",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each fairness practice to what it does.",
+      "pairs": [
+        ["Fairness review panel", "Reads items for content that may offend or advantage a group"],
+        ["DIF analysis", "Flags items where equally able groups perform differently"],
+        ["Accommodation", "Changes test conditions to remove an unrelated barrier"],
+        ["Access", "Keeps fees affordable and test sites reachable"]
+      ],
+      "why": "Review panels work by judgment and DIF by statistics, and they catch different problems. Accommodations and access concern who gets a real chance to take the test and show what they can do."
+    },
+    {
+      "id": "program-evaluation--1",
+      "concept": "program-evaluation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Your chair asks you to 'evaluate the undergraduate program' and says nothing more. In a use-focused approach, what do you ask before choosing any survey or data source?",
+      "answer": "Who will actually use the findings, what do they need to know, and what will they do with the answer? Only once the users and their decisions are clear do you choose the questions and the methods that can answer them.",
+      "points": ["Identify the primary intended users", "Find out what they need to know", "Find out what decisions or actions will follow", "Choose questions and methods last"]
+    },
+    {
+      "id": "program-evaluation--2",
+      "concept": "program-evaluation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A department spends a year collecting test scores and surveys and writes a long report. Nothing changes. What would a use-focused evaluator say was the main mistake?",
+      "choices": [
+        "Not starting from the people and decisions the findings were for",
+        "Relying on surveys when classroom observation is more valid",
+        "Failing to compare the program's students with a control group",
+        "Running the evaluation internally instead of hiring outsiders"
+      ],
+      "answer": 0,
+      "why": "Use-focused evaluation starts with intended users and what they will do with the answers. Data gathered without that tends to produce reports nobody acts on. The other choices are method preferences, and the last reflects the myth that evaluation must be external."
+    },
+    {
+      "id": "program-evaluation--3",
+      "concept": "program-evaluation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Early studies that compared teaching methods by students' test scores clearly showed which method was best.",
+      "answer": false,
+      "why": "They mostly came back inconclusive, because real classrooms differ in too many ways. That disappointment pushed the field toward studying how programs work in their own contexts and why."
+    },
+    {
+      "id": "program-evaluation--4",
+      "concept": "program-evaluation",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each kind of evaluation to its defining feature.",
+      "pairs": [
+        ["Formative evaluation", "Done to improve a program while it is running"],
+        ["Summative evaluation", "Done to judge a program's overall worth"],
+        ["Use-focused evaluation", "Designed around who will act on the findings"]
+      ],
+      "why": "Formative and summative name the purpose. Use-focused names a way of planning any evaluation, whichever purpose it serves."
+    }
+  ]
+}

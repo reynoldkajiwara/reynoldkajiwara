@@ -1,0 +1,654 @@
+{
+  "concepts": [
+    {
+      "id": "pedagogical-grammar-form-meaning-use",
+      "strand": "system",
+      "title": "Grammar in Three Dimensions: Form, Meaning, Use",
+      "aka": ["pedagogical grammar", "grammaring"],
+      "tier": "core",
+      "order": 14,
+      "gist": "Teaching a grammar structure means covering how it is formed, what it means, and when speakers choose it, and learners often struggle most with the last.",
+      "explain": [
+        "A pedagogical grammar is a description of a language written for teachers and learners, not for linguists. Diane Larsen-Freeman, working with Marianne Celce-Murcia, proposed that every structure be described along three dimensions. Form is how the structure is built and pronounced. Meaning is what it conveys. Use is when and why a speaker picks it over another structure that would mean nearly the same thing. She drew the three as wedges of a pie chart, each connected to the others.",
+        "The framework changes what counts as knowing grammar. A learner who can form the passive perfectly (\"The window was broken\") and knows what it means still has to learn when English speakers choose it: when the doer is unknown, obvious or beside the point. Larsen-Freeman calls the skill of using structures accurately, meaningfully and appropriately \"grammaring,\" to stress that grammar is something people do, not only something they know.",
+        "The practical advice is to ask which dimension is the real challenge for a given structure and a given group, and to spend class time there. For many structures that get taught again and again, the challenge is use, and drilling the form once more will not fix it. The framework is a planning tool for teachers more than a tested theory of learning, and the line between meaning and use can blur. It also leaves open whose usage counts as appropriate."
+      ],
+      "example": "An intermediate class has studied the present perfect three times. Everyone can produce \"I have seen that movie\" on a worksheet. In conversation they still say \"I have seen it yesterday,\" or avoid the tense entirely. The form (have plus past participle) is not the problem. What they have not worked out is the use: English picks the present perfect when the time is left unstated and the event still matters now, and switches to the simple past once a finished time is named.",
+      "whyItMatters": "It explains why a student can ace grammar tests and still sound off, and why a pedagogical grammar course is not a review of school rules. Future teachers learn to analyze a structure, find the hard part, and teach that. It also answers the student who asks, \"Didn't I already learn grammar?\"",
+      "sayIt": "Knowing a grammar point is three things: how to build it, what it means, and when to choose it. Most learners get stuck on the third, and that is what teachers learn to spot.",
+      "misconceptions": [
+        {
+          "myth": "If students can form a structure correctly, they have learned it.",
+          "reality": "Form is one dimension of three. Learners often produce a structure accurately in exercises and still do not know what sets it apart from its neighbors or when a speaker would choose it."
+        },
+        {
+          "myth": "Teaching grammar means explaining rules and then drilling them.",
+          "reality": "In this view grammar is a skill, so teaching targets whichever dimension is hard. That often means meaningful practice in which learners must choose between structures, not only fill in forms."
+        }
+      ],
+      "terms": [
+        { "term": "pedagogical grammar", "def": "A description of a language designed for teaching and learning, organized around what learners need and find difficult." },
+        { "term": "form", "def": "How a structure is built: its word order, endings, function words and pronunciation." },
+        { "term": "use", "def": "When and why a speaker chooses one structure over another with a similar meaning, given the context and the listener." },
+        { "term": "grammaring", "def": "Larsen-Freeman's term for grammar as a skill: using structures accurately, meaningfully and appropriately." }
+      ],
+      "people": ["Diane Larsen-Freeman", "Marianne Celce-Murcia"],
+      "sources": [
+        { "cite": "Celce-Murcia, M., & Larsen-Freeman, D. (1999). The grammar book: An ESL/EFL teacher's course (2nd ed.). Heinle & Heinle.", "year": 1999, "kind": "book" },
+        { "cite": "Larsen-Freeman, D. (2003). Teaching language: From grammar to grammaring. Heinle.", "year": 2003, "kind": "book" }
+      ],
+      "prereqs": ["descriptive-vs-prescriptive-grammar", "word-classes"],
+      "related": ["tense-aspect-and-modality", "spoken-and-written-grammar", "explicit-grammar-instruction", "focus-on-form"],
+      "confidence": "high"
+    },
+    {
+      "id": "word-knowledge",
+      "strand": "system",
+      "title": "What It Means to Know a Word",
+      "aka": ["vocabulary breadth and depth"],
+      "tier": "core",
+      "order": 16,
+      "gist": "Knowing a word means knowing its form, its meanings and its use, so how many words you know and how well you know them are different things.",
+      "explain": [
+        "Ask a learner whether they know the word \"commit\" and they may say yes because they can translate it. Paul Nation's widely used framework shows how much more there is. Knowing a word involves its form (how it sounds, how it is spelled, what parts it is made of), its meaning (the concept, its different senses, its associations) and its use (the grammar it takes, the words it keeps company with, and where it is appropriate).",
+        "Each of these can be known receptively, meaning you recognize it when you read or listen, or productively, meaning you can supply it when you speak or write. Receptive knowledge usually runs ahead. A learner may understand \"commit a crime\" long before producing it. Word knowledge also grows bit by bit across many encounters, so \"known\" and \"unknown\" are the two ends of a scale, not the two positions of a switch.",
+        "Researchers separate breadth, the number of words a person knows at least roughly, from depth, how well each one is known. Vocabulary size tests measure breadth, usually by checking that a learner can link a form to one meaning. Depth is harder to measure. Norbert Schmitt's review of the research concluded that the two go closely together for learners with small vocabularies and drift apart as vocabularies grow, with depth lagging behind. For teaching, meeting a word once on a list is a start, not the finish."
+      ],
+      "example": "A student knows that \"strong\" means powerful. She writes \"strong rain\" and \"a strong smoker.\" Both can be understood and both sound off, because English says \"heavy rain\" and \"a heavy smoker.\" She pronounces the word well and spells it correctly. On a vocabulary size test, \"strong\" counts as known. What she is missing sits in the use part of the word: which nouns it combines with. More reading and listening, plus some direct attention to word partners, will fill that in.",
+      "whyItMatters": "Students often judge their progress by how many flashcards they have cleared. This idea explains why a large word count can sit beside awkward writing, why wide reading matters, and why a vocabulary score on a placement test tells only part of the story.",
+      "sayIt": "Knowing a word is more than matching it to a translation. You also need how it sounds, which words go with it, and where it fits. That comes from meeting the word many times in real use.",
+      "misconceptions": [
+        {
+          "myth": "If you can translate a word, you know it.",
+          "reality": "A translation gives you one link between a form and a meaning. It does not give you the word's other senses, its grammar, its usual partners, or whether it is formal, casual or rude."
+        },
+        {
+          "myth": "A bigger vocabulary automatically means better speaking and writing.",
+          "reality": "Size tests mostly measure recognition. Using words well also depends on depth and on productive knowledge, which develop more slowly and need practice in actually using the words."
+        }
+      ],
+      "terms": [
+        { "term": "receptive knowledge", "def": "Knowing a word well enough to understand it when you read or hear it." },
+        { "term": "productive knowledge", "def": "Knowing a word well enough to call it up and use it correctly in your own speech or writing." },
+        { "term": "breadth", "def": "Vocabulary size: how many words a person knows at least at a basic level." },
+        { "term": "depth", "def": "How well a word is known: its senses, grammar, collocations, associations and appropriate contexts." }
+      ],
+      "people": ["Paul Nation", "Norbert Schmitt"],
+      "sources": [
+        { "cite": "Richards, J. C. (1976). The role of vocabulary teaching. TESOL Quarterly, 10(1), 77–89.", "year": 1976, "kind": "article", "url": "https://doi.org/10.2307/3585941" },
+        { "cite": "Nation, I. S. P. (2001). Learning vocabulary in another language. Cambridge University Press.", "year": 2001, "kind": "book", "url": "https://doi.org/10.1017/cbo9781139524759" },
+        { "cite": "Schmitt, N. (2014). Size and depth of vocabulary knowledge: What the research shows. Language Learning, 64(4), 913–951.", "year": 2014, "kind": "article", "url": "https://doi.org/10.1111/lang.12077" }
+      ],
+      "prereqs": ["morphemes-inflection-and-derivation"],
+      "related": ["word-frequency-and-lexical-coverage", "formulaic-language-and-collocation", "vocabulary-instruction", "incidental-intentional-learning"],
+      "confidence": "high"
+    },
+    {
+      "id": "formulaic-language-and-collocation",
+      "strand": "system",
+      "title": "Formulaic Language and Collocation",
+      "aka": ["chunks", "prefabricated language", "formulaic sequences"],
+      "tier": "core",
+      "order": 18,
+      "gist": "Fluent speakers rely on a huge stock of ready-made word combinations, which is why learner language can be fully grammatical and still sound unnatural.",
+      "explain": [
+        "Grammar allows far more sentences than people actually say. English speakers say \"I'm so sorry to keep you waiting\" and almost never \"I regret extremely that you were made to wait,\" though both follow the rules. Andrew Pawley and Frances Syder called this the puzzle of nativelike selection. Their answer was that fluent speakers know many thousands of ready-made sequences alongside the rules. Much of everyday language is remembered, not built fresh each time.",
+        "These sequences come in several kinds. Collocations are words that habitually go together, such as \"heavy rain\" or \"make a decision.\" Idioms have meanings you cannot work out from the parts, such as \"spill the beans.\" Lexical bundles are frequent strings like \"on the other hand.\" John Sinclair, working from large collections of real text called corpora, argued that speakers reach first for such semi-fixed chunks (he called this the idiom principle) and assemble word by word only when they must.",
+        "Alison Wray defines a formulaic sequence as one that appears to be stored and retrieved whole from memory. That saves processing effort, which helps explain fluent speech at normal speed. Adult learners, she argues, tend to break what they hear into single words and so miss which words belong together. Researchers still disagree about how to identify a formula and whether chunks are truly stored whole. Michael Lewis's Lexical Approach, which urged teaching chunks first, was influential but has been criticized for thin evidence."
+      ],
+      "example": "An advanced learner emails a professor: \"I want to do a question about the homework. I had a strong headache, so I could not make my homework on time. I am waiting for your answer.\" Every sentence can be understood and the grammar holds up. What marks it as learner language is the word partnerships. English speakers ask a question, have a bad headache, do their homework, and look forward to a reply. No grammar rule predicts these. They are learned as wholes.",
+      "whyItMatters": "It names the \"correct but odd\" feeling that students and instructors both notice, and it explains why advanced learners still gain from reading, listening and collecting phrases. It also underlies corpus tools, which show which words actually go together.",
+      "sayIt": "Sounding natural is less about grammar rules and more about knowing which words go together. Collect phrases, not only single words: \"make a decision,\" \"heavy traffic,\" \"I was wondering if.\"",
+      "misconceptions": [
+        {
+          "myth": "If a sentence is grammatically correct, it will sound natural.",
+          "reality": "Grammar permits many combinations that speakers never use. Naturalness depends on conventional word partnerships, which have to be picked up one by one through exposure and attention."
+        },
+        {
+          "myth": "Formulaic language just means idioms and proverbs.",
+          "reality": "Colorful idioms are a small part. Most formulaic language is plain: collocations, polite routines, and frequent bundles such as \"I don't know if\" or \"at the end of the.\""
+        }
+      ],
+      "terms": [
+        { "term": "collocation", "def": "A pair or group of words that habitually occur together, such as \"heavy rain\" or \"make a decision.\"" },
+        { "term": "formulaic sequence", "def": "A string of words that appears to be stored and retrieved from memory as a single unit." },
+        { "term": "lexical bundle", "def": "A very frequent recurring string of words, such as \"on the other hand\" or \"as a result of.\"" },
+        { "term": "idiom principle", "def": "Sinclair's claim that speakers draw first on semi-fixed phrases and build word by word only when needed." }
+      ],
+      "people": ["Andrew Pawley", "Frances Syder", "John Sinclair", "Alison Wray", "Michael Lewis"],
+      "sources": [
+        { "cite": "Pawley, A., & Syder, F. H. (1983). Two puzzles for linguistic theory: Nativelike selection and nativelike fluency. In J. C. Richards & R. W. Schmidt (Eds.), Language and communication (pp. 191–226). Longman.", "year": 1983, "kind": "chapter" },
+        { "cite": "Sinclair, J. (1991). Corpus, concordance, collocation. Oxford University Press.", "year": 1991, "kind": "book" },
+        { "cite": "Wray, A. (2002). Formulaic language and the lexicon. Cambridge University Press.", "year": 2002, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511519772" }
+      ],
+      "prereqs": ["word-knowledge"],
+      "related": ["construction-grammar", "usage-based-approaches", "corpus-basics", "teaching-speaking-caf"],
+      "confidence": "high"
+    },
+    {
+      "id": "speech-acts",
+      "strand": "system",
+      "title": "Speech Acts: Doing Things with Words",
+      "aka": ["speech act theory"],
+      "tier": "core",
+      "order": 21,
+      "gist": "When people talk they perform actions such as requesting, apologizing or refusing, and what a sentence literally says is often not the action it carries out.",
+      "explain": [
+        "The philosopher J. L. Austin pointed out that many utterances do not describe the world. They change it. \"I apologize,\" \"I promise to be there\" and \"You're hired\" are actions performed by speaking. He then widened the point: every utterance does something. He separated the words said (the locutionary act), what the speaker is doing in saying them (the illocutionary act, or force), and the effect on the listener (the perlocutionary act).",
+        "John Searle built on this. He sorted speech acts into five families: assertives, which state how things are; directives, which try to get the listener to do something; commissives, which commit the speaker; expressives, which convey feelings, as thanks and apologies do; and declarations, which change a situation by being said. He also described indirect speech acts. \"Can you pass the salt?\" has the form of a question about ability and the force of a request.",
+        "Indirectness is where language learners get caught, because the link between form and force is a matter of convention and differs across languages and communities. Critics, notably anthropologists, argue that the theory was built on English examples and on a picture of a lone speaker with private intentions, which fits some cultures better than others. Researchers who study recorded conversation add that actions are worked out across several turns. The core insight has held: to understand talk, ask what it is doing."
+      ],
+      "example": "A supervisor walks past an open window and says to a new employee, \"It's a bit cold in here, isn't it?\" Literally this is a remark about the temperature with a tag asking for agreement. A newcomer who answers \"Yes, it is\" and keeps typing has understood the sentence and missed the act. The supervisor was asking for the window to be closed. Nothing in the grammar says so. The listener has to read the situation and know the convention.",
+      "whyItMatters": "Much of an advisor's day is speech acts: requests, refusals, advice, apologies. Students from different backgrounds may phrase these in ways that sound blunt or vague without meaning to. The concept is also the foundation of pragmatics, so it is worth being able to explain in one breath.",
+      "sayIt": "Every time we speak we are doing something: asking, refusing, thanking. The words do not always match the action. \"Can you open the door?\" is not a question about your ability.",
+      "misconceptions": [
+        {
+          "myth": "The meaning of a sentence is what its words literally say.",
+          "reality": "Literal meaning is only the starting point. Listeners work out what the speaker is doing from context and convention, which is why one sentence can be a question, a request or a complaint."
+        },
+        {
+          "myth": "Being indirect means being unclear or evasive.",
+          "reality": "Conventional indirectness is often the normal, polite way to perform an act. \"Could you send me the form?\" is perfectly clear to anyone who knows the convention."
+        }
+      ],
+      "terms": [
+        { "term": "performative", "def": "An utterance that performs an action by being said, such as \"I promise\" or \"I resign.\"" },
+        { "term": "illocutionary force", "def": "What a speaker is doing in saying something: requesting, warning, promising, apologizing and so on." },
+        { "term": "indirect speech act", "def": "An act performed by way of another, as when a question about ability (\"Can you...?\") works as a request." },
+        { "term": "directive", "def": "A speech act that tries to get the listener to do something, such as a request, an order or a suggestion." }
+      ],
+      "people": ["J. L. Austin", "John Searle"],
+      "sources": [
+        { "cite": "Austin, J. L. (1962). How to do things with words. Oxford University Press.", "year": 1962, "kind": "book" },
+        { "cite": "Searle, J. R. (1969). Speech acts: An essay in the philosophy of language. Cambridge University Press.", "year": 1969, "kind": "book" },
+        { "cite": "Searle, J. R. (1976). A classification of illocutionary acts. Language in Society, 5(1), 1–23.", "year": 1976, "kind": "article", "url": "https://doi.org/10.1017/s0047404500006837" },
+        { "cite": "Yule, G. (1996). Pragmatics. Oxford University Press.", "year": 1996, "kind": "book" }
+      ],
+      "related": ["implicature-and-the-cooperative-principle", "politeness-and-face", "l2-pragmatics-and-pragmatic-failure", "communicative-competence"],
+      "confidence": "high"
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure",
+      "strand": "system",
+      "title": "Second Language Pragmatics and Pragmatic Failure",
+      "aka": ["interlanguage pragmatics", "L2 pragmatics"],
+      "tier": "core",
+      "order": 24,
+      "gist": "Learners need both the language for doing things with words and the social sense of when to use it, and mistakes in the second get heard as rudeness.",
+      "explain": [
+        "Pragmatics is the study of how people use language in context to get things done and manage relationships. Second language pragmatics asks how learners come to do this in a new language. Jenny Thomas, building on Geoffrey Leech, drew a distinction that still organizes the field. Pragmalinguistic knowledge is the linguistic toolkit: the phrases and grammar available for requesting, refusing or apologizing. Sociopragmatic knowledge is the social judgment: how much directness, deference or apology a given situation and relationship call for.",
+        "Pragmatic failure happens when a listener takes a meaning the speaker did not intend. Thomas observed that it is treated differently from a grammar mistake. A wrong verb ending marks someone as a learner. A request that is too direct, or thanks that seem too thin, marks them as rude, pushy or cold, and listeners rarely realize language is the cause. Such missteps can come from carrying over first-language norms, and they occur even among very advanced learners.",
+        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot."
+      ],
+      "example": "A new international graduate student emails a professor she has never met: \"Professor, I want to join your seminar. Send me the syllabus.\" Her grammar is flawless. The professor reads the message as demanding. The student already had \"Could you\" and \"I was wondering if\" in her toolkit. What she lacked was the sociopragmatic sense that a first request to a professor in this setting calls for them. Nobody had told her, and nothing in a grammar book would.",
+      "whyItMatters": "This concept can change how you read an email or an office visit. A student who seems abrupt may be translating politeness norms, not showing disrespect. It also matters for the job search: cover letters, interviews and follow-up emails are pragmatic performances, and they can be taught.",
+      "sayIt": "If your grammar is off, people think you are still learning. If your politeness is off, they think it is your personality. So it is worth learning how requests and refusals actually work here.",
+      "misconceptions": [
+        {
+          "myth": "Advanced grammar and vocabulary bring appropriate politeness along with them.",
+          "reality": "Grammatical and pragmatic development are partly separate. Highly proficient learners can still misjudge directness, and beginners with a few well-chosen routines can come across as gracious."
+        },
+        {
+          "myth": "The goal is for learners to behave exactly like native speakers.",
+          "reality": "Learners need to know the local conventions and how they will be heard. Whether to follow them is their choice, and many settings have no single native norm to copy."
+        }
+      ],
+      "terms": [
+        { "term": "pragmalinguistic knowledge", "def": "Knowing the language forms available for performing an act, such as the ways to phrase and soften a request." },
+        { "term": "sociopragmatic knowledge", "def": "Knowing what a situation and relationship call for: how direct, formal or apologetic to be, and with whom." },
+        { "term": "pragmatic failure", "def": "A breakdown in which a listener takes a meaning or attitude the speaker did not intend." },
+        { "term": "pragmatic transfer", "def": "Carrying the conventions of one language, such as how to refuse or thank, into another." }
+      ],
+      "people": ["Gabriele Kasper", "Jenny Thomas", "Geoffrey Leech", "Kenneth Rose", "Shoshana Blum-Kulka", "Naoko Taguchi"],
+      "sources": [
+        { "cite": "Thomas, J. (1983). Cross-cultural pragmatic failure. Applied Linguistics, 4(2), 91–112.", "year": 1983, "kind": "article", "url": "https://doi.org/10.1093/applin/4.2.91" },
+        { "cite": "Kasper, G., & Rose, K. R. (2002). Pragmatic development in a second language. Blackwell.", "year": 2002, "kind": "book" },
+        { "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.", "year": 2017, "kind": "book" }
+      ],
+      "prereqs": ["speech-acts"],
+      "related": ["politeness-and-face", "communicative-competence", "crosslinguistic-influence", "study-abroad-outcomes"],
+      "hawaii": "Gabriele Kasper, a retired professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for early work on speech act pragmatics. The university's National Foreign Language Resource Center publishes the Pragmatics & Language Learning series.",
+      "confidence": "high"
+    },
+    {
+      "id": "cohesion-and-coherence",
+      "strand": "system",
+      "title": "Cohesion and Coherence",
+      "tier": "core",
+      "order": 25,
+      "gist": "Cohesion is the visible wording that links sentences together, coherence is whether the text makes sense as a whole, and a text can have one without the other.",
+      "explain": [
+        "A text is more than a pile of correct sentences. M. A. K. Halliday and Ruqaiya Hasan described the resources English uses to tie sentences to one another, which they called cohesion. Reference points back with words like \"she\" or \"this.\" Substitution and ellipsis replace or drop what the reader can recover (\"Who called?\" \"Mele.\"). Conjunction signals logical links with words like \"however\" and \"so.\" Lexical cohesion repeats a word or uses related ones, such as \"dog,\" then \"puppy,\" then \"animal.\"",
+        "Coherence is different. It is the reader's or listener's sense that the text hangs together and has a point. It depends on the order of ideas, on shared background knowledge, and on the text doing what a text of its kind is expected to do. Henry Widdowson's well-known exchange shows coherence with no cohesive ties at all: \"That's the telephone.\" \"I'm in the bath.\" \"OK.\" We follow it because we recognize a request, an excuse and an acceptance.",
+        "The reverse also happens. A paragraph can be stitched together with pronouns and connectors and still go nowhere. That matters for teaching writing, because cohesive devices are easy to list and tempting to overteach. Studies of learner writing often find connectors such as \"moreover\" and \"on the other hand\" used heavily, or used where no such logical link exists. Cohesion helps a reader follow coherence that is already there. It cannot create it."
+      ],
+      "example": "A student writes: \"I moved to Honolulu last year. Moreover, Honolulu is on Oʻahu. On the other hand, Oʻahu has many beaches. Therefore, I like surfing.\" Each sentence repeats a word from the one before, and three of the four open with a connector. The paragraph is highly cohesive. It is not coherent, because the connectors promise an addition, a contrast and a conclusion that the ideas do not deliver. The writer needs a point and an order, not more linking words.",
+      "whyItMatters": "Instructors often write \"needs better flow\" on papers, and students respond by adding \"furthermore\" everywhere. Knowing the difference lets you point a student toward the right help: organize the ideas first, link them second. It is also basic vocabulary for any course on discourse or writing.",
+      "sayIt": "Linking words are like road signs. They help a reader follow a route that already exists. If the ideas are not in a sensible order, more signs will not help.",
+      "misconceptions": [
+        {
+          "myth": "Adding more transition words makes writing flow better.",
+          "reality": "Connectors only signal relationships that the ideas already have. Used where no such relationship exists, they mislead the reader and make the text harder to follow."
+        },
+        {
+          "myth": "Coherence is a property of the text alone.",
+          "reality": "Coherence is partly in the reader. A text that is perfectly clear to insiders who share the background can baffle someone who does not."
+        }
+      ],
+      "terms": [
+        { "term": "cohesion", "def": "The explicit links between parts of a text, made with pronouns, connectors, ellipsis and repeated or related words." },
+        { "term": "coherence", "def": "The quality of making sense as a whole to a reader or listener, given the context and what they already know." },
+        { "term": "ellipsis", "def": "Leaving out words that the listener or reader can recover from what came before." },
+        { "term": "lexical cohesion", "def": "Linking parts of a text by repeating a word or using related words, such as synonyms or members of the same set." }
+      ],
+      "people": ["M. A. K. Halliday", "Ruqaiya Hasan", "Henry Widdowson"],
+      "sources": [
+        { "cite": "Halliday, M. A. K., & Hasan, R. (1976). Cohesion in English. Longman.", "year": 1976, "kind": "book" },
+        { "cite": "Widdowson, H. G. (1978). Teaching language as communication. Oxford University Press.", "year": 1978, "kind": "book" },
+        { "cite": "Paltridge, B. (2012). Discourse analysis: An introduction (2nd ed.). Bloomsbury.", "year": 2012, "kind": "book", "url": "https://doi.org/10.5040/9781350934290" }
+      ],
+      "related": ["genre-and-register", "systemic-functional-linguistics", "teaching-writing-approaches"],
+      "confidence": "high"
+    },
+    {
+      "id": "genre-and-register",
+      "strand": "system",
+      "title": "Genre and Register",
+      "tier": "core",
+      "order": 27,
+      "gist": "A genre is a recognizable kind of text with a shared purpose and expected stages, a register is the language typical of a situation, and both can be taught.",
+      "explain": [
+        "People recognize a recipe, a eulogy or a cover letter within seconds. A genre is a type of text, spoken or written, that a community uses again and again for the same purpose and that has settled into conventional stages. John Swales showed this for research article introductions, which typically make three moves: establish the territory, point to a gap (the niche), and occupy it with the present study. J. R. Martin, working on school writing in Australia, defined genre as a staged, goal-oriented social process.",
+        "Register is about the language itself. It is the set of features typical of a situation: who is communicating, about what, and through what channel. Douglas Biber's corpus studies count features across many texts and show, for instance, that conversation is full of pronouns and short clauses while academic prose packs information into long noun phrases. Scholars use the two terms in somewhat different ways. A common shorthand is that genre describes the whole text and its structure, and register describes the wording that runs through it.",
+        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge."
+      ],
+      "example": "A senior drafts her first cover letter. It opens \"Hey, I saw your ad and I think this job would be awesome for me,\" then tells her life story in order. A career advisor shows her three real letters. Together they find the stages: name the position, match your experience to its needs, ask for an interview. They also notice the register: full sentences, no slang, confident but not chatty. Her second draft follows the genre, and she can explain why.",
+      "whyItMatters": "Advising and job-search work is genre teaching: personal statements, résumés, cover letters, interviews, emails to professors. Seeing these as genres with stages and a register makes them teachable. It also reframes a weak first draft as unfamiliarity with a convention, not as poor writing ability.",
+      "sayIt": "Every kind of writing has its own unwritten rules: what goes first, what tone to take. Nobody is born knowing them. Look at a few good examples, find the pattern, then make it yours.",
+      "misconceptions": [
+        {
+          "myth": "Writing is one general skill, so good writers can write anything well.",
+          "reality": "Skill in one genre does not transfer automatically. A strong essayist may write a poor lab report or grant proposal until someone shows them how that genre works."
+        },
+        {
+          "myth": "Formal language is correct and informal language is sloppy.",
+          "reality": "Registers fit situations. A text message written like a legal contract is as much a mismatch as a contract written like a text message. Competent speakers command several registers."
+        }
+      ],
+      "terms": [
+        { "term": "genre", "def": "A recognizable type of spoken or written text with a shared purpose and conventional stages, such as a cover letter or a job interview." },
+        { "term": "register", "def": "The kind of language typical of a situation, shaped by the topic, the relationship between participants, and the channel." },
+        { "term": "move", "def": "A stretch of text that does one job toward the genre's purpose, such as pointing out a gap in earlier research." },
+        { "term": "discourse community", "def": "A group that shares goals and the genres it uses to pursue them, such as researchers in one field." }
+      ],
+      "people": ["John Swales", "Douglas Biber", "J. R. Martin", "Ken Hyland"],
+      "sources": [
+        { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" },
+        { "cite": "Biber, D., & Conrad, S. (2009). Register, genre, and style. Cambridge University Press.", "year": 2009, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511814358" },
+        { "cite": "Hyland, K. (2004). Genre and second language writing. University of Michigan Press.", "year": 2004, "kind": "book", "url": "https://doi.org/10.3998/mpub.23927" }
+      ],
+      "prereqs": ["cohesion-and-coherence"],
+      "related": ["systemic-functional-linguistics", "english-for-specific-purposes", "teaching-writing-approaches", "language-variation"],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "pedagogical-grammar-form-meaning-use--1",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I can do every exercise on the passive, but my writing teacher says I use it in the wrong places.\" Using the three dimensions, explain what this student has and has not learned.",
+      "answer": "The student controls the form of the passive and very likely its meaning. What is missing is use: knowing when English speakers choose the passive, for example when the doer is unknown, obvious or unimportant. More form drills will not help. Practice should involve choosing between active and passive in context.",
+      "points": ["Form is under control, and probably meaning too", "The gap is use: when the passive is the better choice", "Teaching should target the dimension that is actually hard"]
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--2",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher notices that her students form phrasal verbs correctly and understand them, but write \"The committee put off the vote\" in formal reports where \"postponed\" would suit better. Which dimension should her next lesson target?",
+      "choices": [
+        "Form, because the particle may be sitting in the wrong position",
+        "Meaning, because students have mixed up two similar definitions",
+        "Use, because the issue is where the structure fits and where not",
+        "Spelling, because phrasal verbs are sometimes written as one word"
+      ],
+      "answer": 2,
+      "why": "The students build the phrasal verb correctly and know what it means. What they have not learned is that phrasal verbs lean informal, which is a matter of use. Reteaching form or meaning is the trap: it is familiar, and it would not touch the problem."
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--3",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the three-dimensional framework, a learner who produces a structure with no errors of form has mastered that structure.",
+      "answer": false,
+      "why": "Form is one of three dimensions. A learner can build a structure perfectly and still not know what it means in contrast to its neighbors or when a speaker would choose it."
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--4",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each fact about the English present perfect to the dimension it belongs to.",
+      "pairs": [
+        ["It is made with have plus a past participle", "Form"],
+        ["It connects a past event to the present moment", "Meaning"],
+        ["Speakers switch to the simple past once a finished time is named", "Use"]
+      ],
+      "why": "How a structure is built is form, what it conveys is meaning, and when a speaker picks it over a near neighbor is use. Use is the one most often skipped in teaching."
+    },
+    {
+      "id": "word-knowledge--1",
+      "concept": "word-knowledge",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A learner says she knows 3,000 English words because she has cleared them in a flashcard app that shows each English word and asks for its translation. What does she probably know about those words, and what might be missing?",
+      "answer": "She has a receptive link between the written form and one meaning for each word, which is breadth. She may not be able to produce the words, may not know their other senses or their pronunciation, and has had little chance to learn their use: collocations, grammar and register. That depth comes from meeting and using the words in context.",
+      "points": ["She has receptive form-meaning links: breadth", "Productive knowledge may lag behind", "Use (collocation, grammar, register) is not covered by translation", "Depth grows through many encounters in context"]
+    },
+    {
+      "id": "word-knowledge--2",
+      "concept": "word-knowledge",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student writes \"I did a big mistake\" and \"She said me the answer.\" He can define both \"mistake\" and \"say\" accurately and pronounces them well. Which aspect of his word knowledge is weakest?",
+      "choices": [
+        "Form: how the two words are spelled and pronounced in English",
+        "Meaning: the concepts that the two words actually refer to",
+        "Breadth: the total number of English words he can recognize",
+        "Use: the word partners and grammar patterns the words take"
+      ],
+      "answer": 3,
+      "why": "He knows what the words mean and how they sound. The errors are in use: English says \"make a mistake\" and \"told me\" or \"said to me.\" Breadth is the tempting wrong answer, but learning more words would not fix how these two behave."
+    },
+    {
+      "id": "word-knowledge--3",
+      "concept": "word-knowledge",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each thing a learner might know about the word \"advice\" to the right label.",
+      "pairs": [
+        ["It is stressed on the second syllable", "Form"],
+        ["It refers to an opinion about what someone should do", "Meaning"],
+        ["It is uncountable, so \"an advice\" is not said", "Use"],
+        ["She understands it in reading but never thinks of it when writing", "Receptive, not yet productive"]
+      ],
+      "why": "Sound and spelling are form, the concept is meaning, and grammatical behavior is use. The last pair is a different distinction: whether the knowledge works for understanding only or for production too."
+    },
+    {
+      "id": "word-knowledge--4",
+      "concept": "word-knowledge",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A vocabulary size test that asks learners to match words with short definitions is mainly a measure of depth of word knowledge.",
+      "answer": false,
+      "why": "It measures breadth: how many words a learner can link to a meaning. Depth is how well each word is known, including its senses, collocations and grammar, and it takes other kinds of tasks to see."
+    },
+    {
+      "id": "word-knowledge--5",
+      "concept": "word-knowledge",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Knowledge that lets you understand a word when you read or hear it, without yet being able to use it yourself, is called ___ knowledge.",
+      "answers": ["receptive", "passive"],
+      "why": "Receptive knowledge usually runs ahead of productive knowledge, which is why learners understand far more words than they use."
+    },
+    {
+      "id": "formulaic-language-and-collocation--1",
+      "concept": "formulaic-language-and-collocation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student's essay has no grammar errors, but her instructor says it \"does not sound like English.\" Using the idea of formulaic language, explain what is probably going on and what would help.",
+      "answer": "Grammar allows many combinations that speakers never use. She is probably building sentences word by word and choosing word partners that the rules permit but convention does not. What helps is exposure plus attention to chunks: noticing and collecting collocations and common phrases in reading and listening, and checking word partners in a dictionary or corpus.",
+      "points": ["Grammatical is not the same as conventional", "The issue is word combinations: collocations and set phrases", "Chunks are learned as wholes, not predicted by rules", "Remedy: notice and collect phrases from real language"]
+    },
+    {
+      "id": "formulaic-language-and-collocation--2",
+      "concept": "formulaic-language-and-collocation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner speaks accurately but slowly. He builds each sentence one word at a time and pauses inside phrases, as in \"as a ... matter ... of fact.\" Which explanation fits research on formulaic language best?",
+      "choices": [
+        "He checks every sentence against grammar rules, which blocks fluency",
+        "He has few stored chunks, so he must assemble everything from scratch",
+        "He is not yet developmentally ready for complex sentence structures",
+        "He fears making errors, so his willingness to speak has dropped off"
+      ],
+      "answer": 1,
+      "why": "Retrieving a chunk whole saves processing effort, which is a large part of fluent speech. Pausing inside a fixed phrase suggests it is not stored as a unit. The other choices describe the Monitor, developmental readiness and anxiety, none of which explains the breaks inside phrases."
+    },
+    {
+      "id": "formulaic-language-and-collocation--3",
+      "concept": "formulaic-language-and-collocation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the kind of formulaic language it illustrates.",
+      "pairs": [
+        ["\"make a decision\"", "Collocation"],
+        ["\"spill the beans\"", "Idiom"],
+        ["\"on the other hand\"", "Lexical bundle"]
+      ],
+      "why": "A collocation is a habitual word partnership whose meaning is transparent. An idiom means something its parts do not. A lexical bundle is simply a very frequent string, often a piece of a sentence frame."
+    },
+    {
+      "id": "formulaic-language-and-collocation--4",
+      "concept": "formulaic-language-and-collocation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most formulaic language consists of colorful idioms such as \"kick the bucket.\"",
+      "answer": false,
+      "why": "Idioms are the memorable part, which is why people think of them first. Most formulaic language is plain: collocations, polite routines and frequent bundles that nobody notices until a learner gets one wrong."
+    },
+    {
+      "id": "speech-acts--1",
+      "concept": "speech-acts",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A roommate says, \"The trash is getting pretty full.\" Explain in speech act terms why this is probably more than a description, and what a listener needs in order to understand it.",
+      "answer": "The sentence has the form of a statement, but its illocutionary force is most likely a request (a directive) to take the trash out, possibly with a note of complaint. It is an indirect speech act. Nothing in the grammar marks it as a request, so the listener relies on the situation, the relationship and shared conventions.",
+      "points": ["The literal form is a statement", "Its force is a request, so it is a directive", "It is an indirect speech act", "Understanding depends on context and convention, not grammar"]
+    },
+    {
+      "id": "speech-acts--2",
+      "concept": "speech-acts",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An international student emails an instructor: \"I need the recommendation letter by Friday.\" The instructor feels ordered around. The student meant a polite request. In speech act terms, what went wrong?",
+      "choices": [
+        "The literal meaning was garbled, so the instructor misread the content",
+        "The student made a promise where an expression of thanks was needed",
+        "The request was made more directly than this relationship calls for",
+        "The student hinted so indirectly that the instructor missed the point"
+      ],
+      "answer": 2,
+      "why": "The content was clear and the act was the intended one, a directive. The trouble is the form chosen to carry it: a bare statement of need, where convention in this setting expects an indirect form such as \"Would you be able to...?\" The last choice describes the opposite problem."
+    },
+    {
+      "id": "speech-acts--3",
+      "concept": "speech-acts",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each utterance to its family in Searle's classification.",
+      "pairs": [
+        ["\"The office closes at four.\"", "Assertive"],
+        ["\"Please sign here.\"", "Directive"],
+        ["\"I'll have the report to you by noon.\"", "Commissive"],
+        ["\"Thank you so much for coming.\"", "Expressive"],
+        ["\"I now pronounce you married.\"", "Declaration"]
+      ],
+      "why": "Assertives state how things are, directives try to get the listener to act, commissives commit the speaker, expressives convey feeling, and declarations change a situation by being said. Commissives and directives are easy to mix up: ask who is supposed to do the action."
+    },
+    {
+      "id": "speech-acts--4",
+      "concept": "speech-acts",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In everyday use, \"Can you tell me where the library is?\" functions mainly as a question about the listener's ability.",
+      "answer": false,
+      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--1",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does a pragmatic mistake tend to cost a learner more socially than a grammar mistake does?",
+      "answer": "Listeners recognize a grammar error as a language error and make allowances. A pragmatic misstep, such as a request that is too direct, is not recognized as a language problem. It is read as a sign of character: rude, pushy or cold. The better the speaker's grammar, the less likely listeners are to blame language.",
+      "points": ["Grammar errors mark someone as a learner", "Pragmatic errors are attributed to personality or attitude", "Listeners rarely realize language is the cause"]
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--2",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner knows that a request to her boss should be softened, but the only request form she can produce is \"Please give me Friday off.\" What kind of gap is this?",
+      "choices": [
+        "Sociopragmatic: she has misjudged what the relationship calls for",
+        "Pragmalinguistic: she lacks the language forms to soften a request",
+        "Grammatical: she has made an error in forming the imperative verb",
+        "Pragmatic transfer: she is following her first language's norms"
+      ],
+      "answer": 1,
+      "why": "Her social judgment is sound: she knows softening is needed. What she lacks is the linguistic toolkit, forms like \"I was wondering if I could.\" Sociopragmatic is the trap, because the result sounds like a social misjudgment even though the cause is a missing form."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--3",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to what it describes.",
+      "pairs": [
+        ["Pragmalinguistic knowledge", "The phrases and grammar available for performing an act"],
+        ["Sociopragmatic knowledge", "Judgment about what a situation and relationship call for"],
+        ["Pragmatic failure", "A listener takes a meaning the speaker did not intend"],
+        ["Pragmatic transfer", "Conventions from one language carried into another"]
+      ],
+      "why": "The first two are kinds of knowledge: the toolkit and the social judgment for using it. Failure is the outcome when things go wrong, and transfer is one common cause of it."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--4",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Once learners reach an advanced level of grammar and vocabulary, appropriate pragmatic use reliably follows.",
+      "answer": false,
+      "why": "Grammatical and pragmatic development are partly separate. Very advanced learners can still misjudge directness, and their good grammar makes listeners less forgiving, since the misstep no longer looks like a language problem."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--5",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A training coordinator wants international teaching assistants to \"talk exactly like American instructors\" in office hours. What would current thinking in second language pragmatics say about that goal, and what would it suggest instead?",
+      "answer": "Copying native speakers is no longer treated as the required target. Teaching assistants need to know the local conventions and how their choices will be heard, and they need the forms to act on that knowledge. Whether to adopt each convention is their decision. Training should explain options and their effects explicitly and give practice, since pragmatics responds to instruction.",
+      "points": ["Native-speaker imitation is not the required target", "Learners need awareness of local norms and how they will be heard", "Whether to follow a convention is the learner's choice", "Explicit explanation plus practice tends to help"]
+    },
+    {
+      "id": "cohesion-and-coherence--1",
+      "concept": "cohesion-and-coherence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A tutor tells a student, \"Your essay needs more transitions.\" The student adds \"however\" and \"in addition\" to most sentences, and the essay gets worse. Explain why, using cohesion and coherence.",
+      "answer": "Transitions are cohesive devices: they signal relationships between ideas. They cannot create relationships that are not there. The essay's real problem was coherence, meaning the selection and order of ideas. Connectors added to a disorganized text promise contrasts and additions that do not exist, which misleads the reader. The fix is to reorganize first and link second.",
+      "points": ["Connectors are cohesion, not coherence", "Cohesion signals links, it does not create them", "Misused connectors mislead the reader", "Organize the ideas first, then add signals"]
+    },
+    {
+      "id": "cohesion-and-coherence--2",
+      "concept": "cohesion-and-coherence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two coworkers talk: \"Is Kimo coming to the meeting?\" \"Daycare closes at five.\" The exchange makes perfect sense to both. What does it illustrate?",
+      "choices": [
+        "Coherence without cohesion: the link is inferred from shared knowledge",
+        "Cohesion without coherence: the wording connects but the ideas do not",
+        "Lexical cohesion: the reply echoes a key word from the first question",
+        "Ellipsis: the reply drops words that the question had already supplied"
+      ],
+      "answer": 0,
+      "why": "No pronoun, connector or repeated word ties the reply to the question. It makes sense because both people know Kimo has a child to pick up. That is coherence built from shared knowledge, with no cohesive ties, like Widdowson's telephone exchange."
+    },
+    {
+      "id": "cohesion-and-coherence--3",
+      "concept": "cohesion-and-coherence",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each pair of sentences to the cohesive device that links them.",
+      "pairs": [
+        ["\"Leilani called. She will be late.\"", "Reference"],
+        ["\"Who took the keys?\" \"Mele.\"", "Ellipsis"],
+        ["\"It rained. So we stayed in.\"", "Conjunction"],
+        ["\"Dogs need exercise. Puppies need training.\"", "Lexical cohesion"]
+      ],
+      "why": "Reference points back with a pronoun. Ellipsis leaves out what can be recovered (\"Mele took the keys\"). Conjunction states a logical link. Lexical cohesion works through related vocabulary, here \"dogs\" and \"puppies.\""
+    },
+    {
+      "id": "cohesion-and-coherence--4",
+      "concept": "cohesion-and-coherence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A text in which every sentence is linked to the one before by a pronoun or a connector is, for that reason, coherent.",
+      "answer": false,
+      "why": "Cohesive ties can run through a text that goes nowhere. Coherence depends on the ideas, their order and what the reader knows. The belief that links guarantee sense is what leads students to overuse transition words."
+    },
+    {
+      "id": "genre-and-register--1",
+      "concept": "genre-and-register",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student who writes excellent literature essays gets a low grade on her first lab report and decides she \"can't write.\" How would the idea of genre reframe what happened?",
+      "answer": "Writing is not one general skill. A lab report is a different genre from a literary essay, with its own purpose, stages and register, and skill in one does not transfer automatically. She is unfamiliar with a convention, not unable to write. Looking at good examples and identifying the stages and typical language would get her there quickly.",
+      "points": ["Genres have their own purposes, stages and language", "Skill in one genre does not transfer automatically", "The problem is unfamiliarity, not ability", "Analyzing model texts makes the conventions learnable"]
+    },
+    {
+      "id": "genre-and-register--2",
+      "concept": "genre-and-register",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student's scholarship essay has the expected sections in the expected order, but it is full of slang, texting abbreviations and jokes. Which statement describes the problem most precisely?",
+      "choices": [
+        "The register suits the situation, but the genre stages are out of order",
+        "The text is cohesive, but it lacks the coherence that a reader needs",
+        "The grammar breaks prescriptive rules, though genre and register both fit",
+        "The genre structure is in place, but the register does not fit the situation"
+      ],
+      "answer": 3,
+      "why": "Genre concerns the whole text and its stages, which are fine here. Register concerns the wording typical of a situation, and casual conversational language does not match a scholarship application. Calling it a grammar problem is the trap: slang is not ungrammatical, it is out of place."
+    },
+    {
+      "id": "genre-and-register--3",
+      "concept": "genre-and-register",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the three moves that Swales found in research article introductions in their typical order.",
+      "sequence": ["Establish the territory: show the topic matters", "Establish a niche: point to a gap", "Occupy the niche: present this study"],
+      "why": "The writer first shows that the area is worth attention, then finds something missing in it, then steps into that space with the present study. The gap in the middle is what gives the new study its reason to exist."
+    },
+    {
+      "id": "genre-and-register--4",
+      "concept": "genre-and-register",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the study of language, \"genre\" refers only to literary categories such as the novel, the poem and the play.",
+      "answer": false,
+      "why": "That is the everyday sense of the word. In language study a genre is any recurring type of text with a shared purpose and conventional stages, spoken or written: a job interview, a lab report, a cover letter."
+    },
+    {
+      "id": "genre-and-register--5",
+      "concept": "genre-and-register",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The kind of language typical of a particular situation, such as casual conversation or academic prose, is called a ___.",
+      "answers": ["register"],
+      "why": "Register is about the wording that runs through a text. Genre is about the type of text as a whole and the stages it moves through."
+    }
+  ]
+}
