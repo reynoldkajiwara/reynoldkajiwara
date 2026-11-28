@@ -1,0 +1,568 @@
+{
+  "concepts": [
+    {
+      "id": "foreign-language-anxiety",
+      "strand": "learner",
+      "title": "Foreign Language Anxiety",
+      "aka": ["language anxiety", "foreign language classroom anxiety"],
+      "tier": "core",
+      "order": 14,
+      "gist": "Many capable people feel a specific dread about speaking and being judged in a new language, and that anxiety is reliably linked to weaker performance.",
+      "explain": [
+        "Elaine Horwitz, Michael Horwitz and Joann Cope argued in 1986 that language classes produce their own kind of anxiety. It is not general nervousness. It is tied to one situation, the way stage fright is. They described three ingredients: communication apprehension (fear of speaking or of not understanding), fear of negative evaluation, and test anxiety. Their questionnaire, the Foreign Language Classroom Anxiety Scale, is still the standard measure.",
+        "Decades of studies point the same way. More anxious learners tend to get lower grades and test scores, and a large meta-analysis (a study pooling the results of many studies) found a moderate negative relationship overall. Peter MacIntyre and Robert Gardner showed one reason: worry uses up attention. When they made learners anxious in the lab by pointing a video camera at them, performance dropped at the stage being filmed, whether taking words in, working with them, or producing them.",
+        "The live debate is about direction. Richard Sparks and Leonore Ganschow argued that anxiety is often a result, not a cause: students who have real trouble processing sounds and words in any language struggle first and get anxious second. Most researchers now see a loop. Difficulty feeds anxiety, and anxiety makes the difficulty worse. Recent work also studies enjoyment alongside anxiety, since the two are not simple opposites."
+      ],
+      "example": "Keola earns A's in chemistry and freezes in second-semester Spanish. He studies the dialogue the night before and knows it. When the instructor calls on him, his mind goes blank, his heart pounds, and he says something he knows is wrong. He starts sitting in the back and skipping class on presentation days. He is not lazy or bad at languages. He is showing the classic pattern: fear of speaking and of being judged, followed by avoidance.",
+      "whyItMatters": "Students who say they are bad at languages are often describing anxiety, not ability. Knowing this lets you ask better questions, point them to supportive sections or tutoring, and notice when a pattern of struggle across languages suggests a learning difference worth a referral.",
+      "sayIt": "Lots of strong students get nervous in language classes specifically. It is common enough that researchers have a name and a scale for it. It does not mean you are bad at languages, and there are concrete ways to bring it down.",
+      "misconceptions": [
+        {
+          "myth": "Anxious language students are just shy or anxious people in general.",
+          "reality": "Language anxiety is situation-specific. People who are confident elsewhere can feel it sharply in a language class, and measures of general anxiety predict language performance much less well than measures of language anxiety do."
+        },
+        {
+          "myth": "A little pressure is good for learners, so anxiety helps.",
+          "reality": "Some early writers proposed a helpful, facilitating anxiety, but the evidence for it is thin. Across studies the overall relationship with achievement is negative. Challenge helps. Dread does not."
+        }
+      ],
+      "terms": [
+        { "term": "communication apprehension", "def": "Fear of speaking with others, or of not understanding them, sharpened in a language where you cannot fully express yourself." },
+        { "term": "fear of negative evaluation", "def": "Worry about being judged poorly by the teacher or classmates, which leads learners to avoid speaking." },
+        { "term": "situation-specific anxiety", "def": "Anxiety reliably triggered by one kind of situation, such as tests, public speaking or language class, as opposed to a general trait." },
+        { "term": "FLCAS", "def": "The Foreign Language Classroom Anxiety Scale, a 33-statement questionnaire by Horwitz, Horwitz and Cope that measures anxiety specific to language classes." }
+      ],
+      "people": ["Elaine Horwitz", "Peter MacIntyre", "Robert Gardner", "Richard Sparks", "Leonore Ganschow"],
+      "sources": [
+        { "cite": "Horwitz, E. K., Horwitz, M. B., & Cope, J. (1986). Foreign language classroom anxiety. The Modern Language Journal, 70(2), 125–132.", "year": 1986, "kind": "article" },
+        { "cite": "MacIntyre, P. D., & Gardner, R. C. (1994). The effects of induced anxiety on three stages of cognitive processing in computerized vocabulary learning. Studies in Second Language Acquisition, 16(1), 1–17.", "year": 1994, "kind": "article" },
+        { "cite": "Teimouri, Y., Goetze, J., & Plonsky, L. (2019). Second language anxiety and achievement: A meta-analysis. Studies in Second Language Acquisition, 41(2), 363–387.", "year": 2019, "kind": "article" }
+      ],
+      "prereqs": ["individual-differences"],
+      "related": ["foreign-language-enjoyment", "willingness-to-communicate", "specific-learning-differences", "monitor-model"],
+      "confidence": "medium"
+    },
+    {
+      "id": "willingness-to-communicate",
+      "strand": "learner",
+      "title": "Willingness to Communicate",
+      "aka": ["WTC"],
+      "tier": "core",
+      "order": 16,
+      "gist": "Whether a learner actually speaks up depends on a readiness of the moment, shaped by confidence, anxiety, motivation and the situation, not on proficiency alone.",
+      "explain": [
+        "Some learners with modest skills talk to everyone. Others with excellent grammar stay silent. Peter MacIntyre, Richard Clément, Zoltán Dörnyei and Kimberly Noels gave that gap a name in 1998: willingness to communicate, a readiness to enter a conversation at a particular time, with a particular person, using the second language. The idea came from research on first-language talkativeness, where it was treated as a stable trait.",
+        "Their model is drawn as a pyramid. At the base sit slow-changing influences such as personality and relations between language groups. Above them come motivation and a general confidence in the language, built from low anxiety and a sense of being able. Near the top are the things that shift by the minute: wanting to talk to this person, and feeling up to it right now. Actual speech is the tip.",
+        "Later work filled in both ends. Tomoko Yashima found that Japanese university students with a stronger international posture, an interest in the wider world and in dealing with people from other countries, were more motivated and more willing to speak English. Other studies track willingness moment by moment and find it rising and falling with topic, partner and task. The 1998 authors' boldest claim still stands as a challenge: producing learners who want to use the language should be a goal of teaching."
+      ],
+      "example": "Mina scores near the top of her English class in Osaka and almost never speaks in it. In a hallway chat with an exchange student about a band they both love, she talks for ten minutes. Her proficiency did not change between the two rooms. What changed was the listener, the topic, the fear of being graded, and how confident she felt at that moment. Willingness to communicate is the name for what shifted.",
+      "whyItMatters": "Language grows through use, so students who hold back lose practice no matter how much they know. When you advise on study abroad, conversation partners or small sections, you are really changing situations so that willingness has a chance to rise.",
+      "sayIt": "Being quiet in class does not mean you are not good enough to speak. Willingness goes up and down with who you are talking to and how safe it feels. So let's find you places where talking feels easier.",
+      "misconceptions": [
+        {
+          "myth": "Students who do not speak in class simply do not know enough yet.",
+          "reality": "Proficiency and willingness are different things. What predicts speaking better is how competent learners feel, which can sit well above or below how competent they are."
+        },
+        {
+          "myth": "Willingness to communicate is a fixed personality trait: talkers talk, and quiet people stay quiet.",
+          "reality": "Personality plays a part, but in a second language willingness shifts with the partner, the topic and the setting. The same person can be silent in class and chatty in the hallway."
+        }
+      ],
+      "terms": [
+        { "term": "L2 self-confidence", "def": "A learner's overall belief that they can communicate in the second language (L2), combining low anxiety with a sense of being able." },
+        { "term": "perceived competence", "def": "How capable learners believe they are in the language, which can differ from their measured ability." },
+        { "term": "international posture", "def": "Yashima's term for an interest in the wider world and openness to dealing with people from other countries, in place of attachment to one specific community." },
+        { "term": "state and trait", "def": "A trait is a stable tendency across situations. A state is how someone is right now. Willingness in a second language has elements of both." }
+      ],
+      "people": ["Peter MacIntyre", "Richard Clément", "Zoltán Dörnyei", "Kimberly Noels", "Tomoko Yashima"],
+      "sources": [
+        { "cite": "MacIntyre, P. D., Clément, R., Dörnyei, Z., & Noels, K. A. (1998). Conceptualizing willingness to communicate in a L2: A situational model of L2 confidence and affiliation. The Modern Language Journal, 82(4), 545–562.", "year": 1998, "kind": "article" },
+        { "cite": "Yashima, T. (2002). Willingness to communicate in a second language: The Japanese EFL context. The Modern Language Journal, 86(1), 54–66.", "year": 2002, "kind": "article" },
+        { "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": ["foreign-language-anxiety", "socio-educational-model-motivation"],
+      "related": ["learner-beliefs-mindsets", "interaction-hypothesis", "study-abroad-outcomes", "classroom-interaction-irf"],
+      "confidence": "high"
+    },
+    {
+      "id": "learning-styles-critique",
+      "strand": "learner",
+      "title": "Learning Styles and the Matching Myth",
+      "aka": ["VAK", "meshing hypothesis", "perceptual learning styles"],
+      "tier": "core",
+      "order": 19,
+      "gist": "People do have preferences for how they study, but teaching to a student's supposed visual, auditory or kinesthetic style has not been shown to improve learning.",
+      "explain": [
+        "The claim has two parts. First, people differ in how they like to take in information: some say they are visual learners, others auditory or kinesthetic (learning by moving and doing). Second, people learn better when teaching matches their style. Researchers call the second part the meshing hypothesis. In language teaching, Joy Reid's 1987 survey of the preferences of students of English as a second language helped make style questionnaires a familiar classroom tool.",
+        "The first part is true. The second is the problem. In 2008 Harold Pashler and colleagues spelled out what proof would look like: sort learners by style, assign them at random to different kinds of teaching, test everyone the same way, and show that each style does best with its matching method. They found very few studies built that way, and most of those did not support matching. Later reviews have reached the same verdict.",
+        "What does help is matching the method to the content. Pronunciation needs listening, whatever your preference. A map is better seen than described. Combining words with pictures tends to help everyone. Style labels can even do harm if a student decides \"I'm not an auditory learner\" and gives up on listening. The fair summary: preferences are real and worth respecting for comfort, but they are not a guide to what works."
+      ],
+      "example": "A student tells her advisor she failed the listening quizzes in Japanese because she is a visual learner, and asks for a section with less listening. The research suggests the opposite plan. Listening is a skill that only improves through listening, for everyone. A more useful step is to add support that helps all learners, such as audio with a transcript she can check afterward, and more short, low-stakes listening practice.",
+      "whyItMatters": "You will hear \"I'm a visual learner\" every week, from students and from colleagues. The label can become an excuse or a limit. Knowing the evidence lets you respect the preference while steering the student toward the practice the skill actually requires.",
+      "sayIt": "It's fine to have a favorite way to study. But the research does not show that people learn better in their preferred style. What matters more is what you are trying to learn. For listening, that means listening.",
+      "misconceptions": [
+        {
+          "myth": "Saying learning styles are a myth means everyone learns the same way.",
+          "reality": "No. Learners differ in ways that matter, including prior knowledge, aptitude, working memory, motivation and anxiety. The critique is narrow: matching teaching to a sensory style label has not been shown to help."
+        },
+        {
+          "myth": "Style questionnaires reveal how a student's brain is wired.",
+          "reality": "They record what students say they prefer. A stated preference often does not line up with how well a person actually learns from a given format."
+        }
+      ],
+      "terms": [
+        { "term": "meshing hypothesis", "def": "The claim that instruction works best when its format matches the learner's preferred style. This is the part that lacks support." },
+        { "term": "kinesthetic", "def": "Relating to learning through physical movement and hands-on activity." },
+        { "term": "crossover interaction", "def": "The pattern of results that would prove matching: each style group scores best with its own method and worse with the other." },
+        { "term": "neuromyth", "def": "A widely believed but mistaken idea about the brain and learning, such as the claim that each person has a fixed sensory learning style." }
+      ],
+      "people": ["Joy Reid", "Harold Pashler"],
+      "sources": [
+        { "cite": "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105–119.", "year": 2008, "kind": "article" },
+        { "cite": "Reid, J. M. (1987). The learning style preferences of ESL students. TESOL Quarterly, 21(1), 87–111.", "year": 1987, "kind": "article" },
+        { "cite": "Lethaby, C., & Harries, P. (2016). Learning styles and teacher training: Are we perpetuating neuromyths? ELT Journal, 70(1), 16–27.", "year": 2016, "kind": "article" }
+      ],
+      "prereqs": ["individual-differences"],
+      "related": ["aptitude-treatment-interaction", "learner-beliefs-mindsets", "multimedia-glosses-captions", "experimental-quasi-experimental-design"],
+      "confidence": "medium"
+    },
+    {
+      "id": "language-learning-strategies",
+      "strand": "learner",
+      "title": "Learning Strategies and the Good Language Learner",
+      "aka": ["learner strategies", "strategy instruction"],
+      "tier": "core",
+      "order": 20,
+      "gist": "Learning strategies are the deliberate things learners do to learn and use a language, and what counts is choosing ones that fit the task, not using many.",
+      "explain": [
+        "In 1975 Joan Rubin asked a simple question: what do successful language learners do that others do not? Watching and interviewing them, she described people who guess willingly, push to communicate, are not afraid of looking foolish, pay attention to form as well as meaning, seek out practice, and monitor their own speech. The hope was that these habits could be taught to everyone else.",
+        "Researchers then built catalogs. J. Michael O'Malley and Anna Uhl Chamot sorted strategies into cognitive (working on the language itself, such as grouping words or guessing from context), metacognitive (planning, monitoring and evaluating your learning) and social and affective (asking for help, managing nerves). Rebecca Oxford's questionnaire, the Strategy Inventory for Language Learning, became the most widely used measure, and Andrew Cohen separated strategies for learning a language from strategies for using it.",
+        "Then came the doubts. Critics, Zoltán Dörnyei among them, pointed out that \"strategy\" had no agreed definition and that counting how often someone uses strategies says little about using them well. Studies of unsuccessful learners found them busy with strategies that did not suit the task. The field has not dropped the idea but has reframed it. The skill underneath is self-regulation, and meta-analyses find that teaching strategies helps modestly, with results varying a good deal by setting and method."
+      ],
+      "example": "Two students get the same reading with twenty unknown words. One looks up every word and writes each definition in a notebook she never opens again. The other skims first, guesses what she can from context, looks up only the words that block her, and quizzes herself two days later. Both are using strategies, and the first is working harder. The second is choosing strategies that fit the goal and checking whether they work.",
+      "whyItMatters": "Students often ask how to study a language, not just which class to take. This research gives you concrete, defensible advice, and a caution: handing over a list of tips is not enough. Students need to try a strategy on real coursework and judge whether it helped.",
+      "sayIt": "There is no one secret method. Good language learners try something, check whether it is working, and switch if it is not. Let's look at what you do now when you study and see what fits the task.",
+      "misconceptions": [
+        {
+          "myth": "The more strategies a learner uses, the better they will do.",
+          "reality": "Quantity is a poor predictor. Less successful learners often use plenty of strategies. What separates stronger learners is fitting the strategy to the task and checking that it is working."
+        },
+        {
+          "myth": "There is one profile of the good language learner that everyone should copy.",
+          "reality": "Successful learners turn out to be varied. What works depends on the person, the task, the level and the setting, which is why later research moved from lists of habits to flexible self-management."
+        }
+      ],
+      "terms": [
+        { "term": "cognitive strategy", "def": "An action that works directly on the language, such as repeating, grouping words, taking notes or guessing meaning from context." },
+        { "term": "metacognitive strategy", "def": "Thinking about your own learning: planning what to do, monitoring how it is going and evaluating the result." },
+        { "term": "social and affective strategies", "def": "Actions that involve other people or manage your feelings, such as asking for clarification, studying with a partner or calming yourself before speaking." },
+        { "term": "strategy instruction", "def": "Teaching learners how, when and why to use particular strategies, usually by modeling them and practicing on real tasks." }
+      ],
+      "people": ["Joan Rubin", "Rebecca Oxford", "J. Michael O'Malley", "Anna Uhl Chamot", "Andrew Cohen", "Zoltán Dörnyei"],
+      "sources": [
+        { "cite": "Rubin, J. (1975). What the \"good language learner\" can teach us. TESOL Quarterly, 9(1), 41–51.", "year": 1975, "kind": "article" },
+        { "cite": "O'Malley, J. M., & Chamot, A. U. (1990). Learning strategies in second language acquisition. Cambridge University Press.", "year": 1990, "kind": "book" },
+        { "cite": "Plonsky, L. (2011). The effectiveness of second language strategy instruction: A meta-analysis. Language Learning, 61(4), 993–1038.", "year": 2011, "kind": "article" }
+      ],
+      "prereqs": ["individual-differences"],
+      "related": ["learner-autonomy-self-regulation", "teaching-listening", "spaced-repetition-systems", "survey-questionnaire-research"],
+      "confidence": "medium"
+    },
+    {
+      "id": "learner-autonomy-self-regulation",
+      "strand": "learner",
+      "title": "Learner Autonomy and Self-Regulation",
+      "aka": ["self-regulated learning", "self-directed learning"],
+      "tier": "core",
+      "order": 21,
+      "gist": "Autonomous learners take charge of their own learning: they set goals, choose methods, check their progress and keep themselves going, and this capacity can be developed.",
+      "explain": [
+        "Henri Holec, writing for the Council of Europe around 1980, defined autonomy as the ability to take charge of one's own learning: deciding the goals, the content, the methods, how to monitor progress and how to judge the result. David Little added that autonomy is a capacity, not a setting. It involves reflection and decision-making, and it grows through working with teachers and classmates, not by being left alone.",
+        "Educational psychology reached a similar place by another road. Barry Zimmerman described self-regulated learning as a cycle: forethought (setting goals and planning), performance (doing the task while monitoring yourself) and self-reflection (judging how it went and adjusting). Language researchers adopted this view when strategy lists proved unsatisfying. The argument was that knowing strategies matters less than the underlying ability to manage your own effort, attention and feelings.",
+        "Two cautions keep the idea honest. Autonomy is not a personality type. And the early worry that it is a Western value that does not travel has mostly given way to the view that learners everywhere can exercise it, in forms shaped by their schooling. Phil Benson defines it as control over one's learning, and control requires real choices. So programs cannot simply demand autonomy. They build it with goal-setting, learning logs, self-assessment and advising, handing over decisions gradually."
+      ],
+      "example": "Jun wants to talk with his grandmother in Ilocano. He sets a goal for the semester: a ten-minute phone call without switching to English. Each Sunday he writes down what he practiced, what went badly on the last call, and what to try next. When flashcards stop helping, he switches to recording himself retelling family stories. No one assigned any of this. The goal, the methods and the checking are his.",
+      "whyItMatters": "Advising is autonomy support. Each time you help a student name a goal, choose among options and plan how to check progress, you are building this capacity. It also matters most where you cannot follow: after graduation, when no teacher sets the pace.",
+      "sayIt": "Your classes will end, and your language learning does not have to. The most useful thing to build now is the habit of setting your own goals, checking what is working, and changing course when it is not.",
+      "misconceptions": [
+        {
+          "myth": "Autonomous learning means studying alone, without a teacher.",
+          "reality": "Autonomy is about who makes the decisions, not about being alone. It usually develops with support from teachers, advisors and peers, and knowing when to ask for help is part of it."
+        },
+        {
+          "myth": "Some students are just self-starters and the rest are not.",
+          "reality": "Self-regulation is a set of learnable skills. Goal-setting, self-monitoring and reflection improve with modeling and practice, which is why programs teach them instead of waiting for them to appear."
+        }
+      ],
+      "terms": [
+        { "term": "learner autonomy", "def": "The capacity to take charge of one's own learning, from setting goals to judging results." },
+        { "term": "self-regulation", "def": "Managing your own thoughts, feelings and actions to reach a learning goal, including planning, self-monitoring and adjusting." },
+        { "term": "forethought", "def": "The first phase of Zimmerman's cycle: analyzing the task, setting goals and planning before starting." },
+        { "term": "self-access center", "def": "A space with materials and advisors where learners choose and direct their own language study." }
+      ],
+      "people": ["Henri Holec", "David Little", "Phil Benson", "Barry Zimmerman"],
+      "sources": [
+        { "cite": "Holec, H. (1981). Autonomy and foreign language learning. Pergamon.", "year": 1981, "kind": "book" },
+        { "cite": "Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. Theory Into Practice, 41(2), 64–70.", "year": 2002, "kind": "article" },
+        { "cite": "Benson, P. (2011). Teaching and researching autonomy (2nd ed.). Pearson Education.", "year": 2011, "kind": "book" }
+      ],
+      "prereqs": ["language-learning-strategies"],
+      "related": ["self-determination-theory-l2", "learner-agency", "digital-wilds-extramural-learning", "alternative-assessment"],
+      "confidence": "medium"
+    },
+    {
+      "id": "identity-investment",
+      "strand": "learner",
+      "title": "Identity and Investment",
+      "aka": ["investment", "learner identity"],
+      "tier": "core",
+      "order": 22,
+      "gist": "Learners invest in a language when it promises access to resources and identities they value, and whether they get to speak depends on power as well as drive.",
+      "explain": [
+        "In the 1990s Bonny Norton followed five immigrant women learning English in Canada. All were motivated in the usual sense, yet they often stayed silent, and classic motivation theory could not say why. Norton argued that the theory treated learners as having a fixed personality and a fixed amount of drive, and ignored the unequal relationships in which they had to speak: with bosses, landlords, co-workers and teachers.",
+        "She offered two ideas. Identity is how a person understands their relationship to the world and their possibilities for the future. It is multiple, it changes, and it is often a struggle. Investment, borrowing from the sociologist Pierre Bourdieu, is the commitment learners make to a language because they expect a return: jobs, education, friendships, respect. A learner can be highly motivated and still not invested in a particular classroom, if what happens there demeans her or ignores who she is.",
+        "Speaking also requires being accepted as someone worth listening to. Learners may be denied that standing, and they sometimes claim it by drawing on another identity. Norton and Ron Darvin later updated the model for a mobile, digital world, placing investment where identity, capital and ideology meet. Critics note that the evidence is mostly case studies. Many researchers now treat investment and motivation as complementary lenses, one social and one psychological."
+      ],
+      "example": "Martina, one of the women in Norton's study, was a trained surveyor from Czechoslovakia working in a fast food restaurant. Her teenage co-workers ordered her around, and as \"the immigrant\" she said little. But she was also a mother, and from that position she began to answer back, telling them to do their share. She also argued with her landlord over the lease by phone. What changed was less her grammar than her claim to the right to speak.",
+      "whyItMatters": "It changes the question you ask a disengaged student. Instead of \"why aren't you motivated?\" you ask what this class offers the person they are trying to become, and whether anything in it makes them feel they do not belong. It is especially useful with immigrant, heritage and international students.",
+      "sayIt": "Wanting to learn is only part of it. People put real effort into a language when they can see it opening doors for them, and when the places they use it treat them as someone worth listening to.",
+      "misconceptions": [
+        {
+          "myth": "A learner who stays quiet or drops out must lack motivation.",
+          "reality": "Silence can be a response to how the learner is positioned. Someone who badly wants the language may withdraw from a classroom or workplace that treats them as incapable, while speaking readily elsewhere."
+        },
+        {
+          "myth": "Investment is just a new word for instrumental motivation.",
+          "reality": "Instrumental motivation describes a learner's own desire for a practical payoff. Investment describes a relationship between a changing identity and a social world, and it asks who is allowed to speak, not only who wants to."
+        }
+      ],
+      "terms": [
+        { "term": "investment", "def": "A learner's commitment to a language and its practices, based on the expectation that it will bring valued material and symbolic resources." },
+        { "term": "identity", "def": "How a person understands their relationship to the world and their possibilities for the future. It is multiple and changes over time." },
+        { "term": "cultural capital", "def": "Bourdieu's term for knowledge, credentials and ways of speaking that carry value in a given social setting." },
+        { "term": "legitimate speaker", "def": "Someone accepted by listeners as having the right to speak and be heard in a given setting." }
+      ],
+      "people": ["Bonny Norton", "Ron Darvin", "Pierre Bourdieu"],
+      "sources": [
+        { "cite": "Norton Peirce, B. (1995). Social identity, investment, and language learning. TESOL Quarterly, 29(1), 9–31.", "year": 1995, "kind": "article" },
+        { "cite": "Norton, B. (2013). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters.", "year": 2013, "kind": "book" },
+        { "cite": "Darvin, R., & Norton, B. (2015). Identity and a model of investment in applied linguistics. Annual Review of Applied Linguistics, 35, 36–56.", "year": 2015, "kind": "article" }
+      ],
+      "prereqs": ["socio-educational-model-motivation"],
+      "related": ["imagined-communities", "social-turn-firth-wagner", "intersectionality-learner-identities", "critical-language-pedagogy"],
+      "confidence": "medium"
+    }
+  ],
+  "items": [
+    {
+      "id": "foreign-language-anxiety--1",
+      "concept": "foreign-language-anxiety",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"I'm just bad at languages. I know the material at home and then go blank in class.\" What would foreign language anxiety research lead you to tell them, and what would you want to find out?",
+      "answer": "Going blank when called on, despite knowing the material, is the classic sign of language anxiety, not low ability. It is specific to the situation and common among strong students. I would ask when it happens (speaking, tests, being judged) and whether they have struggled with language tasks before, since anxiety can also follow from a real underlying difficulty.",
+      "points": ["Anxiety is situation-specific, not a sign of low ability", "Worry uses up attention, so known material becomes unavailable", "Ask which trigger: speaking, evaluation or tests", "Check for a history of difficulty, since anxiety can be a result as well as a cause"]
+    },
+    {
+      "id": "foreign-language-anxiety--2",
+      "concept": "foreign-language-anxiety",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student has failed first-year French twice and says the class terrifies her. Her records show she also struggled with spelling and reading aloud in English as a child. Which reading of her anxiety does this history best support?",
+      "choices": [
+        "Her anxiety is blocking input that she would otherwise acquire without any trouble",
+        "Her anxiety may be a result of real difficulty processing language, not its cause",
+        "Her anxiety shows that she lacks integrative motivation toward French speakers",
+        "Her anxiety is a general personality trait that would show up in any college class"
+      ],
+      "answer": 1,
+      "why": "A long history of trouble with sounds and print in her first language fits the argument of Sparks and Ganschow: difficulty comes first and anxiety follows. The first choice is the affective filter idea, the third confuses anxiety with motivation, and the fourth ignores that language anxiety is situation-specific. A referral may be worth more than reassurance here."
+    },
+    {
+      "id": "foreign-language-anxiety--3",
+      "concept": "foreign-language-anxiety",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Foreign language anxiety is essentially the same thing as being a generally anxious person.",
+      "answer": false,
+      "why": "It is situation-specific, like stage fright. People who are calm and confident elsewhere can feel it sharply in a language class, which is why it needs its own measure."
+    },
+    {
+      "id": "foreign-language-anxiety--4",
+      "concept": "foreign-language-anxiety",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each student comment to the component of foreign language anxiety it shows.",
+      "pairs": [
+        ["\"I panic when I have to say anything without preparing.\"", "Communication apprehension"],
+        ["\"I'm sure everyone thinks my accent is ridiculous.\"", "Fear of negative evaluation"],
+        ["\"I know it all until the quiz is in front of me.\"", "Test anxiety"]
+      ],
+      "why": "Horwitz, Horwitz and Cope described three ingredients: fear of speaking or not understanding, fear of being judged by others, and fear of failing in tests. They overlap in practice, but each points to a different kind of support."
+    },
+    {
+      "id": "foreign-language-anxiety--5",
+      "concept": "foreign-language-anxiety",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which explanation best captures how anxiety hurts performance in the moment, according to MacIntyre and Gardner's research?",
+      "choices": [
+        "Anxious learners turn out to have less natural aptitude for learning languages",
+        "Anxiety makes learners less interested in the people who speak the language",
+        "Worry takes up attention that the learner needs for the language task itself",
+        "Nervous learners rely too heavily on grammar rules they have consciously studied"
+      ],
+      "answer": 2,
+      "why": "Worry competes for attention. When learners were made anxious with a video camera, performance fell at the stage being filmed. Aptitude, attitudes toward speakers and over-monitoring are neighboring ideas, but none of them is the mechanism this research showed."
+    },
+    {
+      "id": "willingness-to-communicate--1",
+      "concept": "willingness-to-communicate",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An instructor says, \"Half my class has the grammar but will not open their mouths.\" Explain what willingness to communicate adds to her picture, and name two things she could change.",
+      "answer": "Knowing the language and being ready to use it are different things. Willingness depends on how confident and how anxious learners feel and on the situation: who is listening, the topic, and what is at stake. She could use pairs and small groups before whole-class talk, lower the stakes by not grading every utterance, and pick topics students care about.",
+      "points": ["Willingness is separate from proficiency", "It rests on felt confidence and low anxiety", "It shifts with partner, topic and stakes", "Change the situation: smaller groups, lower stakes, topics that matter to students"]
+    },
+    {
+      "id": "willingness-to-communicate--2",
+      "concept": "willingness-to-communicate",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program director wants more student talk and proposes a placement test so that only high scorers enter conversation sections. What would willingness to communicate research say about this plan?",
+      "choices": [
+        "Speaking should wait until learners have had enough comprehensible input to feel ready",
+        "Students talk more once errors are corrected promptly, so accuracy should come first",
+        "Higher proficiency will not by itself produce talk; confidence and the situation matter more",
+        "Talkativeness is a fixed personality trait, so the design of a class makes little difference"
+      ],
+      "answer": 2,
+      "why": "High scorers can be silent and modest scorers talkative, because willingness depends on felt confidence, anxiety and the situation. The first choice is an input-first view, the second has no support here, and the last treats second language willingness as a fixed trait, which is the position the pyramid model moved away from."
+    },
+    {
+      "id": "willingness-to-communicate--3",
+      "concept": "willingness-to-communicate",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the pyramid model, willingness to communicate in a second language is a fixed trait that stays the same across situations.",
+      "answer": false,
+      "why": "That was the older, first-language view. The 1998 model made willingness situational: stable influences sit at the base, but the readiness to speak shifts with the person, the topic and the moment."
+    },
+    {
+      "id": "willingness-to-communicate--4",
+      "concept": "willingness-to-communicate",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these layers of the pyramid model in order, from the base (most stable) to the tip.",
+      "sequence": [
+        "Personality and relations between language groups",
+        "Motivation and general confidence in the language",
+        "Desire to talk to a specific person, right now",
+        "Willingness to communicate",
+        "Actual use of the language"
+      ],
+      "why": "The model runs from slow-changing background influences, through motivation and confidence, to what is true of this moment, and only then to willingness and speech. Teachers have the most leverage near the top, where the situation can be changed."
+    },
+    {
+      "id": "learning-styles-critique--1",
+      "concept": "learning-styles-critique",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I'm a visual learner, so the listening part of the course just isn't for me.\" What is accurate in that statement, what is not, and what would you advise?",
+      "answer": "The preference is real: people do like some formats more than others. What lacks support is the idea that learning improves when teaching matches the preference. Listening can only be learned by listening, so the content decides the method. I would suggest support that helps everyone, such as audio with a transcript to check afterward and short, frequent practice.",
+      "points": ["Preferences are real", "Matching instruction to style has not been shown to help", "The content decides the method: listening needs listening", "Offer supports that help all learners, such as audio plus transcript"]
+    },
+    {
+      "id": "learning-styles-critique--2",
+      "concept": "learning-styles-critique",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher sorts students into \"visual\" and \"auditory\" groups by questionnaire, teaches all of them vocabulary with pictures, and finds that the visual group scores higher. Why does this not show that matching works?",
+      "choices": [
+        "Vocabulary is too simple a skill to reveal real differences between kinds of learners",
+        "Questionnaires cannot measure preferences, so the two groups were not really different",
+        "The study covered only two styles and left the kinesthetic learners out completely",
+        "No group got an audio lesson, so we cannot see each style doing best with its own method"
+      ],
+      "answer": 3,
+      "why": "Proof of matching needs both groups taught both ways, with each doing best under its own method (a crossover interaction). Here the visual group may simply be stronger students, or pictures may help everyone. This is the design gap Pashler and colleagues found across the literature."
+    },
+    {
+      "id": "learning-styles-critique--3",
+      "concept": "learning-styles-critique",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research has shown that people do not really differ in how they prefer to receive information.",
+      "answer": false,
+      "why": "Preferences are real and easy to measure. The trap is overcorrecting. What the research fails to support is the second step, that teaching to the preference produces better learning."
+    },
+    {
+      "id": "learning-styles-critique--4",
+      "concept": "learning-styles-critique",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "The claim that students learn best when teaching is matched to their preferred style is called the ___ hypothesis.",
+      "answers": ["meshing", "matching"],
+      "why": "Naming the meshing hypothesis separates it from the harmless claim that people have preferences. Only the meshing part has been tested and found wanting."
+    },
+    {
+      "id": "language-learning-strategies--1",
+      "concept": "language-learning-strategies",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A first-year student says she studies Korean vocabulary three hours a night by copying word lists, and it is not sticking. Using strategy research, how would you respond?",
+      "answer": "More hours or more strategies is not the answer. What matters is whether the strategy fits the goal and whether she checks that it works. Copying does not test memory, so she could try quizzing herself a day or two later and using the words in sentences, then judge the result on her next quiz and adjust.",
+      "points": ["Amount of effort or number of strategies is a poor predictor", "The strategy has to fit the task and goal", "Add a metacognitive step: check whether it is working and switch", "Try the change on real coursework, not just a list of tips"]
+    },
+    {
+      "id": "language-learning-strategies--2",
+      "concept": "language-learning-strategies",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each action to the type of learning strategy it represents.",
+      "pairs": [
+        ["Grouping new words by topic to remember them", "Cognitive"],
+        ["Deciding before class to listen only for main points", "Metacognitive"],
+        ["Asking a classmate to explain what the teacher meant", "Social"],
+        ["Taking slow breaths before an oral exam", "Affective"]
+      ],
+      "why": "Cognitive strategies work on the language itself. Metacognitive strategies manage the learning: planning, monitoring, evaluating. Social strategies involve other people, and affective strategies manage feelings. The common slip is to call any mental effort metacognitive."
+    },
+    {
+      "id": "language-learning-strategies--3",
+      "concept": "language-learning-strategies",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A department gives all its students a strategy questionnaire and finds that its weakest students report using strategies just as often as its strongest. What is the best interpretation?",
+      "choices": [
+        "The questionnaire must be unreliable, because strong learners always use more strategies",
+        "Strategies evidently have no real connection to how well people learn a language",
+        "How often matters less than fit; weaker learners may use strategies that do not suit the task",
+        "The weaker students are overreporting because they want to look like good learners"
+      ],
+      "answer": 2,
+      "why": "This is a known pattern. Studies of unsuccessful learners found them using many strategies, poorly matched to the task. Frequency counts miss quality, which is one of the main criticisms of strategy questionnaires. The other choices assume that more is better or that the finding must be an error."
+    },
+    {
+      "id": "language-learning-strategies--4",
+      "concept": "language-learning-strategies",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research on good language learners identified a single set of habits that reliably works for every learner in every setting.",
+      "answer": false,
+      "why": "Rubin's list was a starting point, but successful learners proved varied. What works depends on the person, the task and the setting, so the field moved toward flexible self-management."
+    },
+    {
+      "id": "language-learning-strategies--5",
+      "concept": "language-learning-strategies",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Planning how to tackle a task, monitoring how it is going and evaluating the result are called ___ strategies.",
+      "answers": ["metacognitive", "meta-cognitive"],
+      "why": "Metacognitive strategies are thinking about your own learning. They are the bridge to self-regulation, because they decide which other strategies get used and whether they are kept."
+    },
+    {
+      "id": "learner-autonomy-self-regulation--1",
+      "concept": "learner-autonomy-self-regulation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says, \"We believe in learner autonomy, so we let students figure things out on their own.\" What is wrong with that reading, and what does building autonomy actually involve?",
+      "answer": "Autonomy is a capacity to take charge of learning, not the absence of a teacher. It develops with support. Building it means giving real choices and teaching the skills: setting goals, choosing methods, monitoring progress and reflecting, through tools such as learning logs, self-assessment and advising, with decisions handed over gradually.",
+      "points": ["Autonomy is about who decides, not about being alone", "It is a capacity that develops with support", "It needs real choices and gradual handover", "Tools: goal-setting, logs, self-assessment, advising"]
+    },
+    {
+      "id": "learner-autonomy-self-regulation--2",
+      "concept": "learner-autonomy-self-regulation",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the phases of Zimmerman's self-regulation cycle in order, starting before the task begins.",
+      "sequence": [
+        "Forethought: set goals and plan",
+        "Performance: do the task and monitor yourself",
+        "Self-reflection: judge the result and adjust"
+      ],
+      "why": "Plan, do while watching yourself, then judge and adjust. The reflection feeds the next round of planning, which is why it is a cycle and not a checklist."
+    },
+    {
+      "id": "learner-autonomy-self-regulation--3",
+      "concept": "learner-autonomy-self-regulation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student finishing two years of Japanese is about to graduate and asks how to keep improving without classes. Which advice best reflects research on autonomy and self-regulation?",
+      "choices": [
+        "Buy the next textbook in the series and work through every chapter in order",
+        "Set a specific goal, pick activities that serve it, and review monthly what is working",
+        "Find out your learning style and choose only materials that match it closely",
+        "Wait until you can move to Japan, since real progress requires living there"
+      ],
+      "answer": 1,
+      "why": "The second choice is the full cycle: a goal, methods chosen to fit it, and regular checking. The textbook plan hands the decisions to someone else, the style plan rests on an unsupported idea, and waiting for immersion gives up control altogether."
+    },
+    {
+      "id": "learner-autonomy-self-regulation--4",
+      "concept": "learner-autonomy-self-regulation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "On the self-regulation view, knowing a long list of study strategies matters less than being able to manage your own effort, attention and feelings.",
+      "answer": true,
+      "why": "This is why language researchers turned to self-regulation. A strategy only helps if the learner can decide when to use it, notice whether it works and keep going. The list is the easy part."
+    },
+    {
+      "id": "identity-investment--1",
+      "concept": "identity-investment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How does Norton's idea of investment differ from the traditional idea of motivation? Describe a learner who is motivated but not invested.",
+      "answer": "Traditional motivation is a property of the individual: how much drive a person has. Investment ties commitment to identity and to the returns a learner expects, and it takes power into account, meaning who is treated as worth listening to. A student who badly wants English but quits a class that treats her as having nothing to say is motivated but not invested there.",
+      "points": ["Motivation was treated as an individual, fairly fixed quality", "Investment links effort to identity and expected returns", "Power relations shape who gets to speak", "A motivated learner can withdraw from a setting that demeans or ignores her"]
+    },
+    {
+      "id": "identity-investment--2",
+      "concept": "identity-investment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A nurse trained overseas enrolls in an evening English class, attends eagerly for three weeks, then stops coming. The lessons were about naming foods and colors. Which explanation fits the investment lens best?",
+      "choices": [
+        "Her integrative motivation was too weak to carry her past the beginner stage",
+        "Her anxiety about speaking rose until it blocked the input she was receiving",
+        "She had passed the age at which adults can still make rapid language gains",
+        "The class offered nothing toward the professional identity she is working to reclaim"
+      ],
+      "answer": 3,
+      "why": "She came eagerly, so drive was not the problem. The class did not connect to the return she expected, a route back to nursing, and positioned her as a beginner with no expertise. The other choices explain her leaving through traits inside her (motivation, anxiety, age), which is the habit Norton questioned."
+    },
+    {
+      "id": "identity-investment--3",
+      "concept": "identity-investment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Norton's view, a learner's identity is a stable core, and the new language is simply added on top of it.",
+      "answer": false,
+      "why": "Norton treats identity as multiple, changing and often a site of struggle. Martina was both \"the immigrant\" and a mother, and which identity she spoke from changed what she could say."
+    },
+    {
+      "id": "identity-investment--4",
+      "concept": "identity-investment",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "According to the investment view, a highly motivated learner can still disengage from a particular classroom.",
+      "answer": true,
+      "why": "This is the core of the idea. Motivation says how much someone wants the language. Investment asks whether this setting offers what they are after and treats them as a legitimate speaker. The two can come apart."
+    },
+    {
+      "id": "identity-investment--5",
+      "concept": "identity-investment",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Drawing on Bourdieu, Norton argued that learners invest in a language expecting resources that will increase their cultural ___.",
+      "answers": ["capital"],
+      "why": "Cultural capital is knowledge, credentials and ways of speaking that carry value in a social setting. The economic metaphor is deliberate: learners expect a return on what they put in."
+    }
+  ]
+}
