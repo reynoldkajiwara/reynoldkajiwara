@@ -234,6 +234,85 @@
       "confidence": "high"
     },
     {
+      "id": "error-analysis",
+      "strand": "learning",
+      "title": "Error Analysis and the Significance of Learner Errors",
+      "aka": [
+        "Corder's error analysis"
+      ],
+      "tier": "extended",
+      "order": 4,
+      "gist": "Learner errors are not random failures but clues to the rule system a learner is building, so studying them shows how acquisition works.",
+      "explain": [
+        "In 1967 S. Pit Corder argued that errors are among the most revealing things a learner produces. Under behaviorism, an error was a bad habit to be stamped out. Corder saw it as evidence that the learner was testing hypotheses about the new language, working with a system of their own that he called transitional competence.",
+        "He drew a key line between errors and mistakes. A mistake is a slip of performance, like a typo, that the speaker can fix once it is pointed out. An error is systematic: it reflects what the learner currently believes the rule to be, so it recurs and the learner cannot self-correct it. Forms like \"goed\" show learners building rules rather than copying what they hear.",
+        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacqueline Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
+      ],
+      "example": "An English learner writes \"Yesterday I goed to the beach and buyed a hat,\" and the same pattern shows up in every essay. That is an error: it shows she has worked out a past-tense rule and is applying it too widely. If she types \"I go home\" in a rushed chat message but changes it to \"went\" when she rereads it, that one is a mistake, a slip she can already fix herself.",
+      "whyItMatters": "It reframes errors for anxious students and for anyone reading placement essays: a systematic error is a sign of learning in progress, not of carelessness. It also explains why good teachers focus feedback on recurring patterns rather than on every slip.",
+      "sayIt": "Your errors are not proof that you are bad at this. Many of them show you have figured out a rule and are using it a bit too widely. That is your brain doing exactly what it should.",
+      "misconceptions": [
+        {
+          "myth": "Every error a learner makes is the same kind of problem and should be corrected.",
+          "reality": "Corder separated systematic errors, which reveal the learner's current rules, from mistakes, which are performance slips the learner can already fix. They call for different responses, and correcting every slip is neither possible nor especially useful."
+        },
+        {
+          "myth": "Learner errors mostly come from the first language.",
+          "reality": "Some do, but many, like \"goed\" or \"childs,\" are developmental. Learners from very different first-language backgrounds make them, which points to shared learning processes rather than transfer alone."
+        }
+      ],
+      "terms": [
+        {
+          "term": "error",
+          "def": "A systematic deviation from the target language that reflects the learner's current rule and that the learner cannot yet self-correct."
+        },
+        {
+          "term": "mistake",
+          "def": "A one-off slip caused by tiredness, hurry or distraction, which the speaker can usually fix when it is pointed out."
+        },
+        {
+          "term": "overgeneralization",
+          "def": "Applying a rule more widely than the language does, as in \"goed\" or \"mouses.\""
+        },
+        {
+          "term": "avoidance",
+          "def": "Steering around a structure a learner finds difficult, so it never shows up as an error at all."
+        }
+      ],
+      "people": [
+        "S. Pit Corder",
+        "Jacquelyn Schachter"
+      ],
+      "sources": [
+        {
+          "cite": "Corder, S. P. (1967). The significance of learner's errors. International Review of Applied Linguistics in Language Teaching, 5(1–4), 161–170.",
+          "year": 1967,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/iral.1967.5.1-4.161"
+        },
+        {
+          "cite": "Corder, S. P. (1981). Error analysis and interlanguage. Oxford University Press.",
+          "year": 1981,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, R., & Barkhuizen, G. (2005). Analysing learner language. Oxford University Press.",
+          "year": 2005,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "behaviorism-contrastive-analysis"
+      ],
+      "related": [
+        "interlanguage",
+        "crosslinguistic-influence",
+        "learner-corpora",
+        "written-corrective-feedback"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "interlanguage",
       "strand": "learning",
       "title": "Interlanguage",
@@ -390,6 +469,159 @@
         "instructed-sla-effectiveness",
         "morphemes-inflection-and-derivation"
       ],
+      "confidence": "high"
+    },
+    {
+      "id": "fossilization",
+      "strand": "learning",
+      "title": "Fossilization and Stabilization",
+      "aka": [
+        "stabilization",
+        "plateau"
+      ],
+      "tier": "extended",
+      "order": 7,
+      "gist": "Some features of a learner's language stop developing despite plenty of exposure and motivation; researchers debate whether that halt is permanent or a long plateau.",
+      "explain": [
+        "Larry Selinker introduced fossilization in 1972, in the same paper that named interlanguage. He observed that many adult learners keep certain non-target forms, such as a missing article or an unusual word order, for years. These forms can also come back after they seem to have been fixed, especially under stress or when the speaker's attention is elsewhere.",
+        "Proposed causes include age, first-language influence, little communicative need to change (the message already gets across), and a lack of useful feedback. Fossilization is usually selective: a learner can be highly advanced overall while one or two features stay stuck.",
+        "The hard part is proof. To show a form is permanent you would have to follow a learner for a very long time, and studies rarely do. Michael Long argued that most of the evidence shows only stabilization, a plateau that might still shift. ZhaoHong Han described fossilization as local to particular features and a matter of degree. Many researchers now prefer \"stabilization,\" and dynamic systems research treats plateaus as normal and potentially movable."
+      ],
+      "example": "A Vietnamese-speaking engineer has lived in Seattle for twenty years and writes polished technical reports. In casual speech she still says \"I go there yesterday\" and drops plural endings, although she knows the rules and uses them correctly in writing. Her English is advanced overall; a few forms in fast speech have stopped changing. Whether a focused course could move them is exactly the question the stabilization view keeps open.",
+      "whyItMatters": "Students who feel stuck after years of study or living abroad often believe they have hit a permanent wall. The honest picture is that plateaus are common and partly understood, and that targeted attention and feedback can sometimes move forms that exposure alone has not.",
+      "sayIt": "Plateaus are normal, even for very advanced speakers. Some habits settle because they already work for communication. That does not mean they are frozen forever; focused practice and feedback on those specific forms can still help.",
+      "misconceptions": [
+        {
+          "myth": "Fossilization proves that adults can never reach a high level in a new language.",
+          "reality": "Fossilization usually affects a few features in otherwise advanced speakers. And because permanence is very hard to prove, many researchers describe stabilization instead: a plateau, not a verdict."
+        }
+      ],
+      "terms": [
+        {
+          "term": "fossilization",
+          "def": "Selinker's term for non-target forms that persist in a learner's language and stop developing, regardless of further exposure or instruction."
+        },
+        {
+          "term": "stabilization",
+          "def": "A plateau in which a form stops changing for a period, without any claim that it can never change."
+        },
+        {
+          "term": "backsliding",
+          "def": "The reappearance of an earlier non-target form that a learner seemed to have moved past, often under pressure."
+        }
+      ],
+      "people": [
+        "Larry Selinker",
+        "Michael Long",
+        "ZhaoHong Han"
+      ],
+      "sources": [
+        {
+          "cite": "Selinker, L. (1972). Interlanguage. International Review of Applied Linguistics in Language Teaching, 10(1–4), 209–231.",
+          "year": 1972,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/iral.1972.10.1-4.209"
+        },
+        {
+          "cite": "Long, M. H. (2003). Stabilization and fossilization in interlanguage development. In C. J. Doughty & M. H. Long (Eds.), The handbook of second language acquisition (pp. 487–535). Blackwell.",
+          "year": 2003,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1002/9780470756492.ch16"
+        },
+        {
+          "cite": "Han, Z. (2004). Fossilization in adult second language acquisition. Multilingual Matters.",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853596889"
+        }
+      ],
+      "prereqs": [
+        "interlanguage"
+      ],
+      "related": [
+        "age-rate-vs-attainment",
+        "critical-period-hypothesis",
+        "complex-dynamic-systems-theory",
+        "oral-corrective-feedback"
+      ],
+      "hawaii": "Michael Long, whose critique of the evidence for permanent fossilization helped move the field toward talking about stabilization, spent over 20 years at the University of Hawaiʻi at Mānoa, where he was instrumental in developing one of the world's leading programs in second language acquisition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fundamental-difference-hypothesis",
+      "strand": "learning",
+      "title": "The Fundamental Difference Hypothesis",
+      "aka": [
+        "FDH",
+        "logical problem of foreign language learning"
+      ],
+      "tier": "extended",
+      "order": 8,
+      "gist": "Adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
+      "explain": [
+        "Robert Bley-Vroman started from a contrast. Children acquiring their first language almost always succeed, follow similar paths and end up with the same grammar. Adult learners vary enormously, rarely become indistinguishable from native speakers, often stabilize short of the target, and are clearly helped by instruction and motivation. He argued that these differences are too large to be differences of degree.",
+        "His Fundamental Difference Hypothesis says that the child's language-specific acquisition mechanism, which many linguists identify with Universal Grammar, is not available to adults in the same way. Adults work instead from their first language, which gives them a rough model of what a human language is like, plus general problem-solving abilities of the kind used to learn chess or chemistry.",
+        "Researchers who argue that adults keep full access to Universal Grammar, such as Bonnie Schwartz and Rex Sprouse, disputed this. They point to adult knowledge that seems too subtle to have been taught or carried over from the first language. Bley-Vroman revisited the hypothesis twenty years later, arguing that its core observation still needs explaining even as theories of grammar have changed. The debate now runs through work on age effects."
+      ],
+      "example": "Picture two newcomers to Japan: a four-year-old and her forty-year-old father. Within a few years the child sounds like her classmates, without lessons. The father studies hard and gets far, but his progress depends on his textbooks, his effort, his ear, and constant comparisons with English. Bley-Vroman would say they are not running the same process at different speeds. They are doing different things.",
+      "whyItMatters": "It gives a principled answer to why adult learners differ so widely, and why instruction, aptitude and motivation matter so much more for them than for small children. That helps when advising students who compare themselves with friends who grew up bilingual.",
+      "sayIt": "Adults don't learn languages the way toddlers do, and that is not a failure. You bring your first language and your problem-solving skills, which is exactly why good teaching and smart study habits help you so much.",
+      "misconceptions": [
+        {
+          "myth": "If adults just got the same exposure as children, they would learn the same way.",
+          "reality": "On this hypothesis adults use different mechanisms, so equal exposure would not produce equal results. Whether that is right is still debated, but exposure alone does not explain the gap between child and adult outcomes."
+        }
+      ],
+      "terms": [
+        {
+          "term": "domain-general learning",
+          "def": "Learning through general cognitive abilities, such as pattern finding and problem solving, that are not specific to language."
+        },
+        {
+          "term": "end state",
+          "def": "The grammar a learner ends up with once development has largely stopped."
+        },
+        {
+          "term": "full access",
+          "def": "The opposing view that adult learners can still draw on Universal Grammar, as children do."
+        }
+      ],
+      "people": [
+        "Robert Bley-Vroman",
+        "Bonnie D. Schwartz",
+        "Rex A. Sprouse"
+      ],
+      "sources": [
+        {
+          "cite": "Bley-Vroman, R. (1989). What is the logical problem of foreign language learning? In S. M. Gass & J. Schachter (Eds.), Linguistic perspectives on second language acquisition (pp. 41–68). Cambridge University Press.",
+          "year": 1989,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1017/cbo9781139524544.005"
+        },
+        {
+          "cite": "Bley-Vroman, R. (2009). The evolving context of the fundamental difference hypothesis. Studies in Second Language Acquisition, 31(2), 175–198.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263109090275"
+        },
+        {
+          "cite": "Mitchell, R., Myles, F., & Marsden, E. (2019). Second language learning theories (4th ed.). Routledge.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315617046"
+        }
+      ],
+      "prereqs": [
+        "innatism-universal-grammar",
+        "interlanguage"
+      ],
+      "related": [
+        "critical-period-hypothesis",
+        "age-rate-vs-attainment",
+        "language-aptitude",
+        "fossilization"
+      ],
+      "hawaii": "Robert Bley-Vroman is an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa and a former chancellor of the university. The department lists his paper on the logical problem of foreign language learning among his most influential work.",
       "confidence": "high"
     },
     {
@@ -770,6 +1002,312 @@
       "confidence": "high"
     },
     {
+      "id": "skill-acquisition-theory",
+      "strand": "learning",
+      "title": "Skill Acquisition Theory",
+      "aka": [
+        "declarative-procedural model",
+        "automatization"
+      ],
+      "tier": "extended",
+      "order": 14,
+      "gist": "A language can be learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
+      "explain": [
+        "Skill acquisition theory comes from cognitive psychology, especially John R. Anderson's work on how people learn skills like solving geometry problems or programming. Learning starts with declarative knowledge, facts you can state (\"add -s after he, she, it\"). Practice turns it into procedural knowledge, the ability to do something without consulting the rule. With much more practice, performance becomes automatic: fast, accurate and needing little attention.",
+        "Robert DeKeyser brought the model into second language research. In a study where learners practiced a small artificial language over many sessions, errors and response times fell steadily with practice, in the pattern seen for other skills. The gains were also specific: comprehension practice improved comprehension more than production, and production practice the reverse.",
+        "The theory fits adults learning through instruction best, and it supports explicit teaching followed by plenty of meaningful practice. Critics doubt that practiced explicit knowledge ever becomes true implicit knowledge, the intuitive kind native speakers draw on; this is the interface debate. DeKeyser's answer is that automatized explicit knowledge may serve fluent use just as well."
+      ],
+      "example": "A student learning Spanish memorizes that \"gustar\" works backward: \"me gusta el café\" means the coffee pleases me. At first she builds each sentence slowly, checking the rule. After weeks of ordering food, describing hobbies and answering partners in class, she produces the forms in conversation without thinking. Written drills alone would have made her good at drills; the speaking practice is what made her fluent in speech.",
+      "whyItMatters": "It explains why knowing a rule and using it in conversation are different achievements, and why students who ace grammar tests can still freeze when speaking. It also justifies courses built around lots of meaningful practice, not just explanation.",
+      "sayIt": "Knowing the rule is step one. Using it without thinking takes lots of practice, and the practice has to look like what you want to do. If you want to speak well, you have to practice speaking.",
+      "misconceptions": [
+        {
+          "myth": "Once you understand a grammar rule, you should be able to use it in conversation.",
+          "reality": "Understanding gives you declarative knowledge. Turning it into fast, reliable use takes extensive practice, and that practice needs to resemble the real task, such as speaking under time pressure."
+        },
+        {
+          "myth": "Any kind of practice improves every skill equally.",
+          "reality": "Practice is largely skill-specific. Fill-in-the-blank drills mostly make you better at fill-in-the-blank drills; listening practice mostly builds listening."
+        }
+      ],
+      "terms": [
+        {
+          "term": "declarative knowledge",
+          "def": "Knowledge you can state, such as a grammar rule you could explain to someone."
+        },
+        {
+          "term": "procedural knowledge",
+          "def": "Knowledge of how to do something, used in performance without consulting a stated rule."
+        },
+        {
+          "term": "automaticity",
+          "def": "Fast, effortless, reliable performance that needs little conscious attention."
+        },
+        {
+          "term": "skill-specificity",
+          "def": "The finding that practice improves mainly the particular skill being practiced."
+        }
+      ],
+      "people": [
+        "Robert DeKeyser",
+        "John R. Anderson"
+      ],
+      "sources": [
+        {
+          "cite": "Anderson, J. R. (1983). The architecture of cognition. Harvard University Press.",
+          "year": 1983,
+          "kind": "book"
+        },
+        {
+          "cite": "DeKeyser, R. M. (1997). Beyond explicit rule learning: Automatizing second language morphosyntax. Studies in Second Language Acquisition, 19(2), 195–221.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263197002040"
+        },
+        {
+          "cite": "DeKeyser, R. (2020). Skill acquisition theory. In B. VanPatten, G. D. Keating, & S. Wulff (Eds.), Theories in second language acquisition: An introduction (3rd ed., pp. 83–104). Routledge.",
+          "year": 2020,
+          "kind": "chapter",
+          "url": "https://doi.org/10.4324/9780429503986-5"
+        }
+      ],
+      "prereqs": [
+        "implicit-explicit-knowledge"
+      ],
+      "related": [
+        "ppp-lesson-model",
+        "teaching-speaking-caf",
+        "explicit-grammar-instruction",
+        "instructed-sla-effectiveness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "input-processing",
+      "strand": "learning",
+      "title": "Input Processing and Processing Instruction",
+      "aka": [
+        "processing instruction",
+        "structured input"
+      ],
+      "tier": "extended",
+      "order": 15,
+      "gist": "Learners take shortcuts to get meaning from input and skip grammar along the way; processing instruction redesigns input so the grammar has to be processed.",
+      "explain": [
+        "Bill VanPatten asked what learners actually do with input in real time. Working memory is limited, so learners, especially early on, process input for meaning first and grammar later, if at all. His model states this as principles. By the Primacy of Content Words principle, learners grab nouns and verbs before endings. By the Lexical Preference principle, if a word already carries a meaning, they skip the grammar that repeats it.",
+        "Another default is the First Noun Principle: learners tend to treat the first noun or pronoun in a sentence as the doer. In the Spanish \"La sigue el chico\" (the boy follows her), a learner may decide that she is following the boy. Each shortcut means some grammar never becomes intake, the part of input that learning can work on.",
+        "Processing instruction is the teaching technique built on the model. Learners get brief explicit information about the form and the misleading strategy, then do structured input activities, in which the meaning can only be understood by processing the form. Studies beginning with VanPatten and Teresa Cadierno in 1993 found gains in both comprehension and production. Debate continues over whether it beats well-designed output practice and how much the explanation adds."
+      ],
+      "example": "In a structured input activity on the Spanish past tense, the teacher removes words like \"ayer\" (yesterday). Students hear \"Hablé con mi madre\" or \"Hablo con mi madre\" and mark whether it already happened or happens regularly. With no time word to lean on, the verb ending is the only clue, so learners have to process it. Nobody has to produce the form; all the work is in comprehension.",
+      "whyItMatters": "It explains why learners can understand a passage perfectly and still miss the grammar inside it, and it is a clear case of research turning into a classroom technique. Students in teacher education courses will meet processing instruction as a model of research-based grammar teaching.",
+      "sayIt": "When you listen to a new language, your brain takes shortcuts to get the meaning and skips the grammar. Good activities take those shortcuts away, so the only way to understand is to notice the grammar.",
+      "misconceptions": [
+        {
+          "myth": "If learners understand a sentence, they must have processed its grammar.",
+          "reality": "Learners often get the meaning from content words, context and word order while skipping endings entirely. Comprehension and grammar processing can come apart, which is why processing instruction builds tasks where they cannot."
+        }
+      ],
+      "terms": [
+        {
+          "term": "processing instruction",
+          "def": "Grammar teaching that explains a form and the learner strategy that misses it, then gives structured input practice."
+        },
+        {
+          "term": "structured input",
+          "def": "Input designed so that learners must process a particular form to get the meaning right."
+        },
+        {
+          "term": "First Noun Principle",
+          "def": "The tendency to interpret the first noun or pronoun in a sentence as the one doing the action."
+        }
+      ],
+      "people": [
+        "Bill VanPatten",
+        "Teresa Cadierno"
+      ],
+      "sources": [
+        {
+          "cite": "VanPatten, B., & Cadierno, T. (1993). Explicit instruction and input processing. Studies in Second Language Acquisition, 15(2), 225–243.",
+          "year": 1993,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100011979"
+        },
+        {
+          "cite": "VanPatten, B. (1996). Input processing and grammar instruction in second language acquisition. Ablex.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "VanPatten, B. (Ed.). (2004). Processing instruction: Theory, research, and commentary. Lawrence Erlbaum.",
+          "year": 2004,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "noticing-hypothesis"
+      ],
+      "related": [
+        "explicit-grammar-instruction",
+        "focus-on-form",
+        "working-memory-l2",
+        "word-classes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "processability-theory",
+      "strand": "learning",
+      "title": "Processability Theory and the Teachability Hypothesis",
+      "aka": [
+        "Teachability Hypothesis",
+        "PT"
+      ],
+      "tier": "extended",
+      "order": 16,
+      "gist": "Learners can only produce the grammar their developing processing system can handle, so structures emerge in a fixed order and teaching works best on the next stage.",
+      "explain": [
+        "Manfred Pienemann's work grew out of research on learners of German, who acquired word-order rules in a fixed order, and his own classroom study found that teaching did not change it. His explanation is about speech production. To put a grammatical structure into a sentence, a speaker has to pass grammatical information between parts of that sentence, and learners build the procedures for doing so step by step.",
+        "At first learners produce only words and memorized chunks. Next they can mark information on a single word (a plural ending), then share it within a phrase (agreement inside a noun phrase), then across a whole sentence (subject-verb agreement), and finally between clauses. Each level depends on the one below, so none can be skipped. Processability Theory uses this hierarchy to predict stages across many languages.",
+        "The Teachability Hypothesis is the classroom corollary: instruction helps only when the learner is ready for the next stage. Teaching a structure two stages ahead will not make it appear in free speech, though teaching at the right moment can speed progress. The developmental order is widely supported. Teachability has had mixed support in later classroom studies, partly because readiness is hard to measure in a real class."
+      ],
+      "example": "English questions are the classic case. A learner may first ask \"You like coffee?\" with rising intonation, later front a question word without inverting (\"Where you are going?\"), then invert in simple questions (\"Is she here?\"), and only later produce \"Where are you going?\" A teacher who drills \"Where are you going?\" with a rising-intonation learner may hear it in drills but not in conversation. Taught one stage ahead, lessons can help.",
+      "whyItMatters": "It explains why students can produce a form perfectly in a drill and still not use it in conversation, and why curricula that follow developmental order make sense. It also gives a realistic message about pacing: some things cannot be rushed, but well-timed teaching helps.",
+      "sayIt": "Your brain builds grammar in a set order, a bit like levels in a game. You can't skip levels, but practicing at the right level moves you up faster. If something isn't sticking yet, it may just not be time.",
+      "misconceptions": [
+        {
+          "myth": "If a structure is taught clearly enough, any learner can start using it right away.",
+          "reality": "Learners can rehearse a structure in drills, but spontaneous use depends on whether their processing system has reached that stage. In Pienemann's study, instruction one step ahead worked and instruction further ahead did not, though later classroom studies are mixed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Teachability Hypothesis",
+          "def": "Pienemann's claim that instruction can only help a learner acquire a structure they are developmentally ready for."
+        },
+        {
+          "term": "processing hierarchy",
+          "def": "The ordered set of procedures for exchanging grammatical information, from single words up to links between clauses."
+        },
+        {
+          "term": "emergence criterion",
+          "def": "Counting a structure as acquired when it first appears systematically and productively, not when it becomes highly accurate."
+        }
+      ],
+      "people": [
+        "Manfred Pienemann"
+      ],
+      "sources": [
+        {
+          "cite": "Pienemann, M. (1984). Psychological constraints on the teachability of languages. Studies in Second Language Acquisition, 6(2), 186–214.",
+          "year": 1984,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100005015"
+        },
+        {
+          "cite": "Pienemann, M. (1998). Language processing and second language development: Processability theory. John Benjamins.",
+          "year": 1998,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/sibil.15"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "developmental-sequences"
+      ],
+      "related": [
+        "instructed-sla-effectiveness",
+        "interlanguage",
+        "focus-on-form",
+        "language-curriculum-development"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "incidental-intentional-learning",
+      "strand": "learning",
+      "title": "Incidental and Intentional Learning, and Involvement Load",
+      "aka": [
+        "Involvement Load Hypothesis"
+      ],
+      "tier": "extended",
+      "order": 17,
+      "gist": "We pick up some language as a by-product of reading or listening for meaning and some by studying on purpose; retention depends on how deeply a task engages us.",
+      "explain": [
+        "Incidental learning happens while you are doing something else, such as following a story or playing a game, and words stick without your meaning to learn them. Intentional learning is deliberate: flashcards, word lists, studying for a quiz. In research the line is drawn with a simple test: in an incidental condition, learners are not told in advance that they will be tested.",
+        "Jan Hulstijn stressed that memory depends less on the learner's intention than on what the mind does with the item. Building on this, Batia Laufer and Hulstijn proposed the Involvement Load Hypothesis in 2001. A task's involvement has three parts: need (does the task require the word?), search (must you find its meaning or form?) and evaluation (must you compare it with other words or judge whether it fits?). Higher involvement, they predicted, means better retention.",
+        "As predicted, tasks that make learners use a new word in their own sentences generally beat reading with glosses. A 2021 meta-analysis by Akifumi Yanagisawa and Stuart Webb found the components unequal: evaluation helped most, then need, while search added little. How often learners met the word mattered too. Most researchers now see the two kinds of learning as partners: extensive input supplies many encounters, and deliberate study makes particular items stick sooner."
+      ],
+      "example": "Three groups meet the word \"pernicious.\" Group A reads a story with the word glossed in the margin. Group B reads the same story and answers questions that require the word. Group C writes their own paragraph using it, deciding how it fits. Group C's task has the highest involvement load, and in studies with this kind of design, groups like C usually remember more of the new words a week later.",
+      "whyItMatters": "Students often ask whether watching shows or reading for fun \"counts\" as study. It does, but slowly. The research gives a practical answer: combine lots of enjoyable input with some deliberate, effortful work on the words that matter most, such as using them in your own writing.",
+      "sayIt": "You do pick up words just by reading and watching, but slowly. Words stick much better when you have to work with them: look them up, choose between them, use them in your own sentences. Do both.",
+      "misconceptions": [
+        {
+          "myth": "Words picked up from reading for fun are learned effortlessly, so incidental learning is always the better route.",
+          "reality": "Incidental learning is real but slow, and each word needs many encounters. Deliberate study is usually a more efficient way to learn a particular set of words. Most researchers recommend combining the two rather than choosing one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "incidental learning",
+          "def": "Learning that happens as a by-product of another activity; in experiments, learning without being told a test is coming."
+        },
+        {
+          "term": "intentional learning",
+          "def": "Deliberately setting out to learn particular items, such as studying a word list for a quiz."
+        },
+        {
+          "term": "involvement load",
+          "def": "Laufer and Hulstijn's measure of how much a task makes learners engage with a word, combining need, search and evaluation."
+        }
+      ],
+      "people": [
+        "Jan Hulstijn",
+        "Batia Laufer",
+        "Akifumi Yanagisawa",
+        "Stuart Webb"
+      ],
+      "sources": [
+        {
+          "cite": "Laufer, B., & Hulstijn, J. (2001). Incidental vocabulary acquisition in a second language: The construct of task-induced involvement. Applied Linguistics, 22(1), 1–26.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/22.1.1"
+        },
+        {
+          "cite": "Hulstijn, J. H., & Laufer, B. (2001). Some empirical evidence for the involvement load hypothesis in vocabulary acquisition. Language Learning, 51(3), 539–558.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00164"
+        },
+        {
+          "cite": "Hulstijn, J. H. (2003). Incidental and intentional learning. In C. J. Doughty & M. H. Long (Eds.), The handbook of second language acquisition (pp. 349–381). Blackwell.",
+          "year": 2003,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1002/9780470756492.ch12"
+        },
+        {
+          "cite": "Yanagisawa, A., & Webb, S. (2021). To what extent does the involvement load hypothesis predict incidental L2 vocabulary learning? A meta-analysis. Language Learning, 71(2), 487–536.",
+          "year": 2021,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12444"
+        }
+      ],
+      "prereqs": [
+        "implicit-explicit-knowledge"
+      ],
+      "related": [
+        "vocabulary-instruction",
+        "intensive-and-extensive-reading",
+        "word-knowledge",
+        "digital-wilds-extramural-learning"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "instructed-sla-effectiveness",
       "strand": "learning",
       "title": "Does Instruction Make a Difference?",
@@ -1028,6 +1566,149 @@
       "confidence": "high"
     },
     {
+      "id": "zpd-scaffolding",
+      "strand": "learning",
+      "title": "The Zone of Proximal Development and Scaffolding",
+      "aka": [
+        "ZPD"
+      ],
+      "tier": "extended",
+      "order": 21,
+      "gist": "Learners can do more with skilled help than alone, and good help is tuned to that gap, then gradually withdrawn as they take over.",
+      "explain": [
+        "Lev Vygotsky described the zone of proximal development (ZPD) as the distance between what a learner can do independently and what they can do with guidance from someone more capable. The zone shows abilities that are ripening rather than finished. For Vygotsky, teaching does the most good when it works inside that zone, a little ahead of where the learner already is.",
+        "Scaffolding, a term from David Wood, Jerome Bruner and Gail Ross, names the help itself: a tutor keeps the learner interested, simplifies the task, marks what matters and keeps frustration in check. In second language research, Ali Aljaafreh and James Lantolf showed that useful feedback is graduated and contingent. The tutor starts with the most implicit hint, offers more explicit help only when the learner needs it, and then pulls back.",
+        "The ZPD is not a fixed level that one test can measure. It is created in interaction and differs from task to task. Peers can scaffold each other too, as Merrill Swain's studies of collaborative dialogue show. A common criticism is that \"scaffolding\" has become a loose word for any help at all, which loses the core idea that support must fit the learner and fade."
+      ],
+      "example": "A learner writes \"Yesterday I go to the store.\" The tutor first asks, \"Is anything wrong in this sentence?\" If nothing, she points to the verb, then says \"think about tense,\" and only at last supplies \"went.\" In Aljaafreh and Lantolf's tutoring study, learners who at first needed very explicit help later fixed the same kind of error after a brief hint, or on their own. Needing less help was itself the evidence of learning.",
+      "whyItMatters": "It gives a precise way to talk about tutoring, peer review and office hours: good help is matched to the student and meant to disappear. It also explains why a student who needs less help each week is making real progress, even before grades show it.",
+      "sayIt": "The point of getting help is to need less of it. Ask for a small hint first, try again yourself, and ask for more only if you are really stuck.",
+      "misconceptions": [
+        {
+          "myth": "Scaffolding means giving students as much support as possible.",
+          "reality": "Scaffolding is calibrated and temporary. Help beyond what the learner needs, or help that never fades, takes the thinking away from them and slows the move to independent performance."
+        }
+      ],
+      "terms": [
+        {
+          "term": "zone of proximal development",
+          "def": "The gap between what a learner can do alone and what they can do with help from a more capable person."
+        },
+        {
+          "term": "scaffolding",
+          "def": "Temporary, adjustable support that lets a learner complete a task they could not yet manage alone, withdrawn as they gain control."
+        },
+        {
+          "term": "graduated feedback",
+          "def": "Feedback that moves step by step from implicit hints toward explicit correction, stopping at the least help that works."
+        }
+      ],
+      "people": [
+        "Lev Vygotsky",
+        "Jerome Bruner",
+        "James Lantolf",
+        "Merrill Swain"
+      ],
+      "sources": [
+        {
+          "cite": "Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Aljaafreh, A., & Lantolf, J. P. (1994). Negative feedback as regulation and second language learning in the zone of proximal development. The Modern Language Journal, 78(4), 465–483.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1994.tb02064.x"
+        },
+        {
+          "cite": "Lantolf, J. P., & Thorne, S. L. (2006). Sociocultural theory and the genesis of second language development. Oxford University Press.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "sociocultural-theory"
+      ],
+      "related": [
+        "dynamic-assessment",
+        "oral-corrective-feedback",
+        "output-hypothesis",
+        "classroom-interaction-irf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "acculturation-model",
+      "strand": "learning",
+      "title": "The Acculturation Model and Social Distance",
+      "tier": "extended",
+      "order": 22,
+      "gist": "John Schumann proposed that learners acquire a language only as far as they are socially and psychologically close to the community that speaks it.",
+      "explain": [
+        "John Schumann built the model from a case study of Alberto, a Costa Rican adult in the United States whose English stayed simplified and pidgin-like over months of observation. Alberto had little contact with English speakers and little wish to join them. Schumann proposed that acculturation, the process of adapting to a new culture, drives acquisition: a learner acquires a language only to the degree that he acculturates to its speakers.",
+        "Schumann divided the gap into social distance and psychological distance. Social distance covers group-level factors, such as whether the two groups see each other as equals, whether the learner's group wants to assimilate, how large and closed it is, and how long it plans to stay. Psychological distance covers the individual, such as language shock, culture shock and motivation.",
+        "Richard Schmidt's study of Wes complicated the picture. Wes was socially well integrated and communicated with confidence, yet his grammar barely developed, so close contact was not enough on its own. Today the model is credited with bringing social context into SLA early. Most researchers, though, see it as too deterministic: it treats groups as fixed and leaves little room for identity, agency and attention."
+      ],
+      "example": "Wes was a Japanese artist living in Honolulu who socialized mostly in English and was well liked by English speakers. By Schumann's measures his social and psychological distance were low, so the model predicted strong acquisition. Over the years Schmidt observed him, Wes became a fluent, effective communicator, yet he still left off plural and past-tense endings and leaned on fixed phrases. Low distance had bought communicative skill, not grammatical accuracy.",
+      "whyItMatters": "Students often assume that moving abroad or making local friends guarantees progress. This model and its critics give a balanced answer: contact and belonging matter a great deal for opportunity and motivation, but they do not by themselves produce accuracy. That balance is useful when advising on study abroad.",
+      "sayIt": "Getting close to the people who speak a language opens the door. Walking through it still takes attention to the language itself, so pair the friendships with some focused study.",
+      "misconceptions": [
+        {
+          "myth": "Living among speakers of a language guarantees you will learn it well.",
+          "reality": "Contact creates opportunities, but learners like Wes show that full social integration can sit alongside limited grammatical development. What learners do with the input, including noticing its forms, matters too."
+        }
+      ],
+      "terms": [
+        {
+          "term": "acculturation",
+          "def": "The process of adapting to the culture and social life of a new community."
+        },
+        {
+          "term": "social distance",
+          "def": "Group-level separation between a learner's community and the target community, such as unequal status, closed groups or a short planned stay."
+        },
+        {
+          "term": "psychological distance",
+          "def": "Individual factors that keep a learner apart from the target community, such as culture shock, language shock and low motivation."
+        }
+      ],
+      "people": [
+        "John Schumann",
+        "Richard Schmidt"
+      ],
+      "sources": [
+        {
+          "cite": "Schumann, J. H. (1978). The pidginization process: A model for second language acquisition. Newbury House.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Schumann, J. H. (1986). Research on the acculturation model for second language acquisition. Journal of Multilingual and Multicultural Development, 7(5), 379–392.",
+          "year": 1986,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/01434632.1986.9994254"
+        },
+        {
+          "cite": "Schmidt, R. W. (1983). Interaction, acculturation, and the acquisition of communicative competence: A case study of an adult. In N. Wolfson & E. Judd (Eds.), Sociolinguistics and language acquisition. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "interlanguage",
+        "second-foreign-language-contexts"
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "study-abroad-outcomes",
+        "identity-investment",
+        "fossilization"
+      ],
+      "hawaii": "Richard Schmidt, a longtime University of Hawaiʻi at Mānoa professor, studied Wes, a Japanese artist living in Honolulu. The case became one of the best-known challenges to the Acculturation Model and helped lead Schmidt toward the Noticing Hypothesis.",
+      "confidence": "high"
+    },
+    {
       "id": "social-turn-firth-wagner",
       "strand": "learning",
       "title": "The Social Turn in Second Language Acquisition",
@@ -1115,6 +1796,315 @@
         "douglas-fir-transdisciplinary-framework"
       ],
       "hawaii": "Two of the published replies to Firth and Wagner came from scholars tied to the University of Hawaiʻi at Mānoa: Michael Long, who spent over twenty years there, and Gabriele Kasper, now a retired professor there, known for conversation analysis of social interaction.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-socialization",
+      "strand": "learning",
+      "title": "Language Socialization",
+      "tier": "extended",
+      "order": 24,
+      "gist": "Newcomers are socialized through language and into using language, so learning a language and becoming a competent member of a community happen together.",
+      "explain": [
+        "Language socialization began in linguistic anthropology with Elinor Ochs and Bambi Schieffelin. They studied how caregivers in different societies talk to and around children. Their claim has two parts. People are socialized through language, because talk is how values and roles are passed on. And they are socialized to use language, learning what to say, to whom, and when.",
+        "Their comparisons showed that the familiar middle-class Western style, with simplified baby talk and adults treating babbles as conversation, is one cultural pattern among many. Communities differ in who speaks to children, how much they simplify and what counts as a competent speaker. In this view, learning grammar and learning to be a proper member of the group are a single process.",
+        "Patricia Duff, Karen Watson-Gegeo and others brought the approach to second language learning, studying classrooms, homestays, workplaces and heritage-language families. The work relies on long-term ethnography and recordings of everyday interaction. It shows that socialization runs both ways: newcomers can resist, reshape or partly adopt community ways. Its limit is scale, since it offers rich detail about a few settings rather than broad generalizations."
+      ],
+      "example": "Schieffelin worked with Kaluli families in Papua New Guinea. Kaluli mothers did not use simplified baby talk with toddlers. Instead, they modeled a whole utterance and told the child to repeat it to a third person, using the word elema, roughly \"say it like this.\" Through these routines, children learned not only words and grammar but how to tease, request and stand up for themselves in culturally proper ways.",
+      "whyItMatters": "It explains why students who study abroad or join a lab, a team or a workplace learn more than vocabulary: they learn how to be a member. It also helps advisors see heritage speakers and international students as people learning community norms, not just filling grammar gaps.",
+      "sayIt": "When you learn a language among its speakers, you are also learning how to be one of them: how to joke, ask, apologize and show respect. Those things are part of the language, not extras.",
+      "misconceptions": [
+        {
+          "myth": "Every culture talks to babies in simplified baby talk, so that is simply how language learning works.",
+          "reality": "Ochs and Schieffelin showed that caregiver talk varies widely. In some communities adults rarely simplify for young children or treat them as conversation partners, and the children still become fully competent speakers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "language socialization",
+          "def": "The process by which people learn a language and, through it, the values, roles and ways of acting of a community."
+        },
+        {
+          "term": "expert and novice",
+          "def": "The more experienced member who guides, and the newcomer who is being socialized; the roles can shift depending on the activity."
+        }
+      ],
+      "people": [
+        "Elinor Ochs",
+        "Bambi Schieffelin",
+        "Patricia Duff",
+        "Karen Watson-Gegeo"
+      ],
+      "sources": [
+        {
+          "cite": "Ochs, E., & Schieffelin, B. B. (1984). Language acquisition and socialization: Three developmental stories and their implications. In R. A. Shweder & R. A. LeVine (Eds.), Culture theory: Essays on mind, self, and emotion. Cambridge University Press.",
+          "year": 1984,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Watson-Gegeo, K. A. (2004). Mind, language, and epistemology: Toward a language socialization paradigm for SLA. The Modern Language Journal, 88(3), 331–350.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.0026-7902.2004.00233.x"
+        },
+        {
+          "cite": "Duff, P. A., & Talmy, S. (2011). Language socialization approaches to second language acquisition: Social, cultural, and linguistic development in additional languages. In D. Atkinson (Ed.), Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Watson-Gegeo, K. A., & Boggs, S. T. (1977). From verbal play to talk story: The role of routines in speech events among Hawaiian children. In S. Ervin-Tripp & C. Mitchell-Kernan (Eds.), Child discourse (pp. 67–90). Academic Press.",
+          "year": 1977,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-0-12-241950-8.50010-1"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner"
+      ],
+      "related": [
+        "study-abroad-outcomes",
+        "heritage-language-learners",
+        "ethnography",
+        "culturally-sustaining-pedagogy-talk-story"
+      ],
+      "hawaii": "Long before her second language work, Karen Watson-Gegeo, with Stephen Boggs, studied talk story among Hawaiian children: the overlapping, jointly told storytelling they used with one another, and the verbal routines that led up to it.",
+      "confidence": "high"
+    },
+    {
+      "id": "ca-sla-interactional-competence",
+      "strand": "learning",
+      "title": "Conversation Analysis and Interactional Competence",
+      "aka": [
+        "CA-SLA"
+      ],
+      "tier": "extended",
+      "order": 25,
+      "gist": "Close analysis of recorded talk shows second language learning as visible change, over time, in how people manage turns, repair and social actions together.",
+      "explain": [
+        "Conversation analysis (CA) studies recordings of real talk in fine detail: how speakers take turns, open and close topics, and repair trouble. After Alan Firth and Johannes Wagner's 1997 critique of mainstream SLA, researchers began using CA to study learning. Gabriele Kasper and Wagner argue that learning is visible in interaction itself, as change in what a speaker can do with others, not only as change inside the mind.",
+        "What develops is interactional competence: the ability to take turns, repair misunderstandings, show understanding and carry out actions such as disagreeing or telling a story, together with other speakers. Unlike a test score, it partly belongs to the interaction, because what counts as competent depends on what the other person does. Studies follow the same people over months and compare how they handle the same kind of action early and late.",
+        "Researchers in the cognitive tradition ask whether changes in interaction prove that knowledge was acquired, or only that a speaker adapted to a familiar partner and task. CA researchers reply that interaction is where language is used and learned, so it is a fair place to look. The work has also influenced speaking assessment, prompting raters to consider how test takers respond to a partner, not only their accuracy."
+      ],
+      "example": "John Hellermann followed low-level adult English learners in a U.S. classroom for up to two years and studied one small moment: how pairs opened the tasks their teacher assigned. Over time, the same pairs took up words and phrases from the teacher and from each other and used them to get their tasks started in more organized ways. No grammar test would capture this change. It lay in how they ran an activity together, which is what CA treats as learning.",
+      "whyItMatters": "It explains why a student can score well on tests and still struggle in a seminar or a job interview, and the reverse. It supports conversation partners, internships and group work as places where real competence is built, and gives a vocabulary for what speaking courses should develop.",
+      "sayIt": "Speaking well is not just saying correct sentences. It is knowing how to jump in, fix a misunderstanding and respond to the other person, and you build that by talking with real people over time.",
+      "misconceptions": [
+        {
+          "myth": "Interactional competence is just another name for speaking accurately.",
+          "reality": "A speaker can be accurate yet awkward at taking the floor, disagreeing politely or fixing a misunderstanding. Interactional competence concerns managing talk with others, and it can develop separately from grammar."
+        }
+      ],
+      "terms": [
+        {
+          "term": "interactional competence",
+          "def": "The ability to manage talk jointly with others: taking turns, repairing trouble, showing understanding and accomplishing social actions."
+        },
+        {
+          "term": "repair",
+          "def": "The ways speakers stop to fix trouble in speaking, hearing or understanding, such as asking \"sorry?\", restating or correcting a word."
+        },
+        {
+          "term": "turn",
+          "def": "One speaker's contribution to talk, from when they take the floor until another speaker does."
+        }
+      ],
+      "people": [
+        "Gabriele Kasper",
+        "Johannes Wagner",
+        "Numa Markee",
+        "Joan Kelly Hall"
+      ],
+      "sources": [
+        {
+          "cite": "Kasper, G., & Wagner, J. (2011). A conversation-analytic approach to second language acquisition. In D. Atkinson (Ed.), Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Hall, J. K., Hellermann, J., & Pekarek Doehler, S. (Eds.). (2011). L2 interactional competence and development. Multilingual Matters.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847694072"
+        },
+        {
+          "cite": "Hellermann, J. (2008). Social actions for classroom language learning. Multilingual Matters.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847690272"
+        },
+        {
+          "cite": "Hellermann, J. (2007). The development of practices for action in classroom dyadic interaction: Focus on task openings. The Modern Language Journal, 91(1), 83–96.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2007.00503.x"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner"
+      ],
+      "related": [
+        "conversation-analysis-turn-taking",
+        "conversation-discourse-analysis-methods",
+        "l2-pragmatics-and-pragmatic-failure",
+        "communicative-competence"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for conversation-analytic research on social interaction, following earlier work on speech act pragmatics and verbal protocols.",
+      "confidence": "high"
+    },
+    {
+      "id": "complex-dynamic-systems-theory",
+      "strand": "learning",
+      "title": "Complex Dynamic Systems Theory",
+      "aka": [
+        "CDST",
+        "Dynamic Systems Theory",
+        "complexity theory"
+      ],
+      "tier": "extended",
+      "order": 26,
+      "gist": "Language develops from many interacting factors over time, so progress is nonlinear and variable, and individual learning paths rarely look like the group average.",
+      "explain": [
+        "Complex Dynamic Systems Theory (CDST) borrows ideas from the study of weather, ecosystems and other complex systems. Diane Larsen-Freeman brought it into SLA in 1997, and Kees de Bot, Wander Lowie and Marjolijn Verspoor developed it further. A learner's language is treated as a system of many parts, such as vocabulary, grammar, motivation, input and social setting, all affecting one another and changing over time.",
+        "Because the parts interact, change is nonlinear: small causes can have large effects, and progress comes in plateaus, setbacks and sudden jumps. Variability, the ups and downs from one day to the next, is treated as information rather than measurement noise. A burst of variability can come just before a learner moves to a new stage. Systems can also settle into attractor states, stable patterns that are hard to shift.",
+        "CDST calls for dense longitudinal studies of individuals, since group averages can hide how anyone actually learns. Critics say it describes well but predicts little, and that \"everything is connected\" is hard to test. Supporters answer with new methods, such as time-series analysis and detailed case studies. The approach is now widely used to study motivation, anxiety and teaching as well as language."
+      ],
+      "example": "Diane Larsen-Freeman collected speech and writing from five Chinese learners of English several times over a period of months, measuring complexity, accuracy and fluency. Averaged together, the group improved fairly smoothly. Individually, the picture was messier: each learner followed her own path, with gains, plateaus and slips, and progress on one measure did not always come with progress on the others. The tidy group curve hid how each person actually developed.",
+      "whyItMatters": "It gives advisors a solid answer for students who feel they have stalled or slid backward: plateaus and dips are a normal part of development, not proof of failure. It also warns against judging one student by a class average or by a single test date.",
+      "sayIt": "Language learning is not a straight line. Most people hit plateaus, slip back, then jump ahead. A bad week does not mean you have stopped learning.",
+      "misconceptions": [
+        {
+          "myth": "Ups and downs in a learner's performance are just noise or a sign of carelessness.",
+          "reality": "In CDST, variability is information. It shows the system is changing, and a burst of inconsistency can come right before a learner moves to a new level."
+        }
+      ],
+      "terms": [
+        {
+          "term": "nonlinearity",
+          "def": "The property that effects are not proportional to causes, so a small change can have a large result, or a large one very little."
+        },
+        {
+          "term": "attractor state",
+          "def": "A stable pattern that a system settles into and that takes considerable energy to move it out of."
+        },
+        {
+          "term": "intra-individual variability",
+          "def": "Fluctuation within one learner's performance over time, treated in CDST as a window on development."
+        }
+      ],
+      "people": [
+        "Diane Larsen-Freeman",
+        "Kees de Bot",
+        "Marjolijn Verspoor",
+        "Wander Lowie"
+      ],
+      "sources": [
+        {
+          "cite": "Larsen-Freeman, D. (1997). Chaos/complexity science and second language acquisition. Applied Linguistics, 18(2), 141–165.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/18.2.141"
+        },
+        {
+          "cite": "de Bot, K., Lowie, W., & Verspoor, M. (2007). A Dynamic Systems Theory approach to second language acquisition. Bilingualism: Language and Cognition, 10(1), 7–21.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728906002732"
+        },
+        {
+          "cite": "Larsen-Freeman, D., & Cameron, L. (2008). Complex systems and applied linguistics. Oxford University Press.",
+          "year": 2008,
+          "kind": "book"
+        },
+        {
+          "cite": "Larsen-Freeman, D. (2006). The emergence of complexity, fluency, and accuracy in the oral and written production of five Chinese learners of English. Applied Linguistics, 27(4), 590–619.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/aml029"
+        }
+      ],
+      "prereqs": [
+        "usage-based-approaches",
+        "developmental-sequences"
+      ],
+      "related": [
+        "motivation-dynamics-dmc",
+        "cross-sectional-longitudinal-designs",
+        "fossilization",
+        "teaching-speaking-caf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework",
+      "strand": "learning",
+      "title": "The Douglas Fir Group Framework",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Fifteen scholars from different research traditions proposed in 2016 that language learning happens at once in interaction, in communities and institutions, and within society-wide ideologies.",
+      "explain": [
+        "By the 2010s, SLA had split into many camps: cognitive, sociocultural, usage-based, identity-focused and more. The Douglas Fir Group, fifteen researchers from these different traditions, wrote a joint framework published in The Modern Language Journal in 2016. They did not try to merge the theories. They tried to show how each studies a different layer of one complex reality: multilingual learning in a globalized world.",
+        "The framework has three nested levels. The micro level is moment-to-moment social activity, where learners use their minds and bodies in interaction. The meso level is sociocultural institutions and communities, such as families, schools, workplaces and religious groups, which shape who learns what. The macro level is ideological structures, society-wide beliefs about language, nation, economy and worth. Each level shapes, and is shaped by, the others.",
+        "The group also set out ten themes, among them that language learning is both cognitive and social, that it is bound up with identity and agency, and that emotion plays a part. The framework is widely cited as a map of the field and a call to bridge camps. Critics note that a framework this broad is easier to endorse than to test, and studies that truly connect all three levels remain rare."
+      ],
+      "example": "Picture a teenager from the Philippines at a Honolulu high school. At the micro level, she negotiates meaning with a classmate during a group task. At the meso level, her school places her in an English learner program, and her family's church holds services in Ilocano. At the macro level, public beliefs about \"standard\" English and about immigrants shape how teachers hear her accent. The framework asks researchers to keep all three in view.",
+      "whyItMatters": "It is a handy map for explaining why a Second Language Studies program teaches cognition, classrooms, policy and ideology side by side. A student's progress depends on their mind, their communities and the society around them, and different courses address different layers.",
+      "sayIt": "Learning a language happens in three places at once: in your conversations, in the groups you belong to, like school or family, and in what your whole society believes about languages and the people who speak them.",
+      "misconceptions": [
+        {
+          "myth": "The Douglas Fir Group framework replaced cognitive theories of SLA with social ones.",
+          "reality": "It explicitly includes cognition. Its aim was to connect cognitive and social traditions as studies of different levels of the same process, not to declare one side the winner."
+        }
+      ],
+      "terms": [
+        {
+          "term": "micro level",
+          "def": "Moment-to-moment social activity, where learners interact using language, gesture and other resources."
+        },
+        {
+          "term": "meso level",
+          "def": "Sociocultural institutions and communities, such as schools, families and workplaces, that shape learners' opportunities."
+        },
+        {
+          "term": "macro level",
+          "def": "Society-wide ideological structures, such as beliefs about language, nation and economic value."
+        },
+        {
+          "term": "transdisciplinary",
+          "def": "Going beyond borrowing between fields to frame shared problems that no single tradition can address on its own."
+        }
+      ],
+      "people": [
+        "Diane Larsen-Freeman",
+        "Lourdes Ortega",
+        "Merrill Swain",
+        "Bonny Norton"
+      ],
+      "sources": [
+        {
+          "cite": "The Douglas Fir Group. (2016). A transdisciplinary framework for SLA in a multilingual world. The Modern Language Journal, 100(S1), 19–47.",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/modl.12301"
+        },
+        {
+          "cite": "Atkinson, D. (Ed.). (2011). Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203830932"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner",
+        "usage-based-approaches"
+      ],
+      "related": [
+        "language-ideologies",
+        "identity-investment",
+        "complex-dynamic-systems-theory",
+        "sociocultural-theory"
+      ],
+      "hawaii": "Lourdes Ortega, one of the fifteen authors, earned her PhD in Second Language Studies at the University of Hawaiʻi at Mānoa.",
       "confidence": "high"
     }
   ],
@@ -1294,6 +2284,66 @@
       "why": "The positions differ on how much of the inborn endowment is still available after childhood. Which one is right is still argued, and usage-based researchers question whether a language-specific endowment exists at all."
     },
     {
+      "id": "error-analysis--1",
+      "concept": "error-analysis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student's essay contains \"He don't like it\" in every paragraph, plus one \"teh\" for \"the.\" Using Corder's distinction, how should a tutor read these two problems differently?",
+      "answer": "\"He don't\" recurs across the essay, so it is an error: it reflects the student's current rule for negation and agreement, and the student probably cannot fix it alone. \"Teh\" is a one-off typo, a mistake the student could correct on rereading. Feedback is better spent on the systematic error.",
+      "points": [
+        "Recurring, systematic forms are errors that reveal the learner's current rule",
+        "One-off slips the learner can self-correct are mistakes",
+        "Errors are evidence of a developing system and deserve the feedback"
+      ]
+    },
+    {
+      "id": "error-analysis--2",
+      "concept": "error-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher collects writing from learners of English whose first languages are Spanish and Japanese. Both groups often write \"childs\" and \"mouses.\" What is the best explanation?",
+      "choices": [
+        "Transfer of plural patterns from both first languages",
+        "Random slips caused by writing under time pressure",
+        "Overgeneralization of the regular plural rule as learners build a system",
+        "Avoidance of irregular nouns that the learners find difficult"
+      ],
+      "answer": 2,
+      "why": "The same error across very different first languages points to a shared developmental process: learners have found the -s rule and applied it too widely. Transfer would predict different errors for each group, slips would not be systematic, and avoidance would mean the nouns did not appear at all."
+    },
+    {
+      "id": "error-analysis--3",
+      "concept": "error-analysis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Corder's terms, a mistake is a systematic deviation that the learner cannot yet correct on their own.",
+      "answer": false,
+      "why": "That describes an error. A mistake is a performance slip, like a typo, that the speaker can fix once it is pointed out."
+    },
+    {
+      "id": "error-analysis--4",
+      "concept": "error-analysis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each learner behavior to the best description.",
+      "pairs": [
+        [
+          "Writes \"goed\" and \"buyed\" in every essay",
+          "Systematic error from overgeneralization"
+        ],
+        [
+          "Says \"I go\" for \"I went\" when tired, then fixes it",
+          "Mistake"
+        ],
+        [
+          "Never uses relative clauses, always paraphrasing around them",
+          "Avoidance"
+        ]
+      ],
+      "why": "Errors recur and reveal a rule; mistakes are slips the speaker can repair. Avoidance is the trap Schachter pointed out: a structure the learner steers around never shows up as an error, so error counts alone can mislead."
+    },
+    {
       "id": "interlanguage--1",
       "concept": "interlanguage",
       "type": "recall",
@@ -1421,6 +2471,109 @@
         "sequences"
       ],
       "why": "A developmental sequence tracks one structure through its stages. An acquisition order is different: it ranks several structures, such as -ing and third person -s, by when each is mastered."
+    },
+    {
+      "id": "fossilization--1",
+      "concept": "fossilization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A senior who spent two years in Japan says, \"I've made the same particle mistakes for five years, so I guess I've fossilized.\" What would you tell them, drawing on the current debate?",
+      "answer": "Plateaus like this are common and usually affect only a few features. Researchers find it very hard to prove a form can never change, so many speak of stabilization rather than permanent fossilization. Targeted attention and feedback on those particles may still move them.",
+      "points": [
+        "Plateaus are common and usually selective",
+        "Permanence is hard to prove; stabilization is the safer term",
+        "Focused attention and feedback can still help"
+      ]
+    },
+    {
+      "id": "fossilization--2",
+      "concept": "fossilization",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Selinker used the term ___ for the return of an earlier non-target form that a learner seemed to have moved past.",
+      "answers": [
+        "backsliding",
+        "back-sliding"
+      ],
+      "why": "Backsliding is when an old form reappears, often under stress or divided attention. It is one reason Selinker thought some forms were fossilized rather than gone."
+    },
+    {
+      "id": "fossilization--3",
+      "concept": "fossilization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Fossilization usually affects a learner's whole language at once rather than particular features.",
+      "answer": false,
+      "why": "It is usually selective. A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck."
+    },
+    {
+      "id": "fossilization--4",
+      "concept": "fossilization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An advanced learner uses articles correctly in her writing, but her article errors come back when she presents at a conference under stress. Which interpretation fits current thinking best?",
+      "choices": [
+        "A stabilized feature resurfacing under pressure, not proof of permanence",
+        "Proof that she has fossilized and further instruction would be wasted",
+        "A sign that she has forgotten the article rule she once knew",
+        "Evidence that her first language has replaced her English grammar"
+      ],
+      "answer": 0,
+      "why": "Old forms reappearing when attention is stretched is classic backsliding, and her correct writing shows the knowledge is there. Calling it permanent claims more than the evidence shows, which is exactly Long's point about stabilization."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--1",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "According to the Fundamental Difference Hypothesis, what do adults rely on in place of the child's acquisition mechanism, and why would that make adult outcomes so variable?",
+      "answer": "Adults rely on their first language as a model of what a language is like, plus general problem-solving abilities. Because those resources depend on the individual (their first language, aptitude, effort, instruction and motivation), outcomes vary widely and full native-like success is rare.",
+      "points": [
+        "First-language knowledge serves as a model",
+        "General problem solving replaces a language-specific mechanism",
+        "These resources differ from person to person, so results vary"
+      ]
+    },
+    {
+      "id": "fundamental-difference-hypothesis--2",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which observation was central to Bley-Vroman's case for a fundamental difference?",
+      "choices": [
+        "Adults and children pass through identical stages at identical rates",
+        "Adult outcomes vary widely and fully native-like success is rare",
+        "Children benefit more from grammar lessons than adults do",
+        "Adults master pronunciation more easily than they master vocabulary"
+      ],
+      "answer": 1,
+      "why": "Children almost always succeed while adults vary enormously, and that contrast is what the hypothesis sets out to explain. Identical paths would argue against a difference, and instruction actually matters more for adults, not less."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--3",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Fundamental Difference Hypothesis holds that adult learners draw heavily on their first language as a model of how languages work.",
+      "answer": true,
+      "why": "That is one of its two main claims. The other is that adults use general problem-solving abilities rather than a language-specific mechanism."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--4",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that adult learners know a subtle grammatical restriction that is never taught and does not exist in their first language. How does this bear on the Fundamental Difference Hypothesis?",
+      "choices": [
+        "It supports it, because the adults clearly used general problem solving",
+        "It is irrelevant, because the hypothesis is only about pronunciation",
+        "It supports it, because the knowledge must have come from the first language",
+        "It challenges it, because adults may still have language-specific access"
+      ],
+      "answer": 3,
+      "why": "Knowledge that was neither taught nor transferred is hard to explain with first-language knowledge and problem solving alone. This is the kind of evidence full-access researchers such as Schwartz and Sprouse use against the hypothesis."
     },
     {
       "id": "monitor-model--1",
@@ -1769,6 +2922,257 @@
       "why": "Timed, meaning-focused tasks such as repeating sentences leave little chance to consult rules. Untimed judgments, rule statements and fill-in exercises let explicit knowledge do the work, so students can look good on them even when fluent use is weak."
     },
     {
+      "id": "skill-acquisition-theory--1",
+      "concept": "skill-acquisition-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student aced every grammar quiz in first-year French but freezes in conversation. How does Skill Acquisition Theory explain this, and what would it recommend?",
+      "answer": "The student has declarative knowledge of the rules and has practiced quiz-type tasks, but has not proceduralized the rules for speech. Practice is skill-specific, so the remedy is plenty of meaningful speaking practice that uses those forms, ideally under realistic time pressure.",
+      "points": [
+        "Knowing a rule is declarative knowledge, not yet procedural",
+        "Practice is skill-specific: quiz practice builds quiz skill",
+        "Speaking fluency needs extensive, meaningful speaking practice"
+      ]
+    },
+    {
+      "id": "skill-acquisition-theory--2",
+      "concept": "skill-acquisition-theory",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the stages of skill acquisition in order, from first to last.",
+      "sequence": [
+        "Declarative knowledge of the rule",
+        "Proceduralization through practice",
+        "Automatic use"
+      ],
+      "why": "Knowledge starts as something you can state, becomes something you can do with effort, and ends as something you do without thinking."
+    },
+    {
+      "id": "skill-acquisition-theory--3",
+      "concept": "skill-acquisition-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A business English teacher wants students to write professional emails faster and more accurately. Based on skill-specificity, which practice is most likely to help?",
+      "choices": [
+        "Listening to sample emails read aloud by a native speaker",
+        "Memorizing the rules for polite requests until recall is perfect",
+        "Fill-in-the-blank drills on isolated sentences with request forms",
+        "Timed practice writing real emails that need the target forms"
+      ],
+      "answer": 3,
+      "why": "Practice improves mainly the skill practiced, so the practice should look like the target task. Memorizing rules builds only declarative knowledge, blank-filling builds blank-filling, and listening builds comprehension more than writing."
+    },
+    {
+      "id": "skill-acquisition-theory--4",
+      "concept": "skill-acquisition-theory",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Skill Acquisition Theory holds that learning works best when learners never receive explicit rules and simply practice.",
+      "answer": false,
+      "why": "The theory starts from explicit, declarative knowledge and then uses practice to turn it into fast, automatic performance. Avoiding rules altogether is closer to purely input-based views."
+    },
+    {
+      "id": "input-processing--1",
+      "concept": "input-processing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A beginner hears \"Yesterday I walked to class\" and understands it perfectly. Why might she still learn nothing about the past-tense ending, according to VanPatten?",
+      "answer": "\"Yesterday\" already tells her the event is in the past, so by the Lexical Preference principle she can skip the -ed ending, which carries the same meaning. She processes for meaning first, and with limited capacity the redundant ending never becomes intake.",
+      "points": [
+        "Learners process input for meaning first",
+        "A word like \"yesterday\" makes the ending redundant",
+        "Redundant grammar is skipped and never becomes intake"
+      ]
+    },
+    {
+      "id": "input-processing--2",
+      "concept": "input-processing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner of Spanish hears \"Lo visita la mujer\" (the woman visits him) and understands it as \"He visits the woman.\" Which processing strategy best explains the misreading?",
+      "choices": [
+        "The Lexical Preference principle",
+        "The First Noun Principle",
+        "The Primacy of Content Words principle",
+        "Noticing the gap in her own output"
+      ],
+      "answer": 1,
+      "why": "She took the first pronoun, \"lo,\" as the doer of the action. Lexical Preference is about skipping grammar that a word already expresses, Primacy of Content Words is about grabbing nouns and verbs before endings, and noticing the gap concerns comparing one's own speech with others'."
+    },
+    {
+      "id": "input-processing--3",
+      "concept": "input-processing",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each input processing principle to what learners tend to do.",
+      "pairs": [
+        [
+          "Primacy of Content Words",
+          "Process nouns and verbs before grammatical endings"
+        ],
+        [
+          "Lexical Preference",
+          "Skip a form when a word already carries its meaning"
+        ],
+        [
+          "First Noun Principle",
+          "Take the first noun or pronoun as the doer"
+        ]
+      ],
+      "why": "All three are shortcuts for getting meaning quickly with limited capacity. Each one lets some grammar slip past unprocessed, which is what processing instruction targets."
+    },
+    {
+      "id": "input-processing--4",
+      "concept": "input-processing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In processing instruction, the learners' main activity is producing the target form in speaking and writing drills.",
+      "answer": false,
+      "why": "Processing instruction works through comprehension. Learners interpret structured input in which the form is the only route to the meaning; they do not have to produce it."
+    },
+    {
+      "id": "input-processing--5",
+      "concept": "input-processing",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What makes a structured input activity different from ordinary listening or reading practice?",
+      "choices": [
+        "Learners repeat the target form aloud until it becomes automatic",
+        "Learners get corrective feedback each time they say the form",
+        "Learners can get the meaning right only by processing the form",
+        "Learners read long authentic texts where the form appears often"
+      ],
+      "answer": 2,
+      "why": "Structured input removes the shortcuts, such as time words, so the form becomes the only clue to meaning. Repetition and feedback are output-based, and frequent exposure alone still lets learners skip the form."
+    },
+    {
+      "id": "processability-theory--1",
+      "concept": "processability-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher says, \"We drilled inverted questions for three weeks and my beginners still say 'You like pizza?' in conversation.\" How would the Teachability Hypothesis explain this, and what would it suggest?",
+      "answer": "The learners are at an early question stage, and inversion is several stages beyond what their processing system can handle in spontaneous speech. Drills let them rehearse it, but it will not appear freely until they are ready. Teaching the next stage, such as fronting a question word or \"do\" (\"Do you like pizza?\"), is more likely to pay off.",
+      "points": [
+        "Spontaneous use depends on the learner's current stage",
+        "Structures far beyond that stage are not acquired from teaching",
+        "Instruction works best aimed at the next stage"
+      ]
+    },
+    {
+      "id": "processability-theory--2",
+      "concept": "processability-theory",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these steps of Pienemann's processing hierarchy in order, from earliest to latest.",
+      "sequence": [
+        "Words and memorized chunks",
+        "Information marked on a single word",
+        "Information shared within a phrase",
+        "Information shared across the sentence",
+        "Information shared between clauses"
+      ],
+      "why": "Each procedure builds on the one below it, which is why the order cannot be skipped. Subject-verb agreement, for example, needs information to travel across the sentence, so it comes after phrase-level agreement."
+    },
+    {
+      "id": "processability-theory--3",
+      "concept": "processability-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner of English regularly fronts question words without inverting (\"Where you are going?\"). What would the Teachability Hypothesis recommend teaching next?",
+      "choices": [
+        "Embedded questions such as \"I wonder where he is going\"",
+        "Rising-intonation questions to secure the basics first",
+        "No question forms until inversion appears on its own",
+        "Simple inverted questions such as \"Is she here?\""
+      ],
+      "answer": 3,
+      "why": "Simple inversion is the next stage up, so it is what this learner is ready for. Embedded questions are several stages further ahead, rising intonation is behind her, and waiting gives up the speed-up that well-timed teaching can bring."
+    },
+    {
+      "id": "processability-theory--4",
+      "concept": "processability-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Processability Theory predicts that learners can skip a developmental stage if the structure is taught explicitly.",
+      "answer": false,
+      "why": "Each stage depends on the processing procedures of the one below, so stages cannot be skipped. Teaching can speed movement to the next stage, not leap over it."
+    },
+    {
+      "id": "processability-theory--5",
+      "concept": "processability-theory",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Pienemann's claim that instruction helps only when a learner is ready for the next developmental stage is called the ___ Hypothesis.",
+      "answers": [
+        "Teachability",
+        "teachability"
+      ],
+      "why": "The Teachability Hypothesis is the classroom side of Processability Theory: readiness limits what teaching can achieve."
+    },
+    {
+      "id": "incidental-intentional-learning--1",
+      "concept": "incidental-intentional-learning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks, \"If I watch Korean dramas every night, do I still need to study vocabulary?\" How would you answer using research on incidental and intentional learning?",
+      "answer": "Watching does build vocabulary incidentally, but slowly, and each word needs many encounters. Words stick better when a task makes you work with them: looking them up, choosing between them, using them in your own sentences. The best plan combines lots of enjoyable input with some deliberate study of the words that matter.",
+      "points": [
+        "Incidental learning is real but slow and needs many encounters",
+        "Deeper involvement (need, search, evaluation) improves retention",
+        "Combine extensive input with deliberate study"
+      ]
+    },
+    {
+      "id": "incidental-intentional-learning--2",
+      "concept": "incidental-intentional-learning",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each task feature to the component of involvement load it represents.",
+      "pairs": [
+        [
+          "The task cannot be completed without the word",
+          "Need"
+        ],
+        [
+          "The learner has to look up what the word means",
+          "Search"
+        ],
+        [
+          "The learner decides which of several words best fits a sentence",
+          "Evaluation"
+        ]
+      ],
+      "why": "Need is about whether the task requires the word, search about finding its meaning or form, and evaluation about comparing it with alternatives or judging its fit. Tasks with more of these tend to produce better retention."
+    },
+    {
+      "id": "incidental-intentional-learning--3",
+      "concept": "incidental-intentional-learning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher wants students to remember ten new words from a reading. Which follow-up task has the highest involvement load?",
+      "choices": [
+        "Rereading the text with the ten words glossed in the margin",
+        "Writing an original paragraph that uses each of the new words",
+        "Listening to a podcast in which the words occur several times",
+        "Copying the words and their definitions into a notebook"
+      ],
+      "answer": 1,
+      "why": "Writing with the words creates need and strong evaluation of how each word fits a context, the components that research links most to retention. Glossed reading and listening supply encounters with little involvement, and copying requires almost no judgment."
+    },
+    {
+      "id": "incidental-intentional-learning--4",
+      "concept": "incidental-intentional-learning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In research studies, learning is called incidental when learners are not told in advance that they will be tested on the items.",
+      "answer": true,
+      "why": "This is the standard operational definition. It does not mean learners pay no attention; it means they are not deliberately trying to memorize for a test."
+    },
+    {
       "id": "instructed-sla-effectiveness--1",
       "concept": "instructed-sla-effectiveness",
       "type": "recall",
@@ -1966,6 +3370,131 @@
       "why": "Mediation is the core of the theory: humans think with tools, and language is the most important one. Internalization is what happens to that mediated activity over time."
     },
     {
+      "id": "zpd-scaffolding--1",
+      "concept": "zpd-scaffolding",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A peer tutor says she always gives students the correct answer right away so they do not get frustrated. Using the ZPD and scaffolding, what would you suggest she change, and why?",
+      "answer": "Start with the least explicit help, such as asking whether anything looks wrong, and give more only if the student needs it. Handing over the answer skips the student's own attempt, hides what they can nearly do alone, and builds no independence. Help should shrink as the student gains control.",
+      "points": [
+        "Begin with implicit hints and increase only as needed",
+        "The learner should do as much of the work as possible",
+        "Support should fade over time",
+        "Needing less help is a sign of progress"
+      ]
+    },
+    {
+      "id": "zpd-scaffolding--2",
+      "concept": "zpd-scaffolding",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two students both fail to correct the same past-tense error on their own. With a tutor, one fixes it after \"look at this line again,\" while the other needs the tutor to say the correct form. What would a sociocultural researcher conclude?",
+      "choices": [
+        "They are at the same level, because neither student corrected it alone",
+        "The second student lacks aptitude and belongs in a lower class",
+        "The first student is closer to independent control of the form",
+        "Only their unassisted test scores count as evidence of learning"
+      ],
+      "answer": 2,
+      "why": "How much help a learner needs reveals development that unassisted performance hides. The first trap treats solo performance as the whole story, which is exactly what the ZPD concept challenges. The aptitude and test-score choices ignore what assisted performance shows."
+    },
+    {
+      "id": "zpd-scaffolding--3",
+      "concept": "zpd-scaffolding",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In graduated feedback, a tutor begins with explicit correction and moves to subtle hints later.",
+      "answer": false,
+      "why": "It runs the other way. The tutor starts with the most implicit help and becomes more explicit only if the learner needs it, so the learner does as much of the work as possible."
+    },
+    {
+      "id": "zpd-scaffolding--4",
+      "concept": "zpd-scaffolding",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "A learner writes \"Yesterday I go to the store.\" Put these tutor moves in the order graduated feedback would use them.",
+      "sequence": [
+        "Ask whether anything in the sentence is wrong",
+        "Point to the verb",
+        "Say \"think about tense\"",
+        "Supply the form \"went\""
+      ],
+      "why": "Each step gives a little more help than the last. The tutor stops at whichever step lets the learner fix it, so supplying the answer comes only at the end."
+    },
+    {
+      "id": "zpd-scaffolding--5",
+      "concept": "zpd-scaffolding",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Support that is tuned to a learner's needs and gradually withdrawn as they gain control is called ___.",
+      "answers": [
+        "scaffolding"
+      ],
+      "why": "Scaffolding, a term from Wood, Bruner and Ross, is temporary by design. Help that never fades is not scaffolding in the original sense."
+    },
+    {
+      "id": "acculturation-model--1",
+      "concept": "acculturation-model",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why Schmidt's case of Wes was a problem for the Acculturation Model.",
+      "answer": "The model predicts that low social and psychological distance leads to strong acquisition. Wes was well integrated and socially close to English speakers, yet his grammar stayed limited even as he became a fluent communicator. So closeness alone did not produce accuracy, which suggests other factors, such as attention to form, matter.",
+      "points": [
+        "The model ties acquisition to social and psychological closeness",
+        "Wes had low distance",
+        "He became a good communicator but grammar barely developed",
+        "Contact is not sufficient for accuracy"
+      ]
+    },
+    {
+      "id": "acculturation-model--2",
+      "concept": "acculturation-model",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        [
+          "Acculturation",
+          "Adapting to the culture and social life of a new community"
+        ],
+        [
+          "Social distance",
+          "Group-level separation, such as unequal status or a short planned stay"
+        ],
+        [
+          "Psychological distance",
+          "Individual factors such as culture shock and low motivation"
+        ]
+      ],
+      "why": "Schumann split distance into a group level (social) and an individual level (psychological). Acculturation is the overall process the two kinds of distance hold back."
+    },
+    {
+      "id": "acculturation-model--3",
+      "concept": "acculturation-model",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student spends a year in Spain but lives with English-speaking classmates, rarely talks to locals, and plans to leave as soon as the year ends. What would the Acculturation Model predict?",
+      "choices": [
+        "Rapid acquisition, since living abroad supplies plenty of input",
+        "Normal acquisition, since adults learn mainly by studying rules",
+        "Early fossilization, since she began after the critical period",
+        "Limited acquisition, since her social and psychological distance is high"
+      ],
+      "answer": 3,
+      "why": "The model makes social and psychological closeness the key variable, and she has little of either. The first choice assumes being in the country is enough, which the model denies. The other two appeal to explanations the model does not use."
+    },
+    {
+      "id": "acculturation-model--4",
+      "concept": "acculturation-model",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Schmidt's study of Wes supported the Acculturation Model's prediction that a socially integrated learner will acquire grammar well.",
+      "answer": false,
+      "why": "Wes was socially integrated but his grammar barely developed, so the case challenged the model rather than supporting it."
+    },
+    {
       "id": "social-turn-firth-wagner--1",
       "concept": "social-turn-firth-wagner",
       "type": "recall",
@@ -2012,6 +3541,248 @@
       "prompt": "After the social turn, cognitive approaches to second language acquisition were largely abandoned.",
       "answer": false,
       "why": "Cognitive research remains strong. The field became plural: most researchers now see learning as both cognitive and social and disagree mainly about emphasis."
+    },
+    {
+      "id": "language-socialization--1",
+      "concept": "language-socialization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An international student says her English is fine but she still feels like an outsider in her lab group. How would a language socialization view describe what she is still learning?",
+      "answer": "She is being socialized into a community: learning how members joke, ask for help, disagree, and show expertise or deference. In this view those ways of using language are part of learning the language, and they are learned through participation over time, not just from grammar study.",
+      "points": [
+        "Learning a language includes learning to be a community member",
+        "Socialization happens through language and into using language",
+        "It takes participation over time",
+        "Norms vary by community"
+      ]
+    },
+    {
+      "id": "language-socialization--2",
+      "concept": "language-socialization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher wants to know how exchange students in Japanese homestays learn when to use polite and casual speech. Which design fits a language socialization approach best?",
+      "choices": [
+        "Record dinner-table talk over months and follow how students' choices change",
+        "Give a grammar test of polite verb forms before and after the stay",
+        "Run a lab experiment timing how fast students recognize polite forms",
+        "Survey students once about their attitudes toward Japanese culture"
+      ],
+      "answer": 0,
+      "why": "Language socialization research relies on long-term recordings of everyday interaction in the community. A grammar test or reaction-time study captures knowledge of forms, not how use is learned in context, and a one-time survey captures attitudes rather than socialization."
+    },
+    {
+      "id": "language-socialization--3",
+      "concept": "language-socialization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Language socialization research found that communities differ in whether adults simplify their speech for young children.",
+      "answer": true,
+      "why": "Ochs and Schieffelin showed that simplified baby talk is one cultural pattern among many. Kaluli mothers, for example, modeled full utterances for children to repeat instead."
+    },
+    {
+      "id": "language-socialization--4",
+      "concept": "language-socialization",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "In language socialization research, the newcomer is called the novice, and the more experienced member who guides them is called the ___.",
+      "answers": [
+        "expert",
+        "an expert",
+        "expert member"
+      ],
+      "why": "Expert and novice are roles in an activity, not fixed identities. A newcomer can be the expert in another setting, and socialization can flow both ways."
+    },
+    {
+      "id": "ca-sla-interactional-competence--1",
+      "concept": "ca-sla-interactional-competence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student has a high speaking test score but freezes in seminar discussions. Using the idea of interactional competence, explain how both can be true.",
+      "answer": "A test may measure accuracy and fluency in a monologue, while a seminar demands managing talk with others: finding a moment to take a turn, responding to what was just said, disagreeing politely and repairing misunderstandings. Interactional competence is a separate ability, built through practice in real interaction.",
+      "points": [
+        "Accuracy is not the same as managing talk with others",
+        "Interactional competence includes turn-taking, repair and social actions",
+        "It depends partly on the other speakers",
+        "It develops through participation over time"
+      ]
+    },
+    {
+      "id": "ca-sla-interactional-competence--2",
+      "concept": "ca-sla-interactional-competence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records the same learner telling stories to classmates in September and again in May. In May the learner previews the story, checks that listeners are following, and handles their questions smoothly. How would a CA researcher describe this?",
+      "choices": [
+        "As evidence that her underlying grammar has been fully acquired",
+        "As a performance effect with no bearing on what she has learned",
+        "As a result of lowered anxiety letting more input reach her",
+        "As learning, visible as change in how she organizes the activity"
+      ],
+      "answer": 3,
+      "why": "CA-SLA treats change in how a person accomplishes actions with others as learning itself. The first choice reaches for hidden grammar the data do not show, the second dismisses interaction as mere performance, and the third borrows the affective filter."
+    },
+    {
+      "id": "ca-sla-interactional-competence--3",
+      "concept": "ca-sla-interactional-competence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In this approach, interactional competence belongs entirely to the individual speaker, like a fixed score.",
+      "answer": false,
+      "why": "Interactional competence is partly co-constructed: what counts as competent depends on what the other speakers do. That is one reason it is hard to capture with a single score."
+    },
+    {
+      "id": "ca-sla-interactional-competence--4",
+      "concept": "ca-sla-interactional-competence",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a listener says \"sorry?\" and the speaker restates what she said, conversation analysts call this sequence ___.",
+      "answers": [
+        "repair",
+        "a repair",
+        "repair sequence",
+        "a repair sequence"
+      ],
+      "why": "Repair is how speakers fix trouble in speaking, hearing or understanding. How learners handle repair is one of the clearest windows on interactional competence."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--1",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student shows you writing scores that went up, then down, then up again across a semester, and says she is getting worse. How would CDST interpret this?",
+      "answer": "Development is nonlinear, so dips and plateaus are normal. Variability can mean her system is reorganizing, often just before a jump to a new level. One low point does not show decline, and her path need not match a smooth class average.",
+      "points": [
+        "Development is nonlinear",
+        "Variability is information, not just noise",
+        "Instability can come before a new stage",
+        "Individual paths differ from group averages"
+      ]
+    },
+    {
+      "id": "complex-dynamic-systems-theory--2",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher averages the scores of 40 learners at four time points, finds steady improvement, and concludes that each learner improves steadily. What is the CDST objection?",
+      "choices": [
+        "The sample is too small to detect any improvement at all",
+        "Steady gains prove that acquisition follows a fixed order",
+        "Linear gains show that input frequency is the only cause",
+        "Averages can smooth over individual paths full of dips and jumps"
+      ],
+      "answer": 3,
+      "why": "CDST stresses that a group curve may describe no actual learner, as Larsen-Freeman's case data showed. The other choices misread the problem as sample size, developmental order or a single cause."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--3",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In CDST, a burst of variability in a learner's performance can signal that she is about to move to a new stage.",
+      "answer": true,
+      "why": "CDST treats variability as information. Instability often comes when a system is reorganizing, and that can precede a shift to a new level."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--4",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "A stable pattern that a complex system settles into, and that is hard to dislodge, is called an ___ state.",
+      "answers": [
+        "attractor"
+      ],
+      "why": "Attractor states help explain why some learner patterns persist for years. They are stable but not necessarily permanent."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--5",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each CDST term to its meaning.",
+      "pairs": [
+        [
+          "Nonlinearity",
+          "Effects are not proportional to their causes"
+        ],
+        [
+          "Variability",
+          "Ups and downs within one learner over time"
+        ],
+        [
+          "Attractor state",
+          "A stable pattern the system tends to settle into"
+        ],
+        [
+          "Interconnectedness",
+          "Changes in one factor ripple through the others"
+        ]
+      ],
+      "why": "These ideas fit together: interconnected parts produce nonlinear change, which shows up as variability, until the system settles into an attractor state."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--1",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore asks why her Second Language Studies major includes courses on both language processing and language policy. How could the Douglas Fir Group framework answer her?",
+      "answer": "The framework says language learning happens at three linked levels: interaction in the moment, communities and institutions such as schools, and society-wide ideologies. Processing courses look closely at the first level and policy courses at the third. Understanding learning needs all of them, because each level shapes the others.",
+      "points": [
+        "Three nested levels: micro, meso, macro",
+        "Different traditions study different levels",
+        "The levels shape one another",
+        "Cognition and social context both matter"
+      ]
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--2",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each example to the level of the Douglas Fir Group framework it illustrates.",
+      "pairs": [
+        [
+          "Two classmates negotiating meaning in a pair task",
+          "Micro level"
+        ],
+        [
+          "A school's policy for placing English learners",
+          "Meso level"
+        ],
+        [
+          "Public beliefs about which accents sound educated",
+          "Macro level"
+        ]
+      ],
+      "why": "The micro level is moment-to-moment interaction, the meso level is institutions and communities, and the macro level is society-wide ideology. A school policy is institutional, so it sits in the middle."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--3",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that heritage speakers in a university Korean class participate less than other students. Which follow-up question best reflects the Douglas Fir Group framework?",
+      "choices": [
+        "Which single cognitive factor, such as working memory, best predicts their participation?",
+        "How do classroom talk, program design and beliefs about \"real\" speakers work together here?",
+        "Would a stricter participation grade make these students speak up more often in class?",
+        "Which single teaching method works best for heritage learners in every kind of program?"
+      ],
+      "answer": 1,
+      "why": "The framework asks researchers to connect the micro, meso and macro levels rather than isolate one cause. The other choices each look at a single factor or a single fix."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--4",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The Douglas Fir Group framework treats cognition as part of language learning rather than replacing cognitive approaches with social ones.",
+      "answer": true,
+      "why": "A common misreading is that the framework is purely social. Its authors came from cognitive and social traditions alike, and it explicitly places cognition within interaction at the micro level."
     }
   ]
 }
