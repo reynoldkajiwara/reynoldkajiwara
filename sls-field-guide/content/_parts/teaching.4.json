@@ -22,18 +22,51 @@
         }
       ],
       "terms": [
-        { "term": "bottom-up processing", "def": "Building meaning from the sound signal upward: sounds, then words, then phrases and sentences." },
-        { "term": "top-down processing", "def": "Using context, background knowledge and expectations to predict and interpret what is heard." },
-        { "term": "metacognitive instruction", "def": "Teaching learners to plan, monitor and evaluate their own listening, and to reflect on which strategies help." }
+        {
+          "term": "bottom-up processing",
+          "def": "Building meaning from the sound signal upward: sounds, then words, then phrases and sentences."
+        },
+        {
+          "term": "top-down processing",
+          "def": "Using context, background knowledge and expectations to predict and interpret what is heard."
+        },
+        {
+          "term": "metacognitive instruction",
+          "def": "Teaching learners to plan, monitor and evaluate their own listening, and to reflect on which strategies help."
+        }
       ],
-      "people": ["Larry Vandergrift", "John Field", "Christine Goh"],
+      "people": [
+        "Larry Vandergrift",
+        "John Field",
+        "Christine Goh"
+      ],
       "sources": [
-        { "cite": "Field, J. (2008). Listening in the language classroom. Cambridge University Press.", "year": 2008, "kind": "book" },
-        { "cite": "Vandergrift, L., & Goh, C. C. M. (2012). Teaching and learning second language listening: Metacognition in action. Routledge.", "year": 2012, "kind": "book" },
-        { "cite": "Vandergrift, L. (2007). Recent developments in second and foreign language listening comprehension research. Language Teaching, 40(3), 191–210.", "year": 2007, "kind": "article" }
+        {
+          "cite": "Field, J. (2008). Listening in the language classroom. Cambridge University Press.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511575945"
+        },
+        {
+          "cite": "Vandergrift, L., & Goh, C. C. M. (2012). Teaching and learning second language listening: Metacognition in action. Routledge.",
+          "year": 2012,
+          "kind": "book"
+        },
+        {
+          "cite": "Vandergrift, L. (2007). Recent developments in second and foreign language listening comprehension research. Language Teaching, 40(3), 191–210.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444807004338"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["connected-speech-processes", "language-learning-strategies", "multimedia-glosses-captions"],
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "connected-speech-processes",
+        "language-learning-strategies",
+        "multimedia-glosses-captions"
+      ],
       "confidence": "high"
     },
     {
@@ -48,7 +81,7 @@
         "Peter Skehan argued that attention is limited, so learners often cannot push all three at once, and gains in one may cost another. This led to research on task conditions. Giving learners a few minutes to plan before speaking tends to raise complexity and fluency. Repeating a task lets them say it better the second time. Task type matters too: some tasks invite careful language and others invite speed.",
         "Whether the dimensions really trade off is debated. Peter Robinson's Cognition Hypothesis predicts that some more demanding tasks can push complexity and accuracy up together. Researchers have also added vocabulary range as a further dimension and argued over how each should be measured. The practical lesson holds either way: decide which dimension a speaking activity is for, and set up the conditions to match."
       ],
-      "example": "In the 4/3/2 technique, popularized by Paul Nation, a student tells the same story to three partners in turn, with four minutes, then three, then two. Because the content stays the same, the student does not need to search for ideas or words in the later rounds. Attention is free for speed, and studies of the technique have reported faster, smoother speech by the final round.",
+      "example": "In the 4/3/2 technique, popularized by Paul Nation, a student tells the same story to three partners in turn, with four minutes, then three, then two. Because the content stays the same, the student does not need to search for ideas or words in the later rounds. Attention is free for speed, and Nation's own study, like later ones, found faster speech with fewer hesitations by the final round.",
       "whyItMatters": "Students often say 'my speaking is bad' without knowing what they mean. The CAF lens lets you ask whether the problem is errors, hesitation or limited range, and point them to courses and practice that target that part.",
       "sayIt": "Speaking well is really three things: saying things accurately, saying them smoothly, and saying more complex things. It is hard to push all three at once, so practice them on purpose, one at a time.",
       "misconceptions": [
@@ -58,20 +91,64 @@
         }
       ],
       "terms": [
-        { "term": "complexity", "def": "How elaborate and varied a learner's language is, for example in sentence structure and vocabulary." },
-        { "term": "accuracy", "def": "How free a learner's language is from errors, judged against the target language norm." },
-        { "term": "fluency", "def": "How smoothly and quickly a learner speaks, shown in speech rate, pausing and how often they stop to reformulate." },
-        { "term": "pre-task planning", "def": "Time given before a task for learners to prepare what they will say and how." }
+        {
+          "term": "complexity",
+          "def": "How elaborate and varied a learner's language is, for example in sentence structure and vocabulary."
+        },
+        {
+          "term": "accuracy",
+          "def": "How free a learner's language is from errors, judged against the target language norm."
+        },
+        {
+          "term": "fluency",
+          "def": "How smoothly and quickly a learner speaks, shown in speech rate, pausing and how often they stop to reformulate."
+        },
+        {
+          "term": "pre-task planning",
+          "def": "Time given before a task for learners to prepare what they will say and how."
+        }
       ],
-      "people": ["Peter Skehan", "Pauline Foster", "Paul Nation", "Peter Robinson"],
+      "people": [
+        "Peter Skehan",
+        "Pauline Foster",
+        "Paul Nation",
+        "Peter Robinson"
+      ],
       "sources": [
-        { "cite": "Skehan, P. (1998). A cognitive approach to language learning. Oxford University Press.", "year": 1998, "kind": "book" },
-        { "cite": "Foster, P., & Skehan, P. (1996). The influence of planning and task type on second language performance. Studies in Second Language Acquisition, 18(3), 299–323.", "year": 1996, "kind": "article" },
-        { "cite": "Housen, A., & Kuiken, F. (2009). Complexity, accuracy, and fluency in second language acquisition. Applied Linguistics, 30(4), 461–473.", "year": 2009, "kind": "article" }
+        {
+          "cite": "Skehan, P. (1998). A cognitive approach to language learning. Oxford University Press.",
+          "year": 1998,
+          "kind": "book"
+        },
+        {
+          "cite": "Foster, P., & Skehan, P. (1996). The influence of planning and task type on second language performance. Studies in Second Language Acquisition, 18(3), 299–323.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100015047"
+        },
+        {
+          "cite": "Housen, A., & Kuiken, F. (2009). Complexity, accuracy, and fluency in second language acquisition. Applied Linguistics, 30(4), 461–473.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/amp048"
+        },
+        {
+          "cite": "Nation, P. (1989). Improving speaking fluency. System, 17(3), 377–384.",
+          "year": 1989,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/0346-251x(89)90010-9"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["task-based-language-teaching", "task-complexity-and-sequencing", "skill-acquisition-theory", "working-memory-l2"],
-      "confidence": "medium"
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "task-based-language-teaching",
+        "task-complexity-and-sequencing",
+        "skill-acquisition-theory",
+        "working-memory-l2"
+      ],
+      "confidence": "high"
     },
     {
       "id": "intensive-and-extensive-reading",
@@ -95,19 +172,48 @@
         }
       ],
       "terms": [
-        { "term": "graded reader", "def": "A book written or adapted for language learners, with vocabulary and grammar controlled for a particular level." },
-        { "term": "reading fluency", "def": "Reading at a comfortable speed with good understanding and little effort spent on decoding words." }
+        {
+          "term": "graded reader",
+          "def": "A book written or adapted for language learners, with vocabulary and grammar controlled for a particular level."
+        },
+        {
+          "term": "reading fluency",
+          "def": "Reading at a comfortable speed with good understanding and little effort spent on decoding words."
+        }
       ],
-      "people": ["Richard Day", "Julian Bamford", "William Grabe"],
+      "people": [
+        "Richard Day",
+        "Julian Bamford",
+        "William Grabe"
+      ],
       "sources": [
-        { "cite": "Day, R. R., & Bamford, J. (1998). Extensive reading in the second language classroom. Cambridge University Press.", "year": 1998, "kind": "book" },
-        { "cite": "Day, R. R., & Bamford, J. (2002). Top ten principles for teaching extensive reading. Reading in a Foreign Language, 14(2), 136–141.", "year": 2002, "kind": "article" },
-        { "cite": "Grabe, W. (2009). Reading in a second language: Moving from theory to practice. Cambridge University Press.", "year": 2009, "kind": "book" }
+        {
+          "cite": "Day, R. R., & Bamford, J. (1998). Extensive reading in the second language classroom. Cambridge University Press.",
+          "year": 1998,
+          "kind": "book"
+        },
+        {
+          "cite": "Day, R. R., & Bamford, J. (2002). Top ten principles for teaching extensive reading. Reading in a Foreign Language, 14(2), 136–141.",
+          "year": 2002,
+          "kind": "article"
+        },
+        {
+          "cite": "Grabe, W. (2009). Reading in a second language: Moving from theory to practice. Cambridge University Press.",
+          "year": 2009,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139150484"
+        }
       ],
-      "prereqs": ["vocabulary-instruction"],
-      "related": ["incidental-intentional-learning", "word-frequency-and-lexical-coverage", "learner-autonomy-self-regulation"],
-      "hawaii": "Richard Day, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, co-founded and chairs the Extensive Reading Foundation and was a co-editor of the journal Reading in a Foreign Language.",
-      "confidence": "medium"
+      "prereqs": [
+        "vocabulary-instruction"
+      ],
+      "related": [
+        "incidental-intentional-learning",
+        "word-frequency-and-lexical-coverage",
+        "learner-autonomy-self-regulation"
+      ],
+      "hawaii": "Richard Day, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, is a co-founder and chairman of the Extensive Reading Foundation and a former co-editor of the journal Reading in a Foreign Language.",
+      "confidence": "high"
     },
     {
       "id": "teaching-writing-approaches",
@@ -132,19 +238,59 @@
         }
       ],
       "terms": [
-        { "term": "genre", "def": "A recognizable type of text that a community uses for a shared purpose, with typical structure and language." },
-        { "term": "move", "def": "A section of a text that does a recognizable job, such as establishing a gap in a research introduction." },
-        { "term": "process writing", "def": "Teaching writing as cycles of planning, drafting, feedback and revision, with editing left until late." }
+        {
+          "term": "genre",
+          "def": "A recognizable type of text that a community uses for a shared purpose, with typical structure and language."
+        },
+        {
+          "term": "move",
+          "def": "A section of a text that does a recognizable job, such as establishing a gap in a research introduction."
+        },
+        {
+          "term": "process writing",
+          "def": "Teaching writing as cycles of planning, drafting, feedback and revision, with editing left until late."
+        }
       ],
-      "people": ["Ken Hyland", "John Swales", "Paul Kei Matsuda"],
+      "people": [
+        "Ken Hyland",
+        "John Swales",
+        "Paul Kei Matsuda"
+      ],
       "sources": [
-        { "cite": "Hyland, K. (2003). Second language writing. Cambridge University Press.", "year": 2003, "kind": "book" },
-        { "cite": "Hyland, K. (2007). Genre pedagogy: Language, literacy and L2 writing instruction. Journal of Second Language Writing, 16(3), 148–164.", "year": 2007, "kind": "article" },
-        { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" }
+        {
+          "cite": "Hyland, K. (2003). Second language writing. Cambridge University Press.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511667251"
+        },
+        {
+          "cite": "Hyland, K. (2007). Genre pedagogy: Language, literacy and L2 writing instruction. Journal of Second Language Writing, 16(3), 148–164.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.jslw.2007.07.005"
+        },
+        {
+          "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.",
+          "year": 1990,
+          "kind": "book"
+        },
+        {
+          "cite": "Matsuda, P. K. (2003). Process and post-process: A discursive history. Journal of Second Language Writing, 12(1), 65–83.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s1060-3743(02)00127-3"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["genre-and-register", "english-for-specific-purposes", "written-corrective-feedback", "systemic-functional-linguistics"],
-      "confidence": "medium"
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "genre-and-register",
+        "english-for-specific-purposes",
+        "written-corrective-feedback",
+        "systemic-functional-linguistics"
+      ],
+      "confidence": "high"
     },
     {
       "id": "classroom-interaction-irf",
@@ -169,21 +315,60 @@
         }
       ],
       "terms": [
-        { "term": "IRF", "def": "Initiation, response, feedback: the three-part teacher question, student answer, teacher comment exchange typical of classrooms." },
-        { "term": "display question", "def": "A question whose answer the asker already knows, used to check or display knowledge." },
-        { "term": "referential question", "def": "A genuine question the asker does not know the answer to, seeking real information or opinion." },
-        { "term": "teacher-fronted", "def": "Whole-class teaching in which talk flows mainly between the teacher and one student at a time." }
+        {
+          "term": "IRF",
+          "def": "Initiation, response, feedback: the three-part teacher question, student answer, teacher comment exchange typical of classrooms."
+        },
+        {
+          "term": "display question",
+          "def": "A question whose answer the asker already knows, used to check or display knowledge."
+        },
+        {
+          "term": "referential question",
+          "def": "A genuine question the asker does not know the answer to, seeking real information or opinion."
+        },
+        {
+          "term": "teacher-fronted",
+          "def": "Whole-class teaching in which talk flows mainly between the teacher and one student at a time."
+        }
       ],
-      "people": ["John Sinclair", "Malcolm Coulthard", "Hugh Mehan", "Michael Long", "Charlene Sato", "Patricia Porter"],
+      "people": [
+        "John Sinclair",
+        "Malcolm Coulthard",
+        "Hugh Mehan",
+        "Michael Long",
+        "Charlene Sato",
+        "Patricia Porter"
+      ],
       "sources": [
-        { "cite": "Sinclair, J. McH., & Coulthard, R. M. (1975). Towards an analysis of discourse: The English used by teachers and pupils. Oxford University Press.", "year": 1975, "kind": "book" },
-        { "cite": "Long, M. H., & Sato, C. J. (1983). Classroom foreigner talk discourse: Forms and functions of teachers' questions. In H. W. Seliger & M. H. Long (Eds.), Classroom oriented research in second language acquisition. Newbury House.", "year": 1983, "kind": "chapter" },
-        { "cite": "Long, M. H., & Porter, P. A. (1985). Group work, interlanguage talk, and second language acquisition. TESOL Quarterly, 19(2), 207–228.", "year": 1985, "kind": "article" }
+        {
+          "cite": "Sinclair, J. McH., & Coulthard, R. M. (1975). Towards an analysis of discourse: The English used by teachers and pupils. Oxford University Press.",
+          "year": 1975,
+          "kind": "book"
+        },
+        {
+          "cite": "Long, M. H., & Sato, C. J. (1983). Classroom foreigner talk discourse: Forms and functions of teachers' questions. In H. W. Seliger & M. H. Long (Eds.), Classroom oriented research in second language acquisition. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Long, M. H., & Porter, P. A. (1985). Group work, interlanguage talk, and second language acquisition. TESOL Quarterly, 19(2), 207–228.",
+          "year": 1985,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3586827"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["interaction-hypothesis", "classroom-observation-research", "conversation-discourse-analysis-methods", "task-based-language-teaching"],
-      "hawaii": "Michael Long spent over 20 years at the University of Hawaiʻi, and Charlene Sato taught there for 14 years. Craig Chaudron, a department member from 1983, wrote Second Language Classrooms (1988), a prize-winning survey of classroom research.",
-      "confidence": "medium"
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "classroom-observation-research",
+        "conversation-discourse-analysis-methods",
+        "task-based-language-teaching"
+      ],
+      "hawaii": "Michael Long spent over 20 years at the University of Hawaiʻi, and Charlene Sato was an associate professor there for 14 years. Craig Chaudron, a department member from 1983, wrote Second Language Classrooms (1988), a prize-winning survey of classroom research.",
+      "confidence": "high"
     },
     {
       "id": "l1-use-in-the-classroom",
@@ -198,7 +383,7 @@
         "Today most researchers favor principled own-language use: a quick translation of an abstract word, explaining grammar or a task in the language everyone shares, comparing how the two languages work, or letting learners plan in the L1 before speaking. The debate is now about balance. Plenty of target-language input remains essential, especially where class is the only exposure, and overuse can crowd it out."
       ],
       "example": "Picture a beginning Spanish class at a U.S. university. The teacher runs almost everything in Spanish, but when a student asks about the difference between 'ser' and 'estar,' she gives a two-minute explanation in English, comparing both to 'to be.' Students then return to a Spanish task. Before a role play, she lets pairs brainstorm in English for one minute, then expects the performance itself in Spanish.",
-      "whyItMatters": "Students and parents often hold strong views here, sometimes shaped by strict 'target language only' teachers. Knowing the current view helps you explain why a class uses some English, and connects to wider debates about translanguaging and multilingual learners in schools.",
+      "whyItMatters": "Students and parents often hold strong views here, sometimes shaped by strict 'target language only' teachers. Knowing the current view helps you explain why a class uses some English, and connects to wider debates about translanguaging (drawing flexibly on all of one's languages) and multilingual learners in schools.",
       "sayIt": "Your first language is not the enemy. Good teachers keep most of class in the new language, but a quick explanation or comparison in a language you already know can save a lot of confusion.",
       "misconceptions": [
         {
@@ -207,23 +392,57 @@
         },
         {
           "myth": "The target-language-only rule was always backed by research.",
-          "reality": "It grew mainly out of method traditions and practical circumstances, such as classes whose students share no language, more than from evidence that excluding the L1 helps learning."
+          "reality": "It grew mainly out of method traditions and practical circumstances, such as native-speaker teachers who did not know their students' languages and classes whose students share no language, more than from evidence that excluding the L1 helps learning."
         }
       ],
       "terms": [
-        { "term": "monolingual principle", "def": "The assumption that only the target language should be used in the language classroom." },
-        { "term": "own-language use", "def": "Using the language that learners and teacher share in class; the term avoids assuming that language is everyone's first." },
-        { "term": "L1", "def": "A person's first language, the one acquired from early childhood." }
+        {
+          "term": "monolingual principle",
+          "def": "The assumption that only the target language should be used in the language classroom."
+        },
+        {
+          "term": "own-language use",
+          "def": "Using the language that learners and teacher share in class; the term avoids assuming that language is everyone's first."
+        },
+        {
+          "term": "L1",
+          "def": "A person's first language, the one acquired from early childhood."
+        }
       ],
-      "people": ["Vivian Cook", "Guy Cook", "Jim Cummins"],
+      "people": [
+        "Vivian Cook",
+        "Guy Cook",
+        "Jim Cummins"
+      ],
       "sources": [
-        { "cite": "Cook, V. (2001). Using the first language in the classroom. Canadian Modern Language Review, 57(3), 402–423.", "year": 2001, "kind": "article" },
-        { "cite": "Cook, G. (2010). Translation in language teaching: An argument for reassessment. Oxford University Press.", "year": 2010, "kind": "book" },
-        { "cite": "Hall, G., & Cook, G. (2012). Own-language use in language teaching and learning. Language Teaching, 45(3), 271–308.", "year": 2012, "kind": "article" }
+        {
+          "cite": "Cook, V. (2001). Using the first language in the classroom. Canadian Modern Language Review, 57(3), 402–423.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.3138/cmlr.57.3.402"
+        },
+        {
+          "cite": "Cook, G. (2010). Translation in language teaching: An argument for reassessment. Oxford University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Hall, G., & Cook, G. (2012). Own-language use in language teaching and learning. Language Teaching, 45(3), 271–308.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444812000067"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["translanguaging", "monolingual-bias-multicompetence", "grammar-translation-method", "crosslinguistic-influence"],
-      "confidence": "medium"
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "translanguaging",
+        "monolingual-bias-multicompetence",
+        "grammar-translation-method",
+        "crosslinguistic-influence"
+      ],
+      "confidence": "high"
     },
     {
       "id": "materials-and-authenticity",
@@ -247,19 +466,52 @@
         }
       ],
       "terms": [
-        { "term": "authentic text", "def": "A text produced for real communication among users of a language, not created for language teaching." },
-        { "term": "materials evaluation", "def": "Judging how well materials suit particular learners, goals and contexts, before, during or after use." },
-        { "term": "adaptation", "def": "Changing existing materials to fit learners, for example by shortening, simplifying, reordering or adding support." }
+        {
+          "term": "authentic text",
+          "def": "A text produced for real communication among users of a language, not created for language teaching."
+        },
+        {
+          "term": "materials evaluation",
+          "def": "Judging how well materials suit particular learners, goals and contexts, before, during or after use."
+        },
+        {
+          "term": "adaptation",
+          "def": "Changing existing materials to fit learners, for example by shortening, simplifying, reordering or adding support."
+        }
       ],
-      "people": ["Brian Tomlinson", "Henry Widdowson"],
+      "people": [
+        "Brian Tomlinson",
+        "Henry Widdowson"
+      ],
       "sources": [
-        { "cite": "Tomlinson, B. (Ed.). (2011). Materials development in language teaching (2nd ed.). Cambridge University Press.", "year": 2011, "kind": "book" },
-        { "cite": "Tomlinson, B. (2012). Materials development for language learning and teaching. Language Teaching, 45(2), 143–179.", "year": 2012, "kind": "article" },
-        { "cite": "Gilmore, A. (2007). Authentic materials and authenticity in foreign language learning. Language Teaching, 40(2), 97–118.", "year": 2007, "kind": "article" }
+        {
+          "cite": "Tomlinson, B. (Ed.). (2011). Materials development in language teaching (2nd ed.). Cambridge University Press.",
+          "year": 2011,
+          "kind": "book"
+        },
+        {
+          "cite": "Tomlinson, B. (2012). Materials development for language learning and teaching. Language Teaching, 45(2), 143–179.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444811000528"
+        },
+        {
+          "cite": "Gilmore, A. (2007). Authentic materials and authenticity in foreign language learning. Language Teaching, 40(2), 97–118.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444807004144"
+        }
       ],
-      "prereqs": ["language-curriculum-development"],
-      "related": ["needs-analysis", "corpus-basics", "english-for-specific-purposes", "intensive-and-extensive-reading"],
-      "confidence": "medium"
+      "prereqs": [
+        "language-curriculum-development"
+      ],
+      "related": [
+        "needs-analysis",
+        "corpus-basics",
+        "english-for-specific-purposes",
+        "intensive-and-extensive-reading"
+      ],
+      "confidence": "high"
     }
   ],
   "items": [
@@ -270,7 +522,11 @@
       "difficulty": 2,
       "prompt": "A student says, 'I understand my textbook dialogues perfectly, but when people talk to me I catch almost nothing.' What is probably going on, and what kind of practice would help?",
       "answer": "The problem is likely bottom-up: the student knows the words in written or careful form but cannot recognize them in fast, connected speech. Practice decoding real speech, such as replaying short stretches, writing down fast phrases word by word and noticing reductions, would help more than more comprehension questions.",
-      "points": ["Knowing a word in print is not the same as recognizing it in speech", "This is a bottom-up decoding problem", "Targeted practice with real, connected speech helps"]
+      "points": [
+        "Knowing a word in print is not the same as recognizing it in speech",
+        "This is a bottom-up decoding problem",
+        "Targeted practice with real, connected speech helps"
+      ]
     },
     {
       "id": "teaching-listening--2",
@@ -295,11 +551,20 @@
       "difficulty": 2,
       "prompt": "Match each classroom activity to the listening process it mainly trains.",
       "pairs": [
-        ["Predicting the content of a talk from its title", "Top-down processing"],
-        ["Writing down a fast phrase word by word", "Bottom-up processing"],
-        ["Judging afterward how well a listening strategy worked", "Metacognitive evaluation"]
+        [
+          "Predicting the content of a talk from its title",
+          "Top-down processing"
+        ],
+        [
+          "Writing down a fast phrase word by word",
+          "Bottom-up processing"
+        ],
+        [
+          "Judging afterward how well a listening strategy worked",
+          "Metacognitive evaluation"
+        ]
       ],
-      "why": "Prediction uses context and knowledge (top-down). Transcribing fast speech works on decoding the signal (bottom-up). Reflecting on strategy use is metacognitive, the third strand Vandergrift and Goh added."
+      "why": "Prediction uses context and knowledge (top-down). Transcribing fast speech works on decoding the signal (bottom-up). Reflecting on how well a strategy worked is metacognitive, the strand Vandergrift and Goh's approach emphasizes."
     },
     {
       "id": "teaching-listening--4",
@@ -317,7 +582,11 @@
       "difficulty": 2,
       "prompt": "A student gives very fluent presentations but makes many grammar errors, and wants to fix the errors without losing fluency. Using the complexity, accuracy and fluency idea, what would you suggest?",
       "answer": "Accuracy and fluency are separate dimensions that can compete for limited attention. The student could plan and rehearse a talk, then repeat it, using later rounds to focus on accuracy once the content and flow are familiar, and get feedback on recurring errors.",
-      "points": ["Accuracy and fluency are different dimensions", "Attention is limited, so they can trade off", "Planning and repetition free attention for a chosen dimension"]
+      "points": [
+        "Accuracy and fluency are different dimensions",
+        "Attention is limited, so they can trade off",
+        "Planning and repetition free attention for a chosen dimension"
+      ]
     },
     {
       "id": "teaching-speaking-caf--2",
@@ -342,9 +611,18 @@
       "difficulty": 1,
       "prompt": "Match each description of a learner's speech to the dimension it describes.",
       "pairs": [
-        ["Uses varied sentence structures and a wide range of words", "Complexity"],
-        ["Makes very few grammar errors", "Accuracy"],
-        ["Speaks quickly with few long pauses or restarts", "Fluency"]
+        [
+          "Uses varied sentence structures and a wide range of words",
+          "Complexity"
+        ],
+        [
+          "Makes very few grammar errors",
+          "Accuracy"
+        ],
+        [
+          "Speaks quickly with few long pauses or restarts",
+          "Fluency"
+        ]
       ],
       "why": "Complexity is range and elaboration, accuracy is freedom from error, and fluency is flow. The trap is treating fluency as 'speaking correctly', which is accuracy."
     },
@@ -364,7 +642,11 @@
       "difficulty": 2,
       "prompt": "A student reads one hard newspaper article a week with a dictionary and wonders why her reading speed is not improving. What would you tell her?",
       "answer": "That is intensive reading, which teaches language but involves very little volume. Speed and fluency come from extensive reading: large amounts of easy, enjoyable material she can read without stopping. She should add that alongside her careful study.",
-      "points": ["Her current practice is intensive reading", "Fluency comes from reading a lot of easy text", "The two kinds of reading do different jobs, so keep both"]
+      "points": [
+        "Her current practice is intensive reading",
+        "Fluency comes from reading a lot of easy text",
+        "The two kinds of reading do different jobs, so keep both"
+      ]
     },
     {
       "id": "intensive-and-extensive-reading--2",
@@ -397,7 +679,10 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Books written with controlled vocabulary for each proficiency level, often used in extensive reading, are called ___.",
-      "answers": ["graded readers", "graded reader"],
+      "answers": [
+        "graded readers",
+        "graded reader"
+      ],
       "why": "Graded readers make extensive reading possible for lower-level learners by keeping nearly every word within reach."
     },
     {
@@ -407,7 +692,11 @@
       "difficulty": 2,
       "prompt": "A student's lab reports are well organized and carefully revised, but her professor says they 'don't read like science.' Which approach to writing would help most, and why?",
       "answer": "A genre approach. Her process is fine; what she lacks is knowledge of how lab reports in her field are typically organized and worded and why. Analyzing real lab reports would make those expectations visible so she can meet them.",
-      "points": ["Drafting and revising are not the problem", "The gap is knowledge of the genre's expectations", "Genre teaching analyzes real examples to make those expectations explicit"]
+      "points": [
+        "Drafting and revising are not the problem",
+        "The gap is knowledge of the genre's expectations",
+        "Genre teaching analyzes real examples to make those expectations explicit"
+      ]
     },
     {
       "id": "teaching-writing-approaches--2",
@@ -416,9 +705,18 @@
       "difficulty": 2,
       "prompt": "Match each classroom activity to the approach it best represents.",
       "pairs": [
-        ["Imitating the structure of a model paragraph", "Product approach"],
-        ["Writing three drafts with peer feedback between them", "Process approach"],
-        ["Analyzing how real cover letters open and close, and why", "Genre approach"]
+        [
+          "Imitating the structure of a model paragraph",
+          "Product approach"
+        ],
+        [
+          "Writing three drafts with peer feedback between them",
+          "Process approach"
+        ],
+        [
+          "Analyzing how real cover letters open and close, and why",
+          "Genre approach"
+        ]
       ],
       "why": "Product teaching imitates a model, process teaching cycles through drafts and feedback, and genre teaching explains how and why a community's texts are shaped. Genre and product both use examples, but only genre asks why."
     },
@@ -454,7 +752,11 @@
       "difficulty": 2,
       "prompt": "Explain why a lesson made up mostly of display questions might give learners little real speaking practice, and name two things a teacher could change.",
       "answer": "Display questions have known, usually short answers, and in a teacher-fronted IRF pattern only one student speaks at a time, briefly. The teacher could ask more referential questions, which draw longer and more genuine answers, and move more talk into pair and group work so everyone speaks.",
-      "points": ["Display questions invite short, known answers", "Teacher-fronted talk gives each learner very few turns", "Referential questions and pair or group work open up more learner talk"]
+      "points": [
+        "Display questions invite short, known answers",
+        "Teacher-fronted talk gives each learner very few turns",
+        "Referential questions and pair or group work open up more learner talk"
+      ]
     },
     {
       "id": "classroom-interaction-irf--2",
@@ -462,7 +764,7 @@
       "type": "mcq",
       "difficulty": 3,
       "scenario": true,
-      "prompt": "During a reading lesson a teacher asks, 'Have you ever been somewhere where you couldn't understand anyone? What did you do?' What kind of question is this, and what is it likely to produce?",
+      "prompt": "During a reading lesson a teacher asks, 'When were you last somewhere you couldn't understand anyone, and what did you do?' What kind of question is this, and what is it likely to produce?",
       "choices": [
         "A display question, likely to check whether students understood the text",
         "A recast, likely to give students the correct form of an error",
@@ -479,9 +781,18 @@
       "difficulty": 1,
       "prompt": "Match each turn in this exchange to its part of the IRF pattern.",
       "pairs": [
-        ["Teacher: \"What's the capital of Japan?\"", "Initiation"],
-        ["Student: \"Tokyo.\"", "Response"],
-        ["Teacher: \"That's right.\"", "Feedback"]
+        [
+          "Teacher: \"What's the capital of Japan?\"",
+          "Initiation"
+        ],
+        [
+          "Student: \"Tokyo.\"",
+          "Response"
+        ],
+        [
+          "Teacher: \"That's right.\"",
+          "Feedback"
+        ]
       ],
       "why": "The teacher opens, the student answers, and the teacher evaluates. Mehan's name for the same pattern, IRE, labels the third move evaluation."
     },
@@ -500,7 +811,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "A question whose answer the teacher already knows, asked to check students' knowledge, is called a ___ question.",
-      "answers": ["display"],
+      "answers": [
+        "display"
+      ],
       "why": "Display questions let students show what they know. Their opposite is the referential question, a genuine request for information."
     },
     {
@@ -510,7 +823,11 @@
       "difficulty": 2,
       "prompt": "A student complains that his Japanese teacher sometimes explains grammar in English and says 'a real class should be all Japanese.' How would you respond, using current thinking?",
       "answer": "Most researchers now support brief, deliberate use of a shared language, such as explaining grammar or comparing structures, because learners relate the new language to the ones they know anyway. What matters is that most class time still gives plenty of Japanese input and practice.",
-      "points": ["The target-language-only rule is no longer the mainstream view", "Learners' languages are linked in the mind, so the L1 can be a resource", "Use should be purposeful and not crowd out target-language input"]
+      "points": [
+        "The target-language-only rule is no longer the mainstream view",
+        "Learners' languages are linked in the mind, so the L1 can be a resource",
+        "Use should be purposeful and not crowd out target-language input"
+      ]
     },
     {
       "id": "l1-use-in-the-classroom--2",
@@ -552,7 +869,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "The long-standing rule that only the target language should be used in the classroom is often called the ___ principle.",
-      "answers": ["monolingual"],
+      "answers": [
+        "monolingual"
+      ],
       "why": "The monolingual principle treated the learners' other languages as interference. It is now widely questioned."
     },
     {
@@ -562,7 +881,11 @@
       "difficulty": 2,
       "prompt": "A new teacher wants to use only unedited online videos with her beginner class because 'textbooks aren't real English.' What advice would you give?",
       "answer": "Authentic texts show real language, but for beginners they can be too hard and discouraging. She should choose texts that fit the learners, add support such as previewing key words, and design simple, realistic tasks, mixing in graded or adapted material where needed.",
-      "points": ["Authentic texts have real benefits", "They can overwhelm lower-level learners", "Fit between text, task and learner matters more than authenticity alone"]
+      "points": [
+        "Authentic texts have real benefits",
+        "They can overwhelm lower-level learners",
+        "Fit between text, task and learner matters more than authenticity alone"
+      ]
     },
     {
       "id": "materials-and-authenticity--2",
@@ -596,9 +919,18 @@
       "difficulty": 2,
       "prompt": "Match each activity to the kind of materials work it involves.",
       "pairs": [
-        ["Checking whether a textbook fits a course's goals before adopting it", "Evaluation"],
-        ["Shortening a reading and adding a glossary", "Adaptation"],
-        ["Creating a new set of tasks from scratch", "Writing"]
+        [
+          "Checking whether a textbook fits a course's goals before adopting it",
+          "Evaluation"
+        ],
+        [
+          "Shortening a reading and adding a glossary",
+          "Adaptation"
+        ],
+        [
+          "Creating a new set of tasks from scratch",
+          "Writing"
+        ]
       ],
       "why": "Evaluation judges fit, adaptation changes existing materials, and writing produces new ones. Adaptation and writing are easy to confuse because both involve the teacher creating something."
     }

@@ -9,7 +9,7 @@
       "gist": "In the 1970s and 1980s, several named methods each built an entire classroom routine around a single idea about comprehension, emotion or learner independence.",
       "explain": [
         "After audiolingualism lost favor, a cluster of methods appeared, each starting from one conviction. Total Physical Response (TPR), from James Asher, has learners respond with their bodies to spoken commands before they speak. The Silent Way, from Caleb Gattegno, has the teacher say very little, using colored rods and charts so learners work the language out themselves. Community Language Learning, from Charles Curran, borrows from counseling: learners sit in a circle and the teacher, as a supportive helper, translates what they want to say.",
-        "Suggestopedia, from Georgi Lozanov, tried to remove psychological barriers with comfortable seating, music and long, relaxed dialogues. The Natural Approach, from Tracy Terrell working with Stephen Krashen, applied Krashen's ideas directly: plenty of comprehensible input, a silent period when beginners are not pushed to speak, and little error correction early on. Together these are often called humanistic or comprehension-based methods, because they put feelings, meaning and understanding ahead of drills.",
+        "Suggestopedia, from Georgi Lozanov, tried to remove psychological barriers with comfortable seating, music and long, relaxed dialogues. The Natural Approach, from Tracy Terrell working with Stephen Krashen, applied Krashen's ideas directly: plenty of comprehensible input, a silent period when beginners are not pushed to speak, and little error correction early on. The Silent Way, Community Language Learning and Suggestopedia are usually grouped as humanistic methods, centered on feelings and the whole learner. TPR and the Natural Approach are comprehension-based: understanding comes before speaking.",
         "Few programs use any of them whole today. Some claims, such as Suggestopedia's promise of dramatically faster learning, were never backed by strong independent research. But pieces survived and spread: listening before speaking, lowering anxiety, giving learners room to discover patterns, and using movement with beginners and children. Most historians of the field now read these methods as experiments whose best ideas were absorbed into communicative teaching, not as rival systems to choose between."
       ],
       "example": "In a TPR lesson for adult beginners in Spanish, the teacher says \"Levántense\" and stands up, and the class stands. \"Siéntense,\" and everyone sits. Within twenty minutes learners are following chains like \"Walk to the door, touch it, and come back\" without saying a word. Only after many lessons of understanding and moving do they start giving the commands to each other.",
@@ -26,19 +26,56 @@
         }
       ],
       "terms": [
-        { "term": "silent period", "def": "An early stretch when a learner listens and understands but does not yet speak, which the Natural Approach treats as normal and healthy." },
-        { "term": "humanistic methods", "def": "Methods that put the learner's feelings, self-esteem and whole-person involvement at the center of teaching." },
-        { "term": "comprehension-based approach", "def": "Teaching that builds understanding of spoken or written input first and delays required speaking." }
+        {
+          "term": "silent period",
+          "def": "An early stretch when a learner listens and understands but does not yet speak, which the Natural Approach treats as normal and healthy."
+        },
+        {
+          "term": "humanistic methods",
+          "def": "Methods that put the learner's feelings, self-esteem and whole-person involvement at the center of teaching."
+        },
+        {
+          "term": "comprehension-based approach",
+          "def": "Teaching that builds understanding of spoken or written input first and delays required speaking."
+        }
       ],
-      "people": ["James Asher", "Caleb Gattegno", "Georgi Lozanov", "Charles Curran", "Stephen Krashen", "Tracy Terrell"],
+      "people": [
+        "James Asher",
+        "Caleb Gattegno",
+        "Georgi Lozanov",
+        "Charles Curran",
+        "Stephen Krashen",
+        "Tracy Terrell"
+      ],
       "sources": [
-        { "cite": "Asher, J. J. (1969). The total physical response approach to second language learning. The Modern Language Journal, 53(1), 3–17.", "year": 1969, "kind": "article" },
-        { "cite": "Krashen, S. D., & Terrell, T. D. (1983). The natural approach: Language acquisition in the classroom. Alemany Press.", "year": 1983, "kind": "book" },
-        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book" }
+        {
+          "cite": "Asher, J. J. (1969). The total physical response approach to second language learning. The Modern Language Journal, 53(1), 3–17.",
+          "year": 1969,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1969.tb04552.x"
+        },
+        {
+          "cite": "Krashen, S. D., & Terrell, T. D. (1983). The natural approach: Language acquisition in the classroom. Alemany Press.",
+          "year": 1983,
+          "kind": "book"
+        },
+        {
+          "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.",
+          "year": 2014,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9781009024532"
+        }
       ],
-      "prereqs": ["audiolingual-method"],
-      "related": ["monitor-model", "foreign-language-anxiety", "communicative-language-teaching", "postmethod-condition"],
-      "confidence": "medium"
+      "prereqs": [
+        "audiolingual-method"
+      ],
+      "related": [
+        "monitor-model",
+        "foreign-language-anxiety",
+        "communicative-language-teaching",
+        "postmethod-condition"
+      ],
+      "confidence": "high"
     },
     {
       "id": "ppp-lesson-model",
@@ -46,7 +83,7 @@
       "title": "Presentation, practice, production: the classic lesson shape",
       "tier": "extended",
       "order": 7,
-      "gist": "A PPP lesson presents one language point, practices it under tight control, then asks learners to use it freely, a shape easy to plan but assumes learning follows teaching.",
+      "gist": "A PPP lesson presents one language point, practices it under tight control, then lets learners use it freely: easy to plan, but it assumes learners acquire what was just taught.",
       "explain": [
         "PPP is probably the most common lesson plan in language teaching. In the presentation stage the teacher introduces one item, such as the present perfect, usually with a context and a rule. In practice, learners use it in controlled activities (drills, gap-fills, scripted pair work) where the form is hard to avoid. In production, they use it in a freer activity, like a role-play or a short conversation, meant to show they can now use it on their own.",
         "Its appeal is practical. It fits a textbook unit and a fifty-minute class, gives new teachers a clear script, and makes it obvious what the lesson was about. Teacher-training courses around the world teach it as a default, and many coursebooks are built this way.",
@@ -63,17 +100,47 @@
         }
       ],
       "terms": [
-        { "term": "controlled practice", "def": "Activities in which the target form is required and the content is mostly given, such as drills and gap-fill exercises." },
-        { "term": "free production", "def": "An activity where learners choose what to say, meant to show they can use the taught form independently." }
+        {
+          "term": "controlled practice",
+          "def": "Activities in which the target form is required and the content is mostly given, such as drills and gap-fill exercises."
+        },
+        {
+          "term": "free production",
+          "def": "An activity where learners choose what to say, meant to show they can use the taught form independently."
+        }
       ],
       "sources": [
-        { "cite": "Skehan, P. (1996). A framework for the implementation of task-based instruction. Applied Linguistics, 17(1), 38–62.", "year": 1996, "kind": "article" },
-        { "cite": "Willis, J. (1996). A framework for task-based learning. Longman.", "year": 1996, "kind": "book" },
-        { "cite": "Harmer, J. (2015). The practice of English language teaching (5th ed.). Pearson.", "year": 2015, "kind": "book" }
+        {
+          "cite": "Skehan, P. (1996). A framework for the implementation of task-based instruction. Applied Linguistics, 17(1), 38–62.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/17.1.38"
+        },
+        {
+          "cite": "Willis, J. (1996). A framework for task-based learning. Longman.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "Harmer, J. (2015). The practice of English language teaching (5th ed.). Pearson.",
+          "year": 2015,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["task-based-language-teaching", "developmental-sequences", "skill-acquisition-theory", "focus-on-form"],
-      "confidence": "high"
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "task-based-language-teaching",
+        "developmental-sequences",
+        "skill-acquisition-theory",
+        "focus-on-form"
+      ],
+      "confidence": "high",
+      "people": [
+        "Peter Skehan"
+      ],
+      "hawaii": "Michael H. Long, especially influential in task-based language teaching, the main alternative to PPP, spent over 20 years at the University of Hawaiʻi, where he helped build one of the world's leading second language acquisition programs."
     },
     {
       "id": "task-complexity-and-sequencing",
@@ -98,18 +165,49 @@
         }
       ],
       "terms": [
-        { "term": "CAF", "def": "Complexity, accuracy and fluency: three dimensions researchers use to describe learner speech or writing." },
-        { "term": "task complexity", "def": "The cognitive demands built into a task's design, as distinct from how hard a particular learner happens to find it." },
-        { "term": "task difficulty", "def": "How hard a given learner finds a task, which depends on things like their ability, confidence and motivation." }
+        {
+          "term": "CAF",
+          "def": "Complexity, accuracy and fluency: three dimensions researchers use to describe learner speech or writing."
+        },
+        {
+          "term": "task complexity",
+          "def": "The cognitive demands built into a task's design, as distinct from how hard a particular learner happens to find it."
+        },
+        {
+          "term": "task difficulty",
+          "def": "How hard a given learner finds a task, which depends on things like their ability, confidence and motivation."
+        }
       ],
-      "people": ["Peter Robinson", "Peter Skehan"],
+      "people": [
+        "Peter Robinson",
+        "Peter Skehan"
+      ],
       "sources": [
-        { "cite": "Robinson, P. (2001). Task complexity, task difficulty, and task production: Exploring interactions in a componential framework. Applied Linguistics, 22(1), 27–57.", "year": 2001, "kind": "article" },
-        { "cite": "Skehan, P. (1998). A cognitive approach to language learning. Oxford University Press.", "year": 1998, "kind": "book" },
-        { "cite": "Robinson, P. (Ed.). (2011). Second language task complexity: Researching the Cognition Hypothesis of language learning and performance. John Benjamins.", "year": 2011, "kind": "book" }
+        {
+          "cite": "Robinson, P. (2001). Task complexity, task difficulty, and task production: Exploring interactions in a componential framework. Applied Linguistics, 22(1), 27–57.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/22.1.27"
+        },
+        {
+          "cite": "Skehan, P. (1998). A cognitive approach to language learning. Oxford University Press.",
+          "year": 1998,
+          "kind": "book"
+        },
+        {
+          "cite": "Robinson, P. (Ed.). (2011). Second language task complexity: Researching the Cognition Hypothesis of language learning and performance. John Benjamins.",
+          "year": 2011,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["task-based-language-teaching"],
-      "related": ["teaching-speaking-caf", "working-memory-l2", "language-curriculum-development"],
+      "prereqs": [
+        "task-based-language-teaching"
+      ],
+      "related": [
+        "teaching-speaking-caf",
+        "working-memory-l2",
+        "language-curriculum-development"
+      ],
       "confidence": "high"
     },
     {
@@ -134,18 +232,51 @@
         }
       ],
       "terms": [
-        { "term": "sense of plausibility", "def": "Prabhu's term for a teacher's personal, evolving understanding of how learning happens, which guides what they do in class." },
-        { "term": "macrostrategies", "def": "Kumaravadivelu's broad, method-neutral principles from which teachers build their own classroom techniques." },
-        { "term": "principled eclecticism", "def": "Combining techniques from different methods, chosen for clear reasons rather than at random." }
+        {
+          "term": "sense of plausibility",
+          "def": "Prabhu's term for a teacher's personal, evolving understanding of how learning happens, which guides what they do in class."
+        },
+        {
+          "term": "macrostrategies",
+          "def": "Kumaravadivelu's broad, method-neutral principles from which teachers build their own classroom techniques."
+        },
+        {
+          "term": "principled eclecticism",
+          "def": "Combining techniques from different methods, chosen for clear reasons rather than at random."
+        }
       ],
-      "people": ["B. Kumaravadivelu", "N. S. Prabhu"],
+      "people": [
+        "B. Kumaravadivelu",
+        "N. S. Prabhu"
+      ],
       "sources": [
-        { "cite": "Prabhu, N. S. (1990). There is no best method: Why? TESOL Quarterly, 24(2), 161–176.", "year": 1990, "kind": "article" },
-        { "cite": "Kumaravadivelu, B. (1994). The postmethod condition: (E)merging strategies for second/foreign language teaching. TESOL Quarterly, 28(1), 27–48.", "year": 1994, "kind": "article" },
-        { "cite": "Kumaravadivelu, B. (2006). Understanding language teaching: From method to postmethod. Lawrence Erlbaum.", "year": 2006, "kind": "book" }
+        {
+          "cite": "Prabhu, N. S. (1990). There is no best method: Why? TESOL Quarterly, 24(2), 161–176.",
+          "year": 1990,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3586897"
+        },
+        {
+          "cite": "Kumaravadivelu, B. (1994). The postmethod condition: (E)merging strategies for second/foreign language teaching. TESOL Quarterly, 28(1), 27–48.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587197"
+        },
+        {
+          "cite": "Kumaravadivelu, B. (2006). Understanding language teaching: From method to postmethod. Lawrence Erlbaum.",
+          "year": 2006,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["communicative-language-teaching"],
-      "related": ["humanistic-and-comprehension-methods", "critical-language-pedagogy", "decolonial-southern-perspectives", "action-research"],
+      "prereqs": [
+        "communicative-language-teaching"
+      ],
+      "related": [
+        "humanistic-and-comprehension-methods",
+        "critical-language-pedagogy",
+        "decolonial-southern-perspectives",
+        "action-research"
+      ],
       "confidence": "high"
     },
     {
@@ -157,7 +288,7 @@
       "gist": "Curriculum design links needs, goals, assessment, materials, teaching and evaluation in one cycle, and picks a syllabus that teaches language piece by piece or through whole stretches of use.",
       "explain": [
         "A curriculum is the whole plan for a program; a syllabus specifies what will be taught and in what order. James Dean Brown's widely used model treats curriculum development as a linked cycle: needs analysis, goals and objectives, testing, materials, teaching, and ongoing evaluation that feeds back into every step. Paul Nation and John Macalister offer a similar model, with principles, environment analysis and needs analysis surrounding decisions about goals, content, presentation and assessment.",
-        "David Wilkins drew a lasting distinction between synthetic and analytic syllabuses. A synthetic syllabus breaks language into pieces, such as grammar structures, words or functions, and teaches them one at a time, leaving learners to put them back together. An analytic syllabus presents whole chunks of language use, organized around situations, topics, content or tasks, and leaves learners to analyze the parts. Structural and functional syllabuses are synthetic; content-based and task-based syllabuses are analytic.",
+        "David Wilkins drew a lasting distinction between synthetic and analytic syllabuses. A synthetic syllabus breaks language into pieces, such as grammar structures or words, and teaches them one at a time. An analytic syllabus presents whole stretches of use, organized around situations, topics or tasks, and learners analyze the parts. Grammar-based syllabuses are synthetic and task-based ones analytic. Wilkins counted his notional syllabus as analytic, but Michael Long and Graham Crookes argued that notional-functional syllabuses still teach language in pieces.",
         "In practice most programs blend types, for example tasks with a planned grammar thread, and the right balance is part of the strand's live debate about tasks versus planned language points. The model's lasting value is the links. Objectives that are never assessed, or tests that do not match the teaching, are signs of a curriculum that is not working as a system."
       ],
       "example": "A university English program for new international students runs a needs analysis and finds they struggle most with lectures and seminar discussion. It writes objectives such as \"summarize a 15-minute lecture,\" builds placement and end-of-term tests around those skills, chooses lecture-based materials and trains teachers. After a year, evaluation shows the seminar objectives were too ambitious, so the team revises them. That loop is curriculum development.",
@@ -170,20 +301,65 @@
         }
       ],
       "terms": [
-        { "term": "curriculum", "def": "The whole plan for a language program, including its goals, content, assessment, materials, teaching and evaluation." },
-        { "term": "synthetic syllabus", "def": "A syllabus that teaches language as separate pieces, such as structures or functions, one at a time." },
-        { "term": "analytic syllabus", "def": "A syllabus built from whole stretches of language use, such as tasks, topics or content, which learners break down themselves." },
-        { "term": "notional-functional syllabus", "def": "A syllabus organized around meanings (such as time or quantity) and communicative functions (such as requesting or apologizing)." }
+        {
+          "term": "curriculum",
+          "def": "The whole plan for a language program, including its goals, content, assessment, materials, teaching and evaluation."
+        },
+        {
+          "term": "synthetic syllabus",
+          "def": "A syllabus that teaches language as separate pieces, such as grammar structures or vocabulary items, one at a time."
+        },
+        {
+          "term": "analytic syllabus",
+          "def": "A syllabus built from whole stretches of language use, such as tasks, topics or content, which learners break down themselves."
+        },
+        {
+          "term": "notional-functional syllabus",
+          "def": "A syllabus organized around meanings (such as time or quantity) and communicative functions (such as requesting or apologizing)."
+        }
       ],
-      "people": ["James Dean Brown", "Paul Nation", "John Macalister", "David Wilkins"],
+      "people": [
+        "James Dean Brown",
+        "Paul Nation",
+        "John Macalister",
+        "David Wilkins",
+        "Michael Long",
+        "Graham Crookes"
+      ],
       "sources": [
-        { "cite": "Wilkins, D. A. (1976). Notional syllabuses. Oxford University Press.", "year": 1976, "kind": "book" },
-        { "cite": "Brown, J. D. (1995). The elements of language curriculum: A systematic approach to program development. Heinle & Heinle.", "year": 1995, "kind": "book" },
-        { "cite": "Nation, I. S. P., & Macalister, J. (2010). Language curriculum design. Routledge.", "year": 2010, "kind": "book" }
+        {
+          "cite": "Wilkins, D. A. (1976). Notional syllabuses. Oxford University Press.",
+          "year": 1976,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, J. D. (1995). The elements of language curriculum: A systematic approach to program development. Heinle & Heinle.",
+          "year": 1995,
+          "kind": "book"
+        },
+        {
+          "cite": "Nation, I. S. P., & Macalister, J. (2010). Language curriculum design. Routledge.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Long, M. H., & Crookes, G. (1992). Three approaches to task-based syllabus design. TESOL Quarterly, 26(1).",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587368"
+        }
       ],
-      "prereqs": ["needs-analysis"],
-      "related": ["program-evaluation", "student-learning-outcomes-assessment", "task-based-language-teaching", "ppp-lesson-model"],
-      "confidence": "high"
+      "prereqs": [
+        "needs-analysis"
+      ],
+      "related": [
+        "program-evaluation",
+        "student-learning-outcomes-assessment",
+        "task-based-language-teaching",
+        "ppp-lesson-model"
+      ],
+      "confidence": "high",
+      "hawaii": "James Dean (JD) Brown, whose curriculum model this entry describes, is an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa. Curriculum development and program evaluation are among his listed areas."
     },
     {
       "id": "explicit-grammar-instruction",
@@ -211,20 +387,59 @@
         }
       ],
       "terms": [
-        { "term": "deductive instruction", "def": "Teaching that states the rule first and then moves to examples and practice." },
-        { "term": "inductive instruction", "def": "Teaching that presents examples first so learners work out the rule themselves." },
-        { "term": "consciousness-raising task", "def": "An activity in which learners analyze language data to discover a pattern, without being required to produce it." },
-        { "term": "structured input", "def": "Listening or reading activities designed so that learners can only get the meaning by processing a target form." }
+        {
+          "term": "deductive instruction",
+          "def": "Teaching that states the rule first and then moves to examples and practice."
+        },
+        {
+          "term": "inductive instruction",
+          "def": "Teaching that presents examples first so learners work out the rule themselves."
+        },
+        {
+          "term": "consciousness-raising task",
+          "def": "An activity in which learners analyze language data to discover a pattern, without being required to produce it."
+        },
+        {
+          "term": "structured input",
+          "def": "Listening or reading activities designed so that learners can only get the meaning by processing a target form."
+        }
       ],
-      "people": ["Bill VanPatten", "Nina Spada", "John Norris", "Lourdes Ortega"],
+      "people": [
+        "Bill VanPatten",
+        "Nina Spada",
+        "John Norris",
+        "Lourdes Ortega"
+      ],
       "sources": [
-        { "cite": "VanPatten, B., & Cadierno, T. (1993). Explicit instruction and input processing. Studies in Second Language Acquisition, 15(2), 225–243.", "year": 1993, "kind": "article" },
-        { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article" },
-        { "cite": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308.", "year": 2010, "kind": "article" }
+        {
+          "cite": "VanPatten, B., & Cadierno, T. (1993). Explicit instruction and input processing. Studies in Second Language Acquisition, 15(2), 225–243.",
+          "year": 1993,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100011979"
+        },
+        {
+          "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00136"
+        },
+        {
+          "cite": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-9922.2010.00562.x"
+        }
       ],
-      "prereqs": ["focus-on-form"],
-      "related": ["input-processing", "implicit-explicit-knowledge", "instructed-sla-effectiveness", "pedagogical-grammar-form-meaning-use"],
-      "confidence": "medium"
+      "prereqs": [
+        "focus-on-form"
+      ],
+      "related": [
+        "input-processing",
+        "implicit-explicit-knowledge",
+        "instructed-sla-effectiveness",
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "confidence": "high"
     },
     {
       "id": "written-corrective-feedback",
@@ -234,9 +449,9 @@
       "order": 18,
       "gist": "Teachers can mark writing errors directly or indirectly, selectively or all at once, and whether any of it builds lasting accuracy has been debated since Truscott's 1996 critique.",
       "explain": [
-        "Written corrective feedback is any response to errors in a learner's writing. Direct feedback supplies the correct form. Indirect feedback shows that an error exists, by underlining or with a code such as \"VT\" for verb tense, and leaves the learner to fix it. Metalinguistic feedback adds a brief rule explanation. Feedback can also be comprehensive, marking every error, or focused, targeting one or a few error types.",
+        "Written corrective feedback is any response to errors in a learner's writing. Direct feedback supplies the correct form. Indirect feedback shows that an error exists, for example by underlining it, and leaves the learner to fix it. Metalinguistic feedback gives a clue about the rule, such as a brief explanation. Error codes like \"VT\" for verb tense sit between the two. Feedback can also be comprehensive, marking every error, or focused, targeting one or a few error types.",
         "In 1996 John Truscott argued that grammar correction in second language writing classes is ineffective and even harmful: it ignores how acquisition develops, takes time from more useful work and makes students anxious. Dana Ferris replied that his case was premature, since the studies he reviewed were few and uneven, and that students want and use feedback. Their exchange launched two decades of better-designed research.",
-        "Much of that research, by John Bitchener, Ferris and others, tested learners on new pieces of writing rather than revisions, to see whether feedback carries over. Many studies found that focused feedback on a targeted feature, such as English articles, improved accuracy in later writing, and reviews generally conclude that written feedback can help. Truscott and others still question whether gains on a few rule-governed features extend to overall accuracy. The debate is narrower now, but not closed."
+        "Much of that research, by John Bitchener, Younghee Sheen and others, tested learners on new pieces of writing rather than revisions, to see whether feedback carries over. Many studies found that focused feedback on a targeted feature, such as English articles, improved accuracy in later writing, and reviews generally conclude that written feedback can help. Truscott and others still question whether gains on a few rule-governed features extend to overall accuracy. The debate is narrower now, but not closed."
       ],
       "example": "An instructor gives two sections the same essay task. In one, she corrects every error in red. In the other, she marks only article errors (\"a,\" \"the,\" or no article) with a short note on the rule. A month later both sections write a new essay. If the focused group uses articles more accurately in the new piece, that is the kind of evidence researchers look for, not just a cleaner revision of the same draft.",
       "whyItMatters": "Future teachers will spend hours marking papers, and writing-center tutors face this question daily. Knowing the research helps you explain why instructors may mark selectively, and it is a clear example of a long, productive debate that changed how the field does research.",
@@ -252,20 +467,58 @@
         }
       ],
       "terms": [
-        { "term": "direct feedback", "def": "Correction that supplies the right form, for example crossing out a word and writing the correct one above it." },
-        { "term": "indirect feedback", "def": "Correction that signals an error, by underlining or a code, without supplying the right form, so the learner must repair it." },
-        { "term": "focused feedback", "def": "Feedback that targets one or a few chosen error types and leaves other errors unmarked." },
-        { "term": "comprehensive feedback", "def": "Feedback that marks all, or nearly all, of the errors in a text." }
+        {
+          "term": "direct feedback",
+          "def": "Correction that supplies the right form, for example crossing out a word and writing the correct one above it."
+        },
+        {
+          "term": "indirect feedback",
+          "def": "Correction that signals an error, for example by underlining or circling it, without supplying the right form, so the learner must repair it."
+        },
+        {
+          "term": "focused feedback",
+          "def": "Feedback that targets one or a few chosen error types and leaves other errors unmarked."
+        },
+        {
+          "term": "comprehensive feedback",
+          "def": "Feedback that marks all, or nearly all, of the errors in a text."
+        }
       ],
-      "people": ["John Truscott", "Dana Ferris", "John Bitchener"],
+      "people": [
+        "John Truscott",
+        "Dana Ferris",
+        "John Bitchener",
+        "Younghee Sheen"
+      ],
       "sources": [
-        { "cite": "Truscott, J. (1996). The case against grammar correction in L2 writing classes. Language Learning, 46(2), 327–369.", "year": 1996, "kind": "article" },
-        { "cite": "Ferris, D. (1999). The case for grammar correction in L2 writing classes: A response to Truscott (1996). Journal of Second Language Writing, 8(1), 1–11.", "year": 1999, "kind": "article" },
-        { "cite": "Bitchener, J., & Ferris, D. R. (2012). Written corrective feedback in second language acquisition and writing. Routledge.", "year": 2012, "kind": "book" }
+        {
+          "cite": "Truscott, J. (1996). The case against grammar correction in L2 writing classes. Language Learning, 46(2), 327–369.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1996.tb01238.x"
+        },
+        {
+          "cite": "Ferris, D. (1999). The case for grammar correction in L2 writing classes: A response to Truscott (1996). Journal of Second Language Writing, 8(1), 1–11.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s1060-3743(99)80110-6"
+        },
+        {
+          "cite": "Bitchener, J., & Ferris, D. R. (2012). Written corrective feedback in second language acquisition and writing. Routledge.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203832400"
+        }
       ],
-      "prereqs": ["oral-corrective-feedback"],
-      "related": ["teaching-writing-approaches", "automated-writing-evaluation", "implicit-explicit-knowledge"],
-      "confidence": "medium"
+      "prereqs": [
+        "oral-corrective-feedback"
+      ],
+      "related": [
+        "teaching-writing-approaches",
+        "automated-writing-evaluation",
+        "implicit-explicit-knowledge"
+      ],
+      "confidence": "high"
     }
   ],
   "items": [
@@ -276,11 +529,26 @@
       "difficulty": 2,
       "prompt": "Match each method to the core idea it was built around.",
       "pairs": [
-        ["Total Physical Response", "Learners show understanding by moving in response to commands"],
-        ["The Silent Way", "The teacher speaks little so learners discover the language"],
-        ["Suggestopedia", "Music, comfort and relaxation remove barriers to learning"],
-        ["Community Language Learning", "The teacher acts as a supportive counselor and translator"],
-        ["The Natural Approach", "Plenty of comprehensible input and no pressure to speak early"]
+        [
+          "Total Physical Response",
+          "Learners show understanding by moving in response to commands"
+        ],
+        [
+          "The Silent Way",
+          "The teacher speaks little so learners discover the language"
+        ],
+        [
+          "Suggestopedia",
+          "Music, comfort and relaxation remove barriers to learning"
+        ],
+        [
+          "Community Language Learning",
+          "The teacher acts as a supportive counselor and translator"
+        ],
+        [
+          "The Natural Approach",
+          "Plenty of comprehensible input and no pressure to speak early"
+        ]
       ],
       "why": "Each method staked everything on one idea. TPR and the Natural Approach both delay speaking, but TPR does it through physical response while the Natural Approach relies on comprehensible input and a silent period."
     },
@@ -291,7 +559,11 @@
       "difficulty": 2,
       "prompt": "A parent asks whether the 1970s 'designer' methods like Suggestopedia and the Silent Way were failures. How would you give an honest, balanced answer?",
       "answer": "As complete systems, they did not prove better than other approaches, and some claims, like dramatically faster learning, were never supported. But many of their ideas survived inside ordinary communicative teaching: listening before speaking, lowering anxiety, letting learners discover patterns, and using movement with beginners.",
-      "points": ["No single method proved best as a whole system", "Some promotional claims lacked research support", "Useful pieces were absorbed into communicative teaching"]
+      "points": [
+        "No single method proved best as a whole system",
+        "Some promotional claims lacked research support",
+        "Useful pieces were absorbed into communicative teaching"
+      ]
     },
     {
       "id": "humanistic-and-comprehension-methods--3",
@@ -324,7 +596,10 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "In the Natural Approach, an early stage when beginners listen and understand but are not yet expected to speak is called the ___.",
-      "answers": ["silent period", "the silent period"],
+      "answers": [
+        "silent period",
+        "the silent period"
+      ],
       "why": "The silent period is treated as a normal, healthy stage in which comprehension builds before speech, not as a sign that the learner is falling behind."
     },
     {
@@ -333,7 +608,11 @@
       "type": "order",
       "difficulty": 1,
       "prompt": "Put the stages of a PPP lesson in order, from first to last.",
-      "sequence": ["Presentation of the language point", "Controlled practice of the form", "Free production in a communicative activity"],
+      "sequence": [
+        "Presentation of the language point",
+        "Controlled practice of the form",
+        "Free production in a communicative activity"
+      ],
       "why": "PPP moves from teacher input, to tightly guided practice where the form is required, to freer use where learners choose what to say."
     },
     {
@@ -359,7 +638,12 @@
       "difficulty": 2,
       "prompt": "PPP is heavily criticized by researchers, yet it remains the most common lesson shape worldwide. Why?",
       "answer": "It is practical: it fits a textbook unit and a single class period, gives new teachers a clear script, and makes the lesson's aim obvious. It is widely taught in teacher training and built into coursebooks, and it fits the skill-acquisition idea that practice turns rule knowledge into fluent use.",
-      "points": ["Easy to plan and fits units and class periods", "Gives novice teachers a clear script", "Built into training courses and coursebooks", "Has a defense in skill-acquisition theory"]
+      "points": [
+        "Easy to plan and fits units and class periods",
+        "Gives novice teachers a clear script",
+        "Built into training courses and coursebooks",
+        "Has a defense in skill-acquisition theory"
+      ]
     },
     {
       "id": "ppp-lesson-model--4",
@@ -377,10 +661,22 @@
       "difficulty": 2,
       "prompt": "Match each term to its meaning.",
       "pairs": [
-        ["Trade-off Hypothesis", "Limited attention means a gain in one dimension costs another"],
-        ["Cognition Hypothesis", "More complex tasks can raise accuracy and complexity together"],
-        ["Task complexity", "Cognitive demands built into the design of the task"],
-        ["Task difficulty", "How hard a particular learner finds the task"]
+        [
+          "Trade-off Hypothesis",
+          "Limited attention means a gain in one dimension costs another"
+        ],
+        [
+          "Cognition Hypothesis",
+          "More complex tasks can raise accuracy and complexity together"
+        ],
+        [
+          "Task complexity",
+          "Cognitive demands built into the design of the task"
+        ],
+        [
+          "Task difficulty",
+          "How hard a particular learner finds the task"
+        ]
       ],
       "why": "Skehan's Trade-off Hypothesis and Robinson's Cognition Hypothesis make opposite predictions about harder tasks. Robinson also separates complexity, a feature of the task, from difficulty, which depends on the learner."
     },
@@ -407,7 +703,11 @@
       "difficulty": 2,
       "prompt": "Why would someone designing a task-based course care whether Robinson or Skehan is right?",
       "answer": "They need a principled way to order tasks. If Robinson is right, tasks can be sequenced from simple to complex along dimensions like reasoning, pushing language forward. If Skehan is right, harder tasks force trade-offs, so designers should manage attention with planning time, repetition and a careful choice of what to emphasize.",
-      "points": ["Courses need a principled sequence of tasks", "Robinson: increase complexity to push accuracy and complexity", "Skehan: manage limited attention, for example with planning or repetition"]
+      "points": [
+        "Courses need a principled sequence of tasks",
+        "Robinson: increase complexity to push accuracy and complexity",
+        "Skehan: manage limited attention, for example with planning or repetition"
+      ]
     },
     {
       "id": "task-complexity-and-sequencing--4",
@@ -425,7 +725,12 @@
       "difficulty": 2,
       "prompt": "A sophomore planning to teach abroad asks which teaching method she should master. Drawing on postmethod thinking, what would you tell her?",
       "answer": "No single method has been shown to be best everywhere. She should learn the principles behind good teaching and the research evidence, then study her own learners and setting and build practice that fits them, adjusting as she sees what works.",
-      "points": ["No method has proven best in all contexts", "Learn broad principles rather than one recipe", "Fit teaching to the local learners and setting", "Reflect on and adjust practice over time"]
+      "points": [
+        "No method has proven best in all contexts",
+        "Learn broad principles rather than one recipe",
+        "Fit teaching to the local learners and setting",
+        "Reflect on and adjust practice over time"
+      ]
     },
     {
       "id": "postmethod-condition--2",
@@ -450,9 +755,18 @@
       "difficulty": 2,
       "prompt": "Match each of Kumaravadivelu's three parameters to its meaning.",
       "pairs": [
-        ["Particularity", "Teaching should fit the specific learners and setting"],
-        ["Practicality", "Teachers build theory from their own classroom practice"],
-        ["Possibility", "Teaching connects to learners' social and political lives"]
+        [
+          "Particularity",
+          "Teaching should fit the specific learners and setting"
+        ],
+        [
+          "Practicality",
+          "Teachers build theory from their own classroom practice"
+        ],
+        [
+          "Possibility",
+          "Teaching connects to learners' social and political lives"
+        ]
       ],
       "why": "Particularity is about local fit, practicality is about teachers as theorizers rather than consumers of experts' theory, and possibility links the classroom to learners' identities and wider society."
     },
@@ -471,7 +785,13 @@
       "type": "order",
       "difficulty": 1,
       "prompt": "Put these curriculum steps in a typical starting order, following a model like Brown's. (Evaluation runs throughout and is left out.)",
-      "sequence": ["Needs analysis", "Goals and objectives", "Testing and assessment", "Materials", "Teaching"],
+      "sequence": [
+        "Needs analysis",
+        "Goals and objectives",
+        "Testing and assessment",
+        "Materials",
+        "Teaching"
+      ],
       "why": "You find out what learners need, turn that into goals and objectives, decide how you will know they were met, then choose materials and teach. Planning assessment before materials keeps teaching aligned with the goals."
     },
     {
@@ -482,12 +802,12 @@
       "prompt": "Which of these courses follows an analytic syllabus?",
       "choices": [
         "A course that teaches one grammar structure per unit",
-        "A course organized around a list of communicative functions",
+        "A course that works through a list of sounds, one per lesson",
         "A course built from the most frequent words, in frequency order",
         "A course organized around tasks such as planning a group trip"
       ],
       "answer": 3,
-      "why": "An analytic syllabus presents whole stretches of language use, like tasks, and learners analyze the parts. Units built on structures, functions or word lists are synthetic: they teach pieces one at a time. Functional syllabuses are the easy trap because they feel communicative."
+      "why": "An analytic syllabus presents whole stretches of language use, like tasks, and learners analyze the parts. Units built on single structures, sounds or word lists are synthetic: they teach pieces one at a time. A word list is the easy trap because vocabulary feels like real content."
     },
     {
       "id": "language-curriculum-development--3",
@@ -511,8 +831,13 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "Explain the difference between a synthetic and an analytic syllabus, and give an example of each.",
-      "answer": "A synthetic syllabus breaks language into pieces, such as grammar structures or functions, and teaches them one by one, leaving learners to put them together; a structural grammar course is an example. An analytic syllabus presents whole chunks of use, organized by tasks, topics or content, and learners analyze the parts; a task-based or content-based course is an example.",
-      "points": ["Synthetic: language taught as separate pieces", "Analytic: whole stretches of use that learners break down", "Structural or functional courses are synthetic", "Task-based or content-based courses are analytic"]
+      "answer": "A synthetic syllabus breaks language into pieces, such as grammar structures or words, and teaches them one by one, leaving learners to put them together; a structural grammar course is an example. An analytic syllabus presents whole chunks of use, organized by tasks, topics or content, and learners analyze the parts; a task-based or content-based course is an example.",
+      "points": [
+        "Synthetic: language taught as separate pieces",
+        "Analytic: whole stretches of use that learners break down",
+        "Structural (grammar-based) courses are synthetic",
+        "Task-based or content-based courses are analytic"
+      ]
     },
     {
       "id": "language-curriculum-development--5",
@@ -530,10 +855,22 @@
       "difficulty": 2,
       "prompt": "Match each kind of explicit grammar teaching to its description.",
       "pairs": [
-        ["Deductive instruction", "Rule first, then examples and practice"],
-        ["Inductive instruction", "Examples first, then learners work out the rule"],
-        ["Consciousness-raising task", "Learners analyze data and state a pattern without producing it"],
-        ["Processing instruction", "Input built so that meaning depends on processing the form"]
+        [
+          "Deductive instruction",
+          "Rule first, then examples and practice"
+        ],
+        [
+          "Inductive instruction",
+          "Examples first, then learners work out the rule"
+        ],
+        [
+          "Consciousness-raising task",
+          "Learners analyze data and state a pattern without producing it"
+        ],
+        [
+          "Processing instruction",
+          "Input built so that meaning depends on processing the form"
+        ]
       ],
       "why": "All four are explicit because they direct attention to how the language works. They differ in when the rule appears, who states it, and whether the practice is in understanding or producing."
     },
@@ -560,7 +897,12 @@
       "difficulty": 2,
       "prompt": "What do the major meta-analyses say about explicit grammar instruction, and what is the main caveat?",
       "answer": "Syntheses such as Norris and Ortega's and Spada and Tomita's found that explicit instruction generally produces larger gains than implicit instruction and that the gains tend to last. The caveat is that many studies use tests that favor conscious knowledge, so it is less clear how much explicit teaching builds the fast, automatic knowledge used in fluent speech.",
-      "points": ["Explicit instruction generally outperforms implicit instruction", "Gains tend to be durable", "Many outcome tests favor conscious knowledge", "Effect on spontaneous, automatic use is still debated"]
+      "points": [
+        "Explicit instruction generally outperforms implicit instruction",
+        "Gains tend to be durable",
+        "Many outcome tests favor conscious knowledge",
+        "Effect on spontaneous, automatic use is still debated"
+      ]
     },
     {
       "id": "explicit-grammar-instruction--4",
@@ -578,11 +920,20 @@
       "difficulty": 2,
       "prompt": "A learner writes \"Yesterday I go to the beach.\" Match each teacher response to its feedback type.",
       "pairs": [
-        ["Crossing out \"go\" and writing \"went\"", "Direct feedback"],
-        ["Underlining \"go\" and writing \"VT\" in the margin", "Indirect feedback"],
-        ["Adding \"Use the past tense for finished actions\"", "Metalinguistic feedback"]
+        [
+          "Crossing out \"go\" and writing \"went\"",
+          "Direct feedback"
+        ],
+        [
+          "Underlining \"go\" with no comment",
+          "Indirect feedback"
+        ],
+        [
+          "Adding \"Use the past tense for finished actions\"",
+          "Metalinguistic feedback"
+        ]
       ],
-      "why": "Direct feedback supplies the form. Indirect feedback signals the error but leaves the repair to the learner. Metalinguistic feedback explains the rule behind the error."
+      "why": "Direct feedback supplies the form. Indirect feedback signals the error but leaves the repair to the learner. Metalinguistic feedback explains the rule behind the error. Error codes such as \"VT\" are left out here because researchers classify them differently."
     },
     {
       "id": "written-corrective-feedback--2",
@@ -607,7 +958,11 @@
       "difficulty": 2,
       "prompt": "Why do researchers test the effects of written feedback on a new piece of writing rather than on the revised draft?",
       "answer": "A better revision may only show that the learner copied the corrections onto the same text. Improved accuracy in a new piece shows the learner has actually learned something that carries over, which is the question Truscott raised.",
-      "points": ["Revisions can reflect copying corrections", "New writing shows transfer and real learning", "This design answers Truscott's challenge directly"]
+      "points": [
+        "Revisions can reflect copying corrections",
+        "New writing shows transfer and real learning",
+        "This design answers Truscott's challenge directly"
+      ]
     },
     {
       "id": "written-corrective-feedback--4",
@@ -623,8 +978,10 @@
       "concept": "written-corrective-feedback",
       "type": "cloze",
       "difficulty": 1,
-      "prompt": "Feedback that underlines an error or marks it with a code, without supplying the correct form, is called ___ feedback.",
-      "answers": ["indirect"],
+      "prompt": "Feedback that underlines or circles an error, without supplying the correct form, is called ___ feedback.",
+      "answers": [
+        "indirect"
+      ],
       "why": "Indirect feedback leaves the repair to the learner. Direct feedback, by contrast, writes in the correct form."
     }
   ]
