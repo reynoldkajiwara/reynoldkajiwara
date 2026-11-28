@@ -1,0 +1,820 @@
+{
+  "concepts": [
+    {
+      "id": "third-language-acquisition",
+      "strand": "multilingual",
+      "title": "Learning a third language",
+      "aka": [
+        "L3 acquisition",
+        "third language acquisition"
+      ],
+      "tier": "extended",
+      "order": 18,
+      "gist": "When someone learns a third language, either of their earlier languages can shape it, and researchers disagree about what decides which one does.",
+      "explain": [
+        "Third language (L3) acquisition studies people who already know two languages and are learning another. The key difference from second language learning is choice. A Spanish–English bilingual learning Portuguese has two possible sources of transfer, the carrying over of patterns from a known language. Researchers want to know which source wins, when, and why, because the answer tests theories of how linguistic knowledge is stored and used.",
+        "Three classic models give different answers. The Cumulative Enhancement Model, from Suzanne Flynn and colleagues, says any earlier language can help and none harms. The L2 Status Factor, from Camilla Bardel and Ylva Falk, says an earlier non-native language (the L2) is favored over the native one, because it was learned in a similar way. The Typological Primacy Model, from Jason Rothman, says the mind picks whichever language seems structurally closer to the new one.",
+        "Evidence supports parts of each, and the field still debates whether learners copy one whole grammar at the start or mix sources feature by feature. Newer proposals, such as the Linguistic Proximity Model and the Scalpel Model, argue for property-by-property transfer. Work by Jasone Cenoz and others also shows that multilingual experience itself, such as awareness of how languages differ, can make later languages easier to learn."
+      ],
+      "example": "Two students start beginning Portuguese. One grew up with Spanish and English. When she hears that Portuguese can drop subjects ('Falo português', 'I speak Portuguese'), she accepts it at once, because Spanish works the same way. The other grew up with Japanese and learned English in school. Japanese also drops subjects, yet he keeps adding 'eu' (I), leaning on English, the language that looks closer to Portuguese and that he, too, learned in a classroom.",
+      "whyItMatters": "Many students in a Second Language Studies program are already bilingual and adding a third or fourth language. Knowing that earlier languages can help or interfere, depending partly on perceived similarity, lets an advisor set realistic expectations and point students toward languages where their existing repertoire is an asset.",
+      "sayIt": "You are not starting from zero. Both of your languages come with you into the new one. The one that feels closer will usually help most, though it can also trip you up.",
+      "misconceptions": [
+        {
+          "myth": "A third language is learned just like a second one, only with more experience behind you.",
+          "reality": "Knowing two languages changes the process. Learners can draw on either one, often the one that seems structurally closer, and multilingual experience can speed learning in ways a first-time learner does not have."
+        }
+      ],
+      "terms": [
+        {
+          "term": "transfer source",
+          "def": "The previously known language whose patterns a learner carries into the new language."
+        },
+        {
+          "term": "typological proximity",
+          "def": "How similar two languages are in structure, such as word order, sounds or grammar."
+        },
+        {
+          "term": "wholesale transfer",
+          "def": "The idea that learners copy one whole earlier grammar as their starting point, rather than mixing features from several languages."
+        }
+      ],
+      "people": [
+        "Jason Rothman",
+        "Suzanne Flynn",
+        "Camilla Bardel",
+        "Ylva Falk",
+        "Jasone Cenoz"
+      ],
+      "sources": [
+        {
+          "cite": "Bardel, C., & Falk, Y. (2007). The role of the second language in third language acquisition: The case of Germanic syntax. Second Language Research, 23(4), 459–484.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658307080557"
+        },
+        {
+          "cite": "Rothman, J. (2011). L3 syntactic transfer selectivity and typological determinacy: The typological primacy model. Second Language Research, 27(1), 107–127.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658310386439"
+        },
+        {
+          "cite": "Rothman, J., González Alonso, J., & Puig-Mayenco, E. (2019). Third language acquisition and linguistic transfer. Cambridge University Press.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9781316014660"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "linguistic-typology",
+        "monolingual-bias-multicompetence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-attrition",
+      "strand": "multilingual",
+      "title": "Language attrition: losing a language you once knew",
+      "aka": [
+        "first language attrition",
+        "L1 attrition"
+      ],
+      "tier": "extended",
+      "order": 20,
+      "gist": "Attrition is the gradual weakening of a language a healthy person once knew well, usually because they stopped using it, and in adults it hits word retrieval before grammar.",
+      "explain": [
+        "Language attrition is the loss of skill in a language someone had fully acquired, caused by reduced use rather than brain injury or illness. The classic case is an immigrant adult whose first language fades after decades abroad. Researchers such as Monika Schmid and Barbara Köpke treat attrition as a normal part of bilingual life: two languages compete in one mind, and the one used less becomes harder to reach.",
+        "In adults, the losses are mostly in access, not knowledge. Speakers pause to find words, borrow from their other language, and sound a little less fluent, but their core grammar usually stays intact and listeners often notice little. Children are different. When the switch happens before roughly puberty, a first language can fade far more completely, so age at emigration is one of the strongest predictors of how much is lost.",
+        "Surprisingly, sheer amount of continued use predicts adult attrition only weakly in large studies, and researchers are still working out what else matters, such as attitudes toward the language. Researchers also debate where attrition ends and incomplete acquisition begins, a live question for heritage speakers, whose home language may never have finished developing. Relearning is usually much faster than first learning, which suggests the knowledge is dormant rather than erased."
+      ],
+      "example": "Christophe Pallier and colleagues studied adults born in Korea and adopted by French families as young children. As adults, they recognized Korean sentences no better than French people who had never heard the language, and brain imaging showed Korean treated like an unfamiliar language. By contrast, picture a German engineer who moved to Canada at thirty and has lived there forty years: she sometimes hunts for German words on the phone with her sister, yet her German grammar is still solid.",
+      "whyItMatters": "Heritage students and returning study-abroad students often worry that a language is 'gone.' An advisor who knows attrition research can reassure them that adult losses are mostly about retrieval, that relearning is fast, and that heritage or refresher courses are a realistic path back rather than an embarrassment.",
+      "sayIt": "If your first language feels rusty, it probably has not disappeared. Mostly the words are harder to reach. People who come back to a language usually recover it much faster than they first learned it.",
+      "misconceptions": [
+        {
+          "myth": "If you stop using a language for years, it gets erased and you have to start over.",
+          "reality": "In adults, attrition mostly slows access to words. Grammar usually survives and relearning is quick, which suggests the knowledge is dormant. Deep loss is mainly a risk when the switch happens in early childhood."
+        },
+        {
+          "myth": "Losing a language you once spoke well is a sign of cognitive decline.",
+          "reality": "Attrition is non-pathological. It happens to healthy people because two languages compete for use, and the less-used one becomes slower to retrieve."
+        }
+      ],
+      "terms": [
+        {
+          "term": "first language attrition",
+          "def": "The weakening of a person's native language after they shift to using another language most of the time."
+        },
+        {
+          "term": "incomplete acquisition",
+          "def": "A contested term for a home language that stopped developing in childhood, as opposed to one that was fully learned and later lost."
+        },
+        {
+          "term": "savings",
+          "def": "The relearning advantage: a forgotten language or word comes back faster than it took to learn the first time."
+        }
+      ],
+      "people": [
+        "Monika Schmid",
+        "Barbara Köpke"
+      ],
+      "sources": [
+        {
+          "cite": "Köpke, B., & Schmid, M. S. (2004). Language attrition: The next phase. In M. S. Schmid, B. Köpke, M. Keijzer, & L. Weilemar (Eds.), First language attrition: Interdisciplinary perspectives on methodological issues (pp. 1–43). John Benjamins.",
+          "year": 2004,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1075/sibil.28.02kop"
+        },
+        {
+          "cite": "Pallier, C., Dehaene, S., Poline, J.-B., LeBihan, D., Argenti, A.-M., Dupoux, E., & Mehler, J. (2003). Brain imaging of language plasticity in adopted adults: Can a second language replace the first? Cerebral Cortex, 13(2), 155–161.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/cercor/13.2.155"
+        },
+        {
+          "cite": "Schmid, M. S. (2011). Language attrition. Cambridge University Press.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511852046"
+        }
+      ],
+      "prereqs": [
+        "heritage-language-learners"
+      ],
+      "related": [
+        "language-maintenance-shift",
+        "critical-period-hypothesis",
+        "bilingual-language-processing",
+        "age-rate-vs-attainment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gids-reversing-language-shift",
+      "strand": "multilingual",
+      "title": "Reversing language shift: the GIDS and EGIDS scales",
+      "aka": [
+        "GIDS",
+        "EGIDS",
+        "Graded Intergenerational Disruption Scale",
+        "RLS"
+      ],
+      "tier": "extended",
+      "order": 23,
+      "gist": "Fishman's scale ranks how far a language has stopped passing between generations and argues that revival depends most on families and communities speaking it to children again.",
+      "explain": [
+        "Language shift is when a community gradually stops using its language in favor of another. In Reversing Language Shift (1991), Joshua Fishman offered a way to judge how far shift has gone: the Graded Intergenerational Disruption Scale, or GIDS. It has eight stages. Stage 1 is a language used in national government and higher education; stage 8 is one remembered by only a few isolated elderly speakers.",
+        "Fishman's central claim sits at stage 6, where the language is passed from parents to children at home and in the neighborhood. He argued this is the hinge. Schools, media and official status help, but if children do not hear the language at home, those gains will not hold. Activists, he warned, often chase visible symbols while the home quietly slips away.",
+        "M. Paul Lewis and Gary Simons later expanded the scale into the EGIDS, thirteen levels from 0 (International) to 10 (Extinct). It adds categories such as Dormant, for a language with no fluent speakers that still carries identity for a community. Ethnologue uses it to rate languages. Critics note that some revivals rebuilt home use through schools first, so the order of steps is less fixed than a strict reading suggests."
+      ],
+      "example": "Imagine a community where grandparents speak the language, parents understand it but answer in English, and children know only greetings. On the GIDS this sits below stage 6, because transmission has broken between parents and children. Fishman would say a new high school course will not be enough. The priority is adults who learn well enough to speak it to their own children, plus everyday places where young families use it together.",
+      "whyItMatters": "Students drawn to revitalization often picture classrooms and apps. The GIDS gives an advisor a clear way to explain that the goal is new child speakers in homes, and that careers here include family programs, community organizing and preschool teaching as much as research.",
+      "sayIt": "When a language is in danger, linguists check one thing first: are kids still learning it at home? Schools and laws help, but that home link is what keeps a language alive.",
+      "misconceptions": [
+        {
+          "myth": "Once a language is taught in schools or made official, it is safe.",
+          "reality": "Fishman argued the opposite. Without transmission in homes and neighborhoods, school and legal gains are fragile, and children may learn the language as a subject without ever living in it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intergenerational transmission",
+          "def": "Parents and caregivers passing a language to children as part of everyday family life."
+        },
+        {
+          "term": "language shift",
+          "def": "A community's gradual move from using one language to using another, usually a more powerful one."
+        },
+        {
+          "term": "EGIDS",
+          "def": "The Expanded GIDS, a thirteen-level version of Fishman's scale used to rate the vitality of the world's languages."
+        },
+        {
+          "term": "dormant language",
+          "def": "A language with no fluent speakers that still serves as a marker of identity for a community, and so can be reawakened."
+        }
+      ],
+      "people": [
+        "Joshua Fishman",
+        "M. Paul Lewis",
+        "Gary Simons"
+      ],
+      "sources": [
+        {
+          "cite": "Fishman, J. A. (1991). Reversing language shift: Theoretical and empirical foundations of assistance to threatened languages. Multilingual Matters.",
+          "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Lewis, M. P., & Simons, G. F. (2010). Assessing endangerment: Expanding Fishman's GIDS. Revue Roumaine de Linguistique, 55(2), 103–120.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "Fishman, J. A. (Ed.). (2001). Can threatened languages be saved? Reversing language shift, revisited: A 21st century perspective. Multilingual Matters.",
+          "year": 2001,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-maintenance-shift"
+      ],
+      "related": [
+        "language-endangerment",
+        "language-revitalization-approaches",
+        "family-language-policy",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "Hawaiian revitalization is often discussed in debates about Fishman's ordering. Pūnana Leo immersion preschools, started by Hawaiian language educators and families, followed by Hawaiian-medium schools, used education to create young speakers and, through them, new Hawaiian-speaking homes, rather than waiting for home transmission to recover first.",
+      "confidence": "high"
+    },
+    {
+      "id": "new-speakers",
+      "strand": "multilingual",
+      "title": "New speakers and the question of authenticity",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Revitalization produces new speakers who learned a language at school or as adults, and their arrival raises hard questions about whose way of speaking counts as real.",
+      "explain": [
+        "A new speaker is someone who uses a minority language regularly but did not grow up with it at home, having learned it through immersion school, adult classes or personal effort. The term was popularized by a European research network in which Bernadette O'Rourke, Joan Pujolar and Fernando Ramallo were leading figures, studying languages such as Irish, Basque, Catalan and Galician. In some revitalizing languages, new speakers are now a large share of active users.",
+        "New speakers often speak differently. Their pronunciation, vocabulary and grammar may show influence from the dominant language, and they may favor a standardized school variety over local dialects. Some older native speakers hear this as inauthentic, and new speakers themselves may feel they lack the right to call the language theirs, even when they use it daily and raise children in it.",
+        "Current research treats new speakers as essential rather than deficient, since without them most endangered languages have no future. The open debate is what revitalization should aim for. Some argue programs should model elders' speech as closely as possible to keep its depth and regional richness. Others accept that languages change and a new variety is still the language. Many communities try to do both."
+      ],
+      "example": "Hawaiian scholar Richard Keao NeSmith contrasted 'Tūtū's Hawaiian', the speech of grandparents who grew up with the language, with what he called neo-Hawaiian, the Hawaiian of many school-trained speakers. He pointed to phrases translated word for word from English and idioms that were fading. His critique stirred debate, but its aim was to push programs to learn more from native speakers and older texts, not to dismiss the new generation.",
+      "whyItMatters": "Students in revitalization work are often new speakers themselves and may carry quiet anxiety about not being 'real' speakers. An advisor who knows this research can name that feeling, point out that it is widely shared, and frame their learning as part of how languages survive.",
+      "sayIt": "If you learned the language in school, you are a speaker of it. Almost every revived language depends on people like you. Listening closely to elders will make your speech richer, not more legitimate.",
+      "misconceptions": [
+        {
+          "myth": "Only people who grew up speaking a language at home are real speakers of it.",
+          "reality": "Researchers treat new speakers as full speakers whose variety reflects how they learned. In revitalization they are often the main hope for the language, even as communities debate which features to protect."
+        }
+      ],
+      "terms": [
+        {
+          "term": "new speaker",
+          "def": "Someone who regularly uses a minority language they learned outside the home, for example through immersion schooling or adult study."
+        },
+        {
+          "term": "traditional native speaker",
+          "def": "Someone who acquired the language from family and community in childhood; in Hawaiian, a mānaleo."
+        },
+        {
+          "term": "legitimacy",
+          "def": "Being recognized by others, and by oneself, as a rightful speaker of a language."
+        }
+      ],
+      "people": [
+        "Bernadette O'Rourke",
+        "Joan Pujolar",
+        "Fernando Ramallo",
+        "Richard Keao NeSmith"
+      ],
+      "sources": [
+        {
+          "cite": "O'Rourke, B., Pujolar, J., & Ramallo, F. (2015). New speakers of minority languages: The challenging opportunity. Foreword. International Journal of the Sociology of Language, 231, 1–20.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/ijsl-2014-0029"
+        },
+        {
+          "cite": "NeSmith, R. K. (2005). Tūtū's Hawaiian and the emergence of a neo-Hawaiian language. ʻŌiwi: A Native Hawaiian Journal, 3(1).",
+          "year": 2005,
+          "kind": "article"
+        },
+        {
+          "cite": "Smith-Christmas, C., Ó Murchadha, N. P., Hornsby, M., & Moriarty, M. (Eds.). (2018). New speakers of minority languages: Linguistic ideologies and practices. Palgrave Macmillan.",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://doi.org/10.1057/978-1-137-57558-6"
+        }
+      ],
+      "prereqs": [
+        "language-revitalization-approaches"
+      ],
+      "related": [
+        "hawaiian-language-revitalization",
+        "native-speakerism",
+        "language-ideologies",
+        "standard-language-ideology"
+      ],
+      "hawaii": "Hawaiian is a central case. Many fluent speakers today learned through Hawaiian-medium schooling or university study, and community discussion of neo-Hawaiian versus the Hawaiian of mānaleo (native speakers) mirrors the international new-speaker debate.",
+      "confidence": "high"
+    },
+    {
+      "id": "indigenous-language-rights-policy",
+      "strand": "multilingual",
+      "title": "Indigenous language rights and policy",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Laws and international declarations now recognize Indigenous peoples' right to use, teach and learn through their own languages, reversing earlier policies that tried to stamp them out.",
+      "explain": [
+        "For much of the nineteenth and twentieth centuries, governments in the United States, Canada, Australia and elsewhere used schools to replace Indigenous languages, often punishing children for speaking them. Indigenous language rights policy is the reversal of that history: laws and declarations stating that Indigenous peoples may use their languages in public life and educate their children through them.",
+        "In the United States, the Native American Languages Act of 1990 made it federal policy to protect the rights of Native Americans, including Native Hawaiians, to use and develop their languages, and recognized tribes' right to use them as a medium of instruction (the language teaching is done in) in federally funded Indian schools. The United Nations Declaration on the Rights of Indigenous Peoples (2007) affirms Indigenous peoples' right to run their own schools that teach in their languages, and the UN named 2022–2032 the International Decade of Indigenous Languages.",
+        "Scholars such as Teresa McCarty stress the gap between recognition and resources. A declaration is not a budget, a teacher-preparation program or a curriculum, and testing rules built around English can squeeze immersion schools. Most researchers see these instruments as necessary foundations whose real value depends on Indigenous communities controlling how they are used."
+      ],
+      "example": "Imagine a Diné (Navajo) community that wants its elementary school to teach mainly in Navajo. A century ago, the school would have punished children for speaking it. Today the community can point to federal policy that supports Native languages in schooling. It still has to find certified Navajo-speaking teachers, write materials, and show progress under state testing rules, and that is where most of the work lies.",
+      "whyItMatters": "These policies help explain why Indigenous-language teaching, curriculum and teacher-preparation jobs exist, and why grant funding appears in this area. An advisor can connect students interested in revitalization to the legal and policy frame that shapes those careers.",
+      "sayIt": "For a long time, schools tried to erase Indigenous languages. Now U.S. law and international agreements say communities have a right to teach in them. Turning that right into real programs is the hard part.",
+      "misconceptions": [
+        {
+          "myth": "Once a right to Indigenous-language education is written into law, the programs follow.",
+          "reality": "Rights documents set direction but rarely bring enough funding, teachers or flexibility in testing. Communities usually build programs themselves, and policy scholars track this gap closely."
+        }
+      ],
+      "terms": [
+        {
+          "term": "medium of instruction",
+          "def": "The language in which school subjects are taught, as opposed to a language taught only as a subject."
+        },
+        {
+          "term": "UNDRIP",
+          "def": "The United Nations Declaration on the Rights of Indigenous Peoples, a nonbinding statement of Indigenous rights that includes language and education."
+        },
+        {
+          "term": "Native American Languages Act",
+          "def": "The U.S. federal law of 1990 declaring support for Native American languages, including those of Alaska Natives and Native Hawaiians, in public life and schooling."
+        }
+      ],
+      "people": [
+        "Teresa McCarty"
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Congress. (1990). Native American Languages Act, Pub. L. No. 101-477.",
+          "year": 1990,
+          "kind": "report"
+        },
+        {
+          "cite": "United Nations. (2007). United Nations Declaration on the Rights of Indigenous Peoples (General Assembly Resolution 61/295).",
+          "year": 2007,
+          "kind": "report"
+        },
+        {
+          "cite": "McCarty, T. L. (2013). Language planning and policy in Native America: History, theory, praxis. Multilingual Matters.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847698643"
+        }
+      ],
+      "prereqs": [
+        "language-endangerment"
+      ],
+      "related": [
+        "linguistic-human-rights",
+        "language-policy-planning",
+        "us-bilingual-education-policy",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "The Native American Languages Act explicitly includes Native Hawaiians, so its policy of support covers Hawaiian. Separately, the 1978 state constitutional convention made English and Hawaiian the official languages of Hawaiʻi.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-documentation-conservation",
+      "strand": "multilingual",
+      "title": "Language documentation and conservation",
+      "aka": [
+        "documentary linguistics"
+      ],
+      "tier": "extended",
+      "order": 28,
+      "gist": "Documentary linguistics makes lasting, well-archived recordings of how a language is actually used, built with the community so future speakers and learners can draw on them.",
+      "explain": [
+        "Language documentation aims to create a lasting, multipurpose record of a language: recorded conversations, stories, songs and ceremonies, with transcriptions, translations and notes, stored in an archive where they will survive. Nikolaus Himmelmann argued in 1998 that this is a distinct task from description, which produces a grammar and a dictionary. A good documentary collection serves uses no one can predict yet, including revitalization decades later.",
+        "The field grew quickly from the 1990s as linguists became alarmed at the pace of language endangerment. It brought standards for recording quality, metadata (information describing each recording) and archiving. Just as important, it shifted toward collaboration: communities increasingly decide what is recorded, who may access it, and how it is used, and some recordings are restricted for cultural reasons.",
+        "Critics within the field warn that archives full of recordings do not by themselves keep a language spoken, and that projects can serve academic careers more than communities. The word conservation signals the answer many now favor: documentation tied to teaching, learning materials and community goals, so the record supports speakers rather than standing in for them."
+      ],
+      "example": "A team works with the last fluent speakers of a small language. They record a fishing trip narrated as it happens, an argument over land, and children's games remembered by elders. A community member transcribes each recording, the linguist adds translations and grammatical notes, and the files go to an archive under access rules the community sets. Years later, a local teacher uses the same recordings to build lessons.",
+      "whyItMatters": "Documentation is a real career path for Second Language Studies and linguistics graduates: fieldwork, archiving, transcription and community materials. Knowing the field's collaborative ethic helps an advisor steer students toward projects that serve communities, and toward training in recording, metadata and research ethics.",
+      "sayIt": "Documentation means recording a language as people really use it and keeping those recordings safe for a long time. The best projects are done with the community, so the records help people keep speaking.",
+      "misconceptions": [
+        {
+          "myth": "Documenting a language means writing its grammar and dictionary.",
+          "reality": "That is description. Documentation creates a broad, archived record of real speech that later grammars, dictionaries and teaching materials can be built from."
+        },
+        {
+          "myth": "Once a language is fully recorded, it has been saved.",
+          "reality": "Recordings preserve knowledge but do not create speakers. That is why the field now pairs documentation with conservation: materials, teaching and community use."
+        }
+      ],
+      "terms": [
+        {
+          "term": "documentary linguistics",
+          "def": "The branch of linguistics that creates lasting, archived records of a language in use."
+        },
+        {
+          "term": "descriptive linguistics",
+          "def": "Analyzing a language to produce grammars, dictionaries and accounts of its sound system."
+        },
+        {
+          "term": "metadata",
+          "def": "Information about a recording, such as who is speaking, where, when, in what language, and who may access it."
+        },
+        {
+          "term": "language archive",
+          "def": "An institution that stores recordings and documents long term and manages who can use them."
+        }
+      ],
+      "people": [
+        "Nikolaus Himmelmann",
+        "Lyle Campbell"
+      ],
+      "sources": [
+        {
+          "cite": "Himmelmann, N. P. (1998). Documentary and descriptive linguistics. Linguistics, 36(1), 161–195.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/ling.1998.36.1.161"
+        },
+        {
+          "cite": "Woodbury, A. C. (2011). Language documentation. In P. K. Austin & J. Sallabank (Eds.), The Cambridge handbook of endangered languages (pp. 159–186). Cambridge University Press.",
+          "year": 2011,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1017/cbo9780511975981.009"
+        },
+        {
+          "cite": "Campbell, L., & Belew, A. (Eds.). (2018). Cataloguing the world's endangered languages. Routledge.",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315686028"
+        }
+      ],
+      "prereqs": [
+        "language-endangerment"
+      ],
+      "related": [
+        "language-revitalization-approaches",
+        "technology-for-language-revitalization",
+        "decolonizing-community-based-research",
+        "corpus-basics"
+      ],
+      "hawaii": "The University of Hawaiʻi at Mānoa is a major hub for the field. It publishes the open-access journal Language Documentation & Conservation, hosts the International Conference on Language Documentation and Conservation, and a team there helped build the Catalogue of Endangered Languages.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "third-language-acquisition--1",
+      "concept": "third-language-acquisition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Korean–English bilingual who learned English in school starts Japanese and finds that Korean keeps helping with word order. Which L3 model fits this best, and what would the L2 Status Factor have predicted instead?",
+      "answer": "The Typological Primacy Model fits: Korean and Japanese are structurally very similar, so the learner draws on Korean. The L2 Status Factor would have predicted English, the learner's non-native L2, as the main source of transfer.",
+      "points": [
+        "Typological Primacy picks the structurally closer language",
+        "Korean and Japanese are typologically close",
+        "L2 Status Factor favors the earlier non-native language, here English"
+      ]
+    },
+    {
+      "id": "third-language-acquisition--2",
+      "concept": "third-language-acquisition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Catalan speaker learned German as an adult and is now learning Dutch. Her early Dutch word order follows German, not Catalan. Why is this case weak evidence for choosing between L3 models?",
+      "choices": [
+        "Her first language should always dominate, so the case shows a measurement error",
+        "German is both her L2 and closer to Dutch, so two models make the same prediction",
+        "Transfer stops once two languages are known, so the pattern must come from Dutch input",
+        "Her Catalan has fossilized, so it can no longer act as a transfer source"
+      ],
+      "answer": 1,
+      "why": "When the L2 is also the typologically closer language, the L2 Status Factor and the Typological Primacy Model predict the same outcome, so the case cannot separate them. Researchers look for learners whose L1 is the closer language. The other choices misstate how transfer works."
+    },
+    {
+      "id": "third-language-acquisition--3",
+      "concept": "third-language-acquisition",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Cumulative Enhancement Model holds that a previously known language can help a new language but does not harm it.",
+      "answer": true,
+      "why": "That is its defining claim: transfer from any earlier language is either helpful or neutral. Other models, and much evidence, show that transfer can also cause errors, which is why the model is contested."
+    },
+    {
+      "id": "third-language-acquisition--4",
+      "concept": "third-language-acquisition",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each model of third language acquisition to its main claim about which earlier language shapes the new one.",
+      "pairs": [
+        [
+          "Cumulative Enhancement Model",
+          "Any earlier language can help, and none harms"
+        ],
+        [
+          "L2 Status Factor",
+          "An earlier non-native language (the L2) is favored over the native one"
+        ],
+        [
+          "Typological Primacy Model",
+          "The language perceived as structurally closest is chosen"
+        ]
+      ],
+      "why": "The three models differ on what decides the source: accumulated benefit, the learner's L2 status, or perceived similarity. Newer work suggests transfer may be decided feature by feature rather than by one rule."
+    },
+    {
+      "id": "third-language-acquisition--5",
+      "concept": "third-language-acquisition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Jason Rothman's ___ Model predicts that learners transfer from whichever known language they perceive as structurally closest to the new one.",
+      "answers": [
+        "Typological Primacy",
+        "Typological Primacy Model",
+        "TPM"
+      ],
+      "why": "Typology means structural similarity between languages. The model's claim is that perceived similarity, not order of learning, decides the source."
+    },
+    {
+      "id": "language-attrition--1",
+      "concept": "language-attrition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A 45-year-old student moved from Brazil to the U.S. at 20 and says her Portuguese is 'gone' because she struggles to find words when she calls home. What does attrition research suggest is happening, and what would you tell her?",
+      "answer": "She moved as an adult, so her Portuguese grammar is very likely intact. What has weakened is access: English competes for daily use, so Portuguese words are slower to retrieve. Relearning is usually fast, so a refresher or heritage course should bring it back quickly.",
+      "points": [
+        "Adult attrition mainly affects word retrieval, not core grammar",
+        "The two languages compete for use",
+        "Relearning is faster than first learning",
+        "Age at emigration matters a great deal"
+      ]
+    },
+    {
+      "id": "language-attrition--2",
+      "concept": "language-attrition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two siblings left Vietnam for Australia: one at age 6, one at age 22. Thirty years later, neither speaks Vietnamese much. What does attrition research most likely predict?",
+      "choices": [
+        "Both will have lost about the same amount, since both stopped using the language",
+        "The older sibling will have lost more, having had more years of Vietnamese to forget",
+        "The younger sibling will have lost far more, since early switches cause deeper loss",
+        "Neither will have lost anything, since a first language cannot be forgotten"
+      ],
+      "answer": 2,
+      "why": "Age at emigration is one of the strongest predictors. A language switched away from in early childhood can fade almost completely, while adults mostly lose speed of word access. Equal loss ignores age, and the last choice ignores the evidence from adoptees."
+    },
+    {
+      "id": "language-attrition--3",
+      "concept": "language-attrition",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In adults, language attrition usually begins with the breakdown of core grammar.",
+      "answer": false,
+      "why": "It usually begins with vocabulary access: slower word finding and more borrowing. Core grammar tends to be stable in people who emigrated as adults."
+    },
+    {
+      "id": "language-attrition--4",
+      "concept": "language-attrition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The non-pathological weakening of a previously acquired language through reduced use is called language ___.",
+      "answers": [
+        "attrition",
+        "loss"
+      ],
+      "why": "Attrition is the standard term. 'Non-pathological' separates it from language loss caused by stroke, injury or dementia."
+    },
+    {
+      "id": "gids-reversing-language-shift--1",
+      "concept": "gids-reversing-language-shift",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Fishman treat stage 6 of the GIDS, home and neighborhood transmission, as more important than winning schools or official status?",
+      "answer": "Because a language survives only if children keep acquiring it in daily life. School classes and legal status can be won while families stop speaking it, and then the next generation learns it only as a subject. Gains higher on the scale are fragile unless they rest on home transmission.",
+      "points": [
+        "Stage 6 is intergenerational transmission in families and neighborhoods",
+        "Schools and official status cannot replace home use",
+        "Higher-level gains are fragile without it"
+      ]
+    },
+    {
+      "id": "gids-reversing-language-shift--2",
+      "concept": "gids-reversing-language-shift",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A community whose language is spoken by grandparents but not by parents gets a one-time grant. Which plan would Fishman most likely support?",
+      "choices": [
+        "Bilingual road signs and a language logo for official buildings",
+        "A university course on the language's grammar for linguistics majors",
+        "Programs that bring young parents and children together to use the language daily",
+        "A polished mobile app with recorded vocabulary from elders"
+      ],
+      "answer": 2,
+      "why": "Fishman's priority is restoring transmission to children through families and neighborhoods. Signs are symbolic, a university course reaches adults outside the home, and an app may support learners but does not create home use on its own."
+    },
+    {
+      "id": "gids-reversing-language-shift--3",
+      "concept": "gids-reversing-language-shift",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "On the EGIDS, a language with no fluent speakers can be classed as Dormant rather than Extinct if it still carries identity for a community.",
+      "answer": true,
+      "why": "The EGIDS added Dormant to recognize languages that could be reawakened. People often assume no speakers means extinct, but the scale separates the two."
+    },
+    {
+      "id": "gids-reversing-language-shift--4",
+      "concept": "gids-reversing-language-shift",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put these GIDS situations in order from least threatened to most threatened.",
+      "sequence": [
+        "Used in national government and higher education",
+        "Used as a language of local schooling",
+        "Passed from parents to children at home and in the neighborhood",
+        "Remembered only by a few isolated elderly speakers"
+      ],
+      "why": "Lower GIDS numbers mean wider use. Home transmission sits at stage 6, the point Fishman treated as the hinge, and the scale bottoms out at stage 8 with only elderly speakers."
+    },
+    {
+      "id": "gids-reversing-language-shift--5",
+      "concept": "gids-reversing-language-shift",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Fishman's Graded Intergenerational Disruption Scale is usually abbreviated ___.",
+      "answers": [
+        "GIDS"
+      ],
+      "why": "GIDS is Fishman's original eight-stage scale. EGIDS is the later expanded version by Lewis and Simons."
+    },
+    {
+      "id": "new-speakers--1",
+      "concept": "new-speakers",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student who learned Irish in an immersion school says older speakers in the west of Ireland told her she 'doesn't really speak Irish.' Using new-speaker research, explain what is going on and how you might respond.",
+      "answer": "She is a new speaker, and her school-learned variety differs from traditional native speech, which some older speakers hear as inauthentic. Research treats new speakers as full speakers and as essential to the language's future. You can affirm her legitimacy and suggest that spending time with older speakers will enrich her Irish.",
+      "points": [
+        "New speakers learned outside the home",
+        "Their variety often differs from traditional speech",
+        "Authenticity and legitimacy are contested",
+        "Research sees new speakers as essential"
+      ]
+    },
+    {
+      "id": "new-speakers--2",
+      "concept": "new-speakers",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A revitalization program debates whether to teach only the speech recorded from elders or to accept the variety its graduates now use. Which statement best reflects current research?",
+      "choices": [
+        "Only elders' speech is the real language, so the new variety should be corrected away",
+        "The new variety is the future, so elders' speech is no longer worth teaching",
+        "It is a live debate, and many programs value both elders' speech and new speakers",
+        "Linguistics has proven that all varieties are equal, so the question is settled"
+      ],
+      "answer": 2,
+      "why": "This is an open debate. Researchers see new speakers as legitimate, while many communities also work to keep features of elders' speech. The first two choices take one extreme, and the last confuses linguistic equality with a community's choices about goals."
+    },
+    {
+      "id": "new-speakers--3",
+      "concept": "new-speakers",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In this research, a 'new speaker' is anyone who has just started studying a language.",
+      "answer": false,
+      "why": "A new speaker uses the language regularly, often fluently, but learned it outside the home. 'New' refers to how they came to the language, not to being a beginner."
+    },
+    {
+      "id": "new-speakers--4",
+      "concept": "new-speakers",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "New speaker",
+          "Uses a minority language regularly after learning it outside the home"
+        ],
+        [
+          "Traditional native speaker",
+          "Acquired the language from family and community in childhood"
+        ],
+        [
+          "Legitimacy",
+          "Being recognized, by others and oneself, as a rightful speaker"
+        ]
+      ],
+      "why": "The debate turns on these distinctions. New speakers can be fluent yet still struggle for legitimacy, while traditional native speakers are often treated as the standard for authenticity."
+    },
+    {
+      "id": "indigenous-language-rights-policy--1",
+      "concept": "indigenous-language-rights-policy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'Now that there are laws protecting Indigenous languages, those languages are safe.' Explain why scholars such as Teresa McCarty would push back.",
+      "answer": "Laws and declarations recognize the right to use and teach Indigenous languages, but they rarely provide the funding, trained teachers, materials or testing flexibility programs need. Recognition is a foundation, and its value depends on communities building and controlling the programs.",
+      "points": [
+        "Recognition is not the same as resources",
+        "Teachers, materials and funding are still needed",
+        "Testing rules can work against immersion schools",
+        "Community control matters"
+      ]
+    },
+    {
+      "id": "indigenous-language-rights-policy--2",
+      "concept": "indigenous-language-rights-policy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A tribal school board wants to teach science and math in its own language and asks what the Native American Languages Act of 1990 offers them. Which answer is most accurate?",
+      "choices": [
+        "It requires every state to fund Native-language immersion schools",
+        "It sets federal policy supporting Native languages, including their use in teaching",
+        "It makes English the only permitted language of instruction in public schools",
+        "It applies only to adult classes and not to children's schooling"
+      ],
+      "answer": 1,
+      "why": "The Act is a policy statement supporting Native languages, including their use for teaching (it names the right to teach in them in federally funded Indian schools). It does not by itself fund every program, which is the trap in the first choice. The third choice describes the opposite of the Act, and the fourth misstates its scope."
+    },
+    {
+      "id": "indigenous-language-rights-policy--3",
+      "concept": "indigenous-language-rights-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Native American Languages Act of 1990 covers Native Hawaiians as well as American Indian and Alaska Native peoples.",
+      "answer": true,
+      "why": "The Act explicitly includes Native Hawaiians. People sometimes assume 'Native American' excludes Hawaiʻi, but the law's definitions cover it."
+    },
+    {
+      "id": "indigenous-language-rights-policy--4",
+      "concept": "indigenous-language-rights-policy",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each instrument to what kind of thing it is.",
+      "pairs": [
+        [
+          "Native American Languages Act",
+          "A U.S. federal law supporting Native languages"
+        ],
+        [
+          "UNDRIP",
+          "A UN declaration of Indigenous peoples' rights, including education"
+        ],
+        [
+          "International Decade of Indigenous Languages",
+          "A UN initiative to draw global attention and action to these languages"
+        ]
+      ],
+      "why": "One is national law, one is an international declaration of rights, and one is a time-limited global campaign. None of them alone guarantees funded programs."
+    },
+    {
+      "id": "language-documentation-conservation--1",
+      "concept": "language-documentation-conservation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How is language documentation different from language description, and why does the difference matter for a community that may want to revive its language decades from now?",
+      "answer": "Description produces a grammar and dictionary, an analysis of the language. Documentation produces a broad, archived record of real speech in many settings. Future learners can hear actual conversations, stories and ways of speaking, not just rules, and can build new materials from them.",
+      "points": [
+        "Description yields grammars and dictionaries",
+        "Documentation yields an archived record of real language use",
+        "A broad record serves future, unforeseen uses such as revitalization"
+      ]
+    },
+    {
+      "id": "language-documentation-conservation--2",
+      "concept": "language-documentation-conservation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A graduate student plans a documentation project with a small speech community. Which plan best reflects current practice?",
+      "choices": [
+        "Record elders quickly and publish all files openly online for any researcher to use",
+        "Elicit word lists for a dictionary and skip recording longer stories or conversations",
+        "Agree with the community on goals and access, record varied speech, and archive it with metadata",
+        "Keep all recordings on a personal hard drive until the dissertation is finished"
+      ],
+      "answer": 2,
+      "why": "Current practice is collaborative, covers varied genres, and archives recordings with good metadata under community access rules. Open publication can break cultural restrictions, word lists alone are description, and a personal drive is not an archive."
+    },
+    {
+      "id": "language-documentation-conservation--3",
+      "concept": "language-documentation-conservation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A complete archive of recordings is enough to keep an endangered language in use.",
+      "answer": false,
+      "why": "Recordings preserve knowledge but do not create speakers. That is why the field pairs documentation with conservation: teaching, materials and community use."
+    },
+    {
+      "id": "language-documentation-conservation--4",
+      "concept": "language-documentation-conservation",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Information describing a recording, such as who is speaking, where and when, and who may access it, is called ___.",
+      "answers": [
+        "metadata"
+      ],
+      "why": "Without metadata, a recording in an archive is hard to find, interpret or use responsibly. Good metadata is one of the field's core standards."
+    }
+  ]
+}

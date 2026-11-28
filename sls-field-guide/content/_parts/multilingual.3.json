@@ -1,0 +1,937 @@
+{
+  "concepts": [
+    {
+      "id": "family-language-policy",
+      "strand": "multilingual",
+      "title": "Family language policy",
+      "tier": "extended",
+      "order": 3,
+      "gist": "Family language policy is how parents' beliefs, choices and daily habits about which language to use at home shape whether children actually grow up bilingual.",
+      "explain": [
+        "Family language policy applies the ideas of language policy to the home. Kendall King, Lyn Fogle and colleagues described it as explicit, overt planning about language use within the family. It has three parts: what parents believe about languages (ideology), what the family actually does (practice), and the steps parents take to steer children (management), such as weekend school or answering only in the home language.",
+        "The central lesson is that intentions are not enough. Annick De Houwer's large survey of bilingual families in Flanders, Belgium, found that children most often spoke the minority language when both parents used it at home and at most one also used Dutch; the popular one parent, one language arrangement was a less reliable route. Even with a clear plan, children usually hear the majority language far more, from school, friends and screens, and the home language thins out.",
+        "Newer work, much of it by Xiao Lan Curdt-Christiansen, ties home choices to wider forces: the prestige of English, school pressure, grandparents and migration. Researchers also study children as agents who push back and reshape the family's language. The field avoids blaming parents when a home language fades, since families make their choices inside unequal societies."
+      ],
+      "example": "A Mandarin-speaking couple in Montréal want their daughter to keep Chinese, use French at school and learn English for the future. They speak Mandarin at dinner, send her to Saturday Chinese school, and limit English cartoons. By age eight she answers them in French. Their policy is clear on paper, but school and friends now supply most of her language, and her parents must decide whether to insist, negotiate or accept mixing.",
+      "whyItMatters": "Students who grew up with a heritage language often carry quiet regret or guilt about losing it. Knowing that home-language loss follows predictable social pressures, not personal failure, helps an advisor respond kindly and point students toward heritage courses and toward careers supporting families and communities.",
+      "sayIt": "Whether a child keeps a home language depends less on one rule, like one parent, one language, and more on how much they actually hear it and need it, every day, as they grow up.",
+      "misconceptions": [
+        {
+          "myth": "If each parent consistently speaks their own language, the child will become fully bilingual.",
+          "reality": "Consistency helps, but how much a child hears a language and needs it matters more. When school, friends and media all run in one language, children often stop using the other unless home and community give them real reasons to keep it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "one parent, one language",
+          "def": "A strategy in which each parent speaks a different language to the child."
+        },
+        {
+          "term": "minority language at home",
+          "def": "A strategy in which the whole family uses the less widely spoken language at home and leaves the majority language to school and community."
+        },
+        {
+          "term": "language management",
+          "def": "Deliberate efforts to influence a child's language use, such as house rules, classes, books or the choice of caregivers."
+        }
+      ],
+      "people": [
+        "Kendall King",
+        "Lyn Fogle",
+        "Xiao Lan Curdt-Christiansen",
+        "Annick De Houwer"
+      ],
+      "sources": [
+        {
+          "cite": "King, K. A., Fogle, L., & Logan-Terry, A. (2008). Family language policy. Language and Linguistics Compass, 2(5), 907–922.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1749-818x.2008.00076.x"
+        },
+        {
+          "cite": "De Houwer, A. (2007). Parental language input patterns and children's bilingual use. Applied Psycholinguistics, 28(3), 411–424.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0142716407070221"
+        },
+        {
+          "cite": "Curdt-Christiansen, X. L. (2009). Invisible and visible language planning: Ideological factors in the family language policy of Chinese immigrant families in Quebec. Language Policy, 8(4), 351–375.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1007/s10993-009-9146-7"
+        }
+      ],
+      "prereqs": [
+        "simultaneous-sequential-bilingualism"
+      ],
+      "related": [
+        "language-maintenance-shift",
+        "heritage-language-learners",
+        "language-policy-planning",
+        "language-ideologies"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bilingual-language-processing",
+      "strand": "multilingual",
+      "title": "Joint activation and bilingual language control",
+      "tier": "extended",
+      "order": 5,
+      "gist": "Both of a bilingual's languages stay active even when only one is being used, so speaking one language involves constant, mostly unconscious control over the other.",
+      "explain": [
+        "It once seemed sensible to picture a bilingual with a mental switch: one language on, the other off. Psycholinguistic experiments show otherwise. When bilinguals read, listen or speak in one language, words and sounds from the other language are activated too. Researchers call this joint or parallel activation, and it appears even in tasks that never mention the second language.",
+        "Evidence comes from cognates (words that share form and meaning across languages, like Dutch and English 'hotel'), which bilinguals recognize faster, and from interlingual homographs (same spelling, different meaning, like Dutch 'room', meaning cream), which slow them down. Ton Dijkstra's models of word recognition build this in. Eye-tracking studies find the same in listening: bilinguals briefly look at objects whose names sound like the word in their other language.",
+        "If both languages are always active, something must stop the wrong one from coming out. David Green's Inhibitory Control model proposed that bilinguals suppress the language not in use, and Judith Kroll's research shows how this control shapes processing in both languages, including the first. Researchers still debate how much control is inhibition rather than other mechanisms, and whether this daily practice produces general cognitive advantages."
+      ],
+      "example": "A Spanish–English bilingual reads the English sentence 'She was embarrassed by the mistake.' On 'embarrassed', her Spanish 'embarazada', which means pregnant, may flicker into activation. She never notices, but in a lab her responses to false friends like this are slightly slower than to matched words. The Spanish she was not using was quietly competing the whole time.",
+      "whyItMatters": "It reframes things students worry about. A brief word-finding pause or a word from the wrong language is a sign of a mind managing two active systems, not confusion or poor learning. It also explains why code-switching is a skill, and it is a natural doorway into psycholinguistics courses.",
+      "sayIt": "Your other language never really turns off. When you reach for a word and the wrong language shows up for a second, that is your brain managing two live systems at once, which bilinguals do all day.",
+      "misconceptions": [
+        {
+          "myth": "Bilinguals switch one language off when they use the other.",
+          "reality": "Experiments consistently show both languages active together. Bilinguals select one language for speaking by controlling the other, not by turning it off."
+        }
+      ],
+      "terms": [
+        {
+          "term": "joint activation",
+          "def": "The finding that both of a bilingual's languages are active at once, even when only one is being used. Also called parallel or non-selective activation."
+        },
+        {
+          "term": "cognate",
+          "def": "A word with similar form and meaning in two languages, such as English 'piano' and Spanish 'piano'."
+        },
+        {
+          "term": "interlingual homograph",
+          "def": "A word spelled the same in two languages but with different meanings, sometimes called a false friend."
+        },
+        {
+          "term": "inhibitory control",
+          "def": "Suppressing activation of the language not in use so that it does not intrude on speech."
+        }
+      ],
+      "people": [
+        "Judith Kroll",
+        "David Green",
+        "Ton Dijkstra"
+      ],
+      "sources": [
+        {
+          "cite": "Green, D. W. (1998). Mental control of the bilingual lexico-semantic system. Bilingualism: Language and Cognition, 1(2), 67–81.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728998000133"
+        },
+        {
+          "cite": "Dijkstra, T., & van Heuven, W. J. B. (2002). The architecture of the bilingual word recognition system: From identification to decision. Bilingualism: Language and Cognition, 5(3), 175–197.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728902003012"
+        },
+        {
+          "cite": "Grosjean, F., & Li, P. (2013). The psycholinguistics of bilingualism. Wiley-Blackwell.",
+          "year": 2013,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "code-switching",
+        "bilingual-advantage-debate",
+        "psycholinguistic-online-methods",
+        "crosslinguistic-influence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "immersion-education",
+      "strand": "multilingual",
+      "title": "Immersion education and the Canadian findings",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Children who learn school subjects through a second language come to understand it very well without falling behind in their first, though their speaking and writing stay less accurate.",
+      "explain": [
+        "Immersion education teaches ordinary school subjects, such as math and science, through a language the children do not speak at home. The modern model began in the 1960s in St. Lambert, a suburb of Montréal, where English-speaking parents wanted their children to become truly bilingual in French. Wallace Lambert and G. Richard Tucker followed the first classes, which were taught almost entirely in French from kindergarten.",
+        "The results, confirmed across Canada by Merrill Swain, Fred Genesee and others, were striking. Immersion students reached high levels of French comprehension, and after a short lag in the early grades their English reading and school achievement matched those of comparison students. These were majority-language children whose English was never at risk, which is why immersion is a textbook case of additive bilingualism.",
+        "There was a catch. Even after years of input, students' spoken and written French stayed noticeably non-nativelike in grammar, such as verb forms and gender. Swain argued that they rarely had to produce precise language, which led to her Output Hypothesis. Roy Lyster and others showed that planned attention to form, through feedback and focused activities, helps. Today immersion is seen as effective but in need of language-focused teaching."
+      ],
+      "example": "A ten-year-old in Ottawa has learned all her science in French since kindergarten. She follows a French documentary with ease and explains photosynthesis fluently. But she says 'le table' instead of 'la table' and uses the informal 'tu' with her principal. Her comprehension is close to native, her English scores are on grade level, and her French grammar still needs targeted teaching.",
+      "whyItMatters": "Immersion findings answer the most common fear of parents and students: that learning through another language will damage the first. They also show that years of input build understanding but not automatically accuracy, which supports courses that pair content with explicit language work.",
+      "sayIt": "Kids taught in a second language end up understanding it beautifully, and they do fine in their own language too. What they need extra help with is speaking and writing it accurately, because input alone does not build that.",
+      "misconceptions": [
+        {
+          "myth": "Learning subjects through a second language makes children fall behind in their first language.",
+          "reality": "For majority-language children in well-run immersion programs, first-language skills catch up after a short early lag and match those of comparable students taught in their first language."
+        },
+        {
+          "myth": "Enough immersion input will eventually make learners' speech nativelike.",
+          "reality": "Immersion students' comprehension becomes excellent, but their speaking and writing often stay inaccurate unless they get chances to produce the language and feedback on form."
+        }
+      ],
+      "terms": [
+        {
+          "term": "early total immersion",
+          "def": "A program in which nearly all instruction is in the second language from the start of school, with the first language added later."
+        },
+        {
+          "term": "late immersion",
+          "def": "A program that begins teaching subjects through the second language in later elementary or secondary school."
+        },
+        {
+          "term": "counterbalanced instruction",
+          "def": "Roy Lyster's term for shifting learners' attention toward language form in content classes, and toward meaning in language-focused ones."
+        }
+      ],
+      "people": [
+        "Wallace Lambert",
+        "G. Richard Tucker",
+        "Merrill Swain",
+        "Fred Genesee",
+        "Roy Lyster"
+      ],
+      "sources": [
+        {
+          "cite": "Lambert, W. E., & Tucker, G. R. (1972). Bilingual education of children: The St. Lambert experiment. Newbury House.",
+          "year": 1972,
+          "kind": "book"
+        },
+        {
+          "cite": "Genesee, F. (1987). Learning through two languages: Studies of immersion and bilingual education. Newbury House.",
+          "year": 1987,
+          "kind": "book"
+        },
+        {
+          "cite": "Lyster, R. (2007). Learning and teaching languages through content: A counterbalanced approach. John Benjamins.",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.18"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "output-hypothesis",
+        "additive-subtractive-bilingualism",
+        "content-based-instruction-and-clil",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "Hawaiʻi's public Kula Kaiapuni (Hawaiian immersion) program, which opened in 1987, teaches only through ʻŌlelo Hawaiʻi until grade 5. It uses the immersion model for a different goal, revitalizing Hawaiian rather than adding a prestigious second language, so the Canadian findings apply only in part.",
+      "confidence": "high"
+    },
+    {
+      "id": "dual-language-education",
+      "strand": "multilingual",
+      "title": "Dual language and two-way immersion programs",
+      "tier": "extended",
+      "order": 12,
+      "gist": "Two-way dual language programs teach English speakers and speakers of another language together, through both languages, aiming for bilingualism, biliteracy and achievement for both groups.",
+      "explain": [
+        "In a two-way dual language program, roughly half the students are native speakers of English and half are native speakers of a partner language, most often Spanish in the United States. Both groups learn content through both languages, often in a 90/10 model that starts mostly in the partner language or a 50/50 model that splits time evenly. Each group serves as language models for the other.",
+        "Long-term studies, notably Wayne Thomas and Virginia Collier's research across U.S. districts and Kathryn Lindholm-Leary's work in California, found that English learners in well-implemented dual language programs eventually reach or pass grade-level achievement in English, outperforming peers in English-only and short transitional programs. Native English speakers also do well and gain a second language. Critics note that families who choose these programs may differ from others, so not every gap is caused by the program.",
+        "Guadalupe Valdés raised a different worry: programs meant to serve minority children can end up serving majority families who want a career asset for their children. Scholars now discuss the gentrification of dual language, where seats go to English-speaking families and Spanish-speaking children's needs slide down the agenda. The model is widely praised, but who benefits depends on how a district runs it."
+      ],
+      "example": "In a Los Angeles kindergarten, twelve children come from Spanish-speaking homes and twelve from English-speaking homes. Ninety percent of the day is in Spanish, and English time grows each year. By fifth grade, both groups read and write in both languages. The Spanish speakers' English scores, low in second grade, have caught up, and the English speakers can follow a science lesson in Spanish.",
+      "whyItMatters": "Dual language programs are spreading, and they need bilingual teachers, many of whom start in Second Language Studies or education courses. Advisors can explain why these programs work and why questions about who gets a seat are part of the work.",
+      "sayIt": "In a dual language class, kids who speak English and kids who speak, say, Spanish learn together in both languages. Done well, both groups end up bilingual, and the English learners often do better academically than in English-only classes.",
+      "misconceptions": [
+        {
+          "myth": "English learners do best when they move into English-only classes as fast as possible.",
+          "reality": "Longitudinal studies point the other way over the long run. English learners in strong dual language programs tend to match or pass peers schooled only in English by the upper grades, even if early scores look lower."
+        }
+      ],
+      "terms": [
+        {
+          "term": "two-way immersion",
+          "def": "A dual language program that mixes native speakers of English and of a partner language in the same classes."
+        },
+        {
+          "term": "one-way dual language",
+          "def": "A program that teaches mainly one language group, such as English learners or heritage speakers, through two languages."
+        },
+        {
+          "term": "90/10 model",
+          "def": "A design that starts with about 90 percent of instruction in the partner language and moves toward an even split over the grades."
+        }
+      ],
+      "people": [
+        "Wayne Thomas",
+        "Virginia Collier",
+        "Kathryn Lindholm-Leary",
+        "Guadalupe Valdés"
+      ],
+      "sources": [
+        {
+          "cite": "Valdés, G. (1997). Dual-language immersion programs: A cautionary note concerning the education of language-minority students. Harvard Educational Review, 67(3), 391–430.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.17763/haer.67.3.n5q175qp86120948"
+        },
+        {
+          "cite": "Lindholm-Leary, K. J. (2001). Dual language education. Multilingual Matters.",
+          "year": 2001,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853595332"
+        },
+        {
+          "cite": "Thomas, W. P., & Collier, V. P. (2002). A national study of school effectiveness for language minority students' long-term academic achievement. Center for Research on Education, Diversity & Excellence.",
+          "year": 2002,
+          "kind": "report"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "immersion-education",
+        "additive-subtractive-bilingualism",
+        "language-commodification",
+        "linguistic-interdependence-cup"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "clil-emi",
+      "strand": "multilingual",
+      "title": "CLIL and English-medium instruction",
+      "tier": "extended",
+      "order": 13,
+      "gist": "CLIL teaches school subjects through an additional language with planned aims for both content and language, while English-medium instruction teaches university courses in English, often with little language support.",
+      "explain": [
+        "Content and language integrated learning (CLIL) is the name used mainly in Europe for teaching a subject, such as history or biology, through a language other than the students' main one, usually English. Its defining feature is a dual focus: lessons are planned for both subject learning and language learning. Do Coyle's 4Cs framework sums up the aims as content, communication, cognition and culture.",
+        "Research on CLIL, including Christiane Dalton-Puffer's classroom studies, generally finds gains in listening, reading, vocabulary and confidence, with smaller effects on grammatical accuracy and writing. The evidence is debated. CLIL students are often selected or self-selected, so stronger learners may simply be the ones who enroll, and fair comparisons with regular classes are hard to make.",
+        "English-medium instruction (EMI) is the university cousin. Ernesto Macaro defines it as using English to teach academic subjects where most people's first language is not English. It is spreading quickly, driven by internationalization, yet it often has no stated language aims at all. Lecturers are subject experts, not language teachers, and researchers ask whether students learn the content as well in English as they would in their own language."
+      ],
+      "example": "In a Spanish secondary school, a geography teacher runs a CLIL unit on rivers in English. She pre-teaches words like 'erosion' and 'tributary', gives sentence frames for describing cause and effect, and grades both the map project and the language. Across town, a university engineering course is taught in English by a professor who never mentions language. That second class is EMI.",
+      "whyItMatters": "Graduates of Second Language Studies programs find work supporting CLIL and EMI abroad, training subject teachers, or teaching English for academic purposes to EMI students. Advisors can point students to this niche, which needs people who understand both language learning and content teaching.",
+      "sayIt": "CLIL is teaching a subject in another language while deliberately teaching the language too. EMI is teaching the subject in English, usually at university, and the language part is often left to chance. That gap is where language specialists come in.",
+      "misconceptions": [
+        {
+          "myth": "Teaching a subject in English automatically improves students' English.",
+          "reality": "Exposure helps comprehension and vocabulary, but without planned language support the gains in accuracy and academic writing are modest, and content learning can suffer when students struggle to follow."
+        }
+      ],
+      "terms": [
+        {
+          "term": "4Cs framework",
+          "def": "Do Coyle's summary of CLIL aims: content, communication, cognition and culture."
+        },
+        {
+          "term": "English-medium instruction",
+          "def": "Teaching academic subjects in English in a setting where most people's first language is not English, usually at university."
+        },
+        {
+          "term": "dual focus",
+          "def": "Planning lessons with explicit goals for both subject knowledge and language development."
+        }
+      ],
+      "people": [
+        "Do Coyle",
+        "Christiane Dalton-Puffer",
+        "Ernesto Macaro"
+      ],
+      "sources": [
+        {
+          "cite": "Coyle, D., Hood, P., & Marsh, D. (2010). CLIL: Content and language integrated learning. Cambridge University Press.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9781009024549"
+        },
+        {
+          "cite": "Dalton-Puffer, C. (2007). Discourse in content and language integrated learning (CLIL) classrooms. John Benjamins.",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.20"
+        },
+        {
+          "cite": "Macaro, E. (2018). English medium instruction: Content and language in policy and practice. Oxford University Press.",
+          "year": 2018,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "content-based-instruction-and-clil",
+        "english-for-specific-purposes",
+        "linguistic-imperialism",
+        "immersion-education"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "us-bilingual-education-policy",
+      "strand": "multilingual",
+      "title": "U.S. bilingual education law and policy",
+      "tier": "extended",
+      "order": 14,
+      "gist": "U.S. law requires schools to give English learners meaningful access to instruction, but whether that means bilingual education has swung back and forth for more than fifty years.",
+      "explain": [
+        "The Bilingual Education Act of 1968, Title VII of a federal education law, funded districts that tried teaching children in their home languages. In Lau v. Nichols (1974), the Supreme Court held that San Francisco schools violated the Civil Rights Act by teaching Chinese-speaking students only in English with no support: identical treatment was not equal access. Lau required meaningful help but did not require any particular method, such as bilingual education.",
+        "The tide then turned. In 1998 California voters passed Proposition 227, which largely replaced bilingual programs with a year of structured English immersion, and Arizona and Massachusetts passed similar measures. In 2002 the federal No Child Left Behind Act retired the Bilingual Education Act, shifting attention to English proficiency and testing. Scholars such as James Crawford and Terrence Wiley showed how these moves reflected attitudes toward immigrants as much as research.",
+        "Since the 2010s, policy has moved back toward valuing bilingualism. States created the Seal of Biliteracy, a diploma award for proficiency in two or more languages, beginning with California in 2011. California voters repealed most of Proposition 227 in 2016, and dual language programs have spread. Federal law still requires schools to identify English learners, serve them and track their progress."
+      ],
+      "example": "In 1970s San Francisco, a Chinese-speaking boy sits in an English-only classroom, copying from the board without understanding a word. Students like him were the plaintiffs in Lau. Afterward, his district has to do something: an ESL class, bilingual teaching, or both. Decades later, a student in the same state can graduate with a Seal of Biliteracy for keeping up her Cantonese.",
+      "whyItMatters": "Policy explains the jobs. Requirements that grew from Lau and later laws are why districts hire ESL and bilingual teachers, and seals of biliteracy reward students for languages they already have. Knowing this history helps an advisor explain why the field's job market rises and falls with politics.",
+      "sayIt": "The law says schools must make sure kids learning English can actually understand their lessons. How they do it, in English only or in two languages, has swung with politics, and right now the pendulum favors bilingualism.",
+      "misconceptions": [
+        {
+          "myth": "Lau v. Nichols required schools to provide bilingual education.",
+          "reality": "Lau required schools to take steps so English learners could participate meaningfully. It left the method open, so an ESL program could satisfy it as well as a bilingual one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Lau v. Nichols",
+          "def": "The 1974 Supreme Court decision that schools must give English learners meaningful access to instruction, not just the same classroom."
+        },
+        {
+          "term": "structured English immersion",
+          "def": "A program that teaches English learners mostly in English, adapted for their level, with little home-language use."
+        },
+        {
+          "term": "Seal of Biliteracy",
+          "def": "A state award on a high school diploma recognizing proficiency in English and at least one other language."
+        }
+      ],
+      "people": [
+        "James Crawford",
+        "Terrence Wiley"
+      ],
+      "sources": [
+        {
+          "cite": "Ovando, C. J. (2003). Bilingual education in the United States: Historical development and current issues. Bilingual Research Journal, 27(1), 1–24.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/15235882.2003.10162589"
+        },
+        {
+          "cite": "Crawford, J. (2004). Educating English learners: Language diversity in the classroom (5th ed.). Bilingual Educational Services.",
+          "year": 2004,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "orientations-language-planning",
+        "language-policy-planning",
+        "dual-language-education",
+        "english-learner-labels"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "english-learner-labels",
+      "strand": "multilingual",
+      "title": "English learner labels and what they do",
+      "tier": "extended",
+      "order": 15,
+      "gist": "The labels schools give multilingual students, such as limited English proficient or emergent bilingual, carry assumptions about deficit or strength and decide services, testing and when support ends.",
+      "explain": [
+        "U.S. federal law long used 'limited English proficient' (LEP); current law says 'English learner' (EL). Both define students by what they lack. Ofelia García, Jo Anne Kleifgen and colleagues proposed 'emergent bilinguals' instead, to name what these students are becoming: people who use two or more languages. The change is not cosmetic, they argue, because a label shapes what teachers expect and what programs build.",
+        "Labels also do legal and administrative work. A home language survey and an English proficiency test place a student in the EL category. That brings services and yearly testing until the student meets reclassification criteria and is reclassified as fluent English proficient, or a similar term. Criteria differ from state to state, so a student can be an EL in one state and not in the next.",
+        "'Long-term English learner' names students, often born in the United States, who remain ELs after many years of schooling, commonly defined as six or more. Kate Menken and colleagues showed that many have had inconsistent, subtractive schooling rather than lacking ability. Critics say the label blames students for system failures; supporters say it makes an overlooked group visible. Many writers now prefer 'multilingual learner', and no term is settled."
+      ],
+      "example": "Marisol was born in Fresno, speaks Spanish at home and English with friends, and is in tenth grade. She has been classified as an English learner since kindergarten because her academic English score keeps falling just short of the cutoff. Now labeled a long-term EL, she is placed in an ESL class instead of an elective. Her teachers call her fluent. The label, more than her language, shapes her schedule.",
+      "whyItMatters": "Many students who come to Second Language Studies were once labeled ELs and still carry the label's sting. Others will work in schools where these categories decide funding and placement. Knowing what each label means and implies helps an advisor talk about students' histories with respect.",
+      "sayIt": "'English learner' and 'emergent bilingual' can describe the same kid, but they tell different stories. One says what is missing, the other says what is growing. And in school, the label you get decides the classes and tests you get.",
+      "misconceptions": [
+        {
+          "myth": "A long-term English learner is a student who has not tried hard enough to learn English.",
+          "reality": "Many long-term ELs are fluent in everyday English and have often had interrupted or inconsistent programs. Their status usually reflects school histories and test cutoffs more than effort or ability."
+        }
+      ],
+      "terms": [
+        {
+          "term": "emergent bilingual",
+          "def": "A term for students developing English alongside a home language, chosen to emphasize their growing bilingualism rather than a deficit."
+        },
+        {
+          "term": "reclassification",
+          "def": "The official process by which a student exits English learner status after meeting state criteria."
+        },
+        {
+          "term": "long-term English learner",
+          "def": "A student still classified as an English learner after many years in U.S. schools."
+        }
+      ],
+      "people": [
+        "Ofelia García",
+        "Jo Anne Kleifgen",
+        "Kate Menken"
+      ],
+      "sources": [
+        {
+          "cite": "García, O., Kleifgen, J. A., & Falchi, L. (2008). From English language learners to emergent bilinguals (Equity Matters: Research Review No. 1). Teachers College, Columbia University.",
+          "year": 2008,
+          "kind": "report"
+        },
+        {
+          "cite": "Menken, K., & Kleyn, T. (2010). The long-term impact of subtractive schooling in the educational experiences of secondary English language learners. International Journal of Bilingual Education and Bilingualism, 13(4), 399–417.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "García, O., & Kleifgen, J. A. (2018). Educating emergent bilinguals: Policies, programs, and practices for English learners (2nd ed.). Teachers College Press.",
+          "year": 2018,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "us-bilingual-education-policy"
+      ],
+      "related": [
+        "difference-not-deficit",
+        "raciolinguistics",
+        "bics-calp",
+        "test-fairness-and-bias"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "family-language-policy--1",
+      "concept": "family-language-policy",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A student says her parents 'gave up' on Korean because she answered them in English from age six. Using family language policy, how would you explain what happened without blaming anyone?",
+      "answer": "The family's beliefs and plans were only part of the picture. School, friends and media gave her far more English than the home gave Korean, and she, as a child, also shaped what the family spoke. Losing the home language is a common result of that social pressure, not a personal failure.",
+      "points": [
+        "Policy includes beliefs, practices and management",
+        "Outside exposure outweighed home input",
+        "Children are agents who reshape family language use",
+        "Loss reflects social pressure, not failure"
+      ]
+    },
+    {
+      "id": "family-language-policy--2",
+      "concept": "family-language-policy",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which of these is an example of language management in a family?",
+      "choices": [
+        "Believing that bilingualism will help the child's future career",
+        "Switching to English whenever a neighbor drops by",
+        "Enrolling the child in a Saturday heritage-language school",
+        "Feeling embarrassed when the child mixes two languages"
+      ],
+      "answer": 2,
+      "why": "Management is a deliberate step to steer a child's language, like signing up for a class. A belief about usefulness is ideology, switching for a visitor is everyday practice, and embarrassment about mixing is an attitude tied to ideology."
+    },
+    {
+      "id": "family-language-policy--3",
+      "concept": "family-language-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research on family language policy shows that one parent, one language is the most reliable way to raise a child who actively speaks both languages.",
+      "answer": false,
+      "why": "It is a popular strategy, but De Houwer's survey found children more often spoke the minority language when both parents used it at home. How much a child hears and needs a language matters more than any single rule."
+    },
+    {
+      "id": "family-language-policy--4",
+      "concept": "family-language-policy",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each observation about a Filipino family to the part of family language policy it shows.",
+      "pairs": [
+        [
+          "The father thinks Tagalog is less useful than English",
+          "Ideology"
+        ],
+        [
+          "The family speaks Tagalog at meals but English during homework",
+          "Practice"
+        ],
+        [
+          "The parents hire a Tagalog-speaking babysitter on purpose",
+          "Management"
+        ]
+      ],
+      "why": "Ideology is what people believe about languages, practice is what they actually do, and management is a deliberate effort to change what happens."
+    },
+    {
+      "id": "bilingual-language-processing--1",
+      "concept": "bilingual-language-processing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do Spanish–English bilinguals recognize a word like 'piano', which exists in both languages, faster than a word that exists in only one? What does this tell us?",
+      "answer": "Because both languages are active at once, a cognate gets support from both mental vocabularies, so it is recognized faster. That would not happen if bilinguals simply switched one language off, so it is evidence for joint activation.",
+      "points": [
+        "Both languages are active during reading",
+        "Cognates are supported by both languages",
+        "This is evidence against a mental on-off switch"
+      ]
+    },
+    {
+      "id": "bilingual-language-processing--2",
+      "concept": "bilingual-language-processing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In an eye-tracking study, Russian–English bilinguals hear a Russian instruction to pick up a stamp ('marka'). Their eyes briefly flick to a marker on the table. What does this best show?",
+      "choices": [
+        "They had not yet learned the Russian word for stamp very well",
+        "Their English was active even while they listened only to Russian",
+        "They were code-switching into English to help themselves",
+        "Their Russian had started to weaken through attrition"
+      ],
+      "answer": 1,
+      "why": "The sound of 'marka' activated the similar English word 'marker', so English was competing even in a Russian-only task. That is joint activation. Nothing suggests weak Russian, deliberate switching, or attrition."
+    },
+    {
+      "id": "bilingual-language-processing--3",
+      "concept": "bilingual-language-processing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Joint activation means bilinguals are often confused about which language they are speaking.",
+      "answer": false,
+      "why": "Both languages are active, but bilinguals control which one comes out, usually without noticing. Brief interference is a sign of skilled management, not confusion."
+    },
+    {
+      "id": "bilingual-language-processing--4",
+      "concept": "bilingual-language-processing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "David Green proposed that bilinguals keep the unwanted language from intruding by actively suppressing it, an account called the ___ model.",
+      "answers": [
+        "Inhibitory Control",
+        "inhibitory control",
+        "inhibitory",
+        "IC"
+      ],
+      "why": "Green's Inhibitory Control model holds that the language not in use is suppressed. Researchers still debate how much of bilingual control works this way."
+    },
+    {
+      "id": "immersion-education--1",
+      "concept": "immersion-education",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent worries that putting her English-speaking son in French immersion will hurt his English. What does the research suggest you tell her?",
+      "answer": "Canadian studies found that English-speaking immersion students may lag briefly in early English reading but catch up and match comparable students, while reaching high French comprehension. For a child whose home language is secure, immersion adds a language rather than replacing one.",
+      "points": [
+        "A short early lag, then catch-up",
+        "First-language achievement matches comparison students",
+        "High second-language comprehension",
+        "Additive for majority-language children"
+      ]
+    },
+    {
+      "id": "immersion-education--2",
+      "concept": "immersion-education",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "After seven years of immersion, a student understands French lectures easily but makes frequent grammar errors when speaking. Which explanation and remedy best fit the immersion research?",
+      "choices": [
+        "She started after the critical period for grammar, so accuracy is now out of reach",
+        "She rarely had to produce precise French, so planned output and feedback on form would help",
+        "Her English is interfering, so her family should stop speaking English at home",
+        "She lacks motivation, so the program should reward fluency over accuracy"
+      ],
+      "answer": 1,
+      "why": "Swain's explanation was too little demand for precise output, and Lyster's work shows that attention to form helps. Immersion students started young, so age is not the issue, and dropping English at home is neither needed nor supported."
+    },
+    {
+      "id": "immersion-education--3",
+      "concept": "immersion-education",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The original St. Lambert immersion program was designed for children who already spoke French at home.",
+      "answer": false,
+      "why": "It was designed for English-speaking children learning French. That is why the findings concern majority-language children whose first language was never at risk."
+    },
+    {
+      "id": "immersion-education--4",
+      "concept": "immersion-education",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Merrill Swain's observation that immersion students understood French well but spoke it inaccurately led to her ___ Hypothesis.",
+      "answers": [
+        "Output",
+        "output",
+        "Comprehensible Output",
+        "comprehensible output"
+      ],
+      "why": "Swain argued that comprehension alone does not push learners to process grammar precisely. Having to produce language makes them notice what they cannot yet say."
+    },
+    {
+      "id": "immersion-education--5",
+      "concept": "immersion-education",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why is Canadian French immersion usually described as additive bilingualism?",
+      "choices": [
+        "French was added gradually, one school subject at a time, over many years",
+        "Students studied French as an extra subject on top of their regular lessons",
+        "The children's English was secure and valued, so French was added without replacing it",
+        "Students added English only after first building a strong foundation in French"
+      ],
+      "answer": 2,
+      "why": "Additive means a new language joins a secure first language rather than pushing it out. The other choices describe program schedules, not the relationship between the two languages."
+    },
+    {
+      "id": "dual-language-education--1",
+      "concept": "dual-language-education",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Spanish-speaking children in a 90/10 dual language program sometimes score lower in English in second grade. Why does this happen, and why is it not a reason to abandon the program?",
+      "answer": "Early on they get much less English time, so early English scores lag. Long-term studies found that by the upper grades English learners in strong dual language programs reach or pass peers from English-only programs, so the program should be judged over years, not one early test.",
+      "points": [
+        "Less English instruction in early grades",
+        "Long-term studies show catch-up and often better results",
+        "Judge outcomes over many years, not early scores"
+      ]
+    },
+    {
+      "id": "dual-language-education--2",
+      "concept": "dual-language-education",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which concern does this illustrate?",
+      "choices": [
+        "The short early lag in English reading scores",
+        "The subtractive bilingualism of English-only programs",
+        "The limited output that Swain found in immersion",
+        "The risk Valdés raised, now called the gentrification of dual language"
+      ],
+      "answer": 3,
+      "why": "Valdés cautioned that programs meant for minority children can be taken over by majority families seeking a career asset. The other choices are real ideas, but none is about who gets access to the program."
+    },
+    {
+      "id": "dual-language-education--3",
+      "concept": "dual-language-education",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In a two-way dual language program, native English speakers and native speakers of the partner language learn in the same classes.",
+      "answer": true,
+      "why": "That mix is what makes it two-way: each group learns from the other, and both learn through both languages."
+    },
+    {
+      "id": "dual-language-education--4",
+      "concept": "dual-language-education",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each program type to its description.",
+      "pairs": [
+        [
+          "Two-way dual language",
+          "English speakers and partner-language speakers learn together through both languages"
+        ],
+        [
+          "One-way dual language",
+          "One language group learns through two languages"
+        ],
+        [
+          "Transitional bilingual education",
+          "The home language is used briefly, then dropped for English"
+        ],
+        [
+          "English-only instruction",
+          "All teaching is in English from the first day"
+        ]
+      ],
+      "why": "Two-way and one-way programs both aim for lasting bilingualism; they differ in who is in the room. Transitional programs use the home language only as a bridge to English."
+    },
+    {
+      "id": "clil-emi--1",
+      "concept": "clil-emi",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What is the key difference between a CLIL lesson and a typical English-medium instruction lecture?",
+      "answer": "CLIL is planned with goals for both the subject and the language, so the teacher supports and assesses language. EMI, usually at university, teaches the subject in English with content goals only, by lecturers who are subject experts rather than language teachers.",
+      "points": [
+        "CLIL has a dual focus on content and language",
+        "EMI usually has content aims only",
+        "EMI is mostly in higher education",
+        "EMI lecturers are rarely trained in language teaching"
+      ]
+    },
+    {
+      "id": "clil-emi--2",
+      "concept": "clil-emi",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A university in Japan launches English-taught business degrees. Students say they follow only half of each lecture, and grades fall. Which response best fits the research?",
+      "choices": [
+        "Keep the lectures as they are, since exposure alone will close the gap",
+        "Admit only students whose English is already close to native",
+        "Add planned language support, such as academic English courses and lecturer training",
+        "Replace the English lectures with Japanese lectures and English homework"
+      ],
+      "answer": 2,
+      "why": "EMI often lacks language aims, and exposure alone brings modest gains while content learning can suffer. Planned support addresses the gap. Waiting for exposure ignores the problem, and the other two options abandon the program's goals."
+    },
+    {
+      "id": "clil-emi--3",
+      "concept": "clil-emi",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "One reason CLIL results are debated is that students who enter CLIL classes are often stronger learners to begin with.",
+      "answer": true,
+      "why": "Selection and self-selection mean some of CLIL's apparent advantage may come from who enrolls, not from the teaching. That makes fair comparisons hard."
+    },
+    {
+      "id": "clil-emi--4",
+      "concept": "clil-emi",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each of Coyle's 4Cs to what it covers in a CLIL lesson on the water cycle.",
+      "pairs": [
+        [
+          "Content",
+          "Knowledge of evaporation, condensation and rain"
+        ],
+        [
+          "Communication",
+          "Using the language to explain and discuss the cycle"
+        ],
+        [
+          "Cognition",
+          "Thinking skills such as comparing and predicting"
+        ],
+        [
+          "Culture",
+          "Awareness of how water use differs across communities"
+        ]
+      ],
+      "why": "The 4Cs remind teachers that a CLIL lesson has subject, language, thinking and intercultural aims at once, not just a topic taught in English."
+    },
+    {
+      "id": "us-bilingual-education-policy--1",
+      "concept": "us-bilingual-education-policy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Lau v. Nichols is often summed up as 'sameness is not equality.' What does that mean for a school with English learners?",
+      "answer": "Putting English learners in the same English-only classroom as everyone else, with no help, denies them real access to instruction. Schools must take steps so they can understand and take part, though the Court did not dictate which method to use.",
+      "points": [
+        "Identical treatment can deny equal access",
+        "Schools must provide meaningful support",
+        "No specific method, such as bilingual education, was required"
+      ]
+    },
+    {
+      "id": "us-bilingual-education-policy--2",
+      "concept": "us-bilingual-education-policy",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these U.S. policy events in order, from earliest to latest.",
+      "sequence": [
+        "The Bilingual Education Act funds home-language programs",
+        "Lau v. Nichols requires meaningful access for English learners",
+        "California's Proposition 227 restricts bilingual education",
+        "No Child Left Behind retires the Bilingual Education Act",
+        "California voters repeal most of Proposition 227"
+      ],
+      "why": "Support for bilingual education came first, then a turn toward English-only measures and testing, then a swing back toward valuing bilingualism."
+    },
+    {
+      "id": "us-bilingual-education-policy--3",
+      "concept": "us-bilingual-education-policy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district places newly arrived English learners in regular English-only classes with no ESL, no bilingual help and no adapted materials. Which principle does this most clearly violate?",
+      "choices": [
+        "A federal rule that every district must offer bilingual education",
+        "The Lau requirement that English learners receive meaningful access to instruction",
+        "The Seal of Biliteracy rule that students be tested in two languages",
+        "Proposition 227's requirement of a year of structured English immersion"
+      ],
+      "answer": 1,
+      "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 was a California law that has since been largely repealed."
+    },
+    {
+      "id": "us-bilingual-education-policy--4",
+      "concept": "us-bilingual-education-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "California's Proposition 227 expanded bilingual education in the state's schools.",
+      "answer": false,
+      "why": "It did the opposite, largely replacing bilingual programs with structured English immersion. Voters repealed most of it in 2016."
+    },
+    {
+      "id": "us-bilingual-education-policy--5",
+      "concept": "us-bilingual-education-policy",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A diploma award recognizing graduates who are proficient in English and at least one other language is called the Seal of ___.",
+      "answers": [
+        "Biliteracy",
+        "biliteracy"
+      ],
+      "why": "The Seal of Biliteracy reflects the recent swing toward treating students' languages as a resource rather than a problem."
+    },
+    {
+      "id": "english-learner-labels--1",
+      "concept": "english-learner-labels",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A school counselor refers to the school's English learners as 'the LEP kids.' Explain what the term 'emergent bilingual' is meant to change, and why it matters beyond politeness.",
+      "answer": "'LEP' defines students by what they lack. 'Emergent bilingual' names what they are developing, two or more languages. García and colleagues argue labels shape teachers' expectations and the programs schools build, so a deficit label can lead to deficit teaching.",
+      "points": [
+        "LEP frames students by deficit",
+        "Emergent bilingual frames students by growing strengths",
+        "Labels shape expectations and programs"
+      ]
+    },
+    {
+      "id": "english-learner-labels--2",
+      "concept": "english-learner-labels",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What usually ends a student's official English learner status?",
+      "choices": [
+        "Completing six years of schooling in the United States",
+        "A parent request once the student reaches high school",
+        "Meeting the state's reclassification criteria, often including a proficiency test",
+        "Earning passing grades in all academic subjects for a year"
+      ],
+      "answer": 2,
+      "why": "Students exit through reclassification, which follows state criteria. Six or more years is a common threshold for being called a long-term EL, not a way out of the category."
+    },
+    {
+      "id": "english-learner-labels--3",
+      "concept": "english-learner-labels",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because states set their own reclassification criteria, the same student could be classified as an English learner in one state and not in another.",
+      "answer": true,
+      "why": "Criteria differ from state to state, which shows the label reflects administrative rules as well as a student's English."
+    },
+    {
+      "id": "english-learner-labels--4",
+      "concept": "english-learner-labels",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each label to what it means.",
+      "pairs": [
+        [
+          "Limited English proficient",
+          "An older federal term that defines students by what they lack"
+        ],
+        [
+          "Emergent bilingual",
+          "A term naming the bilingualism students are developing"
+        ],
+        [
+          "Long-term English learner",
+          "A student still classified as an EL after many years of school"
+        ],
+        [
+          "Reclassified",
+          "A former EL who has met the exit criteria"
+        ]
+      ],
+      "why": "The first two describe the same students from deficit and asset angles. The last two are administrative statuses that decide services and testing."
+    }
+  ]
+}

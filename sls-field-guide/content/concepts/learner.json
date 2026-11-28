@@ -335,6 +335,76 @@
       "confidence": "high"
     },
     {
+      "id": "psychotypology-transferability",
+      "strand": "learner",
+      "title": "Perceived Distance, Markedness and What Transfers",
+      "tier": "extended",
+      "order": 5,
+      "gist": "Whether learners carry a feature from one language into another depends on how close they believe the languages are and how ordinary or unusual the feature feels.",
+      "explain": [
+        "Transfer, the influence of a language you already know on one you are learning, does not happen evenly. Eric Kellerman argued that learners make judgments about it. Psychotypology is the learner's own sense of how similar two languages are. If a learner sees the languages as close, they borrow freely; if they see them as distant, they hold back, even where borrowing would have worked.",
+        "Kellerman added transferability: within a language, learners treat some uses as core and safe to transfer (a word's basic, literal meaning) and others as language-specific and risky (idioms, figurative senses). Fred Eckman approached the same puzzle from linguistics with markedness. Marked features are less common or more complex across the world's languages, and differences involving them tend to be harder to learn than differences involving unmarked, more typical features.",
+        "Håkan Ringbom later stressed that perceived similarity helps learners far more than it misleads them, especially in vocabulary and comprehension. The field now treats transfer as selective and constrained, not automatic. The open questions are how to measure perception, and how these factors combine with proficiency and with the order in which languages were learned."
+      ],
+      "example": "Kellerman asked Dutch learners of English whether sentences using the Dutch verb breken (break) could be translated directly into English. They readily accepted the literal, physical sense, as in \"He broke his leg,\" and were much more doubtful about figurative uses, even though English allows many of them. The learners were judging which uses felt core, not checking English.",
+      "whyItMatters": "It explains why a Spanish speaker may race through Italian and stumble only on false friends, while the same student taking Japanese hesitates to transfer anything. It also helps an advisor reassure a student that leaning on what they already know is usually a strength, not cheating.",
+      "sayIt": "Your first language is a resource, not a problem. Your brain decides what to borrow based on how close the languages feel, and most of the time it borrows wisely.",
+      "misconceptions": [
+        {
+          "myth": "Learners transfer everything from their first language, so errors can be predicted by comparing the two grammars.",
+          "reality": "Transfer is selective. Learners hold back features they judge too language-specific and transfer more readily into languages they see as close, so a simple comparison of grammars predicts poorly."
+        }
+      ],
+      "terms": [
+        {
+          "term": "psychotypology",
+          "def": "A learner's perception of how similar or different two languages are, which shapes how much they transfer."
+        },
+        {
+          "term": "transferability",
+          "def": "How likely a particular feature is to be transferred, based on whether the learner sees it as core or language-specific."
+        },
+        {
+          "term": "markedness",
+          "def": "The degree to which a feature is less common, less basic or more complex than its alternatives across languages."
+        }
+      ],
+      "people": [
+        "Eric Kellerman",
+        "Fred Eckman",
+        "Håkan Ringbom"
+      ],
+      "sources": [
+        {
+          "cite": "Kellerman, E. (1983). Now you see it, now you don’t. In S. M. Gass & L. Selinker (Eds.), Language transfer in language learning. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Eckman, F. R. (1977). Markedness and the contrastive analysis hypothesis. Language Learning, 27(2), 315–330.",
+          "year": 1977,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1977.tb00124.x"
+        },
+        {
+          "cite": "Jarvis, S., & Pavlenko, A. (2008). Crosslinguistic influence in language and cognition. Routledge.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203935927"
+        }
+      ],
+      "prereqs": [
+        "crosslinguistic-influence"
+      ],
+      "related": [
+        "behaviorism-contrastive-analysis",
+        "linguistic-typology",
+        "third-language-acquisition",
+        "lexical-semantics-sense-relations"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "language-aptitude",
       "strand": "learner",
       "title": "Language aptitude",
@@ -424,6 +494,218 @@
       "confidence": "high"
     },
     {
+      "id": "working-memory-l2",
+      "strand": "learner",
+      "title": "Working Memory in Second Language Learning",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Working memory, the small mental workspace where we hold and juggle information, shapes how easily learners process and pick up a new language.",
+      "explain": [
+        "Working memory is the limited system that keeps information active while you use it, such as holding the start of a sentence while you wait for the verb. Alan Baddeley and Graham Hitch modeled it as several parts, including a phonological loop for sounds and a central executive that directs attention. Unlike long-term memory, it holds only a few items at once.",
+        "In second language research, the phonological part predicts how quickly people learn new words, because a new word has to be held as sound long enough to be stored. Executive capacity relates to understanding long sentences, keeping track of grammar while speaking, and noticing gaps in feedback. Scholars such as Zhisheng (Edward) Wen now treat working memory as a core piece of language aptitude.",
+        "The links are real but modest. A meta-analysis by Jared Linck and colleagues found a reliable positive relationship with L2 comprehension and production, not a large one. Working memory also overlaps with proficiency itself, since processing a language you know well takes less space. Training working memory directly has not been shown to improve language learning."
+      ],
+      "example": "Two students hear the Finnish word for \"bus stop\" once in class. One can repeat the long, unfamiliar sound string accurately a few seconds later; the other loses the middle syllables. The first student has more phonological working memory to spare, so the word reaches long-term memory faster and with fewer gaps. Writing it down, hearing it again, and chunking it into parts helps the second student catch up.",
+      "whyItMatters": "It gives a respectful explanation for why some students tire quickly in listening-heavy classes or struggle with long sentences, and it points to practical supports: written backup, repetition, and lower load during hard tasks. It also keeps advisors skeptical of brain-training apps sold as language shortcuts.",
+      "sayIt": "Everyone's mental workspace is small, and some people's is a bit smaller. That affects how fast new words stick, not whether you can learn. Repetition and writing things down give your memory room to work.",
+      "misconceptions": [
+        {
+          "myth": "Working memory games will make you a faster language learner.",
+          "reality": "Training studies show gains mostly on the trained games themselves. There is little evidence that they carry over to vocabulary, grammar or comprehension in a new language."
+        }
+      ],
+      "terms": [
+        {
+          "term": "working memory",
+          "def": "A limited-capacity system for holding and manipulating information over a few seconds while doing a task."
+        },
+        {
+          "term": "phonological loop",
+          "def": "The part of working memory that holds speech sounds briefly, closely tied to learning new words."
+        },
+        {
+          "term": "central executive",
+          "def": "The attention-control part of working memory, which coordinates the other parts and handles demanding tasks."
+        }
+      ],
+      "people": [
+        "Alan Baddeley",
+        "Graham Hitch",
+        "Zhisheng (Edward) Wen",
+        "Jared Linck"
+      ],
+      "sources": [
+        {
+          "cite": "Baddeley, A. D., & Hitch, G. (1974). Working memory. In G. H. Bower (Ed.), The psychology of learning and motivation (Vol. 8, pp. 47–89). Academic Press.",
+          "year": 1974,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/s0079-7421(08)60452-1"
+        },
+        {
+          "cite": "Linck, J. A., Osthus, P., Koeth, J. T., & Bunting, M. F. (2014). Working memory and second language comprehension and production: A meta-analysis. Psychonomic Bulletin & Review, 21(4), 861–883.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.3758/s13423-013-0565-2"
+        },
+        {
+          "cite": "Wen, Z. (2016). Working memory and second language learning: Towards an integrated approach. Multilingual Matters.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783095735"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "aptitude-treatment-interaction",
+        "noticing-hypothesis",
+        "psycholinguistic-online-methods",
+        "individual-differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "aptitude-treatment-interaction",
+      "strand": "learner",
+      "title": "Aptitude-Treatment Interaction",
+      "tier": "extended",
+      "order": 8,
+      "gist": "No teaching method suits every learner, because people with different strengths benefit from different kinds of instruction.",
+      "explain": [
+        "An aptitude-treatment interaction (ATI) occurs when the best method depends on the learner. The educational psychologists Lee Cronbach and Richard Snow made this a research program: instead of asking which method wins overall, ask which method works for whom. A learner strong at spotting grammatical patterns might thrive with explicit rule work, while one with a strong memory for whole phrases might do better with rich input.",
+        "In language learning, Peter Robinson proposed that learners bring aptitude complexes, clusters of abilities such as working memory, analytic skill and memory for sound, and that each kind of instruction draws on a different cluster. Studies have found, for example, that aptitude predicts gains more strongly under explicit instruction than under purely meaning-focused exposure.",
+        "ATI effects are real but hard to pin down. They often fail to replicate, need large samples, and change as learners develop. This is different from the learning styles idea, which matches teaching to self-reported preferences and has not held up. ATI matches teaching to measured abilities, and even then the practical gains from strict matching are uncertain."
+      ],
+      "example": "Marjorie Wesche reported a well-known program in the Canadian public service that tested adult learners of French for aptitude and then placed them in course types suited to their profiles, for example sending strongly analytic learners to a more explicit, grammar-focused class. Learners who were matched to a fitting course tended to do better and be more satisfied than learners who were mismatched.",
+      "whyItMatters": "It gives an advisor a principled answer when one student loves a class another student finds useless: the course may fit one profile better. It also explains why the field favors mixing approaches inside a course rather than chasing a single best method.",
+      "sayIt": "There isn't one right way to learn a language for everyone. If a class format isn't working for you, that tells us something about the fit, not about your ability.",
+      "misconceptions": [
+        {
+          "myth": "Aptitude-treatment interaction is the same thing as teaching to visual, auditory or kinesthetic learning styles.",
+          "reality": "Learning styles rely on self-reported preferences and matching has failed in controlled tests. ATI uses measured cognitive abilities, and its claims are narrower and more carefully tested."
+        }
+      ],
+      "terms": [
+        {
+          "term": "aptitude-treatment interaction",
+          "def": "A pattern in which the effectiveness of an instructional method depends on the learner's abilities."
+        },
+        {
+          "term": "aptitude complex",
+          "def": "Robinson's term for a cluster of cognitive abilities that together support learning under a particular kind of instruction."
+        }
+      ],
+      "people": [
+        "Lee Cronbach",
+        "Richard Snow",
+        "Peter Robinson"
+      ],
+      "sources": [
+        {
+          "cite": "Cronbach, L. J., & Snow, R. E. (1977). Aptitudes and instructional methods: A handbook for research on interactions. Irvington.",
+          "year": 1977,
+          "kind": "book"
+        },
+        {
+          "cite": "Robinson, P. (2002). Learning conditions, aptitude complexes, and SLA: A framework for research and pedagogy. In P. Robinson (Ed.), Individual differences and instructed language learning (pp. 113–133). John Benjamins.",
+          "year": 2002,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1075/lllt.2.08rob"
+        },
+        {
+          "cite": "Wesche, M. B. (1981). Language aptitude measures in streaming, matching students with methods, and diagnosis of learning problems. In K. C. Diller (Ed.), Individual differences and universals in language learning aptitude. Newbury House.",
+          "year": 1981,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "learning-styles-critique",
+        "working-memory-l2",
+        "explicit-grammar-instruction",
+        "instructed-sla-effectiveness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "specific-learning-differences",
+      "strand": "learner",
+      "title": "Dyslexia and Other Specific Learning Differences",
+      "tier": "extended",
+      "order": 9,
+      "gist": "Dyslexia and related differences make additional languages harder mainly through sound and print processing, not lack of effort, and good teaching and fair accommodations help.",
+      "explain": [
+        "Specific learning differences (SpLDs) are lifelong differences in how people process certain kinds of information. Dyslexia, the best known, mainly affects phonological processing (handling the sounds of words) and linking sounds to letters. These difficulties do not disappear in a new language; they often grow, because the learner must master an unfamiliar sound system and spelling system at once.",
+        "Richard Sparks and Leonore Ganschow argued that difficulty in a foreign language usually reflects weaknesses already present in the first language's sound and print skills, not anxiety or low motivation, which tend to follow the struggle. Judit Kormos has shown that learners with dyslexia can reach high proficiency when teaching is structured, multisensory and explicit about sounds and spelling, with extra time and repetition.",
+        "There is honest debate about language requirements. Some argue that students with SpLDs should be offered course substitutions. Sparks has argued that students labeled as having a learning disability often do not differ much from other low-achieving language students, which complicates relying on a label alone. Most specialists favor accommodations and adapted teaching first, with substitution as an option when those are not enough."
+      ],
+      "example": "A university junior with dyslexia fails first-semester French twice, mostly on dictation and spelling quizzes, though she understands spoken French well. With a disability services letter, she gets extended time, oral alternatives to some written quizzes, and a tutor who teaches French sound-letter patterns explicitly with color-coded charts. She passes the next semester with a B and keeps going.",
+      "whyItMatters": "Advisors often meet students who believe they are \"bad at languages\" or are quietly failing a requirement. Knowing how SpLDs work helps an advisor refer students to disability services early, explain accommodations without stigma, and understand the department's options when a student genuinely cannot meet a requirement as written.",
+      "sayIt": "Struggling with spelling and sounds in a new language is common for people with dyslexia, and it isn't about effort. There are real supports, and many people with dyslexia become strong language users with the right teaching.",
+      "misconceptions": [
+        {
+          "myth": "Students with dyslexia should simply avoid foreign languages.",
+          "reality": "Many succeed with structured, explicit, multisensory teaching and accommodations. Avoidance is one option, not the default, and it closes doors a student may later want open."
+        },
+        {
+          "myth": "A student who fails a language course must have been anxious or unmotivated.",
+          "reality": "Anxiety and low motivation are often the result of an underlying processing difficulty, not its cause. Looking only at attitude can miss a learner who needs different support."
+        }
+      ],
+      "terms": [
+        {
+          "term": "specific learning difference",
+          "def": "A lifelong difference in processing certain kinds of information, such as dyslexia, that affects learning without reflecting overall intelligence."
+        },
+        {
+          "term": "phonological processing",
+          "def": "The ability to perceive, hold and manipulate the sounds of words, a common area of difficulty in dyslexia."
+        },
+        {
+          "term": "accommodation",
+          "def": "A change in how a course or test is delivered, such as extra time, that removes a barrier without lowering the standard."
+        }
+      ],
+      "people": [
+        "Judit Kormos",
+        "Richard Sparks",
+        "Leonore Ganschow"
+      ],
+      "sources": [
+        {
+          "cite": "Sparks, R. L., & Ganschow, L. (1991). Foreign language learning differences: Affective or native language aptitude differences? The Modern Language Journal, 75(1), 3–16.",
+          "year": 1991,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1991.tb01076.x"
+        },
+        {
+          "cite": "Kormos, J., & Smith, A. M. (2012). Teaching languages to students with specific learning differences. Multilingual Matters.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847696212"
+        },
+        {
+          "cite": "Kormos, J. (2017). The second language learning processes of students with specific learning difficulties. Routledge.",
+          "year": 2017,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315692371"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "foreign-language-anxiety",
+        "writing-systems-and-orthographic-depth",
+        "test-fairness-and-bias",
+        "individual-differences"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "socio-educational-model-motivation",
       "strand": "learner",
       "title": "Integrative and instrumental motivation",
@@ -508,6 +790,81 @@
       "confidence": "high"
     },
     {
+      "id": "self-determination-theory-l2",
+      "strand": "learner",
+      "title": "Self-Determination Theory: Intrinsic and Extrinsic Motivation",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Motivation runs from doing something for its own sake to doing it under pressure, and it lasts when learners feel autonomous, competent and connected.",
+      "explain": [
+        "Self-determination theory, developed by the psychologists Edward Deci and Richard Ryan, sorts motivation by where it comes from. Intrinsic motivation is doing something because it is enjoyable or interesting. Extrinsic motivation is doing it for an outside reason. Extrinsic motivation has degrees: external (to get a reward or avoid punishment), introjected (to avoid guilt), and identified (because you value the result). Amotivation is having no reason at all.",
+        "The theory holds that more self-determined motivation, meaning intrinsic or identified, leads to more persistence and deeper learning. It is supported when three basic needs are met: autonomy (feeling you have choice), competence (feeling you can succeed) and relatedness (feeling connected to others). Controlling teaching, such as heavy pressure and surveillance, tends to undermine motivation.",
+        "Kimberly Noels and colleagues brought the framework into language learning and found that self-determined reasons predicted effort and intention to continue better than external ones. The theory complements the older socio-educational model. Its limit is that the categories are not always tidy, and a student's reasons are often mixed and change over a degree."
+      ],
+      "example": "Two students take Korean to meet a requirement. One stays at the external level: she studies only before quizzes and drops after the minimum. The other chooses Korean because she wants to talk with her grandmother, which makes the requirement personally meaningful. Her teacher offers choices of project topics, praises specific progress and builds pair work. By the second year she is studying because she enjoys it, and she enrolls in a third.",
+      "whyItMatters": "Requirements are extrinsic by design, so advisors meet many externally motivated students. The theory shows how to help them move toward valuing the language: connect it to goals they care about, encourage real choices, and point them to courses and communities where they can feel capable and connected.",
+      "sayIt": "It's fine to start a language because you have to. What keeps people going is finding a reason that is theirs, feeling that they're getting better, and having people to learn with.",
+      "misconceptions": [
+        {
+          "myth": "Extrinsic motivation is bad motivation and intrinsic motivation is the only kind that works.",
+          "reality": "Extrinsic motivation ranges widely. Studying because you value a goal, such as a career using the language, is extrinsic yet self-determined, and it predicts persistence well."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intrinsic motivation",
+          "def": "Doing an activity because it is interesting or enjoyable in itself."
+        },
+        {
+          "term": "identified regulation",
+          "def": "A self-determined form of extrinsic motivation: doing something because you personally value its outcome."
+        },
+        {
+          "term": "amotivation",
+          "def": "A lack of any reason to engage in an activity, often a step toward dropping out."
+        },
+        {
+          "term": "basic psychological needs",
+          "def": "Autonomy, competence and relatedness, which the theory says must be supported for motivation to thrive."
+        }
+      ],
+      "people": [
+        "Edward Deci",
+        "Richard Ryan",
+        "Kimberly Noels"
+      ],
+      "sources": [
+        {
+          "cite": "Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Plenum.",
+          "year": 1985,
+          "kind": "book",
+          "url": "https://doi.org/10.1007/978-1-4899-2271-7"
+        },
+        {
+          "cite": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0003-066x.55.1.68"
+        },
+        {
+          "cite": "Noels, K. A., Pelletier, L. G., Clément, R., & Vallerand, R. J. (2000). Why are you learning a second language? Motivational orientations and self-determination theory. Language Learning, 50(1), 57–85.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00111"
+        }
+      ],
+      "prereqs": [
+        "socio-educational-model-motivation"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "learner-autonomy-self-regulation",
+        "motivation-dynamics-dmc",
+        "heritage-language-learners"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "l2-motivational-self-system",
       "strand": "learner",
       "title": "The L2 Motivational Self System",
@@ -587,6 +944,72 @@
         "self-determination-theory-l2",
         "imagined-communities",
         "identity-investment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "motivation-dynamics-dmc",
+      "strand": "learner",
+      "title": "Motivation as Dynamic: Process Models and Motivational Currents",
+      "tier": "extended",
+      "order": 13,
+      "gist": "Motivation is not a fixed trait but rises and falls over minutes, courses and years, sometimes surging into a long, goal-driven push.",
+      "explain": [
+        "Early research measured motivation once, with a questionnaire, as if it were stable. Zoltán Dörnyei and István Ottó's process model instead divided motivation into phases: choosing a goal, keeping going while doing the work, and looking back afterward. Each phase draws on different things, so a student eager to enroll can still lose steam in week six.",
+        "Ema Ushioda pushed further, describing motivation as emerging from a person's relations with people and contexts, not as a quantity inside the head. Complex dynamic systems thinking added that motivation changes constantly and interacts with anxiety, confidence and circumstances. Researchers now track it over time with diaries, repeated surveys and moment-by-moment ratings.",
+        "Dörnyei, Alastair Henry and Christine Muir described directed motivational currents: rare, intense periods when a learner locks onto a clear goal with a vivid end point and works steadily for weeks or months, often with surprising enjoyment. The idea is fairly new and rests mostly on interviews and case studies, so how common these currents are, and whether teachers can create them, remains open."
+      ],
+      "example": "A student coasts through two semesters of Spanish. Then she is accepted to a summer internship in Mexico City starting in four months. She sets up a daily routine, finds a conversation partner, tracks her progress on a wall chart, and finds the work oddly satisfying. Her energy stays high until the internship begins, then levels off once the goal is reached. That arc, from goal to steady push to release, is a directed motivational current.",
+      "whyItMatters": "A dip in motivation mid-semester is normal, not a sign the student chose the wrong field. Advisors can help students set concrete, vivid goals such as study abroad, a certificate or a job interview in the language, which are the conditions under which strong, sustained effort tends to appear.",
+      "sayIt": "Motivation comes and goes for everyone. It's not a personality trait. A clear goal with a date on it, and a way to see your progress, can carry you a long way.",
+      "misconceptions": [
+        {
+          "myth": "Some students are simply motivated and others are not.",
+          "reality": "Motivation shifts with tasks, people, goals and time. The same student can be unmotivated in one course and intensely driven months later when circumstances change."
+        }
+      ],
+      "terms": [
+        {
+          "term": "process model",
+          "def": "A model that splits motivation into phases, such as choosing a goal, acting on it and evaluating it afterward."
+        },
+        {
+          "term": "directed motivational current",
+          "def": "An intense, sustained period of goal-directed effort toward a clear and personally meaningful target."
+        }
+      ],
+      "people": [
+        "Zoltán Dörnyei",
+        "Ema Ushioda",
+        "Alastair Henry",
+        "Christine Muir"
+      ],
+      "sources": [
+        {
+          "cite": "Dörnyei, Z., & Ottó, I. (1998). Motivation in action: A process model of L2 motivation. Working Papers in Applied Linguistics (Thames Valley University, London), 4, 43–69.",
+          "year": 1998,
+          "kind": "report"
+        },
+        {
+          "cite": "Dörnyei, Z., Henry, A., & Muir, C. (2016). Motivational currents in language learning: Frameworks for focused interventions. Routledge.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315772714"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ushioda, E. (2011). Teaching and researching motivation (2nd ed.). Pearson Education.",
+          "year": 2011,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "l2-motivational-self-system"
+      ],
+      "related": [
+        "complex-dynamic-systems-theory",
+        "self-determination-theory-l2",
+        "study-abroad-outcomes",
+        "cross-sectional-longitudinal-designs"
       ],
       "confidence": "high"
     },
@@ -676,6 +1099,72 @@
       "confidence": "high"
     },
     {
+      "id": "foreign-language-enjoyment",
+      "strand": "learner",
+      "title": "Foreign Language Enjoyment and Positive Psychology",
+      "tier": "extended",
+      "order": 15,
+      "gist": "Enjoyment in language class is not just the absence of anxiety; it is a separate emotion, shaped strongly by the teacher, that supports learning.",
+      "explain": [
+        "For decades, research on emotion in language learning was mostly about anxiety. Around 2014, Jean-Marc Dewaele and Peter MacIntyre, drawing on positive psychology (the study of what helps people thrive), began measuring foreign language enjoyment: the sense of fun, pride, interest and connection in learning a language.",
+        "Their large international survey found that enjoyment and anxiety are related but separate. A learner can feel both in the same lesson, so lowering anxiety does not automatically raise enjoyment. A later study by Dewaele and colleagues found that enjoyment depends a great deal on the teacher, such as their warmth, humor and use of the language, while anxiety depends more on the learner's own traits.",
+        "Many studies find that enjoyment goes with higher achievement and more willingness to speak, while anxiety goes with lower. Most of this work is correlational, so it cannot show that enjoyment causes learning; success may also breed enjoyment. Researchers also caution against a cheerful push to always feel good: the aim is to understand the full range of emotions."
+      ],
+      "example": "A shy student in first-year German feels nervous whenever she is called on, and that does not change much over the term. But her teacher tells stories, laughs at her own mistakes, and runs pair games where students teach each other slang. The student starts looking forward to class. She is still a little anxious, yet she volunteers more, does better on oral exams, and signs up for the next level.",
+      "whyItMatters": "It gives advisors a fuller picture of what makes students persist: not only reducing fear but finding classes where they enjoy learning. It also shows why the instructor matters so much, which is useful when helping a student choose a section or recover after a discouraging course.",
+      "sayIt": "Feeling nervous in a language class is normal, and it doesn't cancel out enjoying it. Find a class and a teacher that make you want to come back. Enjoyment really does help you learn.",
+      "misconceptions": [
+        {
+          "myth": "Enjoyment and anxiety are opposite ends of one scale, so removing anxiety is enough.",
+          "reality": "They are separate dimensions that can rise and fall independently. A learner can be both anxious and enjoying class, and reducing anxiety does not guarantee enjoyment."
+        }
+      ],
+      "terms": [
+        {
+          "term": "foreign language enjoyment",
+          "def": "A positive emotional state in language learning combining fun, interest, pride and a sense of connection."
+        },
+        {
+          "term": "positive psychology",
+          "def": "A branch of psychology that studies strengths, positive emotions and conditions that help people flourish."
+        }
+      ],
+      "people": [
+        "Jean-Marc Dewaele",
+        "Peter MacIntyre"
+      ],
+      "sources": [
+        {
+          "cite": "Dewaele, J.-M., & MacIntyre, P. D. (2014). The two faces of Janus? Anxiety and enjoyment in the foreign language classroom. Studies in Second Language Learning and Teaching, 4(2), 237–274.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.14746/ssllt.2014.4.2.5"
+        },
+        {
+          "cite": "MacIntyre, P. D., Gregersen, T., & Mercer, S. (Eds.). (2016). Positive psychology in SLA. Multilingual Matters.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783095360"
+        },
+        {
+          "cite": "Dewaele, J.-M., Witney, J., Saito, K., & Dewaele, L. (2018). Foreign language enjoyment and anxiety: The effect of teacher and learner variables. Language Teaching Research, 22(6), 676–697.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/1362168817692161"
+        }
+      ],
+      "prereqs": [
+        "foreign-language-anxiety"
+      ],
+      "related": [
+        "willingness-to-communicate",
+        "self-determination-theory-l2",
+        "correlation-regression-models",
+        "classroom-interaction-irf"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "willingness-to-communicate",
       "strand": "learner",
       "title": "Willingness to Communicate",
@@ -757,6 +1246,149 @@
         "interaction-hypothesis",
         "study-abroad-outcomes",
         "classroom-interaction-irf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "learner-beliefs-mindsets",
+      "strand": "learner",
+      "title": "Learner Beliefs, Self-Efficacy and Language Mindsets",
+      "tier": "extended",
+      "order": 17,
+      "gist": "What learners believe about how languages are learned, about their own chances, and about whether ability can grow shapes how hard they try and how they handle failure.",
+      "explain": [
+        "Every learner arrives with a theory. Some believe a language is mostly vocabulary, that you must never speak until you are correct, or that a few years is enough for fluency. Elaine Horwitz built a questionnaire, the Beliefs About Language Learning Inventory (BALLI), to map these assumptions, and found that many students held unrealistic ones that could lead to frustration when progress felt slow.",
+        "Two related beliefs get special attention. Self-efficacy, Albert Bandura's term, is a person's confidence that they can succeed at a specific task, such as giving a short talk in Spanish. Mindset, from Carol Dweck's work, is whether you see ability as fixed or as something that grows with effort. Language researchers such as Nigel Mantou Lou and Kimberly Noels have studied language mindsets, including the common belief that some people simply have a gift for languages.",
+        "The evidence is real but modest. Higher self-efficacy and a growth view tend to go with more persistence and less anxiety after mistakes. In general education, two large meta-analyses by Victoria Sisk and colleagues found that mindset interventions have small average effects on grades, and researchers still debate whether some groups of students benefit more. So beliefs are best seen as one strand among many, and they can change with experience rather than being fixed traits."
+      ],
+      "example": "Two first-year students both get a C on their first Japanese quiz. One decides, \"I'm just not a language person,\" and drops the course. The other thinks, \"I haven't learned the kana well enough yet,\" and starts daily flashcards. Same grade, same class. What differed was the explanation each gave for the result, and that explanation drove what they did next.",
+      "whyItMatters": "Advisors hear beliefs constantly: \"I'm bad at languages,\" \"I'll be fluent after one semester abroad.\" Naming and gently correcting these can change whether a student persists. It also helps you read a sudden drop or withdrawal as possibly a belief problem, not only an ability problem.",
+      "sayIt": "Almost nobody is simply a language person or not. Progress comes from practice and good strategies, and early struggles are normal. Let's talk about what you're doing, not what you were born with.",
+      "misconceptions": [
+        {
+          "myth": "Some people are born good at languages and the rest will never get far.",
+          "reality": "Aptitude differences are real, but they are not destiny. Effort, time, strategy and opportunity matter a great deal, and believing ability is fixed can itself make learners give up sooner."
+        },
+        {
+          "myth": "Teaching students a growth mindset reliably transforms their grades.",
+          "reality": "Meta-analyses find small average effects of mindset interventions on grades, with debate about which students benefit. Beliefs matter, but they work alongside good teaching, support and real practice, not in place of them."
+        }
+      ],
+      "terms": [
+        {
+          "term": "self-efficacy",
+          "def": "A person's confidence that they can successfully carry out a particular task or reach a particular goal."
+        },
+        {
+          "term": "growth mindset",
+          "def": "The belief that ability can be developed through effort and good strategies, as opposed to a fixed mindset, which sees it as set."
+        },
+        {
+          "term": "BALLI",
+          "def": "The Beliefs About Language Learning Inventory, a questionnaire developed by Elaine Horwitz to survey learners' assumptions about language learning."
+        }
+      ],
+      "people": [
+        "Elaine Horwitz",
+        "Albert Bandura",
+        "Carol Dweck",
+        "Nigel Mantou Lou",
+        "Kimberly Noels"
+      ],
+      "sources": [
+        {
+          "cite": "Horwitz, E. K. (1988). The beliefs about language learning of beginning university foreign language students. The Modern Language Journal, 72(3), 283–294.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1988.tb04190.x"
+        },
+        {
+          "cite": "Mercer, S., & Ryan, S. (2010). A mindset for EFL: Learners' beliefs about the role of natural talent. ELT Journal, 64(4), 436–444.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/ccp083"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315779553"
+        },
+        {
+          "cite": "Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., & Macnamara, B. N. (2018). To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. Psychological Science, 29(4), 549–571.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0956797617739704"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "foreign-language-anxiety",
+        "language-aptitude",
+        "l2-motivational-self-system",
+        "learner-agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "personality-l2",
+      "strand": "learner",
+      "title": "Personality and Language Learning",
+      "tier": "extended",
+      "order": 18,
+      "gist": "Personality traits like extraversion have weaker, less consistent links to language success than people assume, and matter mostly for fluent speaking and willingness to talk.",
+      "explain": [
+        "It seems obvious that outgoing people learn languages faster: they talk more, so they practice more. Researchers have tested this using standard personality measures, especially extraversion (being sociable and energized by others) and openness to experience. The results are much less tidy than the intuition. Links between personality and overall test scores or grades are usually weak and vary from study to study.",
+        "Where personality does show up is in speech. Jean-Marc Dewaele and Adrian Furnham reviewed the research and argued that extraversion was an unloved variable, unfairly dismissed because researchers had looked in the wrong place. Extraverts tend to be more fluent in spontaneous talk, especially under pressure, while introverts are not at a disadvantage on careful written work and may do better on some of it. So a trait can help one skill and not another.",
+        "Many researchers now treat personality as one influence that interacts with situation, anxiety and willingness to communicate, rather than as a direct cause of success. Quiet learners are not doomed, and talkative ones are not guaranteed accuracy."
+      ],
+      "example": "In a Korean conversation class, Marco jumps into every discussion and keeps talking even when he is unsure of a word. His classmate Aiko speaks less but writes careful, accurate essays. On a timed oral interview Marco sounds more fluent; on the written final, Aiko scores higher. Neither is the better language learner overall. Their personalities shape which skills look strongest and how they practice.",
+      "whyItMatters": "Students often worry that being shy means they cannot learn a language, and instructors sometimes read quietness as low ability. Knowing the evidence lets you reassure introverted students and suggest low-pressure speaking practice, rather than steering them away from language study.",
+      "sayIt": "Being quiet doesn't make you a worse language learner. Outgoing people often sound fluent sooner, but introverts do well too, especially in reading and writing. You just may want to find comfortable ways to get speaking practice.",
+      "misconceptions": [
+        {
+          "myth": "Extraverts are simply better language learners.",
+          "reality": "The research finds weak and inconsistent links with overall achievement. Extraversion helps most with fluent, spontaneous speaking, and its benefits can depend on the situation."
+        }
+      ],
+      "terms": [
+        {
+          "term": "extraversion",
+          "def": "A personality trait marked by sociability, talkativeness and being energized by other people; its opposite is introversion."
+        },
+        {
+          "term": "openness to experience",
+          "def": "A personality trait involving curiosity, imagination and willingness to try new things."
+        }
+      ],
+      "people": [
+        "Jean-Marc Dewaele",
+        "Adrian Furnham"
+      ],
+      "sources": [
+        {
+          "cite": "Dewaele, J.-M., & Furnham, A. (1999). Extraversion: The unloved variable in applied linguistic research. Language Learning, 49(3), 509–544.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00098"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315779553"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "willingness-to-communicate",
+        "foreign-language-anxiety",
+        "learning-styles-critique",
+        "teaching-speaking-caf"
       ],
       "confidence": "high"
     },
@@ -1092,6 +1724,285 @@
         "critical-language-pedagogy"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "imagined-communities",
+      "strand": "learner",
+      "title": "Imagined Communities and Imagined Identities",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Learners invest in a language for the communities they hope to belong to in the future, and a class that ignores those hopes can lose even committed students.",
+      "explain": [
+        "Benedict Anderson coined \"imagined communities\" to describe nations: groups too large for members to meet, held together by a shared sense of belonging. Bonny Norton borrowed the term for language learning. A learner's real target is often not the classroom in front of them but a community they picture joining: engineers, nurses, a family abroad, a professional world they left behind.",
+        "These imagined communities carry imagined identities, the person the learner hopes to become. Norton showed that when a teacher or course failed to recognize that future, learners could stop participating, even though they were highly motivated. Yasuko Kanno and Norton later brought together studies extending the idea to schooling, and Kanno showed how schools' visions of their students' futures shape what they offer them.",
+        "The idea is part of the identity and investment framework rather than a measurable trait. Its strength is explaining puzzling behavior, such as a dedicated student who suddenly disengages. Its limits are those of qualitative case studies: it is rich in insight but hard to test at scale."
+      ],
+      "example": "In Norton's study of immigrant women in Canada, Katarina had been a teacher in Poland for many years. When her English teacher said her English was not good enough for a computer course she wanted, she felt her professional identity was dismissed, and she never went back to the class. Her investment was in a community of professionals, and the class no longer connected to it.",
+      "whyItMatters": "Asking students who they want to become, and connecting courses to that future, is advising at its best. It also helps you interpret a capable student's withdrawal as a mismatch between a class and their goals, which you can often fix by pointing to a better-fitting course or opportunity.",
+      "sayIt": "Tell me about where you see yourself using this language. If we can connect your classes to that future, studying usually feels a lot more worthwhile.",
+      "misconceptions": [
+        {
+          "myth": "A student who stops participating must not be motivated.",
+          "reality": "Highly motivated learners can withdraw when a class fails to recognize who they are or want to become. Non-participation can be a response to the setting, not a lack of drive."
+        }
+      ],
+      "terms": [
+        {
+          "term": "imagined community",
+          "def": "A group a learner hopes to belong to in the future, which may not be directly accessible to them now."
+        },
+        {
+          "term": "imagined identity",
+          "def": "The future self a learner pictures within an imagined community, which shapes what they invest in learning."
+        },
+        {
+          "term": "non-participation",
+          "def": "Withdrawing from a class or activity, often as a response to feeling one's identity is not recognized."
+        }
+      ],
+      "people": [
+        "Bonny Norton",
+        "Yasuko Kanno",
+        "Benedict Anderson"
+      ],
+      "sources": [
+        {
+          "cite": "Norton, B. (2001). Non-participation, imagined communities and the language classroom. In M. P. Breen (Ed.), Learner contributions to language learning: New directions in research. Longman.",
+          "year": 2001,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Kanno, Y., & Norton, B. (2003). Imagined communities and educational possibilities: Introduction. Journal of Language, Identity, and Education, 2(4), 241–249.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15327701jlie0204_1"
+        },
+        {
+          "cite": "Norton, B. (2013). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783090563"
+        }
+      ],
+      "prereqs": [
+        "identity-investment"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "learner-agency",
+        "needs-analysis",
+        "intersectionality-learner-identities"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "learner-agency",
+      "strand": "learner",
+      "title": "Learner Agency",
+      "tier": "extended",
+      "order": 24,
+      "gist": "Agency is learners' socially shaped capacity to make choices, act and push back in their own learning, treating them as actors rather than bundles of traits.",
+      "explain": [
+        "Much learner research describes people by traits: aptitude scores, anxiety levels, motivation types. Agency shifts the focus to what learners do. Leo van Lier adopted the anthropologist Laura Ahearn's definition of agency as the socioculturally mediated capacity to act: learners choose, take initiative, ask questions, resist and sometimes refuse. Agency is not a fixed quantity a person has but something achieved, or blocked, in particular settings.",
+        "That social side is the key. A student may be bold in a supportive seminar and silent in a class where the teacher mocks errors. Patricia Duff links agency closely to identity and to the power relations around a learner. Sarah Mercer, drawing on complexity thinking associated with Diane Larsen-Freeman, describes it as a dynamic system involving beliefs, emotions, abilities and context together.",
+        "Critics say the term is used so widely that it can become vague. Researchers respond by studying specific acts in specific settings, such as a learner seeking out conversation partners or resisting an assigned role."
+      ],
+      "example": "An international student in an English academic writing class is told to avoid her first language entirely. She quietly keeps drafting ideas in Mandarin, then translates, and her essays improve. Later she asks the instructor whether she can explain this approach in a reflection paper. She is exercising agency: making her own choices about how to learn, and negotiating space for them within the course's rules.",
+      "whyItMatters": "Seeing students as agents changes advising. Instead of asking only what is wrong with a learner, you ask what choices they have, what is limiting them, and what you can open up. It also supports honest conversations about resisting unhelpful situations rather than blaming oneself.",
+      "sayIt": "You have more say in how you learn than it might feel like. Let's look at what's in your control, like who you practice with and how you study, and what's getting in your way.",
+      "misconceptions": [
+        {
+          "myth": "Agency is a personality trait: some students have it and some don't.",
+          "reality": "Agency depends heavily on context. The same learner can act confidently in one setting and feel powerless in another, so settings can be changed to support it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "agency",
+          "def": "A learner's capacity to make choices and take action in their learning, shaped by the social setting around them."
+        },
+        {
+          "term": "resistance",
+          "def": "Learners pushing back against roles, practices or identities imposed on them, one visible form of agency."
+        }
+      ],
+      "people": [
+        "Leo van Lier",
+        "Laura Ahearn",
+        "Patricia Duff",
+        "Diane Larsen-Freeman",
+        "Sarah Mercer"
+      ],
+      "sources": [
+        {
+          "cite": "van Lier, L. (2008). Agency in the classroom. In J. P. Lantolf & M. E. Poehner (Eds.), Sociocultural theory and the teaching of second languages. Equinox.",
+          "year": 2008,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Mercer, S. (2011). Understanding learner agency as a complex dynamic system. System, 39(4), 427–436.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.system.2011.08.001"
+        },
+        {
+          "cite": "Duff, P. A. (2012). Identity, agency, and second language acquisition. In S. M. Gass & A. Mackey (Eds.), The Routledge handbook of second language acquisition. Routledge.",
+          "year": 2012,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "identity-investment",
+        "learner-autonomy-self-regulation"
+      ],
+      "related": [
+        "sociocultural-theory",
+        "complex-dynamic-systems-theory",
+        "imagined-communities",
+        "translanguaging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "intersectionality-learner-identities",
+      "strand": "learner",
+      "title": "Race, Gender, Class and Sexuality in Learning",
+      "tier": "extended",
+      "order": 25,
+      "gist": "Learners' access to speakers, chances to participate and how their language is judged are shaped by overlapping social categories like race, gender, class and sexuality.",
+      "explain": [
+        "Traditional research often treated learners as interchangeable minds. Critical researchers pointed out that learners also have bodies and social positions. Ryuko Kubota has shown how race shapes who is seen as a legitimate English speaker; Aneta Pavlenko has studied gender in bilingual lives; David Block has argued that social class has been neglected in applied linguistics; Cynthia Nelson has examined how sexual identities are silenced or discussed in language classrooms.",
+        "Kimberlé Crenshaw's term intersectionality names the point that these categories combine. A working-class Black woman learning French abroad does not face race, gender and class as separate effects but as one overlapping experience. These positions affect who invites a learner into conversation, whether a host family welcomes them, and how teachers rate their speech.",
+        "This work is mostly qualitative, and some researchers worry about overgeneralizing from small studies. Still, it is now mainstream to ask how social position, and not only individual psychology, shapes learning."
+      ],
+      "example": "Two U.S. students in the same Spanish program spend a semester in Madrid. One, white and male, is regularly drawn into conversation at a local café. The other, an Asian American woman, is repeatedly addressed in English or treated as a tourist, and also deals with unwanted attention on the street. Same program, same effort, very different opportunities to practice.",
+      "whyItMatters": "Program outcomes that look like individual differences can reflect unequal access. Advisors who understand this can prepare students honestly for study abroad, take reports of mistreatment seriously, and avoid blaming students for gaps that come from how they were treated.",
+      "sayIt": "How people treat you because of who you are can change how much practice you get. That's not a failure on your part. Let's plan for it and make sure you have support.",
+      "misconceptions": [
+        {
+          "myth": "Language learning outcomes depend only on aptitude, motivation and effort.",
+          "reality": "Social position shapes access to interaction, classroom participation and how a learner's speech is judged. Equally able and motivated learners can get very different chances to learn."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intersectionality",
+          "def": "Kimberlé Crenshaw's term for how social categories such as race, gender and class combine to create distinct experiences of advantage or disadvantage."
+        },
+        {
+          "term": "legitimate speaker",
+          "def": "Someone others accept as having the right to speak a language and be heard, which can depend on race, accent and other markers."
+        }
+      ],
+      "people": [
+        "Ryuko Kubota",
+        "David Block",
+        "Aneta Pavlenko",
+        "Cynthia Nelson",
+        "Kimberlé Crenshaw"
+      ],
+      "sources": [
+        {
+          "cite": "Crenshaw, K. (1989). Demarginalizing the intersection of race and sex: A Black feminist critique of antidiscrimination doctrine, feminist theory and antiracist politics. University of Chicago Legal Forum, 1989(1), 139–167.",
+          "year": 1989,
+          "kind": "article"
+        },
+        {
+          "cite": "Kubota, R., & Lin, A. (Eds.). (2009). Race, culture, and identities in second language education: Exploring critically engaged practice. Routledge.",
+          "year": 2009,
+          "kind": "book"
+        },
+        {
+          "cite": "Block, D. (2014). Social class in applied linguistics. Routledge.",
+          "year": 2014,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315871141"
+        }
+      ],
+      "prereqs": [
+        "identity-investment"
+      ],
+      "related": [
+        "raciolinguistics",
+        "native-speakerism",
+        "accent-bias-linguistic-discrimination",
+        "study-abroad-outcomes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "study-abroad-outcomes",
+      "strand": "learner",
+      "title": "What Study Abroad Does and Doesn't Do",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Study abroad tends to boost speaking fluency and pragmatic skill more than grammar, and results vary hugely with how much real interaction students get and seek.",
+      "explain": [
+        "Many people assume a semester abroad guarantees fluency. Research since Barbara Freed's edited collection on study abroad has given a more careful picture. Gains tend to be clearest in oral fluency (speaking more smoothly, with fewer pauses), listening, and pragmatics, the social side of language such as how to make requests politely. Grammatical accuracy often improves less than students expect, and sometimes no more than at home.",
+        "The biggest finding is variation. Some students return transformed; others barely improve. Celeste Kinginger's critical review emphasized that outcomes depend on access to local social networks, host family relationships, identity and how learners are treated. Robert DeKeyser has argued that students often arrive without enough grammatical knowledge to make use of the practice they get, so preparation matters.",
+        "Students who spend their time with other English speakers or online with friends at home may gain little. Those who seek out interaction usually gain more."
+      ],
+      "example": "Two juniors spend a semester in Kyoto. One lives in a dorm with other Americans and mostly speaks English. The other joins a university club, volunteers at a festival, and has dinner with her host family every night. On return, both have similar grammar test scores, but the second speaks far more fluidly and knows how to soften requests in Japanese.",
+      "whyItMatters": "Advisors help students choose and prepare for study abroad. Setting realistic expectations, recommending enough coursework beforehand, and encouraging homestays, clubs and service activities can make the difference between a fun trip and a real leap in skill.",
+      "sayIt": "Going abroad helps most when you put yourself in real conversations. Your speaking will likely improve more than your grammar, and what you get out of it depends a lot on who you spend time with.",
+      "misconceptions": [
+        {
+          "myth": "Just being in the country makes you fluent.",
+          "reality": "Gains depend on how much real interaction a student has. Students who stay in English-speaking bubbles can return with little improvement."
+        },
+        {
+          "myth": "Study abroad mainly improves grammar.",
+          "reality": "Gains are typically clearest in fluency, listening and pragmatics. Grammatical accuracy often changes less, and classroom instruction remains important for it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "oral fluency",
+          "def": "The ability to speak smoothly and at a natural pace, with few long pauses or breakdowns."
+        },
+        {
+          "term": "pragmatics",
+          "def": "How language is used appropriately in social context, such as making requests, apologizing or being polite."
+        },
+        {
+          "term": "social network",
+          "def": "The people a learner regularly interacts with, which strongly shapes their opportunities to use the language abroad."
+        }
+      ],
+      "people": [
+        "Barbara Freed",
+        "Celeste Kinginger",
+        "Robert DeKeyser"
+      ],
+      "sources": [
+        {
+          "cite": "Freed, B. F. (Ed.). (1995). Second language acquisition in a study abroad context. John Benjamins.",
+          "year": 1995,
+          "kind": "book"
+        },
+        {
+          "cite": "Kinginger, C. (2009). Language learning and study abroad: A critical reading of research. Palgrave Macmillan.",
+          "year": 2009,
+          "kind": "book"
+        },
+        {
+          "cite": "DeKeyser, R. (2010). Monitoring processes in Spanish as a second language during a study abroad program. Foreign Language Annals, 43(1), 80–92.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1944-9720.2010.01061.x"
+        }
+      ],
+      "prereqs": [
+        "willingness-to-communicate",
+        "identity-investment"
+      ],
+      "related": [
+        "second-foreign-language-contexts",
+        "l2-pragmatics-and-pragmatic-failure",
+        "skill-acquisition-theory",
+        "intersectionality-learner-identities"
+      ],
+      "confidence": "high"
     }
   ],
   "items": [
@@ -1365,6 +2276,66 @@
       "why": "If the first language caused most errors, speakers of different languages should make different ones. Many errors turned out to be shared, and many predicted errors never showed up. The first choice overcorrects: transfer exists, it just is not the whole story."
     },
     {
+      "id": "psychotypology-transferability--1",
+      "concept": "psychotypology-transferability",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Spanish speaker learning Portuguese borrows Spanish words constantly, but the same person learning Korean rarely tries to. Explain why, using psychotypology.",
+      "answer": "Transfer depends on how close the learner believes the languages are. Spanish and Portuguese feel close, so the learner borrows freely; Korean feels distant, so the learner holds back, even where something might transfer.",
+      "points": [
+        "Psychotypology is the learner's perceived distance",
+        "Perceived closeness encourages transfer",
+        "Perceived distance suppresses transfer"
+      ]
+    },
+    {
+      "id": "psychotypology-transferability--2",
+      "concept": "psychotypology-transferability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Dutch learners of English readily accept \"He broke his leg\" as a direct translation from Dutch but doubt figurative uses of \"break\" that English actually allows. What best explains this?",
+      "choices": [
+        "They had never encountered the figurative use in English input",
+        "They judged the literal sense core and the figurative sense language-specific",
+        "Dutch and English are too different for any transfer to occur",
+        "Their anxiety about errors blocked them from guessing"
+      ],
+      "answer": 1,
+      "why": "This is Kellerman's transferability: learners treat basic, literal meanings as safe to transfer and figurative ones as risky. Lack of input is plausible but does not explain the pattern, and Dutch and English are close, which makes the restraint striking."
+    },
+    {
+      "id": "psychotypology-transferability--3",
+      "concept": "psychotypology-transferability",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to work on transferability, learners transfer every feature of their first language that differs from the new one.",
+      "answer": false,
+      "why": "Transfer is selective. Learners hold back features they see as unusual or language-specific, which is why a simple comparison of two grammars predicts errors poorly."
+    },
+    {
+      "id": "psychotypology-transferability--4",
+      "concept": "psychotypology-transferability",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Psychotypology",
+          "The learner's sense of how similar two languages are"
+        ],
+        [
+          "Transferability",
+          "How likely a specific feature is to be carried over"
+        ],
+        [
+          "Markedness",
+          "How unusual or complex a feature is across languages"
+        ]
+      ],
+      "why": "Psychotypology is about the languages as a whole, transferability about individual features as the learner sees them, and markedness about features as linguists measure them across the world's languages."
+    },
+    {
       "id": "language-aptitude--1",
       "concept": "language-aptitude",
       "type": "recall",
@@ -1438,6 +2409,157 @@
       "why": "This is the pattern in Shaofeng Li's meta-analyses. Classic aptitude tests were built to predict success in formal classes, so it makes sense that they relate most to learning with rules. Whether a different kind of aptitude supports implicit learning is still an open question."
     },
     {
+      "id": "working-memory-l2--1",
+      "concept": "working-memory-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why would a student with weaker phonological working memory find it harder to learn new vocabulary, and what could help?",
+      "answer": "A new word must be held as a string of sounds long enough to be stored. With less room in the phonological loop, parts of the word are lost before they reach long-term memory. Repetition, seeing the word written and breaking it into chunks reduce the load.",
+      "points": [
+        "New words are held first as sound",
+        "Limited capacity loses parts of the word",
+        "Repetition, writing and chunking ease the load"
+      ]
+    },
+    {
+      "id": "working-memory-l2--2",
+      "concept": "working-memory-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student asks whether a popular brain-training app that boosts working memory will help her pass Chinese. What is the most accurate answer?",
+      "choices": [
+        "Yes, because working memory is a central component of aptitude",
+        "Yes, but only if she uses the app for listening practice",
+        "Unlikely, because training gains rarely carry over to language learning",
+        "No, because working memory has no link to language learning"
+      ],
+      "answer": 2,
+      "why": "Working memory does relate to L2 learning, so the last choice is wrong, but training studies show gains mostly on the trained tasks. The first choice is the tempting trap: a real link does not mean training transfers."
+    },
+    {
+      "id": "working-memory-l2--3",
+      "concept": "working-memory-l2",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Research finds a reliable but modest relationship between working memory and second language comprehension and production.",
+      "answer": true,
+      "why": "Meta-analytic work shows a consistent positive link, not a large one. It is easy to overstate it as decisive or dismiss it as nothing."
+    },
+    {
+      "id": "working-memory-l2--4",
+      "concept": "working-memory-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The part of working memory that holds speech sounds briefly, and is closely tied to vocabulary learning, is called the ___.",
+      "answers": [
+        "phonological loop",
+        "the phonological loop",
+        "articulatory loop"
+      ],
+      "why": "In Baddeley and Hitch's model, the phonological loop stores sound. The central executive directs attention rather than storing sounds."
+    },
+    {
+      "id": "aptitude-treatment-interaction--1",
+      "concept": "aptitude-treatment-interaction",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How is aptitude-treatment interaction different from teaching to learning styles?",
+      "answer": "ATI matches instruction to measured cognitive abilities, such as analytic skill or memory, and asks which method works for which ability profile. Learning styles match teaching to self-reported preferences, and controlled tests have not supported that matching.",
+      "points": [
+        "ATI uses measured abilities, not preferences",
+        "Learning-style matching has failed in tests",
+        "ATI asks which method works for whom"
+      ]
+    },
+    {
+      "id": "aptitude-treatment-interaction--2",
+      "concept": "aptitude-treatment-interaction",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a study, learners with high analytic ability improve much more than others in an explicit grammar course, but the two groups improve equally in an immersion-style course. What does this pattern show?",
+      "choices": [
+        "Explicit grammar teaching is the best method for all learners",
+        "Analytic ability is a fixed trait that cannot change",
+        "Immersion teaching is better because it treats everyone equally",
+        "The benefit of a method depends on the learner's abilities"
+      ],
+      "answer": 3,
+      "why": "The method's effect differs by ability level, which is the definition of an interaction. The first choice ignores that the advantage holds only for some learners, and the third misreads equal gains as superior gains."
+    },
+    {
+      "id": "aptitude-treatment-interaction--3",
+      "concept": "aptitude-treatment-interaction",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Aptitude-treatment interactions in language learning are easy to find and replicate reliably.",
+      "answer": false,
+      "why": "ATI effects are real but often fail to replicate, need large samples and shift as learners develop. That is why the usual response is to mix approaches rather than sort learners strictly."
+    },
+    {
+      "id": "aptitude-treatment-interaction--4",
+      "concept": "aptitude-treatment-interaction",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Peter Robinson called a cluster of abilities that together support learning under one kind of instruction an aptitude ___.",
+      "answers": [
+        "complex",
+        "complexes"
+      ],
+      "why": "Aptitude complexes capture the idea that aptitude is several abilities working together, and that different instruction draws on different combinations."
+    },
+    {
+      "id": "specific-learning-differences--1",
+      "concept": "specific-learning-differences",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does dyslexia often make a new language harder than it makes the first language, and what kind of teaching helps?",
+      "answer": "Dyslexia mainly affects sound processing and linking sounds to letters, and a new language demands both at once with unfamiliar systems. Structured, explicit, multisensory teaching of sounds and spelling, with extra time and repetition, helps.",
+      "points": [
+        "Core difficulty is phonological and sound-letter processing",
+        "A new language adds new sound and spelling systems",
+        "Explicit, multisensory teaching and extra time help"
+      ]
+    },
+    {
+      "id": "specific-learning-differences--2",
+      "concept": "specific-learning-differences",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student with a dyslexia diagnosis has failed Spanish once and is very anxious. She asks the advisor whether to drop languages forever. What is the best first step?",
+      "choices": [
+        "Recommend she seek a course substitution immediately",
+        "Connect her with disability services to arrange accommodations and support",
+        "Tell her that anxiety is the real cause and she should relax",
+        "Suggest she retake the course in the same format with more effort"
+      ],
+      "answer": 1,
+      "why": "Most specialists favor accommodations and adapted teaching first, with substitution as a later option. Blaming anxiety mistakes a likely consequence for the cause, and more effort in the same format ignores the processing difficulty."
+    },
+    {
+      "id": "specific-learning-differences--3",
+      "concept": "specific-learning-differences",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Sparks and Ganschow argued that foreign language difficulties usually come from low motivation rather than from first-language sound and print skills.",
+      "answer": false,
+      "why": "They argued the reverse: the difficulty mostly reflects weaknesses already present in first-language phonological and spelling skills, and anxiety or low motivation tend to follow."
+    },
+    {
+      "id": "specific-learning-differences--4",
+      "concept": "specific-learning-differences",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A change in how a course or test is delivered, such as extended time, that removes a barrier without lowering the standard is called an ___.",
+      "answers": [
+        "accommodation",
+        "accommodations"
+      ],
+      "why": "An accommodation changes delivery, not the standard. A course substitution replaces the requirement itself, which is a different and bigger step."
+    },
+    {
       "id": "socio-educational-model-motivation--1",
       "concept": "socio-educational-model-motivation",
       "type": "recall",
@@ -1487,6 +2609,81 @@
         "instrumental orientation"
       ],
       "why": "The language is an instrument, a tool for getting something else. An integrative orientation, by contrast, is about getting closer to the people who speak it."
+    },
+    {
+      "id": "self-determination-theory-l2--1",
+      "concept": "self-determination-theory-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student takes Japanese only to satisfy a requirement. Using self-determination theory, explain how a teacher or advisor could help her motivation become more lasting.",
+      "answer": "Help her move from external toward identified or intrinsic motivation by connecting the language to goals she values, and by supporting her three basic needs: offering real choices (autonomy), making progress visible (competence) and building connection with classmates or communities (relatedness).",
+      "points": [
+        "Motivation can shift from external to self-determined",
+        "Connect the language to goals she values",
+        "Support autonomy, competence and relatedness"
+      ]
+    },
+    {
+      "id": "self-determination-theory-l2--2",
+      "concept": "self-determination-theory-l2",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each student's reason for studying Arabic to the type of motivation.",
+      "pairs": [
+        [
+          "\"I love how the script works.\"",
+          "Intrinsic motivation"
+        ],
+        [
+          "\"I'd feel guilty letting my parents down.\"",
+          "Introjected regulation"
+        ],
+        [
+          "\"I want a career in diplomacy, so it matters to me.\"",
+          "Identified regulation"
+        ],
+        [
+          "\"I need the credits to graduate.\"",
+          "External regulation"
+        ]
+      ],
+      "why": "Guilt is introjected, an inner pressure rather than a value. Valuing a goal is identified, which is extrinsic yet self-determined. Only the first is done for its own sake."
+    },
+    {
+      "id": "self-determination-theory-l2--3",
+      "concept": "self-determination-theory-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher adds daily surprise quizzes and public score rankings to raise effort. According to self-determination theory, what is the likely effect?",
+      "choices": [
+        "Lasting motivation rises because competence is constantly measured",
+        "Motivation becomes more intrinsic as students compete",
+        "Short-term effort may rise but self-determined motivation tends to fall",
+        "Motivation is unaffected because it is a stable trait"
+      ],
+      "answer": 2,
+      "why": "Controlling pressure undermines autonomy and pushes motivation toward the external end, which predicts weaker persistence. Measurement is not the same as feeling competent, and the theory does not treat motivation as fixed."
+    },
+    {
+      "id": "self-determination-theory-l2--4",
+      "concept": "self-determination-theory-l2",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In self-determination theory, all extrinsic motivation is equally harmful to learning.",
+      "answer": false,
+      "why": "Extrinsic motivation varies. Identified regulation, studying because you value the outcome, is self-determined and predicts persistence well."
+    },
+    {
+      "id": "self-determination-theory-l2--5",
+      "concept": "self-determination-theory-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The three basic psychological needs are autonomy, competence and ___.",
+      "answers": [
+        "relatedness"
+      ],
+      "why": "Relatedness is the need to feel connected to others. Classrooms with pair work, community and warm teachers support it."
     },
     {
       "id": "l2-motivational-self-system--1",
@@ -1547,6 +2744,57 @@
       "prompt": "Studies of the L2 Motivational Self System find that it predicts the effort learners say they intend to make much better than it predicts their measured achievement.",
       "answer": true,
       "why": "A meta-analysis found exactly this gap. Saying you plan to work hard is not the same as learning, which is one of the main cautions about this research. The trap is assuming that a model of motivation has been shown to predict proficiency."
+    },
+    {
+      "id": "motivation-dynamics-dmc--1",
+      "concept": "motivation-dynamics-dmc",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student was eager to enroll but has lost energy by mid-semester. How would a dynamic view of motivation interpret this, compared with a trait view?",
+      "answer": "A trait view would call her unmotivated. A dynamic view sees motivation changing across phases: choosing a goal draws on different things than keeping going through the work. The dip is normal and can change with goals, tasks and people.",
+      "points": [
+        "Motivation changes over time, not a fixed trait",
+        "Choosing and persisting are different phases",
+        "Circumstances and goals can revive it"
+      ]
+    },
+    {
+      "id": "motivation-dynamics-dmc--2",
+      "concept": "motivation-dynamics-dmc",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner with a job interview in Korean three months away studies daily, tracks progress on a chart and finds the routine satisfying. After the interview, her intensity drops. What does this best illustrate?",
+      "choices": [
+        "A directed motivational current",
+        "Integrative motivation",
+        "Foreign language anxiety",
+        "Amotivation"
+      ],
+      "answer": 0,
+      "why": "A clear goal with a vivid end point, a steady routine, visible progress and a natural release once the goal is reached are the features of a directed motivational current. Integrative motivation is about identifying with a community, not a goal-driven surge."
+    },
+    {
+      "id": "motivation-dynamics-dmc--3",
+      "concept": "motivation-dynamics-dmc",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the phases of Dörnyei and Ottó's process model in order.",
+      "sequence": [
+        "Choosing a goal",
+        "Keeping going while doing the work",
+        "Looking back and evaluating"
+      ],
+      "why": "The model follows motivation through time: deciding to act, sustaining action, then reflecting, which shapes future choices."
+    },
+    {
+      "id": "motivation-dynamics-dmc--4",
+      "concept": "motivation-dynamics-dmc",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Research has firmly established that teachers can reliably create directed motivational currents in most students.",
+      "answer": false,
+      "why": "The idea is fairly new and rests mainly on interviews and case studies. How common currents are, and whether they can be deliberately created, remains open."
     },
     {
       "id": "foreign-language-anxiety--1",
@@ -1625,6 +2873,70 @@
       "why": "Worry competes for attention. When learners were made anxious with a video camera, vocabulary learning fell at whichever stage the camera appeared. Aptitude, attitudes toward speakers and over-monitoring are neighboring ideas, but none of them is the mechanism this research points to."
     },
     {
+      "id": "foreign-language-enjoyment--1",
+      "concept": "foreign-language-enjoyment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why is it a mistake to assume that reducing anxiety will automatically make students enjoy a language class?",
+      "answer": "Enjoyment and anxiety are separate dimensions, not two ends of one scale. A learner can feel both at once. Enjoyment depends heavily on the teacher and class, so it needs its own attention.",
+      "points": [
+        "Enjoyment and anxiety are separate dimensions",
+        "Learners can feel both in the same lesson",
+        "Enjoyment is shaped strongly by the teacher"
+      ]
+    },
+    {
+      "id": "foreign-language-enjoyment--2",
+      "concept": "foreign-language-enjoyment",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Research on foreign language enjoyment and anxiety has found which pattern?",
+      "choices": [
+        "Both depend mainly on the learner's personality",
+        "Enjoyment depends more on the teacher; anxiety more on the learner",
+        "Anxiety depends more on the teacher; enjoyment more on the learner",
+        "Neither is affected by the teacher at all"
+      ],
+      "answer": 1,
+      "why": "Teacher warmth, humor and language use shape enjoyment strongly, while anxiety is more tied to stable learner traits. The third choice reverses the finding, a common slip."
+    },
+    {
+      "id": "foreign-language-enjoyment--3",
+      "concept": "foreign-language-enjoyment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that students who report more enjoyment also earn higher grades. A dean concludes that adding fun activities will raise grades. What is the main problem with this conclusion?",
+      "choices": [
+        "Enjoyment has no relationship with achievement",
+        "Fun activities always increase anxiety",
+        "Grades are not a valid measure of learning",
+        "The finding is correlational, so success may also cause enjoyment"
+      ],
+      "answer": 3,
+      "why": "Most enjoyment research is correlational. Doing well can make class more enjoyable, so the causal direction is unclear. The first choice contradicts the finding, and the others raise side issues."
+    },
+    {
+      "id": "foreign-language-enjoyment--4",
+      "concept": "foreign-language-enjoyment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner can feel both anxiety and enjoyment during the same language lesson.",
+      "answer": true,
+      "why": "This is the core finding behind treating enjoyment as its own dimension. People often assume one rules out the other."
+    },
+    {
+      "id": "foreign-language-enjoyment--5",
+      "concept": "foreign-language-enjoyment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The research on enjoyment in language learning draws on ___ psychology, the study of strengths and of what helps people thrive.",
+      "answers": [
+        "positive"
+      ],
+      "why": "Positive psychology widened a field that had focused mostly on anxiety, without claiming that negative emotions do not matter."
+    },
+    {
       "id": "willingness-to-communicate--1",
       "concept": "willingness-to-communicate",
       "type": "recall",
@@ -1677,6 +2989,130 @@
         "Actual use of the language"
       ],
       "why": "The model runs from slow-changing background influences, through motivation and confidence, to what is true of this moment, and only then to willingness and speech. Teachers have the most leverage near the top, where the situation can be changed."
+    },
+    {
+      "id": "learner-beliefs-mindsets--1",
+      "concept": "learner-beliefs-mindsets",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"I failed my first Korean test, so I guess I'm just not a language person.\" Using ideas about beliefs and mindsets, explain why this matters and how you might respond.",
+      "answer": "The student is expressing a fixed view of ability, which tends to lead to giving up after setbacks. You can reframe the result as a sign of what has not been learned yet, point to specific strategies, and build self-efficacy with small, achievable goals.",
+      "points": [
+        "Identifies a fixed mindset",
+        "Beliefs affect persistence after failure",
+        "Reframes the setback as changeable",
+        "Builds confidence through specific, achievable steps"
+      ]
+    },
+    {
+      "id": "learner-beliefs-mindsets--2",
+      "concept": "learner-beliefs-mindsets",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Self-efficacy",
+          "Confidence that you can succeed at a specific task"
+        ],
+        [
+          "Growth mindset",
+          "Belief that ability develops through effort and strategy"
+        ],
+        [
+          "BALLI",
+          "Questionnaire surveying assumptions about language learning"
+        ]
+      ],
+      "why": "Self-efficacy is about a particular task, mindset is about the nature of ability in general, and the BALLI is Horwitz's tool for mapping learner beliefs."
+    },
+    {
+      "id": "learner-beliefs-mindsets--3",
+      "concept": "learner-beliefs-mindsets",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research shows that brief growth mindset interventions reliably produce large improvements in students' grades.",
+      "answer": false,
+      "why": "Meta-analyses have found the average effect of mindset interventions on grades to be small. Beliefs matter, but they are one influence among many, so a short workshop is no substitute for good teaching and practice."
+    },
+    {
+      "id": "learner-beliefs-mindsets--4",
+      "concept": "learner-beliefs-mindsets",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student is sure she will be fluent in French after one summer course and is upset when she cannot follow a film in August. Which idea best explains her frustration?",
+      "choices": [
+        "Her language aptitude is too low for French",
+        "She held an unrealistic belief about how long learning takes",
+        "Her affective filter blocked all comprehensible input",
+        "She has an introverted personality that limits listening"
+      ],
+      "answer": 1,
+      "why": "Horwitz found many learners hold unrealistic beliefs about how quickly languages are learned, which leads to frustration. Aptitude, the affective filter and personality are real ideas but do not fit the clue: her expectation, not her ability, was the problem."
+    },
+    {
+      "id": "learner-beliefs-mindsets--5",
+      "concept": "learner-beliefs-mindsets",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Albert Bandura's term for a person's confidence in their ability to succeed at a specific task is ___.",
+      "answers": [
+        "self-efficacy",
+        "self efficacy"
+      ],
+      "why": "Self-efficacy is task-specific confidence. It is narrower than general self-esteem and different from mindset, which concerns whether ability can grow."
+    },
+    {
+      "id": "personality-l2--1",
+      "concept": "personality-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A shy student asks whether being introverted means she will struggle in a language major. What does the research on personality suggest you tell her?",
+      "answer": "Links between personality and overall achievement are weak and inconsistent. Extraversion mainly helps spontaneous speaking fluency, while introverts can do as well or better on careful written work. She can succeed, and may simply want comfortable ways to practice speaking.",
+      "points": [
+        "Personality has weak links to overall achievement",
+        "Extraversion mostly helps oral fluency",
+        "Introverts can excel in other skills",
+        "Suggest low-pressure speaking practice"
+      ]
+    },
+    {
+      "id": "personality-l2--2",
+      "concept": "personality-l2",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research consistently shows that extraverts get higher overall grades in language courses than introverts.",
+      "answer": false,
+      "why": "This is the popular belief, but the evidence is weak and inconsistent. Extraversion's clearest link is to fluent spontaneous speech, not overall grades."
+    },
+    {
+      "id": "personality-l2--3",
+      "concept": "personality-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a class, the most outgoing student sounds the most fluent in a timed oral interview but makes many errors in written tests. What best explains this pattern?",
+      "choices": [
+        "Extraversion tends to help spontaneous speaking more than accuracy in writing",
+        "Outgoing learners have higher aptitude, which shows mainly in speaking",
+        "The student has a kinesthetic learning style that suits oral tasks",
+        "High anxiety in writing tests blocks the student's knowledge"
+      ],
+      "answer": 0,
+      "why": "Personality effects show up mainly in oral fluency, so a trait can help one skill and not another. Aptitude is a separate construct, learning styles matching lacks evidence, and nothing in the scenario points to anxiety."
+    },
+    {
+      "id": "personality-l2--4",
+      "concept": "personality-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Dewaele and Furnham called ___ \"the unloved variable\" in applied linguistic research.",
+      "answers": [
+        "extraversion",
+        "extroversion"
+      ],
+      "why": "They argued extraversion had been dismissed because researchers looked at overall test scores rather than at spontaneous speech, where its effects appear."
     },
     {
       "id": "learning-styles-critique--1",
@@ -1916,6 +3352,242 @@
         "capital"
       ],
       "why": "Cultural capital is knowledge, credentials and ways of speaking that carry value in a social setting. The economic metaphor is deliberate: learners expect a return on what they put in."
+    },
+    {
+      "id": "imagined-communities--1",
+      "concept": "imagined-communities",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A motivated adult student, formerly an accountant in her home country, stops coming to an ESL class that focuses on shopping and small talk. How would the idea of imagined communities explain this?",
+      "answer": "Her investment is in a future professional community of accountants. A class that ignores that imagined identity does not connect to why she is learning, so she withdraws. Non-participation reflects a mismatch with the class, not low motivation.",
+      "points": [
+        "Learners invest in communities they hope to join",
+        "Imagined identity as a professional",
+        "The class did not connect to that future",
+        "Withdrawal is a response, not lack of motivation"
+      ]
+    },
+    {
+      "id": "imagined-communities--2",
+      "concept": "imagined-communities",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Where did the term \"imagined communities\" originally come from before Norton applied it to language learning?",
+      "choices": [
+        "Benedict Anderson's work on how nations are held together",
+        "Gardner's research on integrative motivation in Canada",
+        "Dörnyei's model of the ideal L2 self",
+        "Vygotsky's account of learning through social interaction"
+      ],
+      "answer": 0,
+      "why": "Anderson used the term for nations, groups too large to meet in person. The other choices are real neighbouring ideas: integrative motivation and the ideal L2 self both concern future-oriented goals, which is why they are easy to confuse with it."
+    },
+    {
+      "id": "imagined-communities--3",
+      "concept": "imagined-communities",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to Norton, a learner who stops participating in class can still be highly motivated.",
+      "answer": true,
+      "why": "Norton showed that committed learners can withdraw when a class fails to recognize who they are or hope to become. Non-participation is not the same as low motivation."
+    },
+    {
+      "id": "imagined-communities--4",
+      "concept": "imagined-communities",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A pre-nursing student is losing interest in her required Spanish course. What advising step best applies the idea of imagined communities?",
+      "choices": [
+        "Suggest a Spanish course for health professions that connects to her goals",
+        "Tell her to study more hours each week to raise her grades",
+        "Recommend a placement test to check her language aptitude",
+        "Advise her to switch to a language with easier grammar"
+      ],
+      "answer": 0,
+      "why": "Connecting the course to the community she hopes to join, healthcare workers serving Spanish speakers, addresses her investment. More hours, aptitude testing or switching languages ignore why she is learning."
+    },
+    {
+      "id": "learner-agency--1",
+      "concept": "learner-agency",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do researchers describe learner agency as socially shaped rather than as a fixed trait? Give an example.",
+      "answer": "Agency is the capacity to choose and act, but whether a learner can exercise it depends on the setting. A student may ask questions freely in a supportive class and stay silent where errors are mocked. The same person shows different agency in different contexts.",
+      "points": [
+        "Agency is the capacity to make choices and act",
+        "It is achieved or blocked in particular settings",
+        "A concrete example of the same learner in two contexts"
+      ]
+    },
+    {
+      "id": "learner-agency--2",
+      "concept": "learner-agency",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Learner agency is best understood as a stable personality trait that some students have and others lack.",
+      "answer": false,
+      "why": "Researchers such as van Lier and Mercer stress that agency depends on context and changes over time. That is why settings can be designed to support it."
+    },
+    {
+      "id": "learner-agency--3",
+      "concept": "learner-agency",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An exchange student finds his homestay family rarely talks with him, so he joins a hiking club and arranges a weekly language exchange at a café. What does this best illustrate?",
+      "choices": [
+        "Learner agency: choosing actions to create learning opportunities",
+        "Integrative motivation: a wish to become like target-language speakers",
+        "Willingness to communicate: a readiness to start talking",
+        "Aptitude: a natural talent for picking up languages"
+      ],
+      "answer": 0,
+      "why": "He takes action within and against his circumstances to get interaction, which is agency. Motivation and willingness to communicate may be involved, but the scenario centers on choices and actions, not on his goals or readiness."
+    },
+    {
+      "id": "learner-agency--4",
+      "concept": "learner-agency",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Learners pushing back against roles or practices imposed on them is called ___, one visible form of agency.",
+      "answers": [
+        "resistance",
+        "learner resistance"
+      ],
+      "why": "Agency includes not only taking initiative but also refusing or resisting. Resistance can look like misbehavior but may be a learner protecting their identity or way of learning."
+    },
+    {
+      "id": "intersectionality-learner-identities--1",
+      "concept": "intersectionality-learner-identities",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two equally motivated students return from the same study abroad program with very different gains. How might race, gender or class help explain the difference?",
+      "answer": "Social position shapes who invites a learner into conversation, how host families treat them and whether they face harassment or exclusion. One student may have had far more chances to interact. These categories combine, so the gap may reflect unequal access, not individual effort.",
+      "points": [
+        "Social position affects access to interaction",
+        "Treatment by others shapes practice opportunities",
+        "Categories overlap (intersectionality)",
+        "Gaps may reflect access, not effort"
+      ]
+    },
+    {
+      "id": "intersectionality-learner-identities--2",
+      "concept": "intersectionality-learner-identities",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each scholar to the focus they are best known for in this area.",
+      "pairs": [
+        [
+          "Kimberlé Crenshaw",
+          "Coined the term intersectionality"
+        ],
+        [
+          "David Block",
+          "Social class in applied linguistics"
+        ],
+        [
+          "Cynthia Nelson",
+          "Sexual identities in language classrooms"
+        ],
+        [
+          "Ryuko Kubota",
+          "Race in second language education"
+        ]
+      ],
+      "why": "Crenshaw introduced intersectionality in legal scholarship; Block, Nelson and Kubota each brought a different social category into focus in language education."
+    },
+    {
+      "id": "intersectionality-learner-identities--3",
+      "concept": "intersectionality-learner-identities",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Intersectionality means that race, gender and class each have separate effects that can simply be added together.",
+      "answer": false,
+      "why": "The point of intersectionality is that categories combine into distinct experiences. A Black woman's experience is not just race plus gender, but a particular overlapping position."
+    },
+    {
+      "id": "intersectionality-learner-identities--4",
+      "concept": "intersectionality-learner-identities",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A fluent Asian American student keeps being answered in English when she speaks German in Berlin. Which explanation best fits the research in this area?",
+      "choices": [
+        "Assumptions tied to race affect whether she is treated as a legitimate speaker",
+        "Her German accent is too strong for local listeners to understand",
+        "Her willingness to communicate is low, so locals switch for her",
+        "Her pragmatics are off, so listeners switch to be polite"
+      ],
+      "answer": 0,
+      "why": "The scenario says she is fluent, so the switch reflects how others position her, often based on race, not her ability. Accent, low willingness to communicate and pragmatic errors are tempting, but nothing in the clues points to them."
+    },
+    {
+      "id": "study-abroad-outcomes--1",
+      "concept": "study-abroad-outcomes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore expects a semester in Spain to make her grammar perfect. What would you tell her about likely outcomes and how to get the most from the experience?",
+      "answer": "Study abroad typically helps fluency, listening and pragmatics more than grammar. Results vary with how much real interaction she has, so she should seek a homestay, clubs or volunteering, avoid English-speaking bubbles, and take enough coursework beforehand.",
+      "points": [
+        "Gains are strongest in fluency and pragmatics",
+        "Grammar often improves less than expected",
+        "Outcomes depend on real interaction",
+        "Preparation and seeking contact matter"
+      ]
+    },
+    {
+      "id": "study-abroad-outcomes--2",
+      "concept": "study-abroad-outcomes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Simply living in a country where the language is spoken reliably produces large gains for every student.",
+      "answer": false,
+      "why": "Outcomes vary enormously. Students who spend their time with other English speakers can return with little improvement; interaction, not location, drives gains."
+    },
+    {
+      "id": "study-abroad-outcomes--3",
+      "concept": "study-abroad-outcomes",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which area typically shows the clearest gains after a semester abroad?",
+      "choices": [
+        "Oral fluency and pragmatic skills",
+        "Grammatical accuracy in writing",
+        "Explicit knowledge of grammar rules",
+        "Spelling and formal punctuation"
+      ],
+      "answer": 0,
+      "why": "Research since Freed's work finds the strongest gains in fluency, listening and pragmatics. Grammar and other formal accuracy often change less than students expect."
+    },
+    {
+      "id": "study-abroad-outcomes--4",
+      "concept": "study-abroad-outcomes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two students in the same Tokyo program have similar grammar scores on return, but one speaks far more smoothly. What most likely explains the difference?",
+      "choices": [
+        "The fluent student built local social networks and used Japanese daily",
+        "The fluent student was born with higher language aptitude",
+        "The fluent student studied more grammar rules before leaving",
+        "The fluent student took more hours of Japanese classes"
+      ],
+      "answer": 0,
+      "why": "Same program, similar grammar: the difference points to interaction outside class, which drives fluency gains abroad. Aptitude, extra grammar study before leaving and more class hours are tempting, but none of them explains a gap that shows up only in fluency."
+    },
+    {
+      "id": "study-abroad-outcomes--5",
+      "concept": "study-abroad-outcomes",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The social side of language, such as knowing how to make a polite request, is called ___, and it often improves during study abroad.",
+      "answers": [
+        "pragmatics",
+        "pragmatic competence",
+        "pragmatic skills"
+      ],
+      "why": "Pragmatics is about using language appropriately in context. Daily interaction abroad gives learners many chances to observe and practice these social conventions."
     }
   ]
 }

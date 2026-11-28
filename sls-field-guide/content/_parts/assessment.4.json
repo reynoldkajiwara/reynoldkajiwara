@@ -1,0 +1,914 @@
+{
+  "concepts": [
+    {
+      "id": "standard-setting-and-cut-scores",
+      "strand": "assessment",
+      "title": "Standard Setting and Cut Scores",
+      "tier": "extended",
+      "order": 17,
+      "gist": "A passing score is not discovered in the data; trained judges decide it through a documented procedure, and that decision has to be defended.",
+      "explain": [
+        "A cut score is the point on a score scale that separates one decision from another: pass and fail, or one proficiency level and the next. Standard setting is the structured process of choosing it. The key insight is that no statistic can tell you where 'good enough' begins. That is a human judgment about what a test taker right at the boundary should be able to do.",
+        "The best-known procedure comes from a footnote by William Angoff. A panel of experts first pictures a 'minimally competent' candidate. Each panelist then estimates, item by item, the chance that such a person would answer correctly. The estimates are summed and averaged across the panel to give a recommended cut. Other methods ask judges to sort real test takers' work, or to place a bookmark in a booklet of items ordered by difficulty.",
+        "Because the cut is a judgment, its defense lies in the process: who the panelists were, how they were trained, how closely they agreed, and what impact data they saw. Gregory Cizek and others argue that this documentation is part of the validity evidence for any pass-fail decision. Critics point out that different methods applied to the same test can produce noticeably different cuts, which is why the choice of method also has to be justified."
+      ],
+      "example": "A university wants incoming international students below a certain score on its English placement test to take an academic writing course. Rather than picking 70 percent because it sounds right, the program convenes eight ESL instructors. They discuss what a student who can just barely cope in first-year composition looks like, rate each item for that student, see how many current students each possible cut would place, and settle on a cut they record and justify in a short report.",
+      "whyItMatters": "Advisors see the effects of cut scores constantly: placement into or out of ESL courses, admission minimums, exemptions from a language requirement. Knowing that a cut is a defensible judgment, not a natural fact, helps you explain borderline cases to students and ask a program how its cuts were set.",
+      "sayIt": "The line between passing and not passing was drawn by people, carefully, using a set procedure. Landing one point below it doesn't mean your English is broken. It means you're on the side the program decided would benefit from more support.",
+      "misconceptions": [
+        {
+          "myth": "A good test reveals the natural passing score by itself.",
+          "reality": "Scores show how people performed, not where 'good enough' begins. That boundary is a policy judgment, which is why qualified judges have to set it and the process has to be documented."
+        }
+      ],
+      "terms": [
+        {
+          "term": "cut score",
+          "def": "The score that separates two decisions or levels, such as pass and fail, or placement into one course rather than another."
+        },
+        {
+          "term": "minimally competent candidate",
+          "def": "An imagined test taker who just barely deserves to pass. Judges in many methods rate items with this person in mind."
+        },
+        {
+          "term": "Angoff method",
+          "def": "A standard-setting procedure in which judges estimate, for each item, the probability that a minimally competent candidate would answer it correctly."
+        },
+        {
+          "term": "impact data",
+          "def": "Information shown to judges about how many real test takers would pass or fail at a proposed cut score."
+        }
+      ],
+      "people": [
+        "William Angoff",
+        "Gregory Cizek"
+      ],
+      "sources": [
+        {
+          "cite": "Angoff, W. H. (1971). Scales, norms, and equivalent scores. In R. L. Thorndike (Ed.), Educational measurement (2nd ed.). American Council on Education.",
+          "year": 1971,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Cizek, G. J., & Bunch, M. B. (2007). Standard setting: A guide to establishing and evaluating performance standards on tests. Sage.",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://doi.org/10.4135/9781412985918"
+        }
+      ],
+      "prereqs": [
+        "norm-vs-criterion-referenced"
+      ],
+      "related": [
+        "validity",
+        "test-purposes",
+        "proficiency-frameworks-actfl-cefr",
+        "standardized-proficiency-tests"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "alternative-assessment",
+      "strand": "assessment",
+      "title": "Alternative Assessment: Portfolios, Self- and Peer Assessment",
+      "tier": "extended",
+      "order": 21,
+      "gist": "Portfolios, conferences, journals and self- and peer assessment collect evidence of learning over time and involve learners in judging it, but they still need checks on reliability and validity.",
+      "explain": [
+        "Many language teachers grew frustrated with timed tests that capture a single moment. Alternative assessment gathers evidence differently: a portfolio of drafts and final pieces collected across a term, a learning journal, a one-on-one conference, a learner rating her own speaking against a checklist, or classmates giving each other structured feedback. The learner moves from being only the object of judgment to taking part in it.",
+        "Supporters argue that these formats fit what is actually taught, show growth rather than a snapshot, and build the self-monitoring learners need outside class. Self-assessment tends to work better with concrete can-do statements ('I can order food in a restaurant') than with vague global ratings ('My speaking is good'), and learners get better at it with practice and training.",
+        "James Dean Brown and Thom Hudson argued in 1998 that 'alternatives in assessment' is the better phrase. These formats are not a separate world exempt from testing standards: a portfolio grade can be just as unreliable or unfair as a multiple-choice score. Liz Hamp-Lyons's work on writing portfolios shows what they need to be trustworthy: clear criteria, trained readers, and explicit decisions about what goes in and what counts."
+      ],
+      "example": "In an intermediate ESL writing course, each student keeps a portfolio of three essays, each with a first draft, peer comments made with a short checklist, and a revision. At the end of term the student writes a one-page reflection on how her writing changed and picks the piece that best shows it. Two teachers read every portfolio against the same rubric and compare their ratings before grades go in.",
+      "whyItMatters": "Many language and Second Language Studies courses grade with portfolios, reflections or peer review, and students sometimes see these as soft or arbitrary. Knowing that they can be rigorous, and what makes them so, helps you explain course expectations and notice when a program needs clearer criteria.",
+      "sayIt": "A portfolio lets your teacher see how you grew over the whole semester, not just how you did on one bad morning. It's still graded carefully against criteria, so treat every draft and reflection as real evidence.",
+      "misconceptions": [
+        {
+          "myth": "Portfolios and self-assessment are informal, so reliability and validity don't apply to them.",
+          "reality": "Any score used to make decisions needs to be consistent and meaningful. Portfolios need clear criteria, trained raters and checks on agreement, just as conventional tests do."
+        }
+      ],
+      "terms": [
+        {
+          "term": "portfolio",
+          "def": "A purposeful collection of a learner's work over time, often with drafts and a reflection, assessed against stated criteria."
+        },
+        {
+          "term": "self-assessment",
+          "def": "A learner judging her own performance or ability, ideally against concrete descriptors."
+        },
+        {
+          "term": "peer assessment",
+          "def": "Learners evaluating or giving structured feedback on each other's work."
+        },
+        {
+          "term": "can-do statement",
+          "def": "A descriptor of a specific task a learner can perform in the language, used for self-assessment and in frameworks such as the CEFR."
+        }
+      ],
+      "people": [
+        "James Dean Brown",
+        "Thom Hudson",
+        "Liz Hamp-Lyons"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, J. D., & Hudson, T. (1998). The alternatives in language assessment. TESOL Quarterly, 32(4), 653–675.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587999"
+        },
+        {
+          "cite": "Hamp-Lyons, L., & Condon, W. (2000). Assessing the portfolio: Principles for practice, theory, and research. Hampton Press.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, H. D., & Abeywickrama, P. (2019). Language assessment: Principles and classroom practices (3rd ed.). Pearson.",
+          "year": 2019,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "formative-vs-summative-assessment"
+      ],
+      "related": [
+        "performance-assessment",
+        "rubrics-holistic-vs-analytic",
+        "learner-autonomy-self-regulation",
+        "teaching-writing-approaches"
+      ],
+      "hawaii": "James Dean Brown and Thom Hudson, who framed these formats as 'alternatives in assessment', are both emeritus faculty in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, known for their work in language testing.",
+      "confidence": "high"
+    },
+    {
+      "id": "dynamic-assessment",
+      "strand": "assessment",
+      "title": "Dynamic Assessment",
+      "tier": "extended",
+      "order": 22,
+      "gist": "Dynamic assessment builds graduated help into the test itself, revealing what a learner can do with support and is therefore ready to learn next.",
+      "explain": [
+        "A conventional test gives everyone the same task and withholds help, because help would contaminate the score. Dynamic assessment does the opposite on purpose. When a learner struggles, the assessor offers help in small, graduated steps, from a hint that something is wrong to an explicit explanation, and records how much was needed. The amount and kind of help become the result.",
+        "The idea comes from Lev Vygotsky's zone of proximal development: what someone can do with assistance today points to what they will do alone tomorrow. Reuven Feuerstein developed related procedures for assessing children's learning potential. In second language research, James Lantolf and Matthew Poehner brought the approach to language learning, arguing that assessment and teaching should be one activity rather than two.",
+        "Two formats are common. Interventionist versions script the hints in advance, so they can be scored and used with groups. Interactionist versions let the mediator respond freely, giving richer insight but less standardization. The main challenges are scale and comparability: one-on-one mediation takes time, and learners who received different help are hard to rank on one scale. Supporters reply that ranking was never the point."
+      ],
+      "example": "Two learners of Spanish both use the wrong past tense when retelling a film scene. The assessor says, 'Something in that sentence isn't quite right.' The first learner fixes it at once. The second needs the assessor to point to the verb, then to explain that background description takes the imperfect, before she can correct it. A standard test scores them the same. Dynamic assessment shows the first is nearly ready to use the form alone and the second needs more teaching.",
+      "whyItMatters": "It answers a common worry: a placement score shows where a student is, not how quickly they can move. It also reminds coordinators that how a student responds to help in an interview or tutoring session is real information about readiness, not noise to be ignored.",
+      "sayIt": "In this kind of assessment the teacher is supposed to help you. What they're really measuring is how much help you need, because that shows what you're just about ready to master.",
+      "misconceptions": [
+        {
+          "myth": "Giving hints during an assessment ruins it.",
+          "reality": "In a conventional test it would. Dynamic assessment asks a different question, how the learner responds to help, so the hints are the measuring instrument rather than a contamination."
+        }
+      ],
+      "terms": [
+        {
+          "term": "mediation",
+          "def": "In sociocultural theory, the help (hints, questions, explanations, tools) that another person or resource provides to support a learner's performance."
+        },
+        {
+          "term": "graduated prompts",
+          "def": "Help offered in steps from the most implicit to the most explicit, stopping as soon as the learner succeeds."
+        },
+        {
+          "term": "interventionist dynamic assessment",
+          "def": "A version in which the sequence of hints is scripted in advance, so results can be scored and compared."
+        },
+        {
+          "term": "interactionist dynamic assessment",
+          "def": "A version in which the mediator responds freely to the learner, adapting help moment by moment."
+        }
+      ],
+      "people": [
+        "Lev Vygotsky",
+        "Reuven Feuerstein",
+        "James Lantolf",
+        "Matthew Poehner"
+      ],
+      "sources": [
+        {
+          "cite": "Lantolf, J. P., & Poehner, M. E. (2004). Dynamic assessment of L2 development: Bringing the past into the future. Journal of Applied Linguistics, 1(1), 49–72.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1558/japl.1.1.49.55872"
+        },
+        {
+          "cite": "Poehner, M. E. (2008). Dynamic assessment: A Vygotskian approach to understanding and promoting L2 development. Springer.",
+          "year": 2008,
+          "kind": "book"
+        },
+        {
+          "cite": "Aljaafreh, A., & Lantolf, J. P. (1994). Negative feedback as regulation and second language learning in the zone of proximal development. The Modern Language Journal, 78(4), 465–483.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1994.tb02064.x"
+        }
+      ],
+      "prereqs": [
+        "formative-vs-summative-assessment"
+      ],
+      "related": [
+        "zpd-scaffolding",
+        "sociocultural-theory",
+        "oral-corrective-feedback",
+        "alternative-assessment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-assessment-literacy",
+      "strand": "assessment",
+      "title": "Language Assessment Literacy",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Language assessment literacy is the knowledge, skills and principles that anyone who makes or uses language test results needs in order to choose, interpret and question them responsibly.",
+      "explain": [
+        "Richard Stiggins popularized the term 'assessment literacy' in general education, warning that teachers spend much of their working time assessing with little training in how to do it. Language assessment literacy applies the idea to language tests. It covers practical skills (writing a fair quiz, reading a score report), concepts (reliability, validity, what a score can and cannot mean) and principles (fairness, ethics, consequences).",
+        "The field now stresses that different people need different profiles. Glenn Fulcher surveyed language teachers about what they wanted to learn, Ofra Inbar-Lourie examined what assessment courses actually teach, and Lynda Taylor sketched how much of each dimension different groups need, from test writers and classroom teachers to university administrators. A test developer needs deep statistics. An admissions officer needs to know what a score difference really means.",
+        "Debates remain about where the knowledge base ends and how to build it. Some researchers argue that each group's needs should be defined with that group, not only by testing experts. Others note that low assessment literacy among policy makers is one way tests end up being used for purposes they were never designed for."
+      ],
+      "example": "An admissions office requires a minimum score on one English test and accepts the same number on a different test as equivalent because the scales look similar. A staff member with some assessment literacy asks three questions: were the two scales ever linked in a study, how large is the measurement error near the minimum, and does the minimum match what the program's courses demand? Those questions can change the policy.",
+      "whyItMatters": "Advisors and coordinators are test users every day: placement results, proficiency requirements, score equivalence tables. A working level of assessment literacy lets you read score reports correctly, explain them to students, and raise sensible questions when a policy asks more of a score than it can give.",
+      "sayIt": "A test score is a piece of evidence, not a verdict. Part of my job is knowing what that evidence can and can't tell us, so let's look at what your score actually says.",
+      "misconceptions": [
+        {
+          "myth": "Assessment literacy is only for people who write tests.",
+          "reality": "Anyone who uses scores to make decisions needs some of it. Teachers, advisors, admissions officers and policy makers each need a different mix, and misuse often starts with test users rather than test makers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "assessment literacy",
+          "def": "The knowledge, skills and principles needed to design, select, interpret and use assessments well."
+        },
+        {
+          "term": "test user",
+          "def": "Anyone who makes decisions from test results, such as an advisor or admissions officer, as distinct from the test developer."
+        },
+        {
+          "term": "measurement error",
+          "def": "The part of any score that reflects chance rather than true ability, which matters most for people scoring near a cut."
+        }
+      ],
+      "people": [
+        "Richard Stiggins",
+        "Glenn Fulcher",
+        "Ofra Inbar-Lourie",
+        "Lynda Taylor"
+      ],
+      "sources": [
+        {
+          "cite": "Stiggins, R. J. (1995). Assessment literacy for the 21st century. Phi Delta Kappan, 77(3).",
+          "year": 1995,
+          "kind": "article"
+        },
+        {
+          "cite": "Fulcher, G. (2012). Assessment literacy for the language classroom. Language Assessment Quarterly, 9(2), 113–132.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/15434303.2011.642041"
+        },
+        {
+          "cite": "Inbar-Lourie, O. (2008). Constructing a language assessment knowledge base: A focus on language assessment courses. Language Testing, 25(3), 385–402.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0265532208090158"
+        },
+        {
+          "cite": "Taylor, L. (2013). Communicating the theory, practice and principles of language testing to test stakeholders: Some reflections. Language Testing, 30(3), 403–412.",
+          "year": 2013,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0265532213480338"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "test-fairness-and-bias",
+        "standardized-proficiency-tests",
+        "standard-setting-and-cut-scores",
+        "washback"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "critical-language-testing",
+      "strand": "assessment",
+      "title": "Critical Language Testing",
+      "tier": "extended",
+      "order": 25,
+      "gist": "Critical language testing treats tests as instruments of power, asking whose knowledge they reward, whom they keep out, and how institutions use them to make policy.",
+      "explain": [
+        "Traditional testing research asks whether a test measures well. Critical language testing, a term associated with Elana Shohamy, also asks what the test does in the world. Tests are powerful because their results are trusted and their consequences are large: admission, graduation, a job, a visa. That power lets institutions set policy quietly through tests, defining what counts as knowing a language without public debate.",
+        "Shohamy showed how tests shape what gets taught and how test takers come to accept a test's definition of their ability. Tim McNamara drew attention to tests used as shibboleths, gatekeeping devices whose real purpose is to include or exclude. A famous historical case is the dictation test once used to restrict immigration to Australia: officers could choose the language, so an unwanted applicant could be made to fail.",
+        "Today the same questions are asked of language requirements for citizenship and residence in many countries, and of English tests for university admission. Critical testers do not usually call for abolishing tests. They ask for transparency, for test takers' voices to be heard, and for social consequences to count as part of a test's validity, a view supported by Samuel Messick's work and still disputed by some measurement specialists."
+      ],
+      "example": "A country introduces a language test for long-term residence, pitched at a writing level that many working immigrants who use the language daily cannot reach. A critical analysis would ask what the level is based on, who set it, whether the emphasis on writing matches what residents actually need, which groups fail most often, and whether the test's real function is to measure language or to reduce the number of successful applicants.",
+      "whyItMatters": "Second Language Studies students meet these questions in courses on testing, policy and society, and some will work in admissions, immigrant services or testing companies. The idea also helps you talk honestly with an international student who feels that a single score has defined them.",
+      "sayIt": "Tests aren't just measuring tools. They're also used to decide who gets in, and it's fair to ask whether a particular test does that job justly. Asking that is part of the field, not a complaint.",
+      "misconceptions": [
+        {
+          "myth": "Critical language testing wants to get rid of language tests.",
+          "reality": "Most critical testers accept that decisions need evidence. They ask for tests that are transparent, accountable to the people they affect, and judged partly by their consequences."
+        }
+      ],
+      "terms": [
+        {
+          "term": "gatekeeping",
+          "def": "The use of a test to control access to a valued opportunity, such as a university place, a job or residence."
+        },
+        {
+          "term": "shibboleth",
+          "def": "A test or marker used to tell insiders from outsiders, so that it includes or excludes people whatever it claims to measure."
+        },
+        {
+          "term": "consequential validity",
+          "def": "The view that the social consequences of using a test belong in the evaluation of its validity."
+        }
+      ],
+      "people": [
+        "Elana Shohamy",
+        "Tim McNamara"
+      ],
+      "sources": [
+        {
+          "cite": "Shohamy, E. (1998). Critical language testing and beyond. Studies in Educational Evaluation, 24(4), 331–345.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s0191-491x(98)00020-0"
+        },
+        {
+          "cite": "Shohamy, E. (2001). The power of tests: A critical perspective on the uses of language tests. Longman.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "McNamara, T., & Roever, C. (2006). Language testing: The social dimension. Blackwell.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "washback",
+        "test-fairness-and-bias"
+      ],
+      "related": [
+        "validity",
+        "language-policy-planning",
+        "critical-applied-linguistics",
+        "standardized-proficiency-tests"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "multilingual-assessment",
+      "strand": "assessment",
+      "title": "Multilingual and Translanguaging Approaches to Assessment",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Most tests measure one language at a time against a monolingual standard; multilingual assessment asks how tests could let people use their whole repertoire, and what that changes.",
+      "explain": [
+        "A bilingual child who understands a science text in English, and explains it best by mixing English and Spanish, will usually be tested in English only and compared with children who speak only English. Critics argue that this captures less than the child knows. Elana Shohamy argued in 2011 that if multilingual competence is what people actually use, tests built on one language at a time underrepresent it.",
+        "Proposals vary. Some tests give instructions or glossaries in the home language while still scoring the target language. Some allow answers in any language when the goal is content knowledge, as in math or science. Others, drawing on translanguaging theory, design tasks where moving between languages is itself the skill, such as reading sources in one language and summarizing them in another. Jasone Cenoz and Durk Gorter have argued for this kind of holistic assessment in multilingual schools.",
+        "The hard question is the construct. If a test of academic English lets students answer in Korean, it is no longer a test of academic English. Supporters reply that the decision being made should define the construct: a university teaching in English needs English evidence, but a science teacher needs to know what the student understands. Jamie Schissel's work on the social consequences of testing language-minoritized bilinguals in the United States presses the same point. This remains one of the live debates in language testing."
+      ],
+      "example": "A middle school science test for recently arrived students from Mexico prints English and Spanish versions on facing pages, and students may answer in either language or both. One student reads the English question, checks a word in the Spanish version, and writes an accurate explanation of photosynthesis in Spanish with English technical terms. The test now shows her science knowledge, which an English-only version would have hidden.",
+      "whyItMatters": "Students in the department often study translanguaging and multilingual education, and this is where those ideas meet the realities of scores, placement and accountability. It also helps you explain why English learners' results in content subjects can understate what they know.",
+      "sayIt": "Most tests pretend people only have one language. Researchers are working on tests that let multilingual people show everything they know. The tricky part is deciding when using another language helps the measurement and when it changes what's being measured.",
+      "misconceptions": [
+        {
+          "myth": "Letting test takers use their other languages always makes a test less valid.",
+          "reality": "It depends on the construct. For a test of English writing it would. For a test of science understanding, allowing the home language can remove irrelevant difficulty and make the score more valid."
+        }
+      ],
+      "terms": [
+        {
+          "term": "linguistic repertoire",
+          "def": "The whole set of languages, varieties and styles a person can draw on, treated as one resource rather than separate boxes."
+        },
+        {
+          "term": "construct-irrelevant variance",
+          "def": "Score differences caused by something the test is not meant to measure, such as the English reading load on a math test."
+        },
+        {
+          "term": "translanguaging",
+          "def": "Using one's full linguistic repertoire to make meaning, without keeping named languages strictly apart."
+        }
+      ],
+      "people": [
+        "Elana Shohamy",
+        "Jasone Cenoz",
+        "Durk Gorter",
+        "Jamie Schissel"
+      ],
+      "sources": [
+        {
+          "cite": "Shohamy, E. (2011). Assessing multilingual competencies: Adopting construct valid assessment policies. The Modern Language Journal, 95(3), 418–429.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2011.01210.x"
+        },
+        {
+          "cite": "Gorter, D., & Cenoz, J. (2017). Language education policy and multilingual assessment. Language and Education, 31(3), 231–248.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/09500782.2016.1261892"
+        },
+        {
+          "cite": "García, O., & Li Wei. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.",
+          "year": 2014,
+          "kind": "book"
+        },
+        {
+          "cite": "Schissel, J. L. (2019). Social consequences of testing for language-minoritized bilinguals in the United States. Multilingual Matters.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/schiss2708"
+        }
+      ],
+      "prereqs": [
+        "construct-definition",
+        "test-fairness-and-bias"
+      ],
+      "related": [
+        "translanguaging",
+        "monolingual-bias-multicompetence",
+        "english-learner-labels",
+        "validity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "student-learning-outcomes-assessment",
+      "strand": "assessment",
+      "title": "Student Learning Outcomes Assessment",
+      "tier": "extended",
+      "order": 28,
+      "gist": "Outcomes assessment states what a program's graduates should know and be able to do, gathers evidence of whether they can, and uses the results to improve the curriculum.",
+      "explain": [
+        "Student learning outcomes, often shortened to SLOs, are statements such as 'Graduates can design a small study of language learning' or 'Graduates can analyze a stretch of classroom talk.' Outcomes assessment is the cycle built around them: state the outcomes, map where courses teach them, collect evidence from student work, interpret it together as a faculty, and change something in response. Then do it again.",
+        "In the United States, accreditors expect colleges to assess student learning, usually program by program, and to show how they used the results. That pressure can produce box-ticking reports nobody reads. John Norris, writing about college foreign language programs, argued that assessment is worth doing only when it is built around real decisions faculty want to make, and that usefulness, not compliance, is the right test of it.",
+        "Good outcomes assessment uses direct evidence, such as capstone projects or portfolios scored with a shared rubric, alongside indirect evidence such as surveys and exit interviews. It is about the program, not individual grades: a student can earn an A while the program learns that few students meet a particular outcome. The aim is to improve the curriculum, not to judge individual teachers."
+      ],
+      "example": "A BA program's outcome says graduates can read and critique a research article. Faculty collect twenty senior capstone papers and score them with a four-level rubric. Most students summarize studies well, but few comment on sample size or design. The faculty add a short article-critique assignment to a required methods course, then score a new set of capstones two years later to see whether it helped.",
+      "whyItMatters": "Advisors and coordinators often run or feed the program's assessment cycle: collecting capstones, scheduling exit surveys, drafting the annual report. Understanding the purpose turns it from paperwork into a way to show students and administrators what the degree actually delivers.",
+      "sayIt": "These outcomes are the department's promises about what you'll be able to do when you graduate. When we ask for your capstone or a survey, we're checking whether we kept those promises, not grading you again.",
+      "misconceptions": [
+        {
+          "myth": "Outcomes assessment is just course grades added up.",
+          "reality": "Grades mix many things and vary across instructors. Outcomes assessment looks across students at specific abilities with shared criteria, so the program can see which outcomes it is and is not achieving."
+        }
+      ],
+      "terms": [
+        {
+          "term": "student learning outcome (SLO)",
+          "def": "A statement of what students should know or be able to do at the end of a course or program."
+        },
+        {
+          "term": "direct evidence",
+          "def": "Actual student work, such as a capstone paper or recorded presentation, scored against criteria."
+        },
+        {
+          "term": "indirect evidence",
+          "def": "Reports about learning, such as surveys or exit interviews, rather than the learning itself."
+        },
+        {
+          "term": "curriculum map",
+          "def": "A chart showing which courses introduce, practice and assess each program outcome."
+        }
+      ],
+      "people": [
+        "John Norris"
+      ],
+      "sources": [
+        {
+          "cite": "Norris, J. M. (2006). The why (and how) of assessing student learning outcomes in college foreign language programs. The Modern Language Journal, 90(4), 576–583.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2006.00466_2.x"
+        },
+        {
+          "cite": "Suskie, L. (2018). Assessing student learning: A common sense guide (3rd ed.). Jossey-Bass.",
+          "year": 2018,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "program-evaluation"
+      ],
+      "related": [
+        "language-curriculum-development",
+        "rubrics-holistic-vs-analytic",
+        "alternative-assessment",
+        "needs-analysis"
+      ],
+      "hawaii": "John Norris, who writes on outcomes assessment in college language programs, is listed among the notable PhD alumni (2004) of the Department of Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "standard-setting-and-cut-scores--1",
+      "concept": "standard-setting-and-cut-scores",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student scored one point below the placement cut and asks whether the test 'proved' she needs the ESL course. Drawing on standard setting, how would you answer?",
+      "answer": "The cut was set by judges deciding where 'ready' begins, not found in the data. Her score is evidence, and it carries measurement error, so being one point below means she is a borderline case on the side the program chose to support. She can ask how the cut was set or whether there is an appeal.",
+      "points": [
+        "A cut score is a documented judgment, not a natural fact",
+        "Scores near the cut are the least certain",
+        "The program should be able to explain how the cut was set"
+      ]
+    },
+    {
+      "id": "standard-setting-and-cut-scores--2",
+      "concept": "standard-setting-and-cut-scores",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the steps of an Angoff standard-setting study in order.",
+      "sequence": [
+        "Panelists agree on what a minimally competent candidate looks like",
+        "Each panelist estimates, item by item, that candidate's chance of answering correctly",
+        "Each panelist's estimates are summed into a recommended cut",
+        "Recommendations are averaged, impact data reviewed and the cut documented"
+      ],
+      "why": "The borderline candidate has to be defined first, because every item judgment is made with that person in mind. Summing and averaging come next, and documentation closes the process because it is what makes the cut defensible."
+    },
+    {
+      "id": "standard-setting-and-cut-scores--3",
+      "concept": "standard-setting-and-cut-scores",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program sets its placement cut at 60 'because that's what we've always used', with no record of how it was chosen. A student appeals. What is the weakest point in the program's position?",
+      "choices": [
+        "The test probably has too few items to be reliable",
+        "The cut should have been a norm-referenced percentile",
+        "No documented process shows the cut is a defensible judgment",
+        "Cut scores must always be set with item response theory"
+      ],
+      "answer": 2,
+      "why": "Since a cut is a judgment, its defense is the documented process behind it, and here there is none. The other choices sound technical but are not requirements: reliability is a separate issue, criterion decisions do not need percentiles, and many methods work without item response theory."
+    },
+    {
+      "id": "standard-setting-and-cut-scores--4",
+      "concept": "standard-setting-and-cut-scores",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Different standard-setting methods applied to the same test reliably produce the same cut score.",
+      "answer": false,
+      "why": "Different methods can give noticeably different cuts. That is one reason the choice of method, and not just the result, has to be justified."
+    },
+    {
+      "id": "alternative-assessment--1",
+      "concept": "alternative-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says peer review in her writing class is pointless because 'classmates aren't teachers.' How would you explain what peer and self-assessment are for, and what makes them trustworthy?",
+      "answer": "They involve learners in judging work, which builds the self-monitoring they need beyond class, and they add evidence of growth over time. They become trustworthy when they use clear, concrete criteria, when students are trained to use them, and when any grade still rests on consistent rating against a rubric.",
+      "points": [
+        "Builds learners' ability to judge their own work",
+        "Shows growth over time rather than one snapshot",
+        "Needs clear criteria and training to be reliable"
+      ]
+    },
+    {
+      "id": "alternative-assessment--2",
+      "concept": "alternative-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two teachers grade the same set of student portfolios and their grades differ widely. Which response best reflects the field's view of alternative assessment?",
+      "choices": [
+        "Accept the gap, since portfolios are meant to be subjective",
+        "Agree on clear criteria, train raters, then recheck agreement",
+        "Replace the portfolios with a timed multiple-choice test",
+        "Let each student keep whichever teacher's grade is higher"
+      ],
+      "answer": 1,
+      "why": "Brown and Hudson's point is that alternatives in assessment must meet the same standards as other tests, so low agreement is a problem to fix with criteria and training. Accepting it treats portfolios as exempt, and abandoning them throws away their real strengths."
+    },
+    {
+      "id": "alternative-assessment--3",
+      "concept": "alternative-assessment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Brown and Hudson argued that alternatives in assessment should be held to the same standards of reliability and validity as conventional tests.",
+      "answer": true,
+      "why": "That was the heart of their argument, and why they preferred 'alternatives in assessment' to 'alternative assessment', which can sound like a separate world with its own looser rules."
+    },
+    {
+      "id": "alternative-assessment--4",
+      "concept": "alternative-assessment",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each classroom practice to the form of assessment it represents.",
+      "pairs": [
+        [
+          "A term's drafts and revisions collected with a reflection",
+          "Portfolio"
+        ],
+        [
+          "A learner rates her own speaking against can-do statements",
+          "Self-assessment"
+        ],
+        [
+          "Classmates comment on each other's essays with a checklist",
+          "Peer assessment"
+        ],
+        [
+          "A one-on-one talk between teacher and student about the work",
+          "Conference"
+        ]
+      ],
+      "why": "Self- and peer assessment differ in who judges: the learner herself or her classmates. A portfolio is a collection over time, and a conference is a conversation about the work."
+    },
+    {
+      "id": "dynamic-assessment--1",
+      "concept": "dynamic-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why, in dynamic assessment, two learners who make the same error might receive very different results.",
+      "answer": "The result is how much and what kind of help each learner needs to correct the error. One who fixes it after a vague hint is close to using the form independently; one who needs an explicit explanation is further away. A conventional test would score them the same.",
+      "points": [
+        "Help is given in graduated steps during the assessment",
+        "The amount of help needed is the result",
+        "It shows readiness to learn, the zone of proximal development"
+      ]
+    },
+    {
+      "id": "dynamic-assessment--2",
+      "concept": "dynamic-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher scripts five hints in advance, from 'Check that sentence again' to giving the correct form, and records which hint each student needed. What kind of assessment is this?",
+      "choices": [
+        "A norm-referenced placement test",
+        "Interactionist dynamic assessment",
+        "Peer assessment with a checklist",
+        "Interventionist dynamic assessment"
+      ],
+      "answer": 3,
+      "why": "Scripted, graduated hints that can be scored make this interventionist dynamic assessment. The trap is interactionist dynamic assessment, where the mediator responds freely instead of following a fixed sequence."
+    },
+    {
+      "id": "dynamic-assessment--3",
+      "concept": "dynamic-assessment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In dynamic assessment, the amount of help a learner needs before succeeding is treated as part of the result.",
+      "answer": true,
+      "why": "Someone used to conventional tests may assume help spoils the score. In dynamic assessment, responsiveness to help is exactly what is being measured."
+    },
+    {
+      "id": "dynamic-assessment--4",
+      "concept": "dynamic-assessment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Dynamic assessment is built on Vygotsky's idea of the zone of ___ development.",
+      "answers": [
+        "proximal"
+      ],
+      "why": "The zone of proximal development is the gap between what a learner can do alone and with help. Dynamic assessment is designed to locate it."
+    },
+    {
+      "id": "dynamic-assessment--5",
+      "concept": "dynamic-assessment",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What is the main practical criticism of dynamic assessment?",
+      "choices": [
+        "One-on-one mediation is slow, and results are hard to compare",
+        "It measures memorized grammar rules rather than communication",
+        "It relies on machine scoring that learners cannot question",
+        "It is too similar to standardized tests to add any insight"
+      ],
+      "answer": 0,
+      "why": "Mediation takes time, and learners who got different help are hard to rank on one scale. The other choices misdescribe the approach, which is human, interactive and deliberately unlike a standardized test."
+    },
+    {
+      "id": "language-assessment-literacy--1",
+      "concept": "language-assessment-literacy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does an admissions officer need a different kind of assessment literacy from a test developer? Give an example of what each needs.",
+      "answer": "Each makes different decisions with tests. A developer needs deep technical knowledge, such as statistics for checking reliability and item quality. An admissions officer needs to interpret scores: what a difference of a few points means, whether two tests are really equivalent, and whether a minimum fits the program's demands.",
+      "points": [
+        "Different stakeholders need different profiles",
+        "Developers need technical and statistical depth",
+        "Test users need sound interpretation and awareness of misuse"
+      ]
+    },
+    {
+      "id": "language-assessment-literacy--2",
+      "concept": "language-assessment-literacy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A department converts Test A scores to Test B scores with a table found online and uses it to waive a language requirement. Which question shows the strongest assessment literacy?",
+      "choices": [
+        "Which of the two tests is more popular with students?",
+        "Should we simply raise the minimum to be extra safe?",
+        "Were the two score scales ever linked in a real study?",
+        "Do both of the tests use multiple-choice questions?"
+      ],
+      "answer": 2,
+      "why": "Equivalence has to be established empirically; numbers that look similar may mean different things. Raising the minimum without evidence just moves the problem, and popularity or item format says nothing about whether scores correspond."
+    },
+    {
+      "id": "language-assessment-literacy--3",
+      "concept": "language-assessment-literacy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Assessment literacy matters mainly for the people who design and write tests.",
+      "answer": false,
+      "why": "Anyone who uses scores to make decisions needs some of it. Misuse often begins with test users, such as institutions applying a score to a purpose it was never designed for."
+    },
+    {
+      "id": "language-assessment-literacy--4",
+      "concept": "language-assessment-literacy",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the dimension of assessment literacy it belongs to.",
+      "pairs": [
+        [
+          "Writing a fair quiz and reading a score report",
+          "Practical skills"
+        ],
+        [
+          "Understanding reliability and what a score can mean",
+          "Concepts"
+        ],
+        [
+          "Weighing fairness and the consequences of test use",
+          "Principles"
+        ]
+      ],
+      "why": "Skills are what you can do, concepts are what you understand, and principles are the values that guide how tests should be used. Fairness can sound like a concept, but it is about how tests ought to be used, which makes it a principle."
+    },
+    {
+      "id": "critical-language-testing--1",
+      "concept": "critical-language-testing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What questions would a critical language tester ask about a university's English admission requirement that a reliability study would not?",
+      "answer": "Who set the requirement and on what basis, whose English it treats as the standard, which groups are kept out by it and whether that is justified, whether it matches what students actually need, and what effects it has on test takers and teaching.",
+      "points": [
+        "Tests are instruments of power, not just measures",
+        "Ask who is included or excluded and why",
+        "Social consequences count in judging the test"
+      ]
+    },
+    {
+      "id": "critical-language-testing--2",
+      "concept": "critical-language-testing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An immigration officer chooses the language of a dictation test for each applicant, and unwanted applicants receive a language they do not know. Which concept best describes this test?",
+      "choices": [
+        "A diagnostic test of learners' weaknesses",
+        "A shibboleth used to exclude people",
+        "Positive washback on language teaching",
+        "A criterion-referenced proficiency measure"
+      ],
+      "answer": 1,
+      "why": "The test's real function is exclusion, not measurement, which is McNamara's sense of a shibboleth. It may look like a proficiency measure, but no meaningful criterion is being applied when the officer picks the language to guarantee failure."
+    },
+    {
+      "id": "critical-language-testing--3",
+      "concept": "critical-language-testing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Critical language testing generally calls for abolishing high-stakes language tests.",
+      "answer": false,
+      "why": "Most critical testers accept that decisions need evidence. They call for transparency, accountability and attention to consequences, not abolition."
+    },
+    {
+      "id": "critical-language-testing--4",
+      "concept": "critical-language-testing",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Critical testers often argue that the social consequences of using a test should count as part of its validity.",
+      "answer": true,
+      "why": "This view draws on Samuel Messick's work. It is still disputed by some measurement specialists, who prefer to keep consequences separate from validity."
+    },
+    {
+      "id": "critical-language-testing--5",
+      "concept": "critical-language-testing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a test decides who may enter a university, a profession or a country, it is performing a ___ function.",
+      "answers": [
+        "gatekeeping",
+        "gate-keeping"
+      ],
+      "why": "Gatekeeping is the use of a test to control access to an opportunity. Critical language testing asks whether that control is fair and transparent."
+    },
+    {
+      "id": "multilingual-assessment--1",
+      "concept": "multilingual-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says allowing students to answer in their home language 'makes the test meaningless.' When is she right, and when is she wrong?",
+      "answer": "She is right when the construct is ability in a particular language, such as academic English writing; answers in another language would not show it. She is wrong when the construct is content knowledge, such as science, where the home language can remove irrelevant difficulty and make the score more valid.",
+      "points": [
+        "The construct decides what language use is legitimate",
+        "Language tests need evidence in the target language",
+        "Content tests can become more valid with home-language access"
+      ]
+    },
+    {
+      "id": "multilingual-assessment--2",
+      "concept": "multilingual-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A state math test for English learners keeps the math identical but adds a side-by-side Spanish version of each word problem. What is the main validity argument for doing this?",
+      "choices": [
+        "It removes English reading difficulty the test is not meant to measure",
+        "It makes the test easier so that more students reach a passing score",
+        "It turns the math test into a measure of Spanish proficiency instead",
+        "It ensures every student is compared against monolingual English speakers"
+      ],
+      "answer": 0,
+      "why": "English reading load on a math test is construct-irrelevant variance, so reducing it makes the score a better measure of math. The trap is thinking it simply makes the test easier; the math demands are unchanged."
+    },
+    {
+      "id": "multilingual-assessment--3",
+      "concept": "multilingual-assessment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "On a test of science knowledge, letting multilingual students use their home language can make the score more valid, not less.",
+      "answer": true,
+      "why": "It sounds like cheating, but the construct is science, not English. Home-language access removes construct-irrelevant difficulty. On a test of English itself, the answer would be different."
+    },
+    {
+      "id": "multilingual-assessment--4",
+      "concept": "multilingual-assessment",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "If a science test is hard for English learners mainly because of its English reading load, that extra difficulty is called construct-___ variance.",
+      "answers": [
+        "irrelevant"
+      ],
+      "why": "It is variance caused by something outside the construct being measured. Removing it is the strongest argument for home-language support on content tests."
+    },
+    {
+      "id": "student-learning-outcomes-assessment--1",
+      "concept": "student-learning-outcomes-assessment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A faculty member says the annual outcomes report is pointless paperwork. Drawing on outcomes assessment, what would make the process worth doing?",
+      "answer": "Design it around decisions the faculty actually want to make, use direct evidence such as capstones scored with a shared rubric, discuss the results together, and change the curriculum in response, then check whether the change worked. Usefulness, not compliance, is the point.",
+      "points": [
+        "Tie assessment to real curriculum decisions",
+        "Use direct evidence with shared criteria",
+        "Close the loop by acting on results and reassessing"
+      ]
+    },
+    {
+      "id": "student-learning-outcomes-assessment--2",
+      "concept": "student-learning-outcomes-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Every student in a seminar earned an A or B, yet scoring their capstones with the program rubric shows few can critique research design. What does this most likely mean?",
+      "choices": [
+        "The rubric is invalid because it disagrees with grades",
+        "The instructor graded too leniently and needs review",
+        "Grades and outcomes differ; the curriculum needs attention",
+        "The students must retake the seminar to graduate"
+      ],
+      "answer": 2,
+      "why": "Grades combine many things, while outcomes assessment looks at one ability across students. The finding is about the program, not a reason to punish an instructor or students."
+    },
+    {
+      "id": "student-learning-outcomes-assessment--3",
+      "concept": "student-learning-outcomes-assessment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "An exit survey asking graduates how well they think they learned to write research papers is direct evidence of that outcome.",
+      "answer": false,
+      "why": "Surveys report perceptions of learning, which makes them indirect evidence. Direct evidence would be the research papers themselves, scored against criteria."
+    },
+    {
+      "id": "student-learning-outcomes-assessment--4",
+      "concept": "student-learning-outcomes-assessment",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the outcomes assessment cycle in order.",
+      "sequence": [
+        "State the learning outcomes",
+        "Map where courses teach them",
+        "Collect evidence from student work",
+        "Interpret the results as a faculty",
+        "Change the curriculum and assess again"
+      ],
+      "why": "You cannot collect evidence until you know what you are looking for and where it is taught, and the cycle only pays off when results lead to change and a fresh check."
+    }
+  ]
+}

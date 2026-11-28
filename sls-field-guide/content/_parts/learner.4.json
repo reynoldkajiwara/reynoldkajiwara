@@ -1,0 +1,788 @@
+{
+  "concepts": [
+    {
+      "id": "learner-beliefs-mindsets",
+      "strand": "learner",
+      "title": "Learner Beliefs, Self-Efficacy and Language Mindsets",
+      "tier": "extended",
+      "order": 17,
+      "gist": "What learners believe about how languages are learned, about their own chances, and about whether ability can grow shapes how hard they try and how they handle failure.",
+      "explain": [
+        "Every learner arrives with a theory. Some believe a language is mostly vocabulary, that you must never speak until you are correct, or that a few years is enough for fluency. Elaine Horwitz built a questionnaire, the Beliefs About Language Learning Inventory (BALLI), to map these assumptions, and found that many students held unrealistic ones that could lead to frustration when progress felt slow.",
+        "Two related beliefs get special attention. Self-efficacy, Albert Bandura's term, is a person's confidence that they can succeed at a specific task, such as giving a short talk in Spanish. Mindset, from Carol Dweck's work, is whether you see ability as fixed or as something that grows with effort. Language researchers such as Nigel Mantou Lou and Kimberly Noels have studied language mindsets, including the common belief that some people simply have a gift for languages.",
+        "The evidence is real but modest. Higher self-efficacy and a growth view tend to go with more persistence and less anxiety after mistakes. In general education, two large meta-analyses by Victoria Sisk and colleagues found that mindset interventions have small average effects on grades, and researchers still debate whether some groups of students benefit more. So beliefs are best seen as one strand among many, and they can change with experience rather than being fixed traits."
+      ],
+      "example": "Two first-year students both get a C on their first Japanese quiz. One decides, \"I'm just not a language person,\" and drops the course. The other thinks, \"I haven't learned the kana well enough yet,\" and starts daily flashcards. Same grade, same class. What differed was the explanation each gave for the result, and that explanation drove what they did next.",
+      "whyItMatters": "Advisors hear beliefs constantly: \"I'm bad at languages,\" \"I'll be fluent after one semester abroad.\" Naming and gently correcting these can change whether a student persists. It also helps you read a sudden drop or withdrawal as possibly a belief problem, not only an ability problem.",
+      "sayIt": "Almost nobody is simply a language person or not. Progress comes from practice and good strategies, and early struggles are normal. Let's talk about what you're doing, not what you were born with.",
+      "misconceptions": [
+        {
+          "myth": "Some people are born good at languages and the rest will never get far.",
+          "reality": "Aptitude differences are real, but they are not destiny. Effort, time, strategy and opportunity matter a great deal, and believing ability is fixed can itself make learners give up sooner."
+        },
+        {
+          "myth": "Teaching students a growth mindset reliably transforms their grades.",
+          "reality": "Meta-analyses find small average effects of mindset interventions on grades, with debate about which students benefit. Beliefs matter, but they work alongside good teaching, support and real practice, not in place of them."
+        }
+      ],
+      "terms": [
+        {
+          "term": "self-efficacy",
+          "def": "A person's confidence that they can successfully carry out a particular task or reach a particular goal."
+        },
+        {
+          "term": "growth mindset",
+          "def": "The belief that ability can be developed through effort and good strategies, as opposed to a fixed mindset, which sees it as set."
+        },
+        {
+          "term": "BALLI",
+          "def": "The Beliefs About Language Learning Inventory, a questionnaire developed by Elaine Horwitz to survey learners' assumptions about language learning."
+        }
+      ],
+      "people": [
+        "Elaine Horwitz",
+        "Albert Bandura",
+        "Carol Dweck",
+        "Nigel Mantou Lou",
+        "Kimberly Noels"
+      ],
+      "sources": [
+        {
+          "cite": "Horwitz, E. K. (1988). The beliefs about language learning of beginning university foreign language students. The Modern Language Journal, 72(3), 283–294.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1988.tb04190.x"
+        },
+        {
+          "cite": "Mercer, S., & Ryan, S. (2010). A mindset for EFL: Learners' beliefs about the role of natural talent. ELT Journal, 64(4), 436–444.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/ccp083"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315779553"
+        },
+        {
+          "cite": "Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., & Macnamara, B. N. (2018). To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. Psychological Science, 29(4), 549–571.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0956797617739704"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "foreign-language-anxiety",
+        "language-aptitude",
+        "l2-motivational-self-system",
+        "learner-agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "personality-l2",
+      "strand": "learner",
+      "title": "Personality and Language Learning",
+      "tier": "extended",
+      "order": 18,
+      "gist": "Personality traits like extraversion have weaker, less consistent links to language success than people assume, and matter mostly for fluent speaking and willingness to talk.",
+      "explain": [
+        "It seems obvious that outgoing people learn languages faster: they talk more, so they practice more. Researchers have tested this using standard personality measures, especially extraversion (being sociable and energized by others) and openness to experience. The results are much less tidy than the intuition. Links between personality and overall test scores or grades are usually weak and vary from study to study.",
+        "Where personality does show up is in speech. Jean-Marc Dewaele and Adrian Furnham reviewed the research and argued that extraversion was an unloved variable, unfairly dismissed because researchers had looked in the wrong place. Extraverts tend to be more fluent in spontaneous talk, especially under pressure, while introverts are not at a disadvantage on careful written work and may do better on some of it. So a trait can help one skill and not another.",
+        "Many researchers now treat personality as one influence that interacts with situation, anxiety and willingness to communicate, rather than as a direct cause of success. Quiet learners are not doomed, and talkative ones are not guaranteed accuracy."
+      ],
+      "example": "In a Korean conversation class, Marco jumps into every discussion and keeps talking even when he is unsure of a word. His classmate Aiko speaks less but writes careful, accurate essays. On a timed oral interview Marco sounds more fluent; on the written final, Aiko scores higher. Neither is the better language learner overall. Their personalities shape which skills look strongest and how they practice.",
+      "whyItMatters": "Students often worry that being shy means they cannot learn a language, and instructors sometimes read quietness as low ability. Knowing the evidence lets you reassure introverted students and suggest low-pressure speaking practice, rather than steering them away from language study.",
+      "sayIt": "Being quiet doesn't make you a worse language learner. Outgoing people often sound fluent sooner, but introverts do well too, especially in reading and writing. You just may want to find comfortable ways to get speaking practice.",
+      "misconceptions": [
+        {
+          "myth": "Extraverts are simply better language learners.",
+          "reality": "The research finds weak and inconsistent links with overall achievement. Extraversion helps most with fluent, spontaneous speaking, and its benefits can depend on the situation."
+        }
+      ],
+      "terms": [
+        {
+          "term": "extraversion",
+          "def": "A personality trait marked by sociability, talkativeness and being energized by other people; its opposite is introversion."
+        },
+        {
+          "term": "openness to experience",
+          "def": "A personality trait involving curiosity, imagination and willingness to try new things."
+        }
+      ],
+      "people": [
+        "Jean-Marc Dewaele",
+        "Adrian Furnham"
+      ],
+      "sources": [
+        {
+          "cite": "Dewaele, J.-M., & Furnham, A. (1999). Extraversion: The unloved variable in applied linguistic research. Language Learning, 49(3), 509–544.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00098"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ryan, S. (2015). The psychology of the language learner revisited. Routledge.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315779553"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "willingness-to-communicate",
+        "foreign-language-anxiety",
+        "learning-styles-critique",
+        "teaching-speaking-caf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "imagined-communities",
+      "strand": "learner",
+      "title": "Imagined Communities and Imagined Identities",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Learners invest in a language for the communities they hope to belong to in the future, and a class that ignores those hopes can lose even committed students.",
+      "explain": [
+        "Benedict Anderson coined \"imagined communities\" to describe nations: groups too large for members to meet, held together by a shared sense of belonging. Bonny Norton borrowed the term for language learning. A learner's real target is often not the classroom in front of them but a community they picture joining: engineers, nurses, a family abroad, a professional world they left behind.",
+        "These imagined communities carry imagined identities, the person the learner hopes to become. Norton showed that when a teacher or course failed to recognize that future, learners could stop participating, even though they were highly motivated. Yasuko Kanno and Norton later brought together studies extending the idea to schooling, and Kanno showed how schools' visions of their students' futures shape what they offer them.",
+        "The idea is part of the identity and investment framework rather than a measurable trait. Its strength is explaining puzzling behavior, such as a dedicated student who suddenly disengages. Its limits are those of qualitative case studies: it is rich in insight but hard to test at scale."
+      ],
+      "example": "In Norton's study of immigrant women in Canada, Katarina had been a teacher in Poland for many years. When her English teacher said her English was not good enough for a computer course she wanted, she felt her professional identity was dismissed, and she never went back to the class. Her investment was in a community of professionals, and the class no longer connected to it.",
+      "whyItMatters": "Asking students who they want to become, and connecting courses to that future, is advising at its best. It also helps you interpret a capable student's withdrawal as a mismatch between a class and their goals, which you can often fix by pointing to a better-fitting course or opportunity.",
+      "sayIt": "Tell me about where you see yourself using this language. If we can connect your classes to that future, studying usually feels a lot more worthwhile.",
+      "misconceptions": [
+        {
+          "myth": "A student who stops participating must not be motivated.",
+          "reality": "Highly motivated learners can withdraw when a class fails to recognize who they are or want to become. Non-participation can be a response to the setting, not a lack of drive."
+        }
+      ],
+      "terms": [
+        {
+          "term": "imagined community",
+          "def": "A group a learner hopes to belong to in the future, which may not be directly accessible to them now."
+        },
+        {
+          "term": "imagined identity",
+          "def": "The future self a learner pictures within an imagined community, which shapes what they invest in learning."
+        },
+        {
+          "term": "non-participation",
+          "def": "Withdrawing from a class or activity, often as a response to feeling one's identity is not recognized."
+        }
+      ],
+      "people": [
+        "Bonny Norton",
+        "Yasuko Kanno",
+        "Benedict Anderson"
+      ],
+      "sources": [
+        {
+          "cite": "Norton, B. (2001). Non-participation, imagined communities and the language classroom. In M. P. Breen (Ed.), Learner contributions to language learning: New directions in research. Longman.",
+          "year": 2001,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Kanno, Y., & Norton, B. (2003). Imagined communities and educational possibilities: Introduction. Journal of Language, Identity, and Education, 2(4), 241–249.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15327701jlie0204_1"
+        },
+        {
+          "cite": "Norton, B. (2013). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783090563"
+        }
+      ],
+      "prereqs": [
+        "identity-investment"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "learner-agency",
+        "needs-analysis",
+        "intersectionality-learner-identities"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "learner-agency",
+      "strand": "learner",
+      "title": "Learner Agency",
+      "tier": "extended",
+      "order": 24,
+      "gist": "Agency is learners' socially shaped capacity to make choices, act and push back in their own learning, treating them as actors rather than bundles of traits.",
+      "explain": [
+        "Much learner research describes people by traits: aptitude scores, anxiety levels, motivation types. Agency shifts the focus to what learners do. Leo van Lier adopted the anthropologist Laura Ahearn's definition of agency as the socioculturally mediated capacity to act: learners choose, take initiative, ask questions, resist and sometimes refuse. Agency is not a fixed quantity a person has but something achieved, or blocked, in particular settings.",
+        "That social side is the key. A student may be bold in a supportive seminar and silent in a class where the teacher mocks errors. Patricia Duff links agency closely to identity and to the power relations around a learner. Sarah Mercer, drawing on complexity thinking associated with Diane Larsen-Freeman, describes it as a dynamic system involving beliefs, emotions, abilities and context together.",
+        "Critics say the term is used so widely that it can become vague. Researchers respond by studying specific acts in specific settings, such as a learner seeking out conversation partners or resisting an assigned role."
+      ],
+      "example": "An international student in an English academic writing class is told to avoid her first language entirely. She quietly keeps drafting ideas in Mandarin, then translates, and her essays improve. Later she asks the instructor whether she can explain this approach in a reflection paper. She is exercising agency: making her own choices about how to learn, and negotiating space for them within the course's rules.",
+      "whyItMatters": "Seeing students as agents changes advising. Instead of asking only what is wrong with a learner, you ask what choices they have, what is limiting them, and what you can open up. It also supports honest conversations about resisting unhelpful situations rather than blaming oneself.",
+      "sayIt": "You have more say in how you learn than it might feel like. Let's look at what's in your control, like who you practice with and how you study, and what's getting in your way.",
+      "misconceptions": [
+        {
+          "myth": "Agency is a personality trait: some students have it and some don't.",
+          "reality": "Agency depends heavily on context. The same learner can act confidently in one setting and feel powerless in another, so settings can be changed to support it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "agency",
+          "def": "A learner's capacity to make choices and take action in their learning, shaped by the social setting around them."
+        },
+        {
+          "term": "resistance",
+          "def": "Learners pushing back against roles, practices or identities imposed on them, one visible form of agency."
+        }
+      ],
+      "people": [
+        "Leo van Lier",
+        "Laura Ahearn",
+        "Patricia Duff",
+        "Diane Larsen-Freeman",
+        "Sarah Mercer"
+      ],
+      "sources": [
+        {
+          "cite": "van Lier, L. (2008). Agency in the classroom. In J. P. Lantolf & M. E. Poehner (Eds.), Sociocultural theory and the teaching of second languages. Equinox.",
+          "year": 2008,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Mercer, S. (2011). Understanding learner agency as a complex dynamic system. System, 39(4), 427–436.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.system.2011.08.001"
+        },
+        {
+          "cite": "Duff, P. A. (2012). Identity, agency, and second language acquisition. In S. M. Gass & A. Mackey (Eds.), The Routledge handbook of second language acquisition. Routledge.",
+          "year": 2012,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "identity-investment",
+        "learner-autonomy-self-regulation"
+      ],
+      "related": [
+        "sociocultural-theory",
+        "complex-dynamic-systems-theory",
+        "imagined-communities",
+        "translanguaging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "intersectionality-learner-identities",
+      "strand": "learner",
+      "title": "Race, Gender, Class and Sexuality in Learning",
+      "tier": "extended",
+      "order": 25,
+      "gist": "Learners' access to speakers, chances to participate and how their language is judged are shaped by overlapping social categories like race, gender, class and sexuality.",
+      "explain": [
+        "Traditional research often treated learners as interchangeable minds. Critical researchers pointed out that learners also have bodies and social positions. Ryuko Kubota has shown how race shapes who is seen as a legitimate English speaker; Aneta Pavlenko has studied gender in bilingual lives; David Block has argued that social class has been neglected in applied linguistics; Cynthia Nelson has examined how sexual identities are silenced or discussed in language classrooms.",
+        "Kimberlé Crenshaw's term intersectionality names the point that these categories combine. A working-class Black woman learning French abroad does not face race, gender and class as separate effects but as one overlapping experience. These positions affect who invites a learner into conversation, whether a host family welcomes them, and how teachers rate their speech.",
+        "This work is mostly qualitative, and some researchers worry about overgeneralizing from small studies. Still, it is now mainstream to ask how social position, and not only individual psychology, shapes learning."
+      ],
+      "example": "Two U.S. students in the same Spanish program spend a semester in Madrid. One, white and male, is regularly drawn into conversation at a local café. The other, an Asian American woman, is repeatedly addressed in English or treated as a tourist, and also deals with unwanted attention on the street. Same program, same effort, very different opportunities to practice.",
+      "whyItMatters": "Program outcomes that look like individual differences can reflect unequal access. Advisors who understand this can prepare students honestly for study abroad, take reports of mistreatment seriously, and avoid blaming students for gaps that come from how they were treated.",
+      "sayIt": "How people treat you because of who you are can change how much practice you get. That's not a failure on your part. Let's plan for it and make sure you have support.",
+      "misconceptions": [
+        {
+          "myth": "Language learning outcomes depend only on aptitude, motivation and effort.",
+          "reality": "Social position shapes access to interaction, classroom participation and how a learner's speech is judged. Equally able and motivated learners can get very different chances to learn."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intersectionality",
+          "def": "Kimberlé Crenshaw's term for how social categories such as race, gender and class combine to create distinct experiences of advantage or disadvantage."
+        },
+        {
+          "term": "legitimate speaker",
+          "def": "Someone others accept as having the right to speak a language and be heard, which can depend on race, accent and other markers."
+        }
+      ],
+      "people": [
+        "Ryuko Kubota",
+        "David Block",
+        "Aneta Pavlenko",
+        "Cynthia Nelson",
+        "Kimberlé Crenshaw"
+      ],
+      "sources": [
+        {
+          "cite": "Crenshaw, K. (1989). Demarginalizing the intersection of race and sex: A Black feminist critique of antidiscrimination doctrine, feminist theory and antiracist politics. University of Chicago Legal Forum, 1989(1), 139–167.",
+          "year": 1989,
+          "kind": "article"
+        },
+        {
+          "cite": "Kubota, R., & Lin, A. (Eds.). (2009). Race, culture, and identities in second language education: Exploring critically engaged practice. Routledge.",
+          "year": 2009,
+          "kind": "book"
+        },
+        {
+          "cite": "Block, D. (2014). Social class in applied linguistics. Routledge.",
+          "year": 2014,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315871141"
+        }
+      ],
+      "prereqs": [
+        "identity-investment"
+      ],
+      "related": [
+        "raciolinguistics",
+        "native-speakerism",
+        "accent-bias-linguistic-discrimination",
+        "study-abroad-outcomes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "study-abroad-outcomes",
+      "strand": "learner",
+      "title": "What Study Abroad Does and Doesn't Do",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Study abroad tends to boost speaking fluency and pragmatic skill more than grammar, and results vary hugely with how much real interaction students get and seek.",
+      "explain": [
+        "Many people assume a semester abroad guarantees fluency. Research since Barbara Freed's edited collection on study abroad has given a more careful picture. Gains tend to be clearest in oral fluency (speaking more smoothly, with fewer pauses), listening, and pragmatics, the social side of language such as how to make requests politely. Grammatical accuracy often improves less than students expect, and sometimes no more than at home.",
+        "The biggest finding is variation. Some students return transformed; others barely improve. Celeste Kinginger's critical review emphasized that outcomes depend on access to local social networks, host family relationships, identity and how learners are treated. Robert DeKeyser has argued that students often arrive without enough grammatical knowledge to make use of the practice they get, so preparation matters.",
+        "Students who spend their time with other English speakers or online with friends at home may gain little. Those who seek out interaction usually gain more."
+      ],
+      "example": "Two juniors spend a semester in Kyoto. One lives in a dorm with other Americans and mostly speaks English. The other joins a university club, volunteers at a festival, and has dinner with her host family every night. On return, both have similar grammar test scores, but the second speaks far more fluidly and knows how to soften requests in Japanese.",
+      "whyItMatters": "Advisors help students choose and prepare for study abroad. Setting realistic expectations, recommending enough coursework beforehand, and encouraging homestays, clubs and service activities can make the difference between a fun trip and a real leap in skill.",
+      "sayIt": "Going abroad helps most when you put yourself in real conversations. Your speaking will likely improve more than your grammar, and what you get out of it depends a lot on who you spend time with.",
+      "misconceptions": [
+        {
+          "myth": "Just being in the country makes you fluent.",
+          "reality": "Gains depend on how much real interaction a student has. Students who stay in English-speaking bubbles can return with little improvement."
+        },
+        {
+          "myth": "Study abroad mainly improves grammar.",
+          "reality": "Gains are typically clearest in fluency, listening and pragmatics. Grammatical accuracy often changes less, and classroom instruction remains important for it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "oral fluency",
+          "def": "The ability to speak smoothly and at a natural pace, with few long pauses or breakdowns."
+        },
+        {
+          "term": "pragmatics",
+          "def": "How language is used appropriately in social context, such as making requests, apologizing or being polite."
+        },
+        {
+          "term": "social network",
+          "def": "The people a learner regularly interacts with, which strongly shapes their opportunities to use the language abroad."
+        }
+      ],
+      "people": [
+        "Barbara Freed",
+        "Celeste Kinginger",
+        "Robert DeKeyser"
+      ],
+      "sources": [
+        {
+          "cite": "Freed, B. F. (Ed.). (1995). Second language acquisition in a study abroad context. John Benjamins.",
+          "year": 1995,
+          "kind": "book"
+        },
+        {
+          "cite": "Kinginger, C. (2009). Language learning and study abroad: A critical reading of research. Palgrave Macmillan.",
+          "year": 2009,
+          "kind": "book"
+        },
+        {
+          "cite": "DeKeyser, R. (2010). Monitoring processes in Spanish as a second language during a study abroad program. Foreign Language Annals, 43(1), 80–92.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1944-9720.2010.01061.x"
+        }
+      ],
+      "prereqs": [
+        "willingness-to-communicate",
+        "identity-investment"
+      ],
+      "related": [
+        "second-foreign-language-contexts",
+        "l2-pragmatics-and-pragmatic-failure",
+        "skill-acquisition-theory",
+        "intersectionality-learner-identities"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "learner-beliefs-mindsets--1",
+      "concept": "learner-beliefs-mindsets",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"I failed my first Korean test, so I guess I'm just not a language person.\" Using ideas about beliefs and mindsets, explain why this matters and how you might respond.",
+      "answer": "The student is expressing a fixed view of ability, which tends to lead to giving up after setbacks. You can reframe the result as a sign of what has not been learned yet, point to specific strategies, and build self-efficacy with small, achievable goals.",
+      "points": [
+        "Identifies a fixed mindset",
+        "Beliefs affect persistence after failure",
+        "Reframes the setback as changeable",
+        "Builds confidence through specific, achievable steps"
+      ]
+    },
+    {
+      "id": "learner-beliefs-mindsets--2",
+      "concept": "learner-beliefs-mindsets",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Self-efficacy",
+          "Confidence that you can succeed at a specific task"
+        ],
+        [
+          "Growth mindset",
+          "Belief that ability develops through effort and strategy"
+        ],
+        [
+          "BALLI",
+          "Questionnaire surveying assumptions about language learning"
+        ]
+      ],
+      "why": "Self-efficacy is about a particular task, mindset is about the nature of ability in general, and the BALLI is Horwitz's tool for mapping learner beliefs."
+    },
+    {
+      "id": "learner-beliefs-mindsets--3",
+      "concept": "learner-beliefs-mindsets",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research shows that brief growth mindset interventions reliably produce large improvements in students' grades.",
+      "answer": false,
+      "why": "Meta-analyses have found the average effect of mindset interventions on grades to be small. Beliefs matter, but they are one influence among many, so a short workshop is no substitute for good teaching and practice."
+    },
+    {
+      "id": "learner-beliefs-mindsets--4",
+      "concept": "learner-beliefs-mindsets",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student is sure she will be fluent in French after one summer course and is upset when she cannot follow a film in August. Which idea best explains her frustration?",
+      "choices": [
+        "Her language aptitude is too low for French",
+        "She held an unrealistic belief about how long learning takes",
+        "Her affective filter blocked all comprehensible input",
+        "She has an introverted personality that limits listening"
+      ],
+      "answer": 1,
+      "why": "Horwitz found many learners hold unrealistic beliefs about how quickly languages are learned, which leads to frustration. Aptitude, the affective filter and personality are real ideas but do not fit the clue: her expectation, not her ability, was the problem."
+    },
+    {
+      "id": "learner-beliefs-mindsets--5",
+      "concept": "learner-beliefs-mindsets",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Albert Bandura's term for a person's confidence in their ability to succeed at a specific task is ___.",
+      "answers": [
+        "self-efficacy",
+        "self efficacy"
+      ],
+      "why": "Self-efficacy is task-specific confidence. It is narrower than general self-esteem and different from mindset, which concerns whether ability can grow."
+    },
+    {
+      "id": "personality-l2--1",
+      "concept": "personality-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A shy student asks whether being introverted means she will struggle in a language major. What does the research on personality suggest you tell her?",
+      "answer": "Links between personality and overall achievement are weak and inconsistent. Extraversion mainly helps spontaneous speaking fluency, while introverts can do as well or better on careful written work. She can succeed, and may simply want comfortable ways to practice speaking.",
+      "points": [
+        "Personality has weak links to overall achievement",
+        "Extraversion mostly helps oral fluency",
+        "Introverts can excel in other skills",
+        "Suggest low-pressure speaking practice"
+      ]
+    },
+    {
+      "id": "personality-l2--2",
+      "concept": "personality-l2",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research consistently shows that extraverts get higher overall grades in language courses than introverts.",
+      "answer": false,
+      "why": "This is the popular belief, but the evidence is weak and inconsistent. Extraversion's clearest link is to fluent spontaneous speech, not overall grades."
+    },
+    {
+      "id": "personality-l2--3",
+      "concept": "personality-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a class, the most outgoing student sounds the most fluent in a timed oral interview but makes many errors in written tests. What best explains this pattern?",
+      "choices": [
+        "Extraversion tends to help spontaneous speaking more than accuracy in writing",
+        "Outgoing learners have higher aptitude, which shows mainly in speaking",
+        "The student has a kinesthetic learning style that suits oral tasks",
+        "High anxiety in writing tests blocks the student's knowledge"
+      ],
+      "answer": 0,
+      "why": "Personality effects show up mainly in oral fluency, so a trait can help one skill and not another. Aptitude is a separate construct, learning styles matching lacks evidence, and nothing in the scenario points to anxiety."
+    },
+    {
+      "id": "personality-l2--4",
+      "concept": "personality-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Dewaele and Furnham called ___ \"the unloved variable\" in applied linguistic research.",
+      "answers": [
+        "extraversion",
+        "extroversion"
+      ],
+      "why": "They argued extraversion had been dismissed because researchers looked at overall test scores rather than at spontaneous speech, where its effects appear."
+    },
+    {
+      "id": "imagined-communities--1",
+      "concept": "imagined-communities",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A motivated adult student, formerly an accountant in her home country, stops coming to an ESL class that focuses on shopping and small talk. How would the idea of imagined communities explain this?",
+      "answer": "Her investment is in a future professional community of accountants. A class that ignores that imagined identity does not connect to why she is learning, so she withdraws. Non-participation reflects a mismatch with the class, not low motivation.",
+      "points": [
+        "Learners invest in communities they hope to join",
+        "Imagined identity as a professional",
+        "The class did not connect to that future",
+        "Withdrawal is a response, not lack of motivation"
+      ]
+    },
+    {
+      "id": "imagined-communities--2",
+      "concept": "imagined-communities",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Where did the term \"imagined communities\" originally come from before Norton applied it to language learning?",
+      "choices": [
+        "Benedict Anderson's work on how nations are held together",
+        "Gardner's research on integrative motivation in Canada",
+        "Dörnyei's model of the ideal L2 self",
+        "Vygotsky's account of learning through social interaction"
+      ],
+      "answer": 0,
+      "why": "Anderson used the term for nations, groups too large to meet in person. The other choices are real neighbouring ideas: integrative motivation and the ideal L2 self both concern future-oriented goals, which is why they are easy to confuse with it."
+    },
+    {
+      "id": "imagined-communities--3",
+      "concept": "imagined-communities",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to Norton, a learner who stops participating in class can still be highly motivated.",
+      "answer": true,
+      "why": "Norton showed that committed learners can withdraw when a class fails to recognize who they are or hope to become. Non-participation is not the same as low motivation."
+    },
+    {
+      "id": "imagined-communities--4",
+      "concept": "imagined-communities",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A pre-nursing student is losing interest in her required Spanish course. What advising step best applies the idea of imagined communities?",
+      "choices": [
+        "Suggest a Spanish course for health professions that connects to her goals",
+        "Tell her to study more hours each week to raise her grades",
+        "Recommend a placement test to check her language aptitude",
+        "Advise her to switch to a language with easier grammar"
+      ],
+      "answer": 0,
+      "why": "Connecting the course to the community she hopes to join, healthcare workers serving Spanish speakers, addresses her investment. More hours, aptitude testing or switching languages ignore why she is learning."
+    },
+    {
+      "id": "learner-agency--1",
+      "concept": "learner-agency",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do researchers describe learner agency as socially shaped rather than as a fixed trait? Give an example.",
+      "answer": "Agency is the capacity to choose and act, but whether a learner can exercise it depends on the setting. A student may ask questions freely in a supportive class and stay silent where errors are mocked. The same person shows different agency in different contexts.",
+      "points": [
+        "Agency is the capacity to make choices and act",
+        "It is achieved or blocked in particular settings",
+        "A concrete example of the same learner in two contexts"
+      ]
+    },
+    {
+      "id": "learner-agency--2",
+      "concept": "learner-agency",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Learner agency is best understood as a stable personality trait that some students have and others lack.",
+      "answer": false,
+      "why": "Researchers such as van Lier and Mercer stress that agency depends on context and changes over time. That is why settings can be designed to support it."
+    },
+    {
+      "id": "learner-agency--3",
+      "concept": "learner-agency",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An exchange student finds his homestay family rarely talks with him, so he joins a hiking club and arranges a weekly language exchange at a café. What does this best illustrate?",
+      "choices": [
+        "Learner agency: choosing actions to create learning opportunities",
+        "Integrative motivation: a wish to become like target-language speakers",
+        "Willingness to communicate: a readiness to start talking",
+        "Aptitude: a natural talent for picking up languages"
+      ],
+      "answer": 0,
+      "why": "He takes action within and against his circumstances to get interaction, which is agency. Motivation and willingness to communicate may be involved, but the scenario centers on choices and actions, not on his goals or readiness."
+    },
+    {
+      "id": "learner-agency--4",
+      "concept": "learner-agency",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Learners pushing back against roles or practices imposed on them is called ___, one visible form of agency.",
+      "answers": [
+        "resistance",
+        "learner resistance"
+      ],
+      "why": "Agency includes not only taking initiative but also refusing or resisting. Resistance can look like misbehavior but may be a learner protecting their identity or way of learning."
+    },
+    {
+      "id": "intersectionality-learner-identities--1",
+      "concept": "intersectionality-learner-identities",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two equally motivated students return from the same study abroad program with very different gains. How might race, gender or class help explain the difference?",
+      "answer": "Social position shapes who invites a learner into conversation, how host families treat them and whether they face harassment or exclusion. One student may have had far more chances to interact. These categories combine, so the gap may reflect unequal access, not individual effort.",
+      "points": [
+        "Social position affects access to interaction",
+        "Treatment by others shapes practice opportunities",
+        "Categories overlap (intersectionality)",
+        "Gaps may reflect access, not effort"
+      ]
+    },
+    {
+      "id": "intersectionality-learner-identities--2",
+      "concept": "intersectionality-learner-identities",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each scholar to the focus they are best known for in this area.",
+      "pairs": [
+        [
+          "Kimberlé Crenshaw",
+          "Coined the term intersectionality"
+        ],
+        [
+          "David Block",
+          "Social class in applied linguistics"
+        ],
+        [
+          "Cynthia Nelson",
+          "Sexual identities in language classrooms"
+        ],
+        [
+          "Ryuko Kubota",
+          "Race in second language education"
+        ]
+      ],
+      "why": "Crenshaw introduced intersectionality in legal scholarship; Block, Nelson and Kubota each brought a different social category into focus in language education."
+    },
+    {
+      "id": "intersectionality-learner-identities--3",
+      "concept": "intersectionality-learner-identities",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Intersectionality means that race, gender and class each have separate effects that can simply be added together.",
+      "answer": false,
+      "why": "The point of intersectionality is that categories combine into distinct experiences. A Black woman's experience is not just race plus gender, but a particular overlapping position."
+    },
+    {
+      "id": "intersectionality-learner-identities--4",
+      "concept": "intersectionality-learner-identities",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A fluent Asian American student keeps being answered in English when she speaks German in Berlin. Which explanation best fits the research in this area?",
+      "choices": [
+        "Assumptions tied to race affect whether she is treated as a legitimate speaker",
+        "Her German accent is too strong for local listeners to understand",
+        "Her willingness to communicate is low, so locals switch for her",
+        "Her pragmatics are off, so listeners switch to be polite"
+      ],
+      "answer": 0,
+      "why": "The scenario says she is fluent, so the switch reflects how others position her, often based on race, not her ability. Accent, low willingness to communicate and pragmatic errors are tempting, but nothing in the clues points to them."
+    },
+    {
+      "id": "study-abroad-outcomes--1",
+      "concept": "study-abroad-outcomes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore expects a semester in Spain to make her grammar perfect. What would you tell her about likely outcomes and how to get the most from the experience?",
+      "answer": "Study abroad typically helps fluency, listening and pragmatics more than grammar. Results vary with how much real interaction she has, so she should seek a homestay, clubs or volunteering, avoid English-speaking bubbles, and take enough coursework beforehand.",
+      "points": [
+        "Gains are strongest in fluency and pragmatics",
+        "Grammar often improves less than expected",
+        "Outcomes depend on real interaction",
+        "Preparation and seeking contact matter"
+      ]
+    },
+    {
+      "id": "study-abroad-outcomes--2",
+      "concept": "study-abroad-outcomes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Simply living in a country where the language is spoken reliably produces large gains for every student.",
+      "answer": false,
+      "why": "Outcomes vary enormously. Students who spend their time with other English speakers can return with little improvement; interaction, not location, drives gains."
+    },
+    {
+      "id": "study-abroad-outcomes--3",
+      "concept": "study-abroad-outcomes",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which area typically shows the clearest gains after a semester abroad?",
+      "choices": [
+        "Oral fluency and pragmatic skills",
+        "Grammatical accuracy in writing",
+        "Explicit knowledge of grammar rules",
+        "Spelling and formal punctuation"
+      ],
+      "answer": 0,
+      "why": "Research since Freed's work finds the strongest gains in fluency, listening and pragmatics. Grammar and other formal accuracy often change less than students expect."
+    },
+    {
+      "id": "study-abroad-outcomes--4",
+      "concept": "study-abroad-outcomes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two students in the same Tokyo program have similar grammar scores on return, but one speaks far more smoothly. What most likely explains the difference?",
+      "choices": [
+        "The fluent student built local social networks and used Japanese daily",
+        "The fluent student was born with higher language aptitude",
+        "The fluent student studied more grammar rules before leaving",
+        "The fluent student took more hours of Japanese classes"
+      ],
+      "answer": 0,
+      "why": "Same program, similar grammar: the difference points to interaction outside class, which drives fluency gains abroad. Aptitude, extra grammar study before leaving and more class hours are tempting, but none of them explains a gap that shows up only in fluency."
+    },
+    {
+      "id": "study-abroad-outcomes--5",
+      "concept": "study-abroad-outcomes",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The social side of language, such as knowing how to make a polite request, is called ___, and it often improves during study abroad.",
+      "answers": [
+        "pragmatics",
+        "pragmatic competence",
+        "pragmatic skills"
+      ],
+      "why": "Pragmatics is about using language appropriately in context. Daily interaction abroad gives learners many chances to observe and practice these social conventions."
+    }
+  ]
+}
