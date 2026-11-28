@@ -394,11 +394,11 @@
       ],
       "tier": "core",
       "order": 25,
-      "gist": "AI chatbots can act as conversation partners, feedback givers, and materials writers, but the evidence so far is short-term and says little about lasting proficiency.",
+      "gist": "AI chatbots can act as conversation partners, feedback givers, and materials writers, but the evidence so far rests mostly on self-reports and says little about lasting proficiency.",
       "explain": [
         "Generative AI means systems that produce new text, speech, or images on request. For language learners, a chatbot offers three things that used to be scarce. It is a conversation partner that never tires or judges. It gives instant feedback on a draft, with explanations on demand. And it writes practice material to order: a dialogue at your level, about your interests, with a quiz attached. Teachers use the same tools to draft texts, questions, and rubrics.",
-        "There are sound reasons to expect benefit. Second language research values interaction, output, and feedback, and many learners get little of each, especially outside class. A patient partner may also ease anxiety about speaking. Lucas Kohnke, Benjamin Luke Moorhouse, and Di Zou set out these uses early, along with the new skills teachers and students need. Even before chatbots, Robert Godwin-Jones framed AI writing assistants as partners, useful only if the learner stays the one doing the thinking.",
-        "The evidence is young. Early studies have mostly been small and short, often measure attitudes or a single revised text, and seldom check whether learners can perform later without the tool. So the open questions are the important ones. Does practice with a chatbot transfer to talking with people? Does AI feedback build skill or just better drafts? Over-reliance is the standing worry, since work the tool does is work the learner did not do. Accuracy and cultural fit are also weaker beyond major languages."
+        "There are sound reasons to expect benefit. Second language research values interaction, output, and feedback, and many learners get little of each, especially outside class. A patient partner may also ease anxiety about speaking. Lucas Kohnke, Benjamin Luke Moorhouse, and Di Zou gave an early review of what ChatGPT offers language teaching, its drawbacks, and the digital skills teachers and learners need to use it well. Even before ChatGPT appeared, Robert Godwin-Jones reviewed AI writing tools and argued that teacher guidance helps learners become informed users of them.",
+        "The evidence is young. Seongyong Lee and colleagues reviewed 49 classroom studies from 2023 and 2024. Most relied on self-reports, mainly measured attitudes and motivation, studied English, and, when they measured learning, focused on writing. The authors called for longitudinal designs. So the open questions are the important ones. Does practice with a chatbot transfer to talking with people? Does AI feedback build skill or just better drafts? Over-reliance is a standing worry, since work the tool does is work the learner did not do."
       ],
       "example": "A second-year Korean student wants speaking practice before study abroad. She asks a chatbot to play a café worker in Seoul, to use only Korean at her level, and to save its corrections for the end. She gets twenty minutes of low-pressure practice at midnight, when no partner is available. Her instructor then asks the useful question: can she do the same thing next week, in class, with a classmate and no screen?",
       "whyItMatters": "Students will ask whether AI can replace a class or a tutor, and instructors' policies vary widely. You can give a balanced answer: it is a real source of practice and feedback, it works best when the learner still does the hard part, and its long-term effect is not yet known.",
@@ -406,11 +406,11 @@
       "misconceptions": [
         {
           "myth": "Studies have already shown that AI chatbots make people proficient faster.",
-          "reality": "Early studies report benefits, mostly over a few weeks and often on attitudes or single tasks. Whether those gains last, and transfer to real interaction, has not been established."
+          "reality": "Early studies report benefits, but they rely mostly on learners' self-reports and attitudes, and few follow learners over time. Whether those gains last, and transfer to real interaction, has not been established."
         },
         {
           "myth": "AI will make language teachers unnecessary.",
-          "reality": "The tools supply practice and feedback at scale. They do not set goals, notice what one learner needs, build a classroom community, or hold anyone accountable. Most researchers expect the teacher's role to shift, not vanish."
+          "reality": "The tools supply practice and feedback at scale. They do not set goals, notice what one learner needs, build a classroom community, or hold anyone accountable."
         }
       ],
       "terms": [
@@ -454,6 +454,12 @@
           "year": 2023,
           "kind": "article",
           "url": "https://doi.org/10.1016/j.lindif.2023.102274"
+        },
+        {
+          "cite": "Lee, S., Choe, H., Zou, D., & Jeon, J. (2026). Generative AI (GenAI) in the language classroom: A systematic review. Interactive Learning Environments, 34(1), 335–359.",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/10494820.2025.2498537"
         }
       ],
       "prereqs": [
@@ -465,7 +471,7 @@
         "written-corrective-feedback",
         "foreign-language-anxiety"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "ai-detection-academic-integrity",
@@ -847,11 +853,11 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "A student asks, 'Can I just practice with a chatbot instead of taking the conversation course?' Give a balanced answer.",
-      "answer": "A chatbot is a real source of extra practice: a patient partner, quick feedback, and material made to order, which fits what the field values about interaction, output, and feedback. But the studies so far are short and do not show lasting proficiency or transfer to talking with people, and over-reliance is a risk. Use it alongside the course.",
+      "answer": "A chatbot is a real source of extra practice: a patient partner, quick feedback, and material made to order, which fits what the field values about interaction, output, and feedback. But studies so far rely mostly on self-reports and do not show lasting proficiency or transfer to talking with people, and over-reliance is a risk. Use it alongside the course.",
       "points": [
         "Offers interaction, feedback, and tailored material on demand",
         "May lower anxiety about speaking",
-        "Evidence is early, short-term, and thin on lasting proficiency",
+        "Evidence is early, mostly self-reported, and thin on lasting proficiency",
         "Risk of over-reliance; best as a supplement"
       ]
     },
@@ -869,7 +875,7 @@
         "That drafts revised with the chatbot were rated above the other drafts"
       ],
       "answer": 2,
-      "why": "A better draft produced with help is performance with the tool. Showing that the learner's own ability grew needs a later task done without it. This gap between assisted performance and lasting skill is the main limit of early studies."
+      "why": "A better draft produced with help is performance with the tool. Showing that the learner's own ability grew needs a later task done without it. This gap between assisted performance and lasting skill is a central open question about these tools."
     },
     {
       "id": "generative-ai-language-learning--3",
@@ -891,7 +897,7 @@
           "Materials generator"
         ]
       ],
-      "why": "These are the three roles most often described for generative AI in language learning. Each supplies something learners often lack: interaction, feedback, or input at the right level."
+      "why": "These are three roles the entry describes for a chatbot in language learning. Each supplies something learners often lack: interaction, feedback, or input at the right level."
     },
     {
       "id": "generative-ai-language-learning--4",
@@ -900,7 +906,7 @@
       "difficulty": 1,
       "prompt": "Research has established that learners who practice with AI chatbots reach lasting higher proficiency than learners who do not.",
       "answer": false,
-      "why": "Early studies report benefits, but most are short and measure attitudes or single tasks. Lasting proficiency and transfer to real interaction have not been shown yet. The trap is reading promising early results as settled."
+      "why": "Early studies report benefits, but most rely on self-reports and mainly measure attitudes and motivation. Lasting proficiency and transfer to real interaction have not been shown yet. The trap is reading promising early results as settled."
     },
     {
       "id": "generative-ai-language-learning--5",

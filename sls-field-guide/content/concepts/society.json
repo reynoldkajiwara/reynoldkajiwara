@@ -852,7 +852,7 @@
         "Speakers do not sit at one fixed point. Most control a stretch of the continuum and shift along it by setting, listener and topic, often toward the acrolect with strangers or at work. Derek Bickerton's study of Guyanese Creole mapped in fine detail how forms vary along such a range.",
         "Decreolization is the claim that, over generations, a community's speech drifts toward the standard as schooling and mobility spread, and the basilect thins out. This is debated. Some creolists argue continua can exist from a creole's earliest days rather than signaling decline. Charlene Sato examined whether Hawaiʻi Creole was decreolizing, and researchers note that many speakers keep basilectal forms as markers of local identity. Change toward the standard is real but not inevitable."
       ],
-      "example": "Linguists often illustrate the Guyanese continuum with one sentence, 'I gave him.' At the basilect end a speaker might say 'mi gii am'; in the middle range, something like 'a giv im'; at the acrolect end, 'I gave him.' The same person may use more than one of these in a single day, depending on who is listening.",
+      "example": "A widely reprinted table from Roger Bell (1976) shows eighteen ways a Guyanese speaker might say 'I gave him one.' At the basilect end is 'mi gii am wan'; in the middle range, forms such as 'a giv im wan'; at the acrolect end, 'I gave him one.' The same person may use more than one of these in a single day, depending on who is listening.",
       "whyItMatters": "Students from creole-speaking places such as Hawaiʻi, Jamaica or Guyana may hear their speech called 'bad English' when it is really a point on a range they move along skillfully. The idea also helps advisors see that creole features in a student's writing are systematic, not careless.",
       "sayIt": "Pidgin and standard English aren't two separate boxes. There's a whole range in between, and most people slide along it depending on who they're talking to. That sliding is a skill.",
       "misconceptions": [
@@ -896,10 +896,15 @@
           "kind": "book"
         },
         {
-          "cite": "Velupillai, V. (2015). Pidgins, creoles and mixed languages: An introduction. John Benjamins.",
-          "year": 2015,
-          "kind": "book",
-          "url": "https://doi.org/10.1075/cll.48"
+          "cite": "Bell, R. T. (1976). Sociolinguistics: Goals, approaches and problems. Batsford.",
+          "year": 1976,
+          "kind": "book"
+        },
+        {
+          "cite": "Sato, C. J. (1993). Language change in a creole continuum: Decreolization? In K. Hyltenstam & Å. Viberg (Eds.), Progression and regression in language. Cambridge University Press.",
+          "year": 1993,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1017/CBO9780511627781.006"
         }
       ],
       "prereqs": [
@@ -912,7 +917,7 @@
         "language-attitudes-prestige"
       ],
       "hawaii": "Hawaiʻi Creole (Pidgin) is often described as a continuum, from 'heavy' Pidgin to local standard English. Charlene Sato, who taught at the University of Hawaiʻi at Mānoa, studied Pidgin and Creole sociolinguistics, including whether Hawaiʻi Creole was decreolizing.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "pidgin-in-hawaii-schools",
@@ -1317,9 +1322,9 @@
       "order": 18,
       "gist": "Research and advocacy on non-native English-speaking teachers shows that hiring often favors native speakers unfairly, and that multilingual teachers bring real strengths to the classroom.",
       "explain": [
-        "Most English teachers in the world are not native speakers of English, yet for decades many schools and programs advertised for 'native speakers only.' The NNEST movement (for non-native English-speaking teachers) took shape in the 1990s to challenge this. Péter Medgyes asked frankly who is 'worth more,' and George Braine's edited volume gathered teachers' own accounts of being passed over.",
-        "Researchers documented the problem through job advertisements that require native speakers, surveys of recruiters, and studies of how students and administrators judge teachers. They also described what multilingual teachers bring: they learned English themselves, can anticipate learners' difficulties, often share learners' first language, and are realistic models of a successful English user. Ahmar Mahboob's 'NNEST lens' urged the field to see these as strengths.",
-        "The movement has its own debates. The label 'non-native' keeps the native speaker at the center, and many scholars now prefer to judge teachers by expertise and training rather than birthplace. Others point out that the split also hides race (a raciolinguistic critique): teachers of color who are native speakers report being treated as non-native. TESOL International Association has issued a position statement against discriminatory hiring."
+        "Most English teachers in the world are not native speakers of English, yet for decades many schools and programs advertised for 'native speakers only.' The NNEST movement (for non-native English-speaking teachers) took shape in the 1990s to challenge this. Péter Medgyes asked frankly who is 'worth more,' and George Braine's edited volume gathered non-native teachers' own accounts of their careers.",
+        "Researchers documented the problem through job advertisements that require native speakers, surveys of recruiters, and studies of how students and administrators judge teachers. They also described what multilingual teachers bring: they learned English themselves, can anticipate learners' difficulties, often share learners' first language, and are realistic models of a successful English user. Ahmar Mahboob's 'NNEST lens' invited the field to rethink its assumptions from a multilingual, multicultural starting point.",
+        "The movement has its own debates. The label 'non-native' keeps the native speaker at the center, and many scholars now prefer to judge teachers by expertise and training rather than birthplace. Others point out that the split also hides race (a raciolinguistic critique): teachers of color report students assuming they are non-native speakers because of their race. TESOL International Association has issued a position statement against discrimination of non-native speakers, including in hiring."
       ],
       "example": "A program abroad posts an ad: 'Native English speaker required, passport from the US, UK, Canada, Australia, New Zealand or Ireland.' A local applicant with an MA in TESOL and ten years of experience cannot apply. A new graduate with the right passport and no training can. NNEST researchers point to ads like this as evidence that hiring tracks nationality, not teaching skill.",
       "whyItMatters": "Many Second Language Studies students are multilingual and will apply for teaching jobs where 'native speaker' preferences still appear. An advisor can help them present their training and multilingual experience as strengths, recognize discriminatory ads, and know that the field's professional bodies are on their side.",
@@ -1341,7 +1346,7 @@
         },
         {
           "term": "NNEST lens",
-          "def": "Mahboob's term for viewing teaching through multilingual teachers' experience, treating it as a resource rather than a deficit."
+          "def": "Mahboob's term for looking at language teaching from a multilingual, multinational and multicultural perspective that starts from diversity rather than the native speaker."
         }
       ],
       "people": [
@@ -1377,7 +1382,7 @@
         "english-as-lingua-franca",
         "accent-bias-linguistic-discrimination"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "language-policy-planning",
@@ -3188,7 +3193,7 @@
         ],
         [
           "NNEST lens",
-          "Seeing multilingual teachers' experience as a resource"
+          "Rethinking the field from a multilingual starting point"
         ],
         [
           "Discriminatory job ad",
