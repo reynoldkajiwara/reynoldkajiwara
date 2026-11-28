@@ -1,0 +1,896 @@
+{
+  "concepts": [
+    {
+      "id": "psychotypology-transferability",
+      "strand": "learner",
+      "title": "Perceived Distance, Markedness and What Transfers",
+      "tier": "extended",
+      "order": 5,
+      "gist": "Whether learners carry a feature from one language into another depends on how close they believe the languages are and how ordinary or unusual the feature feels.",
+      "explain": [
+        "Transfer, the influence of a language you already know on one you are learning, does not happen evenly. Eric Kellerman argued that learners make judgments about it. Psychotypology is the learner's own sense of how similar two languages are. If a learner sees the languages as close, they borrow freely; if they see them as distant, they hold back, even where borrowing would have worked.",
+        "Kellerman added transferability: within a language, learners treat some uses as core and safe to transfer (a word's basic, literal meaning) and others as language-specific and risky (idioms, figurative senses). Fred Eckman approached the same puzzle from linguistics with markedness. Marked features are less common or more complex across the world's languages, and differences involving them tend to be harder to learn than differences involving unmarked, more typical features.",
+        "Håkan Ringbom later stressed that perceived similarity helps learners far more than it misleads them, especially in vocabulary and comprehension. The field now treats transfer as selective and constrained, not automatic. The open questions are how to measure perception, and how these factors combine with proficiency and with the order in which languages were learned."
+      ],
+      "example": "Kellerman asked Dutch learners of English whether sentences using the Dutch verb breken (break) could be translated directly into English. They readily accepted the literal, physical sense, as in \"He broke his leg,\" and were much more doubtful about figurative uses, even though English allows many of them. The learners were judging which uses felt core, not checking English.",
+      "whyItMatters": "It explains why a Spanish speaker may race through Italian and stumble only on false friends, while the same student taking Japanese hesitates to transfer anything. It also helps an advisor reassure a student that leaning on what they already know is usually a strength, not cheating.",
+      "sayIt": "Your first language is a resource, not a problem. Your brain decides what to borrow based on how close the languages feel, and most of the time it borrows wisely.",
+      "misconceptions": [
+        {
+          "myth": "Learners transfer everything from their first language, so errors can be predicted by comparing the two grammars.",
+          "reality": "Transfer is selective. Learners hold back features they judge too language-specific and transfer more readily into languages they see as close, so a simple comparison of grammars predicts poorly."
+        }
+      ],
+      "terms": [
+        {
+          "term": "psychotypology",
+          "def": "A learner's perception of how similar or different two languages are, which shapes how much they transfer."
+        },
+        {
+          "term": "transferability",
+          "def": "How likely a particular feature is to be transferred, based on whether the learner sees it as core or language-specific."
+        },
+        {
+          "term": "markedness",
+          "def": "The degree to which a feature is less common, less basic or more complex than its alternatives across languages."
+        }
+      ],
+      "people": [
+        "Eric Kellerman",
+        "Fred Eckman",
+        "Håkan Ringbom"
+      ],
+      "sources": [
+        {
+          "cite": "Kellerman, E. (1983). Now you see it, now you don’t. In S. M. Gass & L. Selinker (Eds.), Language transfer in language learning. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Eckman, F. R. (1977). Markedness and the contrastive analysis hypothesis. Language Learning, 27(2), 315–330.",
+          "year": 1977,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1977.tb00124.x"
+        },
+        {
+          "cite": "Jarvis, S., & Pavlenko, A. (2008). Crosslinguistic influence in language and cognition. Routledge.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203935927"
+        }
+      ],
+      "prereqs": [
+        "crosslinguistic-influence"
+      ],
+      "related": [
+        "behaviorism-contrastive-analysis",
+        "linguistic-typology",
+        "third-language-acquisition",
+        "lexical-semantics-sense-relations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "working-memory-l2",
+      "strand": "learner",
+      "title": "Working Memory in Second Language Learning",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Working memory, the small mental workspace where we hold and juggle information, shapes how easily learners process and pick up a new language.",
+      "explain": [
+        "Working memory is the limited system that keeps information active while you use it, such as holding the start of a sentence while you wait for the verb. Alan Baddeley and Graham Hitch modeled it as several parts, including a phonological loop for sounds and a central executive that directs attention. Unlike long-term memory, it holds only a few items at once.",
+        "In second language research, the phonological part predicts how quickly people learn new words, because a new word has to be held as sound long enough to be stored. Executive capacity relates to understanding long sentences, keeping track of grammar while speaking, and noticing gaps in feedback. Scholars such as Zhisheng (Edward) Wen now treat working memory as a core piece of language aptitude.",
+        "The links are real but modest. A meta-analysis by Jared Linck and colleagues found a reliable positive relationship with L2 comprehension and production, not a large one. Working memory also overlaps with proficiency itself, since processing a language you know well takes less space. Training working memory directly has not been shown to improve language learning."
+      ],
+      "example": "Two students hear the Finnish word for \"bus stop\" once in class. One can repeat the long, unfamiliar sound string accurately a few seconds later; the other loses the middle syllables. The first student has more phonological working memory to spare, so the word reaches long-term memory faster and with fewer gaps. Writing it down, hearing it again, and chunking it into parts helps the second student catch up.",
+      "whyItMatters": "It gives a respectful explanation for why some students tire quickly in listening-heavy classes or struggle with long sentences, and it points to practical supports: written backup, repetition, and lower load during hard tasks. It also keeps advisors skeptical of brain-training apps sold as language shortcuts.",
+      "sayIt": "Everyone's mental workspace is small, and some people's is a bit smaller. That affects how fast new words stick, not whether you can learn. Repetition and writing things down give your memory room to work.",
+      "misconceptions": [
+        {
+          "myth": "Working memory games will make you a faster language learner.",
+          "reality": "Training studies show gains mostly on the trained games themselves. There is little evidence that they carry over to vocabulary, grammar or comprehension in a new language."
+        }
+      ],
+      "terms": [
+        {
+          "term": "working memory",
+          "def": "A limited-capacity system for holding and manipulating information over a few seconds while doing a task."
+        },
+        {
+          "term": "phonological loop",
+          "def": "The part of working memory that holds speech sounds briefly, closely tied to learning new words."
+        },
+        {
+          "term": "central executive",
+          "def": "The attention-control part of working memory, which coordinates the other parts and handles demanding tasks."
+        }
+      ],
+      "people": [
+        "Alan Baddeley",
+        "Graham Hitch",
+        "Zhisheng (Edward) Wen",
+        "Jared Linck"
+      ],
+      "sources": [
+        {
+          "cite": "Baddeley, A. D., & Hitch, G. (1974). Working memory. In G. H. Bower (Ed.), The psychology of learning and motivation (Vol. 8, pp. 47–89). Academic Press.",
+          "year": 1974,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/s0079-7421(08)60452-1"
+        },
+        {
+          "cite": "Linck, J. A., Osthus, P., Koeth, J. T., & Bunting, M. F. (2014). Working memory and second language comprehension and production: A meta-analysis. Psychonomic Bulletin & Review, 21(4), 861–883.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.3758/s13423-013-0565-2"
+        },
+        {
+          "cite": "Wen, Z. (2016). Working memory and second language learning: Towards an integrated approach. Multilingual Matters.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783095735"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "aptitude-treatment-interaction",
+        "noticing-hypothesis",
+        "psycholinguistic-online-methods",
+        "individual-differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "aptitude-treatment-interaction",
+      "strand": "learner",
+      "title": "Aptitude-Treatment Interaction",
+      "tier": "extended",
+      "order": 8,
+      "gist": "No teaching method suits every learner, because people with different strengths benefit from different kinds of instruction.",
+      "explain": [
+        "An aptitude-treatment interaction (ATI) occurs when the best method depends on the learner. The educational psychologists Lee Cronbach and Richard Snow made this a research program: instead of asking which method wins overall, ask which method works for whom. A learner strong at spotting grammatical patterns might thrive with explicit rule work, while one with a strong memory for whole phrases might do better with rich input.",
+        "In language learning, Peter Robinson proposed that learners bring aptitude complexes, clusters of abilities such as working memory, analytic skill and memory for sound, and that each kind of instruction draws on a different cluster. Studies have found, for example, that aptitude predicts gains more strongly under explicit instruction than under purely meaning-focused exposure.",
+        "ATI effects are real but hard to pin down. They often fail to replicate, need large samples, and change as learners develop. This is different from the learning styles idea, which matches teaching to self-reported preferences and has not held up. ATI matches teaching to measured abilities, and even then the practical gains from strict matching are uncertain."
+      ],
+      "example": "Marjorie Wesche reported a well-known program in the Canadian public service that tested adult learners of French for aptitude and then placed them in course types suited to their profiles, for example sending strongly analytic learners to a more explicit, grammar-focused class. Learners who were matched to a fitting course tended to do better and be more satisfied than learners who were mismatched.",
+      "whyItMatters": "It gives an advisor a principled answer when one student loves a class another student finds useless: the course may fit one profile better. It also explains why the field favors mixing approaches inside a course rather than chasing a single best method.",
+      "sayIt": "There isn't one right way to learn a language for everyone. If a class format isn't working for you, that tells us something about the fit, not about your ability.",
+      "misconceptions": [
+        {
+          "myth": "Aptitude-treatment interaction is the same thing as teaching to visual, auditory or kinesthetic learning styles.",
+          "reality": "Learning styles rely on self-reported preferences and matching has failed in controlled tests. ATI uses measured cognitive abilities, and its claims are narrower and more carefully tested."
+        }
+      ],
+      "terms": [
+        {
+          "term": "aptitude-treatment interaction",
+          "def": "A pattern in which the effectiveness of an instructional method depends on the learner's abilities."
+        },
+        {
+          "term": "aptitude complex",
+          "def": "Robinson's term for a cluster of cognitive abilities that together support learning under a particular kind of instruction."
+        }
+      ],
+      "people": [
+        "Lee Cronbach",
+        "Richard Snow",
+        "Peter Robinson"
+      ],
+      "sources": [
+        {
+          "cite": "Cronbach, L. J., & Snow, R. E. (1977). Aptitudes and instructional methods: A handbook for research on interactions. Irvington.",
+          "year": 1977,
+          "kind": "book"
+        },
+        {
+          "cite": "Robinson, P. (2002). Learning conditions, aptitude complexes, and SLA: A framework for research and pedagogy. In P. Robinson (Ed.), Individual differences and instructed language learning (pp. 113–133). John Benjamins.",
+          "year": 2002,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1075/lllt.2.08rob"
+        },
+        {
+          "cite": "Wesche, M. B. (1981). Language aptitude measures in streaming, matching students with methods, and diagnosis of learning problems. In K. C. Diller (Ed.), Individual differences and universals in language learning aptitude. Newbury House.",
+          "year": 1981,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "learning-styles-critique",
+        "working-memory-l2",
+        "explicit-grammar-instruction",
+        "instructed-sla-effectiveness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "specific-learning-differences",
+      "strand": "learner",
+      "title": "Dyslexia and Other Specific Learning Differences",
+      "tier": "extended",
+      "order": 9,
+      "gist": "Dyslexia and related differences make additional languages harder mainly through sound and print processing, not lack of effort, and good teaching and fair accommodations help.",
+      "explain": [
+        "Specific learning differences (SpLDs) are lifelong differences in how people process certain kinds of information. Dyslexia, the best known, mainly affects phonological processing (handling the sounds of words) and linking sounds to letters. These difficulties do not disappear in a new language; they often grow, because the learner must master an unfamiliar sound system and spelling system at once.",
+        "Richard Sparks and Leonore Ganschow argued that difficulty in a foreign language usually reflects weaknesses already present in the first language's sound and print skills, not anxiety or low motivation, which tend to follow the struggle. Judit Kormos has shown that learners with dyslexia can reach high proficiency when teaching is structured, multisensory and explicit about sounds and spelling, with extra time and repetition.",
+        "There is honest debate about language requirements. Some argue that students with SpLDs should be offered course substitutions. Sparks has argued that students labeled as having a learning disability often do not differ much from other low-achieving language students, which complicates relying on a label alone. Most specialists favor accommodations and adapted teaching first, with substitution as an option when those are not enough."
+      ],
+      "example": "A university junior with dyslexia fails first-semester French twice, mostly on dictation and spelling quizzes, though she understands spoken French well. With a disability services letter, she gets extended time, oral alternatives to some written quizzes, and a tutor who teaches French sound-letter patterns explicitly with color-coded charts. She passes the next semester with a B and keeps going.",
+      "whyItMatters": "Advisors often meet students who believe they are \"bad at languages\" or are quietly failing a requirement. Knowing how SpLDs work helps an advisor refer students to disability services early, explain accommodations without stigma, and understand the department's options when a student genuinely cannot meet a requirement as written.",
+      "sayIt": "Struggling with spelling and sounds in a new language is common for people with dyslexia, and it isn't about effort. There are real supports, and many people with dyslexia become strong language users with the right teaching.",
+      "misconceptions": [
+        {
+          "myth": "Students with dyslexia should simply avoid foreign languages.",
+          "reality": "Many succeed with structured, explicit, multisensory teaching and accommodations. Avoidance is one option, not the default, and it closes doors a student may later want open."
+        },
+        {
+          "myth": "A student who fails a language course must have been anxious or unmotivated.",
+          "reality": "Anxiety and low motivation are often the result of an underlying processing difficulty, not its cause. Looking only at attitude can miss a learner who needs different support."
+        }
+      ],
+      "terms": [
+        {
+          "term": "specific learning difference",
+          "def": "A lifelong difference in processing certain kinds of information, such as dyslexia, that affects learning without reflecting overall intelligence."
+        },
+        {
+          "term": "phonological processing",
+          "def": "The ability to perceive, hold and manipulate the sounds of words, a common area of difficulty in dyslexia."
+        },
+        {
+          "term": "accommodation",
+          "def": "A change in how a course or test is delivered, such as extra time, that removes a barrier without lowering the standard."
+        }
+      ],
+      "people": [
+        "Judit Kormos",
+        "Richard Sparks",
+        "Leonore Ganschow"
+      ],
+      "sources": [
+        {
+          "cite": "Sparks, R. L., & Ganschow, L. (1991). Foreign language learning differences: Affective or native language aptitude differences? The Modern Language Journal, 75(1), 3–16.",
+          "year": 1991,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1991.tb01076.x"
+        },
+        {
+          "cite": "Kormos, J., & Smith, A. M. (2012). Teaching languages to students with specific learning differences. Multilingual Matters.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847696212"
+        },
+        {
+          "cite": "Kormos, J. (2017). The second language learning processes of students with specific learning difficulties. Routledge.",
+          "year": 2017,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315692371"
+        }
+      ],
+      "prereqs": [
+        "language-aptitude"
+      ],
+      "related": [
+        "foreign-language-anxiety",
+        "writing-systems-and-orthographic-depth",
+        "test-fairness-and-bias",
+        "individual-differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "self-determination-theory-l2",
+      "strand": "learner",
+      "title": "Self-Determination Theory: Intrinsic and Extrinsic Motivation",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Motivation runs from doing something for its own sake to doing it under pressure, and it lasts when learners feel autonomous, competent and connected.",
+      "explain": [
+        "Self-determination theory, developed by the psychologists Edward Deci and Richard Ryan, sorts motivation by where it comes from. Intrinsic motivation is doing something because it is enjoyable or interesting. Extrinsic motivation is doing it for an outside reason. Extrinsic motivation has degrees: external (to get a reward or avoid punishment), introjected (to avoid guilt), and identified (because you value the result). Amotivation is having no reason at all.",
+        "The theory holds that more self-determined motivation, meaning intrinsic or identified, leads to more persistence and deeper learning. It is supported when three basic needs are met: autonomy (feeling you have choice), competence (feeling you can succeed) and relatedness (feeling connected to others). Controlling teaching, such as heavy pressure and surveillance, tends to undermine motivation.",
+        "Kimberly Noels and colleagues brought the framework into language learning and found that self-determined reasons predicted effort and intention to continue better than external ones. The theory complements the older socio-educational model. Its limit is that the categories are not always tidy, and a student's reasons are often mixed and change over a degree."
+      ],
+      "example": "Two students take Korean to meet a requirement. One stays at the external level: she studies only before quizzes and drops after the minimum. The other chooses Korean because she wants to talk with her grandmother, which makes the requirement personally meaningful. Her teacher offers choices of project topics, praises specific progress and builds pair work. By the second year she is studying because she enjoys it, and she enrolls in a third.",
+      "whyItMatters": "Requirements are extrinsic by design, so advisors meet many externally motivated students. The theory shows how to help them move toward valuing the language: connect it to goals they care about, encourage real choices, and point them to courses and communities where they can feel capable and connected.",
+      "sayIt": "It's fine to start a language because you have to. What keeps people going is finding a reason that is theirs, feeling that they're getting better, and having people to learn with.",
+      "misconceptions": [
+        {
+          "myth": "Extrinsic motivation is bad motivation and intrinsic motivation is the only kind that works.",
+          "reality": "Extrinsic motivation ranges widely. Studying because you value a goal, such as a career using the language, is extrinsic yet self-determined, and it predicts persistence well."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intrinsic motivation",
+          "def": "Doing an activity because it is interesting or enjoyable in itself."
+        },
+        {
+          "term": "identified regulation",
+          "def": "A self-determined form of extrinsic motivation: doing something because you personally value its outcome."
+        },
+        {
+          "term": "amotivation",
+          "def": "A lack of any reason to engage in an activity, often a step toward dropping out."
+        },
+        {
+          "term": "basic psychological needs",
+          "def": "Autonomy, competence and relatedness, which the theory says must be supported for motivation to thrive."
+        }
+      ],
+      "people": [
+        "Edward Deci",
+        "Richard Ryan",
+        "Kimberly Noels"
+      ],
+      "sources": [
+        {
+          "cite": "Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Plenum.",
+          "year": 1985,
+          "kind": "book",
+          "url": "https://doi.org/10.1007/978-1-4899-2271-7"
+        },
+        {
+          "cite": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0003-066x.55.1.68"
+        },
+        {
+          "cite": "Noels, K. A., Pelletier, L. G., Clément, R., & Vallerand, R. J. (2000). Why are you learning a second language? Motivational orientations and self-determination theory. Language Learning, 50(1), 57–85.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00111"
+        }
+      ],
+      "prereqs": [
+        "socio-educational-model-motivation"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "learner-autonomy-self-regulation",
+        "motivation-dynamics-dmc",
+        "heritage-language-learners"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "motivation-dynamics-dmc",
+      "strand": "learner",
+      "title": "Motivation as Dynamic: Process Models and Motivational Currents",
+      "tier": "extended",
+      "order": 13,
+      "gist": "Motivation is not a fixed trait but rises and falls over minutes, courses and years, sometimes surging into a long, goal-driven push.",
+      "explain": [
+        "Early research measured motivation once, with a questionnaire, as if it were stable. Zoltán Dörnyei and István Ottó's process model instead divided motivation into phases: choosing a goal, keeping going while doing the work, and looking back afterward. Each phase draws on different things, so a student eager to enroll can still lose steam in week six.",
+        "Ema Ushioda pushed further, describing motivation as emerging from a person's relations with people and contexts, not as a quantity inside the head. Complex dynamic systems thinking added that motivation changes constantly and interacts with anxiety, confidence and circumstances. Researchers now track it over time with diaries, repeated surveys and moment-by-moment ratings.",
+        "Dörnyei, Alastair Henry and Christine Muir described directed motivational currents: rare, intense periods when a learner locks onto a clear goal with a vivid end point and works steadily for weeks or months, often with surprising enjoyment. The idea is fairly new and rests mostly on interviews and case studies, so how common these currents are, and whether teachers can create them, remains open."
+      ],
+      "example": "A student coasts through two semesters of Spanish. Then she is accepted to a summer internship in Mexico City starting in four months. She sets up a daily routine, finds a conversation partner, tracks her progress on a wall chart, and finds the work oddly satisfying. Her energy stays high until the internship begins, then levels off once the goal is reached. That arc, from goal to steady push to release, is a directed motivational current.",
+      "whyItMatters": "A dip in motivation mid-semester is normal, not a sign the student chose the wrong field. Advisors can help students set concrete, vivid goals such as study abroad, a certificate or a job interview in the language, which are the conditions under which strong, sustained effort tends to appear.",
+      "sayIt": "Motivation comes and goes for everyone. It's not a personality trait. A clear goal with a date on it, and a way to see your progress, can carry you a long way.",
+      "misconceptions": [
+        {
+          "myth": "Some students are simply motivated and others are not.",
+          "reality": "Motivation shifts with tasks, people, goals and time. The same student can be unmotivated in one course and intensely driven months later when circumstances change."
+        }
+      ],
+      "terms": [
+        {
+          "term": "process model",
+          "def": "A model that splits motivation into phases, such as choosing a goal, acting on it and evaluating it afterward."
+        },
+        {
+          "term": "directed motivational current",
+          "def": "An intense, sustained period of goal-directed effort toward a clear and personally meaningful target."
+        }
+      ],
+      "people": [
+        "Zoltán Dörnyei",
+        "Ema Ushioda",
+        "Alastair Henry",
+        "Christine Muir"
+      ],
+      "sources": [
+        {
+          "cite": "Dörnyei, Z., & Ottó, I. (1998). Motivation in action: A process model of L2 motivation. Working Papers in Applied Linguistics (Thames Valley University, London), 4, 43–69.",
+          "year": 1998,
+          "kind": "report"
+        },
+        {
+          "cite": "Dörnyei, Z., Henry, A., & Muir, C. (2016). Motivational currents in language learning: Frameworks for focused interventions. Routledge.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315772714"
+        },
+        {
+          "cite": "Dörnyei, Z., & Ushioda, E. (2011). Teaching and researching motivation (2nd ed.). Pearson Education.",
+          "year": 2011,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "l2-motivational-self-system"
+      ],
+      "related": [
+        "complex-dynamic-systems-theory",
+        "self-determination-theory-l2",
+        "study-abroad-outcomes",
+        "cross-sectional-longitudinal-designs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "foreign-language-enjoyment",
+      "strand": "learner",
+      "title": "Foreign Language Enjoyment and Positive Psychology",
+      "tier": "extended",
+      "order": 15,
+      "gist": "Enjoyment in language class is not just the absence of anxiety; it is a separate emotion, shaped strongly by the teacher, that supports learning.",
+      "explain": [
+        "For decades, research on emotion in language learning was mostly about anxiety. Around 2014, Jean-Marc Dewaele and Peter MacIntyre, drawing on positive psychology (the study of what helps people thrive), began measuring foreign language enjoyment: the sense of fun, pride, interest and connection in learning a language.",
+        "Their large international survey found that enjoyment and anxiety are related but separate. A learner can feel both in the same lesson, so lowering anxiety does not automatically raise enjoyment. A later study by Dewaele and colleagues found that enjoyment depends a great deal on the teacher, such as their warmth, humor and use of the language, while anxiety depends more on the learner's own traits.",
+        "Many studies find that enjoyment goes with higher achievement and more willingness to speak, while anxiety goes with lower. Most of this work is correlational, so it cannot show that enjoyment causes learning; success may also breed enjoyment. Researchers also caution against a cheerful push to always feel good: the aim is to understand the full range of emotions."
+      ],
+      "example": "A shy student in first-year German feels nervous whenever she is called on, and that does not change much over the term. But her teacher tells stories, laughs at her own mistakes, and runs pair games where students teach each other slang. The student starts looking forward to class. She is still a little anxious, yet she volunteers more, does better on oral exams, and signs up for the next level.",
+      "whyItMatters": "It gives advisors a fuller picture of what makes students persist: not only reducing fear but finding classes where they enjoy learning. It also shows why the instructor matters so much, which is useful when helping a student choose a section or recover after a discouraging course.",
+      "sayIt": "Feeling nervous in a language class is normal, and it doesn't cancel out enjoying it. Find a class and a teacher that make you want to come back. Enjoyment really does help you learn.",
+      "misconceptions": [
+        {
+          "myth": "Enjoyment and anxiety are opposite ends of one scale, so removing anxiety is enough.",
+          "reality": "They are separate dimensions that can rise and fall independently. A learner can be both anxious and enjoying class, and reducing anxiety does not guarantee enjoyment."
+        }
+      ],
+      "terms": [
+        {
+          "term": "foreign language enjoyment",
+          "def": "A positive emotional state in language learning combining fun, interest, pride and a sense of connection."
+        },
+        {
+          "term": "positive psychology",
+          "def": "A branch of psychology that studies strengths, positive emotions and conditions that help people flourish."
+        }
+      ],
+      "people": [
+        "Jean-Marc Dewaele",
+        "Peter MacIntyre"
+      ],
+      "sources": [
+        {
+          "cite": "Dewaele, J.-M., & MacIntyre, P. D. (2014). The two faces of Janus? Anxiety and enjoyment in the foreign language classroom. Studies in Second Language Learning and Teaching, 4(2), 237–274.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.14746/ssllt.2014.4.2.5"
+        },
+        {
+          "cite": "MacIntyre, P. D., Gregersen, T., & Mercer, S. (Eds.). (2016). Positive psychology in SLA. Multilingual Matters.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781783095360"
+        },
+        {
+          "cite": "Dewaele, J.-M., Witney, J., Saito, K., & Dewaele, L. (2018). Foreign language enjoyment and anxiety: The effect of teacher and learner variables. Language Teaching Research, 22(6), 676–697.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/1362168817692161"
+        }
+      ],
+      "prereqs": [
+        "foreign-language-anxiety"
+      ],
+      "related": [
+        "willingness-to-communicate",
+        "self-determination-theory-l2",
+        "correlation-regression-models",
+        "classroom-interaction-irf"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "psychotypology-transferability--1",
+      "concept": "psychotypology-transferability",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Spanish speaker learning Portuguese borrows Spanish words constantly, but the same person learning Korean rarely tries to. Explain why, using psychotypology.",
+      "answer": "Transfer depends on how close the learner believes the languages are. Spanish and Portuguese feel close, so the learner borrows freely; Korean feels distant, so the learner holds back, even where something might transfer.",
+      "points": [
+        "Psychotypology is the learner's perceived distance",
+        "Perceived closeness encourages transfer",
+        "Perceived distance suppresses transfer"
+      ]
+    },
+    {
+      "id": "psychotypology-transferability--2",
+      "concept": "psychotypology-transferability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Dutch learners of English readily accept \"He broke his leg\" as a direct translation from Dutch but doubt figurative uses of \"break\" that English actually allows. What best explains this?",
+      "choices": [
+        "They had never encountered the figurative use in English input",
+        "They judged the literal sense core and the figurative sense language-specific",
+        "Dutch and English are too different for any transfer to occur",
+        "Their anxiety about errors blocked them from guessing"
+      ],
+      "answer": 1,
+      "why": "This is Kellerman's transferability: learners treat basic, literal meanings as safe to transfer and figurative ones as risky. Lack of input is plausible but does not explain the pattern, and Dutch and English are close, which makes the restraint striking."
+    },
+    {
+      "id": "psychotypology-transferability--3",
+      "concept": "psychotypology-transferability",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "According to work on transferability, learners transfer every feature of their first language that differs from the new one.",
+      "answer": false,
+      "why": "Transfer is selective. Learners hold back features they see as unusual or language-specific, which is why a simple comparison of two grammars predicts errors poorly."
+    },
+    {
+      "id": "psychotypology-transferability--4",
+      "concept": "psychotypology-transferability",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Psychotypology",
+          "The learner's sense of how similar two languages are"
+        ],
+        [
+          "Transferability",
+          "How likely a specific feature is to be carried over"
+        ],
+        [
+          "Markedness",
+          "How unusual or complex a feature is across languages"
+        ]
+      ],
+      "why": "Psychotypology is about the languages as a whole, transferability about individual features as the learner sees them, and markedness about features as linguists measure them across the world's languages."
+    },
+    {
+      "id": "working-memory-l2--1",
+      "concept": "working-memory-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why would a student with weaker phonological working memory find it harder to learn new vocabulary, and what could help?",
+      "answer": "A new word must be held as a string of sounds long enough to be stored. With less room in the phonological loop, parts of the word are lost before they reach long-term memory. Repetition, seeing the word written and breaking it into chunks reduce the load.",
+      "points": [
+        "New words are held first as sound",
+        "Limited capacity loses parts of the word",
+        "Repetition, writing and chunking ease the load"
+      ]
+    },
+    {
+      "id": "working-memory-l2--2",
+      "concept": "working-memory-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student asks whether a popular brain-training app that boosts working memory will help her pass Chinese. What is the most accurate answer?",
+      "choices": [
+        "Yes, because working memory is a central component of aptitude",
+        "Yes, but only if she uses the app for listening practice",
+        "Unlikely, because training gains rarely carry over to language learning",
+        "No, because working memory has no link to language learning"
+      ],
+      "answer": 2,
+      "why": "Working memory does relate to L2 learning, so the last choice is wrong, but training studies show gains mostly on the trained tasks. The first choice is the tempting trap: a real link does not mean training transfers."
+    },
+    {
+      "id": "working-memory-l2--3",
+      "concept": "working-memory-l2",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Research finds a reliable but modest relationship between working memory and second language comprehension and production.",
+      "answer": true,
+      "why": "Meta-analytic work shows a consistent positive link, not a large one. It is easy to overstate it as decisive or dismiss it as nothing."
+    },
+    {
+      "id": "working-memory-l2--4",
+      "concept": "working-memory-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The part of working memory that holds speech sounds briefly, and is closely tied to vocabulary learning, is called the ___.",
+      "answers": [
+        "phonological loop",
+        "the phonological loop",
+        "articulatory loop"
+      ],
+      "why": "In Baddeley and Hitch's model, the phonological loop stores sound. The central executive directs attention rather than storing sounds."
+    },
+    {
+      "id": "aptitude-treatment-interaction--1",
+      "concept": "aptitude-treatment-interaction",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How is aptitude-treatment interaction different from teaching to learning styles?",
+      "answer": "ATI matches instruction to measured cognitive abilities, such as analytic skill or memory, and asks which method works for which ability profile. Learning styles match teaching to self-reported preferences, and controlled tests have not supported that matching.",
+      "points": [
+        "ATI uses measured abilities, not preferences",
+        "Learning-style matching has failed in tests",
+        "ATI asks which method works for whom"
+      ]
+    },
+    {
+      "id": "aptitude-treatment-interaction--2",
+      "concept": "aptitude-treatment-interaction",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a study, learners with high analytic ability improve much more than others in an explicit grammar course, but the two groups improve equally in an immersion-style course. What does this pattern show?",
+      "choices": [
+        "Explicit grammar teaching is the best method for all learners",
+        "Analytic ability is a fixed trait that cannot change",
+        "Immersion teaching is better because it treats everyone equally",
+        "The benefit of a method depends on the learner's abilities"
+      ],
+      "answer": 3,
+      "why": "The method's effect differs by ability level, which is the definition of an interaction. The first choice ignores that the advantage holds only for some learners, and the third misreads equal gains as superior gains."
+    },
+    {
+      "id": "aptitude-treatment-interaction--3",
+      "concept": "aptitude-treatment-interaction",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Aptitude-treatment interactions in language learning are easy to find and replicate reliably.",
+      "answer": false,
+      "why": "ATI effects are real but often fail to replicate, need large samples and shift as learners develop. That is why the usual response is to mix approaches rather than sort learners strictly."
+    },
+    {
+      "id": "aptitude-treatment-interaction--4",
+      "concept": "aptitude-treatment-interaction",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Peter Robinson called a cluster of abilities that together support learning under one kind of instruction an aptitude ___.",
+      "answers": [
+        "complex",
+        "complexes"
+      ],
+      "why": "Aptitude complexes capture the idea that aptitude is several abilities working together, and that different instruction draws on different combinations."
+    },
+    {
+      "id": "specific-learning-differences--1",
+      "concept": "specific-learning-differences",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does dyslexia often make a new language harder than it makes the first language, and what kind of teaching helps?",
+      "answer": "Dyslexia mainly affects sound processing and linking sounds to letters, and a new language demands both at once with unfamiliar systems. Structured, explicit, multisensory teaching of sounds and spelling, with extra time and repetition, helps.",
+      "points": [
+        "Core difficulty is phonological and sound-letter processing",
+        "A new language adds new sound and spelling systems",
+        "Explicit, multisensory teaching and extra time help"
+      ]
+    },
+    {
+      "id": "specific-learning-differences--2",
+      "concept": "specific-learning-differences",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student with a dyslexia diagnosis has failed Spanish once and is very anxious. She asks the advisor whether to drop languages forever. What is the best first step?",
+      "choices": [
+        "Recommend she seek a course substitution immediately",
+        "Connect her with disability services to arrange accommodations and support",
+        "Tell her that anxiety is the real cause and she should relax",
+        "Suggest she retake the course in the same format with more effort"
+      ],
+      "answer": 1,
+      "why": "Most specialists favor accommodations and adapted teaching first, with substitution as a later option. Blaming anxiety mistakes a likely consequence for the cause, and more effort in the same format ignores the processing difficulty."
+    },
+    {
+      "id": "specific-learning-differences--3",
+      "concept": "specific-learning-differences",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Sparks and Ganschow argued that foreign language difficulties usually come from low motivation rather than from first-language sound and print skills.",
+      "answer": false,
+      "why": "They argued the reverse: the difficulty mostly reflects weaknesses already present in first-language phonological and spelling skills, and anxiety or low motivation tend to follow."
+    },
+    {
+      "id": "specific-learning-differences--4",
+      "concept": "specific-learning-differences",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A change in how a course or test is delivered, such as extended time, that removes a barrier without lowering the standard is called an ___.",
+      "answers": [
+        "accommodation",
+        "accommodations"
+      ],
+      "why": "An accommodation changes delivery, not the standard. A course substitution replaces the requirement itself, which is a different and bigger step."
+    },
+    {
+      "id": "self-determination-theory-l2--1",
+      "concept": "self-determination-theory-l2",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student takes Japanese only to satisfy a requirement. Using self-determination theory, explain how a teacher or advisor could help her motivation become more lasting.",
+      "answer": "Help her move from external toward identified or intrinsic motivation by connecting the language to goals she values, and by supporting her three basic needs: offering real choices (autonomy), making progress visible (competence) and building connection with classmates or communities (relatedness).",
+      "points": [
+        "Motivation can shift from external to self-determined",
+        "Connect the language to goals she values",
+        "Support autonomy, competence and relatedness"
+      ]
+    },
+    {
+      "id": "self-determination-theory-l2--2",
+      "concept": "self-determination-theory-l2",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each student's reason for studying Arabic to the type of motivation.",
+      "pairs": [
+        [
+          "\"I love how the script works.\"",
+          "Intrinsic motivation"
+        ],
+        [
+          "\"I'd feel guilty letting my parents down.\"",
+          "Introjected regulation"
+        ],
+        [
+          "\"I want a career in diplomacy, so it matters to me.\"",
+          "Identified regulation"
+        ],
+        [
+          "\"I need the credits to graduate.\"",
+          "External regulation"
+        ]
+      ],
+      "why": "Guilt is introjected, an inner pressure rather than a value. Valuing a goal is identified, which is extrinsic yet self-determined. Only the first is done for its own sake."
+    },
+    {
+      "id": "self-determination-theory-l2--3",
+      "concept": "self-determination-theory-l2",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher adds daily surprise quizzes and public score rankings to raise effort. According to self-determination theory, what is the likely effect?",
+      "choices": [
+        "Lasting motivation rises because competence is constantly measured",
+        "Motivation becomes more intrinsic as students compete",
+        "Short-term effort may rise but self-determined motivation tends to fall",
+        "Motivation is unaffected because it is a stable trait"
+      ],
+      "answer": 2,
+      "why": "Controlling pressure undermines autonomy and pushes motivation toward the external end, which predicts weaker persistence. Measurement is not the same as feeling competent, and the theory does not treat motivation as fixed."
+    },
+    {
+      "id": "self-determination-theory-l2--4",
+      "concept": "self-determination-theory-l2",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In self-determination theory, all extrinsic motivation is equally harmful to learning.",
+      "answer": false,
+      "why": "Extrinsic motivation varies. Identified regulation, studying because you value the outcome, is self-determined and predicts persistence well."
+    },
+    {
+      "id": "self-determination-theory-l2--5",
+      "concept": "self-determination-theory-l2",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The three basic psychological needs are autonomy, competence and ___.",
+      "answers": [
+        "relatedness"
+      ],
+      "why": "Relatedness is the need to feel connected to others. Classrooms with pair work, community and warm teachers support it."
+    },
+    {
+      "id": "motivation-dynamics-dmc--1",
+      "concept": "motivation-dynamics-dmc",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student was eager to enroll but has lost energy by mid-semester. How would a dynamic view of motivation interpret this, compared with a trait view?",
+      "answer": "A trait view would call her unmotivated. A dynamic view sees motivation changing across phases: choosing a goal draws on different things than keeping going through the work. The dip is normal and can change with goals, tasks and people.",
+      "points": [
+        "Motivation changes over time, not a fixed trait",
+        "Choosing and persisting are different phases",
+        "Circumstances and goals can revive it"
+      ]
+    },
+    {
+      "id": "motivation-dynamics-dmc--2",
+      "concept": "motivation-dynamics-dmc",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner with a job interview in Korean three months away studies daily, tracks progress on a chart and finds the routine satisfying. After the interview, her intensity drops. What does this best illustrate?",
+      "choices": [
+        "A directed motivational current",
+        "Integrative motivation",
+        "Foreign language anxiety",
+        "Amotivation"
+      ],
+      "answer": 0,
+      "why": "A clear goal with a vivid end point, a steady routine, visible progress and a natural release once the goal is reached are the features of a directed motivational current. Integrative motivation is about identifying with a community, not a goal-driven surge."
+    },
+    {
+      "id": "motivation-dynamics-dmc--3",
+      "concept": "motivation-dynamics-dmc",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the phases of Dörnyei and Ottó's process model in order.",
+      "sequence": [
+        "Choosing a goal",
+        "Keeping going while doing the work",
+        "Looking back and evaluating"
+      ],
+      "why": "The model follows motivation through time: deciding to act, sustaining action, then reflecting, which shapes future choices."
+    },
+    {
+      "id": "motivation-dynamics-dmc--4",
+      "concept": "motivation-dynamics-dmc",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Research has firmly established that teachers can reliably create directed motivational currents in most students.",
+      "answer": false,
+      "why": "The idea is fairly new and rests mainly on interviews and case studies. How common currents are, and whether they can be deliberately created, remains open."
+    },
+    {
+      "id": "foreign-language-enjoyment--1",
+      "concept": "foreign-language-enjoyment",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why is it a mistake to assume that reducing anxiety will automatically make students enjoy a language class?",
+      "answer": "Enjoyment and anxiety are separate dimensions, not two ends of one scale. A learner can feel both at once. Enjoyment depends heavily on the teacher and class, so it needs its own attention.",
+      "points": [
+        "Enjoyment and anxiety are separate dimensions",
+        "Learners can feel both in the same lesson",
+        "Enjoyment is shaped strongly by the teacher"
+      ]
+    },
+    {
+      "id": "foreign-language-enjoyment--2",
+      "concept": "foreign-language-enjoyment",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Research on foreign language enjoyment and anxiety has found which pattern?",
+      "choices": [
+        "Both depend mainly on the learner's personality",
+        "Enjoyment depends more on the teacher; anxiety more on the learner",
+        "Anxiety depends more on the teacher; enjoyment more on the learner",
+        "Neither is affected by the teacher at all"
+      ],
+      "answer": 1,
+      "why": "Teacher warmth, humor and language use shape enjoyment strongly, while anxiety is more tied to stable learner traits. The third choice reverses the finding, a common slip."
+    },
+    {
+      "id": "foreign-language-enjoyment--3",
+      "concept": "foreign-language-enjoyment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that students who report more enjoyment also earn higher grades. A dean concludes that adding fun activities will raise grades. What is the main problem with this conclusion?",
+      "choices": [
+        "Enjoyment has no relationship with achievement",
+        "Fun activities always increase anxiety",
+        "Grades are not a valid measure of learning",
+        "The finding is correlational, so success may also cause enjoyment"
+      ],
+      "answer": 3,
+      "why": "Most enjoyment research is correlational. Doing well can make class more enjoyable, so the causal direction is unclear. The first choice contradicts the finding, and the others raise side issues."
+    },
+    {
+      "id": "foreign-language-enjoyment--4",
+      "concept": "foreign-language-enjoyment",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner can feel both anxiety and enjoyment during the same language lesson.",
+      "answer": true,
+      "why": "This is the core finding behind treating enjoyment as its own dimension. People often assume one rules out the other."
+    },
+    {
+      "id": "foreign-language-enjoyment--5",
+      "concept": "foreign-language-enjoyment",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The research on enjoyment in language learning draws on ___ psychology, the study of strengths and of what helps people thrive.",
+      "answers": [
+        "positive"
+      ],
+      "why": "Positive psychology widened a field that had focused mostly on anxiety, without claiming that negative emotions do not matter."
+    }
+  ]
+}

@@ -163,6 +163,78 @@
       "confidence": "high"
     },
     {
+      "id": "family-language-policy",
+      "strand": "multilingual",
+      "title": "Family language policy",
+      "tier": "extended",
+      "order": 3,
+      "gist": "Family language policy is how parents' beliefs, choices and daily habits about which language to use at home shape whether children actually grow up bilingual.",
+      "explain": [
+        "Family language policy applies the ideas of language policy to the home. Kendall King, Lyn Fogle and colleagues described it as explicit, overt planning about language use within the family. It has three parts: what parents believe about languages (ideology), what the family actually does (practice), and the steps parents take to steer children (management), such as weekend school or answering only in the home language.",
+        "The central lesson is that intentions are not enough. Annick De Houwer's large survey of bilingual families in Flanders, Belgium, found that children most often spoke the minority language when both parents used it at home and at most one also used Dutch; the popular one parent, one language arrangement was a less reliable route. Even with a clear plan, children usually hear the majority language far more, from school, friends and screens, and the home language thins out.",
+        "Newer work, much of it by Xiao Lan Curdt-Christiansen, ties home choices to wider forces: the prestige of English, school pressure, grandparents and migration. Researchers also study children as agents who push back and reshape the family's language. The field avoids blaming parents when a home language fades, since families make their choices inside unequal societies."
+      ],
+      "example": "A Mandarin-speaking couple in Montréal want their daughter to keep Chinese, use French at school and learn English for the future. They speak Mandarin at dinner, send her to Saturday Chinese school, and limit English cartoons. By age eight she answers them in French. Their policy is clear on paper, but school and friends now supply most of her language, and her parents must decide whether to insist, negotiate or accept mixing.",
+      "whyItMatters": "Students who grew up with a heritage language often carry quiet regret or guilt about losing it. Knowing that home-language loss follows predictable social pressures, not personal failure, helps an advisor respond kindly and point students toward heritage courses and toward careers supporting families and communities.",
+      "sayIt": "Whether a child keeps a home language depends less on one rule, like one parent, one language, and more on how much they actually hear it and need it, every day, as they grow up.",
+      "misconceptions": [
+        {
+          "myth": "If each parent consistently speaks their own language, the child will become fully bilingual.",
+          "reality": "Consistency helps, but how much a child hears a language and needs it matters more. When school, friends and media all run in one language, children often stop using the other unless home and community give them real reasons to keep it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "one parent, one language",
+          "def": "A strategy in which each parent speaks a different language to the child."
+        },
+        {
+          "term": "minority language at home",
+          "def": "A strategy in which the whole family uses the less widely spoken language at home and leaves the majority language to school and community."
+        },
+        {
+          "term": "language management",
+          "def": "Deliberate efforts to influence a child's language use, such as house rules, classes, books or the choice of caregivers."
+        }
+      ],
+      "people": [
+        "Kendall King",
+        "Lyn Fogle",
+        "Xiao Lan Curdt-Christiansen",
+        "Annick De Houwer"
+      ],
+      "sources": [
+        {
+          "cite": "King, K. A., Fogle, L., & Logan-Terry, A. (2008). Family language policy. Language and Linguistics Compass, 2(5), 907–922.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1749-818x.2008.00076.x"
+        },
+        {
+          "cite": "De Houwer, A. (2007). Parental language input patterns and children's bilingual use. Applied Psycholinguistics, 28(3), 411–424.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0142716407070221"
+        },
+        {
+          "cite": "Curdt-Christiansen, X. L. (2009). Invisible and visible language planning: Ideological factors in the family language policy of Chinese immigrant families in Quebec. Language Policy, 8(4), 351–375.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1007/s10993-009-9146-7"
+        }
+      ],
+      "prereqs": [
+        "simultaneous-sequential-bilingualism"
+      ],
+      "related": [
+        "language-maintenance-shift",
+        "heritage-language-learners",
+        "language-policy-planning",
+        "language-ideologies"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "code-switching",
       "strand": "multilingual",
       "title": "Code-Switching",
@@ -250,6 +322,80 @@
         "l1-use-in-the-classroom"
       ],
       "hawaii": "Many people in Hawaiʻi speak both Pidgin and English and freely mix or switch between them, as linguists who study Pidgin have described. It is the everyday behavior this entry is about.",
+      "confidence": "high"
+    },
+    {
+      "id": "bilingual-language-processing",
+      "strand": "multilingual",
+      "title": "Joint activation and bilingual language control",
+      "tier": "extended",
+      "order": 5,
+      "gist": "Both of a bilingual's languages stay active even when only one is being used, so speaking one language involves constant, mostly unconscious control over the other.",
+      "explain": [
+        "It once seemed sensible to picture a bilingual with a mental switch: one language on, the other off. Psycholinguistic experiments show otherwise. When bilinguals read, listen or speak in one language, words and sounds from the other language are activated too. Researchers call this joint or parallel activation, and it appears even in tasks that never mention the second language.",
+        "Evidence comes from cognates (words that share form and meaning across languages, like Dutch and English 'hotel'), which bilinguals recognize faster, and from interlingual homographs (same spelling, different meaning, like Dutch 'room', meaning cream), which slow them down. Ton Dijkstra's models of word recognition build this in. Eye-tracking studies find the same in listening: bilinguals briefly look at objects whose names sound like the word in their other language.",
+        "If both languages are always active, something must stop the wrong one from coming out. David Green's Inhibitory Control model proposed that bilinguals suppress the language not in use, and Judith Kroll's research shows how this control shapes processing in both languages, including the first. Researchers still debate how much control is inhibition rather than other mechanisms, and whether this daily practice produces general cognitive advantages."
+      ],
+      "example": "A Spanish–English bilingual reads the English sentence 'She was embarrassed by the mistake.' On 'embarrassed', her Spanish 'embarazada', which means pregnant, may flicker into activation. She never notices, but in a lab her responses to false friends like this are slightly slower than to matched words. The Spanish she was not using was quietly competing the whole time.",
+      "whyItMatters": "It reframes things students worry about. A brief word-finding pause or a word from the wrong language is a sign of a mind managing two active systems, not confusion or poor learning. It also explains why code-switching is a skill, and it is a natural doorway into psycholinguistics courses.",
+      "sayIt": "Your other language never really turns off. When you reach for a word and the wrong language shows up for a second, that is your brain managing two live systems at once, which bilinguals do all day.",
+      "misconceptions": [
+        {
+          "myth": "Bilinguals switch one language off when they use the other.",
+          "reality": "Experiments consistently show both languages active together. Bilinguals select one language for speaking by controlling the other, not by turning it off."
+        }
+      ],
+      "terms": [
+        {
+          "term": "joint activation",
+          "def": "The finding that both of a bilingual's languages are active at once, even when only one is being used. Also called parallel or non-selective activation."
+        },
+        {
+          "term": "cognate",
+          "def": "A word with similar form and meaning in two languages, such as English 'piano' and Spanish 'piano'."
+        },
+        {
+          "term": "interlingual homograph",
+          "def": "A word spelled the same in two languages but with different meanings, sometimes called a false friend."
+        },
+        {
+          "term": "inhibitory control",
+          "def": "Suppressing activation of the language not in use so that it does not intrude on speech."
+        }
+      ],
+      "people": [
+        "Judith Kroll",
+        "David Green",
+        "Ton Dijkstra"
+      ],
+      "sources": [
+        {
+          "cite": "Green, D. W. (1998). Mental control of the bilingual lexico-semantic system. Bilingualism: Language and Cognition, 1(2), 67–81.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728998000133"
+        },
+        {
+          "cite": "Dijkstra, T., & van Heuven, W. J. B. (2002). The architecture of the bilingual word recognition system: From identification to decision. Bilingualism: Language and Cognition, 5(3), 175–197.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728902003012"
+        },
+        {
+          "cite": "Grosjean, F., & Li, P. (2013). The psycholinguistics of bilingualism. Wiley-Blackwell.",
+          "year": 2013,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "code-switching",
+        "bilingual-advantage-debate",
+        "psycholinguistic-online-methods",
+        "crosslinguistic-influence"
+      ],
       "confidence": "high"
     },
     {
@@ -655,6 +801,354 @@
       "confidence": "high"
     },
     {
+      "id": "immersion-education",
+      "strand": "multilingual",
+      "title": "Immersion education and the Canadian findings",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Children who learn school subjects through a second language come to understand it very well without falling behind in their first, though their speaking and writing stay less accurate.",
+      "explain": [
+        "Immersion education teaches ordinary school subjects, such as math and science, through a language the children do not speak at home. The modern model began in the 1960s in St. Lambert, a suburb of Montréal, where English-speaking parents wanted their children to become truly bilingual in French. Wallace Lambert and G. Richard Tucker followed the first classes, which were taught almost entirely in French from kindergarten.",
+        "The results, confirmed across Canada by Merrill Swain, Fred Genesee and others, were striking. Immersion students reached high levels of French comprehension, and after a short lag in the early grades their English reading and school achievement matched those of comparison students. These were majority-language children whose English was never at risk, which is why immersion is a textbook case of additive bilingualism.",
+        "There was a catch. Even after years of input, students' spoken and written French stayed noticeably non-nativelike in grammar, such as verb forms and gender. Swain argued that they rarely had to produce precise language, which led to her Output Hypothesis. Roy Lyster and others showed that planned attention to form, through feedback and focused activities, helps. Today immersion is seen as effective but in need of language-focused teaching."
+      ],
+      "example": "A ten-year-old in Ottawa has learned all her science in French since kindergarten. She follows a French documentary with ease and explains photosynthesis fluently. But she says 'le table' instead of 'la table' and uses the informal 'tu' with her principal. Her comprehension is close to native, her English scores are on grade level, and her French grammar still needs targeted teaching.",
+      "whyItMatters": "Immersion findings answer the most common fear of parents and students: that learning through another language will damage the first. They also show that years of input build understanding but not automatically accuracy, which supports courses that pair content with explicit language work.",
+      "sayIt": "Kids taught in a second language end up understanding it beautifully, and they do fine in their own language too. What they need extra help with is speaking and writing it accurately, because input alone does not build that.",
+      "misconceptions": [
+        {
+          "myth": "Learning subjects through a second language makes children fall behind in their first language.",
+          "reality": "For majority-language children in well-run immersion programs, first-language skills catch up after a short early lag and match those of comparable students taught in their first language."
+        },
+        {
+          "myth": "Enough immersion input will eventually make learners' speech nativelike.",
+          "reality": "Immersion students' comprehension becomes excellent, but their speaking and writing often stay inaccurate unless they get chances to produce the language and feedback on form."
+        }
+      ],
+      "terms": [
+        {
+          "term": "early total immersion",
+          "def": "A program in which nearly all instruction is in the second language from the start of school, with the first language added later."
+        },
+        {
+          "term": "late immersion",
+          "def": "A program that begins teaching subjects through the second language in later elementary or secondary school."
+        },
+        {
+          "term": "counterbalanced instruction",
+          "def": "Roy Lyster's term for shifting learners' attention toward language form in content classes, and toward meaning in language-focused ones."
+        }
+      ],
+      "people": [
+        "Wallace Lambert",
+        "G. Richard Tucker",
+        "Merrill Swain",
+        "Fred Genesee",
+        "Roy Lyster"
+      ],
+      "sources": [
+        {
+          "cite": "Lambert, W. E., & Tucker, G. R. (1972). Bilingual education of children: The St. Lambert experiment. Newbury House.",
+          "year": 1972,
+          "kind": "book"
+        },
+        {
+          "cite": "Genesee, F. (1987). Learning through two languages: Studies of immersion and bilingual education. Newbury House.",
+          "year": 1987,
+          "kind": "book"
+        },
+        {
+          "cite": "Lyster, R. (2007). Learning and teaching languages through content: A counterbalanced approach. John Benjamins.",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.18"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "output-hypothesis",
+        "additive-subtractive-bilingualism",
+        "content-based-instruction-and-clil",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "Hawaiʻi's public Kula Kaiapuni (Hawaiian immersion) program, which opened in 1987, teaches only through ʻŌlelo Hawaiʻi until grade 5. It uses the immersion model for a different goal, revitalizing Hawaiian rather than adding a prestigious second language, so the Canadian findings apply only in part.",
+      "confidence": "high"
+    },
+    {
+      "id": "dual-language-education",
+      "strand": "multilingual",
+      "title": "Dual language and two-way immersion programs",
+      "tier": "extended",
+      "order": 12,
+      "gist": "Two-way dual language programs teach English speakers and speakers of another language together, through both languages, aiming for bilingualism, biliteracy and achievement for both groups.",
+      "explain": [
+        "In a two-way dual language program, roughly half the students are native speakers of English and half are native speakers of a partner language, most often Spanish in the United States. Both groups learn content through both languages, often in a 90/10 model that starts mostly in the partner language or a 50/50 model that splits time evenly. Each group serves as language models for the other.",
+        "Long-term studies, notably Wayne Thomas and Virginia Collier's research across U.S. districts and Kathryn Lindholm-Leary's work in California, found that English learners in well-implemented dual language programs eventually reach or pass grade-level achievement in English, outperforming peers in English-only and short transitional programs. Native English speakers also do well and gain a second language. Critics note that families who choose these programs may differ from others, so not every gap is caused by the program.",
+        "Guadalupe Valdés raised a different worry: programs meant to serve minority children can end up serving majority families who want a career asset for their children. Scholars now discuss the gentrification of dual language, where seats go to English-speaking families and Spanish-speaking children's needs slide down the agenda. The model is widely praised, but who benefits depends on how a district runs it."
+      ],
+      "example": "In a Los Angeles kindergarten, twelve children come from Spanish-speaking homes and twelve from English-speaking homes. Ninety percent of the day is in Spanish, and English time grows each year. By fifth grade, both groups read and write in both languages. The Spanish speakers' English scores, low in second grade, have caught up, and the English speakers can follow a science lesson in Spanish.",
+      "whyItMatters": "Dual language programs are spreading, and they need bilingual teachers, many of whom start in Second Language Studies or education courses. Advisors can explain why these programs work and why questions about who gets a seat are part of the work.",
+      "sayIt": "In a dual language class, kids who speak English and kids who speak, say, Spanish learn together in both languages. Done well, both groups end up bilingual, and the English learners often do better academically than in English-only classes.",
+      "misconceptions": [
+        {
+          "myth": "English learners do best when they move into English-only classes as fast as possible.",
+          "reality": "Longitudinal studies point the other way over the long run. English learners in strong dual language programs tend to match or pass peers schooled only in English by the upper grades, even if early scores look lower."
+        }
+      ],
+      "terms": [
+        {
+          "term": "two-way immersion",
+          "def": "A dual language program that mixes native speakers of English and of a partner language in the same classes."
+        },
+        {
+          "term": "one-way dual language",
+          "def": "A program that teaches mainly one language group, such as English learners or heritage speakers, through two languages."
+        },
+        {
+          "term": "90/10 model",
+          "def": "A design that starts with about 90 percent of instruction in the partner language and moves toward an even split over the grades."
+        }
+      ],
+      "people": [
+        "Wayne Thomas",
+        "Virginia Collier",
+        "Kathryn Lindholm-Leary",
+        "Guadalupe Valdés"
+      ],
+      "sources": [
+        {
+          "cite": "Valdés, G. (1997). Dual-language immersion programs: A cautionary note concerning the education of language-minority students. Harvard Educational Review, 67(3), 391–430.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.17763/haer.67.3.n5q175qp86120948"
+        },
+        {
+          "cite": "Lindholm-Leary, K. J. (2001). Dual language education. Multilingual Matters.",
+          "year": 2001,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853595332"
+        },
+        {
+          "cite": "Thomas, W. P., & Collier, V. P. (2002). A national study of school effectiveness for language minority students' long-term academic achievement. Center for Research on Education, Diversity & Excellence.",
+          "year": 2002,
+          "kind": "report"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "immersion-education",
+        "additive-subtractive-bilingualism",
+        "language-commodification",
+        "linguistic-interdependence-cup"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "clil-emi",
+      "strand": "multilingual",
+      "title": "CLIL and English-medium instruction",
+      "tier": "extended",
+      "order": 13,
+      "gist": "CLIL teaches school subjects through an additional language with planned aims for both content and language, while English-medium instruction teaches university courses in English, often with little language support.",
+      "explain": [
+        "Content and language integrated learning (CLIL) is the name used mainly in Europe for teaching a subject, such as history or biology, through a language other than the students' main one, usually English. Its defining feature is a dual focus: lessons are planned for both subject learning and language learning. Do Coyle's 4Cs framework sums up the aims as content, communication, cognition and culture.",
+        "Research on CLIL, including Christiane Dalton-Puffer's classroom studies, generally finds gains in listening, reading, vocabulary and confidence, with smaller effects on grammatical accuracy and writing. The evidence is debated. CLIL students are often selected or self-selected, so stronger learners may simply be the ones who enroll, and fair comparisons with regular classes are hard to make.",
+        "English-medium instruction (EMI) is the university cousin. Ernesto Macaro defines it as using English to teach academic subjects where most people's first language is not English. It is spreading quickly, driven by internationalization, yet it often has no stated language aims at all. Lecturers are subject experts, not language teachers, and researchers ask whether students learn the content as well in English as they would in their own language."
+      ],
+      "example": "In a Spanish secondary school, a geography teacher runs a CLIL unit on rivers in English. She pre-teaches words like 'erosion' and 'tributary', gives sentence frames for describing cause and effect, and grades both the map project and the language. Across town, a university engineering course is taught in English by a professor who never mentions language. That second class is EMI.",
+      "whyItMatters": "Graduates of Second Language Studies programs find work supporting CLIL and EMI abroad, training subject teachers, or teaching English for academic purposes to EMI students. Advisors can point students to this niche, which needs people who understand both language learning and content teaching.",
+      "sayIt": "CLIL is teaching a subject in another language while deliberately teaching the language too. EMI is teaching the subject in English, usually at university, and the language part is often left to chance. That gap is where language specialists come in.",
+      "misconceptions": [
+        {
+          "myth": "Teaching a subject in English automatically improves students' English.",
+          "reality": "Exposure helps comprehension and vocabulary, but without planned language support the gains in accuracy and academic writing are modest, and content learning can suffer when students struggle to follow."
+        }
+      ],
+      "terms": [
+        {
+          "term": "4Cs framework",
+          "def": "Do Coyle's summary of CLIL aims: content, communication, cognition and culture."
+        },
+        {
+          "term": "English-medium instruction",
+          "def": "Teaching academic subjects in English in a setting where most people's first language is not English, usually at university."
+        },
+        {
+          "term": "dual focus",
+          "def": "Planning lessons with explicit goals for both subject knowledge and language development."
+        }
+      ],
+      "people": [
+        "Do Coyle",
+        "Christiane Dalton-Puffer",
+        "Ernesto Macaro"
+      ],
+      "sources": [
+        {
+          "cite": "Coyle, D., Hood, P., & Marsh, D. (2010). CLIL: Content and language integrated learning. Cambridge University Press.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9781009024549"
+        },
+        {
+          "cite": "Dalton-Puffer, C. (2007). Discourse in content and language integrated learning (CLIL) classrooms. John Benjamins.",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.20"
+        },
+        {
+          "cite": "Macaro, E. (2018). English medium instruction: Content and language in policy and practice. Oxford University Press.",
+          "year": 2018,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "content-based-instruction-and-clil",
+        "english-for-specific-purposes",
+        "linguistic-imperialism",
+        "immersion-education"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "us-bilingual-education-policy",
+      "strand": "multilingual",
+      "title": "U.S. bilingual education law and policy",
+      "tier": "extended",
+      "order": 14,
+      "gist": "U.S. law requires schools to give English learners meaningful access to instruction, but whether that means bilingual education has swung back and forth for more than fifty years.",
+      "explain": [
+        "The Bilingual Education Act of 1968, Title VII of a federal education law, funded districts that tried teaching children in their home languages. In Lau v. Nichols (1974), the Supreme Court held that San Francisco schools violated the Civil Rights Act by teaching Chinese-speaking students only in English with no support: identical treatment was not equal access. Lau required meaningful help but did not require any particular method, such as bilingual education.",
+        "The tide then turned. In 1998 California voters passed Proposition 227, which largely replaced bilingual programs with a year of structured English immersion, and Arizona and Massachusetts passed similar measures. In 2002 the federal No Child Left Behind Act retired the Bilingual Education Act, shifting attention to English proficiency and testing. Scholars such as James Crawford and Terrence Wiley showed how these moves reflected attitudes toward immigrants as much as research.",
+        "Since the 2010s, policy has moved back toward valuing bilingualism. States created the Seal of Biliteracy, a diploma award for proficiency in two or more languages, beginning with California in 2011. California voters repealed most of Proposition 227 in 2016, and dual language programs have spread. Federal law still requires schools to identify English learners, serve them and track their progress."
+      ],
+      "example": "In 1970s San Francisco, a Chinese-speaking boy sits in an English-only classroom, copying from the board without understanding a word. Students like him were the plaintiffs in Lau. Afterward, his district has to do something: an ESL class, bilingual teaching, or both. Decades later, a student in the same state can graduate with a Seal of Biliteracy for keeping up her Cantonese.",
+      "whyItMatters": "Policy explains the jobs. Requirements that grew from Lau and later laws are why districts hire ESL and bilingual teachers, and seals of biliteracy reward students for languages they already have. Knowing this history helps an advisor explain why the field's job market rises and falls with politics.",
+      "sayIt": "The law says schools must make sure kids learning English can actually understand their lessons. How they do it, in English only or in two languages, has swung with politics, and right now the pendulum favors bilingualism.",
+      "misconceptions": [
+        {
+          "myth": "Lau v. Nichols required schools to provide bilingual education.",
+          "reality": "Lau required schools to take steps so English learners could participate meaningfully. It left the method open, so an ESL program could satisfy it as well as a bilingual one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Lau v. Nichols",
+          "def": "The 1974 Supreme Court decision that schools must give English learners meaningful access to instruction, not just the same classroom."
+        },
+        {
+          "term": "structured English immersion",
+          "def": "A program that teaches English learners mostly in English, adapted for their level, with little home-language use."
+        },
+        {
+          "term": "Seal of Biliteracy",
+          "def": "A state award on a high school diploma recognizing proficiency in English and at least one other language."
+        }
+      ],
+      "people": [
+        "James Crawford",
+        "Terrence Wiley"
+      ],
+      "sources": [
+        {
+          "cite": "Ovando, C. J. (2003). Bilingual education in the United States: Historical development and current issues. Bilingual Research Journal, 27(1), 1–24.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/15235882.2003.10162589"
+        },
+        {
+          "cite": "Crawford, J. (2004). Educating English learners: Language diversity in the classroom (5th ed.). Bilingual Educational Services.",
+          "year": 2004,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "bilingual-education-models"
+      ],
+      "related": [
+        "orientations-language-planning",
+        "language-policy-planning",
+        "dual-language-education",
+        "english-learner-labels"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "english-learner-labels",
+      "strand": "multilingual",
+      "title": "English learner labels and what they do",
+      "tier": "extended",
+      "order": 15,
+      "gist": "The labels schools give multilingual students, such as limited English proficient or emergent bilingual, carry assumptions about deficit or strength and decide services, testing and when support ends.",
+      "explain": [
+        "U.S. federal law long used 'limited English proficient' (LEP); current law says 'English learner' (EL). Both define students by what they lack. Ofelia García, Jo Anne Kleifgen and colleagues proposed 'emergent bilinguals' instead, to name what these students are becoming: people who use two or more languages. The change is not cosmetic, they argue, because a label shapes what teachers expect and what programs build.",
+        "Labels also do legal and administrative work. A home language survey and an English proficiency test place a student in the EL category. That brings services and yearly testing until the student meets reclassification criteria and is reclassified as fluent English proficient, or a similar term. Criteria differ from state to state, so a student can be an EL in one state and not in the next.",
+        "'Long-term English learner' names students, often born in the United States, who remain ELs after many years of schooling, commonly defined as six or more. Kate Menken and colleagues showed that many have had inconsistent, subtractive schooling rather than lacking ability. Critics say the label blames students for system failures; supporters say it makes an overlooked group visible. Many writers now prefer 'multilingual learner', and no term is settled."
+      ],
+      "example": "Marisol was born in Fresno, speaks Spanish at home and English with friends, and is in tenth grade. She has been classified as an English learner since kindergarten because her academic English score keeps falling just short of the cutoff. Now labeled a long-term EL, she is placed in an ESL class instead of an elective. Her teachers call her fluent. The label, more than her language, shapes her schedule.",
+      "whyItMatters": "Many students who come to Second Language Studies were once labeled ELs and still carry the label's sting. Others will work in schools where these categories decide funding and placement. Knowing what each label means and implies helps an advisor talk about students' histories with respect.",
+      "sayIt": "'English learner' and 'emergent bilingual' can describe the same kid, but they tell different stories. One says what is missing, the other says what is growing. And in school, the label you get decides the classes and tests you get.",
+      "misconceptions": [
+        {
+          "myth": "A long-term English learner is a student who has not tried hard enough to learn English.",
+          "reality": "Many long-term ELs are fluent in everyday English and have often had interrupted or inconsistent programs. Their status usually reflects school histories and test cutoffs more than effort or ability."
+        }
+      ],
+      "terms": [
+        {
+          "term": "emergent bilingual",
+          "def": "A term for students developing English alongside a home language, chosen to emphasize their growing bilingualism rather than a deficit."
+        },
+        {
+          "term": "reclassification",
+          "def": "The official process by which a student exits English learner status after meeting state criteria."
+        },
+        {
+          "term": "long-term English learner",
+          "def": "A student still classified as an English learner after many years in U.S. schools."
+        }
+      ],
+      "people": [
+        "Ofelia García",
+        "Jo Anne Kleifgen",
+        "Kate Menken"
+      ],
+      "sources": [
+        {
+          "cite": "García, O., Kleifgen, J. A., & Falchi, L. (2008). From English language learners to emergent bilinguals (Equity Matters: Research Review No. 1). Teachers College, Columbia University.",
+          "year": 2008,
+          "kind": "report"
+        },
+        {
+          "cite": "Menken, K., & Kleyn, T. (2010). The long-term impact of subtractive schooling in the educational experiences of secondary English language learners. International Journal of Bilingual Education and Bilingualism, 13(4), 399–417.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "García, O., & Kleifgen, J. A. (2018). Educating emergent bilinguals: Policies, programs, and practices for English learners (2nd ed.). Teachers College Press.",
+          "year": 2018,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "us-bilingual-education-policy"
+      ],
+      "related": [
+        "difference-not-deficit",
+        "raciolinguistics",
+        "bics-calp",
+        "test-fairness-and-bias"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "monolingual-bias-multicompetence",
       "strand": "multilingual",
       "title": "The Monolingual Bias and Multicompetence",
@@ -823,6 +1317,83 @@
       "confidence": "high"
     },
     {
+      "id": "third-language-acquisition",
+      "strand": "multilingual",
+      "title": "Learning a third language",
+      "aka": [
+        "L3 acquisition",
+        "third language acquisition"
+      ],
+      "tier": "extended",
+      "order": 18,
+      "gist": "When someone learns a third language, either of their earlier languages can shape it, and researchers disagree about what decides which one does.",
+      "explain": [
+        "Third language (L3) acquisition studies people who already know two languages and are learning another. The key difference from second language learning is choice. A Spanish–English bilingual learning Portuguese has two possible sources of transfer, the carrying over of patterns from a known language. Researchers want to know which source wins, when, and why, because the answer tests theories of how linguistic knowledge is stored and used.",
+        "Three classic models give different answers. The Cumulative Enhancement Model, from Suzanne Flynn and colleagues, says any earlier language can help and none harms. The L2 Status Factor, from Camilla Bardel and Ylva Falk, says an earlier non-native language (the L2) is favored over the native one, because it was learned in a similar way. The Typological Primacy Model, from Jason Rothman, says the mind picks whichever language seems structurally closer to the new one.",
+        "Evidence supports parts of each, and the field still debates whether learners copy one whole grammar at the start or mix sources feature by feature. Newer proposals, such as the Linguistic Proximity Model and the Scalpel Model, argue for property-by-property transfer. Work by Jasone Cenoz and others also shows that multilingual experience itself, such as awareness of how languages differ, can make later languages easier to learn."
+      ],
+      "example": "Two students start beginning Portuguese. One grew up with Spanish and English. When she hears that Portuguese can drop subjects ('Falo português', 'I speak Portuguese'), she accepts it at once, because Spanish works the same way. The other grew up with Japanese and learned English in school. Japanese also drops subjects, yet he keeps adding 'eu' (I), leaning on English, the language that looks closer to Portuguese and that he, too, learned in a classroom.",
+      "whyItMatters": "Many students in a Second Language Studies program are already bilingual and adding a third or fourth language. Knowing that earlier languages can help or interfere, depending partly on perceived similarity, lets an advisor set realistic expectations and point students toward languages where their existing repertoire is an asset.",
+      "sayIt": "You are not starting from zero. Both of your languages come with you into the new one. The one that feels closer will usually help most, though it can also trip you up.",
+      "misconceptions": [
+        {
+          "myth": "A third language is learned just like a second one, only with more experience behind you.",
+          "reality": "Knowing two languages changes the process. Learners can draw on either one, often the one that seems structurally closer, and multilingual experience can speed learning in ways a first-time learner does not have."
+        }
+      ],
+      "terms": [
+        {
+          "term": "transfer source",
+          "def": "The previously known language whose patterns a learner carries into the new language."
+        },
+        {
+          "term": "typological proximity",
+          "def": "How similar two languages are in structure, such as word order, sounds or grammar."
+        },
+        {
+          "term": "wholesale transfer",
+          "def": "The idea that learners copy one whole earlier grammar as their starting point, rather than mixing features from several languages."
+        }
+      ],
+      "people": [
+        "Jason Rothman",
+        "Suzanne Flynn",
+        "Camilla Bardel",
+        "Ylva Falk",
+        "Jasone Cenoz"
+      ],
+      "sources": [
+        {
+          "cite": "Bardel, C., & Falk, Y. (2007). The role of the second language in third language acquisition: The case of Germanic syntax. Second Language Research, 23(4), 459–484.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658307080557"
+        },
+        {
+          "cite": "Rothman, J. (2011). L3 syntactic transfer selectivity and typological determinacy: The typological primacy model. Second Language Research, 27(1), 107–127.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658310386439"
+        },
+        {
+          "cite": "Rothman, J., González Alonso, J., & Puig-Mayenco, E. (2019). Third language acquisition and linguistic transfer. Cambridge University Press.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9781316014660"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "linguistic-typology",
+        "monolingual-bias-multicompetence"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "heritage-language-learners",
       "strand": "multilingual",
       "title": "Heritage Speakers and Heritage Language Learners",
@@ -901,6 +1472,84 @@
         "difference-not-deficit"
       ],
       "hawaii": "Hawaiʻi's plantation and immigration history means many local students have a family tie to Japanese, Ilokano, Korean, Chinese, Samoan or other languages, and Hawaiian is a heritage language for many Native Hawaiian students who did not grow up speaking it.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-attrition",
+      "strand": "multilingual",
+      "title": "Language attrition: losing a language you once knew",
+      "aka": [
+        "first language attrition",
+        "L1 attrition"
+      ],
+      "tier": "extended",
+      "order": 20,
+      "gist": "Attrition is the gradual weakening of a language a healthy person once knew well, usually because they stopped using it, and in adults it hits word retrieval before grammar.",
+      "explain": [
+        "Language attrition is the loss of skill in a language someone had fully acquired, caused by reduced use rather than brain injury or illness. The classic case is an immigrant adult whose first language fades after decades abroad. Researchers such as Monika Schmid and Barbara Köpke treat attrition as a normal part of bilingual life: two languages compete in one mind, and the one used less becomes harder to reach.",
+        "In adults, the losses are mostly in access, not knowledge. Speakers pause to find words, borrow from their other language, and sound a little less fluent, but their core grammar usually stays intact and listeners often notice little. Children are different. When the switch happens before roughly puberty, a first language can fade far more completely, so age at emigration is one of the strongest predictors of how much is lost.",
+        "Surprisingly, sheer amount of continued use predicts adult attrition only weakly in large studies, and researchers are still working out what else matters, such as attitudes toward the language. Researchers also debate where attrition ends and incomplete acquisition begins, a live question for heritage speakers, whose home language may never have finished developing. Relearning is usually much faster than first learning, which suggests the knowledge is dormant rather than erased."
+      ],
+      "example": "Christophe Pallier and colleagues studied adults born in Korea and adopted by French families as young children. As adults, they recognized Korean sentences no better than French people who had never heard the language, and brain imaging showed Korean treated like an unfamiliar language. By contrast, picture a German engineer who moved to Canada at thirty and has lived there forty years: she sometimes hunts for German words on the phone with her sister, yet her German grammar is still solid.",
+      "whyItMatters": "Heritage students and returning study-abroad students often worry that a language is 'gone.' An advisor who knows attrition research can reassure them that adult losses are mostly about retrieval, that relearning is fast, and that heritage or refresher courses are a realistic path back rather than an embarrassment.",
+      "sayIt": "If your first language feels rusty, it probably has not disappeared. Mostly the words are harder to reach. People who come back to a language usually recover it much faster than they first learned it.",
+      "misconceptions": [
+        {
+          "myth": "If you stop using a language for years, it gets erased and you have to start over.",
+          "reality": "In adults, attrition mostly slows access to words. Grammar usually survives and relearning is quick, which suggests the knowledge is dormant. Deep loss is mainly a risk when the switch happens in early childhood."
+        },
+        {
+          "myth": "Losing a language you once spoke well is a sign of cognitive decline.",
+          "reality": "Attrition is non-pathological. It happens to healthy people because two languages compete for use, and the less-used one becomes slower to retrieve."
+        }
+      ],
+      "terms": [
+        {
+          "term": "first language attrition",
+          "def": "The weakening of a person's native language after they shift to using another language most of the time."
+        },
+        {
+          "term": "incomplete acquisition",
+          "def": "A contested term for a home language that stopped developing in childhood, as opposed to one that was fully learned and later lost."
+        },
+        {
+          "term": "savings",
+          "def": "The relearning advantage: a forgotten language or word comes back faster than it took to learn the first time."
+        }
+      ],
+      "people": [
+        "Monika Schmid",
+        "Barbara Köpke"
+      ],
+      "sources": [
+        {
+          "cite": "Köpke, B., & Schmid, M. S. (2004). Language attrition: The next phase. In M. S. Schmid, B. Köpke, M. Keijzer, & L. Weilemar (Eds.), First language attrition: Interdisciplinary perspectives on methodological issues (pp. 1–43). John Benjamins.",
+          "year": 2004,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1075/sibil.28.02kop"
+        },
+        {
+          "cite": "Pallier, C., Dehaene, S., Poline, J.-B., LeBihan, D., Argenti, A.-M., Dupoux, E., & Mehler, J. (2003). Brain imaging of language plasticity in adopted adults: Can a second language replace the first? Cerebral Cortex, 13(2), 155–161.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/cercor/13.2.155"
+        },
+        {
+          "cite": "Schmid, M. S. (2011). Language attrition. Cambridge University Press.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511852046"
+        }
+      ],
+      "prereqs": [
+        "heritage-language-learners"
+      ],
+      "related": [
+        "language-maintenance-shift",
+        "critical-period-hypothesis",
+        "bilingual-language-processing",
+        "age-rate-vs-attainment"
+      ],
       "confidence": "high"
     },
     {
@@ -1059,6 +1708,85 @@
         "language-revitalization-approaches"
       ],
       "hawaii": "Hawaiian is a widely cited case. Within a few generations of being removed from schools it had very few child speakers, and it is now one of the best-known examples of a community reversing that course.",
+      "confidence": "high"
+    },
+    {
+      "id": "gids-reversing-language-shift",
+      "strand": "multilingual",
+      "title": "Reversing language shift: the GIDS and EGIDS scales",
+      "aka": [
+        "GIDS",
+        "EGIDS",
+        "Graded Intergenerational Disruption Scale",
+        "RLS"
+      ],
+      "tier": "extended",
+      "order": 23,
+      "gist": "Fishman's scale ranks how far a language has stopped passing between generations and argues that revival depends most on families and communities speaking it to children again.",
+      "explain": [
+        "Language shift is when a community gradually stops using its language in favor of another. In Reversing Language Shift (1991), Joshua Fishman offered a way to judge how far shift has gone: the Graded Intergenerational Disruption Scale, or GIDS. It has eight stages. Stage 1 is a language used in national government and higher education; stage 8 is one remembered by only a few isolated elderly speakers.",
+        "Fishman's central claim sits at stage 6, where the language is passed from parents to children at home and in the neighborhood. He argued this is the hinge. Schools, media and official status help, but if children do not hear the language at home, those gains will not hold. Activists, he warned, often chase visible symbols while the home quietly slips away.",
+        "M. Paul Lewis and Gary Simons later expanded the scale into the EGIDS, thirteen levels from 0 (International) to 10 (Extinct). It adds categories such as Dormant, for a language with no fluent speakers that still carries identity for a community. Ethnologue uses it to rate languages. Critics note that some revivals rebuilt home use through schools first, so the order of steps is less fixed than a strict reading suggests."
+      ],
+      "example": "Imagine a community where grandparents speak the language, parents understand it but answer in English, and children know only greetings. On the GIDS this sits below stage 6, because transmission has broken between parents and children. Fishman would say a new high school course will not be enough. The priority is adults who learn well enough to speak it to their own children, plus everyday places where young families use it together.",
+      "whyItMatters": "Students drawn to revitalization often picture classrooms and apps. The GIDS gives an advisor a clear way to explain that the goal is new child speakers in homes, and that careers here include family programs, community organizing and preschool teaching as much as research.",
+      "sayIt": "When a language is in danger, linguists check one thing first: are kids still learning it at home? Schools and laws help, but that home link is what keeps a language alive.",
+      "misconceptions": [
+        {
+          "myth": "Once a language is taught in schools or made official, it is safe.",
+          "reality": "Fishman argued the opposite. Without transmission in homes and neighborhoods, school and legal gains are fragile, and children may learn the language as a subject without ever living in it."
+        }
+      ],
+      "terms": [
+        {
+          "term": "intergenerational transmission",
+          "def": "Parents and caregivers passing a language to children as part of everyday family life."
+        },
+        {
+          "term": "language shift",
+          "def": "A community's gradual move from using one language to using another, usually a more powerful one."
+        },
+        {
+          "term": "EGIDS",
+          "def": "The Expanded GIDS, a thirteen-level version of Fishman's scale used to rate the vitality of the world's languages."
+        },
+        {
+          "term": "dormant language",
+          "def": "A language with no fluent speakers that still serves as a marker of identity for a community, and so can be reawakened."
+        }
+      ],
+      "people": [
+        "Joshua Fishman",
+        "M. Paul Lewis",
+        "Gary Simons"
+      ],
+      "sources": [
+        {
+          "cite": "Fishman, J. A. (1991). Reversing language shift: Theoretical and empirical foundations of assistance to threatened languages. Multilingual Matters.",
+          "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Lewis, M. P., & Simons, G. F. (2010). Assessing endangerment: Expanding Fishman's GIDS. Revue Roumaine de Linguistique, 55(2), 103–120.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "Fishman, J. A. (Ed.). (2001). Can threatened languages be saved? Reversing language shift, revisited: A 21st century perspective. Multilingual Matters.",
+          "year": 2001,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-maintenance-shift"
+      ],
+      "related": [
+        "language-endangerment",
+        "language-revitalization-approaches",
+        "family-language-policy",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "Hawaiian revitalization is often discussed in debates about Fishman's ordering. Pūnana Leo immersion preschools, started by Hawaiian language educators and families, followed by Hawaiian-medium schools, used education to create young speakers and, through them, new Hawaiian-speaking homes, rather than waiting for home transmission to recover first.",
       "confidence": "high"
     },
     {
@@ -1225,6 +1953,228 @@
       ],
       "hawaii": "This is Hawaiʻi's own story. The first Pūnana Leo opened in Kekaha, Kauaʻi, in 1984, and the first public Kaiapuni classes began in 1987 at Keaukaha Elementary in Hilo and Waiau Elementary in Pearl City.",
       "confidence": "high"
+    },
+    {
+      "id": "new-speakers",
+      "strand": "multilingual",
+      "title": "New speakers and the question of authenticity",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Revitalization produces new speakers who learned a language at school or as adults, and their arrival raises hard questions about whose way of speaking counts as real.",
+      "explain": [
+        "A new speaker is someone who uses a minority language regularly but did not grow up with it at home, having learned it through immersion school, adult classes or personal effort. The term was popularized by a European research network in which Bernadette O'Rourke, Joan Pujolar and Fernando Ramallo were leading figures, studying languages such as Irish, Basque, Catalan and Galician. In some revitalizing languages, new speakers are now a large share of active users.",
+        "New speakers often speak differently. Their pronunciation, vocabulary and grammar may show influence from the dominant language, and they may favor a standardized school variety over local dialects. Some older native speakers hear this as inauthentic, and new speakers themselves may feel they lack the right to call the language theirs, even when they use it daily and raise children in it.",
+        "Current research treats new speakers as essential rather than deficient, since without them most endangered languages have no future. The open debate is what revitalization should aim for. Some argue programs should model elders' speech as closely as possible to keep its depth and regional richness. Others accept that languages change and a new variety is still the language. Many communities try to do both."
+      ],
+      "example": "Hawaiian scholar Richard Keao NeSmith contrasted 'Tūtū's Hawaiian', the speech of grandparents who grew up with the language, with what he called neo-Hawaiian, the Hawaiian of many school-trained speakers. He pointed to phrases translated word for word from English and idioms that were fading. His critique stirred debate, but its aim was to push programs to learn more from native speakers and older texts, not to dismiss the new generation.",
+      "whyItMatters": "Students in revitalization work are often new speakers themselves and may carry quiet anxiety about not being 'real' speakers. An advisor who knows this research can name that feeling, point out that it is widely shared, and frame their learning as part of how languages survive.",
+      "sayIt": "If you learned the language in school, you are a speaker of it. Almost every revived language depends on people like you. Listening closely to elders will make your speech richer, not more legitimate.",
+      "misconceptions": [
+        {
+          "myth": "Only people who grew up speaking a language at home are real speakers of it.",
+          "reality": "Researchers treat new speakers as full speakers whose variety reflects how they learned. In revitalization they are often the main hope for the language, even as communities debate which features to protect."
+        }
+      ],
+      "terms": [
+        {
+          "term": "new speaker",
+          "def": "Someone who regularly uses a minority language they learned outside the home, for example through immersion schooling or adult study."
+        },
+        {
+          "term": "traditional native speaker",
+          "def": "Someone who acquired the language from family and community in childhood; in Hawaiian, a mānaleo."
+        },
+        {
+          "term": "legitimacy",
+          "def": "Being recognized by others, and by oneself, as a rightful speaker of a language."
+        }
+      ],
+      "people": [
+        "Bernadette O'Rourke",
+        "Joan Pujolar",
+        "Fernando Ramallo",
+        "Richard Keao NeSmith"
+      ],
+      "sources": [
+        {
+          "cite": "O'Rourke, B., Pujolar, J., & Ramallo, F. (2015). New speakers of minority languages: The challenging opportunity. Foreword. International Journal of the Sociology of Language, 231, 1–20.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/ijsl-2014-0029"
+        },
+        {
+          "cite": "NeSmith, R. K. (2005). Tūtū's Hawaiian and the emergence of a neo-Hawaiian language. ʻŌiwi: A Native Hawaiian Journal, 3(1).",
+          "year": 2005,
+          "kind": "article"
+        },
+        {
+          "cite": "Smith-Christmas, C., Ó Murchadha, N. P., Hornsby, M., & Moriarty, M. (Eds.). (2018). New speakers of minority languages: Linguistic ideologies and practices. Palgrave Macmillan.",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://doi.org/10.1057/978-1-137-57558-6"
+        }
+      ],
+      "prereqs": [
+        "language-revitalization-approaches"
+      ],
+      "related": [
+        "hawaiian-language-revitalization",
+        "native-speakerism",
+        "language-ideologies",
+        "standard-language-ideology"
+      ],
+      "hawaii": "Hawaiian is a central case. Many fluent speakers today learned through Hawaiian-medium schooling or university study, and community discussion of neo-Hawaiian versus the Hawaiian of mānaleo (native speakers) mirrors the international new-speaker debate.",
+      "confidence": "high"
+    },
+    {
+      "id": "indigenous-language-rights-policy",
+      "strand": "multilingual",
+      "title": "Indigenous language rights and policy",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Laws and international declarations now recognize Indigenous peoples' right to use, teach and learn through their own languages, reversing earlier policies that tried to stamp them out.",
+      "explain": [
+        "For much of the nineteenth and twentieth centuries, governments in the United States, Canada, Australia and elsewhere used schools to replace Indigenous languages, often punishing children for speaking them. Indigenous language rights policy is the reversal of that history: laws and declarations stating that Indigenous peoples may use their languages in public life and educate their children through them.",
+        "In the United States, the Native American Languages Act of 1990 made it federal policy to protect the rights of Native Americans, including Native Hawaiians, to use and develop their languages, and recognized tribes' right to use them as a medium of instruction (the language teaching is done in) in federally funded Indian schools. The United Nations Declaration on the Rights of Indigenous Peoples (2007) affirms Indigenous peoples' right to run their own schools that teach in their languages, and the UN named 2022–2032 the International Decade of Indigenous Languages.",
+        "Scholars such as Teresa McCarty stress the gap between recognition and resources. A declaration is not a budget, a teacher-preparation program or a curriculum, and testing rules built around English can squeeze immersion schools. Most researchers see these instruments as necessary foundations whose real value depends on Indigenous communities controlling how they are used."
+      ],
+      "example": "Imagine a Diné (Navajo) community that wants its elementary school to teach mainly in Navajo. A century ago, the school would have punished children for speaking it. Today the community can point to federal policy that supports Native languages in schooling. It still has to find certified Navajo-speaking teachers, write materials, and show progress under state testing rules, and that is where most of the work lies.",
+      "whyItMatters": "These policies help explain why Indigenous-language teaching, curriculum and teacher-preparation jobs exist, and why grant funding appears in this area. An advisor can connect students interested in revitalization to the legal and policy frame that shapes those careers.",
+      "sayIt": "For a long time, schools tried to erase Indigenous languages. Now U.S. law and international agreements say communities have a right to teach in them. Turning that right into real programs is the hard part.",
+      "misconceptions": [
+        {
+          "myth": "Once a right to Indigenous-language education is written into law, the programs follow.",
+          "reality": "Rights documents set direction but rarely bring enough funding, teachers or flexibility in testing. Communities usually build programs themselves, and policy scholars track this gap closely."
+        }
+      ],
+      "terms": [
+        {
+          "term": "medium of instruction",
+          "def": "The language in which school subjects are taught, as opposed to a language taught only as a subject."
+        },
+        {
+          "term": "UNDRIP",
+          "def": "The United Nations Declaration on the Rights of Indigenous Peoples, a nonbinding statement of Indigenous rights that includes language and education."
+        },
+        {
+          "term": "Native American Languages Act",
+          "def": "The U.S. federal law of 1990 declaring support for Native American languages, including those of Alaska Natives and Native Hawaiians, in public life and schooling."
+        }
+      ],
+      "people": [
+        "Teresa McCarty"
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Congress. (1990). Native American Languages Act, Pub. L. No. 101-477.",
+          "year": 1990,
+          "kind": "report"
+        },
+        {
+          "cite": "United Nations. (2007). United Nations Declaration on the Rights of Indigenous Peoples (General Assembly Resolution 61/295).",
+          "year": 2007,
+          "kind": "report"
+        },
+        {
+          "cite": "McCarty, T. L. (2013). Language planning and policy in Native America: History, theory, praxis. Multilingual Matters.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847698643"
+        }
+      ],
+      "prereqs": [
+        "language-endangerment"
+      ],
+      "related": [
+        "linguistic-human-rights",
+        "language-policy-planning",
+        "us-bilingual-education-policy",
+        "hawaiian-language-revitalization"
+      ],
+      "hawaii": "The Native American Languages Act explicitly includes Native Hawaiians, so its policy of support covers Hawaiian. Separately, the 1978 state constitutional convention made English and Hawaiian the official languages of Hawaiʻi.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-documentation-conservation",
+      "strand": "multilingual",
+      "title": "Language documentation and conservation",
+      "aka": [
+        "documentary linguistics"
+      ],
+      "tier": "extended",
+      "order": 28,
+      "gist": "Documentary linguistics makes lasting, well-archived recordings of how a language is actually used, built with the community so future speakers and learners can draw on them.",
+      "explain": [
+        "Language documentation aims to create a lasting, multipurpose record of a language: recorded conversations, stories, songs and ceremonies, with transcriptions, translations and notes, stored in an archive where they will survive. Nikolaus Himmelmann argued in 1998 that this is a distinct task from description, which produces a grammar and a dictionary. A good documentary collection serves uses no one can predict yet, including revitalization decades later.",
+        "The field grew quickly from the 1990s as linguists became alarmed at the pace of language endangerment. It brought standards for recording quality, metadata (information describing each recording) and archiving. Just as important, it shifted toward collaboration: communities increasingly decide what is recorded, who may access it, and how it is used, and some recordings are restricted for cultural reasons.",
+        "Critics within the field warn that archives full of recordings do not by themselves keep a language spoken, and that projects can serve academic careers more than communities. The word conservation signals the answer many now favor: documentation tied to teaching, learning materials and community goals, so the record supports speakers rather than standing in for them."
+      ],
+      "example": "A team works with the last fluent speakers of a small language. They record a fishing trip narrated as it happens, an argument over land, and children's games remembered by elders. A community member transcribes each recording, the linguist adds translations and grammatical notes, and the files go to an archive under access rules the community sets. Years later, a local teacher uses the same recordings to build lessons.",
+      "whyItMatters": "Documentation is a real career path for Second Language Studies and linguistics graduates: fieldwork, archiving, transcription and community materials. Knowing the field's collaborative ethic helps an advisor steer students toward projects that serve communities, and toward training in recording, metadata and research ethics.",
+      "sayIt": "Documentation means recording a language as people really use it and keeping those recordings safe for a long time. The best projects are done with the community, so the records help people keep speaking.",
+      "misconceptions": [
+        {
+          "myth": "Documenting a language means writing its grammar and dictionary.",
+          "reality": "That is description. Documentation creates a broad, archived record of real speech that later grammars, dictionaries and teaching materials can be built from."
+        },
+        {
+          "myth": "Once a language is fully recorded, it has been saved.",
+          "reality": "Recordings preserve knowledge but do not create speakers. That is why the field now pairs documentation with conservation: materials, teaching and community use."
+        }
+      ],
+      "terms": [
+        {
+          "term": "documentary linguistics",
+          "def": "The branch of linguistics that creates lasting, archived records of a language in use."
+        },
+        {
+          "term": "descriptive linguistics",
+          "def": "Analyzing a language to produce grammars, dictionaries and accounts of its sound system."
+        },
+        {
+          "term": "metadata",
+          "def": "Information about a recording, such as who is speaking, where, when, in what language, and who may access it."
+        },
+        {
+          "term": "language archive",
+          "def": "An institution that stores recordings and documents long term and manages who can use them."
+        }
+      ],
+      "people": [
+        "Nikolaus Himmelmann",
+        "Lyle Campbell"
+      ],
+      "sources": [
+        {
+          "cite": "Himmelmann, N. P. (1998). Documentary and descriptive linguistics. Linguistics, 36(1), 161–195.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/ling.1998.36.1.161"
+        },
+        {
+          "cite": "Woodbury, A. C. (2011). Language documentation. In P. K. Austin & J. Sallabank (Eds.), The Cambridge handbook of endangered languages (pp. 159–186). Cambridge University Press.",
+          "year": 2011,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1017/cbo9780511975981.009"
+        },
+        {
+          "cite": "Campbell, L., & Belew, A. (Eds.). (2018). Cataloguing the world's endangered languages. Routledge.",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315686028"
+        }
+      ],
+      "prereqs": [
+        "language-endangerment"
+      ],
+      "related": [
+        "language-revitalization-approaches",
+        "technology-for-language-revitalization",
+        "decolonizing-community-based-research",
+        "corpus-basics"
+      ],
+      "hawaii": "The University of Hawaiʻi at Mānoa is a major hub for the field. It publishes the open-access journal Language Documentation & Conservation, hosts the International Conference on Language Documentation and Conservation, and a team there helped build the Catalogue of Endangered Languages.",
+      "confidence": "high"
     }
   ],
   "items": [
@@ -1344,6 +2294,66 @@
       "why": "The first two terms describe when the languages arrive. Differentiation and mixing describe what children do with them, and both are normal: children can keep languages apart and still borrow a word to fill a gap."
     },
     {
+      "id": "family-language-policy--1",
+      "concept": "family-language-policy",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A student says her parents 'gave up' on Korean because she answered them in English from age six. Using family language policy, how would you explain what happened without blaming anyone?",
+      "answer": "The family's beliefs and plans were only part of the picture. School, friends and media gave her far more English than the home gave Korean, and she, as a child, also shaped what the family spoke. Losing the home language is a common result of that social pressure, not a personal failure.",
+      "points": [
+        "Policy includes beliefs, practices and management",
+        "Outside exposure outweighed home input",
+        "Children are agents who reshape family language use",
+        "Loss reflects social pressure, not failure"
+      ]
+    },
+    {
+      "id": "family-language-policy--2",
+      "concept": "family-language-policy",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which of these is an example of language management in a family?",
+      "choices": [
+        "Believing that bilingualism will help the child's future career",
+        "Switching to English whenever a neighbor drops by",
+        "Enrolling the child in a Saturday heritage-language school",
+        "Feeling embarrassed when the child mixes two languages"
+      ],
+      "answer": 2,
+      "why": "Management is a deliberate step to steer a child's language, like signing up for a class. A belief about usefulness is ideology, switching for a visitor is everyday practice, and embarrassment about mixing is an attitude tied to ideology."
+    },
+    {
+      "id": "family-language-policy--3",
+      "concept": "family-language-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research on family language policy shows that one parent, one language is the most reliable way to raise a child who actively speaks both languages.",
+      "answer": false,
+      "why": "It is a popular strategy, but De Houwer's survey found children more often spoke the minority language when both parents used it at home. How much a child hears and needs a language matters more than any single rule."
+    },
+    {
+      "id": "family-language-policy--4",
+      "concept": "family-language-policy",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each observation about a Filipino family to the part of family language policy it shows.",
+      "pairs": [
+        [
+          "The father thinks Tagalog is less useful than English",
+          "Ideology"
+        ],
+        [
+          "The family speaks Tagalog at meals but English during homework",
+          "Practice"
+        ],
+        [
+          "The parents hire a Tagalog-speaking babysitter on purpose",
+          "Management"
+        ]
+      ],
+      "why": "Ideology is what people believe about languages, practice is what they actually do, and management is a deliberate effort to change what happens."
+    },
+    {
       "id": "code-switching--1",
       "concept": "code-switching",
       "type": "recall",
@@ -1414,6 +2424,58 @@
         "matrix language"
       ],
       "why": "The matrix language sets the word order and grammatical endings, and the other language contributes words and phrases that fit into that frame."
+    },
+    {
+      "id": "bilingual-language-processing--1",
+      "concept": "bilingual-language-processing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do Spanish–English bilinguals recognize a word like 'piano', which exists in both languages, faster than a word that exists in only one? What does this tell us?",
+      "answer": "Because both languages are active at once, a cognate gets support from both mental vocabularies, so it is recognized faster. That would not happen if bilinguals simply switched one language off, so it is evidence for joint activation.",
+      "points": [
+        "Both languages are active during reading",
+        "Cognates are supported by both languages",
+        "This is evidence against a mental on-off switch"
+      ]
+    },
+    {
+      "id": "bilingual-language-processing--2",
+      "concept": "bilingual-language-processing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In an eye-tracking study, Russian–English bilinguals hear a Russian instruction to pick up a stamp ('marka'). Their eyes briefly flick to a marker on the table. What does this best show?",
+      "choices": [
+        "They had not yet learned the Russian word for stamp very well",
+        "Their English was active even while they listened only to Russian",
+        "They were code-switching into English to help themselves",
+        "Their Russian had started to weaken through attrition"
+      ],
+      "answer": 1,
+      "why": "The sound of 'marka' activated the similar English word 'marker', so English was competing even in a Russian-only task. That is joint activation. Nothing suggests weak Russian, deliberate switching, or attrition."
+    },
+    {
+      "id": "bilingual-language-processing--3",
+      "concept": "bilingual-language-processing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Joint activation means bilinguals are often confused about which language they are speaking.",
+      "answer": false,
+      "why": "Both languages are active, but bilinguals control which one comes out, usually without noticing. Brief interference is a sign of skilled management, not confusion."
+    },
+    {
+      "id": "bilingual-language-processing--4",
+      "concept": "bilingual-language-processing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "David Green proposed that bilinguals keep the unwanted language from intruding by actively suppressing it, an account called the ___ model.",
+      "answers": [
+        "Inhibitory Control",
+        "inhibitory control",
+        "inhibitory",
+        "IC"
+      ],
+      "why": "Green's Inhibitory Control model holds that the language not in use is suppressed. Researchers still debate how much of bilingual control works this way."
     },
     {
       "id": "bilingual-advantage-debate--1",
@@ -1722,6 +2784,331 @@
       "why": "Strong forms aim past spoken bilingualism to literacy in both languages, which is what lets students use both for study and work."
     },
     {
+      "id": "immersion-education--1",
+      "concept": "immersion-education",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent worries that putting her English-speaking son in French immersion will hurt his English. What does the research suggest you tell her?",
+      "answer": "Canadian studies found that English-speaking immersion students may lag briefly in early English reading but catch up and match comparable students, while reaching high French comprehension. For a child whose home language is secure, immersion adds a language rather than replacing one.",
+      "points": [
+        "A short early lag, then catch-up",
+        "First-language achievement matches comparison students",
+        "High second-language comprehension",
+        "Additive for majority-language children"
+      ]
+    },
+    {
+      "id": "immersion-education--2",
+      "concept": "immersion-education",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "After seven years of immersion, a student understands French lectures easily but makes frequent grammar errors when speaking. Which explanation and remedy best fit the immersion research?",
+      "choices": [
+        "She started after the critical period for grammar, so accuracy is now out of reach",
+        "She rarely had to produce precise French, so planned output and feedback on form would help",
+        "Her English is interfering, so her family should stop speaking English at home",
+        "She lacks motivation, so the program should reward fluency over accuracy"
+      ],
+      "answer": 1,
+      "why": "Swain's explanation was too little demand for precise output, and Lyster's work shows that attention to form helps. Immersion students started young, so age is not the issue, and dropping English at home is neither needed nor supported."
+    },
+    {
+      "id": "immersion-education--3",
+      "concept": "immersion-education",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The original St. Lambert immersion program was designed for children who already spoke French at home.",
+      "answer": false,
+      "why": "It was designed for English-speaking children learning French. That is why the findings concern majority-language children whose first language was never at risk."
+    },
+    {
+      "id": "immersion-education--4",
+      "concept": "immersion-education",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Merrill Swain's observation that immersion students understood French well but spoke it inaccurately led to her ___ Hypothesis.",
+      "answers": [
+        "Output",
+        "output",
+        "Comprehensible Output",
+        "comprehensible output"
+      ],
+      "why": "Swain argued that comprehension alone does not push learners to process grammar precisely. Having to produce language makes them notice what they cannot yet say."
+    },
+    {
+      "id": "immersion-education--5",
+      "concept": "immersion-education",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why is Canadian French immersion usually described as additive bilingualism?",
+      "choices": [
+        "French was added gradually, one school subject at a time, over many years",
+        "Students studied French as an extra subject on top of their regular lessons",
+        "The children's English was secure and valued, so French was added without replacing it",
+        "Students added English only after first building a strong foundation in French"
+      ],
+      "answer": 2,
+      "why": "Additive means a new language joins a secure first language rather than pushing it out. The other choices describe program schedules, not the relationship between the two languages."
+    },
+    {
+      "id": "dual-language-education--1",
+      "concept": "dual-language-education",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Spanish-speaking children in a 90/10 dual language program sometimes score lower in English in second grade. Why does this happen, and why is it not a reason to abandon the program?",
+      "answer": "Early on they get much less English time, so early English scores lag. Long-term studies found that by the upper grades English learners in strong dual language programs reach or pass peers from English-only programs, so the program should be judged over years, not one early test.",
+      "points": [
+        "Less English instruction in early grades",
+        "Long-term studies show catch-up and often better results",
+        "Judge outcomes over many years, not early scores"
+      ]
+    },
+    {
+      "id": "dual-language-education--2",
+      "concept": "dual-language-education",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which concern does this illustrate?",
+      "choices": [
+        "The short early lag in English reading scores",
+        "The subtractive bilingualism of English-only programs",
+        "The limited output that Swain found in immersion",
+        "The risk Valdés raised, now called the gentrification of dual language"
+      ],
+      "answer": 3,
+      "why": "Valdés cautioned that programs meant for minority children can be taken over by majority families seeking a career asset. The other choices are real ideas, but none is about who gets access to the program."
+    },
+    {
+      "id": "dual-language-education--3",
+      "concept": "dual-language-education",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In a two-way dual language program, native English speakers and native speakers of the partner language learn in the same classes.",
+      "answer": true,
+      "why": "That mix is what makes it two-way: each group learns from the other, and both learn through both languages."
+    },
+    {
+      "id": "dual-language-education--4",
+      "concept": "dual-language-education",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each program type to its description.",
+      "pairs": [
+        [
+          "Two-way dual language",
+          "English speakers and partner-language speakers learn together through both languages"
+        ],
+        [
+          "One-way dual language",
+          "One language group learns through two languages"
+        ],
+        [
+          "Transitional bilingual education",
+          "The home language is used briefly, then dropped for English"
+        ],
+        [
+          "English-only instruction",
+          "All teaching is in English from the first day"
+        ]
+      ],
+      "why": "Two-way and one-way programs both aim for lasting bilingualism; they differ in who is in the room. Transitional programs use the home language only as a bridge to English."
+    },
+    {
+      "id": "clil-emi--1",
+      "concept": "clil-emi",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What is the key difference between a CLIL lesson and a typical English-medium instruction lecture?",
+      "answer": "CLIL is planned with goals for both the subject and the language, so the teacher supports and assesses language. EMI, usually at university, teaches the subject in English with content goals only, by lecturers who are subject experts rather than language teachers.",
+      "points": [
+        "CLIL has a dual focus on content and language",
+        "EMI usually has content aims only",
+        "EMI is mostly in higher education",
+        "EMI lecturers are rarely trained in language teaching"
+      ]
+    },
+    {
+      "id": "clil-emi--2",
+      "concept": "clil-emi",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A university in Japan launches English-taught business degrees. Students say they follow only half of each lecture, and grades fall. Which response best fits the research?",
+      "choices": [
+        "Keep the lectures as they are, since exposure alone will close the gap",
+        "Admit only students whose English is already close to native",
+        "Add planned language support, such as academic English courses and lecturer training",
+        "Replace the English lectures with Japanese lectures and English homework"
+      ],
+      "answer": 2,
+      "why": "EMI often lacks language aims, and exposure alone brings modest gains while content learning can suffer. Planned support addresses the gap. Waiting for exposure ignores the problem, and the other two options abandon the program's goals."
+    },
+    {
+      "id": "clil-emi--3",
+      "concept": "clil-emi",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "One reason CLIL results are debated is that students who enter CLIL classes are often stronger learners to begin with.",
+      "answer": true,
+      "why": "Selection and self-selection mean some of CLIL's apparent advantage may come from who enrolls, not from the teaching. That makes fair comparisons hard."
+    },
+    {
+      "id": "clil-emi--4",
+      "concept": "clil-emi",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each of Coyle's 4Cs to what it covers in a CLIL lesson on the water cycle.",
+      "pairs": [
+        [
+          "Content",
+          "Knowledge of evaporation, condensation and rain"
+        ],
+        [
+          "Communication",
+          "Using the language to explain and discuss the cycle"
+        ],
+        [
+          "Cognition",
+          "Thinking skills such as comparing and predicting"
+        ],
+        [
+          "Culture",
+          "Awareness of how water use differs across communities"
+        ]
+      ],
+      "why": "The 4Cs remind teachers that a CLIL lesson has subject, language, thinking and intercultural aims at once, not just a topic taught in English."
+    },
+    {
+      "id": "us-bilingual-education-policy--1",
+      "concept": "us-bilingual-education-policy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Lau v. Nichols is often summed up as 'sameness is not equality.' What does that mean for a school with English learners?",
+      "answer": "Putting English learners in the same English-only classroom as everyone else, with no help, denies them real access to instruction. Schools must take steps so they can understand and take part, though the Court did not dictate which method to use.",
+      "points": [
+        "Identical treatment can deny equal access",
+        "Schools must provide meaningful support",
+        "No specific method, such as bilingual education, was required"
+      ]
+    },
+    {
+      "id": "us-bilingual-education-policy--2",
+      "concept": "us-bilingual-education-policy",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these U.S. policy events in order, from earliest to latest.",
+      "sequence": [
+        "The Bilingual Education Act funds home-language programs",
+        "Lau v. Nichols requires meaningful access for English learners",
+        "California's Proposition 227 restricts bilingual education",
+        "No Child Left Behind retires the Bilingual Education Act",
+        "California voters repeal most of Proposition 227"
+      ],
+      "why": "Support for bilingual education came first, then a turn toward English-only measures and testing, then a swing back toward valuing bilingualism."
+    },
+    {
+      "id": "us-bilingual-education-policy--3",
+      "concept": "us-bilingual-education-policy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A district places newly arrived English learners in regular English-only classes with no ESL, no bilingual help and no adapted materials. Which principle does this most clearly violate?",
+      "choices": [
+        "A federal rule that every district must offer bilingual education",
+        "The Lau requirement that English learners receive meaningful access to instruction",
+        "The Seal of Biliteracy rule that students be tested in two languages",
+        "Proposition 227's requirement of a year of structured English immersion"
+      ],
+      "answer": 1,
+      "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 was a California law that has since been largely repealed."
+    },
+    {
+      "id": "us-bilingual-education-policy--4",
+      "concept": "us-bilingual-education-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "California's Proposition 227 expanded bilingual education in the state's schools.",
+      "answer": false,
+      "why": "It did the opposite, largely replacing bilingual programs with structured English immersion. Voters repealed most of it in 2016."
+    },
+    {
+      "id": "us-bilingual-education-policy--5",
+      "concept": "us-bilingual-education-policy",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A diploma award recognizing graduates who are proficient in English and at least one other language is called the Seal of ___.",
+      "answers": [
+        "Biliteracy",
+        "biliteracy"
+      ],
+      "why": "The Seal of Biliteracy reflects the recent swing toward treating students' languages as a resource rather than a problem."
+    },
+    {
+      "id": "english-learner-labels--1",
+      "concept": "english-learner-labels",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A school counselor refers to the school's English learners as 'the LEP kids.' Explain what the term 'emergent bilingual' is meant to change, and why it matters beyond politeness.",
+      "answer": "'LEP' defines students by what they lack. 'Emergent bilingual' names what they are developing, two or more languages. García and colleagues argue labels shape teachers' expectations and the programs schools build, so a deficit label can lead to deficit teaching.",
+      "points": [
+        "LEP frames students by deficit",
+        "Emergent bilingual frames students by growing strengths",
+        "Labels shape expectations and programs"
+      ]
+    },
+    {
+      "id": "english-learner-labels--2",
+      "concept": "english-learner-labels",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What usually ends a student's official English learner status?",
+      "choices": [
+        "Completing six years of schooling in the United States",
+        "A parent request once the student reaches high school",
+        "Meeting the state's reclassification criteria, often including a proficiency test",
+        "Earning passing grades in all academic subjects for a year"
+      ],
+      "answer": 2,
+      "why": "Students exit through reclassification, which follows state criteria. Six or more years is a common threshold for being called a long-term EL, not a way out of the category."
+    },
+    {
+      "id": "english-learner-labels--3",
+      "concept": "english-learner-labels",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because states set their own reclassification criteria, the same student could be classified as an English learner in one state and not in another.",
+      "answer": true,
+      "why": "Criteria differ from state to state, which shows the label reflects administrative rules as well as a student's English."
+    },
+    {
+      "id": "english-learner-labels--4",
+      "concept": "english-learner-labels",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each label to what it means.",
+      "pairs": [
+        [
+          "Limited English proficient",
+          "An older federal term that defines students by what they lack"
+        ],
+        [
+          "Emergent bilingual",
+          "A term naming the bilingualism students are developing"
+        ],
+        [
+          "Long-term English learner",
+          "A student still classified as an EL after many years of school"
+        ],
+        [
+          "Reclassified",
+          "A former EL who has met the exit criteria"
+        ]
+      ],
+      "why": "The first two describe the same students from deficit and asset angles. The last two are administrative statuses that decide services and testing."
+    },
+    {
       "id": "monolingual-bias-multicompetence--1",
       "concept": "monolingual-bias-multicompetence",
       "type": "recall",
@@ -1852,6 +3239,79 @@
       "why": "MacSwan's disagreement is with the claim of a single undivided system, not with using students' languages in class. The trap is assuming that anyone who criticizes the theory must oppose multilingual teaching."
     },
     {
+      "id": "third-language-acquisition--1",
+      "concept": "third-language-acquisition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Korean–English bilingual who learned English in school starts Japanese and finds that Korean keeps helping with word order. Which L3 model fits this best, and what would the L2 Status Factor have predicted instead?",
+      "answer": "The Typological Primacy Model fits: Korean and Japanese are structurally very similar, so the learner draws on Korean. The L2 Status Factor would have predicted English, the learner's non-native L2, as the main source of transfer.",
+      "points": [
+        "Typological Primacy picks the structurally closer language",
+        "Korean and Japanese are typologically close",
+        "L2 Status Factor favors the earlier non-native language, here English"
+      ]
+    },
+    {
+      "id": "third-language-acquisition--2",
+      "concept": "third-language-acquisition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Catalan speaker learned German as an adult and is now learning Dutch. Her early Dutch word order follows German, not Catalan. Why is this case weak evidence for choosing between L3 models?",
+      "choices": [
+        "Her first language should always dominate, so the case shows a measurement error",
+        "German is both her L2 and closer to Dutch, so two models make the same prediction",
+        "Transfer stops once two languages are known, so the pattern must come from Dutch input",
+        "Her Catalan has fossilized, so it can no longer act as a transfer source"
+      ],
+      "answer": 1,
+      "why": "When the L2 is also the typologically closer language, the L2 Status Factor and the Typological Primacy Model predict the same outcome, so the case cannot separate them. Researchers look for learners whose L1 is the closer language. The other choices misstate how transfer works."
+    },
+    {
+      "id": "third-language-acquisition--3",
+      "concept": "third-language-acquisition",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Cumulative Enhancement Model holds that a previously known language can help a new language but does not harm it.",
+      "answer": true,
+      "why": "That is its defining claim: transfer from any earlier language is either helpful or neutral. Other models, and much evidence, show that transfer can also cause errors, which is why the model is contested."
+    },
+    {
+      "id": "third-language-acquisition--4",
+      "concept": "third-language-acquisition",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each model of third language acquisition to its main claim about which earlier language shapes the new one.",
+      "pairs": [
+        [
+          "Cumulative Enhancement Model",
+          "Any earlier language can help, and none harms"
+        ],
+        [
+          "L2 Status Factor",
+          "An earlier non-native language (the L2) is favored over the native one"
+        ],
+        [
+          "Typological Primacy Model",
+          "The language perceived as structurally closest is chosen"
+        ]
+      ],
+      "why": "The three models differ on what decides the source: accumulated benefit, the learner's L2 status, or perceived similarity. Newer work suggests transfer may be decided feature by feature rather than by one rule."
+    },
+    {
+      "id": "third-language-acquisition--5",
+      "concept": "third-language-acquisition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Jason Rothman's ___ Model predicts that learners transfer from whichever known language they perceive as structurally closest to the new one.",
+      "answers": [
+        "Typological Primacy",
+        "Typological Primacy Model",
+        "TPM"
+      ],
+      "why": "Typology means structural similarity between languages. The model's claim is that perceived similarity, not order of learning, decides the source."
+    },
+    {
       "id": "heritage-language-learners--1",
       "concept": "heritage-language-learners",
       "type": "recall",
@@ -1915,6 +3375,57 @@
         "passive"
       ],
       "why": "Receptive bilinguals have real knowledge of the language even if they do not speak it. It is a common heritage profile and a strong starting point for a class."
+    },
+    {
+      "id": "language-attrition--1",
+      "concept": "language-attrition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A 45-year-old student moved from Brazil to the U.S. at 20 and says her Portuguese is 'gone' because she struggles to find words when she calls home. What does attrition research suggest is happening, and what would you tell her?",
+      "answer": "She moved as an adult, so her Portuguese grammar is very likely intact. What has weakened is access: English competes for daily use, so Portuguese words are slower to retrieve. Relearning is usually fast, so a refresher or heritage course should bring it back quickly.",
+      "points": [
+        "Adult attrition mainly affects word retrieval, not core grammar",
+        "The two languages compete for use",
+        "Relearning is faster than first learning",
+        "Age at emigration matters a great deal"
+      ]
+    },
+    {
+      "id": "language-attrition--2",
+      "concept": "language-attrition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two siblings left Vietnam for Australia: one at age 6, one at age 22. Thirty years later, neither speaks Vietnamese much. What does attrition research most likely predict?",
+      "choices": [
+        "Both will have lost about the same amount, since both stopped using the language",
+        "The older sibling will have lost more, having had more years of Vietnamese to forget",
+        "The younger sibling will have lost far more, since early switches cause deeper loss",
+        "Neither will have lost anything, since a first language cannot be forgotten"
+      ],
+      "answer": 2,
+      "why": "Age at emigration is one of the strongest predictors. A language switched away from in early childhood can fade almost completely, while adults mostly lose speed of word access. Equal loss ignores age, and the last choice ignores the evidence from adoptees."
+    },
+    {
+      "id": "language-attrition--3",
+      "concept": "language-attrition",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In adults, language attrition usually begins with the breakdown of core grammar.",
+      "answer": false,
+      "why": "It usually begins with vocabulary access: slower word finding and more borrowing. Core grammar tends to be stable in people who emigrated as adults."
+    },
+    {
+      "id": "language-attrition--4",
+      "concept": "language-attrition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The non-pathological weakening of a previously acquired language through reduced use is called language ___.",
+      "answers": [
+        "attrition",
+        "loss"
+      ],
+      "why": "Attrition is the standard term. 'Non-pathological' separates it from language loss caused by stroke, injury or dementia."
     },
     {
       "id": "language-maintenance-shift--1",
@@ -2016,6 +3527,69 @@
         "moribund"
       ],
       "why": "Moribund languages still have speakers, sometimes many, but no new generation of them. The term marks the point where a language will fall silent unless transmission restarts."
+    },
+    {
+      "id": "gids-reversing-language-shift--1",
+      "concept": "gids-reversing-language-shift",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Fishman treat stage 6 of the GIDS, home and neighborhood transmission, as more important than winning schools or official status?",
+      "answer": "Because a language survives only if children keep acquiring it in daily life. School classes and legal status can be won while families stop speaking it, and then the next generation learns it only as a subject. Gains higher on the scale are fragile unless they rest on home transmission.",
+      "points": [
+        "Stage 6 is intergenerational transmission in families and neighborhoods",
+        "Schools and official status cannot replace home use",
+        "Higher-level gains are fragile without it"
+      ]
+    },
+    {
+      "id": "gids-reversing-language-shift--2",
+      "concept": "gids-reversing-language-shift",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A community whose language is spoken by grandparents but not by parents gets a one-time grant. Which plan would Fishman most likely support?",
+      "choices": [
+        "Bilingual road signs and a language logo for official buildings",
+        "A university course on the language's grammar for linguistics majors",
+        "Programs that bring young parents and children together to use the language daily",
+        "A polished mobile app with recorded vocabulary from elders"
+      ],
+      "answer": 2,
+      "why": "Fishman's priority is restoring transmission to children through families and neighborhoods. Signs are symbolic, a university course reaches adults outside the home, and an app may support learners but does not create home use on its own."
+    },
+    {
+      "id": "gids-reversing-language-shift--3",
+      "concept": "gids-reversing-language-shift",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "On the EGIDS, a language with no fluent speakers can be classed as Dormant rather than Extinct if it still carries identity for a community.",
+      "answer": true,
+      "why": "The EGIDS added Dormant to recognize languages that could be reawakened. People often assume no speakers means extinct, but the scale separates the two."
+    },
+    {
+      "id": "gids-reversing-language-shift--4",
+      "concept": "gids-reversing-language-shift",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put these GIDS situations in order from least threatened to most threatened.",
+      "sequence": [
+        "Used in national government and higher education",
+        "Used as a language of local schooling",
+        "Passed from parents to children at home and in the neighborhood",
+        "Remembered only by a few isolated elderly speakers"
+      ],
+      "why": "Lower GIDS numbers mean wider use. Home transmission sits at stage 6, the point Fishman treated as the hinge, and the scale bottoms out at stage 8 with only elderly speakers."
+    },
+    {
+      "id": "gids-reversing-language-shift--5",
+      "concept": "gids-reversing-language-shift",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Fishman's Graded Intergenerational Disruption Scale is usually abbreviated ___.",
+      "answers": [
+        "GIDS"
+      ],
+      "why": "GIDS is Fishman's original eight-stage scale. EGIDS is the later expanded version by Lewis and Simons."
     },
     {
       "id": "language-revitalization-approaches--1",
@@ -2161,6 +3735,177 @@
         ]
       ],
       "why": "Pūnana Leo are the preschools and ʻAha Pūnana Leo is the organization behind them. Kula Kaiapuni carry immersion on through the school years. Kōhanga Reo is the Māori model that came first."
+    },
+    {
+      "id": "new-speakers--1",
+      "concept": "new-speakers",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student who learned Irish in an immersion school says older speakers in the west of Ireland told her she 'doesn't really speak Irish.' Using new-speaker research, explain what is going on and how you might respond.",
+      "answer": "She is a new speaker, and her school-learned variety differs from traditional native speech, which some older speakers hear as inauthentic. Research treats new speakers as full speakers and as essential to the language's future. You can affirm her legitimacy and suggest that spending time with older speakers will enrich her Irish.",
+      "points": [
+        "New speakers learned outside the home",
+        "Their variety often differs from traditional speech",
+        "Authenticity and legitimacy are contested",
+        "Research sees new speakers as essential"
+      ]
+    },
+    {
+      "id": "new-speakers--2",
+      "concept": "new-speakers",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A revitalization program debates whether to teach only the speech recorded from elders or to accept the variety its graduates now use. Which statement best reflects current research?",
+      "choices": [
+        "Only elders' speech is the real language, so the new variety should be corrected away",
+        "The new variety is the future, so elders' speech is no longer worth teaching",
+        "It is a live debate, and many programs value both elders' speech and new speakers",
+        "Linguistics has proven that all varieties are equal, so the question is settled"
+      ],
+      "answer": 2,
+      "why": "This is an open debate. Researchers see new speakers as legitimate, while many communities also work to keep features of elders' speech. The first two choices take one extreme, and the last confuses linguistic equality with a community's choices about goals."
+    },
+    {
+      "id": "new-speakers--3",
+      "concept": "new-speakers",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In this research, a 'new speaker' is anyone who has just started studying a language.",
+      "answer": false,
+      "why": "A new speaker uses the language regularly, often fluently, but learned it outside the home. 'New' refers to how they came to the language, not to being a beginner."
+    },
+    {
+      "id": "new-speakers--4",
+      "concept": "new-speakers",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "New speaker",
+          "Uses a minority language regularly after learning it outside the home"
+        ],
+        [
+          "Traditional native speaker",
+          "Acquired the language from family and community in childhood"
+        ],
+        [
+          "Legitimacy",
+          "Being recognized, by others and oneself, as a rightful speaker"
+        ]
+      ],
+      "why": "The debate turns on these distinctions. New speakers can be fluent yet still struggle for legitimacy, while traditional native speakers are often treated as the standard for authenticity."
+    },
+    {
+      "id": "indigenous-language-rights-policy--1",
+      "concept": "indigenous-language-rights-policy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'Now that there are laws protecting Indigenous languages, those languages are safe.' Explain why scholars such as Teresa McCarty would push back.",
+      "answer": "Laws and declarations recognize the right to use and teach Indigenous languages, but they rarely provide the funding, trained teachers, materials or testing flexibility programs need. Recognition is a foundation, and its value depends on communities building and controlling the programs.",
+      "points": [
+        "Recognition is not the same as resources",
+        "Teachers, materials and funding are still needed",
+        "Testing rules can work against immersion schools",
+        "Community control matters"
+      ]
+    },
+    {
+      "id": "indigenous-language-rights-policy--2",
+      "concept": "indigenous-language-rights-policy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A tribal school board wants to teach science and math in its own language and asks what the Native American Languages Act of 1990 offers them. Which answer is most accurate?",
+      "choices": [
+        "It requires every state to fund Native-language immersion schools",
+        "It sets federal policy supporting Native languages, including their use in teaching",
+        "It makes English the only permitted language of instruction in public schools",
+        "It applies only to adult classes and not to children's schooling"
+      ],
+      "answer": 1,
+      "why": "The Act is a policy statement supporting Native languages, including their use for teaching (it names the right to teach in them in federally funded Indian schools). It does not by itself fund every program, which is the trap in the first choice. The third choice describes the opposite of the Act, and the fourth misstates its scope."
+    },
+    {
+      "id": "indigenous-language-rights-policy--3",
+      "concept": "indigenous-language-rights-policy",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Native American Languages Act of 1990 covers Native Hawaiians as well as American Indian and Alaska Native peoples.",
+      "answer": true,
+      "why": "The Act explicitly includes Native Hawaiians. People sometimes assume 'Native American' excludes Hawaiʻi, but the law's definitions cover it."
+    },
+    {
+      "id": "indigenous-language-rights-policy--4",
+      "concept": "indigenous-language-rights-policy",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each instrument to what kind of thing it is.",
+      "pairs": [
+        [
+          "Native American Languages Act",
+          "A U.S. federal law supporting Native languages"
+        ],
+        [
+          "UNDRIP",
+          "A UN declaration of Indigenous peoples' rights, including education"
+        ],
+        [
+          "International Decade of Indigenous Languages",
+          "A UN initiative to draw global attention and action to these languages"
+        ]
+      ],
+      "why": "One is national law, one is an international declaration of rights, and one is a time-limited global campaign. None of them alone guarantees funded programs."
+    },
+    {
+      "id": "language-documentation-conservation--1",
+      "concept": "language-documentation-conservation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How is language documentation different from language description, and why does the difference matter for a community that may want to revive its language decades from now?",
+      "answer": "Description produces a grammar and dictionary, an analysis of the language. Documentation produces a broad, archived record of real speech in many settings. Future learners can hear actual conversations, stories and ways of speaking, not just rules, and can build new materials from them.",
+      "points": [
+        "Description yields grammars and dictionaries",
+        "Documentation yields an archived record of real language use",
+        "A broad record serves future, unforeseen uses such as revitalization"
+      ]
+    },
+    {
+      "id": "language-documentation-conservation--2",
+      "concept": "language-documentation-conservation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A graduate student plans a documentation project with a small speech community. Which plan best reflects current practice?",
+      "choices": [
+        "Record elders quickly and publish all files openly online for any researcher to use",
+        "Elicit word lists for a dictionary and skip recording longer stories or conversations",
+        "Agree with the community on goals and access, record varied speech, and archive it with metadata",
+        "Keep all recordings on a personal hard drive until the dissertation is finished"
+      ],
+      "answer": 2,
+      "why": "Current practice is collaborative, covers varied genres, and archives recordings with good metadata under community access rules. Open publication can break cultural restrictions, word lists alone are description, and a personal drive is not an archive."
+    },
+    {
+      "id": "language-documentation-conservation--3",
+      "concept": "language-documentation-conservation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A complete archive of recordings is enough to keep an endangered language in use.",
+      "answer": false,
+      "why": "Recordings preserve knowledge but do not create speakers. That is why the field pairs documentation with conservation: teaching, materials and community use."
+    },
+    {
+      "id": "language-documentation-conservation--4",
+      "concept": "language-documentation-conservation",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Information describing a recording, such as who is speaking, where and when, and who may access it, is called ___.",
+      "answers": [
+        "metadata"
+      ],
+      "why": "Without metadata, a recording in an archive is hard to find, interpret or use responsibly. Good metadata is one of the field's core standards."
     }
   ]
 }

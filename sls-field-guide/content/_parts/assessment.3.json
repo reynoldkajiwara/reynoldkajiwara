@@ -1,0 +1,937 @@
+{
+  "concepts": [
+    {
+      "id": "argument-based-validation",
+      "strand": "assessment",
+      "title": "Argument-Based Validation",
+      "tier": "extended",
+      "order": 8,
+      "gist": "Validation means spelling out the chain of claims that leads from a test performance to a decision, then checking the evidence for and against each link.",
+      "explain": [
+        "Michael Kane proposed treating validation as building an argument. First you state the interpretation and use argument: the specific claims you make when you turn a performance into a score, generalize that score, read it as a level of ability, and use it to make a decision. Then you gather evidence for each claim and look for rebuttals, reasons the claim might fail.",
+        "The links usually get names. Scoring: was the performance scored accurately? Generalization: would the score be similar on another form or with another rater? Extrapolation: does the score tell us about language use outside the test? Decision: are the cut score and the resulting action sensible? A chain is only as strong as its weakest link, so a highly reliable test can still fail at extrapolation.",
+        "Carol Chapelle and colleagues applied the approach to the TOEFL iBT, and Lyle Bachman and Adrian Palmer built a related assessment use argument that starts from the consequences a test is meant to have. The approach turns validity from a yes-or-no label into an ongoing judgment about a particular use. Critics note that test makers can write arguments that favor themselves, and how far social consequences belong inside validity is still debated."
+      ],
+      "example": "A university uses a speaking test to decide which international teaching assistants may teach. The argument claims that raters apply the rubric consistently (scoring), that a different prompt would give a similar result (generalization), that scores reflect how clearly someone explains things in a real lab section (extrapolation), and that the cut score separates ready from not-ready candidates (decision). Student feedback on new assistants who barely passed becomes evidence for or against the last two claims.",
+      "whyItMatters": "When a program adopts a placement test or sets an exit requirement, the right question is not \"Is this test valid?\" but \"Valid for this use, and where is the evidence?\" The framework gives a coordinator a checklist for asking that question of any vendor or committee.",
+      "sayIt": "No test is valid in general. A score is a claim about you, and a good testing program can show the evidence behind each step, from your answers to the decision it makes.",
+      "misconceptions": [
+        {
+          "myth": "A test is either valid or not, and once validated it stays that way.",
+          "reality": "Validity belongs to particular interpretations and uses of scores. The same test can be well supported for placement and poorly supported for admission, and the argument has to be revisited whenever the use changes."
+        }
+      ],
+      "terms": [
+        {
+          "term": "interpretation and use argument",
+          "def": "The explicit list of claims and assumptions that lead from a test performance to what a score means and the decision based on it."
+        },
+        {
+          "term": "warrant",
+          "def": "A general rule that licenses moving from one claim to the next, such as \"raters apply the rubric consistently.\""
+        },
+        {
+          "term": "rebuttal",
+          "def": "A possible reason a claim in the argument might not hold, which the validator has to investigate."
+        },
+        {
+          "term": "extrapolation",
+          "def": "The inference that a test score tells us about the person's language use in real situations beyond the test."
+        }
+      ],
+      "people": [
+        "Michael Kane",
+        "Carol Chapelle",
+        "Lyle Bachman",
+        "Adrian Palmer"
+      ],
+      "sources": [
+        {
+          "cite": "Kane, M. T. (1992). An argument-based approach to validity. Psychological Bulletin, 112(3), 527–535.",
+          "year": 1992,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0033-2909.112.3.527"
+        },
+        {
+          "cite": "Kane, M. T. (2013). Validating the interpretations and uses of test scores. Journal of Educational Measurement, 50(1), 1–73.",
+          "year": 2013,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/jedm.12000"
+        },
+        {
+          "cite": "Chapelle, C. A., Enright, M. K., & Jamieson, J. M. (Eds.). (2008). Building a validity argument for the Test of English as a Foreign Language. Routledge.",
+          "year": 2008,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "reliability",
+        "standard-setting-and-cut-scores",
+        "test-usefulness-and-practicality",
+        "automated-speaking-assessment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "test-usefulness-and-practicality",
+      "strand": "assessment",
+      "title": "Test Usefulness and Practicality",
+      "tier": "extended",
+      "order": 9,
+      "gist": "A good test does not maximize any one quality; it balances reliability, validity, authenticity, interactiveness, impact and practicality to fit its purpose.",
+      "explain": [
+        "In Language Testing in Practice (1996), Lyle Bachman and Adrian Palmer argued that the most important quality of a test is its usefulness for a particular purpose. Usefulness has six parts: reliability (consistent scores), construct validity (scores mean what we say), authenticity (tasks resemble real language use), interactiveness (tasks engage the test taker's abilities and knowledge), impact (effects on people and programs) and practicality (resources needed versus resources available).",
+        "The key move is that the qualities trade off. A long interview with two trained raters may be authentic and interactive but costly. A multiple-choice test is cheap and reliable but less authentic. Instead of chasing the maximum of each, developers aim for a balance suited to the stakes. Practicality is different from the others: it does not make scores better, it decides whether the test can be given at all.",
+        "Bachman and Palmer later folded these qualities into a fuller assessment use argument (2010), which ties each quality to claims about decisions and consequences. The six qualities remain a common teaching checklist, especially for classroom and program tests, because they make the compromises visible instead of hidden."
+      ],
+      "example": "A small intensive English program wants a speaking section in its placement test, but 200 students arrive on the same morning. A full interview for each is impractical. The coordinator settles on a two-minute recorded response to a picture prompt, rated later by two teachers with a short rubric. Authenticity drops a little, practicality becomes acceptable, and double rating keeps reliability reasonable.",
+      "whyItMatters": "Coordinators make these compromises constantly: how long a test can run, who can rate it, what it costs. The framework gives a vocabulary for defending a choice to faculty or administrators, and for spotting when a cheap test was bought at too high a cost to validity or impact.",
+      "sayIt": "Every test is a compromise. What matters is whether the trade-offs were made on purpose, with the test's use in mind, or just by default because something was cheap or quick.",
+      "misconceptions": [
+        {
+          "myth": "The best test is simply the most reliable one.",
+          "reality": "Reliability is only one quality. A very reliable test of the wrong thing, or one that pushes teaching in a harmful direction, is less useful than a somewhat less reliable test that fits its purpose."
+        }
+      ],
+      "terms": [
+        {
+          "term": "authenticity",
+          "def": "How closely test tasks resemble the tasks the test taker will face in real language use outside the test."
+        },
+        {
+          "term": "interactiveness",
+          "def": "How fully a task engages the test taker's language knowledge, strategies, topical knowledge and feelings."
+        },
+        {
+          "term": "practicality",
+          "def": "The relationship between the resources a test requires, such as time, raters and money, and the resources available."
+        },
+        {
+          "term": "target language use domain",
+          "def": "The real situations, outside the test, in which the test taker will need to use the language."
+        }
+      ],
+      "people": [
+        "Lyle Bachman",
+        "Adrian Palmer"
+      ],
+      "sources": [
+        {
+          "cite": "Bachman, L. F., & Palmer, A. S. (1996). Language testing in practice: Designing and developing useful language tests. Oxford University Press.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "Bachman, L. F., & Palmer, A. S. (2010). Language assessment in practice: Developing language assessments and justifying their use in the real world. Oxford University Press.",
+          "year": 2010,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "validity"
+      ],
+      "related": [
+        "reliability",
+        "washback",
+        "performance-assessment",
+        "materials-and-authenticity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "discrete-point-vs-integrative-testing",
+      "strand": "assessment",
+      "title": "Discrete-Point and Integrative Testing",
+      "tier": "extended",
+      "order": 10,
+      "gist": "Discrete-point tests check one bit of language at a time, while integrative tests such as cloze and dictation make learners use many skills at once.",
+      "explain": [
+        "Robert Lado's Language Testing (1961) set out the discrete-point approach. Drawing on structural linguistics, it treated language as separate elements (sounds, words, grammar points) and skills, and tested each element with its own item. A multiple-choice item on the past tense, or a listening item asking which of two similar words was said, is classic discrete-point testing. Such items are efficient and easy to score reliably.",
+        "John Carroll argued early on that tests should also capture integrated performance, and by the 1970s John Oller was championing integrative tests such as cloze passages and dictation, which require grammar, vocabulary and context to work together. Oller's unitary competence hypothesis went further, proposing that a single general proficiency factor underlies all language performance.",
+        "Later studies, using designs that separated traits from test methods, did not support a single factor. Oller himself later stepped back from the strong claim, and the field moved to communicative models in which ability has several related parts. Bernard Spolsky's history of testing traces these shifts. Most tests today mix the two: some discrete items for efficient coverage, plus integrated tasks, such as reading a text and then writing about it, for richer evidence."
+      ],
+      "example": "Two ways to test English articles. A discrete-point item: \"She bought ___ umbrella,\" with the options a, an, the, or no article. An integrative item: a dictation in which the learner hears \"She bought an umbrella at the station because it had started to rain\" and writes it down. To succeed, the learner has to parse the sentence, hold it in memory and rebuild its grammar, vocabulary and spelling together.",
+      "whyItMatters": "It explains why older placement tests look like grammar quizzes while newer ones ask students to read, listen and write in combination. It also helps an advisor explain why a student can ace grammar exercises yet struggle on an integrated writing task.",
+      "sayIt": "Some tests check one piece at a time, like a single grammar point. Others make you put everything together at once, the way real language use does. Most tests today use some of each.",
+      "misconceptions": [
+        {
+          "myth": "Cloze and dictation are just old-fashioned discrete-point exercises.",
+          "reality": "They were promoted as the alternative to discrete-point testing. Filling gaps in a running text or writing down a spoken sentence requires grammar, vocabulary and context to work together."
+        }
+      ],
+      "terms": [
+        {
+          "term": "cloze",
+          "def": "A test in which words are deleted from a passage, often every nth word, and the test taker restores them."
+        },
+        {
+          "term": "unitary competence hypothesis",
+          "def": "Oller's proposal, later given up in its strong form, that one general proficiency factor underlies all language performance."
+        },
+        {
+          "term": "integrated skills task",
+          "def": "A task that combines skills, such as reading or listening to a source and then speaking or writing about it."
+        }
+      ],
+      "people": [
+        "Robert Lado",
+        "John B. Carroll",
+        "John Oller",
+        "Bernard Spolsky"
+      ],
+      "sources": [
+        {
+          "cite": "Lado, R. (1961). Language testing: The construction and use of foreign language tests. Longman.",
+          "year": 1961,
+          "kind": "book"
+        },
+        {
+          "cite": "Oller, J. W., Jr. (1979). Language tests at school: A pragmatic approach. Longman.",
+          "year": 1979,
+          "kind": "book"
+        },
+        {
+          "cite": "Spolsky, B. (1995). Measured words: The development of objective language testing. Oxford University Press.",
+          "year": 1995,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "construct-definition"
+      ],
+      "related": [
+        "behaviorism-contrastive-analysis",
+        "communicative-competence",
+        "item-formats",
+        "performance-assessment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "item-formats",
+      "strand": "assessment",
+      "title": "Item Formats: Selected, Constructed and Personal Response",
+      "tier": "extended",
+      "order": 12,
+      "gist": "Test items can ask learners to choose an answer, produce one, or reflect on their own learning, and each format trades ease of scoring against richness of evidence.",
+      "explain": [
+        "James Dean Brown and Thom Hudson grouped assessment formats into three families. Selected response items supply the options: multiple choice, true/false, matching. Constructed response items make the learner produce language: fill-in, short answer, essays, oral performances. Personal response formats let learners shape the content themselves: portfolios, conferences, self- and peer assessment.",
+        "The families trade off. Selected response is quick and objective to score and covers a lot of content in little time, but it shows recognition rather than production, invites guessing, and good wrong options are hard to write. Constructed response shows what learners can actually do with the language but needs rubrics, trained raters and time. Personal response gives the richest picture of growth and involves learners in judging their work, but it is the hardest to score consistently.",
+        "Brown and Hudson's point was that no format is good or bad in itself. The right choice depends on what you need to know and what decision rests on it. They also argued that \"alternative\" assessments should be held to the same standards of reliability and validity as traditional tests."
+      ],
+      "example": "Three ways to check whether students can use a new set of restaurant phrases. Selected: pick the most polite way to ask for the bill from four options. Constructed: role-play ordering a meal while the teacher scores with a short checklist. Personal: students keep a log of real restaurant visits, note what they said, and rate how comfortable they felt each time.",
+      "whyItMatters": "When a student says \"I'm bad at tests,\" they often mean one particular format. Knowing the families helps an advisor talk with instructors about fair options, and helps a coordinator see why a course's evidence of learning may need more than multiple-choice quizzes.",
+      "sayIt": "A test can ask you to pick an answer, produce one yourself, or reflect on your own progress. Each shows something different, so good courses use more than one kind.",
+      "misconceptions": [
+        {
+          "myth": "Multiple-choice items can only test trivial knowledge.",
+          "reality": "Well-written selected response items can test inference and understanding, especially in reading and listening. Their real limits are that they show recognition rather than production and that good wrong options take skill to write."
+        }
+      ],
+      "terms": [
+        {
+          "term": "selected response",
+          "def": "A format in which the test taker chooses from options provided, as in multiple choice or matching."
+        },
+        {
+          "term": "constructed response",
+          "def": "A format in which the test taker produces the answer, from a single word to an extended essay or speech."
+        },
+        {
+          "term": "personal response",
+          "def": "A format, such as a portfolio or self-assessment, in which learners help decide the content and reflect on their own work."
+        },
+        {
+          "term": "distractor",
+          "def": "A wrong option in a selected response item, meant to attract test takers who lack the knowledge being tested."
+        }
+      ],
+      "people": [
+        "James Dean Brown",
+        "Thom Hudson"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, J. D., & Hudson, T. (1998). The alternatives in language assessment. TESOL Quarterly, 32(4), 653–675.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587999"
+        },
+        {
+          "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment. McGraw-Hill.",
+          "year": 2005,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "test-purposes"
+      ],
+      "related": [
+        "alternative-assessment",
+        "performance-assessment",
+        "item-analysis",
+        "rubrics-holistic-vs-analytic"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "item-analysis",
+      "strand": "assessment",
+      "title": "Item Analysis: Facility, Discrimination and Distractors",
+      "tier": "extended",
+      "order": 13,
+      "gist": "After a test, item analysis checks each question: how many got it right, whether stronger test takers did better on it, and whether the wrong options did their job.",
+      "explain": [
+        "Item facility (IF), also called item difficulty, is the proportion of test takers who answered correctly. An IF of .90 means nine in ten got it right, so the item is easy; .20 means it is hard. On a norm-referenced test, whose job is to spread people out, items in the middle range are most useful. Very easy or very hard items say little about differences between people.",
+        "Item discrimination (ID) asks whether the item separates stronger from weaker test takers. A simple version subtracts the facility for the lowest-scoring third from the facility for the highest-scoring third. A positive value is good. A value near zero or below suggests the item is ambiguous or miskeyed. Distractor analysis then checks each wrong option: one that nobody picks is doing nothing, and one that attracts strong students may be arguably correct.",
+        "James Dean Brown stressed that the right statistics depend on the test's purpose. On a criterion-referenced classroom test, an item everyone gets right after good teaching is fine, so analysts compare item facility before and after instruction, or between students who have and have not mastered the material. Item analysis is the practical tool of classical test theory; item response theory offers a more powerful alternative."
+      ],
+      "example": "On a 40-item reading quiz, item 17 has an IF of .55, which looks fine. But its discrimination is negative: more weak readers than strong readers got it right. The distractor table shows that most strong readers chose option C. Rereading the passage, the teacher sees that C is also defensible. She rewrites the item and drops it from this term's scores.",
+      "whyItMatters": "Program tests are often reused for years without anyone checking the items. A quick item analysis catches broken questions that could misplace students or cost them a grade, and it is a concrete, low-cost improvement a coordinator can ask for.",
+      "sayIt": "After a test, good teachers check the questions, not just the students. If strong students got a question wrong and weak ones got it right, the question is probably the problem.",
+      "misconceptions": [
+        {
+          "myth": "A difficult item is a bad item.",
+          "reality": "What matters is whether the item discriminates and whether its difficulty suits the test's purpose. A hard item that strong students get right and weak students miss is doing its job."
+        }
+      ],
+      "terms": [
+        {
+          "term": "item facility",
+          "def": "The proportion of test takers who answer an item correctly, from 0 (no one) to 1 (everyone)."
+        },
+        {
+          "term": "item discrimination",
+          "def": "How well an item separates high scorers on the whole test from low scorers."
+        },
+        {
+          "term": "distractor analysis",
+          "def": "Checking how often each wrong option was chosen, and by whom, to see whether it attracts weaker test takers as intended."
+        },
+        {
+          "term": "difference index",
+          "def": "For criterion-referenced tests, the change in an item's facility from before instruction to after it."
+        }
+      ],
+      "people": [
+        "James Dean Brown"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment. McGraw-Hill.",
+          "year": 2005,
+          "kind": "book"
+        },
+        {
+          "cite": "Bachman, L. F. (2004). Statistical analyses for language assessment. Cambridge University Press.",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511667350"
+        }
+      ],
+      "prereqs": [
+        "norm-vs-criterion-referenced",
+        "item-formats"
+      ],
+      "related": [
+        "reliability",
+        "rasch-and-item-response-theory",
+        "descriptive-statistics",
+        "test-fairness-and-bias"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rasch-and-item-response-theory",
+      "strand": "assessment",
+      "title": "Rasch Measurement and Item Response Theory",
+      "tier": "extended",
+      "order": 14,
+      "gist": "Item response theory puts test takers' ability and items' difficulty on one scale and predicts the chance that a given person answers a given item correctly.",
+      "explain": [
+        "In classical test theory, an item's difficulty depends on who happened to take it, and a person's score depends on which items they got. Item response theory (IRT) instead models the probability of a correct answer from the gap between a person's ability and an item's difficulty, both placed on one common scale, usually in units called logits. When ability equals difficulty, the chance of success is 50 percent.",
+        "The simplest model comes from the Danish mathematician Georg Rasch and uses item difficulty alone. Other IRT models add parameters for how sharply an item discriminates and for guessing. A shared scale makes computer-adaptive testing possible: the computer picks each next item to match its current estimate of the test taker's ability, so a shorter test can measure as precisely as a longer fixed one. It also helps link different test forms.",
+        "John Michael Linacre extended the Rasch model to many facets, so that a score can depend on the person, the task and the rater. Tim McNamara did much to bring many-facet Rasch measurement into language testing, where it is widely used to estimate and adjust for rater severity. The models assume, among other things, that one main ability underlies the responses, and checking that assumption is part of the work."
+      ],
+      "example": "Two students each answer 20 of 30 items correctly on an adaptive listening test, yet get different scores. The test gave one of them harder items because she kept answering correctly early on. Because the model knows how difficult each item was, it places her higher on the ability scale. Counting the number right, without knowing which items, would have hidden the difference.",
+      "whyItMatters": "Many tests students take now, including adaptive at-home English tests, rely on IRT. Understanding it explains why two people with the same number right can get different scores, why tests can be shorter, and how programs with many raters can still report fair speaking and writing scores.",
+      "sayIt": "On adaptive tests, the questions get harder when you do well. Your score depends on how hard the questions you answered were, not just on how many you got right.",
+      "misconceptions": [
+        {
+          "myth": "On a computer-adaptive test, getting harder and harder questions means you are doing badly.",
+          "reality": "It is the opposite. The test serves harder items after correct answers, and scoring accounts for item difficulty. Feeling stretched is normal and usually means the test has found your level."
+        }
+      ],
+      "terms": [
+        {
+          "term": "logit",
+          "def": "The unit of the common scale in Rasch models, on which both person ability and item difficulty are placed."
+        },
+        {
+          "term": "computer-adaptive testing",
+          "def": "Testing in which the computer selects each item based on the test taker's responses so far."
+        },
+        {
+          "term": "many-facet Rasch measurement",
+          "def": "An extension of the Rasch model that also estimates the effects of other facets, such as rater severity and task difficulty."
+        },
+        {
+          "term": "item characteristic curve",
+          "def": "A graph showing how the probability of answering an item correctly rises as ability increases."
+        }
+      ],
+      "people": [
+        "Georg Rasch",
+        "John Michael Linacre",
+        "Tim McNamara"
+      ],
+      "sources": [
+        {
+          "cite": "Rasch, G. (1960). Probabilistic models for some intelligence and attainment tests. Danish Institute for Educational Research.",
+          "year": 1960,
+          "kind": "book"
+        },
+        {
+          "cite": "McNamara, T. F. (1996). Measuring second language performance. Longman.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "Bond, T. G., & Fox, C. M. (2015). Applying the Rasch model: Fundamental measurement in the human sciences (3rd ed.). Routledge.",
+          "year": 2015,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "item-analysis",
+        "reliability"
+      ],
+      "related": [
+        "rater-effects-and-rater-training",
+        "standardized-proficiency-tests",
+        "standard-setting-and-cut-scores",
+        "descriptive-statistics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rater-effects-and-rater-training",
+      "strand": "assessment",
+      "title": "Rater Effects and Rater Training",
+      "tier": "extended",
+      "order": 16,
+      "gist": "Human raters differ in harshness and fall into predictable habits, so programs use training, benchmark samples, double rating and statistical monitoring to keep scores fair.",
+      "explain": [
+        "When people score speaking or writing, the score depends partly on who did the scoring. Common rater effects include severity or leniency (consistently scoring lower or higher than others), the halo effect (letting one impression color every criterion on an analytic rubric), central tendency (avoiding the top and bottom of the scale), and bias toward particular tasks, criteria or groups of test takers.",
+        "Programs respond in several ways. Rater training introduces the rubric through benchmark samples, performances that exemplify each level, and has raters practice until they agree. Double rating, with a third rating when two disagree, spreads out individual quirks. Statistical monitoring, often with many-facet Rasch measurement, shows which raters are harsh, lenient or inconsistent, and can adjust scores for severity.",
+        "Sara Cushing Weigle found that training made raters more self-consistent but did not erase differences in severity. Tom Lumley and Tim McNamara, comparing sessions 18 months apart, found that raters' severity did not stay fixed over time. That is why many programs retrain regularly and monitor raters statistically instead of assuming that training alone makes raters interchangeable."
+      ],
+      "example": "Two teachers rate the same 30 placement essays. Teacher A's scores average a full band lower than Teacher B's, though they rank the essays in almost the same order. Both are consistent, but A is harsher. At a norming session they score benchmark essays together and discuss their reasons. The gap narrows, and the coordinator still sends any essay with a two-band disagreement to a third rater.",
+      "whyItMatters": "Speaking and writing scores decide placement, exit and sometimes funding. A coordinator who knows about rater effects will budget for norming sessions and double rating, and can answer a student who asks why their essay scored differently from a friend's similar one.",
+      "sayIt": "Scoring writing or speaking takes human judgment, and people differ. Good programs train their raters, have two people score important work, and check the numbers so your score does not depend on who happened to read it.",
+      "misconceptions": [
+        {
+          "myth": "Once raters are trained, they score identically.",
+          "reality": "Training improves each rater's consistency, but differences in harshness usually remain and can shift over time. That is why programs combine training with double rating and statistical checks."
+        }
+      ],
+      "terms": [
+        {
+          "term": "rater severity",
+          "def": "A rater's consistent tendency to give lower (severe) or higher (lenient) scores than other raters do."
+        },
+        {
+          "term": "halo effect",
+          "def": "When a rater's overall impression of a performance spills over into the scores given on separate criteria."
+        },
+        {
+          "term": "central tendency",
+          "def": "A rater's habit of avoiding the extreme ends of a rating scale."
+        },
+        {
+          "term": "benchmark",
+          "def": "A sample performance chosen to illustrate a particular score level, used in training and calibration."
+        }
+      ],
+      "people": [
+        "Tim McNamara",
+        "Tom Lumley",
+        "Sara Cushing Weigle"
+      ],
+      "sources": [
+        {
+          "cite": "Lumley, T., & McNamara, T. F. (1995). Rater characteristics and rater bias: Implications for training. Language Testing, 12(1), 54–71.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/026553229501200104"
+        },
+        {
+          "cite": "Weigle, S. C. (1998). Using FACETS to model rater training effects. Language Testing, 15(2), 263–287.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/026553229801500205"
+        },
+        {
+          "cite": "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+          "year": 2002,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511732997"
+        }
+      ],
+      "prereqs": [
+        "rubrics-holistic-vs-analytic",
+        "reliability"
+      ],
+      "related": [
+        "rasch-and-item-response-theory",
+        "performance-assessment",
+        "accent-bias-linguistic-discrimination",
+        "automated-writing-evaluation"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "argument-based-validation--1",
+      "concept": "argument-based-validation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says the department's placement test is \"validated\" because its reliability is very high. Using argument-based validation, what is missing from that claim?",
+      "answer": "High reliability supports only the early links, scoring and generalization. The argument also needs evidence that scores reflect the language the courses demand (extrapolation) and that the placement decisions work out, for example that few students are misplaced. A strong early link cannot rescue a weak later one.",
+      "points": [
+        "Validity is about a specific interpretation and use",
+        "Reliability supports only the early links",
+        "Extrapolation and decision links need their own evidence",
+        "The weakest link limits the whole argument"
+      ]
+    },
+    {
+      "id": "argument-based-validation--2",
+      "concept": "argument-based-validation",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the inferences of a typical validity argument in order, from the test performance to the action taken.",
+      "sequence": [
+        "Scoring",
+        "Generalization",
+        "Extrapolation",
+        "Decision"
+      ],
+      "why": "First the performance becomes a score, then the score is generalized beyond this one form and rater, then it is read as real-world ability, and only then is it used to make a decision."
+    },
+    {
+      "id": "argument-based-validation--3",
+      "concept": "argument-based-validation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An at-home English test gives very consistent scores across forms, but admissions staff notice that admitted students with high scores often struggle to follow lectures. Which link of the argument is most in doubt?",
+      "choices": [
+        "Scoring, because the machine may be marking responses inaccurately",
+        "Generalization, because another form might give a different score",
+        "Extrapolation, because scores may not reflect real academic language use",
+        "Decision, because the cut score for admission was set much too low"
+      ],
+      "answer": 2,
+      "why": "The scores are consistent, so scoring and generalization look fine. The problem is that high scorers struggle, which questions whether scores tell us about academic listening outside the test. A low cut score would explain low scorers being admitted, not high scorers struggling."
+    },
+    {
+      "id": "argument-based-validation--4",
+      "concept": "argument-based-validation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Under argument-based validation, a test that has been validated once can be used for any new purpose without gathering further evidence.",
+      "answer": false,
+      "why": "Validity belongs to a particular interpretation and use. A new use, such as moving a placement test into admissions, brings new claims that need their own evidence."
+    },
+    {
+      "id": "argument-based-validation--5",
+      "concept": "argument-based-validation",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "In Kane's framework, the inference from a test score to the person's language use in real situations beyond the test is called ___.",
+      "answers": [
+        "extrapolation",
+        "the extrapolation inference"
+      ],
+      "why": "Extrapolation reaches from the test to the real world. Generalization, often confused with it, only reaches from one test occasion to other test occasions, forms or raters."
+    },
+    {
+      "id": "test-usefulness-and-practicality--1",
+      "concept": "test-usefulness-and-practicality",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A dean proposes replacing a program's writing exam with a 20-item grammar quiz because it is faster to score. Using Bachman and Palmer's usefulness framework, what would you point out?",
+      "answer": "Practicality, and perhaps reliability, would improve, but construct validity for writing and authenticity would drop, and impact would likely suffer as teaching shifts toward grammar drills. Usefulness is the balance of qualities for the test's purpose, not any single quality.",
+      "points": [
+        "Practicality gains are real but not the whole story",
+        "Construct validity and authenticity for writing would fall",
+        "Impact on teaching would likely be negative",
+        "Usefulness is a balance tied to purpose"
+      ]
+    },
+    {
+      "id": "test-usefulness-and-practicality--2",
+      "concept": "test-usefulness-and-practicality",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each observation about a test to the quality of usefulness it mainly concerns.",
+      "pairs": [
+        [
+          "Two raters score every essay and agree closely",
+          "Reliability"
+        ],
+        [
+          "The reading passages come from real first-year course texts",
+          "Authenticity"
+        ],
+        [
+          "Teachers assign more writing because the test includes an essay",
+          "Impact"
+        ],
+        [
+          "The test needs one proctor and takes 40 minutes",
+          "Practicality"
+        ]
+      ],
+      "why": "Agreement between raters is about consistency, real course texts are about resemblance to target tasks, changes in teaching are effects of the test, and staffing and time are resources."
+    },
+    {
+      "id": "test-usefulness-and-practicality--3",
+      "concept": "test-usefulness-and-practicality",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher replaces a read-aloud speaking test with a task in which pairs plan a trip together, drawing on their background knowledge, strategies and opinions. Which quality has she most clearly increased?",
+      "choices": [
+        "Practicality, because the task is quicker to give and to score",
+        "Interactiveness, because the task engages more of the learners' abilities",
+        "Reliability, because open tasks produce more consistent scores",
+        "Impact, because pair tasks always lower students' test anxiety"
+      ],
+      "answer": 1,
+      "why": "Interactiveness is how fully a task engages language knowledge, strategies, topical knowledge and feelings. Open pair tasks are usually less practical and harder to score reliably, and their effect on anxiety is not guaranteed."
+    },
+    {
+      "id": "test-usefulness-and-practicality--4",
+      "concept": "test-usefulness-and-practicality",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Bachman and Palmer's framework, practicality is a quality that makes test scores more accurate.",
+      "answer": false,
+      "why": "Practicality does not improve scores at all. It compares the resources a test needs with those available, and so decides whether the test can be used in the first place."
+    },
+    {
+      "id": "discrete-point-vs-integrative-testing--1",
+      "concept": "discrete-point-vs-integrative-testing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why a dictation counts as an integrative test, even though the student only writes down what they hear.",
+      "answer": "To write the sentence down, the learner has to segment the speech, understand it, hold it in memory and rebuild its grammar, vocabulary and spelling. Many parts of language ability work together at once, which is what makes a test integrative rather than discrete-point.",
+      "points": [
+        "The learner must understand, not just copy sounds",
+        "Grammar, vocabulary and spelling all come into play",
+        "Several abilities are used at once, unlike a one-element item"
+      ]
+    },
+    {
+      "id": "discrete-point-vs-integrative-testing--2",
+      "concept": "discrete-point-vs-integrative-testing",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which of these is a discrete-point item?",
+      "choices": [
+        "Restoring every seventh word deleted from a short news story",
+        "Writing down a paragraph read aloud three times by the examiner",
+        "Listening to a short lecture, then summarizing it in writing",
+        "Choosing whether the speaker said \"ship\" or \"sheep\""
+      ],
+      "answer": 3,
+      "why": "A minimal-pair listening item tests one sound contrast in isolation, the classic discrete-point design. Cloze and dictation are the standard integrative tests, and listening then writing is an integrated skills task."
+    },
+    {
+      "id": "discrete-point-vs-integrative-testing--3",
+      "concept": "discrete-point-vs-integrative-testing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "John Oller's strong claim that a single general factor underlies all language proficiency is now widely accepted.",
+      "answer": false,
+      "why": "Later studies did not support a single factor, and Oller himself stepped back from the strong claim. Current models treat language ability as having several related components."
+    },
+    {
+      "id": "discrete-point-vs-integrative-testing--4",
+      "concept": "discrete-point-vs-integrative-testing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A placement test has 80 multiple-choice grammar and vocabulary items. Students who place high still struggle to write from sources in first-year composition. What is the most likely explanation?",
+      "choices": [
+        "The test samples isolated elements and never asks students to integrate skills",
+        "The test is too unreliable to separate stronger students from weaker ones",
+        "The test is criterion-referenced when it should be norm-referenced",
+        "The test has too few items for its scores to be meaningful at all"
+      ],
+      "answer": 0,
+      "why": "Discrete items can be reliable and plentiful yet never require reading a source and writing about it. The gap is in what the test samples, not in its consistency or length."
+    },
+    {
+      "id": "item-formats--1",
+      "concept": "item-formats",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher wants to know whether students can write a clear email of complaint. Why would a set of multiple-choice items be a weak choice, and what format would fit better?",
+      "answer": "Selected response items show whether students can recognize good phrasing, not whether they can produce a whole email. A constructed response task, actually writing the email and scoring it with a short rubric, gives direct evidence of the ability, at the cost of more scoring time.",
+      "points": [
+        "Selected response shows recognition, not production",
+        "The goal calls for a constructed response task",
+        "The trade-off is scoring time and the need for a rubric"
+      ]
+    },
+    {
+      "id": "item-formats--2",
+      "concept": "item-formats",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each task to its format family.",
+      "pairs": [
+        [
+          "Matching words to their definitions",
+          "Selected response"
+        ],
+        [
+          "Writing a paragraph about a picture",
+          "Constructed response"
+        ],
+        [
+          "Keeping a portfolio with reflective notes",
+          "Personal response"
+        ]
+      ],
+      "why": "Matching supplies the answers, writing a paragraph makes the learner produce language, and a reflective portfolio lets the learner shape the content and judge their own work."
+    },
+    {
+      "id": "item-formats--3",
+      "concept": "item-formats",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program must place 300 new students in one afternoon with two staff members. Which format is the most defensible core for the test?",
+      "choices": [
+        "Individual portfolios reviewed in short one-on-one conferences",
+        "Selected response items on reading and listening",
+        "Timed essays scored by two trained raters each",
+        "Paired oral interviews rated with an analytic rubric"
+      ],
+      "answer": 1,
+      "why": "With so many students and so few staff, quick and objective scoring decides the matter. The other formats give richer evidence but need far more rater time than two people have in an afternoon."
+    },
+    {
+      "id": "item-formats--4",
+      "concept": "item-formats",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Brown and Hudson argued that portfolios and self-assessment should be exempt from the usual standards of reliability and validity.",
+      "answer": false,
+      "why": "They argued the opposite: alternatives in assessment should meet the same standards as traditional tests. Calling something alternative does not excuse it from showing that its results are consistent and meaningful."
+    },
+    {
+      "id": "item-analysis--1",
+      "concept": "item-analysis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "On an end-of-unit criterion-referenced quiz, one item has an IF of .95. A colleague wants to delete it as too easy. How would you respond?",
+      "answer": "On a criterion-referenced test, a high IF after instruction may simply mean students learned the material, so the item may be doing its job. The better check is a difference index: if the item was hard before teaching and easy after, it is sensitive to instruction and worth keeping.",
+      "points": [
+        "The test's purpose determines what good statistics look like",
+        "Easy after teaching can mean successful teaching",
+        "Compare facility before and after instruction"
+      ]
+    },
+    {
+      "id": "item-analysis--2",
+      "concept": "item-analysis",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "On item 8, the top third of scorers had an IF of .40 and the bottom third had an IF of .70. What does this most likely suggest?",
+      "choices": [
+        "The item is easy and works well as a warm-up question",
+        "The item discriminates well between stronger and weaker students",
+        "The item is simply too hard for everyone who took the test",
+        "The item may be miskeyed or ambiguous and needs review"
+      ],
+      "answer": 3,
+      "why": "Weaker students did better than stronger ones, so discrimination is negative. That usually signals a wrong key or an option that strong students can defend, not an item that is merely hard or easy."
+    },
+    {
+      "id": "item-analysis--3",
+      "concept": "item-analysis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The proportion of test takers who answer an item correctly is called item ___.",
+      "answers": [
+        "facility",
+        "difficulty",
+        "IF"
+      ],
+      "why": "Item facility, also called item difficulty, runs from 0 to 1. Note the slightly confusing naming: a higher value means an easier item."
+    },
+    {
+      "id": "item-analysis--4",
+      "concept": "item-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "On a four-option vocabulary item, nobody chose option D, while the key (A) and options B and C were each chosen by some students. What is the most useful next step?",
+      "choices": [
+        "Replace D with a more plausible wrong answer",
+        "Make D the key, since it fooled nobody at all",
+        "Delete the whole item, since it cannot discriminate",
+        "Leave D alone, since unused options raise reliability"
+      ],
+      "answer": 0,
+      "why": "A distractor nobody picks is doing nothing, which effectively turns a four-option item into a three-option one and makes guessing easier. The item itself may still discriminate, so fixing the weak option is better than discarding it."
+    },
+    {
+      "id": "item-analysis--5",
+      "concept": "item-analysis",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A negative discrimination index means that weaker test takers did better on the item than stronger ones.",
+      "answer": true,
+      "why": "Discrimination subtracts the low group's facility from the high group's. A negative result means the low group did better, a warning sign that the item is flawed."
+    },
+    {
+      "id": "rasch-and-item-response-theory--1",
+      "concept": "rasch-and-item-response-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student is upset that her friend answered fewer questions correctly on the same adaptive test but got a higher score. How would you explain it?",
+      "answer": "On an adaptive test, people see different items. Her friend answered early items correctly and was given harder ones. Because the model knows each item's difficulty, getting hard items right places a person higher on the scale than getting easier items right, even with fewer correct answers.",
+      "points": [
+        "Adaptive tests give different items to different people",
+        "Ability and difficulty are on one scale",
+        "Which items you got right matters, not just how many"
+      ]
+    },
+    {
+      "id": "rasch-and-item-response-theory--2",
+      "concept": "rasch-and-item-response-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the Rasch model, when a person's ability equals an item's difficulty, that person has about a 50 percent chance of answering the item correctly.",
+      "answer": true,
+      "why": "That is how the shared scale is defined. People above an item's difficulty are more likely than not to succeed on it, and people below it are less likely."
+    },
+    {
+      "id": "rasch-and-item-response-theory--3",
+      "concept": "rasch-and-item-response-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A writing program has 12 raters, and each essay goes to two of them at random. Students complain that the luck of the draw decides their score. Which tool addresses this most directly?",
+      "choices": [
+        "Item facility and discrimination figures for each prompt",
+        "A computer-adaptive version of the writing test",
+        "Many-facet Rasch analysis that adjusts for rater severity",
+        "A longer rubric with more score levels for each criterion"
+      ],
+      "answer": 2,
+      "why": "Many-facet Rasch measurement estimates how harsh or lenient each rater is and can adjust scores accordingly. Item statistics and adaptive testing address items, not raters, and a longer rubric does not remove differences in severity."
+    },
+    {
+      "id": "rasch-and-item-response-theory--4",
+      "concept": "rasch-and-item-response-theory",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What does placing ability and item difficulty on one shared scale make possible?",
+      "choices": [
+        "Scoring essays reliably without any human raters",
+        "Choosing each next item to match the test taker's level",
+        "Skipping the piloting of new items before they are used",
+        "Guaranteeing that a test measures its intended construct"
+      ],
+      "answer": 1,
+      "why": "Because items and people sit on the same scale, the computer can pick an item near the current ability estimate. Items still need piloting to estimate their difficulty, and the model cannot by itself show that the test measures the right thing."
+    },
+    {
+      "id": "rasch-and-item-response-theory--5",
+      "concept": "rasch-and-item-response-theory",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "A test that chooses each next item based on the test taker's previous answers is called a computer-___ test.",
+      "answers": [
+        "adaptive"
+      ],
+      "why": "Computer-adaptive testing depends on item response theory: known item difficulties let the computer match items to the test taker and keep the test short."
+    },
+    {
+      "id": "rater-effects-and-rater-training--1",
+      "concept": "rater-effects-and-rater-training",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two raters rank a set of essays in almost the same order, but one averages a full band lower. What kind of problem is this, and what would you do about it?",
+      "answer": "It is a severity difference, not inconsistency: both raters order the essays alike, but one is harsher. Students scored by that rater are disadvantaged. Responses include norming with benchmark essays, double rating with a third reader for big gaps, and statistically adjusting for severity.",
+      "points": [
+        "Agreement on ranking is not agreement on level",
+        "This is rater severity",
+        "Norming with benchmarks helps",
+        "Double rating or statistical adjustment protects students"
+      ]
+    },
+    {
+      "id": "rater-effects-and-rater-training--2",
+      "concept": "rater-effects-and-rater-training",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each rater behavior to the effect it shows.",
+      "pairs": [
+        [
+          "Gives almost every essay a 3 or 4 on a 1–6 scale",
+          "Central tendency"
+        ],
+        [
+          "Scores grammar high because the ideas were impressive",
+          "Halo effect"
+        ],
+        [
+          "Scores consistently a band lower than colleagues",
+          "Severity"
+        ],
+        [
+          "Gives higher scores to speakers with a familiar accent",
+          "Bias toward a group"
+        ]
+      ],
+      "why": "Central tendency avoids the ends of the scale, halo lets one impression spread across criteria, severity is overall harshness, and bias is a difference tied to particular test takers."
+    },
+    {
+      "id": "rater-effects-and-rater-training--3",
+      "concept": "rater-effects-and-rater-training",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program trained its oral exam raters carefully last year and has not checked their scoring since. What is the main risk?",
+      "choices": [
+        "Raters will stop using the top score on the rubric entirely",
+        "Training will have made all the raters far too lenient",
+        "The benchmark samples will prove the rubric is invalid",
+        "Differences in rater severity may have crept back in"
+      ],
+      "answer": 3,
+      "why": "Research on rater training finds that it improves consistency but does not remove severity differences, which can drift over time. That is why programs retrain and monitor rather than train once."
+    },
+    {
+      "id": "rater-effects-and-rater-training--4",
+      "concept": "rater-effects-and-rater-training",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Double rating, with a third rater for large disagreements, reduces the influence of any one rater's quirks on a student's score.",
+      "answer": true,
+      "why": "Averaging or resolving two independent judgments spreads out individual harshness or leniency. It does not remove rater effects completely, which is why programs also train and monitor."
+    }
+  ]
+}
