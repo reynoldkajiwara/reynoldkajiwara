@@ -184,6 +184,14 @@
   gap: var(--sp-6) var(--sp-7);
 }
 
+/* Mid widths: the strands in two columns, a generous gap between them. */
+@media (min-width: 37.5rem) and (max-width: 59.99rem) {
+  .field-map {
+    grid-template-columns: var(--split-a, minmax(0, 1fr)) minmax(0, 1fr);
+    column-gap: var(--split-gap);
+  }
+}
+
 .field-block {
   display: flex;
   flex-direction: column;
@@ -638,4 +646,43 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   font-variant-numeric: tabular-nums;
+}
+
+/* ── The concept page: the entry in the reading column, its apparatus beside it ──
+   Source order is entry, side (people, connections, where it comes up, sources), then your note,
+   Ask Claude and the pager; a phone reads straight down. From 37.5rem the side moves into a margin
+   column and the note continues under the entry. */
+.field-concept {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--sp-7);
+  min-width: 0;
+}
+
+.field-concept__main,
+.field-concept__side,
+.field-concept__more {
+  min-width: 0;
+}
+
+@media (min-width: 37.5rem) {
+  .field-concept {
+    grid-template-columns: var(--split-a, minmax(0, 40rem)) minmax(12rem, 19rem);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "main side"
+      "more side";
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--split-gap);
+  }
+
+  .field-concept__main { grid-area: main; }
+  .field-concept__side { grid-area: side; }
+  .field-concept__more { grid-area: more; }
+
+  /* In the margin the apparatus is set a step smaller and its people stack. */
+  .field-concept__side .ui-section__title {
+    font-size: var(--text-lg);
+  }
 }

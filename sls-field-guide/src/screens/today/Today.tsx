@@ -7,10 +7,11 @@ import { overall, rhythm, strandProgress } from '../../lib/mastery';
 import { nextInStrand, todayPlan } from '../../lib/plan';
 import { go, href } from '../../lib/router';
 import { session, startDaily } from '../../lib/session';
+import { dismissInstallHint, installHint } from '../../lib/install';
 import { state } from '../../lib/store';
 import type { Concept, UserState } from '../../lib/types';
 import {
-  Button, Cluster, ConceptRow, EmptyState, Icon, Meter, Page, PageHeader, SaveStatus, Section, StrandMark, toast,
+  Button, Cluster, ConceptRow, EmptyState, Icon, IconButton, Meter, Page, PageHeader, SaveStatus, Section, StrandMark, toast,
 } from '../../ui';
 import { plural } from './shared';
 
@@ -79,7 +80,9 @@ export function Today() {
     <Page wide>
       <PageHeader eyebrow={shortDate(now)} title="Today" lede={lede} />
 
-      <div class="today-layout">
+      {installHint.value ? <InstallHint /> : null}
+
+      <div class="today-layout ui-split">
         <div class="today-main">
           {fresh ? (
             next ? (
@@ -279,6 +282,17 @@ export function Today() {
 }
 
 // ───────────────────────── Parts ─────────────────────────
+
+/** Safari on an iPhone, the plain site, not yet on the Home Screen: one quiet line, until dismissed. */
+function InstallHint() {
+  return (
+    <p class="today-install">
+      <Icon name="info" size={18} />
+      <span class="today-install__text">Add this to your Home Screen: tap Share, then Add to Home Screen.</span>
+      <IconButton icon="close" label="Dismiss" onClick={dismissInstallHint} />
+    </p>
+  );
+}
 
 function Step(props: {
   n: number;

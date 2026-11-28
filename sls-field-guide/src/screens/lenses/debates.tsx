@@ -67,7 +67,7 @@ export function Debates() {
                 }
                 aside={plural(g.debates.length, 'debate')}
               >
-                <ul class="ui-rows">
+                <ul class="ui-rows ui-split">
                   {g.debates.map((d) => (
                     <li key={d.id}>
                       <DebateRow debate={d} />

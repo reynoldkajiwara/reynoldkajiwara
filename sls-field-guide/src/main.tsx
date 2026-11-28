@@ -13,7 +13,9 @@ import './styles/shell.css';
 import { App } from './app';
 import { loadContent } from './lib/content';
 import { startRouter } from './lib/router';
-import { initStore } from './lib/store';
+import { startSiteApp } from './lib/install';
+import { flushLocal, initStore } from './lib/store';
+import { toast } from './ui';
 
 startRouter();
 
@@ -23,3 +25,9 @@ if (mount) render(<App />, mount);
 // Neither of these blocks paint. Each sets its own signals; the shell shows loading and error states.
 void loadContent().catch(() => undefined);
 void initStore().catch(() => undefined);
+
+// The plain site only (never the artifact): offline support and the Home Screen app. See lib/install.ts.
+startSiteApp(
+  (reload) => toast('A new version is ready', { duration: 10 * 60 * 1000, action: { label: 'Reload', onClick: reload } }),
+  flushLocal,
+);

@@ -9,6 +9,7 @@ import { dayNumber, untilLabel } from '../../lib/dates';
 import { todayPlan } from '../../lib/plan';
 import { href } from '../../lib/router';
 import { gradeFor } from '../../lib/srs';
+import { requestPersistentStorage } from '../../lib/install';
 import { logLesson, markLearned, markSeen, recordAnswer, state } from '../../lib/store';
 import type { Concept, Item } from '../../lib/types';
 import type { IconName, ItemResult } from '../../ui';
@@ -153,6 +154,8 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
       const answering = all.reduce((sum, r) => sum + r.secs, 0);
       markLearned(concept.id);
       logLesson(Math.min(MAX_LESSON_SECS, Math.max(0, elapsed - answering)));
+      // Outside Claude, progress lives in this browser's storage: ask once for it to be kept.
+      requestPersistentStorage();
     }
     goTo(4);
   };

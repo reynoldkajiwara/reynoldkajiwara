@@ -125,7 +125,7 @@ export function Glossary() {
                       </Button>
                     ) : null}
                   </div>
-                  <TermList link terms={g.entries} />
+                  <TermList link terms={g.entries} class="ui-split" />
                 </section>
               ))}
             </div>

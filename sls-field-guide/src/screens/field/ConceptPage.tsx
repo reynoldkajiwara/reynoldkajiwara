@@ -69,8 +69,10 @@ export function ConceptPage() {
     </ul>
   );
 
+  // From 37.5rem up the entry is the reading column and the apparatus sits beside it (field.css).
+  // In the source order the side comes right after the entry, so a phone reads it as before.
   return (
-    <Page>
+    <Page wide>
       <PageHeader
         strand={c.strand}
         eyebrow={
@@ -93,7 +95,8 @@ export function ConceptPage() {
         }
       />
 
-      <article class="field-entry" data-strand={c.strand}>
+      <div class="field-concept ui-split">
+      <article class="field-entry field-concept__main" data-strand={c.strand}>
         <div class="field-entry__head">
           {c.aka?.length ? (
             <p class="field-entry__aka">
@@ -166,8 +169,11 @@ export function ConceptPage() {
 
         {c.hawaii ? <Callout kind="hawaii">{c.hawaii}</Callout> : null}
 
+      </article>
+
+      <div class="field-concept__side">
         {c.people?.length ? (
-          <div class="field-entry__part">
+          <div class="field-entry__part field-concept__people">
             <h2 class="field-entry__label">People</h2>
             <Cluster>
               {c.people.map((name) => (
@@ -176,7 +182,6 @@ export function ConceptPage() {
             </Cluster>
           </div>
         ) : null}
-      </article>
 
       {buildsOn.length || leadsTo.length || related.length ? (
         <Section title="Connections">
@@ -245,7 +250,9 @@ export function ConceptPage() {
       <Section title="Sources">
         <SourceList sources={c.sources} />
       </Section>
+      </div>
 
+      <div class="field-concept__more">
       <Section title="Your note">
         <div class="field-yours">
           <TextArea
@@ -295,6 +302,8 @@ export function ConceptPage() {
           ) : null}
         </nav>
       ) : null}
+      </div>
+      </div>
     </Page>
   );
 }

@@ -16,14 +16,39 @@
   min-width: 0;
 }
 
-/* Wide screens: the plan in the text column, the week and the field in the margin. */
-@media (min-width: 80rem) {
+/* From mid widths up (an open foldable, a tablet, a desktop): the plan in the text column, the week
+   and the field in the margin beside it. */
+@media (min-width: 37.5rem) {
   .today-layout {
-    grid-template-columns: minmax(0, 40rem) minmax(14rem, 17rem);
+    grid-template-columns: var(--split-a, minmax(0, 40rem)) minmax(12rem, 17rem);
     justify-content: space-between;
     align-items: start;
-    gap: var(--sp-7);
+    gap: var(--sp-7) var(--split-gap);
   }
+}
+
+/* The Add to Home Screen note: one quiet line, plain site in Safari on an iPhone only. */
+.today-install {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0 0 var(--sp-6);
+  padding-left: var(--sp-3);
+  border: var(--rule) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--ink-body);
+  font-size: var(--text-sm);
+}
+
+.today-install > .ui-icon {
+  flex: none;
+  color: var(--accent-ink);
+}
+
+.today-install__text {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 /* ── The plan ── */

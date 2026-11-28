@@ -387,12 +387,14 @@ export interface TermListProps {
   terms: { term: string; def: string; concept?: string }[];
   /** Link each term to the concept that defines it (when `concept` is present). */
   link?: boolean;
+  /** Extra class on the list, e.g. "ui-split" for two columns at mid widths. */
+  class?: string;
 }
 
 /** Terms and definitions set as dictionary entries: bold headword, definition running on. */
-export function TermList({ terms, link }: TermListProps) {
+export function TermList({ terms, link, class: cls }: TermListProps) {
   return (
-    <dl class="ui-terms">
+    <dl class={cls ? `ui-terms ${cls}` : 'ui-terms'}>
       {terms.map((t, i) => (
         <div key={i} class="ui-terms__entry">
           <dt class="ui-terms__term">{link && t.concept ? <a href={href('c', t.concept)}>{t.term}</a> : t.term}</dt>

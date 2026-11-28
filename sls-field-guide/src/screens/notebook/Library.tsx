@@ -68,7 +68,7 @@ function Shelf({ ix }: { ix: ContentIndex }) {
               return (
                 <Section key={level.id} title={level.title} aside={plural(list.length, 'reading')}>
                   <p class="note-shelf__what">{level.what}</p>
-                  <ul class="ui-rows">
+                  <ul class="ui-rows ui-split">
                     {list.map((r) => (
                       <li key={r.id} class="note-reading">
                         <p class="note-reading__cite">{r.cite}</p>
