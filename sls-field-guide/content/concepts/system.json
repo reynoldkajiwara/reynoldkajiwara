@@ -217,6 +217,75 @@
       "confidence": "high"
     },
     {
+      "id": "syllable-structure-and-phonotactics",
+      "strand": "system",
+      "title": "Syllable Structure and Phonotactics",
+      "tier": "extended",
+      "order": 4,
+      "gist": "Every language has rules about which sounds can sit together in a syllable, and learners reshape unfamiliar words to fit the patterns of the language they already know.",
+      "explain": [
+        "A syllable is built around a vowel (the nucleus), with optional consonants before it (the onset) and after it (the coda). Phonotactics are a language's rules for which sound sequences are allowed. English permits heavy clusters, as in strengths, with three consonants at the start and more at the end. Japanese mostly allows a consonant plus a vowel, with only a nasal or the first half of a double consonant closing a syllable. Hawaiian allows at most one consonant, and every syllable ends in a vowel.",
+        "When a word breaks the rules of a learner's first language, the learner repairs it, usually in one of two ways. They insert a vowel (epenthesis), so a Spanish speaker says espeak for speak and a Japanese speaker says sutoraiku for strike. Or they delete a sound, so a speaker of Vietnamese or Cantonese may drop the final consonants of asked. These are not careless errors. They are systematic, and they show the first language's syllable template at work.",
+        "Not every cluster is equally hard. Work on consonant clusters, notably by Fred Eckman, suggests that learners also follow tendencies found across the world's languages: a learner who can manage a rarer, longer cluster can usually manage the simpler clusters it contains. Transfer from the first language explains much of what learners do with syllables, but not all of it."
+      ],
+      "example": "Christmas begins with a cluster (kr), has another in the middle (sm), and ends in a consonant. Hawaiian allows none of these, and it has no r or s. So the word was refitted sound by sound: k stays, a vowel breaks up the first cluster, r becomes l, each s becomes k, and every consonant gets a vowel after it. The result, Ka-li-ki-ma-ka, breaks no Hawaiian rule. Merry became Mele the same way.",
+      "whyItMatters": "It turns a puzzling accent into something predictable. When a student keeps adding a vowel to the ends of English words, or dropping past-tense endings in speech, the cause is often the syllable rules of their first language, not a gap in grammar. Knowing that helps tutors aim practice at the right target.",
+      "sayIt": "Your first language has a template for what a syllable can look like, and your mouth keeps trying to fit English into it. That extra vowel is a smart repair, not a mistake. We can practice the clusters directly.",
+      "misconceptions": [
+        {
+          "myth": "A learner who drops the -ed in walked doesn't know the past tense.",
+          "reality": "Often they do. The ending creates a final cluster (kt) that their first language doesn't allow, so it disappears in speech even when the learner writes it correctly. Checking their writing separates a grammar gap from a sound-pattern one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "phonotactics",
+          "def": "A language's rules about which sounds and sound sequences can appear in which positions in a syllable or word."
+        },
+        {
+          "term": "onset and coda",
+          "def": "The consonants before the vowel of a syllable (onset) and after it (coda). In cat, k is the onset and t is the coda."
+        },
+        {
+          "term": "epenthesis",
+          "def": "Inserting a sound, usually a vowel, to break up a sequence the speaker's language does not allow."
+        }
+      ],
+      "people": [
+        "Fred Eckman"
+      ],
+      "sources": [
+        {
+          "cite": "Eckman, F. R. (1991). The Structural Conformity Hypothesis and the acquisition of consonant clusters in the interlanguage of ESL learners. Studies in Second Language Acquisition, 13(1), 23–41.",
+          "year": 1991,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100009700"
+        },
+        {
+          "cite": "Celce-Murcia, M., Brinton, D. M., Goodwin, J. M., & Griner, B. (2010). Teaching pronunciation: A course book and reference guide (2nd ed.). Cambridge University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "stress-rhythm-and-intonation",
+        "pronunciation-intelligibility-principle"
+      ],
+      "hawaii": "Hawaiian syllables are a vowel or a consonant plus a vowel, drawn from only eight consonants, including the ʻokina (glottal stop). That is why English loanwords in Hawaiian, like Kalikimaka and Mele, gain so many vowels, and why Hawaiian place names have no clusters for English speakers to trip on.",
+      "confidence": "high"
+    },
+    {
       "id": "stress-rhythm-and-intonation",
       "strand": "system",
       "title": "Stress, Rhythm, Intonation and Tone",
@@ -302,6 +371,224 @@
         "syllable-structure-and-phonotactics"
       ],
       "hawaii": "In Pidgin, yes-no questions usually end with falling pitch, dropping on the last syllable, where most varieties of American English rise. It is a local demonstration that intonation patterns are learned conventions that differ between varieties.",
+      "confidence": "high"
+    },
+    {
+      "id": "connected-speech-processes",
+      "strand": "system",
+      "title": "Connected Speech: Reduction, Linking and Assimilation",
+      "tier": "extended",
+      "order": 6,
+      "gist": "In natural talk, words shrink, run together and change their sounds, so fluent speech can sound very different from the dictionary forms that learners study.",
+      "explain": [
+        "Fluent speakers do not pronounce words one at a time. Unstressed words lose their full vowels (reduction), so to becomes something like tuh and and becomes 'n. Words link across boundaries, so an apple can sound like a napple. Neighboring sounds blend (assimilation), so ten boys can come out as tem boys, and did you becomes didja. Sounds also drop out (elision), as when next day loses its t. None of this is sloppy. Every fluent speaker does it, newsreaders included.",
+        "For learners, the cost falls mostly on listening. A learner may know every word in What do you want to do? and still recognize none of them when it is spoken as Whaddaya wanna do?, because they learned the words in careful citation forms. John Field and others have argued that much listening failure is a problem of decoding (recognizing words in the stream of sound) rather than of understanding, and that practicing comprehension questions alone rarely fixes it.",
+        "Teachers disagree more about speaking. A common position is that every learner needs to recognize connected speech, while producing it matters less, because careful speech is usually intelligible and some reduced forms, like gonna, carry an informal tone a learner may not want. The practical result: teach recognition to everyone, and production selectively."
+      ],
+      "example": "A teacher plays a short clip of a café conversation and asks students to write exactly what they hear. One line is What do you want to do? at normal speed, which sounds roughly like Whaddaya wanna do? Most of the class writes nothing. The teacher slows it down, writes the full form beside the reduced one, and plays it again. Now they hear it. The words were never new to them. Only their shape in fluent speech was.",
+      "whyItMatters": "Students often say they understand their teachers but not people on the street or in films. That gap is largely connected speech, and it is rarely taught directly. Knowing this helps an advisor reassure a student and point them toward listening work, such as dictation and transcription, that targets it.",
+      "sayIt": "You probably know the words already. What trips you up is that people squash and blend them in real speech. That's learnable, and working on it is one of the fastest ways to improve your listening.",
+      "misconceptions": [
+        {
+          "myth": "Reduced forms like gonna and wanna are lazy or incorrect English.",
+          "reality": "They are a normal, rule-governed part of fluent speech, used by educated speakers everywhere. Writing them is informal, but saying them is simply how English sounds at natural speed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "reduction",
+          "def": "Weakening an unstressed word or syllable, usually by shortening its vowel to a schwa, as in tuh for to."
+        },
+        {
+          "term": "linking",
+          "def": "Joining the end of one word to the start of the next so there is no audible break, as in an apple."
+        },
+        {
+          "term": "assimilation",
+          "def": "A sound changing to become more like a neighboring sound, as when ten boys is said as tem boys."
+        },
+        {
+          "term": "elision",
+          "def": "Leaving a sound out entirely in fluent speech, as with the t in next day."
+        }
+      ],
+      "people": [
+        "James Dean Brown",
+        "Kimi Kondo-Brown",
+        "John Field"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, J. D., & Kondo-Brown, K. (Eds.). (2006). Perspectives on teaching connected speech to second language speakers. National Foreign Language Resource Center, University of Hawaiʻi at Mānoa.",
+          "year": 2006,
+          "kind": "book"
+        },
+        {
+          "cite": "Field, J. (2003). Promoting perception: Lexical segmentation in L2 listening. ELT Journal, 57(4), 325–334.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/57.4.325"
+        },
+        {
+          "cite": "Field, J. (2008). Listening in the language classroom. Cambridge University Press.",
+          "year": 2008,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "stress-rhythm-and-intonation"
+      ],
+      "related": [
+        "teaching-listening",
+        "syllable-structure-and-phonotactics",
+        "spoken-and-written-grammar",
+        "formulaic-language-and-collocation"
+      ],
+      "hawaii": "James Dean Brown, an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, lists connected speech among his research areas. With Kimi Kondo-Brown he edited a book of perspectives on teaching it.",
+      "confidence": "high"
+    },
+    {
+      "id": "functional-load",
+      "strand": "system",
+      "title": "Functional Load: Which Sound Errors Matter Most",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Some sound contrasts keep many words apart and others very few, so errors on high-load contrasts hurt understanding more and deserve more class time.",
+      "explain": [
+        "Functional load measures how much work a contrast between two sounds does in a language. The English contrast between /l/ and /r/ separates a great many everyday words (light and right, collect and correct), so its load is high. The contrast between the two th sounds, /θ/ in thigh and /ð/ in thy, separates almost none, so its load is low. Load depends on how many word pairs a contrast separates, how common those words are, and how often context would rescue the listener anyway.",
+        "J. C. Catford and later Adam Brown ranked English contrasts by functional load and proposed the rankings as a way to set priorities in pronunciation teaching. Murray Munro and Tracey Derwing then tested the idea in an exploratory study: listeners rated sentences with high-load errors as harder to understand than sentences with low-load errors, which had a smaller effect. This fits the wider principle that pronunciation teaching should aim at intelligibility, not a native accent.",
+        "Functional load is a guide, not a formula. Rankings are calculated for particular varieties of English, they say little about word stress or rhythm, and some low-load features, like th, are socially noticeable even when they rarely cause confusion. Teachers still have to judge what a particular learner's errors actually do to listeners."
+      ],
+      "example": "A tutor has two students and twenty minutes. One says fink for think and free for three. The other, a Japanese speaker, mixes up /l/ and /r/, so collect and correct, light and right, collide. Functional load says to start with /l/ and /r/. That contrast keeps a large number of common words apart, while the f for th substitution rarely changes which word a listener hears, because context usually fills the gap.",
+      "whyItMatters": "Pronunciation time is scarce, and students often want to fix everything. Functional load gives a principled, research-backed way to choose. It also helps an advisor explain why a teacher is ignoring a feature the student worries about while drilling one they had never noticed.",
+      "sayIt": "Not all pronunciation slips are equal. Some sound mix-ups change which word people hear, and others almost never do. Let's spend your practice time on the ones that cause real confusion.",
+      "misconceptions": [
+        {
+          "myth": "Every pronunciation error that makes you sound foreign is worth correcting.",
+          "reality": "Many accent features barely affect understanding. Research on intelligibility and functional load suggests focusing first on contrasts that keep many common words apart, because errors there are the ones that cause misunderstandings."
+        }
+      ],
+      "terms": [
+        {
+          "term": "functional load",
+          "def": "How much work a contrast between two sounds does in keeping the words of a language apart."
+        },
+        {
+          "term": "intelligibility",
+          "def": "How much of what a speaker says a listener actually understands."
+        },
+        {
+          "term": "comprehensibility",
+          "def": "How easy or effortful a listener feels it is to understand a speaker."
+        }
+      ],
+      "people": [
+        "J. C. Catford",
+        "Adam Brown",
+        "Murray Munro",
+        "Tracey Derwing"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, A. (1988). Functional load and the teaching of pronunciation. TESOL Quarterly, 22(4), 593–606.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587258"
+        },
+        {
+          "cite": "Munro, M. J., & Derwing, T. M. (2006). The functional load principle in ESL pronunciation instruction: An exploratory study. System, 34(4), 520–531.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.system.2006.09.004"
+        },
+        {
+          "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.42"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "pronunciation-intelligibility-principle",
+        "stress-rhythm-and-intonation",
+        "english-as-lingua-franca",
+        "capt-speech-recognition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth",
+      "strand": "system",
+      "title": "Writing Systems and Orthographic Depth",
+      "tier": "extended",
+      "order": 8,
+      "gist": "Scripts record language as single sounds, syllables or meaningful units, and they differ in how reliably spelling shows pronunciation, which shapes learning to read a new language.",
+      "explain": [
+        "Writing systems link marks to different levels of language. Alphabets, like those of English, Spanish and Korean (whose letters are grouped into syllable blocks), map letters to individual sounds. Syllabaries, like Japanese hiragana and katakana, give one symbol to each syllable. Chinese characters, and the Japanese kanji borrowed from them, mainly represent morphemes (units of meaning), with sound only partly signaled. Many systems mix levels: written Japanese uses all three kinds at once.",
+        "Within alphabets, orthographic depth describes how consistent the spelling-to-sound mapping is. Finnish, Spanish and Italian are shallow: spelling tells you pronunciation almost every time. English and French are deep: compare though, through and tough. The orthographic depth hypothesis of Leonard Katz and Ram Frost holds that readers of shallow systems lean more on sounding words out, while readers of deep systems rely more on recognizing whole words and morphemes. A large European study found that children learning shallow orthographies reach accurate decoding sooner than children learning English.",
+        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support."
+      ],
+      "example": "Two students start a first-year Japanese course: a Mandarin speaker and an English speaker. Both learn hiragana within weeks, because a syllabary is small and regular. Kanji are another story. The Mandarin speaker already knows the meaning of many characters, though not their Japanese pronunciations, while the English speaker must learn each one from scratch. Same course, same textbook, very different reading loads.",
+      "whyItMatters": "It explains why the same language course is harder for some students than others, and why reading in Japanese, Chinese or Korean may need more time than reading in Spanish. It also lets an advisor answer the question 'Why is English spelling so hard?' with an actual reason.",
+      "sayIt": "Part of what you're learning is a new way of turning marks into language. If your first writing system works differently, reading will take extra practice at first. That's expected, and it isn't a sign you're bad at languages.",
+      "misconceptions": [
+        {
+          "myth": "Chinese characters are pictures of things, so reading them bypasses sound completely.",
+          "reality": "A few began as pictures, but most characters combine a part that signals meaning with a part that hints at pronunciation. They mainly represent morphemes, and readers still activate sound when they read."
+        }
+      ],
+      "terms": [
+        {
+          "term": "orthographic depth",
+          "def": "How consistently a writing system's spelling maps onto pronunciation. Shallow systems are consistent; deep systems are not."
+        },
+        {
+          "term": "syllabary",
+          "def": "A writing system in which each symbol stands for a syllable, such as Japanese hiragana."
+        },
+        {
+          "term": "morphographic (logographic) script",
+          "def": "A writing system whose symbols mainly stand for morphemes or words, such as Chinese characters."
+        }
+      ],
+      "people": [
+        "Leonard Katz",
+        "Ram Frost",
+        "Keiko Koda"
+      ],
+      "sources": [
+        {
+          "cite": "Katz, L., & Frost, R. (1992). The reading process is different for different orthographies: The orthographic depth hypothesis. In R. Frost & L. Katz (Eds.), Orthography, phonology, morphology, and meaning (pp. 67–84). North-Holland.",
+          "year": 1992,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/s0166-4115(08)62789-2"
+        },
+        {
+          "cite": "Seymour, P. H. K., Aro, M., & Erskine, J. M. (2003). Foundation literacy acquisition in European orthographies. British Journal of Psychology, 94(2), 143–174.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1348/000712603321661859"
+        },
+        {
+          "cite": "Koda, K. (2005). Insights into second language reading: A cross-linguistic approach. Cambridge University Press.",
+          "year": 2005,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139524841"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "intensive-and-extensive-reading",
+        "crosslinguistic-influence",
+        "linguistic-interdependence-cup",
+        "morphemes-inflection-and-derivation"
+      ],
+      "hawaii": "Written Hawaiian is a very shallow orthography: nearly every letter has one consistent value. The ʻokina (glottal stop) and kahakō (macron marking a long vowel) record contrasts that change meaning, which is why spellings like Hawaiʻi and Mānoa matter. Without the marks, different words can look identical.",
       "confidence": "high"
     },
     {
@@ -459,6 +746,73 @@
       "confidence": "high"
     },
     {
+      "id": "constituency-and-phrase-structure",
+      "strand": "system",
+      "title": "Constituency and Phrase Structure",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Sentences are built from words grouped into phrases nested inside larger phrases, and this hidden structure explains ambiguity, word order and how questions are formed.",
+      "explain": [
+        "A sentence is not just a string of words. Words group into phrases, called constituents, that behave as single units. In The student from Korea passed the exam, the student from Korea is one unit: you can replace it with she, or use it alone to answer Who passed? The exam is a unit too, sitting inside a larger verb phrase, passed the exam. These groupings nest inside one another, which linguists draw as tree diagrams.",
+        "Hierarchy explains things a flat string cannot. I saw the man with the telescope is ambiguous because with the telescope can attach to saw (I used it) or to the man (he had it). Grammatical rules also refer to structure, not word position. To question The man who is tall is happy, English fronts the is of the main clause, not the first is: Is the man who is tall happy? Noam Chomsky used examples like this to argue that grammar is structure-dependent.",
+        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses."
+      ],
+      "example": "A Spanish-speaking learner of English writes: My teacher gave me a book very interesting. Every word is correct English, and the sentence's big pieces are in the right order. The problem is inside one phrase. A book very interesting puts the adjective phrase after the noun, the Spanish order (un libro muy interesante). The fix is to rebuild that noun phrase as a very interesting book, not to change any words.",
+      "whyItMatters": "Many grammar corrections are really about phrase structure: where an adjective sits in a noun phrase, or what attaches to what. Seeing that sentences have layers helps a coordinator follow the syntax courses in the curriculum and understand why linguistics students spend weeks drawing trees.",
+      "sayIt": "Sentences are more like nesting boxes than beads on a string. Once you see which words belong together as a unit, a lot of grammar, and a lot of confusing sentences, start to make sense.",
+      "misconceptions": [
+        {
+          "myth": "Grammar is mostly about putting words in the right left-to-right order.",
+          "reality": "Order matters, but grammatical rules operate on groupings of words. Questions, ambiguity and pronoun use all depend on which words form a phrase, not just on where each word sits."
+        }
+      ],
+      "terms": [
+        {
+          "term": "constituent",
+          "def": "A word or group of words that functions as a single unit in a sentence, such as a noun phrase."
+        },
+        {
+          "term": "head",
+          "def": "The central word of a phrase that determines its type, such as the noun in a noun phrase or the verb in a verb phrase."
+        },
+        {
+          "term": "structure dependence",
+          "def": "The principle that grammatical rules refer to phrase structure rather than to the linear position of words."
+        }
+      ],
+      "people": [
+        "Noam Chomsky"
+      ],
+      "sources": [
+        {
+          "cite": "Chomsky, N. (1957). Syntactic structures. Mouton.",
+          "year": 1957,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9783112316009"
+        },
+        {
+          "cite": "Chomsky, N. (1975). Reflections on language. Pantheon.",
+          "year": 1975,
+          "kind": "book"
+        },
+        {
+          "cite": "Carnie, A. (2013). Syntax: A generative introduction (3rd ed.). Wiley-Blackwell.",
+          "year": 2013,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "word-classes"
+      ],
+      "related": [
+        "construction-grammar",
+        "innatism-universal-grammar",
+        "processability-theory",
+        "linguistic-typology"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "tense-aspect-and-modality",
       "strand": "system",
       "title": "Tense, Aspect and Modality",
@@ -543,6 +897,86 @@
       "confidence": "high"
     },
     {
+      "id": "linguistic-typology",
+      "strand": "system",
+      "title": "Linguistic Typology: How Languages Differ",
+      "tier": "extended",
+      "order": 13,
+      "gist": "Typology sorts languages by shared structural patterns, such as basic word order and how much meaning words pack into endings, which helps predict what a learner will find new.",
+      "explain": [
+        "Languages differ in patterned, not random, ways. One classic measure is basic word order. English is subject-verb-object (The dog bit the man). Japanese and Korean are subject-object-verb. Hawaiian, like Welsh and Tagalog, puts the verb first. Subject-object-verb and subject-verb-object are by far the most common orders across the world's languages; verb-first languages are less common, and object-first ones are rare.",
+        "Joseph Greenberg noticed that such choices travel together. Languages with the verb last tend to use postpositions (Japanese Tōkyō ni, 'to Tokyo') rather than prepositions, and to put a possessor before the noun. A second measure is morphology. Isolating languages such as Mandarin and Vietnamese use mostly unchanging words. Agglutinative languages such as Turkish, Japanese and Korean stack separable endings. Fusional languages such as Spanish and Russian pack several meanings into one ending: the -ó of habló marks person, number and past tense at once.",
+        "Typology gives teachers a map of likely difficulty. Some patterns are marked, meaning rarer across languages, and Fred Eckman proposed that features which differ from the first language and are also more marked are the hardest to learn. Typology describes tendencies, not laws: most generalizations have exceptions, and what learners find hard also depends on frequency, salience and teaching."
+      ],
+      "example": "Take The teacher gave the book to the student. English: subject, verb, object. Japanese: Sensei ga gakusei ni hon o ataeta, literally 'teacher student-to book gave', with the verb last and a particle after each noun. Hawaiian starts with the verb, usually after a small marker of tense or aspect, and the subject follows it. A Japanese speaker learning English must move the verb forward and swap particles for prepositions; an English speaker learning Hawaiian must put the verb first.",
+      "whyItMatters": "Typology explains why the same course feels so different to students from different language backgrounds, for example why a Korean speaker may find Japanese grammar familiar but Spanish verb endings daunting. It is also a core idea in the introductory linguistics courses students take.",
+      "sayIt": "Languages differ, but in patterns. Once you know whether a language puts its verb first, in the middle or last, and how it builds words, you can predict a lot about what will feel strange and what will feel familiar.",
+      "misconceptions": [
+        {
+          "myth": "Languages with lots of endings, like Latin, are more complex or advanced than languages without them, like Mandarin.",
+          "reality": "Typology classifies; it does not rank. Isolating languages express the same meanings through word order, particles and context. Every language is complex somewhere. Each simply puts its complexity in different places."
+        }
+      ],
+      "terms": [
+        {
+          "term": "basic word order",
+          "def": "The usual order of subject, verb and object in a plain statement, such as SVO for English or SOV for Japanese."
+        },
+        {
+          "term": "isolating language",
+          "def": "A language whose words rarely change form, so grammar is carried by word order and separate particles."
+        },
+        {
+          "term": "agglutinative language",
+          "def": "A language that builds words by stacking endings, each with one clear meaning."
+        },
+        {
+          "term": "fusional language",
+          "def": "A language in which a single ending expresses several grammatical meanings at once, such as person, number and tense."
+        }
+      ],
+      "people": [
+        "Joseph Greenberg",
+        "Fred Eckman"
+      ],
+      "sources": [
+        {
+          "cite": "Greenberg, J. H. (1963). Some universals of grammar with particular reference to the order of meaningful elements. In J. H. Greenberg (Ed.), Universals of language (pp. 73–113). MIT Press.",
+          "year": 1963,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Eckman, F. R. (1977). Markedness and the contrastive analysis hypothesis. Language Learning, 27(2), 315–330.",
+          "year": 1977,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1977.tb00124.x"
+        },
+        {
+          "cite": "Comrie, B. (1989). Language universals and linguistic typology: Syntax and morphology (2nd ed.). University of Chicago Press.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "prereqs": [
+        "morphemes-inflection-and-derivation",
+        "constituency-and-phrase-structure"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "behaviorism-contrastive-analysis",
+        "third-language-acquisition"
+      ],
+      "hawaii": "Hawaiian is a verb-first language with little inflection: tense and aspect are shown by small particles before the verb, such as ua for a completed action, rather than by endings. For English-speaking learners of ʻŌlelo Hawaiʻi, putting the verb first is a basic adjustment.",
+      "confidence": "medium"
+    },
+    {
       "id": "pedagogical-grammar-form-meaning-use",
       "strand": "system",
       "title": "Grammar in Three Dimensions: Form, Meaning, Use",
@@ -614,6 +1048,79 @@
         "spoken-and-written-grammar",
         "explicit-grammar-instruction",
         "focus-on-form"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "spoken-and-written-grammar",
+      "strand": "system",
+      "title": "Spoken and Written Grammar",
+      "tier": "extended",
+      "order": 15,
+      "gist": "Conversation has its own regular grammar, built from fragments, ellipsis, vague language and discourse markers, and it is a different system from writing, not a broken version of it.",
+      "explain": [
+        "Traditional grammars were written from edited text. When researchers began recording and transcribing large amounts of real conversation in corpora (large, searchable collections of language), they found patterns writing rarely shows. Speakers leave out what context supplies (ellipsis: Sounds good. Want some?). They put a topic up front (That jacket, is it yours?) or tack it on at the end (It's lovely, that place). They use discourse markers like well, you know and I mean, and vague language like sort of and and stuff.",
+        "Ronald Carter and Michael McCarthy, working with a corpus of spoken British English, argued that these features are regular and meaningful, not errors. Douglas Biber's corpus research showed that grammatical features cluster differently across registers: conversation is dense with pronouns, contractions and short clauses, while academic prose is dense with nouns and long noun phrases. The Longman Grammar of Spoken and Written English, by Biber and colleagues, documents both.",
+        "The live debate is about teaching. If textbooks model only written grammar, learners can sound stiff in conversation. But whose conversation? Most corpus descriptions come from British or American native speakers, and some scholars ask whether multilingual users of English as a lingua franca need those features at all. Many teachers now aim for awareness: learners notice how speech works, then choose what to use."
+      ],
+      "example": "A student hears her roommate say, 'Coming tonight?' and the reply, 'Maybe. Depends on work and stuff, you know.' The textbook version would be 'Are you coming tonight?' 'Perhaps. It depends on my work.' Nothing in the roommates' exchange is wrong. The subject and helping verb are dropped because context supplies them, and stuff keeps things relaxed, and you know invites agreement. A learner who answers in full textbook sentences is correct but may sound formal.",
+      "whyItMatters": "Students often worry that the English they hear around campus is incorrect compared with what they studied. This idea lets an advisor reassure them and explain why speaking courses and corpus-based materials teach things that grammar books leave out.",
+      "sayIt": "Spoken English isn't sloppy written English. It has its own rules, and fluent speakers follow them. Learning those patterns is part of sounding natural, not a shortcut around grammar.",
+      "misconceptions": [
+        {
+          "myth": "Sentence fragments in speech are grammar mistakes.",
+          "reality": "In conversation, fragments like Sounds good or Coming? are normal and follow predictable rules about what can be left out. They only look odd in formal writing."
+        }
+      ],
+      "terms": [
+        {
+          "term": "ellipsis",
+          "def": "Leaving out words that the listener can recover from context, as in Sounds good for That sounds good."
+        },
+        {
+          "term": "discourse marker",
+          "def": "A word or phrase such as well, so or you know that organizes talk and signals the speaker's stance, rather than adding content."
+        },
+        {
+          "term": "vague language",
+          "def": "Deliberately imprecise expressions such as sort of, or something and and stuff, which keep talk relaxed and cooperative."
+        },
+        {
+          "term": "heads and tails",
+          "def": "A topic placed before a clause (That jacket, is it yours?) or added after it (It's lovely, that place), common in speech."
+        }
+      ],
+      "people": [
+        "Douglas Biber",
+        "Ronald Carter",
+        "Michael McCarthy"
+      ],
+      "sources": [
+        {
+          "cite": "Carter, R., & McCarthy, M. (1995). Grammar and the spoken language. Applied Linguistics, 16(2), 141–158.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/16.2.141"
+        },
+        {
+          "cite": "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (1999). Longman grammar of spoken and written English. Longman.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Carter, R., & McCarthy, M. (2006). Cambridge grammar of English: A comprehensive guide. Cambridge University Press.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "related": [
+        "corpus-basics",
+        "descriptive-vs-prescriptive-grammar",
+        "english-as-lingua-franca",
+        "teaching-speaking-caf"
       ],
       "confidence": "high"
     },
@@ -696,6 +1203,79 @@
         "vocabulary-instruction",
         "incidental-intentional-learning"
       ],
+      "confidence": "high"
+    },
+    {
+      "id": "word-frequency-and-lexical-coverage",
+      "strand": "system",
+      "title": "Word Frequency and Lexical Coverage",
+      "tier": "extended",
+      "order": 17,
+      "gist": "A few thousand frequent word families make up most of any text, and comfortable reading requires knowing roughly 95 to 98 percent of the words on the page.",
+      "explain": [
+        "Words are wildly unequal. In English, the most frequent thousand or so word families (a headword plus its inflected and derived forms, so use, uses, used, useful) account for the large majority of the running words in ordinary text. After the first few thousand, each new band of words adds only a sliver of coverage, the percentage of running words in a text that a reader knows.",
+        "Coverage matters because unknown words pile up fast. Work by Batia Laufer and later by Paul Nation and colleagues suggests that readers need around 95 percent coverage for adequate comprehension and around 98 percent for comfortable, unassisted reading. At 98 percent, a reader meets one unknown word in every 50. Nation estimated that reaching that level for novels and newspapers takes knowledge of roughly 8,000 to 9,000 word families.",
+        "Frequency lists turn this into a teaching plan. Michael West's General Service List gave early courses a core vocabulary, and Averil Coxhead's Academic Word List added word families common across university disciplines but outside the general core. The thresholds are averages, not cliffs: background knowledge, the task and the text all shift them. Counting by word family also assumes learners can see that related forms belong together, which many cannot yet do."
+      ],
+      "example": "A student reads a 300-word news article and knows 95 percent of the words. That sounds high, but it leaves about 15 unknown words, one every line or two. Comprehension is shaky and reading is slow. Give the same student a graded reader written within the vocabulary she knows, where perhaps 6 words in 300 are new, and she reads quickly, follows the story and can guess most of the new words from context.",
+      "whyItMatters": "It explains why a student with good grammar can still drown in a textbook chapter, and why graded readers, academic word lists and vocabulary courses are worth recommending. It also gives a concrete way to talk about readiness for English-medium study: the vocabulary gap is often the real gap.",
+      "sayIt": "Most of what you read is built from a few thousand very common words. Learn those well first. Until you know nearly every word on a page, reading feels like hard work, and that is normal, not a sign you are bad at it.",
+      "misconceptions": [
+        {
+          "myth": "Knowing 90 percent of the words in a text is plenty to understand it.",
+          "reality": "At 90 percent, one word in ten is unknown, which is usually too many for comfortable comprehension. Research points to about 95 percent as a minimum and about 98 percent for reading without help."
+        }
+      ],
+      "terms": [
+        {
+          "term": "word family",
+          "def": "A headword together with its inflected and derived forms, such as use, uses, used, useful and usefulness, counted as one unit."
+        },
+        {
+          "term": "lexical coverage",
+          "def": "The percentage of running words in a text that a reader knows."
+        },
+        {
+          "term": "Academic Word List",
+          "def": "Averil Coxhead's list of word families that are frequent across academic texts in many disciplines but are not among the most common general words."
+        }
+      ],
+      "people": [
+        "Paul Nation",
+        "Averil Coxhead",
+        "Michael West",
+        "Batia Laufer"
+      ],
+      "sources": [
+        {
+          "cite": "Coxhead, A. (2000). A new academic word list. TESOL Quarterly, 34(2), 213–238.",
+          "year": 2000,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587951"
+        },
+        {
+          "cite": "Nation, I. S. P. (2006). How large a vocabulary is needed for reading and listening? Canadian Modern Language Review, 63(1), 59–82.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.3138/cmlr.63.1.59"
+        },
+        {
+          "cite": "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139858656"
+        }
+      ],
+      "prereqs": [
+        "word-knowledge"
+      ],
+      "related": [
+        "vocabulary-instruction",
+        "intensive-and-extensive-reading",
+        "corpus-basics",
+        "english-for-specific-purposes"
+      ],
+      "hawaii": "Richard Day, emeritus faculty in Second Language Studies at the University of Hawaiʻi at Mānoa, co-founded the Extensive Reading Foundation. Extensive reading programs commonly use graded readers, books written within a limited vocabulary so that learners can read at the high coverage that fluent reading needs.",
       "confidence": "high"
     },
     {
@@ -783,6 +1363,145 @@
       "confidence": "high"
     },
     {
+      "id": "lexical-semantics-sense-relations",
+      "strand": "system",
+      "title": "Word Meaning: Sense Relations, Polysemy and Prototypes",
+      "tier": "extended",
+      "order": 19,
+      "gist": "Word meanings live in networks of related words, most common words have several connected senses, and categories are organized around typical examples rather than strict definitions.",
+      "explain": [
+        "Lexical semantics is the study of word meaning, and one of its findings is that a word's meaning is defined partly by its neighbors. Sense relations are the links between words: synonymy (big and large), antonymy or opposites (hot and cold), and hyponymy, the relation between a general word and the more specific words under it (flower and rose). Knowing a word includes knowing where it sits in this network.",
+        "Most frequent words are polysemous, meaning they have several related senses. Run a race, run a company, a run in your stockings: the senses are connected but distinct. Eleanor Rosch's experiments showed that categories have internal structure too. People rate a robin as a better example of a bird than a penguin, and respond faster to it. Membership is graded around a prototype, the best example, rather than fixed by a checklist of features.",
+        "George Lakoff and other cognitive linguists extended this, arguing that related senses grow out of one another through metaphor and extension. Not every semanticist accepts the strongest versions of prototype theory, and classic definitions still work well for some words. For learners the practical point is firm: a translation equivalent rarely covers the same range of senses, or has the same best example, in both languages."
+      ],
+      "example": "A Japanese learner looks up take and finds toru. Then she meets take a bus, take a photo, take a long time and take medicine. Japanese uses toru only for the photo and different verbs for the rest: basu ni noru, shashin o toru, jikan ga kakaru, kusuri o nomu. The English word's senses form one family that Japanese divides differently. Going the other way, the same mismatch produces the common learner phrase drink medicine, a direct carry-over of nomu.",
+      "whyItMatters": "It explains why learning a word never stops at one meaning, why bilingual word lists mislead, and why students can argue about whether a tomato is a vegetable. It also gives an advisor a clear picture of what a semantics or lexicon course actually studies.",
+      "sayIt": "Words do not have one meaning each. Common words have families of related meanings, and they never line up perfectly with words in your first language. So learn words in phrases and examples, not only as one-to-one translations.",
+      "misconceptions": [
+        {
+          "myth": "Every word has a definition that tells you exactly what belongs to its category.",
+          "reality": "Many categories have fuzzy edges and best examples. People agree that a robin is a bird more readily than a penguin, and whether a rug counts as furniture is genuinely unclear."
+        }
+      ],
+      "terms": [
+        {
+          "term": "polysemy",
+          "def": "One word having several related senses, such as run a race and run a company."
+        },
+        {
+          "term": "hyponymy",
+          "def": "The relation between a general word and a more specific word included in it, as rose is a hyponym of flower."
+        },
+        {
+          "term": "prototype",
+          "def": "The most typical member of a category, around which membership is graded."
+        }
+      ],
+      "people": [
+        "Eleanor Rosch",
+        "George Lakoff"
+      ],
+      "sources": [
+        {
+          "cite": "Rosch, E. (1975). Cognitive representations of semantic categories. Journal of Experimental Psychology: General, 104(3), 192–233.",
+          "year": 1975,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0096-3445.104.3.192"
+        },
+        {
+          "cite": "Lakoff, G. (1987). Women, fire, and dangerous things: What categories reveal about the mind. University of Chicago Press.",
+          "year": 1987,
+          "kind": "book"
+        },
+        {
+          "cite": "Murphy, M. L. (2010). Lexical meaning. Cambridge University Press.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511780684"
+        }
+      ],
+      "prereqs": [
+        "word-knowledge"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "formulaic-language-and-collocation",
+        "vocabulary-instruction",
+        "construction-grammar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "construction-grammar",
+      "strand": "system",
+      "title": "Construction Grammar and Usage-Based Grammar",
+      "tier": "extended",
+      "order": 20,
+      "gist": "Grammar can be seen as a huge inventory of learned pairings of form and meaning, from single words to whole sentence patterns, built up through experience with language.",
+      "explain": [
+        "In construction grammar, the basic unit of language is the construction, a pairing of a form with a meaning. Words are constructions, but so are idioms (kick the bucket), partly open frames (the more X, the more Y) and abstract patterns such as subject plus verb plus two objects, which means that someone causes someone else to receive something. There is no sharp line between vocabulary and grammar, only a continuum from fixed to abstract.",
+        "Adele Goldberg showed that patterns carry meaning of their own. In She sneezed the napkin off the table, sneeze is not normally a verb of moving things; the caused-motion pattern supplies that meaning. Usage-based researchers such as Michael Tomasello argue that children build patterns gradually from specific remembered expressions, and Nick Ellis argues that second language learners do the same, guided by how often forms and meanings occur together.",
+        "This contrasts with generative approaches, which treat core grammar as abstract rules shaped by innate principles (Universal Grammar). The debate is live. Usage-based work has strong evidence for frequency effects and for learning through chunks; generative researchers point to knowledge learners seem to have without clear evidence in the input. Many teachers take a practical middle path: teach useful patterns as meaningful chunks, then help learners notice how they generalize."
+      ],
+      "example": "A learner first uses Can I have a coffee? as one memorized chunk. Over the next months she says Can I have the bill? and Can I have more time?, so the slot after have has opened up. Later she says Can I borrow your pen?, and the verb slot opens too. She now has a flexible request pattern, Can I plus verb plus thing, built from one remembered phrase rather than learned as an abstract rule.",
+      "whyItMatters": "It explains why phrase-based teaching, corpus tools and plenty of meaningful input are central in many current programs, and why the field still argues about how grammar is learned. It helps an advisor see a grammar course, a corpus course and an acquisition course as parts of one conversation.",
+      "sayIt": "Grammar is not only rules. A lot of it is patterns that carry meaning, learned by meeting them many times. The more real language you read and hear, the more of those patterns you build.",
+      "misconceptions": [
+        {
+          "myth": "Grammar and vocabulary are completely separate things to learn.",
+          "reality": "On the usage-based view they sit on one continuum. Idioms, collocations and sentence frames are all form-meaning pairings, and learning words and learning patterns go together."
+        }
+      ],
+      "terms": [
+        {
+          "term": "construction",
+          "def": "A learned pairing of form and meaning, at any size from a single word to an abstract sentence pattern."
+        },
+        {
+          "term": "usage-based linguistics",
+          "def": "The view that language knowledge emerges from experience with actual language use, shaped by frequency, rather than from innate abstract rules."
+        },
+        {
+          "term": "entrenchment",
+          "def": "The strengthening of a pattern in memory each time it is met or used, so that frequent patterns become easier to access."
+        }
+      ],
+      "people": [
+        "Adele Goldberg",
+        "Michael Tomasello",
+        "Nick Ellis"
+      ],
+      "sources": [
+        {
+          "cite": "Goldberg, A. E. (1995). Constructions: A construction grammar approach to argument structure. University of Chicago Press.",
+          "year": 1995,
+          "kind": "book"
+        },
+        {
+          "cite": "Tomasello, M. (2003). Constructing a language: A usage-based theory of language acquisition. Harvard University Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, N. C. (2002). Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition. Studies in Second Language Acquisition, 24(2), 143–188.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263102002024"
+        }
+      ],
+      "prereqs": [
+        "formulaic-language-and-collocation",
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "related": [
+        "usage-based-approaches",
+        "innatism-universal-grammar",
+        "corpus-basics",
+        "lexical-semantics-sense-relations"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "speech-acts",
       "strand": "system",
       "title": "Speech Acts: Doing Things with Words",
@@ -860,6 +1579,140 @@
         "politeness-and-face",
         "l2-pragmatics-and-pragmatic-failure",
         "communicative-competence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "implicature-and-the-cooperative-principle",
+      "strand": "system",
+      "title": "Implicature and the Cooperative Principle",
+      "tier": "extended",
+      "order": 22,
+      "gist": "Listeners assume speakers are cooperating, so when a remark seems too short, too long or off topic, they work out the meaning behind the words.",
+      "explain": [
+        "Paul Grice noticed that people regularly mean more than they say. If you ask whether Ken is a good student and I answer that he is always on time, you understand that I am not impressed with his work. Grice called this unstated meaning an implicature. He explained it with the cooperative principle: listeners assume that a speaker is trying to contribute sensibly to the conversation.",
+        "Grice broke cooperation into four maxims: quantity (say as much as is needed, and no more), quality (say what you believe is true), relation (be relevant) and manner (be clear and orderly). Speakers often seem to break a maxim on purpose. The listener, still assuming cooperation, looks for a meaning that would make the remark sensible. That inferred meaning is the implicature, and the speaker can cancel it (he's always on time, and his work is excellent too).",
+        "Later theorists, including relevance theorists, have reduced or reworked the maxims, and researchers debate how universal they are, since cultures differ in how much directness and detail they expect. For second language learners, implicature is a real hurdle. Research in second language pragmatics finds that understanding indirect answers, irony and hints often develops slowly through exposure alone and benefits from explicit attention."
+      ],
+      "example": "A supervisor reads an international graduate student's draft and says, Well, the formatting is very neat. The student hears praise and is pleased. A student raised in the local academic culture would likely hear criticism: by commenting only on formatting, the supervisor has said less than expected about the content, which implies the content is weak. Both heard the same words; only one worked out the implicature.",
+      "whyItMatters": "Much feedback in universities and workplaces is indirect. Students who miss implicatures can misread advisors, interviewers and employers, sometimes with real consequences. Knowing the idea helps an advisor spot the problem, spell out unwritten meanings kindly, and see that the gap is about pragmatics, not intelligence.",
+      "sayIt": "People often say less than they mean and expect you to fill in the rest. If a comment seems oddly short or off topic, ask yourself why they chose those words. That is usually where the real message is.",
+      "misconceptions": [
+        {
+          "myth": "If a learner understands every word and the grammar of a sentence, they understand what the speaker meant.",
+          "reality": "Meaning also depends on inferences about why the speaker said it. Learners with strong grammar can still miss hints, irony and indirect refusals."
+        }
+      ],
+      "terms": [
+        {
+          "term": "implicature",
+          "def": "Meaning a speaker conveys without stating it, which the listener infers by assuming the speaker is cooperative."
+        },
+        {
+          "term": "maxims",
+          "def": "Grice's four expectations of cooperative talk: quantity, quality, relation and manner."
+        },
+        {
+          "term": "flouting",
+          "def": "Openly breaking a maxim so that the listener notices and infers an extra meaning, as in an obviously understated reply."
+        }
+      ],
+      "people": [
+        "Paul Grice"
+      ],
+      "sources": [
+        {
+          "cite": "Grice, H. P. (1975). Logic and conversation. In P. Cole & J. L. Morgan (Eds.), Syntax and semantics: Vol. 3. Speech acts (pp. 41–58). Academic Press.",
+          "year": 1975,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Levinson, S. C. (1983). Pragmatics. Cambridge University Press.",
+          "year": 1983,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511813313"
+        }
+      ],
+      "prereqs": [
+        "speech-acts"
+      ],
+      "related": [
+        "politeness-and-face",
+        "l2-pragmatics-and-pragmatic-failure",
+        "communicative-competence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "politeness-and-face",
+      "strand": "system",
+      "title": "Politeness and Face",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Speakers soften requests, refusals and criticism to protect each other's face, the public self-image everyone wants others to respect.",
+      "explain": [
+        "The sociologist Erving Goffman used face to mean the positive public image a person claims in an interaction. Penelope Brown and Stephen Levinson built a theory of politeness on it. They distinguished positive face, the wish to be liked and approved of, from negative face, the wish not to be imposed on. Requests, refusals, complaints and corrections threaten one or both, so they called them face-threatening acts.",
+        "Speakers choose strategies to manage the threat. They can be blunt (close the window), use positive politeness that builds closeness (hey, could you do me a favor?), use negative politeness that shows deference (sorry to bother you, but would you mind...), or just hint. In the theory, the weightier the threat, the more indirect the strategy, and weight depends on social distance, relative power and the size of the imposition.",
+        "The model is hugely influential and also heavily criticized. Scholars working on Japanese and Chinese argued that its idea of negative face reflects Western individualism and misses politeness grounded in social roles and expected forms, such as honorifics. Later discursive approaches treat politeness as something participants judge in context rather than something built into strategies. Most researchers still use its terms, but as tools rather than universal laws."
+      ],
+      "example": "A student needs an extension. Version one: I need an extension on the paper. Version two: I'm so sorry to ask, I know it's short notice, but would it be at all possible to have a couple more days? The second stacks up negative politeness: an apology, an acknowledgment of the imposition, a hedged question. To a professor, who has more power and more social distance, the first can sound rude even though the request is the same.",
+      "whyItMatters": "Emails to faculty, job interviews and workplace requests all turn on face. Students from other language backgrounds may sound abrupt or overly deferential without meaning to. Knowing the theory lets an advisor coach an email kindly and remember that norms differ across cultures rather than one being correct.",
+      "sayIt": "When you ask for something, you are asking a little of someone's time or freedom. English softens that with apologies, questions and hedges. It is not fake; it is how people show respect, and it can be learned.",
+      "misconceptions": [
+        {
+          "myth": "Being polite just means saying please and thank you.",
+          "reality": "Politeness is a set of strategies for managing threats to face, including indirectness, hedging, apologies and friendly in-group language. A request can include please and still sound rude, or have no please and sound warm."
+        },
+        {
+          "myth": "Brown and Levinson's model describes politeness the same way in every culture.",
+          "reality": "That universality is the most debated part of the theory. Research on East Asian languages, among others, shows politeness grounded in social roles and expected forms, not only in protecting individual freedom."
+        }
+      ],
+      "terms": [
+        {
+          "term": "face",
+          "def": "The public self-image a person claims in interaction and wants others to respect."
+        },
+        {
+          "term": "positive and negative face",
+          "def": "Positive face is the wish to be liked and approved of; negative face is the wish to be free from imposition."
+        },
+        {
+          "term": "face-threatening act",
+          "def": "An act, such as a request, refusal or criticism, that risks damaging the face of the speaker or the hearer."
+        }
+      ],
+      "people": [
+        "Erving Goffman",
+        "Penelope Brown",
+        "Stephen C. Levinson"
+      ],
+      "sources": [
+        {
+          "cite": "Goffman, E. (1967). Interaction ritual: Essays on face-to-face behavior. Anchor Books.",
+          "year": 1967,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.",
+          "year": 1987,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511813085"
+        },
+        {
+          "cite": "Matsumoto, Y. (1988). Reexamination of the universality of face: Politeness phenomena in Japanese. Journal of Pragmatics, 12(4), 403–426.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/0378-2166(88)90003-3"
+        }
+      ],
+      "prereqs": [
+        "speech-acts"
+      ],
+      "related": [
+        "implicature-and-the-cooperative-principle",
+        "l2-pragmatics-and-pragmatic-failure",
+        "sla-elicitation-tasks"
       ],
       "confidence": "high"
     },
@@ -1022,6 +1875,74 @@
       "confidence": "high"
     },
     {
+      "id": "systemic-functional-linguistics",
+      "strand": "system",
+      "title": "Systemic Functional Linguistics",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Systemic functional linguistics describes grammar as a set of choices for making meaning, tied to what is being talked about, who is talking to whom, and through what channel.",
+      "explain": [
+        "M. A. K. Halliday developed systemic functional linguistics (SFL) to ask not whether a sentence is correct but what its wording is doing. Language is seen as networks of options, called systems, and every text is the result of choices among them. Grammar is described by function: a clause is analyzed for who does what to whom, how the speaker positions the listener, and how the message is organized.",
+        "Halliday linked these choices to three aspects of context. Field is what is going on, the topic and activity. Tenor is the relationship between the participants. Mode is the role language plays, such as spoken or written. Each lines up with a kind of meaning, or metafunction: ideational (representing experience), interpersonal (enacting relationships) and textual (organizing the message). Together, field, tenor and mode define a text's register.",
+        "SFL has been especially influential in education. J. R. Martin and colleagues in the Sydney School built genre-based writing pedagogy on it, teaching the stages and language of school genres explicitly. Mary Schleppegrell and others use it to show how academic language, with its long noun phrases, makes school hard for language learners. Its terminology is heavy and it is less used in mainstream theoretical linguistics, but its classroom reach is wide."
+      ],
+      "example": "Compare The factory poured chemicals into the river, so the fish died with Chemical pollution caused widespread fish mortality. The second turns actions into things, a move called nominalization: pouring becomes pollution, dying becomes mortality, and the factory disappears. In SFL terms the field is the same, but the mode has shifted toward written academic language. Learners who follow the first sentence easily often stumble on the second, and SFL gives teachers a way to unpack it.",
+      "whyItMatters": "SFL is behind much of the genre-based writing instruction and academic language work students meet in teacher education and English for academic purposes. Knowing the basics helps an advisor explain why a course talks about field, tenor and mode, and why writing teachers focus on genres, not only errors.",
+      "sayIt": "This approach asks what language is doing, not just whether it is correct. Every text is a set of choices that fit a topic, a relationship and a medium. Learning to see those choices makes academic writing far less mysterious.",
+      "misconceptions": [
+        {
+          "myth": "Functional grammar means skipping grammar and just focusing on communication.",
+          "reality": "SFL is a detailed grammar. It analyzes clauses closely, but it describes forms by the meanings they make in context rather than as rules of correctness."
+        }
+      ],
+      "terms": [
+        {
+          "term": "field, tenor and mode",
+          "def": "The three aspects of context in SFL: what is going on, who is involved and how they relate, and the role language plays, such as speech or writing."
+        },
+        {
+          "term": "metafunction",
+          "def": "One of three kinds of meaning every clause makes at once: ideational, interpersonal and textual."
+        },
+        {
+          "term": "nominalization",
+          "def": "Expressing a process or quality as a noun, as when pollute becomes pollution; common in academic writing."
+        }
+      ],
+      "people": [
+        "M. A. K. Halliday",
+        "J. R. Martin",
+        "Mary Schleppegrell"
+      ],
+      "sources": [
+        {
+          "cite": "Halliday, M. A. K. (1985). An introduction to functional grammar. Edward Arnold.",
+          "year": 1985,
+          "kind": "book"
+        },
+        {
+          "cite": "Halliday, M. A. K., & Matthiessen, C. M. I. M. (2014). Halliday's introduction to functional grammar (4th ed.). Routledge.",
+          "year": 2014,
+          "kind": "book"
+        },
+        {
+          "cite": "Schleppegrell, M. J. (2004). The language of schooling: A functional linguistics perspective. Lawrence Erlbaum.",
+          "year": 2004,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "cohesion-and-coherence"
+      ],
+      "related": [
+        "genre-and-register",
+        "teaching-writing-approaches",
+        "content-based-instruction-and-clil",
+        "english-for-specific-purposes"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "genre-and-register",
       "strand": "system",
       "title": "Genre and Register",
@@ -1098,6 +2019,82 @@
         "teaching-writing-approaches",
         "language-variation"
       ],
+      "confidence": "high"
+    },
+    {
+      "id": "conversation-analysis-turn-taking",
+      "strand": "system",
+      "title": "Conversation Analysis: Turn-Taking, Sequence and Repair",
+      "tier": "extended",
+      "order": 28,
+      "gist": "Conversation analysis studies recordings of real talk and shows that everyday conversation is precisely organized in how people take turns, pair actions and fix trouble.",
+      "explain": [
+        "Conversation analysis (CA) grew out of sociology in the 1960s and 1970s through the work of Harvey Sacks, Emanuel Schegloff and Gail Jefferson. Working from recordings and detailed transcripts, they showed that talk that looks messy is orderly. Speakers mostly avoid long gaps and overlaps by anticipating where a turn will end, at points where it is grammatically and intonationally complete, and by following a small set of rules for who speaks next.",
+        "Actions come in adjacency pairs, linked turns such as question and answer, or invitation and acceptance or refusal. Some responses are preferred and some dispreferred: a refusal typically arrives late, with hesitation, an excuse and softening. Repair is how speakers handle trouble in speaking, hearing or understanding. Schegloff, Jefferson and Sacks showed a preference for self-repair, with speakers usually fixing their own trouble before anyone else steps in.",
+        "CA insists on evidence in the talk itself: the analyst looks at how participants treat each other's turns rather than guessing at intentions. It has become a major way to study second language interaction, showing how learners and others build understanding together and how interactional competence develops. Critics say it cannot capture learning that is not visible in the talk; CA researchers reply that observable change over time is exactly what they track."
+      ],
+      "example": "A asks, Do you want to come to the party Friday? B pauses, then says, Uh, well, I'd love to, but I've got a shift that night. The pause, the uh, well, the appreciation and the excuse all mark a dispreferred response. A learner who instantly answers No, I don't gives the same information but sounds rude, because she has skipped the shape English speakers expect a refusal to take.",
+      "whyItMatters": "CA explains why students who know their grammar still find conversations, office hours and interviews hard: the timing and shape of turns are knowledge too. It is also a research method many students in Second Language Studies learn, so an advisor will hear about transcripts, adjacency pairs and repair in theses and talks.",
+      "sayIt": "Conversation has rules no one teaches you: when to come in, how to say no, how to fix a misunderstanding. Researchers find them by recording real talk. Noticing them in your own conversations helps you sound natural.",
+      "misconceptions": [
+        {
+          "myth": "Everyday conversation is too random and messy to study systematically.",
+          "reality": "Close study of recordings shows fine, regular organization in turn-taking, action pairs and repair, regular enough that speakers notice and react to tiny departures such as a brief pause before an answer."
+        }
+      ],
+      "terms": [
+        {
+          "term": "adjacency pair",
+          "def": "Two linked turns by different speakers, where the first makes a particular second expected, such as a question and an answer."
+        },
+        {
+          "term": "preference",
+          "def": "The pattern by which some responses, such as accepting an invitation, come quickly and plainly while others, such as refusing, are delayed and softened."
+        },
+        {
+          "term": "repair",
+          "def": "The ways speakers deal with trouble in speaking, hearing or understanding, such as correcting a word or asking what someone meant."
+        },
+        {
+          "term": "transition-relevance place",
+          "def": "A point where a turn could be complete and another speaker may properly start."
+        }
+      ],
+      "people": [
+        "Harvey Sacks",
+        "Emanuel Schegloff",
+        "Gail Jefferson",
+        "Gabriele Kasper"
+      ],
+      "sources": [
+        {
+          "cite": "Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). A simplest systematics for the organization of turn-taking for conversation. Language, 50(4), 696–735.",
+          "year": 1974,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/412243"
+        },
+        {
+          "cite": "Schegloff, E. A., Jefferson, G., & Sacks, H. (1977). The preference for self-correction in the organization of repair in conversation. Language, 53(2), 361–382.",
+          "year": 1977,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/413107"
+        },
+        {
+          "cite": "Sidnell, J. (2010). Conversation analysis: An introduction. Wiley-Blackwell.",
+          "year": 2010,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "speech-acts"
+      ],
+      "related": [
+        "ca-sla-interactional-competence",
+        "conversation-discourse-analysis-methods",
+        "classroom-interaction-irf",
+        "social-turn-firth-wagner"
+      ],
+      "hawaii": "Gabriele Kasper, now retired from the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for conversation analysis of social interaction, following earlier work on speech act pragmatics and verbal protocols. She is a past editor of the journal Applied Linguistics.",
       "confidence": "high"
     }
   ],
@@ -1280,6 +2277,57 @@
       ]
     },
     {
+      "id": "syllable-structure-and-phonotactics--1",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Japanese-speaking student pronounces desk as 'desuku'. Explain what is happening and why it is not random.",
+      "answer": "Japanese syllables mostly end in a vowel and do not allow clusters like sk, so the student inserts vowels to fit desk into the Japanese syllable template. It is a systematic repair driven by the first language's phonotactics, not a careless slip.",
+      "points": [
+        "Japanese allows few consonant clusters or final consonants",
+        "Vowels are inserted to break up the illegal sequence (epenthesis)",
+        "The pattern is predictable from the first language"
+      ]
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--2",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Spanish-speaking student says 'estudent' for student and 'eschool' for school. Which explanation fits best?",
+      "choices": [
+        "The student is overgeneralizing an English spelling rule for words with s",
+        "The student has not yet learned the words student and school",
+        "Spanish does not allow a syllable to begin with s plus a consonant",
+        "The student is carrying over Spanish word stress onto English words"
+      ],
+      "answer": 2,
+      "why": "Spanish phonotactics rule out s plus a consonant at the start of a syllable, so speakers add a vowel in front. It is a sound-pattern repair, not a vocabulary gap, a spelling rule or a stress problem."
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--3",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner who adds vowels to break up English consonant clusters is usually just not paying attention.",
+      "answer": false,
+      "why": "Vowel insertion is a systematic repair that follows the syllable rules of the learner's first language. It shows a pattern at work, not carelessness."
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--4",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Inserting a vowel to break up a sequence the first language does not allow, as in 'sutoraiku' for strike, is called ___.",
+      "answers": [
+        "epenthesis",
+        "vowel epenthesis",
+        "vowel insertion"
+      ],
+      "why": "Epenthesis means adding a sound. Deleting a sound is the other common repair."
+    },
+    {
       "id": "stress-rhythm-and-intonation--1",
       "concept": "stress-rhythm-and-intonation",
       "type": "recall",
@@ -1342,6 +2390,188 @@
       "prompt": "A learner who pronounces every consonant and vowel accurately will always be easy to understand.",
       "answer": false,
       "why": "Listeners also rely on stress and rhythm to find words. Accurate sounds with misplaced stress or no reduced syllables can still be hard to follow, as in the engineer example."
+    },
+    {
+      "id": "connected-speech-processes--1",
+      "concept": "connected-speech-processes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'I understand my teacher perfectly, but I can't follow my roommate at all.' Give a likely explanation rooted in connected speech, and say what kind of practice would help.",
+      "answer": "Teachers often speak carefully, close to citation forms, while the roommate reduces, links and blends words at natural speed. The student likely knows the words but cannot recognize them in fluent speech. Decoding practice, such as dictation of fast speech and comparing reduced and full forms, targets the problem.",
+      "points": [
+        "Careful speech vs. natural connected speech",
+        "The problem is recognizing known words, not knowing them",
+        "Dictation or transcription of fast speech helps"
+      ]
+    },
+    {
+      "id": "connected-speech-processes--2",
+      "concept": "connected-speech-processes",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the connected speech process it shows.",
+      "pairs": [
+        [
+          "ten boys sounding like 'tem boys'",
+          "Assimilation"
+        ],
+        [
+          "an apple sounding like 'a napple'",
+          "Linking"
+        ],
+        [
+          "to sounding like 'tuh' in go to bed",
+          "Reduction"
+        ],
+        [
+          "next day sounding like 'nex day'",
+          "Elision"
+        ]
+      ],
+      "why": "Assimilation changes a sound to match its neighbor, linking joins words, reduction weakens an unstressed vowel, and elision drops a sound entirely."
+    },
+    {
+      "id": "connected-speech-processes--3",
+      "concept": "connected-speech-processes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A class scores well on comprehension questions about slow textbook recordings but struggles with authentic clips, even when every word is familiar. Which change best targets the problem?",
+      "choices": [
+        "Giving students a vocabulary list before each clip",
+        "Short dictations of fast speech, comparing reduced and full forms",
+        "Using longer recordings to build listening stamina",
+        "Asking students to predict the topic before they listen"
+      ],
+      "answer": 1,
+      "why": "The words are already known, so the gap is decoding connected speech. Vocabulary lists target unknown words, longer recordings target stamina, and topic prediction is a top-down strategy that does not help learners hear reduced forms."
+    },
+    {
+      "id": "connected-speech-processes--4",
+      "concept": "connected-speech-processes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Reduction, linking and assimilation mainly occur in careless or uneducated speech.",
+      "answer": false,
+      "why": "All fluent speakers use connected speech processes, including newsreaders. They are rule-governed features of natural speed, not signs of carelessness."
+    },
+    {
+      "id": "connected-speech-processes--5",
+      "concept": "connected-speech-processes",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A common teaching position is that all learners need to recognize reduced forms, while producing them is less essential.",
+      "answer": true,
+      "why": "Careful speech is usually intelligible, and some reduced forms sound informal, so many teachers teach recognition to everyone and production selectively. The trap is assuming learners must also speak this way."
+    },
+    {
+      "id": "functional-load--1",
+      "concept": "functional-load",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why a teacher using functional load would work on a learner's /l/–/r/ confusion before the learner's th sounds.",
+      "answer": "The /l/–/r/ contrast keeps a great many common English words apart, so confusing it often changes which word a listener hears. The th sounds separate few words, and context usually rescues the listener, so errors there do less damage to understanding.",
+      "points": [
+        "High-load contrasts separate many common word pairs",
+        "Errors on them cause more misunderstanding",
+        "Low-load errors are often rescued by context"
+      ]
+    },
+    {
+      "id": "functional-load--2",
+      "concept": "functional-load",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A tutor lists four features of a student's English pronunciation. Which should a functional-load approach address first?",
+      "choices": [
+        "Pronouncing the t in water as a clear t, not a flap",
+        "Saying 'dis' and 'dat' for this and that",
+        "Rolling the r in red instead of using an English r",
+        "Merging the vowels of leave and live, seat and sit"
+      ],
+      "answer": 3,
+      "why": "The leave/live vowel contrast separates many common words, so merging it causes real confusion. Function words like this and that are easily rescued by context, and a clear t or a rolled r sounds different but rarely changes which word is heard."
+    },
+    {
+      "id": "functional-load--3",
+      "concept": "functional-load",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A contrast's functional load depends not only on how many word pairs it separates but also on how common those words are.",
+      "answer": true,
+      "why": "The count of minimal pairs matters, but so do word frequency and whether context would rescue the listener. The trap is thinking a raw count of minimal pairs is the whole story: a contrast separating many rare words carries less load."
+    },
+    {
+      "id": "functional-load--4",
+      "concept": "functional-load",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The amount of work a sound contrast does in keeping a language's words apart is called its ___.",
+      "answers": [
+        "functional load"
+      ],
+      "why": "Functional load is the measure Catford and Brown used to rank English contrasts for teaching priority."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--1",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Spanish-speaking student reading English aloud pronounces the s in island and makes bread rhyme with bead. Use orthographic depth to explain what is happening.",
+      "answer": "Spanish has a shallow orthography, so its readers learn to trust letter-by-letter decoding. English is deep: spelling often does not show pronunciation directly. The student is transferring a decoding habit that works in Spanish but misleads in English, where many words must be recognized as wholes.",
+      "points": [
+        "Spanish spelling maps consistently to sound",
+        "English spelling is deep and irregular",
+        "Reading habits transfer from the first writing system"
+      ]
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--2",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each script to the level of language its symbols mainly represent.",
+      "pairs": [
+        [
+          "The Spanish alphabet",
+          "Individual sounds"
+        ],
+        [
+          "Japanese hiragana",
+          "Syllables"
+        ],
+        [
+          "Chinese characters",
+          "Morphemes (units of meaning)"
+        ]
+      ],
+      "why": "Alphabets map to sounds, syllabaries to syllables, and Chinese characters mainly to morphemes. The trap is thinking characters are pure pictures."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--3",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English-speaking student learns to read Spanish aloud quickly. Her Spanish-speaking friend finds reading English aloud slow and frustrating. Which explanation fits best?",
+      "choices": [
+        "Spanish has fewer words than English, so there is less to learn",
+        "Spanish spelling maps to sound consistently, while English spelling is deep",
+        "English speakers have a stronger natural aptitude for reading alphabets",
+        "Spanish readers rely on whole-word recognition, which does not transfer"
+      ],
+      "answer": 1,
+      "why": "Spanish is a shallow orthography and English a deep one, so decoding Spanish is easier for anyone. Vocabulary size and aptitude are not the issue, and it is readers of deep systems, not shallow ones, who lean on whole-word recognition."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--4",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Two languages can use nearly the same alphabet and still differ greatly in orthographic depth.",
+      "answer": true,
+      "why": "Depth is about consistency, how reliably spelling shows pronunciation, not about which or how many symbols a system uses. Spanish and English share almost the same letters, yet Spanish is shallow and English is deep."
     },
     {
       "id": "morphemes-inflection-and-derivation--1",
@@ -1460,6 +2690,59 @@
       "why": "New nouns and verbs appear all the time. Closed classes, such as articles and prepositions, almost never gain a member."
     },
     {
+      "id": "constituency-and-phrase-structure--1",
+      "concept": "constituency-and-phrase-structure",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Use constituency to explain why 'She hit the boy with the umbrella' can mean two different things.",
+      "answer": "The phrase with the umbrella can group with the verb, so she used the umbrella to hit him, or with the noun phrase the boy, so it was the boy who had the umbrella. Same words in the same order, but two different structures.",
+      "points": [
+        "The prepositional phrase can attach in two places",
+        "Each attachment gives a different meaning",
+        "Ambiguity comes from structure, not from word order"
+      ]
+    },
+    {
+      "id": "constituency-and-phrase-structure--2",
+      "concept": "constituency-and-phrase-structure",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which fact best shows that 'the student from Korea' is a single constituent in 'The student from Korea passed the exam'?",
+      "choices": [
+        "It contains both a noun and a preposition",
+        "It comes at the beginning of the sentence",
+        "It can be replaced as a whole by the pronoun she",
+        "It is the longest group of words in the sentence"
+      ],
+      "answer": 2,
+      "why": "Replacement by a single pronoun is a standard test for a constituent. Position, length and the word classes inside a group do not show that the words form a unit."
+    },
+    {
+      "id": "constituency-and-phrase-structure--3",
+      "concept": "constituency-and-phrase-structure",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "English speakers turn 'The boy who is crying is hungry' into 'Is the boy who is crying hungry?', never 'Is the boy who crying is hungry?' What does this best show?",
+      "choices": [
+        "Question rules apply to phrase structure, not to the first matching word",
+        "Speakers memorize every question they hear and repeat it",
+        "English questions always move the last verb in a sentence",
+        "Speakers avoid long subjects when they form questions"
+      ],
+      "answer": 0,
+      "why": "The rule moves the is of the main clause, skipping the one inside the relative clause, which only makes sense if speakers track structure. A rule about the last verb would fail on other sentences, and memorization cannot explain new questions."
+    },
+    {
+      "id": "constituency-and-phrase-structure--4",
+      "concept": "constituency-and-phrase-structure",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "All linguists agree that phrase structure is a system of abstract, innate rules.",
+      "answer": false,
+      "why": "Generative linguists often take that view, but usage-based and construction grammar researchers see phrases as patterns learned from experience. Both agree constituents are real."
+    },
+    {
       "id": "tense-aspect-and-modality--1",
       "concept": "tense-aspect-and-modality",
       "type": "recall",
@@ -1536,6 +2819,80 @@
       "why": "Tense is about when, aspect is about how the event unfolds, and modality is about the speaker's stance toward it."
     },
     {
+      "id": "linguistic-typology--1",
+      "concept": "linguistic-typology",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Korean-speaking student says Japanese grammar feels natural but English grammar feels backwards. Use typology to explain why.",
+      "answer": "Korean and Japanese share many typological features: verb-final order, particles after nouns, and stacked endings. English is subject-verb-object with prepositions, so the verb and the relational words move to the opposite side. Typological closeness means less is new.",
+      "points": [
+        "Korean and Japanese are both subject-object-verb",
+        "Both use postpositions and agglutinative endings",
+        "English reverses several of these patterns"
+      ]
+    },
+    {
+      "id": "linguistic-typology--2",
+      "concept": "linguistic-typology",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to its morphological type.",
+      "pairs": [
+        [
+          "Mandarin: words rarely change form",
+          "Isolating"
+        ],
+        [
+          "Turkish: separate endings stacked one after another",
+          "Agglutinative"
+        ],
+        [
+          "Spanish: one ending marks person, number and tense together",
+          "Fusional"
+        ]
+      ],
+      "why": "Agglutinative and fusional languages both use endings. The difference is whether each ending carries one meaning (agglutinative) or several fused together (fusional)."
+    },
+    {
+      "id": "linguistic-typology--3",
+      "concept": "linguistic-typology",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher learns that a new student's first language puts the verb at the end of the sentence. Which other feature is that language most likely to have?",
+      "choices": [
+        "Verb endings that mark the subject's gender",
+        "A system of tones that distinguishes words",
+        "Postpositions placed after the noun",
+        "Articles such as a and the before nouns"
+      ],
+      "answer": 2,
+      "why": "Greenberg found that verb-final languages tend to use postpositions, as Japanese does. Gender marking, tone and articles are not predicted by verb-final order."
+    },
+    {
+      "id": "linguistic-typology--4",
+      "concept": "linguistic-typology",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Typology shows that languages with many word endings are more advanced than isolating languages.",
+      "answer": false,
+      "why": "Typology classifies without ranking. Isolating languages express the same meanings through word order, particles and context."
+    },
+    {
+      "id": "linguistic-typology--5",
+      "concept": "linguistic-typology",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Hawaiian, which usually places the verb at the start of the sentence, is described as a ___ language.",
+      "answers": [
+        "verb-first",
+        "verb-initial",
+        "VSO",
+        "verb-subject-object"
+      ],
+      "why": "Hawaiian, like Welsh and Tagalog, is verb-first, a less common order than subject-object-verb or subject-verb-object."
+    },
+    {
       "id": "pedagogical-grammar-form-meaning-use--1",
       "concept": "pedagogical-grammar-form-meaning-use",
       "type": "recall",
@@ -1594,6 +2951,70 @@
         ]
       ],
       "why": "How a structure is built is form, what it conveys is meaning, and when a speaker picks it over a near neighbor is use. Use is the one most often skipped in teaching."
+    },
+    {
+      "id": "spoken-and-written-grammar--1",
+      "concept": "spoken-and-written-grammar",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student complains that her conversation partner speaks 'bad English' because he says things like 'Want some?' and 'Weird, that movie.' How would you respond, using what corpus research shows?",
+      "answer": "Recordings of real conversation show that speech has its own regular grammar. 'Want some?' is ellipsis, dropping what context supplies, and 'Weird, that movie' puts the topic at the end. These are normal features of fluent spoken English, not errors, though they would look odd in formal writing.",
+      "points": [
+        "Corpus research shows conversation follows its own rules",
+        "Names a feature such as ellipsis or a tail",
+        "Different from writing, not worse than it"
+      ]
+    },
+    {
+      "id": "spoken-and-written-grammar--2",
+      "concept": "spoken-and-written-grammar",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each spoken example to the feature it shows.",
+      "pairs": [
+        [
+          "Sounds good.",
+          "Ellipsis"
+        ],
+        [
+          "Well, I mean, it's fine.",
+          "Discourse markers"
+        ],
+        [
+          "We had pizza and stuff.",
+          "Vague language"
+        ],
+        [
+          "That jacket, is it yours?",
+          "A head (topic placed first)"
+        ]
+      ],
+      "why": "Ellipsis leaves words out, discourse markers manage the talk, vague language keeps it relaxed, and a head puts the topic in front of the clause."
+    },
+    {
+      "id": "spoken-and-written-grammar--3",
+      "concept": "spoken-and-written-grammar",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A committee wants a new speaking textbook to show how English conversation actually works. Which source of example language would best serve that goal?",
+      "choices": [
+        "Sentences adapted from newspaper articles and essays",
+        "Dialogues the authors write from their own intuition",
+        "Example sentences from a traditional reference grammar",
+        "A corpus of recorded and transcribed conversations"
+      ],
+      "answer": 3,
+      "why": "Corpora of real talk reveal features like ellipsis and vague language that writers' intuitions and written sources tend to leave out. Newspaper and reference-grammar sentences describe written grammar."
+    },
+    {
+      "id": "spoken-and-written-grammar--4",
+      "concept": "spoken-and-written-grammar",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Corpus research shows that conversation follows its own regular grammatical patterns rather than being a degraded form of written grammar.",
+      "answer": true,
+      "why": "This is the central argument of Carter and McCarthy's work, and Biber's corpus research supports it. The trap is assuming the written standard is the only real grammar."
     },
     {
       "id": "word-knowledge--1",
@@ -1673,6 +3094,72 @@
       "why": "Receptive knowledge usually runs ahead of productive knowledge, which is why learners understand far more words than they use."
     },
     {
+      "id": "word-frequency-and-lexical-coverage--1",
+      "concept": "word-frequency-and-lexical-coverage",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A transfer student with strong grammar says she follows conversations fine but cannot keep up with her biology textbook. Using lexical coverage, explain what is probably happening and what you might suggest.",
+      "answer": "Conversation draws mostly on high-frequency words, so her coverage there is high. The textbook uses many lower-frequency, academic and technical words, so her coverage probably falls well below the 95 to 98 percent comfortable reading needs. Unknown words pile up and comprehension breaks down. Targeted work on academic vocabulary and plenty of reading at an easier level would help.",
+      "points": [
+        "Coverage differs by text type",
+        "Below about 95 to 98 percent, reading becomes hard",
+        "Academic and technical words are the gap",
+        "Targeted vocabulary work, such as an academic word list, addresses it"
+      ]
+    },
+    {
+      "id": "word-frequency-and-lexical-coverage--2",
+      "concept": "word-frequency-and-lexical-coverage",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why does learning a word ranked around 500th in frequency help a reader more than learning one ranked around 15,000th?",
+      "choices": [
+        "Rare words are harder to pronounce and so are rarely remembered",
+        "Rare words are usually technical and belong only to specialist fields",
+        "Frequent words make up far more of the running words in any text",
+        "Frequent words are learned through grammar rules rather than memory"
+      ],
+      "answer": 2,
+      "why": "Frequency is unequal: a high-frequency word turns up again and again, so it adds much more coverage. The other choices sound plausible but are not why frequency matters; many rare words are not technical at all."
+    },
+    {
+      "id": "word-frequency-and-lexical-coverage--3",
+      "concept": "word-frequency-and-lexical-coverage",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A reader who knows 95 percent of the running words in a text meets roughly one unknown word in every 20.",
+      "answer": true,
+      "why": "Five percent unknown is one word in twenty. It sounds small, but on a typical page that is a dozen or more unknown words, which is why 95 percent is treated as a minimum rather than a comfortable level."
+    },
+    {
+      "id": "word-frequency-and-lexical-coverage--4",
+      "concept": "word-frequency-and-lexical-coverage",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A headword together with its inflected and derived forms, such as use, used and useful, is counted as one word ___.",
+      "answers": [
+        "family",
+        "families"
+      ],
+      "why": "Vocabulary research usually counts word families, on the assumption that a learner who knows one form can recognize the related ones. That assumption does not always hold for learners."
+    },
+    {
+      "id": "word-frequency-and-lexical-coverage--5",
+      "concept": "word-frequency-and-lexical-coverage",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A bridge program wants one vocabulary list for students about to take university courses in many different majors. They already know the most common general words. Which kind of list fits best?",
+      "choices": [
+        "A list of the most frequent general words, to review the basics again",
+        "A list of word families common across academic texts in many fields",
+        "A glossary of technical terms drawn from a single introductory course",
+        "A list of idioms and slang collected from everyday conversation"
+      ],
+      "answer": 1,
+      "why": "The Academic Word List was built for exactly this gap: words frequent across disciplines but beyond the general core. A general list repeats what they know, a single course glossary is too narrow, and conversational idioms do not target academic reading."
+    },
+    {
       "id": "formulaic-language-and-collocation--1",
       "concept": "formulaic-language-and-collocation",
       "type": "recall",
@@ -1732,6 +3219,120 @@
       "prompt": "Most formulaic language consists of colorful idioms such as \"kick the bucket.\"",
       "answer": false,
       "why": "Idioms are the memorable part, which is why people think of them first. Most formulaic language is plain: collocations, polite routines and frequent bundles that nobody notices until a learner gets one wrong."
+    },
+    {
+      "id": "lexical-semantics-sense-relations--1",
+      "concept": "lexical-semantics-sense-relations",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student complains that her bilingual dictionary keeps letting her down: she uses the translation it gives and people look puzzled. Using polysemy, explain why this happens.",
+      "answer": "Common words have several related senses, and the senses of a word in one language rarely line up with those of its closest translation. The dictionary gives an equivalent for one sense, and she uses it for others where English needs a different word. Learning words in phrases and examples shows which senses go with which word.",
+      "points": [
+        "Common words are polysemous",
+        "Translation equivalents cover different ranges of senses",
+        "Learning words in context and phrases helps"
+      ]
+    },
+    {
+      "id": "lexical-semantics-sense-relations--2",
+      "concept": "lexical-semantics-sense-relations",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each pair to the relation it shows.",
+      "pairs": [
+        [
+          "big / large",
+          "Synonymy"
+        ],
+        [
+          "hot / cold",
+          "Antonymy"
+        ],
+        [
+          "flower / rose",
+          "Hyponymy"
+        ],
+        [
+          "run a race / run a company",
+          "Polysemy"
+        ]
+      ],
+      "why": "Synonyms share a meaning, antonyms are opposites, a hyponym is a more specific kind of a general word, and polysemy is one word with several related senses. Polysemy is about one word; the other three relate two different words."
+    },
+    {
+      "id": "lexical-semantics-sense-relations--3",
+      "concept": "lexical-semantics-sense-relations",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In an experiment, people answer the question 'Is this a bird?' faster for a sparrow than for an ostrich, though both are birds. Which idea best explains this?",
+      "choices": [
+        "Bird and sparrow are synonyms, so the link between them is stronger",
+        "Ostrich is a polysemous word, so it takes longer to process",
+        "General words are always learned before more specific ones",
+        "Category membership is graded around a typical best example"
+      ],
+      "answer": 3,
+      "why": "This is Rosch's prototype effect: a sparrow is closer to the typical bird than an ostrich is. Bird and sparrow are related by hyponymy, not synonymy, and nothing here depends on polysemy or order of learning."
+    },
+    {
+      "id": "lexical-semantics-sense-relations--4",
+      "concept": "lexical-semantics-sense-relations",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most of the frequent words in English have just one meaning each.",
+      "answer": false,
+      "why": "It is the reverse. The most frequent words tend to be the most polysemous, like run, take and get, which is one reason they are hard to master."
+    },
+    {
+      "id": "construction-grammar--1",
+      "concept": "construction-grammar",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A colleague says that teaching students phrases like 'I was wondering if you could...' is just memorization, not real grammar. How would a construction grammarian respond?",
+      "answer": "On a construction view, a phrase like this is grammar: it is a form-meaning pairing, a polite request frame with an open slot. There is a continuum from fixed chunks to abstract patterns, and learners often build general patterns by first storing specific phrases and then varying their slots, so memorized chunks are a route into grammar, not a detour.",
+      "points": [
+        "The phrase is a construction, a form-meaning pairing",
+        "No sharp line between vocabulary and grammar",
+        "Chunks become productive patterns as slots open up"
+      ]
+    },
+    {
+      "id": "construction-grammar--2",
+      "concept": "construction-grammar",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "In 'She sneezed the napkin off the table', where does the meaning of causing movement come from, on Goldberg's account?",
+      "choices": [
+        "From a hidden second sense of the verb sneeze that means push",
+        "From the preposition off, which always signals movement by force",
+        "From the caused-motion pattern, which carries meaning of its own",
+        "From the listener's guess, since the sentence is ungrammatical"
+      ],
+      "answer": 2,
+      "why": "Goldberg's point is that sentence patterns are themselves form-meaning pairings. Positing a special sense of sneeze for every such use is the move she argued against, and the sentence is unusual but grammatical."
+    },
+    {
+      "id": "construction-grammar--3",
+      "concept": "construction-grammar",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Construction grammar draws a sharp line between the words of a language and its rules of grammar.",
+      "answer": false,
+      "why": "It does the opposite. Words, idioms, frames and abstract patterns are all constructions on one continuum, which is the main contrast with rule-based views."
+    },
+    {
+      "id": "construction-grammar--4",
+      "concept": "construction-grammar",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "On a usage-based account, put these steps in a learner's development of a request pattern in order.",
+      "sequence": [
+        "Uses one memorized phrase as a whole",
+        "Varies a single slot within the phrase",
+        "Uses a general pattern with several open slots"
+      ],
+      "why": "Usage-based researchers describe learning as moving from specific, item-based expressions toward more abstract patterns as more slots open up through experience."
     },
     {
       "id": "speech-acts--1",
@@ -1801,6 +3402,149 @@
       "prompt": "In everyday use, \"Can you tell me where the library is?\" functions mainly as a question about the listener's ability.",
       "answer": false,
       "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act."
+    },
+    {
+      "id": "implicature-and-the-cooperative-principle--1",
+      "concept": "implicature-and-the-cooperative-principle",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Asked whether Ken is a good student, a teacher replies only that he is always on time. Explain how a listener works out that this is faint praise.",
+      "answer": "The listener assumes the teacher is cooperating. The answer gives less information than the question called for, since punctuality is not what makes a good student. To make the reply sensible, the listener infers that the teacher has nothing better to say about Ken's work, which is the implicature.",
+      "points": [
+        "The listener assumes cooperation",
+        "The reply seems to say too little (quantity)",
+        "Inferring a meaning that makes it sensible yields the implicature"
+      ]
+    },
+    {
+      "id": "implicature-and-the-cooperative-principle--2",
+      "concept": "implicature-and-the-cooperative-principle",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each of Grice's maxims to what it asks of a speaker.",
+      "pairs": [
+        [
+          "Quantity",
+          "Give as much information as needed, and no more"
+        ],
+        [
+          "Quality",
+          "Say only what you believe to be true"
+        ],
+        [
+          "Relation",
+          "Keep what you say relevant"
+        ],
+        [
+          "Manner",
+          "Be clear, brief and orderly"
+        ]
+      ],
+      "why": "Quantity is about amount and manner about clarity; these two are the easiest to confuse. Relation is about relevance and quality is about truth."
+    },
+    {
+      "id": "implicature-and-the-cooperative-principle--3",
+      "concept": "implicature-and-the-cooperative-principle",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A asks, 'Want to get lunch?' B answers, 'I have a meeting at noon.' A understands this as no. Which maxim does A's inference most clearly rest on?",
+      "choices": [
+        "Quality, because A assumes B is telling the truth about the meeting",
+        "Relation, because A assumes the meeting must be relevant to lunch",
+        "Manner, because B's answer is brief and clearly worded",
+        "Quantity, because B gives exactly as much detail as was asked"
+      ],
+      "answer": 1,
+      "why": "On its face, the meeting is not an answer to the question. A assumes B is being relevant and so infers the link: the meeting prevents lunch. Truth and clarity are assumed too, but relevance is what produces the no."
+    },
+    {
+      "id": "implicature-and-the-cooperative-principle--4",
+      "concept": "implicature-and-the-cooperative-principle",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A speaker can cancel an implicature without contradicting what they literally said.",
+      "answer": true,
+      "why": "Adding 'and his work is excellent too' cancels the faint-praise implicature without any contradiction. That is a key sign the meaning was inferred rather than stated."
+    },
+    {
+      "id": "politeness-and-face--1",
+      "concept": "politeness-and-face",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "An international student shows you her email to a professor she has never met: 'I want to join your class. Send me the add code.' Using politeness theory, explain why it may land badly and how she could revise it.",
+      "answer": "A request is a face-threatening act because it imposes on the professor, who has more power and is socially distant, so a deferential strategy is expected. Her email is bald on record. A greeting, a brief acknowledgment of the imposition and a hedged question such as 'Would it be possible...' add negative politeness and make the same request sound respectful.",
+      "points": [
+        "Requests threaten negative face",
+        "Power and social distance raise the weight of the threat",
+        "Negative politeness: apology, hedging, indirect questions",
+        "Abruptness reflects different norms, not rudeness of character"
+      ]
+    },
+    {
+      "id": "politeness-and-face--2",
+      "concept": "politeness-and-face",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "You want a roommate to close the window. Match each utterance to its politeness strategy.",
+      "pairs": [
+        [
+          "\"Close the window.\"",
+          "Bald on record"
+        ],
+        [
+          "\"Hey buddy, help me out and close that window?\"",
+          "Positive politeness"
+        ],
+        [
+          "\"Sorry to bother you, would you mind closing the window?\"",
+          "Negative politeness"
+        ],
+        [
+          "\"Brr, it's freezing in here.\"",
+          "Off record (hint)"
+        ]
+      ],
+      "why": "Positive politeness builds closeness and solidarity; negative politeness shows deference and minimizes imposition. A hint leaves the request unstated, so the hearer can choose to miss it."
+    },
+    {
+      "id": "politeness-and-face--3",
+      "concept": "politeness-and-face",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In politeness theory, negative face means a person's bad reputation.",
+      "answer": false,
+      "why": "Negative face is the wish not to be imposed on, and positive face is the wish to be liked and approved of. Negative does not mean bad here."
+    },
+    {
+      "id": "politeness-and-face--4",
+      "concept": "politeness-and-face",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "According to Brown and Levinson, which request would call for the most indirect, carefully softened wording?",
+      "choices": [
+        "Asking a close friend to lend you a pen for a minute",
+        "Asking a younger sibling at dinner to pass the salt",
+        "Asking a senior stranger to read your fifty-page manuscript",
+        "Asking a classmate sitting next to you what time it is"
+      ],
+      "answer": 2,
+      "why": "The weight of a threat grows with social distance, the hearer's relative power and the size of the imposition. The manuscript request is high on all three; the others are small favors between equals or intimates."
+    },
+    {
+      "id": "politeness-and-face--5",
+      "concept": "politeness-and-face",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What is the main criticism researchers working on Japanese and Chinese raised about Brown and Levinson's model?",
+      "choices": [
+        "It overlooks politeness rooted in social roles and expected forms",
+        "It relies on invented examples rather than recorded conversations",
+        "It ignores the speaker's tone of voice and facial expression",
+        "It treats requests as more threatening than refusals or complaints"
+      ],
+      "answer": 0,
+      "why": "The best-known critique is that negative face reflects Western individualism and misses politeness tied to roles and honorific forms. The other points are not the critique the entry describes."
     },
     {
       "id": "l2-pragmatics-and-pragmatic-failure--1",
@@ -1946,6 +3690,69 @@
       "why": "Cohesive ties can run through a text that goes nowhere. Coherence depends on the ideas, their order and what the reader knows. The belief that links guarantee sense is what leads students to overuse transition words."
     },
     {
+      "id": "systemic-functional-linguistics--1",
+      "concept": "systemic-functional-linguistics",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A ninth-grade English learner understands her science teacher's spoken explanations but is lost in the textbook's summary chapter on the same topic. Use systemic functional linguistics to explain why.",
+      "answer": "The field is the same, but the mode has shifted from spoken explanation to written academic text. Written academic language packs meaning into long noun phrases and nominalizations, turning actions into things and hiding who did what. Those choices make the text dense and abstract, so she needs help unpacking that language, not just more vocabulary.",
+      "points": [
+        "Same field, different mode",
+        "Academic writing relies on nominalization and dense noun phrases",
+        "Language choices, not only content, create the difficulty"
+      ]
+    },
+    {
+      "id": "systemic-functional-linguistics--2",
+      "concept": "systemic-functional-linguistics",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each SFL term to what it describes.",
+      "pairs": [
+        [
+          "Field",
+          "What is going on: the topic and activity"
+        ],
+        [
+          "Tenor",
+          "The relationship between the participants"
+        ],
+        [
+          "Mode",
+          "The role language plays, such as speech or writing"
+        ]
+      ],
+      "why": "Together these three make up register. Tenor and mode are the most often confused: tenor is about people and relationships, mode is about the channel and the part language plays."
+    },
+    {
+      "id": "systemic-functional-linguistics--3",
+      "concept": "systemic-functional-linguistics",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Turning a process such as pollute into a thing such as pollution is called ___.",
+      "answers": [
+        "nominalization",
+        "nominalisation"
+      ],
+      "why": "Nominalization is a hallmark of academic writing in SFL analysis. It lets writers build arguments about processes as if they were objects, but it makes texts dense for learners."
+    },
+    {
+      "id": "systemic-functional-linguistics--4",
+      "concept": "systemic-functional-linguistics",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A student texts a classmate about missing class, then writes a formal email to the dean about the same absence. In SFL terms, what has mainly changed between the two?",
+      "choices": [
+        "The field, because the topic is now a different event",
+        "The ideational meaning, because the facts reported have changed",
+        "The textual metafunction only, because the spelling is now careful",
+        "The tenor, because the relationship between the people is different"
+      ],
+      "answer": 3,
+      "why": "The topic and the facts stay the same, so field and ideational meaning are unchanged. The writer is now addressing someone with more power and social distance, which is tenor. Mode stays written in both."
+    },
+    {
       "id": "genre-and-register--1",
       "concept": "genre-and-register",
       "type": "recall",
@@ -2007,6 +3814,81 @@
         "register"
       ],
       "why": "Register is about the wording that runs through a text. Genre is about the type of text as a whole and the stages it moves through."
+    },
+    {
+      "id": "conversation-analysis-turn-taking--1",
+      "concept": "conversation-analysis-turn-taking",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "An international student tells you that when a classmate invited her to a study group, she quickly said 'No, I'm busy,' and the classmate seemed hurt. Using conversation analysis, explain what happened.",
+      "answer": "A refusal is a dispreferred response to an invitation. English speakers expect dispreferred responses to come with a slight delay, hesitation, an appreciation and an excuse. A quick, plain no skips that expected shape, so it sounds curt even though the information is the same. Knowing the shape lets her refuse warmly.",
+      "points": [
+        "Invitation and response form an adjacency pair",
+        "Refusals are dispreferred",
+        "Dispreferred responses are delayed and softened",
+        "Skipping that shape sounds rude regardless of intent"
+      ]
+    },
+    {
+      "id": "conversation-analysis-turn-taking--2",
+      "concept": "conversation-analysis-turn-taking",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each conversation analysis term to its description.",
+      "pairs": [
+        [
+          "Adjacency pair",
+          "Two linked turns, such as an invitation and its reply"
+        ],
+        [
+          "Transition-relevance place",
+          "A point where another speaker may properly start"
+        ],
+        [
+          "Repair",
+          "Dealing with trouble in speaking, hearing or understanding"
+        ],
+        [
+          "Dispreferred response",
+          "A reply that tends to be delayed, hedged and explained"
+        ]
+      ],
+      "why": "The first two concern how turns and sequences are organized, repair concerns fixing trouble, and preference concerns the shape of responses. Each describes something observable in recordings."
+    },
+    {
+      "id": "conversation-analysis-turn-taking--3",
+      "concept": "conversation-analysis-turn-taking",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Conversation analysts mainly work from invented examples and from interviews about how people think they talk.",
+      "answer": false,
+      "why": "CA works from recordings of naturally occurring talk and detailed transcripts. People's beliefs about how they talk are often inaccurate, which is exactly why CA insists on evidence in the talk itself."
+    },
+    {
+      "id": "conversation-analysis-turn-taking--4",
+      "concept": "conversation-analysis-turn-taking",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "A speaker says, 'I saw him on Tuesday, I mean Wednesday.' What is this, in conversation analysis terms?",
+      "choices": [
+        "A dispreferred response to the previous speaker's turn",
+        "Self-repair of trouble in the speaker's own turn",
+        "A transition-relevance place where others may speak",
+        "The first part of a new adjacency pair, such as a question"
+      ],
+      "answer": 1,
+      "why": "The speaker fixes their own error without being prompted, which is self-initiated self-repair, the kind CA found speakers prefer. Nothing here responds to someone else or opens a new pair."
+    },
+    {
+      "id": "conversation-analysis-turn-taking--5",
+      "concept": "conversation-analysis-turn-taking",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Two linked turns by different speakers, such as a question and its answer, form an ___ pair.",
+      "answers": [
+        "adjacency"
+      ],
+      "why": "An adjacency pair is the basic unit of sequence in CA: the first part makes a particular second part expected, so its absence is noticed."
     }
   ]
 }

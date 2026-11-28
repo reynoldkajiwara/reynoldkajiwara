@@ -1,0 +1,937 @@
+{
+  "concepts": [
+    {
+      "id": "syllable-structure-and-phonotactics",
+      "strand": "system",
+      "title": "Syllable Structure and Phonotactics",
+      "tier": "extended",
+      "order": 4,
+      "gist": "Every language has rules about which sounds can sit together in a syllable, and learners reshape unfamiliar words to fit the patterns of the language they already know.",
+      "explain": [
+        "A syllable is built around a vowel (the nucleus), with optional consonants before it (the onset) and after it (the coda). Phonotactics are a language's rules for which sound sequences are allowed. English permits heavy clusters, as in strengths, with three consonants at the start and more at the end. Japanese mostly allows a consonant plus a vowel, with only a nasal or the first half of a double consonant closing a syllable. Hawaiian allows at most one consonant, and every syllable ends in a vowel.",
+        "When a word breaks the rules of a learner's first language, the learner repairs it, usually in one of two ways. They insert a vowel (epenthesis), so a Spanish speaker says espeak for speak and a Japanese speaker says sutoraiku for strike. Or they delete a sound, so a speaker of Vietnamese or Cantonese may drop the final consonants of asked. These are not careless errors. They are systematic, and they show the first language's syllable template at work.",
+        "Not every cluster is equally hard. Work on consonant clusters, notably by Fred Eckman, suggests that learners also follow tendencies found across the world's languages: a learner who can manage a rarer, longer cluster can usually manage the simpler clusters it contains. Transfer from the first language explains much of what learners do with syllables, but not all of it."
+      ],
+      "example": "Christmas begins with a cluster (kr), has another in the middle (sm), and ends in a consonant. Hawaiian allows none of these, and it has no r or s. So the word was refitted sound by sound: k stays, a vowel breaks up the first cluster, r becomes l, each s becomes k, and every consonant gets a vowel after it. The result, Ka-li-ki-ma-ka, breaks no Hawaiian rule. Merry became Mele the same way.",
+      "whyItMatters": "It turns a puzzling accent into something predictable. When a student keeps adding a vowel to the ends of English words, or dropping past-tense endings in speech, the cause is often the syllable rules of their first language, not a gap in grammar. Knowing that helps tutors aim practice at the right target.",
+      "sayIt": "Your first language has a template for what a syllable can look like, and your mouth keeps trying to fit English into it. That extra vowel is a smart repair, not a mistake. We can practice the clusters directly.",
+      "misconceptions": [
+        {
+          "myth": "A learner who drops the -ed in walked doesn't know the past tense.",
+          "reality": "Often they do. The ending creates a final cluster (kt) that their first language doesn't allow, so it disappears in speech even when the learner writes it correctly. Checking their writing separates a grammar gap from a sound-pattern one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "phonotactics",
+          "def": "A language's rules about which sounds and sound sequences can appear in which positions in a syllable or word."
+        },
+        {
+          "term": "onset and coda",
+          "def": "The consonants before the vowel of a syllable (onset) and after it (coda). In cat, k is the onset and t is the coda."
+        },
+        {
+          "term": "epenthesis",
+          "def": "Inserting a sound, usually a vowel, to break up a sequence the speaker's language does not allow."
+        }
+      ],
+      "people": [
+        "Fred Eckman"
+      ],
+      "sources": [
+        {
+          "cite": "Eckman, F. R. (1991). The Structural Conformity Hypothesis and the acquisition of consonant clusters in the interlanguage of ESL learners. Studies in Second Language Acquisition, 13(1), 23–41.",
+          "year": 1991,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100009700"
+        },
+        {
+          "cite": "Celce-Murcia, M., Brinton, D. M., Goodwin, J. M., & Griner, B. (2010). Teaching pronunciation: A course book and reference guide (2nd ed.). Cambridge University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "stress-rhythm-and-intonation",
+        "pronunciation-intelligibility-principle"
+      ],
+      "hawaii": "Hawaiian syllables are a vowel or a consonant plus a vowel, drawn from only eight consonants, including the ʻokina (glottal stop). That is why English loanwords in Hawaiian, like Kalikimaka and Mele, gain so many vowels, and why Hawaiian place names have no clusters for English speakers to trip on.",
+      "confidence": "high"
+    },
+    {
+      "id": "connected-speech-processes",
+      "strand": "system",
+      "title": "Connected Speech: Reduction, Linking and Assimilation",
+      "tier": "extended",
+      "order": 6,
+      "gist": "In natural talk, words shrink, run together and change their sounds, so fluent speech can sound very different from the dictionary forms that learners study.",
+      "explain": [
+        "Fluent speakers do not pronounce words one at a time. Unstressed words lose their full vowels (reduction), so to becomes something like tuh and and becomes 'n. Words link across boundaries, so an apple can sound like a napple. Neighboring sounds blend (assimilation), so ten boys can come out as tem boys, and did you becomes didja. Sounds also drop out (elision), as when next day loses its t. None of this is sloppy. Every fluent speaker does it, newsreaders included.",
+        "For learners, the cost falls mostly on listening. A learner may know every word in What do you want to do? and still recognize none of them when it is spoken as Whaddaya wanna do?, because they learned the words in careful citation forms. John Field and others have argued that much listening failure is a problem of decoding (recognizing words in the stream of sound) rather than of understanding, and that practicing comprehension questions alone rarely fixes it.",
+        "Teachers disagree more about speaking. A common position is that every learner needs to recognize connected speech, while producing it matters less, because careful speech is usually intelligible and some reduced forms, like gonna, carry an informal tone a learner may not want. The practical result: teach recognition to everyone, and production selectively."
+      ],
+      "example": "A teacher plays a short clip of a café conversation and asks students to write exactly what they hear. One line is What do you want to do? at normal speed, which sounds roughly like Whaddaya wanna do? Most of the class writes nothing. The teacher slows it down, writes the full form beside the reduced one, and plays it again. Now they hear it. The words were never new to them. Only their shape in fluent speech was.",
+      "whyItMatters": "Students often say they understand their teachers but not people on the street or in films. That gap is largely connected speech, and it is rarely taught directly. Knowing this helps an advisor reassure a student and point them toward listening work, such as dictation and transcription, that targets it.",
+      "sayIt": "You probably know the words already. What trips you up is that people squash and blend them in real speech. That's learnable, and working on it is one of the fastest ways to improve your listening.",
+      "misconceptions": [
+        {
+          "myth": "Reduced forms like gonna and wanna are lazy or incorrect English.",
+          "reality": "They are a normal, rule-governed part of fluent speech, used by educated speakers everywhere. Writing them is informal, but saying them is simply how English sounds at natural speed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "reduction",
+          "def": "Weakening an unstressed word or syllable, usually by shortening its vowel to a schwa, as in tuh for to."
+        },
+        {
+          "term": "linking",
+          "def": "Joining the end of one word to the start of the next so there is no audible break, as in an apple."
+        },
+        {
+          "term": "assimilation",
+          "def": "A sound changing to become more like a neighboring sound, as when ten boys is said as tem boys."
+        },
+        {
+          "term": "elision",
+          "def": "Leaving a sound out entirely in fluent speech, as with the t in next day."
+        }
+      ],
+      "people": [
+        "James Dean Brown",
+        "Kimi Kondo-Brown",
+        "John Field"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, J. D., & Kondo-Brown, K. (Eds.). (2006). Perspectives on teaching connected speech to second language speakers. National Foreign Language Resource Center, University of Hawaiʻi at Mānoa.",
+          "year": 2006,
+          "kind": "book"
+        },
+        {
+          "cite": "Field, J. (2003). Promoting perception: Lexical segmentation in L2 listening. ELT Journal, 57(4), 325–334.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/57.4.325"
+        },
+        {
+          "cite": "Field, J. (2008). Listening in the language classroom. Cambridge University Press.",
+          "year": 2008,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "stress-rhythm-and-intonation"
+      ],
+      "related": [
+        "teaching-listening",
+        "syllable-structure-and-phonotactics",
+        "spoken-and-written-grammar",
+        "formulaic-language-and-collocation"
+      ],
+      "hawaii": "James Dean Brown, an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, lists connected speech among his research areas. With Kimi Kondo-Brown he edited a book of perspectives on teaching it.",
+      "confidence": "high"
+    },
+    {
+      "id": "functional-load",
+      "strand": "system",
+      "title": "Functional Load: Which Sound Errors Matter Most",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Some sound contrasts keep many words apart and others very few, so errors on high-load contrasts hurt understanding more and deserve more class time.",
+      "explain": [
+        "Functional load measures how much work a contrast between two sounds does in a language. The English contrast between /l/ and /r/ separates a great many everyday words (light and right, collect and correct), so its load is high. The contrast between the two th sounds, /θ/ in thigh and /ð/ in thy, separates almost none, so its load is low. Load depends on how many word pairs a contrast separates, how common those words are, and how often context would rescue the listener anyway.",
+        "J. C. Catford and later Adam Brown ranked English contrasts by functional load and proposed the rankings as a way to set priorities in pronunciation teaching. Murray Munro and Tracey Derwing then tested the idea in an exploratory study: listeners rated sentences with high-load errors as harder to understand than sentences with low-load errors, which had a smaller effect. This fits the wider principle that pronunciation teaching should aim at intelligibility, not a native accent.",
+        "Functional load is a guide, not a formula. Rankings are calculated for particular varieties of English, they say little about word stress or rhythm, and some low-load features, like th, are socially noticeable even when they rarely cause confusion. Teachers still have to judge what a particular learner's errors actually do to listeners."
+      ],
+      "example": "A tutor has two students and twenty minutes. One says fink for think and free for three. The other, a Japanese speaker, mixes up /l/ and /r/, so collect and correct, light and right, collide. Functional load says to start with /l/ and /r/. That contrast keeps a large number of common words apart, while the f for th substitution rarely changes which word a listener hears, because context usually fills the gap.",
+      "whyItMatters": "Pronunciation time is scarce, and students often want to fix everything. Functional load gives a principled, research-backed way to choose. It also helps an advisor explain why a teacher is ignoring a feature the student worries about while drilling one they had never noticed.",
+      "sayIt": "Not all pronunciation slips are equal. Some sound mix-ups change which word people hear, and others almost never do. Let's spend your practice time on the ones that cause real confusion.",
+      "misconceptions": [
+        {
+          "myth": "Every pronunciation error that makes you sound foreign is worth correcting.",
+          "reality": "Many accent features barely affect understanding. Research on intelligibility and functional load suggests focusing first on contrasts that keep many common words apart, because errors there are the ones that cause misunderstandings."
+        }
+      ],
+      "terms": [
+        {
+          "term": "functional load",
+          "def": "How much work a contrast between two sounds does in keeping the words of a language apart."
+        },
+        {
+          "term": "intelligibility",
+          "def": "How much of what a speaker says a listener actually understands."
+        },
+        {
+          "term": "comprehensibility",
+          "def": "How easy or effortful a listener feels it is to understand a speaker."
+        }
+      ],
+      "people": [
+        "J. C. Catford",
+        "Adam Brown",
+        "Murray Munro",
+        "Tracey Derwing"
+      ],
+      "sources": [
+        {
+          "cite": "Brown, A. (1988). Functional load and the teaching of pronunciation. TESOL Quarterly, 22(4), 593–606.",
+          "year": 1988,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587258"
+        },
+        {
+          "cite": "Munro, M. J., & Derwing, T. M. (2006). The functional load principle in ESL pronunciation instruction: An exploratory study. System, 34(4), 520–531.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.system.2006.09.004"
+        },
+        {
+          "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/lllt.42"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "pronunciation-intelligibility-principle",
+        "stress-rhythm-and-intonation",
+        "english-as-lingua-franca",
+        "capt-speech-recognition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth",
+      "strand": "system",
+      "title": "Writing Systems and Orthographic Depth",
+      "tier": "extended",
+      "order": 8,
+      "gist": "Scripts record language as single sounds, syllables or meaningful units, and they differ in how reliably spelling shows pronunciation, which shapes learning to read a new language.",
+      "explain": [
+        "Writing systems link marks to different levels of language. Alphabets, like those of English, Spanish and Korean (whose letters are grouped into syllable blocks), map letters to individual sounds. Syllabaries, like Japanese hiragana and katakana, give one symbol to each syllable. Chinese characters, and the Japanese kanji borrowed from them, mainly represent morphemes (units of meaning), with sound only partly signaled. Many systems mix levels: written Japanese uses all three kinds at once.",
+        "Within alphabets, orthographic depth describes how consistent the spelling-to-sound mapping is. Finnish, Spanish and Italian are shallow: spelling tells you pronunciation almost every time. English and French are deep: compare though, through and tough. The orthographic depth hypothesis of Leonard Katz and Ram Frost holds that readers of shallow systems lean more on sounding words out, while readers of deep systems rely more on recognizing whole words and morphemes. A large European study found that children learning shallow orthographies reach accurate decoding sooner than children learning English.",
+        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support."
+      ],
+      "example": "Two students start a first-year Japanese course: a Mandarin speaker and an English speaker. Both learn hiragana within weeks, because a syllabary is small and regular. Kanji are another story. The Mandarin speaker already knows the meaning of many characters, though not their Japanese pronunciations, while the English speaker must learn each one from scratch. Same course, same textbook, very different reading loads.",
+      "whyItMatters": "It explains why the same language course is harder for some students than others, and why reading in Japanese, Chinese or Korean may need more time than reading in Spanish. It also lets an advisor answer the question 'Why is English spelling so hard?' with an actual reason.",
+      "sayIt": "Part of what you're learning is a new way of turning marks into language. If your first writing system works differently, reading will take extra practice at first. That's expected, and it isn't a sign you're bad at languages.",
+      "misconceptions": [
+        {
+          "myth": "Chinese characters are pictures of things, so reading them bypasses sound completely.",
+          "reality": "A few began as pictures, but most characters combine a part that signals meaning with a part that hints at pronunciation. They mainly represent morphemes, and readers still activate sound when they read."
+        }
+      ],
+      "terms": [
+        {
+          "term": "orthographic depth",
+          "def": "How consistently a writing system's spelling maps onto pronunciation. Shallow systems are consistent; deep systems are not."
+        },
+        {
+          "term": "syllabary",
+          "def": "A writing system in which each symbol stands for a syllable, such as Japanese hiragana."
+        },
+        {
+          "term": "morphographic (logographic) script",
+          "def": "A writing system whose symbols mainly stand for morphemes or words, such as Chinese characters."
+        }
+      ],
+      "people": [
+        "Leonard Katz",
+        "Ram Frost",
+        "Keiko Koda"
+      ],
+      "sources": [
+        {
+          "cite": "Katz, L., & Frost, R. (1992). The reading process is different for different orthographies: The orthographic depth hypothesis. In R. Frost & L. Katz (Eds.), Orthography, phonology, morphology, and meaning (pp. 67–84). North-Holland.",
+          "year": 1992,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/s0166-4115(08)62789-2"
+        },
+        {
+          "cite": "Seymour, P. H. K., Aro, M., & Erskine, J. M. (2003). Foundation literacy acquisition in European orthographies. British Journal of Psychology, 94(2), 143–174.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1348/000712603321661859"
+        },
+        {
+          "cite": "Koda, K. (2005). Insights into second language reading: A cross-linguistic approach. Cambridge University Press.",
+          "year": 2005,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139524841"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "intensive-and-extensive-reading",
+        "crosslinguistic-influence",
+        "linguistic-interdependence-cup",
+        "morphemes-inflection-and-derivation"
+      ],
+      "hawaii": "Written Hawaiian is a very shallow orthography: nearly every letter has one consistent value. The ʻokina (glottal stop) and kahakō (macron marking a long vowel) record contrasts that change meaning, which is why spellings like Hawaiʻi and Mānoa matter. Without the marks, different words can look identical.",
+      "confidence": "high"
+    },
+    {
+      "id": "constituency-and-phrase-structure",
+      "strand": "system",
+      "title": "Constituency and Phrase Structure",
+      "tier": "extended",
+      "order": 11,
+      "gist": "Sentences are built from words grouped into phrases nested inside larger phrases, and this hidden structure explains ambiguity, word order and how questions are formed.",
+      "explain": [
+        "A sentence is not just a string of words. Words group into phrases, called constituents, that behave as single units. In The student from Korea passed the exam, the student from Korea is one unit: you can replace it with she, or use it alone to answer Who passed? The exam is a unit too, sitting inside a larger verb phrase, passed the exam. These groupings nest inside one another, which linguists draw as tree diagrams.",
+        "Hierarchy explains things a flat string cannot. I saw the man with the telescope is ambiguous because with the telescope can attach to saw (I used it) or to the man (he had it). Grammatical rules also refer to structure, not word position. To question The man who is tall is happy, English fronts the is of the main clause, not the first is: Is the man who is tall happy? Noam Chomsky used examples like this to argue that grammar is structure-dependent.",
+        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses."
+      ],
+      "example": "A Spanish-speaking learner of English writes: My teacher gave me a book very interesting. Every word is correct English, and the sentence's big pieces are in the right order. The problem is inside one phrase. A book very interesting puts the adjective phrase after the noun, the Spanish order (un libro muy interesante). The fix is to rebuild that noun phrase as a very interesting book, not to change any words.",
+      "whyItMatters": "Many grammar corrections are really about phrase structure: where an adjective sits in a noun phrase, or what attaches to what. Seeing that sentences have layers helps a coordinator follow the syntax courses in the curriculum and understand why linguistics students spend weeks drawing trees.",
+      "sayIt": "Sentences are more like nesting boxes than beads on a string. Once you see which words belong together as a unit, a lot of grammar, and a lot of confusing sentences, start to make sense.",
+      "misconceptions": [
+        {
+          "myth": "Grammar is mostly about putting words in the right left-to-right order.",
+          "reality": "Order matters, but grammatical rules operate on groupings of words. Questions, ambiguity and pronoun use all depend on which words form a phrase, not just on where each word sits."
+        }
+      ],
+      "terms": [
+        {
+          "term": "constituent",
+          "def": "A word or group of words that functions as a single unit in a sentence, such as a noun phrase."
+        },
+        {
+          "term": "head",
+          "def": "The central word of a phrase that determines its type, such as the noun in a noun phrase or the verb in a verb phrase."
+        },
+        {
+          "term": "structure dependence",
+          "def": "The principle that grammatical rules refer to phrase structure rather than to the linear position of words."
+        }
+      ],
+      "people": [
+        "Noam Chomsky"
+      ],
+      "sources": [
+        {
+          "cite": "Chomsky, N. (1957). Syntactic structures. Mouton.",
+          "year": 1957,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9783112316009"
+        },
+        {
+          "cite": "Chomsky, N. (1975). Reflections on language. Pantheon.",
+          "year": 1975,
+          "kind": "book"
+        },
+        {
+          "cite": "Carnie, A. (2013). Syntax: A generative introduction (3rd ed.). Wiley-Blackwell.",
+          "year": 2013,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "word-classes"
+      ],
+      "related": [
+        "construction-grammar",
+        "innatism-universal-grammar",
+        "processability-theory",
+        "linguistic-typology"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "linguistic-typology",
+      "strand": "system",
+      "title": "Linguistic Typology: How Languages Differ",
+      "tier": "extended",
+      "order": 13,
+      "gist": "Typology sorts languages by shared structural patterns, such as basic word order and how much meaning words pack into endings, which helps predict what a learner will find new.",
+      "explain": [
+        "Languages differ in patterned, not random, ways. One classic measure is basic word order. English is subject-verb-object (The dog bit the man). Japanese and Korean are subject-object-verb. Hawaiian, like Welsh and Tagalog, puts the verb first. Subject-object-verb and subject-verb-object are by far the most common orders across the world's languages; verb-first languages are less common, and object-first ones are rare.",
+        "Joseph Greenberg noticed that such choices travel together. Languages with the verb last tend to use postpositions (Japanese Tōkyō ni, 'to Tokyo') rather than prepositions, and to put a possessor before the noun. A second measure is morphology. Isolating languages such as Mandarin and Vietnamese use mostly unchanging words. Agglutinative languages such as Turkish, Japanese and Korean stack separable endings. Fusional languages such as Spanish and Russian pack several meanings into one ending: the -ó of habló marks person, number and past tense at once.",
+        "Typology gives teachers a map of likely difficulty. Some patterns are marked, meaning rarer across languages, and Fred Eckman proposed that features which differ from the first language and are also more marked are the hardest to learn. Typology describes tendencies, not laws: most generalizations have exceptions, and what learners find hard also depends on frequency, salience and teaching."
+      ],
+      "example": "Take The teacher gave the book to the student. English: subject, verb, object. Japanese: Sensei ga gakusei ni hon o ataeta, literally 'teacher student-to book gave', with the verb last and a particle after each noun. Hawaiian starts with the verb, usually after a small marker of tense or aspect, and the subject follows it. A Japanese speaker learning English must move the verb forward and swap particles for prepositions; an English speaker learning Hawaiian must put the verb first.",
+      "whyItMatters": "Typology explains why the same course feels so different to students from different language backgrounds, for example why a Korean speaker may find Japanese grammar familiar but Spanish verb endings daunting. It is also a core idea in the introductory linguistics courses students take.",
+      "sayIt": "Languages differ, but in patterns. Once you know whether a language puts its verb first, in the middle or last, and how it builds words, you can predict a lot about what will feel strange and what will feel familiar.",
+      "misconceptions": [
+        {
+          "myth": "Languages with lots of endings, like Latin, are more complex or advanced than languages without them, like Mandarin.",
+          "reality": "Typology classifies; it does not rank. Isolating languages express the same meanings through word order, particles and context. Every language is complex somewhere. Each simply puts its complexity in different places."
+        }
+      ],
+      "terms": [
+        {
+          "term": "basic word order",
+          "def": "The usual order of subject, verb and object in a plain statement, such as SVO for English or SOV for Japanese."
+        },
+        {
+          "term": "isolating language",
+          "def": "A language whose words rarely change form, so grammar is carried by word order and separate particles."
+        },
+        {
+          "term": "agglutinative language",
+          "def": "A language that builds words by stacking endings, each with one clear meaning."
+        },
+        {
+          "term": "fusional language",
+          "def": "A language in which a single ending expresses several grammatical meanings at once, such as person, number and tense."
+        }
+      ],
+      "people": [
+        "Joseph Greenberg",
+        "Fred Eckman"
+      ],
+      "sources": [
+        {
+          "cite": "Greenberg, J. H. (1963). Some universals of grammar with particular reference to the order of meaningful elements. In J. H. Greenberg (Ed.), Universals of language (pp. 73–113). MIT Press.",
+          "year": 1963,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Eckman, F. R. (1977). Markedness and the contrastive analysis hypothesis. Language Learning, 27(2), 315–330.",
+          "year": 1977,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1977.tb00124.x"
+        },
+        {
+          "cite": "Comrie, B. (1989). Language universals and linguistic typology: Syntax and morphology (2nd ed.). University of Chicago Press.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "prereqs": [
+        "morphemes-inflection-and-derivation",
+        "constituency-and-phrase-structure"
+      ],
+      "related": [
+        "crosslinguistic-influence",
+        "psychotypology-transferability",
+        "behaviorism-contrastive-analysis",
+        "third-language-acquisition"
+      ],
+      "hawaii": "Hawaiian is a verb-first language with little inflection: tense and aspect are shown by small particles before the verb, such as ua for a completed action, rather than by endings. For English-speaking learners of ʻŌlelo Hawaiʻi, putting the verb first is a basic adjustment.",
+      "confidence": "medium"
+    },
+    {
+      "id": "spoken-and-written-grammar",
+      "strand": "system",
+      "title": "Spoken and Written Grammar",
+      "tier": "extended",
+      "order": 15,
+      "gist": "Conversation has its own regular grammar, built from fragments, ellipsis, vague language and discourse markers, and it is a different system from writing, not a broken version of it.",
+      "explain": [
+        "Traditional grammars were written from edited text. When researchers began recording and transcribing large amounts of real conversation in corpora (large, searchable collections of language), they found patterns writing rarely shows. Speakers leave out what context supplies (ellipsis: Sounds good. Want some?). They put a topic up front (That jacket, is it yours?) or tack it on at the end (It's lovely, that place). They use discourse markers like well, you know and I mean, and vague language like sort of and and stuff.",
+        "Ronald Carter and Michael McCarthy, working with a corpus of spoken British English, argued that these features are regular and meaningful, not errors. Douglas Biber's corpus research showed that grammatical features cluster differently across registers: conversation is dense with pronouns, contractions and short clauses, while academic prose is dense with nouns and long noun phrases. The Longman Grammar of Spoken and Written English, by Biber and colleagues, documents both.",
+        "The live debate is about teaching. If textbooks model only written grammar, learners can sound stiff in conversation. But whose conversation? Most corpus descriptions come from British or American native speakers, and some scholars ask whether multilingual users of English as a lingua franca need those features at all. Many teachers now aim for awareness: learners notice how speech works, then choose what to use."
+      ],
+      "example": "A student hears her roommate say, 'Coming tonight?' and the reply, 'Maybe. Depends on work and stuff, you know.' The textbook version would be 'Are you coming tonight?' 'Perhaps. It depends on my work.' Nothing in the roommates' exchange is wrong. The subject and helping verb are dropped because context supplies them, and stuff keeps things relaxed, and you know invites agreement. A learner who answers in full textbook sentences is correct but may sound formal.",
+      "whyItMatters": "Students often worry that the English they hear around campus is incorrect compared with what they studied. This idea lets an advisor reassure them and explain why speaking courses and corpus-based materials teach things that grammar books leave out.",
+      "sayIt": "Spoken English isn't sloppy written English. It has its own rules, and fluent speakers follow them. Learning those patterns is part of sounding natural, not a shortcut around grammar.",
+      "misconceptions": [
+        {
+          "myth": "Sentence fragments in speech are grammar mistakes.",
+          "reality": "In conversation, fragments like Sounds good or Coming? are normal and follow predictable rules about what can be left out. They only look odd in formal writing."
+        }
+      ],
+      "terms": [
+        {
+          "term": "ellipsis",
+          "def": "Leaving out words that the listener can recover from context, as in Sounds good for That sounds good."
+        },
+        {
+          "term": "discourse marker",
+          "def": "A word or phrase such as well, so or you know that organizes talk and signals the speaker's stance, rather than adding content."
+        },
+        {
+          "term": "vague language",
+          "def": "Deliberately imprecise expressions such as sort of, or something and and stuff, which keep talk relaxed and cooperative."
+        },
+        {
+          "term": "heads and tails",
+          "def": "A topic placed before a clause (That jacket, is it yours?) or added after it (It's lovely, that place), common in speech."
+        }
+      ],
+      "people": [
+        "Douglas Biber",
+        "Ronald Carter",
+        "Michael McCarthy"
+      ],
+      "sources": [
+        {
+          "cite": "Carter, R., & McCarthy, M. (1995). Grammar and the spoken language. Applied Linguistics, 16(2), 141–158.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/16.2.141"
+        },
+        {
+          "cite": "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (1999). Longman grammar of spoken and written English. Longman.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Carter, R., & McCarthy, M. (2006). Cambridge grammar of English: A comprehensive guide. Cambridge University Press.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "related": [
+        "corpus-basics",
+        "descriptive-vs-prescriptive-grammar",
+        "english-as-lingua-franca",
+        "teaching-speaking-caf"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "syllable-structure-and-phonotactics--1",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Japanese-speaking student pronounces desk as 'desuku'. Explain what is happening and why it is not random.",
+      "answer": "Japanese syllables mostly end in a vowel and do not allow clusters like sk, so the student inserts vowels to fit desk into the Japanese syllable template. It is a systematic repair driven by the first language's phonotactics, not a careless slip.",
+      "points": [
+        "Japanese allows few consonant clusters or final consonants",
+        "Vowels are inserted to break up the illegal sequence (epenthesis)",
+        "The pattern is predictable from the first language"
+      ]
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--2",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Spanish-speaking student says 'estudent' for student and 'eschool' for school. Which explanation fits best?",
+      "choices": [
+        "The student is overgeneralizing an English spelling rule for words with s",
+        "The student has not yet learned the words student and school",
+        "Spanish does not allow a syllable to begin with s plus a consonant",
+        "The student is carrying over Spanish word stress onto English words"
+      ],
+      "answer": 2,
+      "why": "Spanish phonotactics rule out s plus a consonant at the start of a syllable, so speakers add a vowel in front. It is a sound-pattern repair, not a vocabulary gap, a spelling rule or a stress problem."
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--3",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner who adds vowels to break up English consonant clusters is usually just not paying attention.",
+      "answer": false,
+      "why": "Vowel insertion is a systematic repair that follows the syllable rules of the learner's first language. It shows a pattern at work, not carelessness."
+    },
+    {
+      "id": "syllable-structure-and-phonotactics--4",
+      "concept": "syllable-structure-and-phonotactics",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Inserting a vowel to break up a sequence the first language does not allow, as in 'sutoraiku' for strike, is called ___.",
+      "answers": [
+        "epenthesis",
+        "vowel epenthesis",
+        "vowel insertion"
+      ],
+      "why": "Epenthesis means adding a sound. Deleting a sound is the other common repair."
+    },
+    {
+      "id": "connected-speech-processes--1",
+      "concept": "connected-speech-processes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'I understand my teacher perfectly, but I can't follow my roommate at all.' Give a likely explanation rooted in connected speech, and say what kind of practice would help.",
+      "answer": "Teachers often speak carefully, close to citation forms, while the roommate reduces, links and blends words at natural speed. The student likely knows the words but cannot recognize them in fluent speech. Decoding practice, such as dictation of fast speech and comparing reduced and full forms, targets the problem.",
+      "points": [
+        "Careful speech vs. natural connected speech",
+        "The problem is recognizing known words, not knowing them",
+        "Dictation or transcription of fast speech helps"
+      ]
+    },
+    {
+      "id": "connected-speech-processes--2",
+      "concept": "connected-speech-processes",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the connected speech process it shows.",
+      "pairs": [
+        [
+          "ten boys sounding like 'tem boys'",
+          "Assimilation"
+        ],
+        [
+          "an apple sounding like 'a napple'",
+          "Linking"
+        ],
+        [
+          "to sounding like 'tuh' in go to bed",
+          "Reduction"
+        ],
+        [
+          "next day sounding like 'nex day'",
+          "Elision"
+        ]
+      ],
+      "why": "Assimilation changes a sound to match its neighbor, linking joins words, reduction weakens an unstressed vowel, and elision drops a sound entirely."
+    },
+    {
+      "id": "connected-speech-processes--3",
+      "concept": "connected-speech-processes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A class scores well on comprehension questions about slow textbook recordings but struggles with authentic clips, even when every word is familiar. Which change best targets the problem?",
+      "choices": [
+        "Giving students a vocabulary list before each clip",
+        "Short dictations of fast speech, comparing reduced and full forms",
+        "Using longer recordings to build listening stamina",
+        "Asking students to predict the topic before they listen"
+      ],
+      "answer": 1,
+      "why": "The words are already known, so the gap is decoding connected speech. Vocabulary lists target unknown words, longer recordings target stamina, and topic prediction is a top-down strategy that does not help learners hear reduced forms."
+    },
+    {
+      "id": "connected-speech-processes--4",
+      "concept": "connected-speech-processes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Reduction, linking and assimilation mainly occur in careless or uneducated speech.",
+      "answer": false,
+      "why": "All fluent speakers use connected speech processes, including newsreaders. They are rule-governed features of natural speed, not signs of carelessness."
+    },
+    {
+      "id": "connected-speech-processes--5",
+      "concept": "connected-speech-processes",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A common teaching position is that all learners need to recognize reduced forms, while producing them is less essential.",
+      "answer": true,
+      "why": "Careful speech is usually intelligible, and some reduced forms sound informal, so many teachers teach recognition to everyone and production selectively. The trap is assuming learners must also speak this way."
+    },
+    {
+      "id": "functional-load--1",
+      "concept": "functional-load",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why a teacher using functional load would work on a learner's /l/–/r/ confusion before the learner's th sounds.",
+      "answer": "The /l/–/r/ contrast keeps a great many common English words apart, so confusing it often changes which word a listener hears. The th sounds separate few words, and context usually rescues the listener, so errors there do less damage to understanding.",
+      "points": [
+        "High-load contrasts separate many common word pairs",
+        "Errors on them cause more misunderstanding",
+        "Low-load errors are often rescued by context"
+      ]
+    },
+    {
+      "id": "functional-load--2",
+      "concept": "functional-load",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A tutor lists four features of a student's English pronunciation. Which should a functional-load approach address first?",
+      "choices": [
+        "Pronouncing the t in water as a clear t, not a flap",
+        "Saying 'dis' and 'dat' for this and that",
+        "Rolling the r in red instead of using an English r",
+        "Merging the vowels of leave and live, seat and sit"
+      ],
+      "answer": 3,
+      "why": "The leave/live vowel contrast separates many common words, so merging it causes real confusion. Function words like this and that are easily rescued by context, and a clear t or a rolled r sounds different but rarely changes which word is heard."
+    },
+    {
+      "id": "functional-load--3",
+      "concept": "functional-load",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A contrast's functional load depends not only on how many word pairs it separates but also on how common those words are.",
+      "answer": true,
+      "why": "The count of minimal pairs matters, but so do word frequency and whether context would rescue the listener. The trap is thinking a raw count of minimal pairs is the whole story: a contrast separating many rare words carries less load."
+    },
+    {
+      "id": "functional-load--4",
+      "concept": "functional-load",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The amount of work a sound contrast does in keeping a language's words apart is called its ___.",
+      "answers": [
+        "functional load"
+      ],
+      "why": "Functional load is the measure Catford and Brown used to rank English contrasts for teaching priority."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--1",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Spanish-speaking student reading English aloud pronounces the s in island and makes bread rhyme with bead. Use orthographic depth to explain what is happening.",
+      "answer": "Spanish has a shallow orthography, so its readers learn to trust letter-by-letter decoding. English is deep: spelling often does not show pronunciation directly. The student is transferring a decoding habit that works in Spanish but misleads in English, where many words must be recognized as wholes.",
+      "points": [
+        "Spanish spelling maps consistently to sound",
+        "English spelling is deep and irregular",
+        "Reading habits transfer from the first writing system"
+      ]
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--2",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each script to the level of language its symbols mainly represent.",
+      "pairs": [
+        [
+          "The Spanish alphabet",
+          "Individual sounds"
+        ],
+        [
+          "Japanese hiragana",
+          "Syllables"
+        ],
+        [
+          "Chinese characters",
+          "Morphemes (units of meaning)"
+        ]
+      ],
+      "why": "Alphabets map to sounds, syllabaries to syllables, and Chinese characters mainly to morphemes. The trap is thinking characters are pure pictures."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--3",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English-speaking student learns to read Spanish aloud quickly. Her Spanish-speaking friend finds reading English aloud slow and frustrating. Which explanation fits best?",
+      "choices": [
+        "Spanish has fewer words than English, so there is less to learn",
+        "Spanish spelling maps to sound consistently, while English spelling is deep",
+        "English speakers have a stronger natural aptitude for reading alphabets",
+        "Spanish readers rely on whole-word recognition, which does not transfer"
+      ],
+      "answer": 1,
+      "why": "Spanish is a shallow orthography and English a deep one, so decoding Spanish is easier for anyone. Vocabulary size and aptitude are not the issue, and it is readers of deep systems, not shallow ones, who lean on whole-word recognition."
+    },
+    {
+      "id": "writing-systems-and-orthographic-depth--4",
+      "concept": "writing-systems-and-orthographic-depth",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Two languages can use nearly the same alphabet and still differ greatly in orthographic depth.",
+      "answer": true,
+      "why": "Depth is about consistency, how reliably spelling shows pronunciation, not about which or how many symbols a system uses. Spanish and English share almost the same letters, yet Spanish is shallow and English is deep."
+    },
+    {
+      "id": "constituency-and-phrase-structure--1",
+      "concept": "constituency-and-phrase-structure",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Use constituency to explain why 'She hit the boy with the umbrella' can mean two different things.",
+      "answer": "The phrase with the umbrella can group with the verb, so she used the umbrella to hit him, or with the noun phrase the boy, so it was the boy who had the umbrella. Same words in the same order, but two different structures.",
+      "points": [
+        "The prepositional phrase can attach in two places",
+        "Each attachment gives a different meaning",
+        "Ambiguity comes from structure, not from word order"
+      ]
+    },
+    {
+      "id": "constituency-and-phrase-structure--2",
+      "concept": "constituency-and-phrase-structure",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which fact best shows that 'the student from Korea' is a single constituent in 'The student from Korea passed the exam'?",
+      "choices": [
+        "It contains both a noun and a preposition",
+        "It comes at the beginning of the sentence",
+        "It can be replaced as a whole by the pronoun she",
+        "It is the longest group of words in the sentence"
+      ],
+      "answer": 2,
+      "why": "Replacement by a single pronoun is a standard test for a constituent. Position, length and the word classes inside a group do not show that the words form a unit."
+    },
+    {
+      "id": "constituency-and-phrase-structure--3",
+      "concept": "constituency-and-phrase-structure",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "English speakers turn 'The boy who is crying is hungry' into 'Is the boy who is crying hungry?', never 'Is the boy who crying is hungry?' What does this best show?",
+      "choices": [
+        "Question rules apply to phrase structure, not to the first matching word",
+        "Speakers memorize every question they hear and repeat it",
+        "English questions always move the last verb in a sentence",
+        "Speakers avoid long subjects when they form questions"
+      ],
+      "answer": 0,
+      "why": "The rule moves the is of the main clause, skipping the one inside the relative clause, which only makes sense if speakers track structure. A rule about the last verb would fail on other sentences, and memorization cannot explain new questions."
+    },
+    {
+      "id": "constituency-and-phrase-structure--4",
+      "concept": "constituency-and-phrase-structure",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "All linguists agree that phrase structure is a system of abstract, innate rules.",
+      "answer": false,
+      "why": "Generative linguists often take that view, but usage-based and construction grammar researchers see phrases as patterns learned from experience. Both agree constituents are real."
+    },
+    {
+      "id": "linguistic-typology--1",
+      "concept": "linguistic-typology",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Korean-speaking student says Japanese grammar feels natural but English grammar feels backwards. Use typology to explain why.",
+      "answer": "Korean and Japanese share many typological features: verb-final order, particles after nouns, and stacked endings. English is subject-verb-object with prepositions, so the verb and the relational words move to the opposite side. Typological closeness means less is new.",
+      "points": [
+        "Korean and Japanese are both subject-object-verb",
+        "Both use postpositions and agglutinative endings",
+        "English reverses several of these patterns"
+      ]
+    },
+    {
+      "id": "linguistic-typology--2",
+      "concept": "linguistic-typology",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to its morphological type.",
+      "pairs": [
+        [
+          "Mandarin: words rarely change form",
+          "Isolating"
+        ],
+        [
+          "Turkish: separate endings stacked one after another",
+          "Agglutinative"
+        ],
+        [
+          "Spanish: one ending marks person, number and tense together",
+          "Fusional"
+        ]
+      ],
+      "why": "Agglutinative and fusional languages both use endings. The difference is whether each ending carries one meaning (agglutinative) or several fused together (fusional)."
+    },
+    {
+      "id": "linguistic-typology--3",
+      "concept": "linguistic-typology",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher learns that a new student's first language puts the verb at the end of the sentence. Which other feature is that language most likely to have?",
+      "choices": [
+        "Verb endings that mark the subject's gender",
+        "A system of tones that distinguishes words",
+        "Postpositions placed after the noun",
+        "Articles such as a and the before nouns"
+      ],
+      "answer": 2,
+      "why": "Greenberg found that verb-final languages tend to use postpositions, as Japanese does. Gender marking, tone and articles are not predicted by verb-final order."
+    },
+    {
+      "id": "linguistic-typology--4",
+      "concept": "linguistic-typology",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Typology shows that languages with many word endings are more advanced than isolating languages.",
+      "answer": false,
+      "why": "Typology classifies without ranking. Isolating languages express the same meanings through word order, particles and context."
+    },
+    {
+      "id": "linguistic-typology--5",
+      "concept": "linguistic-typology",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Hawaiian, which usually places the verb at the start of the sentence, is described as a ___ language.",
+      "answers": [
+        "verb-first",
+        "verb-initial",
+        "VSO",
+        "verb-subject-object"
+      ],
+      "why": "Hawaiian, like Welsh and Tagalog, is verb-first, a less common order than subject-object-verb or subject-verb-object."
+    },
+    {
+      "id": "spoken-and-written-grammar--1",
+      "concept": "spoken-and-written-grammar",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student complains that her conversation partner speaks 'bad English' because he says things like 'Want some?' and 'Weird, that movie.' How would you respond, using what corpus research shows?",
+      "answer": "Recordings of real conversation show that speech has its own regular grammar. 'Want some?' is ellipsis, dropping what context supplies, and 'Weird, that movie' puts the topic at the end. These are normal features of fluent spoken English, not errors, though they would look odd in formal writing.",
+      "points": [
+        "Corpus research shows conversation follows its own rules",
+        "Names a feature such as ellipsis or a tail",
+        "Different from writing, not worse than it"
+      ]
+    },
+    {
+      "id": "spoken-and-written-grammar--2",
+      "concept": "spoken-and-written-grammar",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each spoken example to the feature it shows.",
+      "pairs": [
+        [
+          "Sounds good.",
+          "Ellipsis"
+        ],
+        [
+          "Well, I mean, it's fine.",
+          "Discourse markers"
+        ],
+        [
+          "We had pizza and stuff.",
+          "Vague language"
+        ],
+        [
+          "That jacket, is it yours?",
+          "A head (topic placed first)"
+        ]
+      ],
+      "why": "Ellipsis leaves words out, discourse markers manage the talk, vague language keeps it relaxed, and a head puts the topic in front of the clause."
+    },
+    {
+      "id": "spoken-and-written-grammar--3",
+      "concept": "spoken-and-written-grammar",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A committee wants a new speaking textbook to show how English conversation actually works. Which source of example language would best serve that goal?",
+      "choices": [
+        "Sentences adapted from newspaper articles and essays",
+        "Dialogues the authors write from their own intuition",
+        "Example sentences from a traditional reference grammar",
+        "A corpus of recorded and transcribed conversations"
+      ],
+      "answer": 3,
+      "why": "Corpora of real talk reveal features like ellipsis and vague language that writers' intuitions and written sources tend to leave out. Newspaper and reference-grammar sentences describe written grammar."
+    },
+    {
+      "id": "spoken-and-written-grammar--4",
+      "concept": "spoken-and-written-grammar",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Corpus research shows that conversation follows its own regular grammatical patterns rather than being a degraded form of written grammar.",
+      "answer": true,
+      "why": "This is the central argument of Carter and McCarthy's work, and Biber's corpus research supports it. The trap is assuming the written standard is the only real grammar."
+    }
+  ]
+}

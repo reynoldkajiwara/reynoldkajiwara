@@ -462,6 +462,284 @@
       "confidence": "high"
     },
     {
+      "id": "cross-sectional-longitudinal-designs",
+      "strand": "research",
+      "title": "Cross-sectional and longitudinal designs",
+      "tier": "extended",
+      "order": 7,
+      "gist": "Cross-sectional studies compare different learners at different levels at one moment and infer development, while longitudinal studies follow the same learners over time and watch it happen.",
+      "explain": [
+        "A cross-sectional design (one snapshot of many people) might test beginning, intermediate and advanced learners in the same week and line up the results as if they were one learner growing. A longitudinal design (repeated observations of the same people) tracks one group, or even one person, across months or years. Both aim to describe development, but only the second actually observes it.",
+        "Cross-sectional studies are fast, cheap and can include many participants, so they dominate the field. Their weakness is the inference. The advanced group may differ from the beginners in age, first language, motivation or teaching, not just in time spent learning. Longitudinal studies avoid that problem and reveal paths, plateaus and backsliding that averages hide, which matters to dynamic and usage-based theories.",
+        "Following people is hard. Participants drop out, funding cycles are short, and repeated testing can itself change performance. Lourdes Ortega and Gina Iberri-Shea's review argued that the field has relied too heavily on snapshots and called for more, and better designed, longitudinal work. Many researchers now combine the two, for example by following several groups of learners over a shorter period."
+      ],
+      "example": "Suppose a researcher wants to know how English learners in Japan develop their use of articles. Cross-sectionally, she tests first-, second- and third-year university students in one afternoon and finds accuracy rising by year. Longitudinally, she tests the same first-year students every semester for three years. The second study might show that some students' accuracy dips before it climbs, a pattern the tidy cross-sectional averages could never reveal.",
+      "whyItMatters": "When a student or colleague cites a study about how learners develop, the first useful question is whether anyone was actually followed over time. It also explains why solid claims about long-term program outcomes are rare and expensive, and why tracking majors or alumni over years is real research, not just record-keeping.",
+      "sayIt": "A snapshot of beginners and advanced learners side by side is a guess about growth. Following the same people over time shows growth. Both are useful, but they answer slightly different questions.",
+      "misconceptions": [
+        {
+          "myth": "If advanced learners score higher than beginners, the study has shown how learners develop.",
+          "reality": "It has shown a difference between groups. The groups may differ in many ways besides time spent learning, so the developmental path is inferred, not observed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "cohort",
+          "def": "A group of participants who share a starting point, such as students who entered a program in the same year."
+        },
+        {
+          "term": "attrition",
+          "def": "The loss of participants over the course of a study, which can bias longitudinal results if those who leave differ from those who stay."
+        }
+      ],
+      "people": [
+        "Lourdes Ortega",
+        "Gina Iberri-Shea"
+      ],
+      "sources": [
+        {
+          "cite": "Ortega, L., & Iberri-Shea, G. (2005). Longitudinal research in second language acquisition: Recent trends and future directions. Annual Review of Applied Linguistics, 25, 26–45.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190505000024"
+        },
+        {
+          "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "experimental-quasi-experimental-design"
+      ],
+      "related": [
+        "complex-dynamic-systems-theory",
+        "developmental-sequences",
+        "internal-external-validity",
+        "study-abroad-outcomes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "survey-questionnaire-research",
+      "strand": "research",
+      "title": "Survey and questionnaire research",
+      "tier": "extended",
+      "order": 8,
+      "gist": "Questionnaires collect what many people report about their attitudes, beliefs and habits, and the numbers are only as trustworthy as the wording, piloting, consistency and response rate behind them.",
+      "explain": [
+        "A questionnaire is a fixed set of written items that many people answer in the same way. In Second Language Studies it is the standard tool for things that cannot be observed directly: motivation, anxiety, beliefs about learning, or how often students use a language outside class. A common format is the Likert scale, where people rate their agreement with a statement, say from 1 (strongly disagree) to 5 (strongly agree).",
+        "Its strength is reach. A researcher can survey hundreds of learners across several countries cheaply. Its weakness is that everything is self-report: people answer what they think, remember or want to be seen to think. Zoltán Dörnyei's guides stress the craft that limits these problems: short, clear items, several items per construct rather than one, careful translation, and a pilot run before the real thing.",
+        "Two numbers are worth checking in any survey study. Internal consistency, often reported as Cronbach's alpha, shows whether the items meant to measure one thing actually hang together. Response rate shows how many invited people answered; a low rate can mean the results represent only the keenest. Researchers still debate whether Likert ratings can be averaged like true measurements, and some now also check their scales with Rasch analysis."
+      ],
+      "example": "A department wants to know why students choose a Japanese minor. A first draft asks, 'Do you study Japanese for career and personal reasons?' That item asks two things at once, so an answer cannot be interpreted. After a pilot with ten students, it becomes two items, one about careers and one about personal interest, each joined by two or three similar items, so that each motive is measured by a small scale rather than a single question.",
+      "whyItMatters": "Advisors and coordinators run surveys all the time: exit surveys, alumni surveys, course evaluations. Knowing the basics of item writing and response rates helps you design better ones and read results honestly, including recognizing when a striking percentage rests on thirty replies from the most enthusiastic graduates.",
+      "sayIt": "A survey tells you what people say about themselves, which is valuable but not the same as what they do. Good surveys earn trust through careful wording, testing the questions first, and getting enough people to answer.",
+      "misconceptions": [
+        {
+          "myth": "Anyone can write a good questionnaire in an afternoon; it is just a list of questions.",
+          "reality": "Small wording choices change answers. Double-barreled, leading or vague items produce numbers that look precise but cannot be interpreted, which is why researchers pilot and revise items before collecting real data."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Likert scale",
+          "def": "A rating format in which respondents mark their level of agreement with a statement on a fixed scale, such as 1 to 5."
+        },
+        {
+          "term": "Cronbach's alpha",
+          "def": "A statistic, usually between 0 and 1, showing how consistently a set of items meant to measure the same construct are answered."
+        },
+        {
+          "term": "double-barreled item",
+          "def": "A question that asks about two things at once, so a single answer cannot be interpreted."
+        }
+      ],
+      "people": [
+        "Zoltán Dörnyei",
+        "James Dean Brown"
+      ],
+      "sources": [
+        {
+          "cite": "Likert, R. (1932). A technique for the measurement of attitudes. Archives of Psychology, 22(140).",
+          "year": 1932,
+          "kind": "article"
+        },
+        {
+          "cite": "Dörnyei, Z., & Taguchi, T. (2010). Questionnaires in second language research: Construction, administration, and processing (2nd ed.). Routledge.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203864739"
+        },
+        {
+          "cite": "Brown, J. D. (2001). Using surveys in language programs. Cambridge University Press.",
+          "year": 2001,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "constructs-variables-operationalization",
+        "sampling-generalizability"
+      ],
+      "related": [
+        "l2-motivational-self-system",
+        "reliability",
+        "mixed-methods-research",
+        "program-evaluation"
+      ],
+      "hawaii": "James Dean Brown, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote a widely used practical guide to surveys in language programs, alongside his work on testing, curriculum and program evaluation.",
+      "confidence": "high"
+    },
+    {
+      "id": "sla-elicitation-tasks",
+      "strand": "research",
+      "title": "Elicitation tasks: judgments, imitation and discourse completion",
+      "tier": "extended",
+      "order": 9,
+      "gist": "Researchers draw out learner knowledge with tasks like judgment tests, elicited imitation and discourse completion, and because each taps different knowledge, the choice of task shapes the finding.",
+      "explain": [
+        "Researchers cannot see inside a learner's head, so they design tasks that make knowledge visible. In a grammaticality judgment test, learners decide whether sentences such as 'She don't like coffee' are acceptable. In elicited imitation, they hear a sentence and repeat it; they tend to rebuild it through their own grammar, so errors reveal what they know. In a discourse completion task, they read a short situation and write what they would say, such as a request to a professor.",
+        "The key insight is that tasks are not neutral. Rod Ellis and colleagues showed that time pressure and a focus on meaning push learners toward implicit knowledge (what they know without thinking about it), while untimed judgments invite them to apply rules they can state, which is explicit knowledge. Rosemary Erlam's work supported elicited imitation as a measure leaning toward implicit knowledge. So a learner can look strong on one task and weak on another.",
+        "Each tool has known limits. Judgment tests can measure test-taking strategy as much as grammar. Discourse completion tasks are efficient but capture what people think they would say, which often differs from what they say in real conversation. Debate continues over whether any timed task measures purely implicit knowledge. The practical lesson is to read the method before trusting a claim about what learners know."
+      ],
+      "example": "Suppose a study asks whether Korean learners of English have acquired the past tense. On an untimed written judgment test, they score very well, correctly rejecting 'Yesterday he walk home.' On an elicited imitation task, where they must repeat 'Yesterday he walked home slowly' right after hearing it, many say 'walk.' Both results are real. The first shows explicit, rule-based knowledge; the second suggests the form is not yet automatic.",
+      "whyItMatters": "Students reading SLA articles, and faculty presenting them, often say that learners do or do not know a structure. Understanding elicitation tasks lets you ask the sharp follow-up: known in what sense, and measured how? It also helps explain why test scores and real conversation can tell different stories about the same student.",
+      "sayIt": "How you ask is part of what you find. A learner might spot every error on a slow written test and still make them in speech, because the two tasks tap different kinds of knowledge.",
+      "misconceptions": [
+        {
+          "myth": "A grammaticality judgment test shows whether a learner can use a structure.",
+          "reality": "It shows whether the learner can recognize it as correct or incorrect under those conditions. Untimed judgments especially invite rule knowledge, which may not carry over to fast, spontaneous speech."
+        }
+      ],
+      "terms": [
+        {
+          "term": "grammaticality judgment test",
+          "def": "A task in which learners rate sentences as acceptable or unacceptable, sometimes under time pressure."
+        },
+        {
+          "term": "elicited imitation",
+          "def": "A task in which learners hear a sentence and repeat it, revealing their grammar through how they reconstruct it."
+        },
+        {
+          "term": "discourse completion task",
+          "def": "A written scenario that prompts learners to supply what they would say, widely used to study speech acts such as requests and apologies."
+        }
+      ],
+      "people": [
+        "Rod Ellis",
+        "Rosemary Erlam",
+        "Gabriele Kasper"
+      ],
+      "sources": [
+        {
+          "cite": "Blum-Kulka, S., House, J., & Kasper, G. (Eds.). (1989). Cross-cultural pragmatics: Requests and apologies. Ablex.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, R. (2005). Measuring implicit and explicit knowledge of a second language: A psychometric study. Studies in Second Language Acquisition, 27(2), 141–172.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263105050096"
+        },
+        {
+          "cite": "Erlam, R. (2006). Elicited imitation as a measure of L2 implicit knowledge: An empirical validation study. Applied Linguistics, 27(3), 464–491.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/aml001"
+        }
+      ],
+      "prereqs": [
+        "constructs-variables-operationalization"
+      ],
+      "related": [
+        "implicit-explicit-knowledge",
+        "l2-pragmatics-and-pragmatic-failure",
+        "speech-acts",
+        "construct-definition"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa known for work on speech act pragmatics, co-edited the 1989 cross-cultural study of requests and apologies, a landmark project that helped make the discourse completion task a standard research tool.",
+      "confidence": "high"
+    },
+    {
+      "id": "psycholinguistic-online-methods",
+      "strand": "research",
+      "title": "Online processing methods: reaction time, self-paced reading, eye-tracking",
+      "tier": "extended",
+      "order": 10,
+      "gist": "Online methods record what people do, millisecond by millisecond, while they read or listen, so researchers can infer what learners process automatically rather than what they can report.",
+      "explain": [
+        "Online here means during processing, not on the internet. In a reaction time task, a participant presses a button as fast as possible, for example to decide whether a letter string is a real word. In self-paced reading, a sentence appears one word or phrase at a time and each button press reveals the next, so the computer logs how long each piece took. In eye-tracking, a camera follows where the eyes land and how long they stay.",
+        "The logic is that difficulty shows up as delay. If a reader slows down at 'were' in 'The key to the cabinets were rusty', the agreement error has been registered, even if the reader never says so. These methods sidestep the reflection that judgment tests invite, which is why they are used to study implicit knowledge and automatic processing. Methods books by Nan Jiang and Aline Godfroid made them accessible to SLA researchers.",
+        "The inferences are indirect. A slowdown shows that something was harder, not exactly what or why, and results depend on careful design: matched sentences, enough items, and statistics that handle variation across people and items. A long-running debate asks whether adult learners process grammar in a shallower, less structure-driven way than native speakers, or simply more slowly. Eye-trackers are costly, though web-based reaction time tools have widened access."
+      ],
+      "example": "Nan Jiang used word-by-word self-paced reading to test Chinese-speaking learners of English on sentences such as 'The key to the cabinets were rusty.' Native readers slowed down when the verb did not agree in number with its subject. The learners generally did not, although they did slow down at other kinds of oddity in the sentences. Jiang read this as a sign that their knowledge of number marking was not yet part of their automatic processing during reading.",
+      "whyItMatters": "Much current SLA and bilingualism research happens in labs like these, and research talks often show reading-time graphs or eye-movement heat maps. Knowing the basic logic lets you follow those talks, describe a lab's work to prospective students, and explain why psycholinguistics courses involve programming and statistics.",
+      "sayIt": "Instead of asking learners what they know, these methods watch what they do in real time. A tiny slowdown at the right word can show that the brain noticed something the learner never mentions.",
+      "misconceptions": [
+        {
+          "myth": "Online methods means research done over the internet.",
+          "reality": "In psycholinguistics, online means measuring processing as it happens, during reading or listening. Offline measures, such as judgment tests or comprehension questions, collect a response after processing is complete."
+        }
+      ],
+      "terms": [
+        {
+          "term": "self-paced reading",
+          "def": "A task in which readers press a button to reveal each word or phrase in turn, so the time spent on every segment is recorded."
+        },
+        {
+          "term": "reaction time",
+          "def": "The time between a stimulus appearing and a participant's response, usually measured in milliseconds."
+        },
+        {
+          "term": "fixation",
+          "def": "In eye-tracking, a moment when the eyes rest on one point; longer or repeated fixations suggest more processing effort."
+        },
+        {
+          "term": "lexical decision",
+          "def": "A reaction time task in which participants judge as quickly as possible whether a string of letters is a real word."
+        }
+      ],
+      "people": [
+        "Nan Jiang",
+        "Aline Godfroid"
+      ],
+      "sources": [
+        {
+          "cite": "Just, M. A., Carpenter, P. A., & Woolley, J. D. (1982). Paradigms and processes in reading comprehension. Journal of Experimental Psychology: General, 111(2), 228–238.",
+          "year": 1982,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0096-3445.111.2.228"
+        },
+        {
+          "cite": "Jiang, N. (2004). Morphological insensitivity in second language processing. Applied Psycholinguistics, 25(4), 603–634.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0142716404001298"
+        },
+        {
+          "cite": "Jiang, N. (2012). Conducting reaction time research in second language studies. Routledge.",
+          "year": 2012,
+          "kind": "book"
+        },
+        {
+          "cite": "Godfroid, A. (2020). Eye tracking in second language acquisition and bilingualism: A research synthesis and methodological guide. Routledge.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "sla-elicitation-tasks"
+      ],
+      "related": [
+        "implicit-explicit-knowledge",
+        "bilingual-language-processing",
+        "working-memory-l2",
+        "introspective-methods"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "descriptive-statistics",
       "strand": "research",
       "title": "Descriptive Statistics",
@@ -697,6 +975,84 @@
       "confidence": "high"
     },
     {
+      "id": "correlation-regression-models",
+      "strand": "research",
+      "title": "Correlation, regression and mixed-effects models",
+      "tier": "extended",
+      "order": 14,
+      "gist": "Correlation describes how two variables move together, regression predicts an outcome from several factors at once, and mixed-effects models handle data grouped by person or item; none alone proves cause.",
+      "explain": [
+        "A correlation coefficient, written r, runs from −1 to +1 and shows how closely two measures rise and fall together, such as hours of reading and vocabulary size. Zero means no straight-line relationship. Regression goes further: it predicts an outcome, such as a proficiency score, from several predictors at once, and estimates each one's contribution while holding the others constant.",
+        "The standing caution is that correlation does not show cause. Students who read more may know more words because reading teaches vocabulary, because knowing words makes reading easier, or because motivated students do both. Regression can control for measured variables but not for ones nobody measured. Causal claims need experiments, or at least strong designs and careful reasoning.",
+        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values."
+      ],
+      "example": "Suppose a study of 150 university learners of Spanish finds that time spent watching Spanish-language television correlates moderately with listening scores. A regression adds motivation and years of study as predictors and finds that television time still predicts listening, but less strongly. That is useful, but it is not proof that television causes better listening: stronger listeners may simply enjoy watching more. A study that assigned viewing time would be needed to settle it.",
+      "whyItMatters": "Correlational findings fill news stories and program reports: students who study abroad earn higher scores, for instance. Asking what else might explain the link, and whether anyone controlled for it, is a basic research literacy skill. It also helps students see why statistics courses matter for graduate study.",
+      "sayIt": "When two things go together, it is tempting to say one causes the other. Often a third thing drives both. Regression can account for some of those, but only an experiment can really test cause.",
+      "misconceptions": [
+        {
+          "myth": "A strong correlation proves that one variable causes the other.",
+          "reality": "Correlation shows association. The cause could run the other way, or a third variable could drive both. Causal claims need experimental designs or careful arguments that rule out alternatives."
+        },
+        {
+          "myth": "Mixed-effects models are just a fancier name for ordinary regression.",
+          "reality": "They add random effects that account for repeated responses from the same participants and to the same items. Ignoring that grouping can make results look more certain than they are."
+        }
+      ],
+      "terms": [
+        {
+          "term": "correlation coefficient",
+          "def": "A number from −1 to +1 showing the strength and direction of a straight-line relationship between two variables."
+        },
+        {
+          "term": "predictor",
+          "def": "A variable used in regression to estimate an outcome, also called an independent variable."
+        },
+        {
+          "term": "random effect",
+          "def": "In a mixed-effects model, a term that lets each participant or item vary from the average, accounting for grouped data."
+        },
+        {
+          "term": "confounding variable",
+          "def": "An uncontrolled factor that influences both variables in a relationship, creating a misleading association."
+        }
+      ],
+      "people": [
+        "Jenifer Larson-Hall",
+        "Ian Cunnings",
+        "Luke Plonsky"
+      ],
+      "sources": [
+        {
+          "cite": "Baayen, R. H., Davidson, D. J., & Bates, D. M. (2008). Mixed-effects modeling with crossed random effects for subjects and items. Journal of Memory and Language, 59(4), 390–412.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.jml.2007.12.005"
+        },
+        {
+          "cite": "Cunnings, I. (2012). An overview of mixed-effects statistical models for second language researchers. Second Language Research, 28(3), 369–382.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0267658312443651"
+        },
+        {
+          "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.",
+          "year": 2016,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "effect-size-confidence-intervals"
+      ],
+      "related": [
+        "descriptive-statistics",
+        "null-hypothesis-significance-testing",
+        "individual-differences",
+        "psycholinguistic-online-methods"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "ethnography",
       "strand": "research",
       "title": "Ethnography",
@@ -779,6 +1135,453 @@
       "confidence": "high"
     },
     {
+      "id": "case-study-research",
+      "strand": "research",
+      "title": "Case study research",
+      "tier": "extended",
+      "order": 16,
+      "gist": "A case study examines one or a few learners, classrooms or programs in depth, usually over time, trading breadth for rich detail that can generate and challenge theories.",
+      "explain": [
+        "A case study looks closely at a bounded unit: one learner, a family, a classroom, a school program. Researchers gather many kinds of data, such as recordings, interviews, writing samples and field notes, often over months or years. The goal is to understand how and why things unfold in that case, in context, rather than to estimate an average across many people.",
+        "Some of the field's most influential ideas began this way. John Schumann's study of Alberto, an adult Spanish speaker whose English barely developed, fed the Acculturation Model. Richard Schmidt's study of Wes, a Japanese artist in Honolulu who became a confident communicator with little grammatical progress, helped lead to the Noticing Hypothesis. A single well-documented case can show that a widely assumed pattern does not always hold.",
+        "The usual objection is generalizability: what is true of one person may not be true of others. Patricia Duff, whose book is a standard guide, answers that case studies generalize to theory rather than to populations, and that their value depends on rigor: rich data, a clear description of the case, and attention to alternative explanations. Case studies are increasingly combined with larger studies."
+      ],
+      "example": "Schmidt followed Wes over a period of years, using recordings and conversations. Wes was sociable, motivated and willing to take risks, and by most social measures he was a successful communicator in English. Yet his grammar, including endings such as plural -s, changed very little. That mismatch challenged the idea that good attitudes and plenty of interaction are enough for accuracy, and it pushed Schmidt to think about the role of attention.",
+      "whyItMatters": "Case studies are a common choice for honors projects and MA theses because one researcher can carry them out. Knowing their strengths and limits helps you guide a student toward a well-bounded case and explain why a study of one learner can still be serious research that changes a field.",
+      "sayIt": "A case study goes deep instead of wide. One learner, followed carefully, can reveal things a survey of a thousand never would, and some of the most famous ideas in our field started that way.",
+      "misconceptions": [
+        {
+          "myth": "A study of only one or two learners is too small to count as real research.",
+          "reality": "Case studies aim at depth and theory, not population estimates. A single well-documented case can generate a hypothesis or show that a supposedly universal pattern has exceptions."
+        }
+      ],
+      "terms": [
+        {
+          "term": "bounded case",
+          "def": "The clearly defined person, group or program a case study focuses on, with limits set by the researcher."
+        },
+        {
+          "term": "analytic generalization",
+          "def": "Extending case study findings to a theory, rather than statistically to a larger population."
+        }
+      ],
+      "people": [
+        "Patricia Duff",
+        "Richard Schmidt",
+        "John Schumann"
+      ],
+      "sources": [
+        {
+          "cite": "Schumann, J. H. (1978). The pidginization process: A model for second language acquisition. Newbury House.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Schmidt, R. W. (1983). Interaction, acculturation, and the acquisition of communicative competence: A case study of an adult. In N. Wolfson & E. Judd (Eds.), Sociolinguistics and language acquisition. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Duff, P. A. (2008). Case study research in applied linguistics. Lawrence Erlbaum.",
+          "year": 2008,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "acculturation-model",
+        "ethnography",
+        "trustworthiness-triangulation-reflexivity"
+      ],
+      "hawaii": "Richard Schmidt, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, studied Wes, a Japanese artist living in Honolulu. The case became one of the best-known learner studies in the field and helped lead to the Noticing Hypothesis.",
+      "confidence": "medium"
+    },
+    {
+      "id": "interviews-narrative-inquiry",
+      "strand": "research",
+      "title": "Interviews and narrative inquiry",
+      "tier": "extended",
+      "order": 17,
+      "gist": "Interviews and life stories let researchers study experience, identity and belief through people's own accounts, but an interview is a conversation both sides shape, not a direct window onto facts.",
+      "explain": [
+        "Interviews are among the most common data sources in applied linguistics. A researcher might ask study abroad students about their friendships, or teachers about why they avoid students' first languages. Narrative inquiry goes further, treating the stories people tell about their lives, such as language learning histories, journals or autobiographies, as the core data, because stories show how people make sense of their experience over time.",
+        "Phil Benson, Gary Barkhuizen and Aneta Pavlenko helped establish narrative research in the field, showing how learner stories reveal identity, emotion and investment that tests miss. Pavlenko also cautioned that narratives are shaped by the language, audience and cultural conventions of the telling, so they need careful analysis, not just quotation.",
+        "Steven Talmy pushed this further. He distinguished interviews treated as a research instrument, which simply extract what people think, from interviews treated as social practice, where answers are co-constructed by interviewer and interviewee. On this view, what someone says depends on who is asking, how and why. Many researchers now analyze the interviewer's questions alongside the answers and report their own role, rather than presenting quotations as plain facts."
+      ],
+      "example": "A researcher interviews an international student about her English. Asked, 'Do you feel confident speaking in class?' she says, 'Yes, mostly.' Later, chatting about her roommate, she describes staying silent in seminars for months. The first answer was not a lie; it responded to a direct question from someone who might judge her. Reading the whole exchange as a conversation, rather than mining single quotations, gives a fuller and more honest picture.",
+      "whyItMatters": "Advisors hear life stories every day, and many student theses use interviews. Knowing that accounts are shaped by context helps you guide students to design better questions, report the interviewer's role, and read published interview studies critically. It also respects participants by taking their stories seriously as stories.",
+      "sayIt": "What people tell you is real data, but it is shaped by who is asking and why. Good interview research looks at the whole conversation, including the researcher's own questions.",
+      "misconceptions": [
+        {
+          "myth": "An interview simply records what a participant really thinks.",
+          "reality": "Answers are built in the moment, in response to a particular interviewer and question. They are valuable data about how people present and make sense of experience, but not a transparent record of inner states or past events."
+        }
+      ],
+      "terms": [
+        {
+          "term": "narrative inquiry",
+          "def": "Research that treats people's stories about their experiences, such as language learning histories, as the central data and unit of analysis."
+        },
+        {
+          "term": "co-construction",
+          "def": "The idea that meaning in an interview is produced jointly by interviewer and interviewee rather than simply transferred."
+        },
+        {
+          "term": "semi-structured interview",
+          "def": "An interview with prepared questions that the researcher can reorder, rephrase and follow up as the conversation develops."
+        }
+      ],
+      "people": [
+        "Gary Barkhuizen",
+        "Phil Benson",
+        "Aneta Pavlenko",
+        "Steven Talmy"
+      ],
+      "sources": [
+        {
+          "cite": "Pavlenko, A. (2007). Autobiographic narratives as data in applied linguistics. Applied Linguistics, 28(2), 163–188.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/amm008"
+        },
+        {
+          "cite": "Talmy, S. (2010). Qualitative interviews in applied linguistics: From research instrument to social practice. Annual Review of Applied Linguistics, 30, 128–148.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0267190510000085"
+        },
+        {
+          "cite": "Barkhuizen, G., Benson, P., & Chik, A. (2014). Narrative inquiry in language teaching and learning research. Routledge.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "identity-investment",
+        "qualitative-coding-thematic-analysis",
+        "trustworthiness-triangulation-reflexivity",
+        "conversation-discourse-analysis-methods"
+      ],
+      "hawaii": "Steven Talmy, whose argument that interviews are social practice rather than neutral instruments is widely cited, earned his PhD in Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis",
+      "strand": "research",
+      "title": "Qualitative Coding, Thematic Analysis and Grounded Theory",
+      "tier": "extended",
+      "order": 18,
+      "gist": "Qualitative researchers turn interviews and field notes into findings by labeling segments with codes, grouping codes into themes, and showing how those themes answer the research question.",
+      "explain": [
+        "Coding means attaching a short label, a code, to each meaningful stretch of data: a sentence in an interview, a moment in field notes. Codes can come from an existing framework (deductive coding) or emerge from reading the data closely (inductive coding). Similar codes are then grouped into broader categories or themes, and the researcher shows, with quotations, how each theme is supported.",
+        "Two traditions dominate. Thematic analysis, set out clearly by Virginia Braun and Victoria Clarke, is a flexible set of steps: get familiar with the data, code it, build and review themes, name them, and write up. Grounded theory, from Barney Glaser and Anselm Strauss, aims higher: to build a new theory from the data, collecting and analyzing in cycles and comparing each new case with earlier ones until no new categories appear.",
+        "Researchers disagree about checks. Some have a second person code part of the data and report agreement between coders, often as a statistic called Cohen's kappa. Others, including Braun and Clarke in their later reflexive thematic analysis, argue that themes are interpretations, so agreement scores do not fit the approach; they ask instead for transparent reasoning and reflection on the researcher's role. Kathy Charmaz's constructivist grounded theory likewise treats the analyst as part of what is found."
+      ],
+      "example": "A researcher interviews twelve international students about speaking up in seminars. Reading the transcripts, she tags passages with codes such as 'fear of accent judgment', 'waiting for a pause' and 'professor invites me by name'. Grouping these, she builds a theme she calls 'participation depends on openings others create'. Her write-up defines the theme, quotes three students, and discusses the two who did not fit.",
+      "whyItMatters": "Many theses and capstone projects rely on interviews, and students often think analysis means picking good quotes. Knowing the steps lets you tell a student what 'I did thematic analysis' should involve, and helps you read a faculty member's qualitative study with real questions in mind.",
+      "sayIt": "Qualitative analysis is not just collecting good quotes. You label what is going on in each part of the data, group those labels into themes, and then show the reader exactly how you got there.",
+      "misconceptions": [
+        {
+          "myth": "Themes emerge from the data on their own if you read it carefully enough.",
+          "reality": "Themes are built by the researcher, whose choices are shaped by the research question and their own perspective. Good studies say how those choices were made instead of implying the data spoke for itself."
+        },
+        {
+          "myth": "Qualitative coding is subjective, so it cannot be done rigorously.",
+          "reality": "Rigor comes from systematic procedures, a clear record of decisions, rich evidence for each claim and honest reflection on the researcher's role, sometimes supported by a second coder."
+        }
+      ],
+      "terms": [
+        {
+          "term": "code",
+          "def": "A short label attached to a segment of qualitative data that captures what that segment is about."
+        },
+        {
+          "term": "theme",
+          "def": "A broader pattern of meaning across the data, built by grouping related codes."
+        },
+        {
+          "term": "theoretical saturation",
+          "def": "In grounded theory, the point at which new data stop producing new categories or insights."
+        },
+        {
+          "term": "intercoder agreement",
+          "def": "The extent to which two or more people assign the same codes to the same data, often reported as Cohen's kappa."
+        }
+      ],
+      "people": [
+        "Virginia Braun",
+        "Victoria Clarke",
+        "Barney Glaser",
+        "Anselm Strauss",
+        "Kathy Charmaz"
+      ],
+      "sources": [
+        {
+          "cite": "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1191/1478088706qp063oa"
+        },
+        {
+          "cite": "Braun, V., & Clarke, V. (2019). Reflecting on reflexive thematic analysis. Qualitative Research in Sport, Exercise and Health, 11(4), 589–597.",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/2159676x.2019.1628806"
+        },
+        {
+          "cite": "Glaser, B. G., & Strauss, A. L. (1967). The discovery of grounded theory: Strategies for qualitative research. Aldine.",
+          "year": 1967,
+          "kind": "book"
+        },
+        {
+          "cite": "Charmaz, K. (2006). Constructing grounded theory: A practical guide through qualitative analysis. Sage.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "interviews-narrative-inquiry"
+      ],
+      "related": [
+        "trustworthiness-triangulation-reflexivity",
+        "ethnography",
+        "case-study-research",
+        "mixed-methods-research"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "conversation-discourse-analysis-methods",
+      "strand": "research",
+      "title": "Conversation Analysis and Discourse Analysis as Research Methods",
+      "tier": "extended",
+      "order": 19,
+      "gist": "Conversation analysis studies recorded talk turn by turn to show how interaction is organized; discourse analysis examines talk and text to show how language builds identities and power.",
+      "explain": [
+        "Both approaches treat language itself as the data. Conversation analysis (CA), begun by Harvey Sacks, Emanuel Schegloff and Gail Jefferson, works from audio or video recordings of naturally occurring talk, transcribed in fine detail: timed pauses, overlaps, stretched sounds. The analyst asks how participants take turns, build sequences such as question and answer, and repair trouble, using only what the participants themselves display to each other.",
+        "Discourse analysis is a broader family. Some versions study how texts hang together or how genres work. Critical discourse analysis, associated with Norman Fairclough, links language choices to social structure, asking, for example, how a policy document frames immigrants or whose voices a news story quotes. Here the analyst brings in social theory and context that CA would usually leave out.",
+        "In Second Language Studies, CA has been used to show how learners and teachers manage interaction and to describe interactional competence, the ability to take part in talk with others; Gabriele Kasper is among the researchers who brought CA into the field. The two approaches are often in tension: CA researchers warn against reading identities or power into talk unless participants orient to them, while critical analysts reply that power often works precisely where nobody names it."
+      ],
+      "example": "A CA study of a speaking test transcribes a moment where the examiner asks a question, the candidate pauses for over a second, and the examiner rephrases before the candidate answers. The analyst shows that the pause was treated as a sign of trouble and that the rephrasing changed what the candidate was being tested on. A critical discourse analyst might instead examine how the test's instructions position candidates as deficient.",
+      "whyItMatters": "Students meet these methods in linguistics and Second Language Studies courses and often confuse the two. Knowing the difference helps you match a student's interest (how classroom talk works, or how language shapes inequality) to the right course and faculty, and explains why transcripts in these studies look so unusual.",
+      "sayIt": "Both methods study real talk or text closely. Conversation analysis asks how people build an interaction moment by moment. Discourse analysis, especially the critical kind, asks how language builds identities and power.",
+      "misconceptions": [
+        {
+          "myth": "Conversation analysis means transcribing conversations and summarizing what people talked about.",
+          "reality": "CA is about how talk is organized, not its topic. Analysts study the timing of turns, pauses, overlaps and repairs, and make claims based on what participants show each other in their next turns."
+        }
+      ],
+      "terms": [
+        {
+          "term": "adjacency pair",
+          "def": "Two linked turns by different speakers, such as a question and its answer or an invitation and its acceptance."
+        },
+        {
+          "term": "repair",
+          "def": "The ways speakers fix problems of speaking, hearing or understanding during talk."
+        },
+        {
+          "term": "critical discourse analysis",
+          "def": "An approach that links features of talk and text to power, ideology and social structure."
+        }
+      ],
+      "people": [
+        "Harvey Sacks",
+        "Emanuel Schegloff",
+        "Gail Jefferson",
+        "Gabriele Kasper",
+        "Norman Fairclough"
+      ],
+      "sources": [
+        {
+          "cite": "Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). A simplest systematics for the organization of turn-taking for conversation. Language, 50(4), 696–735.",
+          "year": 1974,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/412243"
+        },
+        {
+          "cite": "Fairclough, N. (1989). Language and power. Longman.",
+          "year": 1989,
+          "kind": "book"
+        },
+        {
+          "cite": "Hutchby, I., & Wooffitt, R. (1998). Conversation analysis: Principles, practices and applications. Polity Press.",
+          "year": 1998,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "conversation-analysis-turn-taking",
+        "ca-sla-interactional-competence",
+        "critical-applied-linguistics",
+        "classroom-interaction-irf"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, made conversation analysis of social interaction a central focus of her research, after early work on verbal protocols and speech act pragmatics.",
+      "confidence": "high"
+    },
+    {
+      "id": "introspective-methods",
+      "strand": "research",
+      "title": "Introspective Methods: Think-Aloud and Stimulated Recall",
+      "tier": "extended",
+      "order": 20,
+      "gist": "Introspective methods try to capture learners' thinking by having them voice their thoughts during a task or recall them afterward, accepting that reporting can change or distort that thinking.",
+      "explain": [
+        "Researchers often want to know what learners attend to, not just what they produce. In a think-aloud, the learner says whatever comes to mind while doing a task, such as reading a text or writing an essay. In stimulated recall, the learner does the task first, then watches a video or reads a transcript of it and explains what they were thinking at each point.",
+        "The method rests on the work of K. Anders Ericsson and Herbert Simon, who argued that verbal reports are valid data if people simply voice what is already in their working memory, rather than explaining or justifying it. Susan Gass and Alison Mackey adapted stimulated recall for second language research, for example to ask learners whether they noticed a partner's or teacher's correction.",
+        "The main worry is reactivity: speaking while working may slow the task or change the thinking itself. The other is veridicality, whether reports are accurate; in stimulated recall memory fades, and learners may say what sounds sensible now. A meta-analysis by Melissa Bowles found mixed results: thinking aloud sometimes slowed learners down, and whether it changed performance seemed to depend on the task and on the kind of report requested."
+      ],
+      "example": "After a pair of learners complete a map task, a researcher plays the video back the same day. At the moment the partner recast 'goed' as 'went', she pauses it and asks, 'What were you thinking here?' One learner says, 'I thought she just agreed with me.' That answer suggests the recast was not noticed as a correction, which the recording alone could not show.",
+      "whyItMatters": "Students designing research on noticing, reading or writing often want to ask learners what they think, and introspective methods are the disciplined way to do it. Knowing the risks helps you point students to the right methods course and to faculty who can guide them.",
+      "sayIt": "These methods ask learners to tell us what they were thinking, either while they work or right afterward with a recording. It is a window into the mind, but a slightly warped one, so researchers design carefully.",
+      "misconceptions": [
+        {
+          "myth": "If you ask learners why they did something, their explanations show exactly what was in their heads.",
+          "reality": "People often reconstruct reasons after the fact. Valid verbal reports stick to what the person was attending to, gathered as soon as possible, with neutral prompts that do not suggest an answer."
+        }
+      ],
+      "terms": [
+        {
+          "term": "think-aloud protocol",
+          "def": "A record of a person saying their thoughts out loud while doing a task."
+        },
+        {
+          "term": "stimulated recall",
+          "def": "Asking a person to report their earlier thoughts while reviewing a recording or transcript of the task."
+        },
+        {
+          "term": "reactivity",
+          "def": "The risk that the act of reporting changes the thinking or performance being studied."
+        },
+        {
+          "term": "veridicality",
+          "def": "Whether a verbal report accurately reflects what the person was actually thinking."
+        }
+      ],
+      "people": [
+        "K. Anders Ericsson",
+        "Herbert Simon",
+        "Susan Gass",
+        "Alison Mackey",
+        "Melissa Bowles"
+      ],
+      "sources": [
+        {
+          "cite": "Ericsson, K. A., & Simon, H. A. (1993). Protocol analysis: Verbal reports as data (Rev. ed.). MIT Press.",
+          "year": 1993,
+          "kind": "book",
+          "url": "https://doi.org/10.7551/mitpress/5657.001.0001"
+        },
+        {
+          "cite": "Gass, S. M., & Mackey, A. (2000). Stimulated recall methodology in second language research. Lawrence Erlbaum.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Bowles, M. A. (2010). The think-aloud controversy in second language research. Routledge.",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203856338"
+        }
+      ],
+      "prereqs": [
+        "sla-elicitation-tasks"
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "psycholinguistic-online-methods",
+        "oral-corrective-feedback",
+        "interviews-narrative-inquiry"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, did early work on verbal protocols, the reports at the heart of these methods, before turning to conversation analysis.",
+      "confidence": "high"
+    },
+    {
+      "id": "classroom-observation-research",
+      "strand": "research",
+      "title": "Classroom Observation and Classroom-Centered Research",
+      "tier": "extended",
+      "order": 21,
+      "gist": "Classroom-centered research studies what really happens in language lessons, such as teacher talk, questions, feedback and who gets to speak, through systematic observation, coding schemes and transcripts.",
+      "explain": [
+        "Early research compared teaching methods by test scores alone, and the results were often inconclusive. Michael Long described the classroom as a 'black box': studies measured what went in and what came out but not what happened inside. Classroom-centered research opened the box, recording lessons and describing teacher talk, questions, corrective feedback, wait time and student participation.",
+        "Two tools dominate. Structured observation schemes give observers fixed categories to tally, such as the COLT scheme developed by Nina Spada and colleagues, which records whether activity focuses on meaning or form and who controls the talk. Transcript-based analysis instead works from recordings to capture detail no checklist can. Craig Chaudron's 1988 book synthesized this research and set standards for doing it well.",
+        "The limits are well known. An observer's presence can change the lesson; categories capture only what they were designed to see; and describing classroom patterns does not prove those patterns cause learning. Dick Allwright pushed the field to treat teachers as researchers of their own classrooms, which led toward exploratory practice and action research."
+      ],
+      "example": "An observer visits a university Japanese class with a coding sheet. Every minute she marks whether the class is focused on meaning or on form and whether the teacher or students are speaking. After ten lessons the tallies show the teacher speaks about two thirds of the time, mostly asking display questions she already knows the answers to. The finding gives the teacher something concrete to change.",
+      "whyItMatters": "Classroom research connects directly to the teaching careers many students want. It explains what a practicum observation is looking for and gives you language to describe good classroom practice to students, employers and new instructors.",
+      "sayIt": "Instead of guessing what makes a class work, researchers watch and record real lessons and count things like who talks, what questions get asked, and how errors are handled. It turns teaching into something you can study.",
+      "misconceptions": [
+        {
+          "myth": "Observation studies can tell us which teaching techniques cause better learning.",
+          "reality": "Observation describes what happens. Linking a classroom pattern to learning needs outcome measures and ideally a comparison design; observation is often the first step that shows experimenters what is worth testing."
+        }
+      ],
+      "terms": [
+        {
+          "term": "observation scheme",
+          "def": "A set of fixed categories an observer uses to code classroom events in a consistent way."
+        },
+        {
+          "term": "display question",
+          "def": "A question to which the teacher already knows the answer, asked to check or display knowledge."
+        },
+        {
+          "term": "wait time",
+          "def": "The pause a teacher allows after asking a question before calling on someone or answering it."
+        },
+        {
+          "term": "observer effect",
+          "def": "The change in people's behavior caused by knowing they are being observed or recorded."
+        }
+      ],
+      "people": [
+        "Craig Chaudron",
+        "Nina Spada",
+        "Dick Allwright",
+        "Michael Long"
+      ],
+      "sources": [
+        {
+          "cite": "Long, M. H. (1980). Inside the 'black box': Methodological issues in classroom research on language learning. Language Learning, 30(1), 1–42.",
+          "year": 1980,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-1770.1980.tb00149.x"
+        },
+        {
+          "cite": "Chaudron, C. (1988). Second language classrooms: Research on teaching and learning. Cambridge University Press.",
+          "year": 1988,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139524469"
+        },
+        {
+          "cite": "Allwright, D., & Bailey, K. M. (1991). Focus on the language classroom: An introduction to classroom research for language teachers. Cambridge University Press.",
+          "year": 1991,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "research-paradigms"
+      ],
+      "related": [
+        "classroom-interaction-irf",
+        "oral-corrective-feedback",
+        "action-research",
+        "ethnography"
+      ],
+      "hawaii": "Craig Chaudron joined the University of Hawaiʻi at Mānoa in 1983 and later chaired the department. His Second Language Classrooms: Research on Teaching and Learning (1988) won the MLA Mildenberger Prize and became a standard synthesis of classroom research.",
+      "confidence": "high"
+    },
+    {
       "id": "trustworthiness-triangulation-reflexivity",
       "strand": "research",
       "title": "Trustworthiness in Qualitative Research",
@@ -857,6 +1660,90 @@
         "case-study-research",
         "decolonizing-community-based-research"
       ],
+      "confidence": "high"
+    },
+    {
+      "id": "mixed-methods-research",
+      "strand": "research",
+      "title": "Mixed Methods Research",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Mixed methods research deliberately combines quantitative and qualitative data in one study and integrates them, so each kind answers questions the other cannot.",
+      "explain": [
+        "Numbers show how much and how often; interviews and observations show how and why. A mixed methods study collects both on purpose and brings them together. John Creswell and Vicki Plano Clark describe widely used designs: convergent (both at once, then compared), explanatory sequential (numbers first, then interviews to explain them) and exploratory sequential (qualitative work first, then a measure built from it).",
+        "Integration is the test. A study that reports a survey in one chapter and interviews in another, never connecting them, is two studies side by side. Good integration shows in how participants are chosen for the second phase, how one strand shapes the other's instruments, or how findings are compared directly and disagreements between them are explained.",
+        "An older debate held that the two traditions rest on incompatible beliefs about knowledge, so mixing them is incoherent. Most mixed methods researchers now take a pragmatic view: choose methods that fit the question. Critics still warn that the qualitative strand is often thin and decorative. In applied linguistics, methods books by Zoltán Dörnyei and James Dean Brown brought mixed methods to a wide audience."
+      ],
+      "example": "A study of a new extensive reading program first compares reading speed gains across classes. One class improves far less than the others. The researchers then interview its students and learn that the class met right after a demanding exam course and students used reading time to study for it. The numbers found the puzzle, the interviews explained it, and the program changed its schedule.",
+      "whyItMatters": "Program evaluation and many graduate projects use mixed methods, often without doing it well. Knowing what integration looks like helps you ask a student a useful question about their design and helps you understand the evidence departments collect when they review programs.",
+      "sayIt": "Mixed methods means using numbers and stories together in one study, and making them talk to each other. If the survey and the interviews never meet, it is really two studies stapled together.",
+      "misconceptions": [
+        {
+          "myth": "Adding a few open-ended survey questions makes a study mixed methods.",
+          "reality": "Mixed methods needs a planned qualitative strand with its own analysis and, above all, deliberate integration with the quantitative results. A handful of comments quoted for color does not do that."
+        },
+        {
+          "myth": "Quantitative and qualitative research cannot be combined because they rest on opposite worldviews.",
+          "reality": "That incompatibility argument was influential, but most mixed methods researchers now hold a pragmatic position: the research question decides the methods. Researchers should still be clear about the assumptions behind each strand."
+        }
+      ],
+      "terms": [
+        {
+          "term": "convergent design",
+          "def": "Quantitative and qualitative data are collected in the same phase, analyzed separately, then compared."
+        },
+        {
+          "term": "explanatory sequential design",
+          "def": "A quantitative phase comes first, and a qualitative phase follows to explain its results."
+        },
+        {
+          "term": "exploratory sequential design",
+          "def": "A qualitative phase comes first, and its findings are used to build or test a quantitative measure."
+        },
+        {
+          "term": "integration",
+          "def": "The deliberate point where quantitative and qualitative strands are connected, shaping each other or the final interpretation."
+        }
+      ],
+      "people": [
+        "John Creswell",
+        "Vicki Plano Clark",
+        "Zoltán Dörnyei",
+        "James Dean Brown"
+      ],
+      "sources": [
+        {
+          "cite": "Johnson, R. B., & Onwuegbuzie, A. J. (2004). Mixed methods research: A research paradigm whose time has come. Educational Researcher, 33(7), 14–26.",
+          "year": 2004,
+          "kind": "article"
+        },
+        {
+          "cite": "Creswell, J. W., & Plano Clark, V. L. (2011). Designing and conducting mixed methods research (2nd ed.). Sage.",
+          "year": 2011,
+          "kind": "book"
+        },
+        {
+          "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.",
+          "year": 2007,
+          "kind": "book"
+        },
+        {
+          "cite": "Brown, J. D. (2014). Mixed methods research for TESOL. Edinburgh University Press.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "experimental-quasi-experimental-design",
+        "trustworthiness-triangulation-reflexivity"
+      ],
+      "related": [
+        "research-paradigms",
+        "program-evaluation",
+        "survey-questionnaire-research",
+        "qualitative-coding-thematic-analysis"
+      ],
+      "hawaii": "James Dean Brown, professor emeritus in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for work on quantitative and mixed methods research alongside language testing, curriculum development and program evaluation.",
       "confidence": "high"
     },
     {
@@ -1015,6 +1902,77 @@
       "confidence": "high"
     },
     {
+      "id": "decolonizing-community-based-research",
+      "strand": "research",
+      "title": "Decolonizing and Community-Based Research",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Decolonizing and community-based approaches insist that research with Indigenous and minoritized communities be done with and for them, respecting their knowledge, protocols and control over their data.",
+      "explain": [
+        "For much of its history, research on Indigenous peoples was done to them: outsiders collected stories, recordings and samples, published them elsewhere, and communities saw little benefit. Linda Tuhiwai Smith, a Māori scholar from Aotearoa New Zealand, showed in Decolonizing Methodologies why the word research itself carries painful memories for many Indigenous communities, and argued for research grounded in Indigenous values and priorities.",
+        "In practice, communities help set the questions, share in designing and carrying out the work, and decide how results and recordings are used and stored. Kaupapa Māori research, community-based participatory research and Indigenous data sovereignty frameworks put this into operation. University ethics review is necessary but not enough; the community's own protocols and consent processes count too.",
+        "For language research the stakes are concrete: recordings of elders, dictionaries and archives of endangered languages. Documentation work has shifted from outside linguists collecting data toward partnerships in which communities own the materials. A live debate concerns neutrality. Some researchers worry that advocacy compromises objectivity; decolonizing scholars reply that no research is neutral and that accountability to the community is itself a form of rigor."
+      ],
+      "example": "A graduate student hopes to record conversations among fluent elders of an Indigenous language. Instead of arriving with a finished design, she meets a community language committee first. They ask that the recordings stay in a community archive with access rules they set, that a fluent speaker co-lead the sessions, and that findings be shared in the language before any journal article appears. The project takes longer and becomes more useful.",
+      "whyItMatters": "Students drawn to Hawaiian, Pacific or heritage language work will meet these expectations immediately. Knowing them helps you advise students to build relationships early, take ethics and Indigenous studies courses, and understand why some projects need community approval as well as university review.",
+      "sayIt": "If you want to research a community's language, start by asking what the community wants and needs. Good research here is done with people, not on them, and they get a real say in what happens to their words.",
+      "misconceptions": [
+        {
+          "myth": "Once the university ethics board approves a project, the researcher has met all ethical obligations to the community.",
+          "reality": "University review mainly protects individual participants. Many Indigenous communities also have their own protocols for consent, access and ownership, and decolonizing approaches treat those as binding, not optional."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Indigenous data sovereignty",
+          "def": "The right of Indigenous peoples to govern how data about them, their lands and their languages are collected, stored and used."
+        },
+        {
+          "term": "community-based participatory research",
+          "def": "Research in which community members are equal partners in setting questions, collecting and interpreting data, and using the results."
+        },
+        {
+          "term": "Kaupapa Māori research",
+          "def": "Research grounded in Māori philosophy, values and practices, done by and for Māori."
+        }
+      ],
+      "people": [
+        "Linda Tuhiwai Smith",
+        "Shawn Wilson",
+        "Manulani Aluli Meyer"
+      ],
+      "sources": [
+        {
+          "cite": "Smith, L. T. (1999). Decolonizing methodologies: Research and indigenous peoples. Zed Books.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Wilson, S. (2008). Research is ceremony: Indigenous research methods. Fernwood Publishing.",
+          "year": 2008,
+          "kind": "book"
+        },
+        {
+          "cite": "Meyer, M. A. (2001). Our own liberation: Reflections on Hawaiian epistemology. The Contemporary Pacific, 13(1), 124–148.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1353/cp.2001.0024"
+        }
+      ],
+      "prereqs": [
+        "research-ethics",
+        "trustworthiness-triangulation-reflexivity"
+      ],
+      "related": [
+        "decolonial-southern-perspectives",
+        "language-documentation-conservation",
+        "hawaiian-language-revitalization",
+        "indigenous-language-rights-policy"
+      ],
+      "hawaii": "Native Hawaiian scholar Manulani Aluli Meyer has written about Hawaiian epistemology, ways of knowing rooted in place, relationships and experience, and what it means for how knowledge is sought and taught. Her work is useful reading for students planning research with Hawaiian communities.",
+      "confidence": "high"
+    },
+    {
       "id": "research-synthesis-meta-analysis",
       "strand": "research",
       "title": "Research Synthesis and Meta-Analysis",
@@ -1094,6 +2052,79 @@
         "oral-corrective-feedback"
       ],
       "hawaii": "John Norris and Lourdes Ortega both earned their PhDs in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Their 2000 synthesis is widely credited with making meta-analysis a standard tool in the field.",
+      "confidence": "high"
+    },
+    {
+      "id": "replication-open-science",
+      "strand": "research",
+      "title": "Replication and Open Science",
+      "tier": "extended",
+      "order": 28,
+      "gist": "Open science aims to make research more trustworthy by repeating studies, sharing materials and data, preregistering plans and publishing results whatever they turn out to be.",
+      "explain": [
+        "A single study, however careful, can be wrong by chance or because of choices hidden in the analysis. Replication means repeating a study to see whether the result holds. A close replication changes as little as possible; a conceptual replication tests the same idea with different materials or learners. Graeme Porte, Emma Marsden and others have shown that replications have been rare in second language research.",
+        "Open science practices make replication possible and errors easier to find. Researchers share instruments and data in repositories such as IRIS, a free collection of materials for second language research. They preregister hypotheses and analysis plans before collecting data. In a registered report, a journal reviews and accepts the plan before results exist, so a study is not rejected just because it found nothing.",
+        "The movement grew out of a wider replication crisis in psychology and has been championed in applied linguistics by Luke Plonsky, Emma Marsden and others. Debate remains. Some argue that learning in particular classrooms and communities cannot be rerun like a lab experiment, and that sharing data can conflict with participants' privacy or community ownership. Supporters answer that openness can be adapted to context rather than abandoned."
+      ],
+      "example": "A well-known study finds that a type of feedback strongly helps learners' accuracy. A team downloads the original materials from IRIS, preregisters its plan, and runs the same study with learners in another country. The effect appears again but is much smaller. Neither study is simply wrong; together they give a more honest estimate, and a later meta-analysis can include both.",
+      "whyItMatters": "Students will hear faculty talk about preregistration, IRIS and registered reports, and graduate programs increasingly expect these skills. A replication is also a realistic, respected first research project for a student who is not sure where to start.",
+      "sayIt": "One study is a starting point, not a final answer. Open science means showing your materials and plans so others can check and repeat your work, and a replication is a great first project.",
+      "misconceptions": [
+        {
+          "myth": "A replication that fails to find the original effect proves the first study was fraudulent or badly done.",
+          "reality": "Results vary with samples, settings and chance. A failed replication is evidence to weigh, often pointing to a smaller effect or to conditions under which it holds, not an accusation."
+        },
+        {
+          "myth": "Replication studies are unoriginal and not worth publishing.",
+          "reality": "Applied linguistics journals increasingly invite replications, and well-designed ones are valued because a field's knowledge depends on results that hold up."
+        }
+      ],
+      "terms": [
+        {
+          "term": "close replication",
+          "def": "Repeating a study with as few changes as possible, usually one deliberate change such as a new population."
+        },
+        {
+          "term": "conceptual replication",
+          "def": "Testing the same underlying idea with different materials, tasks or measures."
+        },
+        {
+          "term": "preregistration",
+          "def": "Publicly recording hypotheses and analysis plans before collecting or analyzing data."
+        },
+        {
+          "term": "registered report",
+          "def": "A publication format in which a journal reviews and accepts a study's plan before the results are known."
+        }
+      ],
+      "people": [
+        "Emma Marsden",
+        "Graeme Porte",
+        "Luke Plonsky"
+      ],
+      "sources": [
+        {
+          "cite": "Porte, G. (Ed.). (2012). Replication research in applied linguistics. Cambridge University Press.",
+          "year": 2012,
+          "kind": "book"
+        },
+        {
+          "cite": "Marsden, E., Morgan-Short, K., Thompson, S., & Abugaber, D. (2018). Replication in second language research: Narrative and systematic reviews and recommendations for the field. Language Learning, 68(2), 321–391.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12286"
+        }
+      ],
+      "prereqs": [
+        "null-hypothesis-significance-testing",
+        "research-synthesis-meta-analysis"
+      ],
+      "related": [
+        "effect-size-confidence-intervals",
+        "sampling-generalizability",
+        "research-ethics",
+        "decolonizing-community-based-research"
+      ],
       "confidence": "high"
     }
   ],
@@ -1508,6 +2539,239 @@
       "why": "If the groups were unequal from the start, the treatment may not be what caused the difference. That is a selection threat. The other three limit how far the result reaches, which is external validity."
     },
     {
+      "id": "cross-sectional-longitudinal-designs--1",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A department finds that its seniors write more complex English sentences than its first-year students and concludes that the program builds writing complexity. What would a methodologist point out about this design?",
+      "answer": "It is cross-sectional, so development is inferred from a group difference. Seniors may differ from first-years in other ways: weaker students may have left, admissions may have changed, or seniors may have taken different courses. Following the same students over four years would show growth more directly.",
+      "points": [
+        "This compares different people at one moment",
+        "Group differences can come from things other than the program",
+        "Students who drop out can make later groups look stronger",
+        "A longitudinal design would track the same students"
+      ]
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--2",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher has one semester and wants to see whether individual learners' fluency grows smoothly or in jumps and setbacks. Which design fits best?",
+      "choices": [
+        "Test 200 learners at five proficiency levels once each",
+        "Record the same small group of learners every week",
+        "Survey teachers about how fluency usually develops",
+        "Pool the published averages from earlier studies"
+      ],
+      "answer": 1,
+      "why": "Only repeated observation of the same people can show an individual path with jumps and setbacks. A large one-time sample shows group averages by level, a survey gives perceptions, and pooling earlier averages smooths individual variation away."
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--3",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Cross-sectional designs are far more common in SLA research than longitudinal ones.",
+      "answer": true,
+      "why": "Snapshots are quicker and cheaper, so they dominate. That imbalance is exactly why reviewers such as Ortega and Iberri-Shea called for more longitudinal work."
+    },
+    {
+      "id": "cross-sectional-longitudinal-designs--4",
+      "concept": "cross-sectional-longitudinal-designs",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The loss of participants over the course of a longitudinal study is called ___.",
+      "answers": [
+        "attrition",
+        "participant attrition",
+        "dropout",
+        "drop-out"
+      ],
+      "why": "Attrition matters because the people who leave often differ from those who stay, for example by being less motivated, which can make the remaining group look better than the original one."
+    },
+    {
+      "id": "survey-questionnaire-research--1",
+      "concept": "survey-questionnaire-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An exit survey shows that almost all graduates who replied were satisfied with advising, but only 40 of 300 graduates replied. What would you want to know before quoting that result?",
+      "answer": "The response rate is low, so the 40 who answered may be the most satisfied or most engaged graduates. You would also want to see the exact wording of the item, whether it was leading or double-barreled, and whether satisfaction was measured by one item or several.",
+      "points": [
+        "A low response rate threatens representativeness",
+        "Item wording can push answers",
+        "One item is a weak measure of a construct",
+        "Self-report shows perception, not behavior"
+      ]
+    },
+    {
+      "id": "survey-questionnaire-research--2",
+      "concept": "survey-questionnaire-research",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which questionnaire item has the most serious design problem?",
+      "choices": [
+        "'I feel nervous when I speak English in class.'",
+        "'I enjoy and benefit from group work in class.'",
+        "'I use English outside class at least weekly.'",
+        "'I would like to live in an English-speaking country.'"
+      ],
+      "answer": 1,
+      "why": "The second item is double-barreled: a student could enjoy group work without benefiting from it, or the reverse, so one rating cannot be read. The others each ask about one thing, which is the first rule of item writing."
+    },
+    {
+      "id": "survey-questionnaire-research--3",
+      "concept": "survey-questionnaire-research",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A high Cronbach's alpha shows that a questionnaire measures what it claims to measure.",
+      "answer": false,
+      "why": "Alpha shows only that the items hang together. A set of items can be very consistent and still measure the wrong thing, which is a question of validity, not internal consistency."
+    },
+    {
+      "id": "survey-questionnaire-research--4",
+      "concept": "survey-questionnaire-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher translates an English motivation questionnaire into Vietnamese and plans to send it to 500 students next week. What is the most important missing step?",
+      "choices": [
+        "Piloting the translated version with a small group and revising it",
+        "Adding more items so that the alpha value is likely to rise",
+        "Switching from a five-point to a seven-point rating scale",
+        "Offering a prize to every student who completes the survey"
+      ],
+      "answer": 0,
+      "why": "A pilot catches confusing wording, translation problems and items that do not work before they spoil the main data. Adding items or changing scale length are minor choices, and incentives help the response rate but cannot fix bad items."
+    },
+    {
+      "id": "sla-elicitation-tasks--1",
+      "concept": "sla-elicitation-tasks",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A learner scores near-perfectly on an untimed written grammar judgment test but makes many errors with the same structures in a timed oral task. Explain how both results can be accurate.",
+      "answer": "The untimed judgment lets the learner reflect and apply rules they can state, so it draws heavily on explicit knowledge. The timed oral task leaves no time for that, so it shows implicit, automatic knowledge. The learner knows the rules explicitly but has not yet made them automatic.",
+      "points": [
+        "Untimed tasks invite explicit, rule-based knowledge",
+        "Time pressure pushes learners toward implicit knowledge",
+        "Different tasks measure different kinds of knowledge",
+        "Neither score alone shows what the learner knows"
+      ]
+    },
+    {
+      "id": "sla-elicitation-tasks--2",
+      "concept": "sla-elicitation-tasks",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each elicitation task to what the learner does.",
+      "pairs": [
+        [
+          "Grammaticality judgment test",
+          "Decides whether sentences are acceptable"
+        ],
+        [
+          "Elicited imitation",
+          "Hears a sentence and repeats it"
+        ],
+        [
+          "Discourse completion task",
+          "Writes what they would say in a described situation"
+        ]
+      ],
+      "why": "Judgments test recognition, imitation tests reconstruction under time pressure, and discourse completion asks for a self-produced response, usually to study speech acts."
+    },
+    {
+      "id": "sla-elicitation-tasks--3",
+      "concept": "sla-elicitation-tasks",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Elicited imitation mainly tests how well learners can memorize and repeat sounds.",
+      "answer": false,
+      "why": "When sentences are too long to hold as sounds alone, learners must rebuild them through their own grammar. That is why errors in repetition reveal grammatical knowledge rather than memory alone."
+    },
+    {
+      "id": "sla-elicitation-tasks--4",
+      "concept": "sla-elicitation-tasks",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher wants to know how Japanese learners of English actually refuse invitations from friends in everyday life, and plans to use a discourse completion task. What is the strongest objection?",
+      "choices": [
+        "It can only be used with advanced learners who write fluently",
+        "It measures implicit knowledge rather than pragmatic knowledge",
+        "It captures what people think they would say, not real talk",
+        "It cannot be scored, so groups cannot be compared at all"
+      ],
+      "answer": 2,
+      "why": "Discourse completion tasks are efficient and comparable, but responses are imagined and written, often shorter and more formulaic than real refusals. Recordings of natural or role-played talk would come closer. The other choices are not real limits of the method."
+    },
+    {
+      "id": "sla-elicitation-tasks--5",
+      "concept": "sla-elicitation-tasks",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Rod Ellis argued that tasks done under time pressure and with a focus on meaning are more likely to tap ___ knowledge.",
+      "answers": [
+        "implicit"
+      ],
+      "why": "With no time to consult rules, learners fall back on what they know automatically. Untimed, form-focused tasks invite explicit knowledge instead."
+    },
+    {
+      "id": "psycholinguistic-online-methods--1",
+      "concept": "psycholinguistic-online-methods",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why might a researcher studying implicit grammatical knowledge prefer self-paced reading to an untimed grammaticality judgment test?",
+      "answer": "Self-paced reading measures processing as it happens. A slowdown at an error shows sensitivity without asking learners to reflect, whereas an untimed judgment lets them consult rules they have studied, which taps explicit knowledge.",
+      "points": [
+        "Online measures capture processing in real time",
+        "Delays signal that something was registered or difficult",
+        "Untimed judgments invite rule-based reflection",
+        "Learners need not be aware of what the measure detects"
+      ]
+    },
+    {
+      "id": "psycholinguistic-online-methods--2",
+      "concept": "psycholinguistic-online-methods",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "In a self-paced reading study, readers spend much longer on 'were' in 'The key to the cabinets were rusty' than on 'was' in the correct version. What is the most reasonable inference?",
+      "choices": [
+        "Readers registered the agreement mismatch at that point",
+        "Readers could consciously state the agreement rule",
+        "The sentence was simply too long for the readers",
+        "Readers lost track of what the sentence meant"
+      ],
+      "answer": 0,
+      "why": "A slowdown at the critical word, compared with a matched correct sentence, shows the mismatch was registered. It does not show conscious rule knowledge. Both versions are the same length, and the meaning stays clear, so the other choices do not explain the difference."
+    },
+    {
+      "id": "psycholinguistic-online-methods--3",
+      "concept": "psycholinguistic-online-methods",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In psycholinguistics, an online measure is one collected while a person is still reading or listening.",
+      "answer": true,
+      "why": "The term contrasts with offline measures, such as comprehension questions or judgments, which are collected after processing is over. It has nothing to do with the internet, which is the common confusion."
+    },
+    {
+      "id": "psycholinguistic-online-methods--4",
+      "concept": "psycholinguistic-online-methods",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A lab finds that advanced learners of German do not slow down at case errors that slow native speakers down, yet the learners score perfectly on a grammar test. Which interpretation is most defensible?",
+      "choices": [
+        "The learners have no knowledge of German case at all",
+        "Reading times cannot be used with second language learners",
+        "They know the rule but may not use it automatically in reading",
+        "The grammar test must have been scored incorrectly"
+      ],
+      "answer": 2,
+      "why": "The two measures tap different things: the test shows explicit knowledge, and reading times show what is used during fast processing. Saying they know nothing ignores the test, and the other choices dismiss the evidence instead of interpreting it."
+    },
+    {
       "id": "descriptive-statistics--1",
       "concept": "descriptive-statistics",
       "type": "recall",
@@ -1732,6 +2996,75 @@
       "why": "Dividing the difference by the standard deviation removes the original test's scale. A d of 1.0 means the groups are one standard deviation apart, whatever the test was."
     },
     {
+      "id": "correlation-regression-models--1",
+      "concept": "correlation-regression-models",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A report says that students who use a vocabulary app more often have larger vocabularies, with a moderate positive correlation. A colleague concludes the app works. What should you say?",
+      "answer": "The correlation shows that app use and vocabulary go together, not that the app caused the gains. Students with bigger vocabularies may enjoy the app more, or motivated students may both use the app and study in other ways. An experiment that assigned app use would test the causal claim.",
+      "points": [
+        "Correlation is not causation",
+        "Cause could run in the reverse direction",
+        "A third variable such as motivation could drive both",
+        "An experiment or strong controls are needed for causal claims"
+      ]
+    },
+    {
+      "id": "correlation-regression-models--2",
+      "concept": "correlation-regression-models",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What does regression add that a simple correlation does not?",
+      "choices": [
+        "It proves that the predictors cause the outcome",
+        "It estimates each predictor's effect while holding others constant",
+        "It removes the need for a representative sample",
+        "It turns a weak relationship into a strong one"
+      ],
+      "answer": 1,
+      "why": "Regression lets several predictors compete, so you can see whether one still matters after accounting for the others. It cannot prove cause or fix a biased sample, and it reports only the strength the data show."
+    },
+    {
+      "id": "correlation-regression-models--3",
+      "concept": "correlation-regression-models",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A correlation of r = −.60 shows a weaker relationship than r = +.30.",
+      "answer": false,
+      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero."
+    },
+    {
+      "id": "correlation-regression-models--4",
+      "concept": "correlation-regression-models",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In an eye-tracking study, 40 learners each read the same 60 sentences. The researcher averages each learner's reading times and runs an ordinary regression on the 40 averages. Why might a reviewer ask for a mixed-effects model instead?",
+      "choices": [
+        "Averages cannot be computed for eye-tracking data",
+        "Mixed models always produce smaller p-values",
+        "Ordinary regression allows only one predictor",
+        "Mixed models treat learners and sentences as sources of variation"
+      ],
+      "answer": 3,
+      "why": "Averaging over items hides the fact that some sentences are harder than others, so the findings may not extend to new sentences. Mixed models include both participants and items as random effects. The other choices are false claims about the methods."
+    },
+    {
+      "id": "correlation-regression-models--5",
+      "concept": "correlation-regression-models",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A factor that influences both variables in a correlation and creates a misleading link between them is called a ___ variable.",
+      "answers": [
+        "confounding",
+        "confound",
+        "confounder",
+        "lurking",
+        "third"
+      ],
+      "why": "Motivation is a classic confound in language learning: it can raise both study time and test scores, making study time look more powerful than it is."
+    },
+    {
       "id": "ethnography--1",
       "concept": "ethnography",
       "type": "recall",
@@ -1779,6 +3112,353 @@
         "emic"
       ],
       "why": "Emic is the view from inside the community. Etic is the outside analyst's framework. The two are easy to swap, so link emic with the members themselves."
+    },
+    {
+      "id": "case-study-research--1",
+      "concept": "case-study-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An MA student wants to write a thesis on one exchange student's development of English requests over a semester, but worries that one person proves nothing. How would you reassure and advise them?",
+      "answer": "A case study aims at depth and theory, not population averages. One carefully documented learner can show how development unfolds and test whether general claims hold. The student should define the case clearly, collect several kinds of data over time, describe the context fully and consider alternative explanations.",
+      "points": [
+        "Case studies generalize to theory, not to populations",
+        "Depth and context are the point",
+        "Several data sources over time strengthen the study",
+        "Rigor comes from clear boundaries and weighing alternatives"
+      ]
+    },
+    {
+      "id": "case-study-research--2",
+      "concept": "case-study-research",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Why was Schmidt's study of Wes so influential?",
+      "choices": [
+        "It proved statistically that adults cannot learn grammar",
+        "It compared hundreds of Japanese learners in Hawaiʻi",
+        "It showed that rich interaction did not guarantee accuracy",
+        "It showed that grammar lessons caused Wes's fluency"
+      ],
+      "answer": 2,
+      "why": "Wes communicated well but his grammar barely moved, which challenged the idea that social success and exposure are enough. A single case cannot prove a statistical claim, it was not a large comparison, and Wes's fluency did not come from grammar lessons."
+    },
+    {
+      "id": "case-study-research--3",
+      "concept": "case-study-research",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Case study findings are meant to generalize mainly to theory rather than statistically to a population.",
+      "answer": true,
+      "why": "This is the standard answer to the generalizability objection. A case can build, refine or challenge a theory, even though it cannot estimate how common something is."
+    },
+    {
+      "id": "case-study-research--4",
+      "concept": "case-study-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A coordinator wants to understand why a new peer tutoring program worked well in one dormitory and poorly in another. Which approach fits best?",
+      "choices": [
+        "A comparative case study of both dorms using interviews and observation",
+        "A large survey of all students on campus about tutoring in general",
+        "A laboratory reaction time experiment on vocabulary from tutoring",
+        "A meta-analysis of published tutoring studies from other countries"
+      ],
+      "answer": 0,
+      "why": "The question is how and why outcomes differed in two specific settings, which is exactly what case study research is designed for. A broad survey or meta-analysis loses the local context, and a lab task does not address the program at all."
+    },
+    {
+      "id": "interviews-narrative-inquiry--1",
+      "concept": "interviews-narrative-inquiry",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What does it mean to treat an interview as social practice rather than as a research instrument, and how would that change the way a study is reported?",
+      "answer": "As an instrument, the interview is assumed to extract views people already hold. As social practice, answers are co-constructed in the conversation, shaped by the interviewer, the questions and the setting. A study taking this view would include the interviewer's questions in excerpts, discuss the researcher's role, and analyze how things were said, not just what.",
+      "points": [
+        "Instrument view: interviews extract existing views",
+        "Practice view: answers are co-constructed",
+        "Report the interviewer's questions and role",
+        "Analyze the interaction, not just isolated quotations"
+      ]
+    },
+    {
+      "id": "interviews-narrative-inquiry--2",
+      "concept": "interviews-narrative-inquiry",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which study is the clearest example of narrative inquiry?",
+      "choices": [
+        "Counting how often teachers use recasts in recorded lessons",
+        "Analyzing the language learning autobiographies of ten heritage speakers",
+        "Surveying 400 students about their anxiety with a Likert scale",
+        "Measuring reading times on sentences with agreement errors"
+      ],
+      "answer": 1,
+      "why": "Narrative inquiry treats people's own stories as the data. Counting recasts is classroom observation, the Likert survey is questionnaire research, and reading times are an online processing method."
+    },
+    {
+      "id": "interviews-narrative-inquiry--3",
+      "concept": "interviews-narrative-inquiry",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "If an interview participant says something different from what they said earlier, one of the two answers must be false.",
+      "answer": false,
+      "why": "Accounts are shaped by the question, the moment and the listener. Different answers can each be honest responses to different conversational situations, which is why researchers analyze answers in context."
+    },
+    {
+      "id": "interviews-narrative-inquiry--4",
+      "concept": "interviews-narrative-inquiry",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher who is also the students' teacher interviews them about whether they enjoyed her new course, and every student praises it. What is the most important issue to address?",
+      "choices": [
+        "Her role probably shaped what students felt able to say",
+        "The interviews should have been longer to collect more talk",
+        "Praise cannot be coded in qualitative analysis at all",
+        "Students' stories are not valid data in applied linguistics"
+      ],
+      "answer": 0,
+      "why": "Interviews are co-constructed, and a teacher asking about her own course invites polite, positive answers. She should reflect on this, consider an independent interviewer, and report it. The other choices misread the problem or dismiss interview data altogether."
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis--1",
+      "concept": "qualitative-coding-thematic-analysis",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A student says her capstone method was 'I read my interviews and pulled out the quotes that stood out.' What would you ask her about to see whether she really did thematic analysis?",
+      "answer": "Ask how she coded the data systematically, how codes were grouped into themes, how she reviewed and defined those themes, and how she handled cases that did not fit. Picking striking quotes is not analysis unless it rests on that process.",
+      "points": [
+        "Systematic coding of all the data",
+        "Grouping codes into themes and reviewing them",
+        "Showing evidence for each theme, including cases that do not fit",
+        "Being transparent about her own choices"
+      ]
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis--2",
+      "concept": "qualitative-coding-thematic-analysis",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What most distinguishes grounded theory from general thematic analysis?",
+      "choices": [
+        "It codes only with categories taken from an existing framework",
+        "It aims to build new theory, collecting and analyzing data in cycles",
+        "It requires two coders and a kappa statistic for every transcript",
+        "It counts how often words appear and tests the counts statistically"
+      ],
+      "answer": 1,
+      "why": "Grounded theory builds theory from the data, alternating collection and analysis until saturation. Using an existing framework is deductive coding, a kappa is an agreement check either tradition might use, and word counting is closer to content analysis."
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis--3",
+      "concept": "qualitative-coding-thematic-analysis",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In reflexive thematic analysis, a high agreement score between two coders is treated as the main proof that the themes are valid.",
+      "answer": false,
+      "why": "Braun and Clarke's reflexive approach sees themes as interpretations, so they argue agreement scores do not fit it. Quality comes from transparent reasoning and reflection. Other traditions do use agreement checks, which is why the statement is tempting."
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis--4",
+      "concept": "qualitative-coding-thematic-analysis",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The point in grounded theory when new data stop producing new categories is called theoretical ___.",
+      "answers": [
+        "saturation"
+      ],
+      "why": "Theoretical saturation tells the grounded theorist that further data collection is unlikely to change the emerging theory."
+    },
+    {
+      "id": "qualitative-coding-thematic-analysis--5",
+      "concept": "qualitative-coding-thematic-analysis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to the term.",
+      "pairs": [
+        [
+          "Applying categories taken from an existing framework",
+          "Deductive coding"
+        ],
+        [
+          "Creating labels from close reading of the data itself",
+          "Inductive coding"
+        ],
+        [
+          "Checking how often two people assign the same codes",
+          "Intercoder agreement"
+        ],
+        [
+          "A broader pattern of meaning built from related codes",
+          "Theme"
+        ]
+      ],
+      "why": "Deductive and inductive coding differ in where the codes come from. Codes are the small labels; themes are the larger patterns built from them. Intercoder agreement is a check on consistency, not a kind of coding."
+    },
+    {
+      "id": "conversation-discourse-analysis-methods--1",
+      "concept": "conversation-discourse-analysis-methods",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two researchers analyze the same recorded office-hours meeting. One uses conversation analysis, the other critical discourse analysis. How would their evidence and questions differ?",
+      "answer": "The conversation analyst would study the detailed organization of turns, pauses and repairs and make claims only from what participants display to each other. The critical discourse analyst would link the language to wider power and identity, bringing in social context and theory beyond the transcript.",
+      "points": [
+        "CA focuses on turn-by-turn organization",
+        "CA grounds claims in participants' own next turns",
+        "CDA connects language to power, identity and social structure",
+        "CDA draws on context beyond the talk itself"
+      ]
+    },
+    {
+      "id": "conversation-discourse-analysis-methods--2",
+      "concept": "conversation-discourse-analysis-methods",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student wants to study how university admissions web pages describe applicants who speak English as an additional language, and whether the wording frames them as a problem. Which method fits best?",
+      "choices": [
+        "Conversation analysis of turn-taking in the texts",
+        "A think-aloud study with admissions officers",
+        "Critical discourse analysis of the web pages",
+        "A structured classroom observation scheme"
+      ],
+      "answer": 2,
+      "why": "The data are written texts and the question is about framing and power, which is the territory of critical discourse analysis. Conversation analysis needs interactive talk, think-alouds capture thinking during a task, and observation schemes are for lessons."
+    },
+    {
+      "id": "conversation-discourse-analysis-methods--3",
+      "concept": "conversation-discourse-analysis-methods",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In conversation analysis, a claim that a pause signaled trouble should be backed by how the other participant responds in the next turn.",
+      "answer": true,
+      "why": "CA grounds its claims in what participants display to each other. If the examiner rephrases after the pause, that shows the pause was treated as trouble. Analysts avoid relying only on their own guesses about what a pause meant."
+    },
+    {
+      "id": "conversation-discourse-analysis-methods--4",
+      "concept": "conversation-discourse-analysis-methods",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Two linked turns by different speakers, such as a question and its answer, are called an ___ pair.",
+      "answers": [
+        "adjacency"
+      ],
+      "why": "Adjacency pairs are a basic unit in conversation analysis: the first part makes a particular second part expected, so its absence is noticeable."
+    },
+    {
+      "id": "introspective-methods--1",
+      "concept": "introspective-methods",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A student plans to ask learners, a week after they write an essay, to explain why they chose each word. What problems would you warn about, and how could the design improve?",
+      "answer": "After a week, memory has faded, so reports may be reconstructed reasons rather than real thoughts, a veridicality problem. Asking 'why' invites justification. Better to hold stimulated recall right after writing, with a recording or the draft as a cue and neutral prompts, or to use a think-aloud while writing, accepting some reactivity.",
+      "points": [
+        "Long delay weakens accuracy of reports",
+        "Why-questions invite after-the-fact justification",
+        "Recall soon after the task, cued by a recording",
+        "Think-aloud is an option but risks reactivity"
+      ]
+    },
+    {
+      "id": "introspective-methods--2",
+      "concept": "introspective-methods",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "According to Ericsson and Simon, what makes a verbal report most trustworthy as data?",
+      "choices": [
+        "Participants explain the reasons behind each decision in full detail",
+        "Participants are first trained to use grammatical terms in their reports",
+        "Participants write their reports down after the session has ended",
+        "Participants voice what they are attending to without explaining or justifying it"
+      ],
+      "answer": 3,
+      "why": "Ericsson and Simon held that reports are valid when people voice what is already in working memory. Asking for explanations or special vocabulary adds a second task that can distort thinking, and delayed written reports depend on memory."
+    },
+    {
+      "id": "introspective-methods--3",
+      "concept": "introspective-methods",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        [
+          "Think-aloud",
+          "Saying thoughts aloud while doing the task"
+        ],
+        [
+          "Stimulated recall",
+          "Reporting earlier thoughts while reviewing a recording"
+        ],
+        [
+          "Reactivity",
+          "Reporting changes the thinking or the performance"
+        ],
+        [
+          "Veridicality",
+          "Whether the report matches what was really thought"
+        ]
+      ],
+      "why": "The first two are methods that differ in timing. The last two are the main risks: reactivity mostly threatens think-alouds, veridicality mostly threatens delayed recall."
+    },
+    {
+      "id": "introspective-methods--4",
+      "concept": "introspective-methods",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In stimulated recall, learners report their thoughts while they are doing the task.",
+      "answer": false,
+      "why": "That describes a think-aloud. Stimulated recall comes after the task, using a recording or transcript as a cue to help learners remember what they were thinking."
+    },
+    {
+      "id": "classroom-observation-research--1",
+      "concept": "classroom-observation-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did researchers start observing language classrooms directly instead of only comparing test scores between teaching methods?",
+      "answer": "Method comparisons by test scores were often inconclusive because they treated the classroom as a black box. Two classes labeled with the same method can look very different inside, so researchers needed to describe what actually happens: teacher talk, questions, feedback and participation.",
+      "points": [
+        "Method comparisons gave inconclusive results",
+        "The classroom was treated as a black box",
+        "Labels do not tell you what happens inside a lesson",
+        "Observation describes the actual processes"
+      ]
+    },
+    {
+      "id": "classroom-observation-research--2",
+      "concept": "classroom-observation-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A coordinator wants to compare how much teaching assistants talk, compared with students, across twenty course sections. Which approach fits best?",
+      "choices": [
+        "Stimulated recall interviews with a few students after one lesson",
+        "A conversation analysis of a single, fully transcribed lesson",
+        "A structured observation scheme applied the same way in every section",
+        "A survey asking the assistants to estimate their own talk time"
+      ],
+      "answer": 2,
+      "why": "Comparing many sections on a defined feature calls for fixed categories applied consistently. A single transcribed lesson gives depth but not comparison, recall interviews capture thinking, and self-estimates of talk time are less trustworthy than direct observation."
+    },
+    {
+      "id": "classroom-observation-research--3",
+      "concept": "classroom-observation-research",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "An observation study showing that successful classes use more wait time proves that longer wait time causes better learning.",
+      "answer": false,
+      "why": "Observation describes patterns. Other differences between the classes could explain the result, so showing cause needs outcome measures and a comparison design. Observation often suggests what is worth testing."
+    },
+    {
+      "id": "classroom-observation-research--4",
+      "concept": "classroom-observation-research",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A question to which the teacher already knows the answer, such as 'What color is this pen?', is called a ___ question.",
+      "answers": [
+        "display"
+      ],
+      "why": "Display questions check or show knowledge. Classroom studies have often found them very common, which matters because they invite short answers rather than real communication."
     },
     {
       "id": "trustworthiness-triangulation-reflexivity--1",
@@ -1858,6 +3538,80 @@
         "transferability"
       ],
       "why": "A qualitative study does not claim its findings hold everywhere. It gives a thick description so readers can judge the fit with their own context. Credibility, the usual wrong answer, is about whether the account is believable."
+    },
+    {
+      "id": "mixed-methods-research--1",
+      "concept": "mixed-methods-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What separates a genuine mixed methods study from one that simply contains both a survey and some interviews?",
+      "answer": "Integration. In a genuine mixed methods study the two strands are deliberately connected: one shapes the other's sampling or instruments, or their findings are compared and differences explained. Without that, it is two studies side by side.",
+      "points": [
+        "Integration of the two strands is the defining feature",
+        "One strand can shape sampling or instruments for the other",
+        "Findings are compared and disagreements explained"
+      ]
+    },
+    {
+      "id": "mixed-methods-research--2",
+      "concept": "mixed-methods-research",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the steps of an explanatory sequential design in order.",
+      "sequence": [
+        "Collect and analyze the quantitative data",
+        "Use the results to choose interviewees and questions",
+        "Collect and analyze the qualitative data",
+        "Interpret how the qualitative findings explain the numbers"
+      ],
+      "why": "Explanatory sequential designs start with numbers, then use interviews or observations to explain them. The link in the middle, choosing who to interview based on the results, is where integration happens."
+    },
+    {
+      "id": "mixed-methods-research--3",
+      "concept": "mixed-methods-research",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each study plan to its mixed methods design.",
+      "pairs": [
+        [
+          "Survey and interviews in the same semester, then compared",
+          "Convergent design"
+        ],
+        [
+          "Test scores first, then interviews to explain surprises",
+          "Explanatory sequential design"
+        ],
+        [
+          "Focus groups first, then a questionnaire built from them",
+          "Exploratory sequential design"
+        ]
+      ],
+      "why": "The designs differ in timing and direction. Convergent runs both strands together; explanatory starts with numbers; exploratory starts with qualitative work and builds a measure from it."
+    },
+    {
+      "id": "mixed-methods-research--4",
+      "concept": "mixed-methods-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student surveys 200 learners about motivation, separately interviews five friends about study abroad, and reports each in its own chapter with no link. What is the main weakness?",
+      "choices": [
+        "The survey sample is too large for a mixed methods study",
+        "Interviews and surveys cannot be combined in principle",
+        "The qualitative strand should always come first",
+        "The strands are never integrated, so it is two separate studies"
+      ],
+      "answer": 3,
+      "why": "Mixed methods depends on integration, and here the strands share neither a question nor a connection. Large samples are fine, most researchers reject the incompatibility claim, and qualitative-first is only one of several designs."
+    },
+    {
+      "id": "mixed-methods-research--5",
+      "concept": "mixed-methods-research",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most researchers today hold that quantitative and qualitative methods are fundamentally incompatible and should never be mixed.",
+      "answer": false,
+      "why": "The incompatibility argument was influential in earlier paradigm debates, but most researchers now take a pragmatic view in which the research question decides the methods."
     },
     {
       "id": "action-research--1",
@@ -1974,6 +3728,55 @@
       "why": "Familiarity is the problem, not the solution. Students may feel they cannot refuse the person who grades them, so the consent is not clearly voluntary. A common fix is to have someone else collect the forms and hold them until grades are in."
     },
     {
+      "id": "decolonizing-community-based-research--1",
+      "concept": "decolonizing-community-based-research",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A student wants to record elders speaking an endangered Indigenous language for her thesis and already has university ethics approval. What else should she do, from a decolonizing perspective?",
+      "answer": "Build a relationship with the community before finalizing the design, ask what the community wants from the research, follow its own protocols for consent, and agree who will own, store and control access to the recordings. Results should come back to the community in a usable form.",
+      "points": [
+        "University approval is not the whole obligation",
+        "Involve the community in shaping the questions",
+        "Follow community protocols for consent and access",
+        "Agree on ownership and return of the data and results"
+      ]
+    },
+    {
+      "id": "decolonizing-community-based-research--2",
+      "concept": "decolonizing-community-based-research",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which change to a research project best reflects a decolonizing, community-based approach?",
+      "choices": [
+        "The researcher spends more time in the community before collecting data alone",
+        "The researcher translates the final article into the community's language",
+        "Community members help set the questions and decide how results are shared",
+        "The study recruits more community members to improve generalizability"
+      ],
+      "answer": 2,
+      "why": "The core shift is in control: the community shares in deciding what is studied and what happens to the results. Spending time, translating or enlarging the sample can all be good, but each keeps the decisions with the outside researcher."
+    },
+    {
+      "id": "decolonizing-community-based-research--3",
+      "concept": "decolonizing-community-based-research",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "From a decolonizing perspective, putting every recording of an endangered language openly online is always the most ethical choice.",
+      "answer": false,
+      "why": "Openness can clash with community control. Some recordings may be sacred or private, and Indigenous data sovereignty means the community decides access. This is a real tension with open science, which is why the claim sounds plausible."
+    },
+    {
+      "id": "decolonizing-community-based-research--4",
+      "concept": "decolonizing-community-based-research",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The right of Indigenous peoples to govern how data about them are collected, stored and used is called Indigenous data ___.",
+      "answers": [
+        "sovereignty"
+      ],
+      "why": "Indigenous data sovereignty extends self-determination to information, including recordings and archives of Indigenous languages."
+    },
+    {
       "id": "research-synthesis-meta-analysis--1",
       "concept": "research-synthesis-meta-analysis",
       "type": "recall",
@@ -2038,6 +3841,84 @@
         "moderating variable"
       ],
       "why": "Moderator analyses are what let a synthesis say not only whether something works on average but for whom and under what conditions."
+    },
+    {
+      "id": "replication-open-science--1",
+      "concept": "replication-open-science",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain how a registered report protects the research record against studies with null results disappearing.",
+      "answer": "The journal reviews and accepts the research question and method before data exist, so publication does not depend on the result. A study that finds no effect still gets published, which keeps the literature from being filled only with positive findings.",
+      "points": [
+        "Review happens before the results exist",
+        "Acceptance depends on the question and method",
+        "Null results are published too",
+        "This reduces bias toward positive findings"
+      ]
+    },
+    {
+      "id": "replication-open-science--2",
+      "concept": "replication-open-science",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each practice to its description.",
+      "pairs": [
+        [
+          "Close replication",
+          "Repeating a study with as few changes as possible"
+        ],
+        [
+          "Conceptual replication",
+          "Testing the same idea with different materials or tasks"
+        ],
+        [
+          "Preregistration",
+          "Posting hypotheses and analysis plans before collecting data"
+        ],
+        [
+          "Registered report",
+          "A journal accepts the plan before results are known"
+        ]
+      ],
+      "why": "The two replication types differ in how much they change. Preregistration is done by the researcher; a registered report adds journal review and acceptance of the plan in advance."
+    },
+    {
+      "id": "replication-open-science--3",
+      "concept": "replication-open-science",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A preregistered close replication finds the same direction of effect as a famous feedback study, but the effect is much smaller. What is the most reasonable conclusion?",
+      "choices": [
+        "The original researchers probably made up their data",
+        "The replication failed, so its results should be set aside",
+        "The two studies cancel out, so nothing is known",
+        "The effect is likely real but smaller, or depends on conditions"
+      ],
+      "answer": 3,
+      "why": "Results vary with samples and settings, and first studies often overestimate effects. Combining both gives a more honest estimate. Accusing fraud, discarding the replication or declaring ignorance all misread what replication is for."
+    },
+    {
+      "id": "replication-open-science--4",
+      "concept": "replication-open-science",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In a registered report, the journal decides whether to publish before the results are known.",
+      "answer": true,
+      "why": "That is the defining feature. People sometimes confuse it with preregistration, where researchers post their plans but the journal still judges the finished paper."
+    },
+    {
+      "id": "replication-open-science--5",
+      "concept": "replication-open-science",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Publicly recording your hypotheses and analysis plan before collecting data is called ___.",
+      "answers": [
+        "preregistration",
+        "pre-registration",
+        "preregistering"
+      ],
+      "why": "Preregistration makes it visible whether the final analysis matches the plan, which guards against choosing analyses after seeing the data."
     }
   ]
 }
