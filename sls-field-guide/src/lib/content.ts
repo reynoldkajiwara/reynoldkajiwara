@@ -6,7 +6,11 @@ import { STRAND_IDS } from './types';
 import type {
   Concept, Content, Course, Debate, Item, Person, Reading, StrandId, TimelineEvent,
 } from './types';
-import { fold, isRecord } from './util';
+import { sanitizeContent } from './sanitize';
+import { fold } from './util';
+
+export { sanitizeContent } from './sanitize';
+export type { SanitizeResult } from './sanitize';
 
 /** kebab-case, accent- and ʻokina-insensitive. The same algorithm as scripts/content-lib.mjs slug(). */
 export function slug(s: string): string {
@@ -186,10 +190,17 @@ export function loadContent(): Promise<void> {
       const res = await fetch('./content.json');
       if (!res.ok) throw new Error(`content.json answered ${res.status}`);
       const raw: unknown = await res.json();
-      if (!isRecord(raw) || !Array.isArray(raw.concepts) || !Array.isArray(raw.strands)) {
-        throw new Error('content.json is not a content bundle');
+      const { content: clean, dropped, repaired } = sanitizeContent(raw);
+      if (dropped.length || repaired) {
+        console.warn(
+          `content.json: ${dropped.length} records left out, ${repaired} repaired.` +
+            (dropped.length ? `\n  ${dropped.slice(0, 20).join('\n  ')}${dropped.length > 20 ? `\n  and ${dropped.length - 20} more` : ''}` : ''),
+        );
       }
-      _content.value = indexContent(raw as unknown as Content);
+      if (clean.strands.length === 0 || clean.concepts.length === 0) {
+        throw new Error('content.json has no usable strands or concepts');
+      }
+      _content.value = indexContent(clean);
       _status.value = 'ready';
     } catch (e) {
       console.error('Could not load content.json', e);

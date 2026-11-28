@@ -26,6 +26,7 @@ import { PracticeHub, Drill, SessionRunner } from './screens/practice';
 import { Today, Welcome, Prefs, About } from './screens/today';
 import { Button, Icon, IconButton, Meter, Page, PageHeader, SaveStatus, ToastHost, type IconName } from './ui';
 import { focusBar } from './ui/focus-state';
+import { ScreenBoundary } from './ui/ScreenBoundary';
 import { closeSearch, openSearch, searchOpen } from './ui/search-state';
 import { SearchPalette } from './ui/SearchPalette';
 
@@ -184,6 +185,17 @@ function FocusBar({ r }: { r: Route }) {
   );
 }
 
+/**
+ * Test-only, for the end-to-end suite (tests/e2e/mutations.cjs): proves the screen boundary on its own.
+ * Set window.__AO_TEST_THROW__ before the app loads: true makes #about throw while rendering, and a
+ * hash string (say "#learn-validity") makes that route throw. Inert in normal use: nothing sets it.
+ */
+function TestThrow() {
+  const flag = typeof window !== 'undefined' ? (window as { __AO_TEST_THROW__?: unknown }).__AO_TEST_THROW__ : undefined;
+  if (flag && location.hash === (typeof flag === 'string' ? flag : '#about')) throw new Error(`Test-only render error on ${location.hash}`);
+  return null;
+}
+
 function Loading() {
   return (
     <Page>
@@ -296,7 +308,17 @@ export function App() {
       {mode === 'focus' ? <FocusBar r={r} /> : null}
 
       <main id="main" class="shell-main" tabIndex={-1}>
-        {status === 'error' ? <LoadError /> : status !== 'ready' || undecided ? <Loading /> : <Screen key={key} />}
+        {status === 'error' ? (
+          <LoadError />
+        ) : status !== 'ready' || undecided ? (
+          <Loading />
+        ) : (
+          // Keyed by route like the screen, so a screen that failed never keeps the next route from showing.
+          <ScreenBoundary key={key}>
+            <TestThrow />
+            <Screen />
+          </ScreenBoundary>
+        )}
       </main>
 
       {mode === 'full' ? <TabBar current={current} /> : null}

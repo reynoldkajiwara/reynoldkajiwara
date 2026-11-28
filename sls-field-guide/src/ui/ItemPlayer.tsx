@@ -8,12 +8,14 @@
  *
  * All state lives in <Player>, which is keyed by item id, so nothing leaks from one item to the next.
  */
+import { Component } from 'preact';
 import type { ComponentChildren } from 'preact';
 import { useId, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import '../styles/ui-item.css';
 import type { Answer, Marked } from '../lib/contract';
 import { isoDay } from '../lib/dates';
 import { mark, shuffled } from '../lib/grade';
+import { isPlayable } from '../lib/sanitize';
 import type { ClozeItem, Grade, Item, MatchItem, McqItem, OrderItem, RecallItem, TfItem } from '../lib/types';
 import { ConfidenceCheck, shortcutBlocked } from './ConfidenceCheck';
 import { Button } from './controls';
@@ -29,6 +31,8 @@ export interface ItemResult {
   grade?: Grade;
   /** Seconds from the item appearing to the answer being given. */
   secs: number;
+  /** The item could not be shown and was passed over. Nothing was answered: do not record it. */
+  skipped?: true;
 }
 
 export interface ItemPlayerProps {
@@ -926,6 +930,45 @@ function Player({ item, mode = 'practice', confidenceChecks = false, seed, onDon
   );
 }
 
+// ───────────────────────── An item that cannot be shown ─────────────────────────
+
+/** In place of an item that is malformed or failed to render: one line and a way on. Reports a skip, never a wrong answer. */
+function Unplayable({ onDone }: { onDone: ItemPlayerProps['onDone'] }) {
+  const done = useRef(false);
+  const go = () => {
+    if (done.current) return;
+    done.current = true;
+    onDone({ correct: false, skipped: true, secs: 0 });
+  };
+  return (
+    <div class="ui-item__body" data-phase="answer" data-unplayable="">
+      <p class="ui-item__prompt">This question could not be shown.</p>
+      <div class="ui-item__actions">
+        <Button variant="primary" iconAfter="forward" onClick={go} data-autofocus="">
+          Continue
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+/** Belt and braces: an item that passes the shape check but still throws while rendering is passed over, not fatal. */
+class ItemGuard extends Component<{ onDone: ItemPlayerProps['onDone']; children: ComponentChildren }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  componentDidCatch(error: unknown): void {
+    console.error('A practice item could not be shown', error);
+  }
+
+  render() {
+    return this.state.failed ? <Unplayable onDone={this.props.onDone} /> : this.props.children;
+  }
+}
+
 /**
  * Renders one practice item, marks it, and reports the result.
  * Keys: 1 to 4 pick a choice or a self-grade, T and F answer true or false, S and N answer the
@@ -933,9 +976,17 @@ function Player({ item, mode = 'practice', confidenceChecks = false, seed, onDon
  */
 export function ItemPlayer(props: ItemPlayerProps) {
   const [said, setSaid] = useState('');
+  const playable = isPlayable(props.item);
+  const id = playable ? props.item.id : '';
   return (
-    <div class="ui-item" data-type={props.item.type}>
-      <Player key={`${props.item.id}:${props.mode ?? 'practice'}`} {...props} announce={setSaid} />
+    <div class="ui-item" data-type={playable ? props.item.type : undefined}>
+      {playable ? (
+        <ItemGuard key={`${id}:${props.mode ?? 'practice'}`} onDone={props.onDone}>
+          <Player {...props} announce={setSaid} />
+        </ItemGuard>
+      ) : (
+        <Unplayable onDone={props.onDone} />
+      )}
       <p class="u-visually-hidden" role="status" aria-live="polite">
         {said}
       </p>
