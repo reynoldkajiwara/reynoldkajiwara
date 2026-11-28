@@ -1,0 +1,340 @@
+[
+  {
+    "id": "debate-does-technology-itself-help",
+    "strand": "technology",
+    "question": "Does technology itself improve language learning, or does all the benefit come from the teaching it carries?",
+    "stakes": "Programs spend real money on labs, licenses and devices. If the tool does nothing on its own, that money is better spent on teacher time and course design. If some tools do things no classroom can, refusing them shortchanges students.",
+    "positions": [
+      {
+        "label": "Method, not medium",
+        "claim": "Technology is a delivery truck. Learning comes from the instructional method, the task and the feedback. Any method delivered by a computer could in principle be delivered another way with the same result, so comparing computer and no-computer groups tells us little.",
+        "evidence": "Clark showed that many early media studies confounded the medium with a better-designed lesson, novelty or extra time. When method was held constant, differences tended to vanish. Language studies comparing a technology group with a classroom group often share these design problems, which makes their positive results hard to credit to the tool.",
+        "voices": [
+          "Richard E. Clark"
+        ]
+      },
+      {
+        "label": "Affordances matter",
+        "claim": "Some tools make possible things a classroom cannot easily provide: instant glosses on any word, captions synced to speech, a partner in another country, a corpus of millions of sentences. The medium shapes which methods are practical, so it is part of the explanation, not a neutral pipe.",
+        "evidence": "Kozma argued that media and method are intertwined because a medium's capabilities determine which methods can be used at all. In language learning, studies of multimedia glosses, captioned video and computer-mediated chat report benefits tied to specific features, such as being able to look up a word at the exact moment of need.",
+        "voices": [
+          "Robert B. Kozma",
+          "Carol Chapelle"
+        ]
+      },
+      {
+        "label": "Ask a better question",
+        "claim": "\"Does technology work?\" has no answer, any more than \"Do books work?\" The useful question is which features, used for which tasks, help which learners learn what. Research should test specific design choices against each other rather than computer against no computer.",
+        "evidence": "Meta-analyses of computer-supported language learning find small to moderate average advantages, with wide variation that depends on study design and what was taught. Plonsky and Ziegler's synthesis of CALL meta-analyses found generally positive effects but uneven study quality, and argued for research that examines how particular uses of technology support particular learning processes.",
+        "voices": [
+          "Luke Plonsky",
+          "Nicole Ziegler"
+        ]
+      }
+    ],
+    "whereItStands": "Most researchers now treat the global question as poorly posed. Clark's warning about confounds is widely accepted, and few would credit a device alone with learning. At the same time, the field accepts that particular affordances, like glosses or text chat, make some useful activities far easier. Meta-analyses show small to moderate average gains with large variation. Open questions remain about long-term effects and about which learners benefit most.",
+    "reflect": "A department chair offers to fund either tablets for every first-year language class or a summer workshop on task design. Which do you recommend, and what would change your mind?",
+    "concepts": [
+      "affordances",
+      "call-evaluation-criteria",
+      "tutor-tool-framework",
+      "multimedia-glosses-captions",
+      "call-history-phases"
+    ],
+    "sources": [
+      {
+        "cite": "Clark, R. E. (1983). Reconsidering research on learning from media. Review of Educational Research, 53(4), 445–459.",
+        "year": 1983,
+        "kind": "article"
+      },
+      {
+        "cite": "Clark, R. E. (1994). Media will never influence learning. Educational Technology Research and Development, 42(2), 21–29.",
+        "year": 1994,
+        "kind": "article"
+      },
+      {
+        "cite": "Kozma, R. B. (1994). Will media influence learning? Reframing the debate. Educational Technology Research and Development, 42(2), 7–19.",
+        "year": 1994,
+        "kind": "article"
+      },
+      {
+        "cite": "Chapelle, C. A. (2001). Computer applications in second language acquisition: Foundations for teaching, testing and research. Cambridge University Press.",
+        "year": 2001,
+        "kind": "book"
+      },
+      {
+        "cite": "Grgurović, M., Chapelle, C. A., & Shelley, M. C. (2013). A meta-analysis of effectiveness studies on computer technology-supported language learning. ReCALL, 25(2), 165–198.",
+        "year": 2013,
+        "kind": "article"
+      },
+      {
+        "cite": "Plonsky, L., & Ziegler, N. (2016). The CALL–SLA interface: Insights from a second-order synthesis. Language Learning & Technology, 20(2), 17–37.",
+        "year": 2016,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-mt-and-ai-in-l2-writing",
+    "strand": "technology",
+    "question": "Should students be allowed to use machine translation and generative AI in language coursework?",
+    "stakes": "Nearly every student now has free translation and chatbots on their phone. Each instructor's policy shapes what students actually practice, how their work is graded and who gets accused of cheating. Advisors hear the fallout when policies differ from one section to the next.",
+    "positions": [
+      {
+        "label": "Restrict to protect learning",
+        "claim": "Writing and speaking in a new language are how learners build it. If a tool produces the sentence, the learner skips the struggle to retrieve words and build grammar that drives development. In courses whose goal is the learner's own ability, the tools should be limited, especially at lower levels.",
+        "evidence": "The Output Hypothesis holds that producing language forces learners to notice gaps and test hypotheses. Text produced by a machine and pasted in removes that processing. Instructors also report that graded work stops showing what a student can do unaided, which undermines both feedback and placement into the next course."
+      },
+      {
+        "label": "Teach critical use",
+        "claim": "The tools are part of how multilingual people write now, at work and in daily life. Banning them is unenforceable and leaves students to use them badly in secret. Courses should teach when the tools help, where they fail, and how to check and revise their output.",
+        "evidence": "Classroom studies, such as Lee's work with Korean university writers, report that learners who compared their own drafts with machine translations and revised them noticed new vocabulary and errors. Ducar and Schocket argued that tasks can be designed so translation tools support learning rather than replace it, for example by making students explain and justify their revisions.",
+        "voices": [
+          "Sangmin-Michelle Lee",
+          "Cynthia Ducar",
+          "Deborah Schocket"
+        ]
+      },
+      {
+        "label": "Redesign the assessment",
+        "claim": "The real question is what each task is meant to show. Some tasks should be done without tools, in class, to measure the learner's own ability. Others should allow tools openly and grade the thinking around them. Policing with AI detectors is not a fair substitute for design.",
+        "evidence": "Liang and colleagues found that popular AI-text detectors flagged essays by non-native English writers as machine-written far more often than essays by native speakers, apparently because plainer vocabulary looks \"predictable\" to the detector. That makes detection-based enforcement risky precisely for language learners, and shifts the burden back to task and assessment design."
+      }
+    ],
+    "whereItStands": "Many programs are moving away from blanket bans toward purpose-based policies: tool-free work where the aim is to show unaided ability, guided use elsewhere. Evidence that detectors misjudge multilingual writers is strong enough to make detector-based enforcement unwise. What remains open is how tool use affects long-term acquisition, since most studies are short, small and focused on the quality of a single text rather than later unaided writing.",
+    "reflect": "A second-year student is reported for using a translation app on a take-home composition, and the syllabus says nothing about tools. What policy would you advise the instructor to adopt for next semester, and why?",
+    "concepts": [
+      "machine-translation-language-learning",
+      "generative-ai-language-learning",
+      "ai-detection-academic-integrity",
+      "output-hypothesis",
+      "teaching-writing-approaches"
+    ],
+    "sources": [
+      {
+        "cite": "Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In S. M. Gass & C. G. Madden (Eds.), Input in second language acquisition (pp. 235–253). Newbury House.",
+        "year": 1985,
+        "kind": "chapter"
+      },
+      {
+        "cite": "Ducar, C., & Schocket, D. H. (2018). Machine translation and the L2 classroom: Pedagogical solutions for making peace with Google Translate. Foreign Language Annals, 51(4), 779–795.",
+        "year": 2018,
+        "kind": "article"
+      },
+      {
+        "cite": "Lee, S.-M. (2020). The impact of using machine translation on EFL students' writing. Computer Assisted Language Learning, 33(3), 157–175.",
+        "year": 2020,
+        "kind": "article"
+      },
+      {
+        "cite": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779.",
+        "year": 2023,
+        "kind": "article"
+      },
+      {
+        "cite": "Kohnke, L., Moorhouse, B. L., & Zou, D. (2023). ChatGPT for language teaching and learning. RELC Journal, 54(2), 537–550.",
+        "year": 2023,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-automated-scoring-validity",
+    "strand": "technology",
+    "question": "Can machines validly score second language writing and speaking, especially when the scores carry high stakes?",
+    "stakes": "Automated scores now help decide university admission, visas and placement for many test takers, and automated feedback shapes how students revise. If the scores measure the right abilities, testing becomes cheaper and faster. If they do not, students learn to write for the machine.",
+    "positions": [
+      {
+        "label": "Valid for defined uses",
+        "claim": "Well-built scoring engines agree with trained human raters about as often as two humans agree, and they never tire or drift. When the score's intended use is clearly defined, and the engine is checked against human ratings and other evidence, automated scoring is a defensible part of large-scale testing.",
+        "evidence": "Testing organizations have published evidence that engine scores correlate with human scores at levels comparable to human pairs, and Williamson, Xi and Breyer set out a framework for evaluating automated scoring before use. Many high-stakes programs pair a machine score with a human rater, which keeps humans in the loop while improving consistency.",
+        "voices": [
+          "Xiaoming Xi",
+          "David M. Williamson",
+          "Jill Burstein"
+        ]
+      },
+      {
+        "label": "Construct underrepresented",
+        "claim": "Agreement with humans is not the same as measuring writing or speaking. Engines rely on features they can count, such as length, word rarity and error patterns, and cannot judge argument, accuracy of content or audience. What a machine cannot recognize, it rewards or punishes for the wrong reasons.",
+        "evidence": "Perelman showed that essay length alone explained much of the agreement reported in a widely cited study comparing engines with human raters, and he has publicly demonstrated that nonsense essays dense with long, rare words can earn high machine scores. Condon argues that the timed tests machines are matched against already narrow the construct. Writing organizations such as NCTE have issued statements opposing machine scoring.",
+        "voices": [
+          "Les Perelman",
+          "William Condon"
+        ]
+      },
+      {
+        "label": "Depends on the argument",
+        "claim": "Validity is not a property of a machine but of a score used for a purpose. The same engine might be well supported for low-stakes practice feedback and poorly supported for a gatekeeping decision. Each use needs its own validity argument, with evidence about fairness across groups.",
+        "evidence": "Chapelle, Cotos and Lee built argument-based validity cases for automated writing evaluation used for diagnostic feedback, testing specific claims about whether learners understood and used the feedback. This approach separates what the tool can support from what it cannot, rather than issuing one verdict for all uses.",
+        "voices": [
+          "Carol Chapelle",
+          "Elena Cotos"
+        ]
+      }
+    ],
+    "whereItStands": "Most language testers accept automated scoring as reliable for well-defined tasks and as defensible when paired with human checks and a clear validity argument. Serious concerns about construct coverage, gaming and washback are well documented and not resolved. Large language models have reopened the question: they appear to read meaning better than older feature-counting engines, but evidence on their fairness and consistency in high-stakes L2 testing is still thin.",
+    "reflect": "An applicant's English score came entirely from an at-home test scored by a machine. Would you treat it like a human-rated score when advising on admission, and what would you want to know first?",
+    "concepts": [
+      "automated-writing-evaluation",
+      "automated-speaking-assessment",
+      "validity",
+      "argument-based-validation",
+      "construct-definition",
+      "washback"
+    ],
+    "sources": [
+      {
+        "cite": "Xi, X. (2010). Automated scoring and feedback systems: Where are we and where are we heading? Language Testing, 27(3), 291–300.",
+        "year": 2010,
+        "kind": "article"
+      },
+      {
+        "cite": "Williamson, D. M., Xi, X., & Breyer, F. J. (2012). A framework for evaluation and use of automated scoring. Educational Measurement: Issues and Practice, 31(1), 2–13.",
+        "year": 2012,
+        "kind": "article"
+      },
+      {
+        "cite": "Perelman, L. (2014). When \"the state of the art\" is counting words. Assessing Writing, 21, 104–111.",
+        "year": 2014,
+        "kind": "article"
+      },
+      {
+        "cite": "Condon, W. (2013). Large-scale assessment, locally-developed measures, and automated scoring of essays: Fishing for red herrings? Assessing Writing, 18(1), 100–108.",
+        "year": 2013,
+        "kind": "article"
+      },
+      {
+        "cite": "Chapelle, C. A., Cotos, E., & Lee, J. (2015). Validity arguments for diagnostic assessment using automated writing evaluation. Language Testing, 32(3), 385–405.",
+        "year": 2015,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-apps-and-real-proficiency",
+    "strand": "technology",
+    "question": "Can apps like Duolingo produce real communicative proficiency, or only a head start on vocabulary and grammar?",
+    "stakes": "Millions of people learn mainly through apps, and students arrive asking whether an app streak can replace a class or count toward a requirement. Parents and programs want to know whether app study builds the ability to hold a conversation or just a feeling of progress.",
+    "positions": [
+      {
+        "label": "Measurable proficiency gains",
+        "claim": "Well-designed apps, used consistently, produce gains that show up on standard proficiency measures, not just on in-app quizzes. They give low-cost, flexible access to structured practice for people who could never attend a class, and they keep improving as designers learn from huge amounts of learner data.",
+        "evidence": "Jiang and colleagues tested learners who had finished the beginning sections of Duolingo's Spanish and French courses and found reading and listening scores comparable to those of university students near the end of their fourth semester. Spaced repetition and frequent short practice, which apps build in, are well supported by memory research. Most authors of that study worked for the company."
+      },
+      {
+        "label": "Narrow skills, uneven use",
+        "claim": "Apps are good at vocabulary and recognition but weak at what proficiency most requires: spontaneous speaking, interaction with real people, and pragmatic skill. Gamification can reward keeping a streak over learning, and most users stop early, so average effects on actual communication are small.",
+        "evidence": "Loewen and colleagues followed a small group of university students learning Turkish on Duolingo for a semester and found modest gains with large differences between individuals, tied to how much they used the app. A systematic review of Duolingo research notes that most studies are short and small, many rely on self-report or company sponsorship, and speaking ability is rarely tested.",
+        "voices": [
+          "Shawn Loewen"
+        ]
+      },
+      {
+        "label": "Useful part of a mix",
+        "claim": "The question is not app or class but what each does best. Apps can handle vocabulary building, review and daily habit, freeing class time and human partners for interaction and feedback. They work best as one part of a wider set of learning experiences, including media and conversation outside school.",
+        "evidence": "Research on extramural learning, the learning people do outside formal instruction, shows that self-directed digital activity can add substantially to proficiency when it involves real language use. Interaction research shows that negotiating meaning with another person supports development in ways solo drills do not, which suggests a division of labor rather than a replacement."
+      }
+    ],
+    "whereItStands": "Evidence supports real gains in vocabulary, reading and listening for learners who persist, and suggests apps are a reasonable entry point. Evidence that apps alone produce conversational proficiency is weak, mainly because speaking is rarely measured and dropout is high. Much of the strongest positive research comes from company-affiliated teams, which does not make it wrong but does make independent replication important. The supplement view is where most researchers now land.",
+    "reflect": "A student with a 600-day app streak in Japanese asks to skip the first-year course. What would you want to see before agreeing, and what would you tell them about what the app has and has not built?",
+    "concepts": [
+      "language-learning-apps",
+      "mobile-assisted-language-learning",
+      "spaced-repetition-systems",
+      "digital-wilds-extramural-learning",
+      "interaction-hypothesis",
+      "communicative-competence"
+    ],
+    "sources": [
+      {
+        "cite": "Loewen, S., Crowther, D., Isbell, D. R., Kim, K. M., Maloney, J., Miller, Z. F., & Rawal, H. (2019). Mobile-assisted language learning: A Duolingo case study. ReCALL, 31(3), 293–311.",
+        "year": 2019,
+        "kind": "article"
+      },
+      {
+        "cite": "Jiang, X., Rollinson, J., Plonsky, L., Gustafson, E., & Pajak, B. (2021). Evaluating the reading and listening outcomes of beginning-level Duolingo courses. Foreign Language Annals, 54(4), 974–1002.",
+        "year": 2021,
+        "kind": "article"
+      },
+      {
+        "cite": "Shortt, M., Tilak, S., Kuznetcova, I., Martens, B., & Akinkuolie, B. (2023). Gamification in mobile-assisted language learning: A systematic review of Duolingo literature from public release of 2012 to early 2020. Computer Assisted Language Learning, 36(3), 517–554.",
+        "year": 2023,
+        "kind": "article"
+      },
+      {
+        "cite": "Sauro, S., & Zourou, K. (2019). What are the digital wilds? Language Learning & Technology, 23(1), 1–7.",
+        "year": 2019,
+        "kind": "article"
+      }
+    ]
+  },
+  {
+    "id": "debate-ai-and-the-future-of-language-teaching",
+    "strand": "technology",
+    "question": "Will AI translation and AI conversation partners reduce the need to learn languages or to have language teachers?",
+    "stakes": "Students ask whether a language major is still worth it. Administrators ask whether language sections can be cut or replaced with software. The answer shapes enrollments, faculty jobs, the careers advisors recommend, and whether communities keep the human teachers their languages depend on.",
+    "positions": [
+      {
+        "label": "Demand will shrink",
+        "claim": "For many practical needs, such as reading a menu, following a meeting or answering an email, real-time translation is now good enough. Fewer people will learn a language for purely practical reasons, and programs built around that motive should expect smaller enrollments and rethink what they offer.",
+        "evidence": "Translation quality between major languages has improved sharply with neural and large language models, and phones and earbuds can now translate speech almost live. MLA data show U.S. college language enrollments fell about 17 percent between 2016 and 2021, before these tools spread, which suggests students weigh the practical return on learning a language and that cheaper substitutes will affect that choice."
+      },
+      {
+        "label": "Learning is more than transaction",
+        "claim": "People learn languages to belong, to understand other ways of thinking, to keep family and heritage alive, and to be trusted by the people they work with. A translation layer cannot provide relationships, identity or intercultural understanding, and it fails most where stakes and cultural nuance are highest.",
+        "evidence": "Research on intercultural competence and on identity and investment shows that the reasons people learn are social, not only instrumental. Machine translation remains much weaker for low-resource languages, including many Indigenous languages such as ʻŌlelo Hawaiʻi, and for pragmatics such as politeness and humor. For heritage and revitalization communities, the goal is people speaking the language, not just messages getting across.",
+        "voices": [
+          "Michael Byram",
+          "Bonny Norton"
+        ]
+      },
+      {
+        "label": "Teaching changes shape",
+        "claim": "AI will not remove teachers but will change what they do. Chatbots can provide endless practice and instant feedback, so teachers become designers of tasks, coaches of critical tool use, and guides to culture and community. Programs that adapt will remain valuable; those that only deliver drills will not.",
+        "evidence": "Scholars of language technology, such as Godwin-Jones and Kern, argue that writing assistants and conversational AI shift the teacher's role toward judgment, interaction and literacy about the tools themselves. Earlier technologies, such as recorded audio and the internet, were also predicted to replace teachers and instead changed classroom practice.",
+        "voices": [
+          "Robert Godwin-Jones",
+          "Richard Kern"
+        ]
+      }
+    ],
+    "whereItStands": "This is a forecast, so evidence is limited. Few scholars expect language learning to disappear, but many expect fewer purely instrumental learners and a shift in what teachers do. That translation is weaker for low-resource languages and pragmatics is well established. Whether AI conversation partners can build real speaking ability, and whether institutions will use AI to cut human teaching regardless of the evidence, are both genuinely open.",
+    "reflect": "A first-year student says, \"Why major in Korean when my phone already translates it?\" What would you say, and is there any part of their argument you would concede?",
+    "concepts": [
+      "generative-ai-language-learning",
+      "machine-translation-language-learning",
+      "large-language-models-basics",
+      "technology-for-language-revitalization",
+      "identity-investment",
+      "l2-pragmatics-and-pragmatic-failure"
+    ],
+    "sources": [
+      {
+        "cite": "Byram, M. (1997). Teaching and assessing intercultural communicative competence. Multilingual Matters.",
+        "year": 1997,
+        "kind": "book"
+      },
+      {
+        "cite": "Norton, B. (2013). Identity and language learning: Extending the conversation (2nd ed.). Multilingual Matters.",
+        "year": 2013,
+        "kind": "book"
+      },
+      {
+        "cite": "Godwin-Jones, R. (2022). Partnering with AI: Intelligent writing assistance and instructed language learning. Language Learning & Technology, 26(2), 5–24.",
+        "year": 2022,
+        "kind": "article"
+      },
+      {
+        "cite": "Kern, R. (2024). Twenty-first century technologies and language education: Charting a path forward. The Modern Language Journal, 108(2), 515–533.",
+        "year": 2024,
+        "kind": "article"
+      },
+      {
+        "cite": "Lusin, N., Peterson, T., Sulewski, C., & Zafer, R. (2023). Enrollments in languages other than English in US institutions of higher education, fall 2021. Modern Language Association of America.",
+        "year": 2023,
+        "kind": "report"
+      }
+    ]
+  }
+]

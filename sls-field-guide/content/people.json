@@ -2021,5 +2021,345 @@
     "name": "Debora Weber-Wulff",
     "knownFor": "Research on plagiarism detection and tests showing AI-generated text detection tools are unreliable.",
     "concepts": []
+  },
+  {
+    "id": "elana-shohamy",
+    "name": "Elana Shohamy",
+    "knownFor": "Critical language testing and the study of the power and social uses of tests, including how tests act as de facto language policy.",
+    "concepts": []
+  },
+  {
+    "id": "denny-borsboom",
+    "name": "Denny Borsboom",
+    "knownFor": "A realist view of validity in psychometrics, holding that a test is valid if the measured attribute exists and causes variation in test scores.",
+    "concepts": []
+  },
+  {
+    "id": "michael-kane",
+    "name": "Michael Kane",
+    "knownFor": "The argument-based approach to validation, in which test score interpretations and uses are stated as an argument and then evaluated against evidence.",
+    "concepts": []
+  },
+  {
+    "id": "adrian-palmer",
+    "name": "Adrian Palmer",
+    "knownFor": "With Lyle Bachman, frameworks for language test development, including test usefulness and the Assessment Use Argument.",
+    "concepts": []
+  },
+  {
+    "id": "john-a-hawkins",
+    "name": "John A. Hawkins",
+    "knownFor": "Work in language typology and processing, and with Luna Filipović, the identification of criterial features that distinguish learner English at different CEFR levels.",
+    "concepts": []
+  },
+  {
+    "id": "jamal-abedi",
+    "name": "Jamal Abedi",
+    "knownFor": "Research on the assessment of English language learners, including the linguistic complexity of test items and the validity of testing accommodations.",
+    "concepts": []
+  },
+  {
+    "id": "burr-settles",
+    "name": "Burr Settles",
+    "knownFor": "Machine learning research applied to language learning and assessment, including computer-adaptive testing work behind the Duolingo English Test.",
+    "concepts": []
+  },
+  {
+    "id": "geoffrey-laflair",
+    "name": "Geoffrey LaFlair",
+    "knownFor": "Language assessment research, including validation work on the Duolingo English Test.",
+    "concepts": []
+  },
+  {
+    "id": "jared-bernstein",
+    "name": "Jared Bernstein",
+    "knownFor": "Automated assessment of spoken language, including the development of fully automated speaking tests.",
+    "concepts": []
+  },
+  {
+    "id": "elvis-wagner",
+    "name": "Elvis Wagner",
+    "knownFor": "Research on second language listening assessment, including the use of video and authentic spoken texts in listening tests.",
+    "concepts": []
+  },
+  {
+    "id": "daniel-r-isbell",
+    "name": "Daniel R. Isbell",
+    "knownFor": "Research on language testing and assessment, second language pronunciation, instructed second language acquisition and quantitative research methods.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Associate Professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa."
+  },
+  {
+    "id": "benjamin-kremmel",
+    "name": "Benjamin Kremmel",
+    "knownFor": "Research on language assessment, including vocabulary testing and language assessment literacy.",
+    "concepts": []
+  },
+  {
+    "id": "kenji-hakuta",
+    "name": "Kenji Hakuta",
+    "knownFor": "Research on bilingualism and the education of English learners, including a census-based study with Ellen Bialystok and Edward Wiley that tested the critical period hypothesis.",
+    "concepts": []
+  },
+  {
+    "id": "david-singleton",
+    "name": "David Singleton",
+    "knownFor": "Research on the age factor in second language acquisition and critical examination of the critical period hypothesis.",
+    "concepts": []
+  },
+  {
+    "id": "james-flege",
+    "name": "James Flege",
+    "knownFor": "The Speech Learning Model, which explains how adult and child learners perceive and produce second language speech sounds.",
+    "concepts": []
+  },
+  {
+    "id": "gisela-granena",
+    "name": "Gisela Granena",
+    "knownFor": "Research on language aptitude, including implicit and explicit aptitude, and on age effects in second language acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "tammy-gregersen",
+    "name": "Tammy Gregersen",
+    "knownFor": "Research on language anxiety and individual differences, and with Peter MacIntyre, positive psychology in language learning.",
+    "concepts": []
+  },
+  {
+    "id": "ernesto-macaro",
+    "name": "Ernesto Macaro",
+    "knownFor": "Research on language learning strategies, the use of the first language in second language classrooms, and English medium instruction.",
+    "concepts": []
+  },
+  {
+    "id": "geoff-cumming",
+    "name": "Geoff Cumming",
+    "knownFor": "The new statistics: estimation with effect sizes and confidence intervals, plus meta-analysis, in place of reliance on significance testing.",
+    "concepts": []
+  },
+  {
+    "id": "daniel-lakens",
+    "name": "Daniël Lakens",
+    "knownFor": "Work on research methods and statistics, including equivalence testing, sample size justification and open science practices.",
+    "concepts": []
+  },
+  {
+    "id": "eric-jan-wagenmakers",
+    "name": "Eric-Jan Wagenmakers",
+    "knownFor": "Advocacy and tools for Bayesian hypothesis testing, including Bayes factors, and work on replication in psychology.",
+    "concepts": []
+  },
+  {
+    "id": "reza-norouzian",
+    "name": "Reza Norouzian",
+    "knownFor": "Work on statistical methods in second language research, including Bayesian approaches and effect size estimation.",
+    "concepts": []
+  },
+  {
+    "id": "emma-marsden",
+    "name": "Emma Marsden",
+    "knownFor": "Research on instructed second language learning and open science in the field, including the IRIS repository of research materials and work on replication.",
+    "concepts": []
+  },
+  {
+    "id": "graeme-porte",
+    "name": "Graeme Porte",
+    "knownFor": "Promotion of replication research in applied linguistics and second language acquisition.",
+    "concepts": []
+  },
+  {
+    "id": "kara-morgan-short",
+    "name": "Kara Morgan-Short",
+    "knownFor": "Neurocognitive research on second language acquisition, using event-related potentials and artificial language paradigms to study explicit and implicit learning.",
+    "concepts": []
+  },
+  {
+    "id": "b-kumaravadivelu",
+    "name": "B. Kumaravadivelu",
+    "knownFor": "The postmethod condition in language teaching, with macrostrategies guided by the parameters of particularity, practicality and possibility.",
+    "concepts": []
+  },
+  {
+    "id": "simon-borg",
+    "name": "Simon Borg",
+    "knownFor": "Research on language teacher cognition: what teachers think, know and believe, and how this relates to their classroom practice.",
+    "concepts": []
+  },
+  {
+    "id": "patsy-m-lightbown",
+    "name": "Patsy M. Lightbown",
+    "knownFor": "Classroom second language acquisition research and, with Nina Spada, the textbook How Languages Are Learned.",
+    "concepts": []
+  },
+  {
+    "id": "deborah-cameron",
+    "name": "Deborah Cameron",
+    "knownFor": "Research on language and gender, and the concept of verbal hygiene for attempts to regulate and improve language use.",
+    "concepts": []
+  },
+  {
+    "id": "linda-tuhiwai-smith",
+    "name": "Linda Tuhiwai Smith",
+    "knownFor": "Decolonizing Methodologies, a critique of Western research on Indigenous peoples and a case for research led by Indigenous communities.",
+    "concepts": []
+  },
+  {
+    "id": "ewa-czaykowska-higgins",
+    "name": "Ewa Czaykowska-Higgins",
+    "knownFor": "Work on community-based language research with Indigenous communities and language revitalization.",
+    "concepts": []
+  },
+  {
+    "id": "steven-pinker",
+    "name": "Steven Pinker",
+    "knownFor": "The words and rules theory, in which regular past tense forms are built by rule and irregular forms are stored in memory.",
+    "concepts": []
+  },
+  {
+    "id": "michael-t-ullman",
+    "name": "Michael T. Ullman",
+    "knownFor": "The declarative/procedural model, which links the lexicon to declarative memory and grammar to procedural memory in first and second languages.",
+    "concepts": []
+  },
+  {
+    "id": "judy-b-gilbert",
+    "name": "Judy B. Gilbert",
+    "knownFor": "Pronunciation teaching materials, including the Clear Speech series, that put rhythm, stress and intonation at the centre of instruction.",
+    "concepts": []
+  },
+  {
+    "id": "ronald-carter",
+    "name": "Ronald Carter",
+    "knownFor": "With Michael McCarthy, corpus-based description of spoken English grammar using the CANCODE corpus, and work on language awareness in teaching.",
+    "concepts": []
+  },
+  {
+    "id": "michael-mccarthy",
+    "name": "Michael McCarthy",
+    "knownFor": "With Ronald Carter, corpus-based description of spoken English grammar using the CANCODE corpus, and work on vocabulary and discourse in language teaching.",
+    "concepts": []
+  },
+  {
+    "id": "penelope-brown",
+    "name": "Penelope Brown",
+    "knownFor": "With Stephen Levinson, politeness theory, built on positive and negative face and strategies for face-threatening acts.",
+    "concepts": []
+  },
+  {
+    "id": "stephen-c-levinson",
+    "name": "Stephen C. Levinson",
+    "knownFor": "With Penelope Brown, politeness theory, built on positive and negative face, and influential work in pragmatics.",
+    "concepts": []
+  },
+  {
+    "id": "yoshiko-matsumoto",
+    "name": "Yoshiko Matsumoto",
+    "knownFor": "A 1988 critique of the universality of face in politeness theory, based on Japanese, where face concerns one's place within a group.",
+    "concepts": []
+  },
+  {
+    "id": "sachiko-ide",
+    "name": "Sachiko Ide",
+    "knownFor": "The concept of discernment (wakimae) in Japanese politeness, the obligatory choice of forms according to social position.",
+    "concepts": []
+  },
+  {
+    "id": "anna-wierzbicka",
+    "name": "Anna Wierzbicka",
+    "knownFor": "Natural Semantic Metalanguage and cross-cultural pragmatics, including critiques of Anglo-centric assumptions in speech act and politeness research.",
+    "concepts": []
+  },
+  {
+    "id": "gino-eelen",
+    "name": "Gino Eelen",
+    "knownFor": "A Critique of Politeness Theories (2001), which questioned the foundations of earlier politeness models.",
+    "concepts": []
+  },
+  {
+    "id": "richard-j-watts",
+    "name": "Richard J. Watts",
+    "knownFor": "Discursive approaches to politeness, including the distinction between politeness and politic behaviour.",
+    "concepts": []
+  },
+  {
+    "id": "stephen-andrews",
+    "name": "Stephen Andrews",
+    "knownFor": "Research on teacher language awareness, the knowledge about language that teachers draw on in teaching.",
+    "concepts": []
+  },
+  {
+    "id": "debra-myhill",
+    "name": "Debra Myhill",
+    "knownFor": "Research on teaching grammar in the context of writing, showing benefits of contextualized grammar teaching for writing.",
+    "concepts": []
+  },
+  {
+    "id": "richard-e-clark",
+    "name": "Richard E. Clark",
+    "knownFor": "The argument that media are mere vehicles for instruction and do not in themselves influence learning.",
+    "concepts": []
+  },
+  {
+    "id": "robert-b-kozma",
+    "name": "Robert B. Kozma",
+    "knownFor": "The counterargument to Richard Clark that media and their capabilities can influence learning.",
+    "concepts": []
+  },
+  {
+    "id": "nicole-ziegler",
+    "name": "Nicole Ziegler",
+    "knownFor": "Research on second language acquisition, computer-assisted language learning, interaction, individual differences and task-based language teaching.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Associate Professor and Graduate Chair in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa."
+  },
+  {
+    "id": "sangmin-michelle-lee",
+    "name": "Sangmin-Michelle Lee",
+    "knownFor": "Research on machine translation in English as a foreign language writing, including how students revise drafts using machine translation.",
+    "concepts": []
+  },
+  {
+    "id": "david-m-williamson",
+    "name": "David M. Williamson",
+    "knownFor": "With Xiaoming Xi and F. Jay Breyer, a framework for evaluating automated scoring of constructed responses.",
+    "concepts": []
+  },
+  {
+    "id": "william-condon",
+    "name": "William Condon",
+    "knownFor": "Writing assessment research, including critiques of automated essay scoring in large-scale assessment.",
+    "concepts": []
+  },
+  {
+    "id": "elena-cotos",
+    "name": "Elena Cotos",
+    "knownFor": "Research on automated writing evaluation and genre-based tools for academic writing.",
+    "concepts": []
+  },
+  {
+    "id": "michael-byram",
+    "name": "Michael Byram",
+    "knownFor": "The model of intercultural communicative competence in foreign language education.",
+    "concepts": []
+  },
+  {
+    "id": "r-burke-johnson",
+    "name": "R. Burke Johnson",
+    "knownFor": "With Anthony Onwuegbuzie, the case for mixed methods research as a research paradigm combining quantitative and qualitative approaches, grounded in pragmatism.",
+    "concepts": []
+  },
+  {
+    "id": "anthony-j-onwuegbuzie",
+    "name": "Anthony J. Onwuegbuzie",
+    "knownFor": "With R. Burke Johnson, the case for mixed methods research as a research paradigm, and work on mixed methods design and analysis.",
+    "concepts": []
+  },
+  {
+    "id": "jennifer-c-greene",
+    "name": "Jennifer C. Greene",
+    "knownFor": "Mixed methods research and evaluation, including a widely used framework of purposes for mixing methods such as triangulation and complementarity.",
+    "concepts": []
   }
 ]
