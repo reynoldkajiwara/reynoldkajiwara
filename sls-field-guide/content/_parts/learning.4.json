@@ -1,0 +1,825 @@
+{
+  "concepts": [
+    {
+      "id": "zpd-scaffolding",
+      "strand": "learning",
+      "title": "The Zone of Proximal Development and Scaffolding",
+      "aka": [
+        "ZPD"
+      ],
+      "tier": "extended",
+      "order": 21,
+      "gist": "Learners can do more with skilled help than alone, and good help is tuned to that gap, then gradually withdrawn as they take over.",
+      "explain": [
+        "Lev Vygotsky described the zone of proximal development (ZPD) as the distance between what a learner can do independently and what they can do with guidance from someone more capable. The zone shows abilities that are ripening rather than finished. For Vygotsky, teaching does the most good when it works inside that zone, a little ahead of where the learner already is.",
+        "Scaffolding, a term from David Wood, Jerome Bruner and Gail Ross, names the help itself: a tutor keeps the learner interested, simplifies the task, marks what matters and keeps frustration in check. In second language research, Ali Aljaafreh and James Lantolf showed that useful feedback is graduated and contingent. The tutor starts with the most implicit hint, offers more explicit help only when the learner needs it, and then pulls back.",
+        "The ZPD is not a fixed level that one test can measure. It is created in interaction and differs from task to task. Peers can scaffold each other too, as Merrill Swain's studies of collaborative dialogue show. A common criticism is that \"scaffolding\" has become a loose word for any help at all, which loses the core idea that support must fit the learner and fade."
+      ],
+      "example": "A learner writes \"Yesterday I go to the store.\" The tutor first asks, \"Is anything wrong in this sentence?\" If nothing, she points to the verb, then says \"think about tense,\" and only at last supplies \"went.\" In Aljaafreh and Lantolf's tutoring study, learners who at first needed very explicit help later fixed the same kind of error after a brief hint, or on their own. Needing less help was itself the evidence of learning.",
+      "whyItMatters": "It gives a precise way to talk about tutoring, peer review and office hours: good help is matched to the student and meant to disappear. It also explains why a student who needs less help each week is making real progress, even before grades show it.",
+      "sayIt": "The point of getting help is to need less of it. Ask for a small hint first, try again yourself, and ask for more only if you are really stuck.",
+      "misconceptions": [
+        {
+          "myth": "Scaffolding means giving students as much support as possible.",
+          "reality": "Scaffolding is calibrated and temporary. Help beyond what the learner needs, or help that never fades, takes the thinking away from them and slows the move to independent performance."
+        }
+      ],
+      "terms": [
+        {
+          "term": "zone of proximal development",
+          "def": "The gap between what a learner can do alone and what they can do with help from a more capable person."
+        },
+        {
+          "term": "scaffolding",
+          "def": "Temporary, adjustable support that lets a learner complete a task they could not yet manage alone, withdrawn as they gain control."
+        },
+        {
+          "term": "graduated feedback",
+          "def": "Feedback that moves step by step from implicit hints toward explicit correction, stopping at the least help that works."
+        }
+      ],
+      "people": [
+        "Lev Vygotsky",
+        "Jerome Bruner",
+        "James Lantolf",
+        "Merrill Swain"
+      ],
+      "sources": [
+        {
+          "cite": "Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Aljaafreh, A., & Lantolf, J. P. (1994). Negative feedback as regulation and second language learning in the zone of proximal development. The Modern Language Journal, 78(4), 465–483.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1994.tb02064.x"
+        },
+        {
+          "cite": "Lantolf, J. P., & Thorne, S. L. (2006). Sociocultural theory and the genesis of second language development. Oxford University Press.",
+          "year": 2006,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "sociocultural-theory"
+      ],
+      "related": [
+        "dynamic-assessment",
+        "oral-corrective-feedback",
+        "output-hypothesis",
+        "classroom-interaction-irf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "acculturation-model",
+      "strand": "learning",
+      "title": "The Acculturation Model and Social Distance",
+      "tier": "extended",
+      "order": 22,
+      "gist": "John Schumann proposed that learners acquire a language only as far as they are socially and psychologically close to the community that speaks it.",
+      "explain": [
+        "John Schumann built the model from a case study of Alberto, a Costa Rican adult in the United States whose English stayed simplified and pidgin-like over months of observation. Alberto had little contact with English speakers and little wish to join them. Schumann proposed that acculturation, the process of adapting to a new culture, drives acquisition: a learner acquires a language only to the degree that he acculturates to its speakers.",
+        "Schumann divided the gap into social distance and psychological distance. Social distance covers group-level factors, such as whether the two groups see each other as equals, whether the learner's group wants to assimilate, how large and closed it is, and how long it plans to stay. Psychological distance covers the individual, such as language shock, culture shock and motivation.",
+        "Richard Schmidt's study of Wes complicated the picture. Wes was socially well integrated and communicated with confidence, yet his grammar barely developed, so close contact was not enough on its own. Today the model is credited with bringing social context into SLA early. Most researchers, though, see it as too deterministic: it treats groups as fixed and leaves little room for identity, agency and attention."
+      ],
+      "example": "Wes was a Japanese artist living in Honolulu who socialized mostly in English and was well liked by English speakers. By Schumann's measures his social and psychological distance were low, so the model predicted strong acquisition. Over the years Schmidt observed him, Wes became a fluent, effective communicator, yet he still left off plural and past-tense endings and leaned on fixed phrases. Low distance had bought communicative skill, not grammatical accuracy.",
+      "whyItMatters": "Students often assume that moving abroad or making local friends guarantees progress. This model and its critics give a balanced answer: contact and belonging matter a great deal for opportunity and motivation, but they do not by themselves produce accuracy. That balance is useful when advising on study abroad.",
+      "sayIt": "Getting close to the people who speak a language opens the door. Walking through it still takes attention to the language itself, so pair the friendships with some focused study.",
+      "misconceptions": [
+        {
+          "myth": "Living among speakers of a language guarantees you will learn it well.",
+          "reality": "Contact creates opportunities, but learners like Wes show that full social integration can sit alongside limited grammatical development. What learners do with the input, including noticing its forms, matters too."
+        }
+      ],
+      "terms": [
+        {
+          "term": "acculturation",
+          "def": "The process of adapting to the culture and social life of a new community."
+        },
+        {
+          "term": "social distance",
+          "def": "Group-level separation between a learner's community and the target community, such as unequal status, closed groups or a short planned stay."
+        },
+        {
+          "term": "psychological distance",
+          "def": "Individual factors that keep a learner apart from the target community, such as culture shock, language shock and low motivation."
+        }
+      ],
+      "people": [
+        "John Schumann",
+        "Richard Schmidt"
+      ],
+      "sources": [
+        {
+          "cite": "Schumann, J. H. (1978). The pidginization process: A model for second language acquisition. Newbury House.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Schumann, J. H. (1986). Research on the acculturation model for second language acquisition. Journal of Multilingual and Multicultural Development, 7(5), 379–392.",
+          "year": 1986,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/01434632.1986.9994254"
+        },
+        {
+          "cite": "Schmidt, R. W. (1983). Interaction, acculturation, and the acquisition of communicative competence: A case study of an adult. In N. Wolfson & E. Judd (Eds.), Sociolinguistics and language acquisition. Newbury House.",
+          "year": 1983,
+          "kind": "chapter"
+        }
+      ],
+      "prereqs": [
+        "interlanguage",
+        "second-foreign-language-contexts"
+      ],
+      "related": [
+        "noticing-hypothesis",
+        "study-abroad-outcomes",
+        "identity-investment",
+        "fossilization"
+      ],
+      "hawaii": "Richard Schmidt, a longtime University of Hawaiʻi at Mānoa professor, studied Wes, a Japanese artist living in Honolulu. The case became one of the best-known challenges to the Acculturation Model and helped lead Schmidt toward the Noticing Hypothesis.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-socialization",
+      "strand": "learning",
+      "title": "Language Socialization",
+      "tier": "extended",
+      "order": 24,
+      "gist": "Newcomers are socialized through language and into using language, so learning a language and becoming a competent member of a community happen together.",
+      "explain": [
+        "Language socialization began in linguistic anthropology with Elinor Ochs and Bambi Schieffelin. They studied how caregivers in different societies talk to and around children. Their claim has two parts. People are socialized through language, because talk is how values and roles are passed on. And they are socialized to use language, learning what to say, to whom, and when.",
+        "Their comparisons showed that the familiar middle-class Western style, with simplified baby talk and adults treating babbles as conversation, is one cultural pattern among many. Communities differ in who speaks to children, how much they simplify and what counts as a competent speaker. In this view, learning grammar and learning to be a proper member of the group are a single process.",
+        "Patricia Duff, Karen Watson-Gegeo and others brought the approach to second language learning, studying classrooms, homestays, workplaces and heritage-language families. The work relies on long-term ethnography and recordings of everyday interaction. It shows that socialization runs both ways: newcomers can resist, reshape or partly adopt community ways. Its limit is scale, since it offers rich detail about a few settings rather than broad generalizations."
+      ],
+      "example": "Schieffelin worked with Kaluli families in Papua New Guinea. Kaluli mothers did not use simplified baby talk with toddlers. Instead, they modeled a whole utterance and told the child to repeat it to a third person, using the word elema, roughly \"say it like this.\" Through these routines, children learned not only words and grammar but how to tease, request and stand up for themselves in culturally proper ways.",
+      "whyItMatters": "It explains why students who study abroad or join a lab, a team or a workplace learn more than vocabulary: they learn how to be a member. It also helps advisors see heritage speakers and international students as people learning community norms, not just filling grammar gaps.",
+      "sayIt": "When you learn a language among its speakers, you are also learning how to be one of them: how to joke, ask, apologize and show respect. Those things are part of the language, not extras.",
+      "misconceptions": [
+        {
+          "myth": "Every culture talks to babies in simplified baby talk, so that is simply how language learning works.",
+          "reality": "Ochs and Schieffelin showed that caregiver talk varies widely. In some communities adults rarely simplify for young children or treat them as conversation partners, and the children still become fully competent speakers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "language socialization",
+          "def": "The process by which people learn a language and, through it, the values, roles and ways of acting of a community."
+        },
+        {
+          "term": "expert and novice",
+          "def": "The more experienced member who guides, and the newcomer who is being socialized; the roles can shift depending on the activity."
+        }
+      ],
+      "people": [
+        "Elinor Ochs",
+        "Bambi Schieffelin",
+        "Patricia Duff",
+        "Karen Watson-Gegeo"
+      ],
+      "sources": [
+        {
+          "cite": "Ochs, E., & Schieffelin, B. B. (1984). Language acquisition and socialization: Three developmental stories and their implications. In R. A. Shweder & R. A. LeVine (Eds.), Culture theory: Essays on mind, self, and emotion. Cambridge University Press.",
+          "year": 1984,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Watson-Gegeo, K. A. (2004). Mind, language, and epistemology: Toward a language socialization paradigm for SLA. The Modern Language Journal, 88(3), 331–350.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.0026-7902.2004.00233.x"
+        },
+        {
+          "cite": "Duff, P. A., & Talmy, S. (2011). Language socialization approaches to second language acquisition: Social, cultural, and linguistic development in additional languages. In D. Atkinson (Ed.), Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Watson-Gegeo, K. A., & Boggs, S. T. (1977). From verbal play to talk story: The role of routines in speech events among Hawaiian children. In S. Ervin-Tripp & C. Mitchell-Kernan (Eds.), Child discourse (pp. 67–90). Academic Press.",
+          "year": 1977,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-0-12-241950-8.50010-1"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner"
+      ],
+      "related": [
+        "study-abroad-outcomes",
+        "heritage-language-learners",
+        "ethnography",
+        "culturally-sustaining-pedagogy-talk-story"
+      ],
+      "hawaii": "Long before her second language work, Karen Watson-Gegeo, with Stephen Boggs, studied talk story among Hawaiian children: the overlapping, jointly told storytelling they used with one another, and the verbal routines that led up to it.",
+      "confidence": "high"
+    },
+    {
+      "id": "ca-sla-interactional-competence",
+      "strand": "learning",
+      "title": "Conversation Analysis and Interactional Competence",
+      "aka": [
+        "CA-SLA"
+      ],
+      "tier": "extended",
+      "order": 25,
+      "gist": "Close analysis of recorded talk shows second language learning as visible change, over time, in how people manage turns, repair and social actions together.",
+      "explain": [
+        "Conversation analysis (CA) studies recordings of real talk in fine detail: how speakers take turns, open and close topics, and repair trouble. After Alan Firth and Johannes Wagner's 1997 critique of mainstream SLA, researchers began using CA to study learning. Gabriele Kasper and Wagner argue that learning is visible in interaction itself, as change in what a speaker can do with others, not only as change inside the mind.",
+        "What develops is interactional competence: the ability to take turns, repair misunderstandings, show understanding and carry out actions such as disagreeing or telling a story, together with other speakers. Unlike a test score, it partly belongs to the interaction, because what counts as competent depends on what the other person does. Studies follow the same people over months and compare how they handle the same kind of action early and late.",
+        "Researchers in the cognitive tradition ask whether changes in interaction prove that knowledge was acquired, or only that a speaker adapted to a familiar partner and task. CA researchers reply that interaction is where language is used and learned, so it is a fair place to look. The work has also influenced speaking assessment, prompting raters to consider how test takers respond to a partner, not only their accuracy."
+      ],
+      "example": "John Hellermann followed low-level adult English learners in a U.S. classroom for up to two years and studied one small moment: how pairs opened the tasks their teacher assigned. Over time, the same pairs took up words and phrases from the teacher and from each other and used them to get their tasks started in more organized ways. No grammar test would capture this change. It lay in how they ran an activity together, which is what CA treats as learning.",
+      "whyItMatters": "It explains why a student can score well on tests and still struggle in a seminar or a job interview, and the reverse. It supports conversation partners, internships and group work as places where real competence is built, and gives a vocabulary for what speaking courses should develop.",
+      "sayIt": "Speaking well is not just saying correct sentences. It is knowing how to jump in, fix a misunderstanding and respond to the other person, and you build that by talking with real people over time.",
+      "misconceptions": [
+        {
+          "myth": "Interactional competence is just another name for speaking accurately.",
+          "reality": "A speaker can be accurate yet awkward at taking the floor, disagreeing politely or fixing a misunderstanding. Interactional competence concerns managing talk with others, and it can develop separately from grammar."
+        }
+      ],
+      "terms": [
+        {
+          "term": "interactional competence",
+          "def": "The ability to manage talk jointly with others: taking turns, repairing trouble, showing understanding and accomplishing social actions."
+        },
+        {
+          "term": "repair",
+          "def": "The ways speakers stop to fix trouble in speaking, hearing or understanding, such as asking \"sorry?\", restating or correcting a word."
+        },
+        {
+          "term": "turn",
+          "def": "One speaker's contribution to talk, from when they take the floor until another speaker does."
+        }
+      ],
+      "people": [
+        "Gabriele Kasper",
+        "Johannes Wagner",
+        "Numa Markee",
+        "Joan Kelly Hall"
+      ],
+      "sources": [
+        {
+          "cite": "Kasper, G., & Wagner, J. (2011). A conversation-analytic approach to second language acquisition. In D. Atkinson (Ed.), Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Hall, J. K., Hellermann, J., & Pekarek Doehler, S. (Eds.). (2011). L2 interactional competence and development. Multilingual Matters.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847694072"
+        },
+        {
+          "cite": "Hellermann, J. (2008). Social actions for classroom language learning. Multilingual Matters.",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847690272"
+        },
+        {
+          "cite": "Hellermann, J. (2007). The development of practices for action in classroom dyadic interaction: Focus on task openings. The Modern Language Journal, 91(1), 83–96.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2007.00503.x"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner"
+      ],
+      "related": [
+        "conversation-analysis-turn-taking",
+        "conversation-discourse-analysis-methods",
+        "l2-pragmatics-and-pragmatic-failure",
+        "communicative-competence"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for conversation-analytic research on social interaction, following earlier work on speech act pragmatics and verbal protocols.",
+      "confidence": "high"
+    },
+    {
+      "id": "complex-dynamic-systems-theory",
+      "strand": "learning",
+      "title": "Complex Dynamic Systems Theory",
+      "aka": [
+        "CDST",
+        "Dynamic Systems Theory",
+        "complexity theory"
+      ],
+      "tier": "extended",
+      "order": 26,
+      "gist": "Language develops from many interacting factors over time, so progress is nonlinear and variable, and individual learning paths rarely look like the group average.",
+      "explain": [
+        "Complex Dynamic Systems Theory (CDST) borrows ideas from the study of weather, ecosystems and other complex systems. Diane Larsen-Freeman brought it into SLA in 1997, and Kees de Bot, Wander Lowie and Marjolijn Verspoor developed it further. A learner's language is treated as a system of many parts, such as vocabulary, grammar, motivation, input and social setting, all affecting one another and changing over time.",
+        "Because the parts interact, change is nonlinear: small causes can have large effects, and progress comes in plateaus, setbacks and sudden jumps. Variability, the ups and downs from one day to the next, is treated as information rather than measurement noise. A burst of variability can come just before a learner moves to a new stage. Systems can also settle into attractor states, stable patterns that are hard to shift.",
+        "CDST calls for dense longitudinal studies of individuals, since group averages can hide how anyone actually learns. Critics say it describes well but predicts little, and that \"everything is connected\" is hard to test. Supporters answer with new methods, such as time-series analysis and detailed case studies. The approach is now widely used to study motivation, anxiety and teaching as well as language."
+      ],
+      "example": "Diane Larsen-Freeman collected speech and writing from five Chinese learners of English several times over a period of months, measuring complexity, accuracy and fluency. Averaged together, the group improved fairly smoothly. Individually, the picture was messier: each learner followed her own path, with gains, plateaus and slips, and progress on one measure did not always come with progress on the others. The tidy group curve hid how each person actually developed.",
+      "whyItMatters": "It gives advisors a solid answer for students who feel they have stalled or slid backward: plateaus and dips are a normal part of development, not proof of failure. It also warns against judging one student by a class average or by a single test date.",
+      "sayIt": "Language learning is not a straight line. Most people hit plateaus, slip back, then jump ahead. A bad week does not mean you have stopped learning.",
+      "misconceptions": [
+        {
+          "myth": "Ups and downs in a learner's performance are just noise or a sign of carelessness.",
+          "reality": "In CDST, variability is information. It shows the system is changing, and a burst of inconsistency can come right before a learner moves to a new level."
+        }
+      ],
+      "terms": [
+        {
+          "term": "nonlinearity",
+          "def": "The property that effects are not proportional to causes, so a small change can have a large result, or a large one very little."
+        },
+        {
+          "term": "attractor state",
+          "def": "A stable pattern that a system settles into and that takes considerable energy to move it out of."
+        },
+        {
+          "term": "intra-individual variability",
+          "def": "Fluctuation within one learner's performance over time, treated in CDST as a window on development."
+        }
+      ],
+      "people": [
+        "Diane Larsen-Freeman",
+        "Kees de Bot",
+        "Marjolijn Verspoor",
+        "Wander Lowie"
+      ],
+      "sources": [
+        {
+          "cite": "Larsen-Freeman, D. (1997). Chaos/complexity science and second language acquisition. Applied Linguistics, 18(2), 141–165.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/18.2.141"
+        },
+        {
+          "cite": "de Bot, K., Lowie, W., & Verspoor, M. (2007). A Dynamic Systems Theory approach to second language acquisition. Bilingualism: Language and Cognition, 10(1), 7–21.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s1366728906002732"
+        },
+        {
+          "cite": "Larsen-Freeman, D., & Cameron, L. (2008). Complex systems and applied linguistics. Oxford University Press.",
+          "year": 2008,
+          "kind": "book"
+        },
+        {
+          "cite": "Larsen-Freeman, D. (2006). The emergence of complexity, fluency, and accuracy in the oral and written production of five Chinese learners of English. Applied Linguistics, 27(4), 590–619.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/aml029"
+        }
+      ],
+      "prereqs": [
+        "usage-based-approaches",
+        "developmental-sequences"
+      ],
+      "related": [
+        "motivation-dynamics-dmc",
+        "cross-sectional-longitudinal-designs",
+        "fossilization",
+        "teaching-speaking-caf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework",
+      "strand": "learning",
+      "title": "The Douglas Fir Group Framework",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Fifteen scholars from different research traditions proposed in 2016 that language learning happens at once in interaction, in communities and institutions, and within society-wide ideologies.",
+      "explain": [
+        "By the 2010s, SLA had split into many camps: cognitive, sociocultural, usage-based, identity-focused and more. The Douglas Fir Group, fifteen researchers from these different traditions, wrote a joint framework published in The Modern Language Journal in 2016. They did not try to merge the theories. They tried to show how each studies a different layer of one complex reality: multilingual learning in a globalized world.",
+        "The framework has three nested levels. The micro level is moment-to-moment social activity, where learners use their minds and bodies in interaction. The meso level is sociocultural institutions and communities, such as families, schools, workplaces and religious groups, which shape who learns what. The macro level is ideological structures, society-wide beliefs about language, nation, economy and worth. Each level shapes, and is shaped by, the others.",
+        "The group also set out ten themes, among them that language learning is both cognitive and social, that it is bound up with identity and agency, and that emotion plays a part. The framework is widely cited as a map of the field and a call to bridge camps. Critics note that a framework this broad is easier to endorse than to test, and studies that truly connect all three levels remain rare."
+      ],
+      "example": "Picture a teenager from the Philippines at a Honolulu high school. At the micro level, she negotiates meaning with a classmate during a group task. At the meso level, her school places her in an English learner program, and her family's church holds services in Ilocano. At the macro level, public beliefs about \"standard\" English and about immigrants shape how teachers hear her accent. The framework asks researchers to keep all three in view.",
+      "whyItMatters": "It is a handy map for explaining why a Second Language Studies program teaches cognition, classrooms, policy and ideology side by side. A student's progress depends on their mind, their communities and the society around them, and different courses address different layers.",
+      "sayIt": "Learning a language happens in three places at once: in your conversations, in the groups you belong to, like school or family, and in what your whole society believes about languages and the people who speak them.",
+      "misconceptions": [
+        {
+          "myth": "The Douglas Fir Group framework replaced cognitive theories of SLA with social ones.",
+          "reality": "It explicitly includes cognition. Its aim was to connect cognitive and social traditions as studies of different levels of the same process, not to declare one side the winner."
+        }
+      ],
+      "terms": [
+        {
+          "term": "micro level",
+          "def": "Moment-to-moment social activity, where learners interact using language, gesture and other resources."
+        },
+        {
+          "term": "meso level",
+          "def": "Sociocultural institutions and communities, such as schools, families and workplaces, that shape learners' opportunities."
+        },
+        {
+          "term": "macro level",
+          "def": "Society-wide ideological structures, such as beliefs about language, nation and economic value."
+        },
+        {
+          "term": "transdisciplinary",
+          "def": "Going beyond borrowing between fields to frame shared problems that no single tradition can address on its own."
+        }
+      ],
+      "people": [
+        "Diane Larsen-Freeman",
+        "Lourdes Ortega",
+        "Merrill Swain",
+        "Bonny Norton"
+      ],
+      "sources": [
+        {
+          "cite": "The Douglas Fir Group. (2016). A transdisciplinary framework for SLA in a multilingual world. The Modern Language Journal, 100(S1), 19–47.",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/modl.12301"
+        },
+        {
+          "cite": "Atkinson, D. (Ed.). (2011). Alternative approaches to second language acquisition. Routledge.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203830932"
+        }
+      ],
+      "prereqs": [
+        "social-turn-firth-wagner",
+        "usage-based-approaches"
+      ],
+      "related": [
+        "language-ideologies",
+        "identity-investment",
+        "complex-dynamic-systems-theory",
+        "sociocultural-theory"
+      ],
+      "hawaii": "Lourdes Ortega, one of the fifteen authors, earned her PhD in Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "zpd-scaffolding--1",
+      "concept": "zpd-scaffolding",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A peer tutor says she always gives students the correct answer right away so they do not get frustrated. Using the ZPD and scaffolding, what would you suggest she change, and why?",
+      "answer": "Start with the least explicit help, such as asking whether anything looks wrong, and give more only if the student needs it. Handing over the answer skips the student's own attempt, hides what they can nearly do alone, and builds no independence. Help should shrink as the student gains control.",
+      "points": [
+        "Begin with implicit hints and increase only as needed",
+        "The learner should do as much of the work as possible",
+        "Support should fade over time",
+        "Needing less help is a sign of progress"
+      ]
+    },
+    {
+      "id": "zpd-scaffolding--2",
+      "concept": "zpd-scaffolding",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two students both fail to correct the same past-tense error on their own. With a tutor, one fixes it after \"look at this line again,\" while the other needs the tutor to say the correct form. What would a sociocultural researcher conclude?",
+      "choices": [
+        "They are at the same level, because neither student corrected it alone",
+        "The second student lacks aptitude and belongs in a lower class",
+        "The first student is closer to independent control of the form",
+        "Only their unassisted test scores count as evidence of learning"
+      ],
+      "answer": 2,
+      "why": "How much help a learner needs reveals development that unassisted performance hides. The first trap treats solo performance as the whole story, which is exactly what the ZPD concept challenges. The aptitude and test-score choices ignore what assisted performance shows."
+    },
+    {
+      "id": "zpd-scaffolding--3",
+      "concept": "zpd-scaffolding",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In graduated feedback, a tutor begins with explicit correction and moves to subtle hints later.",
+      "answer": false,
+      "why": "It runs the other way. The tutor starts with the most implicit help and becomes more explicit only if the learner needs it, so the learner does as much of the work as possible."
+    },
+    {
+      "id": "zpd-scaffolding--4",
+      "concept": "zpd-scaffolding",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "A learner writes \"Yesterday I go to the store.\" Put these tutor moves in the order graduated feedback would use them.",
+      "sequence": [
+        "Ask whether anything in the sentence is wrong",
+        "Point to the verb",
+        "Say \"think about tense\"",
+        "Supply the form \"went\""
+      ],
+      "why": "Each step gives a little more help than the last. The tutor stops at whichever step lets the learner fix it, so supplying the answer comes only at the end."
+    },
+    {
+      "id": "zpd-scaffolding--5",
+      "concept": "zpd-scaffolding",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Support that is tuned to a learner's needs and gradually withdrawn as they gain control is called ___.",
+      "answers": [
+        "scaffolding"
+      ],
+      "why": "Scaffolding, a term from Wood, Bruner and Ross, is temporary by design. Help that never fades is not scaffolding in the original sense."
+    },
+    {
+      "id": "acculturation-model--1",
+      "concept": "acculturation-model",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why Schmidt's case of Wes was a problem for the Acculturation Model.",
+      "answer": "The model predicts that low social and psychological distance leads to strong acquisition. Wes was well integrated and socially close to English speakers, yet his grammar stayed limited even as he became a fluent communicator. So closeness alone did not produce accuracy, which suggests other factors, such as attention to form, matter.",
+      "points": [
+        "The model ties acquisition to social and psychological closeness",
+        "Wes had low distance",
+        "He became a good communicator but grammar barely developed",
+        "Contact is not sufficient for accuracy"
+      ]
+    },
+    {
+      "id": "acculturation-model--2",
+      "concept": "acculturation-model",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        [
+          "Acculturation",
+          "Adapting to the culture and social life of a new community"
+        ],
+        [
+          "Social distance",
+          "Group-level separation, such as unequal status or a short planned stay"
+        ],
+        [
+          "Psychological distance",
+          "Individual factors such as culture shock and low motivation"
+        ]
+      ],
+      "why": "Schumann split distance into a group level (social) and an individual level (psychological). Acculturation is the overall process the two kinds of distance hold back."
+    },
+    {
+      "id": "acculturation-model--3",
+      "concept": "acculturation-model",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student spends a year in Spain but lives with English-speaking classmates, rarely talks to locals, and plans to leave as soon as the year ends. What would the Acculturation Model predict?",
+      "choices": [
+        "Rapid acquisition, since living abroad supplies plenty of input",
+        "Normal acquisition, since adults learn mainly by studying rules",
+        "Early fossilization, since she began after the critical period",
+        "Limited acquisition, since her social and psychological distance is high"
+      ],
+      "answer": 3,
+      "why": "The model makes social and psychological closeness the key variable, and she has little of either. The first choice assumes being in the country is enough, which the model denies. The other two appeal to explanations the model does not use."
+    },
+    {
+      "id": "acculturation-model--4",
+      "concept": "acculturation-model",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Schmidt's study of Wes supported the Acculturation Model's prediction that a socially integrated learner will acquire grammar well.",
+      "answer": false,
+      "why": "Wes was socially integrated but his grammar barely developed, so the case challenged the model rather than supporting it."
+    },
+    {
+      "id": "language-socialization--1",
+      "concept": "language-socialization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An international student says her English is fine but she still feels like an outsider in her lab group. How would a language socialization view describe what she is still learning?",
+      "answer": "She is being socialized into a community: learning how members joke, ask for help, disagree, and show expertise or deference. In this view those ways of using language are part of learning the language, and they are learned through participation over time, not just from grammar study.",
+      "points": [
+        "Learning a language includes learning to be a community member",
+        "Socialization happens through language and into using language",
+        "It takes participation over time",
+        "Norms vary by community"
+      ]
+    },
+    {
+      "id": "language-socialization--2",
+      "concept": "language-socialization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher wants to know how exchange students in Japanese homestays learn when to use polite and casual speech. Which design fits a language socialization approach best?",
+      "choices": [
+        "Record dinner-table talk over months and follow how students' choices change",
+        "Give a grammar test of polite verb forms before and after the stay",
+        "Run a lab experiment timing how fast students recognize polite forms",
+        "Survey students once about their attitudes toward Japanese culture"
+      ],
+      "answer": 0,
+      "why": "Language socialization research relies on long-term recordings of everyday interaction in the community. A grammar test or reaction-time study captures knowledge of forms, not how use is learned in context, and a one-time survey captures attitudes rather than socialization."
+    },
+    {
+      "id": "language-socialization--3",
+      "concept": "language-socialization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Language socialization research found that communities differ in whether adults simplify their speech for young children.",
+      "answer": true,
+      "why": "Ochs and Schieffelin showed that simplified baby talk is one cultural pattern among many. Kaluli mothers, for example, modeled full utterances for children to repeat instead."
+    },
+    {
+      "id": "language-socialization--4",
+      "concept": "language-socialization",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "In language socialization research, the newcomer is called the novice, and the more experienced member who guides them is called the ___.",
+      "answers": [
+        "expert",
+        "an expert",
+        "expert member"
+      ],
+      "why": "Expert and novice are roles in an activity, not fixed identities. A newcomer can be the expert in another setting, and socialization can flow both ways."
+    },
+    {
+      "id": "ca-sla-interactional-competence--1",
+      "concept": "ca-sla-interactional-competence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student has a high speaking test score but freezes in seminar discussions. Using the idea of interactional competence, explain how both can be true.",
+      "answer": "A test may measure accuracy and fluency in a monologue, while a seminar demands managing talk with others: finding a moment to take a turn, responding to what was just said, disagreeing politely and repairing misunderstandings. Interactional competence is a separate ability, built through practice in real interaction.",
+      "points": [
+        "Accuracy is not the same as managing talk with others",
+        "Interactional competence includes turn-taking, repair and social actions",
+        "It depends partly on the other speakers",
+        "It develops through participation over time"
+      ]
+    },
+    {
+      "id": "ca-sla-interactional-competence--2",
+      "concept": "ca-sla-interactional-competence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records the same learner telling stories to classmates in September and again in May. In May the learner previews the story, checks that listeners are following, and handles their questions smoothly. How would a CA researcher describe this?",
+      "choices": [
+        "As evidence that her underlying grammar has been fully acquired",
+        "As a performance effect with no bearing on what she has learned",
+        "As a result of lowered anxiety letting more input reach her",
+        "As learning, visible as change in how she organizes the activity"
+      ],
+      "answer": 3,
+      "why": "CA-SLA treats change in how a person accomplishes actions with others as learning itself. The first choice reaches for hidden grammar the data do not show, the second dismisses interaction as mere performance, and the third borrows the affective filter."
+    },
+    {
+      "id": "ca-sla-interactional-competence--3",
+      "concept": "ca-sla-interactional-competence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In this approach, interactional competence belongs entirely to the individual speaker, like a fixed score.",
+      "answer": false,
+      "why": "Interactional competence is partly co-constructed: what counts as competent depends on what the other speakers do. That is one reason it is hard to capture with a single score."
+    },
+    {
+      "id": "ca-sla-interactional-competence--4",
+      "concept": "ca-sla-interactional-competence",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "When a listener says \"sorry?\" and the speaker restates what she said, conversation analysts call this sequence ___.",
+      "answers": [
+        "repair",
+        "a repair",
+        "repair sequence",
+        "a repair sequence"
+      ],
+      "why": "Repair is how speakers fix trouble in speaking, hearing or understanding. How learners handle repair is one of the clearest windows on interactional competence."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--1",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student shows you writing scores that went up, then down, then up again across a semester, and says she is getting worse. How would CDST interpret this?",
+      "answer": "Development is nonlinear, so dips and plateaus are normal. Variability can mean her system is reorganizing, often just before a jump to a new level. One low point does not show decline, and her path need not match a smooth class average.",
+      "points": [
+        "Development is nonlinear",
+        "Variability is information, not just noise",
+        "Instability can come before a new stage",
+        "Individual paths differ from group averages"
+      ]
+    },
+    {
+      "id": "complex-dynamic-systems-theory--2",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher averages the scores of 40 learners at four time points, finds steady improvement, and concludes that each learner improves steadily. What is the CDST objection?",
+      "choices": [
+        "The sample is too small to detect any improvement at all",
+        "Steady gains prove that acquisition follows a fixed order",
+        "Linear gains show that input frequency is the only cause",
+        "Averages can smooth over individual paths full of dips and jumps"
+      ],
+      "answer": 3,
+      "why": "CDST stresses that a group curve may describe no actual learner, as Larsen-Freeman's case data showed. The other choices misread the problem as sample size, developmental order or a single cause."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--3",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In CDST, a burst of variability in a learner's performance can signal that she is about to move to a new stage.",
+      "answer": true,
+      "why": "CDST treats variability as information. Instability often comes when a system is reorganizing, and that can precede a shift to a new level."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--4",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "A stable pattern that a complex system settles into, and that is hard to dislodge, is called an ___ state.",
+      "answers": [
+        "attractor"
+      ],
+      "why": "Attractor states help explain why some learner patterns persist for years. They are stable but not necessarily permanent."
+    },
+    {
+      "id": "complex-dynamic-systems-theory--5",
+      "concept": "complex-dynamic-systems-theory",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each CDST term to its meaning.",
+      "pairs": [
+        [
+          "Nonlinearity",
+          "Effects are not proportional to their causes"
+        ],
+        [
+          "Variability",
+          "Ups and downs within one learner over time"
+        ],
+        [
+          "Attractor state",
+          "A stable pattern the system tends to settle into"
+        ],
+        [
+          "Interconnectedness",
+          "Changes in one factor ripple through the others"
+        ]
+      ],
+      "why": "These ideas fit together: interconnected parts produce nonlinear change, which shows up as variability, until the system settles into an attractor state."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--1",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore asks why her Second Language Studies major includes courses on both language processing and language policy. How could the Douglas Fir Group framework answer her?",
+      "answer": "The framework says language learning happens at three linked levels: interaction in the moment, communities and institutions such as schools, and society-wide ideologies. Processing courses look closely at the first level and policy courses at the third. Understanding learning needs all of them, because each level shapes the others.",
+      "points": [
+        "Three nested levels: micro, meso, macro",
+        "Different traditions study different levels",
+        "The levels shape one another",
+        "Cognition and social context both matter"
+      ]
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--2",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each example to the level of the Douglas Fir Group framework it illustrates.",
+      "pairs": [
+        [
+          "Two classmates negotiating meaning in a pair task",
+          "Micro level"
+        ],
+        [
+          "A school's policy for placing English learners",
+          "Meso level"
+        ],
+        [
+          "Public beliefs about which accents sound educated",
+          "Macro level"
+        ]
+      ],
+      "why": "The micro level is moment-to-moment interaction, the meso level is institutions and communities, and the macro level is society-wide ideology. A school policy is institutional, so it sits in the middle."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--3",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that heritage speakers in a university Korean class participate less than other students. Which follow-up question best reflects the Douglas Fir Group framework?",
+      "choices": [
+        "Which single cognitive factor, such as working memory, best predicts their participation?",
+        "How do classroom talk, program design and beliefs about \"real\" speakers work together here?",
+        "Would a stricter participation grade make these students speak up more often in class?",
+        "Which single teaching method works best for heritage learners in every kind of program?"
+      ],
+      "answer": 1,
+      "why": "The framework asks researchers to connect the micro, meso and macro levels rather than isolate one cause. The other choices each look at a single factor or a single fix."
+    },
+    {
+      "id": "douglas-fir-transdisciplinary-framework--4",
+      "concept": "douglas-fir-transdisciplinary-framework",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The Douglas Fir Group framework treats cognition as part of language learning rather than replacing cognitive approaches with social ones.",
+      "answer": true,
+      "why": "A common misreading is that the framework is purely social. Its authors came from cognitive and social traditions alike, and it explicitly places cognition within interaction at the micro level."
+    }
+  ]
+}

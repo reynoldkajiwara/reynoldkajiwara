@@ -1,0 +1,758 @@
+{
+  "concepts": [
+    {
+      "id": "linguistic-human-rights",
+      "strand": "society",
+      "title": "Linguistic human rights and linguicism",
+      "tier": "extended",
+      "order": 21,
+      "gist": "The linguistic human rights view holds that people are entitled to learn and live in their own language, and calls discrimination on the basis of language linguicism.",
+      "explain": [
+        "Tove Skutnabb-Kangas and Robert Phillipson argued that language belongs among basic human rights. At minimum, a person should be able to identify with a mother tongue, learn it well, and use it in school and public life. When children can only be educated through a dominant language and their home language is pushed out, these scholars see a rights violation, not just a teaching choice.",
+        "Skutnabb-Kangas coined the term linguicism, by analogy with racism and sexism, for ideologies, structures and practices that divide power and resources unequally on the basis of language. The term names something that can be built into institutions, such as a school system that funds only one language, even when no individual means any harm.",
+        "The framework has critics. Some sociolinguists say rights talk treats languages as fixed, countable things owned by tidy groups, which fits poorly with mobile, mixed repertoires. Others note that rights on paper often go unenforced. Defenders such as Stephen May reply that minority communities still need legal protection, and that a rights frame can sit alongside a more fluid view of language."
+      ],
+      "example": "A six-year-old who speaks a minority language at home starts at a school where only the national language may be used, and speaking her own language in the hallway earns a reprimand. A few years later she reads the national language adequately but can no longer talk easily with her grandparents. A linguistic human rights analysis says the harm is not her slower start. It is that the system never gave her the right to keep and learn her own language.",
+      "whyItMatters": "Students from immigrant, Indigenous and minority-language families often carry quiet stories of being told their home language was a problem. This framework gives them, and you, words for naming that experience, and it connects coursework to careers in policy, advocacy, interpreting and minority-language education.",
+      "sayIt": "Being made to give up your home language to get an education isn't just a personal loss. Many scholars treat it as a human rights issue, and they have a word for language-based discrimination: linguicism.",
+      "misconceptions": [
+        {
+          "myth": "Linguicism only counts when someone is openly insulted for the way they speak.",
+          "reality": "Linguicism also covers structures, such as schools, courts or hiring rules that work in only one language, which disadvantage speakers of other languages even when nobody intends harm."
+        }
+      ],
+      "terms": [
+        {
+          "term": "linguicism",
+          "def": "Ideologies, structures and practices that divide power and resources unequally between groups defined by language."
+        },
+        {
+          "term": "mother tongue",
+          "def": "In this framework, a language a person learned first or identifies with, used as the basis for claims to education in that language."
+        },
+        {
+          "term": "tolerance vs. promotion rights",
+          "def": "Tolerance-oriented rights protect people from interference when they use a language; promotion-oriented rights require the state to support it, for example in schools or courts."
+        }
+      ],
+      "people": [
+        "Tove Skutnabb-Kangas",
+        "Robert Phillipson",
+        "Stephen May"
+      ],
+      "sources": [
+        {
+          "cite": "Skutnabb-Kangas, T., & Phillipson, R. (Eds.). (1995). Linguistic human rights: Overcoming linguistic discrimination. Mouton de Gruyter.",
+          "year": 1995,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9783110866391"
+        },
+        {
+          "cite": "Skutnabb-Kangas, T. (2000). Linguistic genocide in education, or worldwide diversity and human rights? Lawrence Erlbaum.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "May, S. (2012). Language and minority rights: Ethnicity, nationalism and the politics of language (2nd ed.). Routledge.",
+          "year": 2012,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-policy-planning"
+      ],
+      "related": [
+        "orientations-language-planning",
+        "linguistic-imperialism",
+        "indigenous-language-rights-policy",
+        "additive-subtractive-bilingualism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story",
+      "strand": "society",
+      "title": "Culturally sustaining pedagogy and talk story",
+      "tier": "extended",
+      "order": 23,
+      "gist": "Teaching works better when it builds on how students already talk at home, and culturally sustaining pedagogy adds that schools should keep those ways of talking alive, not replace them.",
+      "explain": [
+        "In the 1970s, researchers at the Kamehameha Early Education Program (KEEP) in Honolulu were looking for better ways to teach reading to Native Hawaiian children. Kathryn Au and her colleagues noticed that children who seemed quiet in standard question-and-answer lessons talked eagerly in a style like talk story, a local genre in which several people build a narrative together, overlapping and finishing each other's turns.",
+        "Reading lessons were redesigned so that children could respond together and co-narrate while the teacher steered toward comprehension of the text. Au's analysis of one such lesson showed the children taking an active part and reasoning about the story. The broader lesson was that the classroom's rules for participation, not the children's abilities, had been the barrier.",
+        "Later work generalized the insight. Gloria Ladson-Billings proposed culturally relevant pedagogy. Django Paris, later writing with H. Samy Alim, argued for culturally sustaining pedagogy: schools should not just use home language as a bridge to the standard but help keep it alive. Teachers still debate how this fits with exams and standard-language demands, and researchers warn against treating any culture as one fixed style."
+      ],
+      "example": "A teacher reads a story with a small group and asks what the main character might do next. Instead of calling on one child at a time, she lets several children answer at once, picks up their overlapping ideas, and then asks one of them to show where the text supports a prediction. A boy who never raised his hand in recitation lessons offers three predictions in ten minutes, and one of them is the best reading of the story.",
+      "whyItMatters": "Many students in Hawaiʻi and elsewhere have been labeled shy or unprepared when they were really facing unfamiliar rules for talking. This idea helps you reframe that story with students, and it points future teachers toward classroom routines that draw on what learners already bring.",
+      "sayIt": "Sometimes a student isn't quiet because they have nothing to say. The classroom just runs on talking rules they didn't grow up with. Good teaching changes those rules so students can use what they already know.",
+      "misconceptions": [
+        {
+          "myth": "Culturally sustaining teaching means lowering standards so students feel comfortable.",
+          "reality": "The KEEP lessons still aimed at reading comprehension. What changed was how students could take part, which opened a route to the same academic goals while respecting community ways of talking."
+        }
+      ],
+      "terms": [
+        {
+          "term": "talk story",
+          "def": "A Hawaiʻi conversational genre, often in Pidgin, in which speakers jointly build stories and banter, with overlapping turns and shared narration."
+        },
+        {
+          "term": "participation structure",
+          "def": "The unwritten rules for who may speak, when and how in an activity, such as raising hands and answering one at a time."
+        },
+        {
+          "term": "culturally sustaining pedagogy",
+          "def": "Teaching that aims to maintain and develop students' community languages and cultural practices while also giving access to dominant ones."
+        }
+      ],
+      "people": [
+        "Kathryn Au",
+        "Gloria Ladson-Billings",
+        "Django Paris",
+        "H. Samy Alim"
+      ],
+      "sources": [
+        {
+          "cite": "Au, K. H. (1980). Participation structures in a reading lesson with Hawaiian children: Analysis of a culturally appropriate instructional event. Anthropology & Education Quarterly, 11(2), 91–115.",
+          "year": 1980,
+          "kind": "article",
+          "url": "https://doi.org/10.1525/aeq.1980.11.2.05x1874b"
+        },
+        {
+          "cite": "Ladson-Billings, G. (1995). Toward a theory of culturally relevant pedagogy. American Educational Research Journal, 32(3), 465–491.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/00028312032003465"
+        },
+        {
+          "cite": "Paris, D. (2012). Culturally sustaining pedagogy: A needed change in stance, terminology, and practice. Educational Researcher, 41(3), 93–97.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/0013189x12441244"
+        },
+        {
+          "cite": "Paris, D., & Alim, H. S. (2014). What are we seeking to sustain through culturally sustaining pedagogy? A loving critique forward. Harvard Educational Review, 84(1), 85–100.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.17763/haer.84.1.982l873k2ht16m77"
+        }
+      ],
+      "prereqs": [
+        "difference-not-deficit"
+      ],
+      "related": [
+        "pidgin-in-hawaii-schools",
+        "hawaii-creole-pidgin",
+        "classroom-interaction-irf",
+        "language-socialization"
+      ],
+      "hawaii": "KEEP was a Kamehameha Schools research and development program in Honolulu, begun in the 1970s to improve reading instruction for Native Hawaiian children. Its talk story style reading lessons, analyzed by Kathryn Au, are a well-known early example of matching classroom talk to community ways of speaking.",
+      "confidence": "high"
+    },
+    {
+      "id": "linguistic-landscape",
+      "strand": "society",
+      "title": "Linguistic landscape: reading the languages on signs",
+      "tier": "extended",
+      "order": 24,
+      "gist": "The languages on a place's public signs show which languages hold power and life there, and whether official policy matches what people actually do.",
+      "explain": [
+        "Rodrigue Landry and Richard Bourhis defined the linguistic landscape as the language visible on road signs, billboards, street names, place names, shop signs and government buildings in an area. They argued that it does two jobs. It informs, telling you which languages you can be served in, and it symbolizes, signaling whose language counts and shaping how strong speakers feel their group is.",
+        "Researchers often compare top-down signs, put up by governments, with bottom-up signs made by shops, residents and community groups. The gap is revealing. A policy may promise equal status for two languages while private signs use only one, or a language with no official role may fill shop windows because its speakers run the businesses there.",
+        "Edited volumes by Elana Shohamy and Durk Gorter in the 2000s helped turn this into a field, which now studies graffiti, menus, protest banners and screens as well as signs. Its limit is that counting signs shows what is displayed, not who reads them or what they mean to people, so stronger studies add interviews and observation."
+      ],
+      "example": "A class walks four blocks of a city neighborhood and photographs every sign. Back in the room they code each one: which languages appear, which is printed first or largest, and whether a government or a business made it. Street names and the post office use only the national language, but many restaurant signs and community notices are in two immigrant languages. The photos show a multilingual neighborhood that the official signs never acknowledge.",
+      "whyItMatters": "It is one of the easiest research projects to hand an undergraduate: a phone, a neighborhood and a coding sheet. It also shows students that language policy lives not only in laws but in what they walk past every day.",
+      "sayIt": "Next time you walk down a street, look at which languages are on the signs, which one comes first, and who put them up. It's a quick read on whose language has power there.",
+      "misconceptions": [
+        {
+          "myth": "If a language appears on lots of signs, lots of people there must speak it.",
+          "reality": "Signs can be aimed at tourists, used for style or prestige, or required by law. Display tells you about status and audience, so researchers check sign counts against what residents actually speak."
+        }
+      ],
+      "terms": [
+        {
+          "term": "top-down and bottom-up signs",
+          "def": "Signs placed by governments and official bodies, compared with signs placed by businesses, residents and community groups."
+        },
+        {
+          "term": "ethnolinguistic vitality",
+          "def": "A language group's strength as a distinct community, shaped by its numbers, status and institutional support."
+        },
+        {
+          "term": "symbolic function",
+          "def": "What a sign says about the status of a language, apart from the information it carries."
+        }
+      ],
+      "people": [
+        "Rodrigue Landry",
+        "Richard Bourhis",
+        "Elana Shohamy",
+        "Durk Gorter"
+      ],
+      "sources": [
+        {
+          "cite": "Landry, R., & Bourhis, R. Y. (1997). Linguistic landscape and ethnolinguistic vitality: An empirical study. Journal of Language and Social Psychology, 16(1), 23–49.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0261927x970161002"
+        },
+        {
+          "cite": "Gorter, D. (Ed.). (2006). Linguistic landscape: A new approach to multilingualism. Multilingual Matters.",
+          "year": 2006,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853599170"
+        },
+        {
+          "cite": "Shohamy, E., & Gorter, D. (Eds.). (2009). Linguistic landscape: Expanding the scenery. Routledge.",
+          "year": 2009,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-policy-planning"
+      ],
+      "related": [
+        "language-maintenance-shift",
+        "language-attitudes-prestige",
+        "language-commodification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-commodification",
+      "strand": "society",
+      "title": "Language as a commodity in the global economy",
+      "tier": "extended",
+      "order": 25,
+      "gist": "In today's economy, languages are increasingly sold and hired as money-making skills, not only held as signs of who you are, and that changes who benefits.",
+      "explain": [
+        "Monica Heller noticed a shift in how francophone minorities in Canada talked about French. For generations it had been defended mainly as a matter of pride, identity and heritage. In the new service and information economy it was also becoming a product: bilingual call centers, tourism and translation turned French into a skill that employers paid for.",
+        "Heller and Alexandre Duchêne describe this as a tension between pride and profit. Commodification can bring jobs and new value to minority languages. But markets reward particular, standardized, measurable versions of a language, often certified by tests, and can drop a language when it stops paying. Workers may be scripted, monitored and judged on how they sound.",
+        "The idea is tied to critiques of neoliberalism, the view that markets should organize more of social life, including education. Others point out that people have always learned languages for work, and that seeing a language as useful is not harmful in itself. The question the field keeps asking is who gains and who is left out."
+      ],
+      "example": "A call center in a small bilingual town advertises jobs for staff who speak English and French. Applicants who grew up speaking the local French variety are tested and told to use a more standard French and a company script. Some local speakers do not pass, and the company recruits people from the city who have the preferred accent. The minority language now earns money, but not for all of its speakers.",
+      "whyItMatters": "Students often choose languages and majors for their job value, and that is legitimate. This concept helps you talk honestly about which varieties and certificates employers reward, and why a heritage speaker's real skills may be undervalued until they are packaged in a form employers recognize.",
+      "sayIt": "Your languages are genuinely worth something on the job market. Just know that employers tend to pay for certain versions of a language, so it helps to understand that game without letting it define your languages for you.",
+      "misconceptions": [
+        {
+          "myth": "If a language becomes economically valuable, all of its speakers benefit.",
+          "reality": "Markets usually reward standardized varieties and certified skills, so speakers of local or nonstandard varieties can be passed over even as the language itself gains value."
+        }
+      ],
+      "terms": [
+        {
+          "term": "commodification",
+          "def": "Treating something, here a language or a way of speaking, as a product that can be bought, sold or turned into profit."
+        },
+        {
+          "term": "neoliberalism",
+          "def": "A political and economic approach that extends market logic, competition and individual choice into areas such as education and public services."
+        },
+        {
+          "term": "pride and profit",
+          "def": "Duchêne and Heller's shorthand for valuing a language as identity versus valuing it as an economic resource."
+        }
+      ],
+      "people": [
+        "Monica Heller",
+        "Alexandre Duchêne"
+      ],
+      "sources": [
+        {
+          "cite": "Heller, M. (2003). Globalization, the new economy, and the commodification of language and identity. Journal of Sociolinguistics, 7(4), 473–492.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-9841.2003.00238.x"
+        },
+        {
+          "cite": "Heller, M. (2010). The commodification of language. Annual Review of Anthropology, 39, 101–114.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1146/annurev.anthro.012809.104951"
+        },
+        {
+          "cite": "Duchêne, A., & Heller, M. (Eds.). (2012). Language in late capitalism: Pride and profit. Routledge.",
+          "year": 2012,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "language-ideologies"
+      ],
+      "related": [
+        "standard-language-ideology",
+        "heritage-language-learners",
+        "linguistic-imperialism",
+        "linguistic-landscape"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "superdiversity-globalization",
+      "strand": "society",
+      "title": "Superdiversity and the sociolinguistics of globalization",
+      "tier": "extended",
+      "order": 26,
+      "gist": "Migration and digital media have made communities so mixed and mobile that sociolinguists now study people's movable language resources rather than fixed languages in fixed places.",
+      "explain": [
+        "Steven Vertovec coined superdiversity for the new complexity of migration to cities such as London. It is not just more nationalities. Within each group, people differ in legal status, length of stay, religion, languages, education and ties to home, so a label like \"the Somali community\" hides enormous variation.",
+        "Jan Blommaert, Ben Rampton and others carried the idea into sociolinguistics. If people move, and phones keep them talking across continents, then a language tied to a place is too blunt a unit. They study repertoires, the pieces of languages, registers, scripts and styles a person picks up, and how those pieces gain or lose value as they travel. An accent that sounds educated in one country can sound foreign in another.",
+        "The concept has critics. Some ask whether such diversity is really new, since port cities and colonies were long multilingual, and whether the term mainly describes Western European cities. Others worry that stressing fluid resources can hide lasting inequality. Most scholars now use superdiversity as a lens for looking closely, not as a description of everywhere."
+      ],
+      "example": "A teenager in an English city was born in Portugal to parents from Angola. She speaks Portuguese with her mother, a few Kimbundu phrases with her grandmother on video calls, school English in class, a local youth style with friends, and Korean words picked up from K-pop fan pages. Asking for her first language captures very little. Describing her repertoire, and where each part counts, captures much more.",
+      "whyItMatters": "Many students do not fit forms that ask for one native language or one home country. This lens helps you take their complicated profiles seriously in advising and placement, and it connects to careers in migration services, schools and community organizations.",
+      "sayIt": "A lot of people don't have one tidy language. They have a toolkit of pieces from different places, and the interesting question is which pieces count where.",
+      "misconceptions": [
+        {
+          "myth": "Superdiversity just means that speakers of many different languages live in one place.",
+          "reality": "Vertovec's point is diversity within groups too: differences in legal status, length of residence, education and networks mean people from the same country can live very different linguistic lives."
+        }
+      ],
+      "terms": [
+        {
+          "term": "superdiversity",
+          "def": "Vertovec's term for diversity layered on diversity, where migrants differ not only by origin but by status, duration of stay, language and networks."
+        },
+        {
+          "term": "mobile resources",
+          "def": "Bits of language, accent and style that travel with people and are valued differently in each new setting."
+        }
+      ],
+      "people": [
+        "Steven Vertovec",
+        "Jan Blommaert",
+        "Ben Rampton"
+      ],
+      "sources": [
+        {
+          "cite": "Vertovec, S. (2007). Super-diversity and its implications. Ethnic and Racial Studies, 30(6), 1024–1054.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/01419870701599465"
+        },
+        {
+          "cite": "Blommaert, J. (2010). The sociolinguistics of globalization. Cambridge University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Blommaert, J., & Rampton, B. (2011). Language and superdiversity. Diversities, 13(2).",
+          "year": 2011,
+          "kind": "article"
+        }
+      ],
+      "prereqs": [
+        "speech-community-repertoire"
+      ],
+      "related": [
+        "translanguaging",
+        "english-as-lingua-franca",
+        "digital-wilds-extramural-learning",
+        "language-commodification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "decolonial-southern-perspectives",
+      "strand": "society",
+      "title": "Decolonial and Southern perspectives in applied linguistics",
+      "tier": "extended",
+      "order": 27,
+      "gist": "Decolonial scholars argue that applied linguistics rests on Euro-American ideas about language and knowledge, and that Indigenous and Global South ways of knowing deserve a central place.",
+      "explain": [
+        "Many basic tools of the field, such as the idea of separate, countable languages with names, grammars and borders, took shape in European nation-building and colonial administration. Sinfree Makoni and Alastair Pennycook argued that languages were partly invented this way, as missionaries and officials drew lines through continuous ways of speaking in places such as southern Africa.",
+        "Decolonial and Southern perspectives ask who produces knowledge in the field and whose experience counts as theory. Ryuko Kubota describes epistemological racism, treating research by white Western scholars as universal and other knowledge as local or anecdotal. Suhanthie Motha links English teaching to histories of race and empire. Proposed responses include centering Global South scholars, learning from Indigenous ideas about language, and community-led research.",
+        "The movement is young and debated. Some worry that \"decolonize\" becomes a slogan without material change, or that questioning named languages undercuts communities fighting to revitalize a specific language. Many decolonial scholars share these worries and stress that the aim is to shift power, not to replace one universal theory with another."
+      ],
+      "example": "A graduate seminar on language acquisition assigns twelve readings, all by scholars in North America and Europe and all built on learners in those settings. A decolonial revision keeps several classics but adds research on language learning in African and South Asian cities, where using several languages every day is ordinary, and asks students how the classic models would look if that had been the starting point.",
+      "whyItMatters": "Students from the Global South, Indigenous communities and Pacific nations sometimes find their own language experience treated as the exception. This perspective validates their questions, shapes how faculty build syllabi, and is a live theme in current conference programs and course design.",
+      "sayIt": "A lot of what the field says about language was worked out in a few wealthy countries. Decolonial scholars ask what changes when you start from the rest of the world, and your own experience can be part of that answer.",
+      "misconceptions": [
+        {
+          "myth": "Decolonizing applied linguistics means throwing out all research from Europe and North America.",
+          "reality": "Most decolonial scholars want to question what gets treated as universal and to make room for other knowledge, not to ban existing work. Classic studies are read critically alongside Southern and Indigenous scholarship."
+        }
+      ],
+      "terms": [
+        {
+          "term": "epistemological racism",
+          "def": "Kubota's term for treating knowledge from white Western scholars as universal and knowledge from elsewhere as local, partial or anecdotal."
+        },
+        {
+          "term": "Global South",
+          "def": "Regions, mostly in Africa, Asia, Latin America and the Pacific, shaped by histories of colonization; the term describes position in global power more than strict geography."
+        },
+        {
+          "term": "disinvention",
+          "def": "Makoni and Pennycook's project of examining how named languages were historically constructed, so that they can be rethought."
+        }
+      ],
+      "people": [
+        "Sinfree Makoni",
+        "Alastair Pennycook",
+        "Ryuko Kubota",
+        "Suhanthie Motha"
+      ],
+      "sources": [
+        {
+          "cite": "Makoni, S., & Pennycook, A. (Eds.). (2007). Disinventing and reconstituting languages. Multilingual Matters.",
+          "year": 2007,
+          "kind": "book"
+        },
+        {
+          "cite": "Kubota, R. (2020). Confronting epistemological racism, decolonizing scholarly knowledge: Race and gender in applied linguistics. Applied Linguistics, 41(5), 712–732.",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/amz033"
+        },
+        {
+          "cite": "Pennycook, A., & Makoni, S. (2019). Innovations and challenges in applied linguistics from the Global South. Routledge.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780429489396"
+        }
+      ],
+      "prereqs": [
+        "critical-applied-linguistics"
+      ],
+      "related": [
+        "decolonizing-community-based-research",
+        "linguistic-imperialism",
+        "monolingual-bias-multicompetence",
+        "raciolinguistics"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "linguistic-human-rights--1",
+      "concept": "linguistic-human-rights",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A school district says it respects families' languages because nobody is punished for speaking them at home, but all teaching and services are in English only. How would a linguistic human rights scholar evaluate this?",
+      "answer": "They would call it tolerance at best. The framework treats learning and being educated through one's mother tongue as a right, so a system that merely leaves home languages alone while running everything in one language can still be linguicist, even without any intent to harm.",
+      "points": [
+        "Tolerating a language is not the same as supporting it",
+        "Education in the mother tongue is treated as a right",
+        "Linguicism can be structural and unintended"
+      ]
+    },
+    {
+      "id": "linguistic-human-rights--2",
+      "concept": "linguistic-human-rights",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A hospital hires only staff who speak the national language and offers no interpreters, so patients who speak a regional language wait longer and misunderstand instructions. No staff member is rude to them. Which concept best names this situation?",
+      "choices": [
+        "Diglossia, because two languages have separate high and low functions",
+        "Linguicism, because institutional arrangements disadvantage people by language",
+        "Linguistic imperialism, because a global language spreads at local expense",
+        "Accent bias, because listeners judge speakers by how they sound"
+      ],
+      "answer": 1,
+      "why": "Linguicism covers structures that allocate resources unequally by language, with or without hostility. Diglossia is a stable division of functions between varieties, linguistic imperialism concerns the dominance of a powerful language such as English across nations, and accent bias is about judging pronunciation."
+    },
+    {
+      "id": "linguistic-human-rights--3",
+      "concept": "linguistic-human-rights",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Linguicism requires a deliberate intention to discriminate against speakers of a language.",
+      "answer": false,
+      "why": "Like institutional racism, linguicism can be built into how schools, courts or workplaces are organized. A system that works in only one language can disadvantage others even when nobody intends it."
+    },
+    {
+      "id": "linguistic-human-rights--4",
+      "concept": "linguistic-human-rights",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Tove Skutnabb-Kangas coined the term ___ for discrimination on the basis of language, by analogy with racism and sexism.",
+      "answers": [
+        "linguicism"
+      ],
+      "why": "Linguicism names unequal division of power and resources between language groups, whether through open prejudice or through institutional arrangements."
+    },
+    {
+      "id": "linguistic-human-rights--5",
+      "concept": "linguistic-human-rights",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "One criticism of the linguistic human rights framework is that it treats languages as fixed, bounded things belonging to clearly defined groups.",
+      "answer": true,
+      "why": "Some sociolinguists argue that rights talk fits poorly with mobile, mixed repertoires. Defenders such as Stephen May reply that communities still need legal protection and that the two views can coexist."
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story--1",
+      "concept": "culturally-sustaining-pedagogy-talk-story",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why the KEEP researchers concluded that Native Hawaiian children's quietness in standard reading lessons was not a sign of low ability.",
+      "answer": "The same children talked eagerly and reasoned well when lessons let them co-narrate in a style like talk story. The barrier was the one-at-a-time participation rules of the standard lesson, which clashed with how they were used to talking, not a lack of ability.",
+      "points": [
+        "Children participated actively in a talk-story-like format",
+        "The participation structure, not ability, was the barrier",
+        "The academic goal of comprehension stayed the same"
+      ]
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story--2",
+      "concept": "culturally-sustaining-pedagogy-talk-story",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher notices that a group of students rarely answer when called on individually but talk energetically when they work out answers together. Following the KEEP findings, what is the most useful first step?",
+      "choices": [
+        "Give the group extra vocabulary drills until they feel ready to answer",
+        "Lower the reading level of the texts so the questions feel easier",
+        "Move the students into a separate class with a slower pace",
+        "Redesign the activity so students can build answers together on the text"
+      ],
+      "answer": 3,
+      "why": "KEEP changed the participation structure, not the difficulty of the content. The other choices assume a deficit in the students, which is exactly the reading the research overturned."
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story--3",
+      "concept": "culturally-sustaining-pedagogy-talk-story",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Talk story",
+          "A local genre of jointly built, overlapping narration"
+        ],
+        [
+          "Participation structure",
+          "Unwritten rules for who speaks, when and how"
+        ],
+        [
+          "Culturally sustaining pedagogy",
+          "Teaching that aims to keep community languages alive"
+        ]
+      ],
+      "why": "Talk story is the community practice, the participation structure is the classroom's set of talking rules, and culturally sustaining pedagogy is the broader stance that schools should maintain, not just use, home ways of speaking."
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story--4",
+      "concept": "culturally-sustaining-pedagogy-talk-story",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Culturally sustaining pedagogy treats students' home language only as a temporary bridge, to be left behind once standard English is mastered.",
+      "answer": false,
+      "why": "That bridge view is what Paris, and later Paris and Alim, argued against. The point of sustaining is that community languages and practices are worth keeping and developing in their own right."
+    },
+    {
+      "id": "culturally-sustaining-pedagogy-talk-story--5",
+      "concept": "culturally-sustaining-pedagogy-talk-story",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The unwritten rules about who may speak, when and how in a classroom activity are called a ___ structure.",
+      "answers": [
+        "participation"
+      ],
+      "why": "Au's analysis showed that changing the participation structure of reading lessons, not the content, changed how much the children took part."
+    },
+    {
+      "id": "linguistic-landscape--1",
+      "concept": "linguistic-landscape",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A city's law says two languages have equal status, but a researcher finds only one of them on shop signs. What might this gap reveal, and what else should she collect before drawing conclusions?",
+      "answer": "The gap between top-down policy and bottom-up signs suggests the official equality is not reflected in everyday practice or economic power. Because signs show display rather than use, she should add interviews or observation to learn who speaks and reads each language and why businesses choose as they do.",
+      "points": [
+        "Compare top-down and bottom-up signs",
+        "A gap shows policy and practice diverging",
+        "Display is not the same as use, so add interviews or observation"
+      ]
+    },
+    {
+      "id": "linguistic-landscape--2",
+      "concept": "linguistic-landscape",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "A town hall shows its name in both the majority language and a minority language, though almost every resident reads the majority language. In Landry and Bourhis's terms, the minority-language name mainly serves which function?",
+      "choices": [
+        "A symbolic function, signaling the language's status",
+        "An informational function, telling readers where services are",
+        "A diglossic function, separating high and low uses",
+        "A commercial function, drawing customers into shops"
+      ],
+      "answer": 0,
+      "why": "Since readers do not need the minority-language version for information, its main work is symbolic: it says the language belongs and matters there. Diglossia and commercial appeal are real ideas but do not describe a town hall's name sign."
+    },
+    {
+      "id": "linguistic-landscape--3",
+      "concept": "linguistic-landscape",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A street-name sign put up by a city government is an example of a bottom-up sign.",
+      "answer": false,
+      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups."
+    },
+    {
+      "id": "linguistic-landscape--4",
+      "concept": "linguistic-landscape",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student counts signs in a busy tourist district, finds Japanese on many of them, and concludes that Japanese is a strong community language there. What is the best critique?",
+      "choices": [
+        "She should have counted only government signs, which reflect real use",
+        "Counting is invalid because the landscape includes only street names",
+        "Signs can target visitors, so display alone does not show who speaks it",
+        "A foreign language cannot count as part of a local landscape"
+      ],
+      "answer": 2,
+      "why": "Signs are written for an audience, and in a tourist district that audience may be visitors. Display shows status and audience, not the resident community. Government signs are not a better measure of use, and foreign languages are very much part of landscapes."
+    },
+    {
+      "id": "language-commodification--1",
+      "concept": "language-commodification",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Using a minority language example, explain the tension Heller and Duchêne call pride versus profit.",
+      "answer": "A minority language long defended as identity and heritage, like French in parts of Canada, becomes valuable as a job skill in call centers or tourism. That can bring jobs, but markets reward standardized, certified versions, so the language is valued for profit in ways that may exclude local speakers and drop it when it stops paying.",
+      "points": [
+        "Language as identity versus language as marketable skill",
+        "Markets reward standard, measurable varieties",
+        "Benefits are uneven and can disappear"
+      ]
+    },
+    {
+      "id": "language-commodification--2",
+      "concept": "language-commodification",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A university markets its Spanish program mainly by promising higher salaries. A heritage speaker who grew up speaking Spanish at home is placed low because of nonstandard spelling and vocabulary. Which concept best captures the larger pattern?",
+      "choices": [
+        "Diglossia, where two varieties divide high and low social functions",
+        "Commodification, where markets reward certified, standard varieties",
+        "Additive bilingualism, where a new language adds to the first one",
+        "Fossilization, where a learner's errors stop changing over time"
+      ],
+      "answer": 1,
+      "why": "The program sells Spanish as a market asset, and the market version is the standard, certified one, so a fluent home speaker's skills are undervalued. Fossilization and additive bilingualism describe individual learning, and diglossia describes a society's division of varieties."
+    },
+    {
+      "id": "language-commodification--3",
+      "concept": "language-commodification",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Scholars of language commodification hold that learning a language for work is harmful in itself.",
+      "answer": false,
+      "why": "People have always learned languages for work. The critique is about who gains and who is left out when markets decide which varieties and speakers are valuable."
+    },
+    {
+      "id": "language-commodification--4",
+      "concept": "language-commodification",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Duchêne and Heller describe the tension between valuing a language as identity and valuing it as an economic resource as pride versus ___.",
+      "answers": [
+        "profit"
+      ],
+      "why": "Pride stands for language as heritage and belonging; profit stands for language as a marketable skill."
+    },
+    {
+      "id": "superdiversity-globalization--1",
+      "concept": "superdiversity-globalization",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "An intake form asks a new student for one \"native language\" and one \"country of origin.\" From a superdiversity perspective, what might the form miss, and what would be a better approach?",
+      "answer": "It assumes one language tied to one place. A mobile student may use several languages and styles for different people and purposes, and people from the same country can differ greatly. A better approach asks which languages they use, with whom and for what, describing a repertoire rather than a single label.",
+      "points": [
+        "One language, one place is too blunt a unit",
+        "Variation exists within groups from the same country",
+        "Ask about the repertoire and where each part is used"
+      ]
+    },
+    {
+      "id": "superdiversity-globalization--2",
+      "concept": "superdiversity-globalization",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What does Vertovec's term superdiversity emphasize beyond counting how many nationalities live in a city?",
+      "choices": [
+        "The replacement of local languages by a single global language",
+        "A stable division between a high and a low language in society",
+        "The speed at which adult migrants lose their first language",
+        "Variation within groups in status, length of stay, language and networks"
+      ],
+      "answer": 3,
+      "why": "Vertovec's point is diversity within diversity. The other options describe language spread, diglossia and attrition, which are separate ideas."
+    },
+    {
+      "id": "superdiversity-globalization--3",
+      "concept": "superdiversity-globalization",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Critics of the superdiversity concept have asked whether high levels of linguistic diversity are really new.",
+      "answer": true,
+      "why": "Port cities and colonies were multilingual long before the term existed, and some critics say it mainly fits Western European cities. Many scholars now use it as a lens rather than a claim that everything has changed."
+    },
+    {
+      "id": "superdiversity-globalization--4",
+      "concept": "superdiversity-globalization",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Instead of counting fixed languages, sociolinguists of globalization describe the mobile set of language resources a person has as their ___.",
+      "answers": [
+        "repertoire",
+        "linguistic repertoire"
+      ],
+      "why": "A repertoire includes bits of languages, registers, scripts and styles, each of which may be valued differently from place to place."
+    },
+    {
+      "id": "decolonial-southern-perspectives--1",
+      "concept": "decolonial-southern-perspectives",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain what Makoni and Pennycook mean when they say languages were partly invented, and why that matters for applied linguistics.",
+      "answer": "Named, separate languages with fixed borders were partly drawn up by missionaries, officials and nation-builders who divided continuous ways of speaking. If the field treats those categories as natural, it builds colonial assumptions into its theories, tests and teaching, so rethinking them opens space for how people actually use language.",
+      "points": [
+        "Language boundaries were drawn in colonial and national projects",
+        "The categories are not simply natural facts",
+        "Taking them for granted shapes research and teaching"
+      ]
+    },
+    {
+      "id": "decolonial-southern-perspectives--2",
+      "concept": "decolonial-southern-perspectives",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher-education program in Southeast Asia uses only textbooks that define good teaching by monolingual, native-speaker classrooms in Britain and the United States. Which critique would a decolonial scholar most likely make?",
+      "choices": [
+        "It gives teachers too little practice with phonetics and grammar terms",
+        "It relies too much on translanguaging in place of English-only teaching",
+        "It treats one regional context as universal and sidelines local knowledge",
+        "It spends too long on Indigenous languages at the expense of English"
+      ],
+      "answer": 2,
+      "why": "The decolonial point is that a Euro-American setting has been taken as the universal norm. The other choices describe the opposite problem or a technical gap, not the epistemological one."
+    },
+    {
+      "id": "decolonial-southern-perspectives--3",
+      "concept": "decolonial-southern-perspectives",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Decolonial applied linguists generally call for setting aside all research produced in Europe and North America.",
+      "answer": false,
+      "why": "The aim is to question what counts as universal and to make room for Southern and Indigenous knowledge. Classic studies are read critically, not banned."
+    },
+    {
+      "id": "decolonial-southern-perspectives--4",
+      "concept": "decolonial-southern-perspectives",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Ryuko Kubota uses the term epistemological ___ for treating knowledge from white Western scholars as universal and knowledge from elsewhere as merely local.",
+      "answers": [
+        "racism"
+      ],
+      "why": "Epistemological racism is about whose knowledge is treated as theory, not about individual prejudice alone."
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "concepts": [
+    {
+      "id": "speech-community-repertoire",
+      "strand": "society",
+      "title": "Speech communities and linguistic repertoires",
+      "tier": "extended",
+      "order": 2,
+      "gist": "A speech community shares norms for using and judging language, and each speaker moves among a repertoire of languages, dialects and styles to fit the moment.",
+      "explain": [
+        "A speech community is not simply a group of people who speak the same language. John Gumperz and Dell Hymes defined it by shared norms: members agree, mostly without thinking about it, on which ways of speaking fit which situations and what different ways of speaking say about a person. Two neighbors can talk differently and still belong to one community because they read each other's speech the same way.",
+        "The linguistic repertoire (Gumperz called it the verbal repertoire) is the full set of varieties a speaker or community commands: languages, dialects, registers and styles. Choosing among them is part of competence. Hymes's idea of communicative competence grew partly from this: knowing a language includes knowing when to use which part of your repertoire, with whom, and for what.",
+        "Both ideas have been stretched and questioned. In a mobile, online world people belong to many overlapping groups, and some scholars prefer looser terms such as community of practice. Recent work treats the repertoire as personal and shaped by life history, including varieties a person knows only in part. The core insight holds: nobody speaks just one way."
+      ],
+      "example": "A nurse in Honolulu greets an elderly patient in Pidgin, explains a medication schedule to the family in careful standard English, writes the chart in clipped medical shorthand, and jokes with a coworker in Ilocano. That is one person's repertoire. Nobody in the hallway finds it strange, because everyone shares the same unwritten sense of which variety fits which listener and which task.",
+      "whyItMatters": "Students often say they speak 'broken' English or 'only a little' of a family language. The repertoire idea lets an advisor treat every variety a student has as a real asset, and it explains why careers in health, law and education reward people who can move between ways of speaking.",
+      "sayIt": "Everybody speaks more than one way. How you talk with your grandma, your friends and your professor are all part of your toolkit, and knowing when to use each one is a skill, not a flaw.",
+      "misconceptions": [
+        {
+          "myth": "A speech community is just everyone who speaks the same language.",
+          "reality": "Sociolinguists define it by shared norms for using and judging speech. Speakers of one language can belong to different communities, and a single community can use several languages."
+        }
+      ],
+      "terms": [
+        { "term": "speech community", "def": "A group whose members share norms for how language is used and how different ways of speaking are judged." },
+        { "term": "linguistic repertoire", "def": "The full set of languages, dialects, registers and styles that a speaker or community can draw on." },
+        { "term": "community of practice", "def": "A group joined by a shared activity, such as a team or a class, that develops its own ways of talking through it." }
+      ],
+      "people": ["John Gumperz", "Dell Hymes"],
+      "sources": [
+        { "cite": "Gumperz, J. J. (1964). Linguistic and social interaction in two communities. American Anthropologist, 66(6, Pt. 2), 137–153.", "year": 1964, "kind": "article" },
+        { "cite": "Hymes, D. (1974). Foundations in sociolinguistics: An ethnographic approach. University of Pennsylvania Press.", "year": 1974, "kind": "book" },
+        { "cite": "Wardhaugh, R., & Fuller, J. M. (2015). An introduction to sociolinguistics (7th ed.). Wiley Blackwell.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": ["language-variation"],
+      "related": ["communicative-competence", "code-switching", "language-socialization", "diglossia"],
+      "hawaii": "Many people raised in Hawaiʻi grow up with Pidgin and English in their repertoire, often alongside a heritage language, and shift between them by setting. Shared local sense of when Pidgin fits and when it does not is a clear example of the norms that make a speech community.",
+      "confidence": "high"
+    },
+    {
+      "id": "language-attitudes-prestige",
+      "strand": "society",
+      "title": "Language attitudes, overt prestige and covert prestige",
+      "tier": "extended",
+      "order": 4,
+      "gist": "Listeners judge a speaker's intelligence and warmth from how they talk, and looked-down-on varieties survive partly because they signal belonging and solidarity.",
+      "explain": [
+        "People form quick judgments about speakers from their accent or dialect, and those judgments rarely match the speaker's real qualities. Wallace Lambert and colleagues showed this in Montreal with the matched-guise technique: bilingual speakers read the same passage once in English and once in French. Listeners, who thought they heard different people, rated the same person more favorably on many traits in the English guise. French-speaking listeners did this too.",
+        "Later studies found a steady pattern. Standard varieties tend to win on status traits, such as intelligence and competence, while local or nonstandard varieties often win on solidarity traits, such as friendliness and honesty. That second finding helps explain a puzzle: if a variety is so looked down on, why do people keep using it?",
+        "The answer is that prestige comes in two kinds. Overt prestige is the public, institutional value of the standard. Covert prestige is the hidden, in-group value of a nonstandard variety as a sign of loyalty, toughness or local identity. Peter Trudgill found that men in Norwich, England, often reported using more local working-class forms than they actually did, the reverse of what you would expect if only the standard were valued.",
+        "Attitude research has limits. Ratings in a study are not the same as decisions in hiring or grading, and attitudes differ by listener. But the basic findings have been repeated across many languages and places."
+      ],
+      "example": "A listener hears 'Speaker A' read a weather report in a standard accent and 'Speaker C' read it in a regional accent, and rates each on scales such as intelligent, ambitious, kind and honest. The listener does not know A and C are the same person. A typical result: A scores higher on intelligence and ambition, C scores higher on kindness and honesty. Only the accent changed.",
+      "whyItMatters": "Students are judged by how they sound in interviews, classrooms and office hours, often without anyone noticing. Knowing the research helps an advisor coach students honestly and question snap judgments, and it explains why a student may keep a local way of speaking: it is worth something to them.",
+      "sayIt": "People make snap judgments from accents, and those judgments say more about the listener than about your ability. Your home way of talking also carries real value: it tells people where you belong.",
+      "misconceptions": [
+        {
+          "myth": "Nonstandard varieties survive only because their speakers never learned the standard.",
+          "reality": "Many speakers command the standard too. They keep local forms because those forms carry covert prestige: they signal loyalty, local identity and closeness to the people who matter to them."
+        }
+      ],
+      "terms": [
+        { "term": "matched-guise technique", "def": "A method in which one bilingual or bidialectal speaker records the same text in two varieties, and listeners rate the 'two speakers' without knowing they are one person." },
+        { "term": "overt prestige", "def": "The open, public value a variety holds in schools, media and official life." },
+        { "term": "covert prestige", "def": "The hidden, in-group value of a nonstandard variety as a badge of belonging." },
+        { "term": "status and solidarity", "def": "The two main dimensions of language attitudes: how competent a speaker seems, and how likeable and trustworthy." }
+      ],
+      "people": ["Wallace Lambert", "Peter Trudgill"],
+      "sources": [
+        { "cite": "Lambert, W. E., Hodgson, R. C., Gardner, R. C., & Fillenbaum, S. (1960). Evaluational reactions to spoken languages. Journal of Abnormal and Social Psychology, 60(1), 44–51.", "year": 1960, "kind": "article" },
+        { "cite": "Trudgill, P. (1972). Sex, covert prestige and linguistic change in the urban British English of Norwich. Language in Society, 1(2), 179–195.", "year": 1972, "kind": "article" },
+        { "cite": "Garrett, P. (2010). Attitudes to language. Cambridge University Press.", "year": 2010, "kind": "book" }
+      ],
+      "prereqs": ["language-variation"],
+      "related": ["accent-bias-linguistic-discrimination", "standard-language-ideology", "hawaii-creole-pidgin", "identity-investment"],
+      "hawaii": "Pidgin in Hawaiʻi is a textbook case of covert prestige. It is often judged as less correct at school and work, yet speakers value it as a sign of being local, and switching into it signals closeness. Charlene Sato at the University of Hawaiʻi at Mānoa wrote about these attitudes.",
+      "confidence": "high"
+    },
+    {
+      "id": "diglossia",
+      "strand": "society",
+      "title": "Diglossia: High and Low varieties",
+      "tier": "extended",
+      "order": 9,
+      "gist": "In a diglossic community two varieties split the work: a High one for formal speech and writing, a Low one for everyday life, and the split stays stable for generations.",
+      "explain": [
+        "Charles Ferguson described diglossia in 1959 using four cases: Arabic (Standard Arabic and the local spoken dialects), Standard German and Swiss German in Switzerland, French and Haitian Creole in Haiti, and two forms of Greek. In each, a High variety is used for sermons, news broadcasts, lectures and most writing, and a Low variety for conversation, family life, jokes and the market.",
+        "Several features usually go together. The High variety carries prestige and a written literary tradition, and it is learned at school, not at home. The Low variety is everyone's first language. Using the wrong one is not an error of grammar but of fit: a casual chat in Standard Arabic sounds as odd as a news broadcast in a local dialect.",
+        "Joshua Fishman widened the idea to any two languages in a stable split of functions, such as Spanish and Guaraní in Paraguay, and separated diglossia (a social arrangement) from bilingualism (an individual's skill). Critics note that real communities blur the line with mixed, in-between styles, and that the High and Low labels can make a social hierarchy look natural. The term remains a useful starting point."
+      ],
+      "example": "A schoolteacher in Cairo chats with colleagues in Egyptian Arabic, the language she grew up with. In class she reads from a textbook in Modern Standard Arabic, and the evening news is in Standard Arabic too. When a talk show guest gets emotional, he slides into Egyptian Arabic. Nobody in the room learned Standard Arabic at home; everyone learned it at school.",
+      "whyItMatters": "Students from Arabic-speaking, Swiss or Haitian backgrounds may say they 'don't speak the real language' when they mean the High variety. The concept also explains why a heritage learner of Arabic can speak fluently at home yet need years of study to read a newspaper.",
+      "sayIt": "In some places people use one variety for formal things like school and the news, and another for everyday life. Both are real language. They just have different jobs.",
+      "misconceptions": [
+        {
+          "myth": "The Low variety in a diglossic community is a broken or corrupted form of the High one.",
+          "reality": "The Low variety is a full language with its own grammar, and it is nearly everyone's first language. Its lower status reflects social history, not any linguistic weakness."
+        }
+      ],
+      "terms": [
+        { "term": "High variety", "def": "In diglossia, the prestigious variety used for formal, religious, educational and written purposes, usually learned at school." },
+        { "term": "Low variety", "def": "In diglossia, the everyday spoken variety learned at home and used for conversation and informal life." }
+      ],
+      "people": ["Charles Ferguson", "Joshua Fishman"],
+      "sources": [
+        { "cite": "Ferguson, C. A. (1959). Diglossia. Word, 15(2), 325–340.", "year": 1959, "kind": "article" },
+        { "cite": "Fishman, J. A. (1967). Bilingualism with and without diglossia; diglossia with and without bilingualism. Journal of Social Issues, 23(2), 29–38.", "year": 1967, "kind": "article" },
+        { "cite": "Wardhaugh, R., & Fuller, J. M. (2015). An introduction to sociolinguistics (7th ed.). Wiley Blackwell.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": ["language-variation"],
+      "related": ["speech-community-repertoire", "heritage-language-learners", "standard-language-ideology", "code-switching"],
+      "confidence": "high"
+    },
+    {
+      "id": "creole-continuum",
+      "strand": "society",
+      "title": "The creole continuum and decreolization",
+      "tier": "extended",
+      "order": 12,
+      "gist": "Where a creole lives beside the language that gave it its words, speech spreads along a range from the most creole forms to the standard, and speakers move along it.",
+      "explain": [
+        "When a creole stays in contact with its lexifier (the language that supplied most of its vocabulary, such as English for Jamaican Creole), the two do not stay neatly apart. David DeCamp described Jamaica as a continuum: overlapping varieties running from the basilect, furthest from standard English, through the mesolect in the middle, to the acrolect, which is close to or the same as the local standard.",
+        "Speakers do not sit at one fixed point. Most control a stretch of the continuum and shift along it by setting, listener and topic, often toward the acrolect with strangers or at work. Derek Bickerton's study of Guyanese Creole mapped in fine detail how forms vary along such a range.",
+        "Decreolization is the claim that, over generations, a community's speech drifts toward the standard as schooling and mobility spread, and the basilect thins out. This is debated. Some creolists argue continua can exist from a creole's earliest days rather than signaling decline. Researchers of Hawaiʻi Creole, including Charlene Sato, asked how much shift had really happened and why many speakers keep basilectal forms as markers of local identity. Change toward the standard is real but not inevitable."
+      ],
+      "example": "Linguists often illustrate the Guyanese continuum with one sentence, 'I gave him.' At the basilect end a speaker might say 'mi gii am'; in the middle range, something like 'a giv im'; at the acrolect end, 'I gave him.' The same person may use more than one of these in a single day, depending on who is listening.",
+      "whyItMatters": "Students from creole-speaking places such as Hawaiʻi, Jamaica or Guyana may hear their speech called 'bad English' when it is really a point on a range they move along skillfully. The idea also helps advisors see that creole features in a student's writing are systematic, not careless.",
+      "sayIt": "Pidgin and standard English aren't two separate boxes. There's a whole range in between, and most people slide along it depending on who they're talking to. That sliding is a skill.",
+      "misconceptions": [
+        {
+          "myth": "Mesolectal speech is just a failed attempt at standard English.",
+          "reality": "The mesolect is a regular, rule-governed part of the continuum, and speakers often choose it for social reasons, such as sounding friendly and local without being too formal or too 'heavy'."
+        }
+      ],
+      "terms": [
+        { "term": "lexifier", "def": "The language that supplied most of a pidgin's or creole's vocabulary, such as English for Hawaiʻi Creole." },
+        { "term": "basilect", "def": "The end of a creole continuum furthest from the standard language." },
+        { "term": "mesolect", "def": "The middle range of a creole continuum, mixing creole and standard features." },
+        { "term": "acrolect", "def": "The end of a creole continuum closest to, or identical with, the local standard." }
+      ],
+      "people": ["David DeCamp", "Derek Bickerton", "Charlene Sato"],
+      "sources": [
+        { "cite": "DeCamp, D. (1971). Toward a generative analysis of a post-creole speech continuum. In D. Hymes (Ed.), Pidginization and creolization of languages. Cambridge University Press.", "year": 1971, "kind": "chapter" },
+        { "cite": "Bickerton, D. (1975). Dynamics of a creole system. Cambridge University Press.", "year": 1975, "kind": "book" },
+        { "cite": "Velupillai, V. (2015). Pidgins, creoles and mixed languages: An introduction. John Benjamins.", "year": 2015, "kind": "book" }
+      ],
+      "prereqs": ["pidgins-and-creoles"],
+      "related": ["hawaii-creole-pidgin", "pidgin-in-hawaii-schools", "language-maintenance-shift", "language-attitudes-prestige"],
+      "hawaii": "Hawaiʻi Creole (Pidgin) is often described as a continuum, from 'heavy' Pidgin to local standard English. Charlene Sato, who taught at the University of Hawaiʻi at Mānoa, studied Pidgin and Creole sociolinguistics, including whether Hawaiʻi Creole was decreolizing.",
+      "confidence": "medium"
+    },
+    {
+      "id": "pidgin-in-hawaii-schools",
+      "strand": "society",
+      "title": "Pidgin, schooling and language discrimination in Hawaiʻi",
+      "tier": "extended",
+      "order": 13,
+      "gist": "For a century Hawaiʻi's schools mostly treated Pidgin as a problem to remove, while linguists argue it is a real language, a resource for learning, and a matter of fairness.",
+      "explain": [
+        "Pidgin (Hawaiʻi Creole) grew up on the sugar plantations among the children of Hawaiian, Chinese, Portuguese, Japanese, Filipino and other families. Schools treated it as bad English from early on. From the 1920s until around 1960, Hawaiʻi ran English Standard schools that admitted children who passed an oral English test. In practice the test sorted children by home language, and so largely by class and ethnicity.",
+        "The pattern outlasted those schools. In 1987 the state Board of Education considered a policy restricting Pidgin in classrooms; public opposition was strong and what was adopted was much weaker. Teachers, parents and employers have long linked Pidgin to low achievement, and many speakers grew up being told to drop it.",
+        "Linguists at the University of Hawaiʻi at Mānoa have argued the other side. Charlene Sato wrote about linguistic inequality in Hawaiʻi and appeared in court on language issues, and Christina Higgins now directs the department's Sato Center for Pidgin, Creole and Dialect Studies. Research reviewed by Jeff Siegel suggests that using students' home varieties in class, for example to compare forms, supports learning the standard rather than blocking it.",
+        "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong."
+      ],
+      "example": "A fourth grader writes, 'Da dog wen eat my lunch.' One teacher circles it and writes 'bad English.' Another says, 'In Pidgin, wen shows the past. How would you write this in standard English?' The student writes, 'The dog ate my lunch.' Both teachers want standard English. Only the second treats the child's language as something to build on.",
+      "whyItMatters": "Many students at UH Mānoa grew up with Pidgin, and some carry shame about it from school. An advisor who knows this history can recognize that shame, point students to relevant courses and the Sato Center, and help future teachers see Pidgin speakers as bilinguals with something to build on.",
+      "sayIt": "Pidgin is a real language with its own grammar, and a lot of people here were told otherwise in school. You can add academic English without giving up the language you grew up with.",
+      "misconceptions": [
+        {
+          "myth": "Speaking Pidgin at home holds children back from learning standard English.",
+          "reality": "Research does not support this. Studies of dialect-aware teaching suggest that comparing home and school varieties helps students learn the standard, while shaming the home language damages confidence and engagement."
+        },
+        {
+          "myth": "The English Standard schools were simply schools with higher academic standards.",
+          "reality": "Admission rested on an oral English test that screened out most children who spoke Pidgin at home. Critics, then and since, saw the system as sorting children by language, class and ethnicity."
+        }
+      ],
+      "terms": [
+        { "term": "English Standard schools", "def": "Public schools in Hawaiʻi, from the 1920s to around 1960, that admitted only children who passed an oral test of standard English." },
+        { "term": "linguicism", "def": "Discrimination against people because of the language or variety they speak." }
+      ],
+      "people": ["Charlene Sato", "Christina Higgins"],
+      "sources": [
+        { "cite": "Sato, C. J. (1985). Linguistic inequality in Hawaii: The post-creole dilemma. In N. Wolfson & J. Manes (Eds.), Language of inequality. Mouton.", "year": 1985, "kind": "chapter" },
+        { "cite": "Sato, C. J. (1991). Sociolinguistic variation and language attitudes in Hawaii. In J. Cheshire (Ed.), English around the world: Sociolinguistic perspectives. Cambridge University Press.", "year": 1991, "kind": "chapter" },
+        { "cite": "Siegel, J. (2010). Second dialect acquisition. Cambridge University Press.", "year": 2010, "kind": "book" }
+      ],
+      "prereqs": ["hawaii-creole-pidgin", "standard-language-ideology"],
+      "related": ["difference-not-deficit", "culturally-sustaining-pedagogy-talk-story", "linguistic-human-rights", "creole-continuum"],
+      "hawaii": "Charlene Sato taught at the University of Hawaiʻi at Mānoa for 14 years and influenced language policy and attitudes in Hawaiʻi through her publications and courtroom appearances. The Sato Center, directed by Christina Higgins, carries that work forward.",
+      "confidence": "medium"
+    },
+    {
+      "id": "nnest-movement",
+      "strand": "society",
+      "title": "The NNEST movement and hiring discrimination",
+      "tier": "extended",
+      "order": 18,
+      "gist": "Research and advocacy on non-native English-speaking teachers shows that hiring often favors native speakers unfairly, and that multilingual teachers bring real strengths to the classroom.",
+      "explain": [
+        "Most English teachers in the world are not native speakers of English, yet for decades many schools and programs advertised for 'native speakers only.' The NNEST movement (for non-native English-speaking teachers) took shape in the 1990s to challenge this. Péter Medgyes asked frankly who is 'worth more,' and George Braine's edited volume gathered teachers' own accounts of being passed over.",
+        "Researchers documented the problem through job advertisements that require native speakers, surveys of recruiters, and studies of how students and administrators judge teachers. They also described what multilingual teachers bring: they learned English themselves, can anticipate learners' difficulties, often share learners' first language, and are realistic models of a successful English user. Ahmar Mahboob's 'NNEST lens' urged the field to see these as strengths.",
+        "The movement has its own debates. The label 'non-native' keeps the native speaker at the center, and many scholars now prefer to judge teachers by expertise and training rather than birthplace. Others point out that the split also hides race: teachers of color who are native speakers report being treated as non-native. TESOL International Association has issued a position statement against discriminatory hiring."
+      ],
+      "example": "A program abroad posts an ad: 'Native English speaker required, passport from the US, UK, Canada, Australia, New Zealand or Ireland.' A local applicant with an MA in TESOL and ten years of experience cannot apply. A new graduate with the right passport and no training can. NNEST researchers point to ads like this as evidence that hiring tracks nationality, not teaching skill.",
+      "whyItMatters": "Many Second Language Studies students are multilingual and will apply for teaching jobs where 'native speaker' preferences still appear. An advisor can help them present their training and multilingual experience as strengths, recognize discriminatory ads, and know that the field's professional bodies are on their side.",
+      "sayIt": "Being a multilingual teacher is not a weakness. You learned English the way your students are learning it, and that is real expertise. Good programs hire for training and skill, not passports.",
+      "misconceptions": [
+        {
+          "myth": "Native speakers are automatically the best English teachers.",
+          "reality": "Being a native speaker is not a teaching qualification. Training, experience, language awareness and understanding of learners matter more, and multilingual teachers often have advantages in exactly those areas."
+        }
+      ],
+      "terms": [
+        { "term": "NNEST", "def": "Non-native English-speaking teacher; also the name of the research and advocacy movement on their behalf." },
+        { "term": "NNEST lens", "def": "Mahboob's term for viewing teaching through multilingual teachers' experience, treating it as a resource rather than a deficit." }
+      ],
+      "people": ["Péter Medgyes", "George Braine", "Ahmar Mahboob"],
+      "sources": [
+        { "cite": "Medgyes, P. (1992). Native or non-native: Who's worth more? ELT Journal, 46(4), 340–349.", "year": 1992, "kind": "article" },
+        { "cite": "Braine, G. (Ed.). (1999). Non-native educators in English language teaching. Lawrence Erlbaum.", "year": 1999, "kind": "book" },
+        { "cite": "Moussu, L., & Llurda, E. (2008). Non-native English-speaking English language teachers: History and research. Language Teaching, 41(3), 315–348.", "year": 2008, "kind": "article" }
+      ],
+      "prereqs": ["native-speakerism"],
+      "related": ["raciolinguistics", "world-englishes-three-circles", "english-as-lingua-franca", "accent-bias-linguistic-discrimination"],
+      "confidence": "medium"
+    },
+    {
+      "id": "orientations-language-planning",
+      "strand": "society",
+      "title": "Language as problem, right, or resource",
+      "tier": "extended",
+      "order": 20,
+      "gist": "Richard Ruiz showed that language policies rest on an underlying orientation that treats minority languages as a problem to fix, a right to protect, or a resource to develop.",
+      "explain": [
+        "Richard Ruiz argued that behind every language policy lies an orientation: a basic, often unstated attitude toward languages and their speakers that shapes which questions get asked. He named three. Language-as-problem sees minority languages as an obstacle, usually to be overcome by moving speakers into the dominant language. Language-as-right treats language as a matter of civil and human rights, such as the right to understand a court or a school.",
+        "Language-as-resource sees minority languages as assets, for their speakers and for the wider society, worth keeping and developing. Ruiz favored this view. He noted that the problem view had dominated U.S. policy, as in bilingual programs designed to move children into English quickly, and that the rights view, though valuable, can be confrontational and provoke resistance.",
+        "Later scholars refined the framework. Thomas Ricento warned that resource talk can turn languages into commodities valued for national security or business while ignoring the communities who speak them. Francis Hult and Nancy Hornberger treat the three orientations as a tool for analyzing any policy, and note that one policy can mix all three."
+      ],
+      "example": "Picture three schools with many Ilocano-speaking students. The first moves children into English-only classes as fast as possible so they 'catch up,' treating Ilocano as a problem. The second provides interpreters for parents at meetings because families have a right to understand. The third offers Ilocano for credit and encourages bilingual students toward teaching and nursing, treating the language as a resource.",
+      "whyItMatters": "Every program an advisor describes, from heritage language courses to English learner support, carries one of these orientations. Spotting it explains why a program was built the way it was, and helps students argue for their languages in terms that decision-makers hear.",
+      "sayIt": "Policies about languages usually treat them as a problem, a right, or a resource. Once you know which one a program assumes, you understand a lot about why it works the way it does.",
+      "misconceptions": [
+        {
+          "myth": "Treating minority languages as a resource is always the most supportive stance.",
+          "reality": "It usually is more supportive, but critics note that resource talk can value a language only for what it does for business or the state, and can overlook speakers' rights and their communities."
+        }
+      ],
+      "terms": [
+        { "term": "orientation", "def": "In Ruiz's sense, the basic attitude toward languages and their speakers that underlies a policy and shapes what it tries to do." },
+        { "term": "language-as-resource", "def": "The orientation that treats a minority language as an asset worth maintaining and developing." }
+      ],
+      "people": ["Richard Ruiz"],
+      "sources": [
+        { "cite": "Ruiz, R. (1984). Orientations in language planning. NABE Journal, 8(2), 15–34.", "year": 1984, "kind": "article" },
+        { "cite": "Ricento, T. (2005). Problems with the 'language-as-resource' discourse in the promotion of heritage languages in the U.S.A. Journal of Sociolinguistics, 9(3), 348–368.", "year": 2005, "kind": "article" },
+        { "cite": "Hult, F. M., & Hornberger, N. H. (2016). Revisiting orientations in language planning: Problem, right, and resource as an analytical heuristic. The Bilingual Review/La Revista Bilingüe, 33(3), 30–49.", "year": 2016, "kind": "article" }
+      ],
+      "prereqs": ["language-policy-planning"],
+      "related": ["us-bilingual-education-policy", "linguistic-human-rights", "language-commodification", "hawaiian-language-revitalization"],
+      "hawaii": "Hawaiʻi's history touches all three orientations. Schools once required English as the medium of instruction, treating Hawaiian as a problem. Hawaiian is now an official language of the state, and Hawaiian-medium schools treat ʻŌlelo Hawaiʻi as a resource for the whole community.",
+      "confidence": "medium"
+    }
+  ],
+  "items": [
+    {
+      "id": "speech-community-repertoire--1",
+      "concept": "speech-community-repertoire",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'I don't really speak good English. I just talk Pidgin with friends and switch to school English in class.' Using the idea of a linguistic repertoire, how would you reframe what they just told you?",
+      "answer": "They are describing a repertoire of at least two varieties and the skill of choosing between them by setting. Knowing which variety fits which situation is part of communicative competence, not a sign of poor English.",
+      "points": ["Both varieties are part of one repertoire", "Choosing by setting and listener is a skill", "Shifting is competence, not deficit"]
+    },
+    {
+      "id": "speech-community-repertoire--2",
+      "concept": "speech-community-repertoire",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In one town, younger and older residents pronounce some words differently, but both groups agree the older pronunciation sounds 'more proper' and the newer one 'friendlier.' What does this shared judgment suggest?",
+      "choices": [
+        "They form one speech community, because they share norms for judging speech",
+        "They form two speech communities, because their pronunciation differs",
+        "The town is diglossic, with a High and a Low variety in fixed roles",
+        "The younger speakers' pronunciation shows that it has fossilized"
+      ],
+      "answer": 0,
+      "why": "Speech communities are defined by shared norms of use and evaluation, not identical speech. Different pronunciation alone does not split a community. Diglossia needs two varieties with a stable split of functions, and fossilization is a term about individual second language learners."
+    },
+    {
+      "id": "speech-community-repertoire--3",
+      "concept": "speech-community-repertoire",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A single speech community can use more than one language.",
+      "answer": true,
+      "why": "It is easy to assume a speech community means one language, but it is defined by shared norms for using and judging speech. A community can share norms about when to use each of several languages."
+    },
+    {
+      "id": "speech-community-repertoire--4",
+      "concept": "speech-community-repertoire",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The full set of languages, dialects and styles a speaker can draw on is called their linguistic ___.",
+      "answers": ["repertoire"],
+      "why": "The repertoire (Gumperz's verbal repertoire) covers every variety a person commands. A register or a style is one part of it, not the whole set."
+    },
+    {
+      "id": "language-attitudes-prestige--1",
+      "concept": "language-attitudes-prestige",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A hiring manager says a candidate with a strong regional accent 'seems friendly but not very sharp.' Explain what language attitude research says is going on.",
+      "answer": "The manager is showing the common status and solidarity pattern: nonstandard accents get rated higher on warmth and lower on competence. Matched-guise studies show the same person is rated differently when only the accent changes, so the judgment reflects the listener's expectations, not the candidate's ability.",
+      "points": ["Status versus solidarity pattern", "Matched-guise evidence that only the accent changed", "The judgment is about the listener, not ability"]
+    },
+    {
+      "id": "language-attitudes-prestige--2",
+      "concept": "language-attitudes-prestige",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "In a matched-guise study, why does the researcher use the same speaker for both recordings?",
+      "choices": [
+        "So that only the language variety differs, not the voice or the person",
+        "So that listeners can compare the speaker's two levels of proficiency",
+        "So that the speaker's own attitudes toward each variety can be measured",
+        "So that the recordings count as natural, unscripted everyday speech"
+      ],
+      "answer": 0,
+      "why": "Holding the speaker constant means any difference in ratings comes from the variety alone. The method measures listeners' attitudes, not the speaker's, and the speech is usually a read passage, not natural talk."
+    },
+    {
+      "id": "language-attitudes-prestige--3",
+      "concept": "language-attitudes-prestige",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teenager speaks the standard fluently in class but uses local working-class forms with friends, even though teachers criticize them. Which concept best explains why the local forms persist?",
+      "choices": [
+        "Overt prestige, because schools and employers value the local forms",
+        "Fossilization, because the teenager cannot stop producing the forms",
+        "Covert prestige, because the local forms signal loyalty among peers",
+        "Diglossia, because law assigns the local forms to use in the home"
+      ],
+      "answer": 2,
+      "why": "The local forms carry hidden, in-group value as a badge of belonging. Overt prestige belongs to the standard, fossilization does not fit someone who controls both, and diglossia describes a community-wide split of functions, not a legal rule."
+    },
+    {
+      "id": "language-attitudes-prestige--4",
+      "concept": "language-attitudes-prestige",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Lambert's Montreal studies, French-speaking listeners rated speakers more favorably in their French guise than in their English guise.",
+      "answer": false,
+      "why": "It is tempting to assume people favor their own group, but French-speaking listeners also rated the English guises more favorably on many traits. The finding showed how the wider society's status hierarchy shapes everyone's attitudes."
+    },
+    {
+      "id": "language-attitudes-prestige--5",
+      "concept": "language-attitudes-prestige",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        ["Overt prestige", "Value a variety holds in schools, media and official life"],
+        ["Covert prestige", "In-group value of a nonstandard variety as a badge of belonging"],
+        ["Status traits", "Ratings such as intelligent, educated and ambitious"],
+        ["Solidarity traits", "Ratings such as friendly, honest and kind"]
+      ],
+      "why": "Overt and covert prestige describe the value attached to varieties. Status and solidarity describe the two kinds of trait listeners rate. Standard varieties tend to win on status, local varieties on solidarity."
+    },
+    {
+      "id": "diglossia--1",
+      "concept": "diglossia",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An Arabic heritage student speaks Arabic easily with family but struggles in a first-year course reading news articles. Use diglossia to explain why.",
+      "answer": "The student grew up with a spoken dialect, the Low variety. News and textbooks use Standard Arabic, the High variety, which nobody learns at home and which differs in vocabulary and grammar. The struggle reflects the diglossic split, not weak Arabic.",
+      "points": ["Home dialect is the Low variety", "News and textbooks use the High variety", "The High variety is learned at school", "Not a sign of poor Arabic"]
+    },
+    {
+      "id": "diglossia--2",
+      "concept": "diglossia",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a community, everyone speaks variety A at home, while variety B is used in church, newspapers and lectures and is learned at school. The arrangement has held for a century. Which term fits best?",
+      "choices": [
+        "Code-switching between the two varieties inside single conversations",
+        "Diglossia, with a stable split between a High and a Low variety",
+        "Decreolization, with speakers moving steadily toward the standard",
+        "Language shift, with the home variety being replaced by the other"
+      ],
+      "answer": 1,
+      "why": "A stable, long-lasting division of functions with one variety learned at school is Ferguson's diglossia. Code-switching is moment-to-moment mixing, and decreolization and language shift both describe change, not stability."
+    },
+    {
+      "id": "diglossia--3",
+      "concept": "diglossia",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Ferguson's diglossia, the High variety is usually learned at school rather than at home.",
+      "answer": true,
+      "why": "Because the High variety carries prestige, people often assume it is everyone's first language. In fact the Low variety is the home language, and the High one comes through schooling."
+    },
+    {
+      "id": "diglossia--4",
+      "concept": "diglossia",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each place to the pair of varieties used to illustrate diglossia there.",
+      "pairs": [
+        ["Arabic-speaking countries", "Standard Arabic and local spoken dialects"],
+        ["German-speaking Switzerland", "Standard German and Swiss German"],
+        ["Haiti", "French and Haitian Creole"],
+        ["Paraguay, in Fishman's extension", "Spanish and Guaraní"]
+      ],
+      "why": "The first three are among Ferguson's original cases of related varieties. Paraguay shows Fishman's widening of the idea to two unrelated languages with a stable split of functions."
+    },
+    {
+      "id": "creole-continuum--1",
+      "concept": "creole-continuum",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, 'I talk heavy Pidgin with my uncles, lighter Pidgin with classmates, and standard English in a job interview.' Describe this using the creole continuum.",
+      "answer": "The student controls a stretch of the continuum: basilectal speech with the uncles, mesolectal speech with classmates, and the acrolect in the interview. Moving along the range by listener and setting is normal and skilled, not inconsistent.",
+      "points": ["Heavy Pidgin is toward the basilect", "Lighter Pidgin is mesolectal", "Interview English is the acrolect", "Shifting by listener is normal and skilled"]
+    },
+    {
+      "id": "creole-continuum--2",
+      "concept": "creole-continuum",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the points of a creole continuum in order, from furthest from the standard to closest.",
+      "sequence": ["Basilect", "Mesolect", "Acrolect"],
+      "why": "The basilect is the most creole end, the mesolect is the middle range, and the acrolect is closest to or the same as the local standard."
+    },
+    {
+      "id": "creole-continuum--3",
+      "concept": "creole-continuum",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A linguist finds that young people in a creole community use fewer basilectal forms than their grandparents, but still use them with close friends. What is the most careful conclusion?",
+      "choices": [
+        "The creole has fully decreolized and will soon match the standard",
+        "The young people have fossilized at the mesolect and cannot go further",
+        "The community has become diglossic, with law assigning roles to each",
+        "Some shift toward the standard is real, but basilectal forms keep a social role"
+      ],
+      "answer": 3,
+      "why": "The data show partial change plus continued use for identity and closeness, which is why creolists treat decreolization as possible but not inevitable. Full decreolization overreads the evidence, and fossilization and diglossia describe other things."
+    },
+    {
+      "id": "creole-continuum--4",
+      "concept": "creole-continuum",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Creolists agree that decreolization, a steady drift toward the standard, is the normal fate of any creole spoken alongside its lexifier.",
+      "answer": false,
+      "why": "This is contested. Some argue continua can exist from a creole's start, and studies show basilectal speech persisting because it carries local identity. Shift toward the standard happens but is not guaranteed."
+    },
+    {
+      "id": "pidgin-in-hawaii-schools--1",
+      "concept": "pidgin-in-hawaii-schools",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent tells a student teacher, 'I don't want my kid speaking Pidgin at school. It will ruin their English.' How could the teacher respond, drawing on history and research?",
+      "answer": "The teacher can acknowledge the parent's goal of strong standard English, explain that Pidgin is a rule-governed language, and say that research on dialect-aware teaching finds that comparing home and school varieties helps children learn the standard. Shaming Pidgin, as Hawaiʻi's schools long did, tends to hurt confidence rather than help.",
+      "points": ["Respect the shared goal of standard English", "Pidgin is a real language with its own grammar", "Comparing varieties supports learning the standard", "Shaming the home language does harm"]
+    },
+    {
+      "id": "pidgin-in-hawaii-schools--2",
+      "concept": "pidgin-in-hawaii-schools",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A Honolulu teacher sees a student write 'She stay sleeping' in an essay. Which response best fits research on dialect-aware teaching?",
+      "choices": [
+        "Mark it wrong and tell the student to avoid Pidgin at school entirely",
+        "Note that Pidgin uses stay this way, then ask for the standard version",
+        "Leave it alone, since correcting any Pidgin feature is discrimination",
+        "Refer the student for testing, since the form suggests a learning problem"
+      ],
+      "answer": 1,
+      "why": "Naming the Pidgin pattern and then contrasting it with standard English treats the home language as a base for learning. Banning Pidgin repeats the old deficit approach, refusing to teach the standard denies students a choice, and the form is systematic, not a disorder."
+    },
+    {
+      "id": "pidgin-in-hawaii-schools--3",
+      "concept": "pidgin-in-hawaii-schools",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Admission to Hawaiʻi's English Standard schools depended on passing an oral English test.",
+      "answer": true,
+      "why": "That test is the reason critics saw the system as discriminatory. It screened out most children who spoke Pidgin at home, which sorted students by language and so largely by class and ethnicity."
+    },
+    {
+      "id": "pidgin-in-hawaii-schools--4",
+      "concept": "pidgin-in-hawaii-schools",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because Pidgin is mainly spoken rather than written, linguists treat it as broken English rather than as a language.",
+      "answer": false,
+      "why": "Whether a variety is written has nothing to do with whether it is a language. Linguists treat Pidgin as a creole with its own consistent grammar, such as wen marking the past."
+    },
+    {
+      "id": "pidgin-in-hawaii-schools--5",
+      "concept": "pidgin-in-hawaii-schools",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Discrimination against people because of the language or variety they speak is called ___.",
+      "answers": ["linguicism", "linguistic discrimination", "language discrimination"],
+      "why": "Linguicism parallels racism and sexism: it names unfair treatment based on language. Treating Pidgin speakers as less capable is one example."
+    },
+    {
+      "id": "nnest-movement--1",
+      "concept": "nnest-movement",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A multilingual student worries that schools abroad will not hire her because she is not a native speaker of English. What could you tell her, drawing on NNEST research?",
+      "answer": "Native-speaker-only hiring is a documented form of discrimination, not a measure of teaching quality. Her own experience learning English, her ability to anticipate learners' difficulties and her training are real strengths, and professional bodies such as TESOL oppose discriminatory hiring.",
+      "points": ["Native-speaker preference is discrimination, not quality", "Her learning experience is an asset", "Training and skill are what matter", "The profession opposes such hiring"]
+    },
+    {
+      "id": "nnest-movement--2",
+      "concept": "nnest-movement",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A language school director says, 'Our students want native speakers, so that's who we hire.' Which response best reflects NNEST research?",
+      "choices": [
+        "That is reasonable, since native speakers are the best models of English",
+        "That is fine, as long as non-native teachers are hired for grammar classes",
+        "Preferences do not justify hiring by birthplace; training and skill matter",
+        "Students should only have non-native teachers, who share their first language"
+      ],
+      "answer": 2,
+      "why": "NNEST research argues that birthplace is not a teaching qualification and that hiring should rest on expertise. Confining non-native teachers to grammar keeps the hierarchy, and swinging to non-native-only hiring replaces one blanket rule with another."
+    },
+    {
+      "id": "nnest-movement--3",
+      "concept": "nnest-movement",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most English teachers in the world are native speakers of English.",
+      "answer": false,
+      "why": "Hiring ads and popular images suggest otherwise, but most English teachers worldwide are multilingual users of English. That gap between reality and hiring preference is what the NNEST movement set out to address."
+    },
+    {
+      "id": "nnest-movement--4",
+      "concept": "nnest-movement",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each idea to its description.",
+      "pairs": [
+        ["Native-speakerism", "Belief that native speakers are the ideal teachers and models"],
+        ["NNEST lens", "Seeing multilingual teachers' experience as a resource"],
+        ["Discriminatory job ad", "A posting that requires a native speaker or certain passports"],
+        ["Raciolinguistic critique", "The point that 'non-native' judgments often track race"]
+      ],
+      "why": "Native-speakerism is the ideology the movement challenges, the NNEST lens is its positive alternative, job ads are its main evidence, and the raciolinguistic critique shows the native and non-native split is not only about language."
+    },
+    {
+      "id": "orientations-language-planning--1",
+      "concept": "orientations-language-planning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A legislator says, 'We should fund Korean classes because we need Korean speakers for trade.' Which orientation is this, and what concern might a critic raise?",
+      "answer": "It is language-as-resource. A critic such as Ricento would note that it values Korean only for business, which can ignore the Korean-speaking community's own needs and rights and treat the language as a commodity.",
+      "points": ["Language-as-resource orientation", "Value framed only in economic terms", "Risk of commodifying the language", "Community and rights can be overlooked"]
+    },
+    {
+      "id": "orientations-language-planning--2",
+      "concept": "orientations-language-planning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A city requires that court interpreters be provided free to anyone who does not understand English. Which orientation does this policy most clearly reflect?",
+      "choices": [
+        "Language-as-resource, since it develops the city's bilingual workforce",
+        "Language-as-problem, since it aims to move speakers into English",
+        "Linguistic imperialism, since it spreads English through the courts",
+        "Language-as-right, since it protects access to fair legal treatment"
+      ],
+      "answer": 3,
+      "why": "Guaranteeing that people can understand legal proceedings is a rights argument. The policy does not try to develop the language or replace it, and it does nothing to spread English."
+    },
+    {
+      "id": "orientations-language-planning--3",
+      "concept": "orientations-language-planning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Ruiz argued that the language-as-problem orientation had dominated U.S. language policy.",
+      "answer": true,
+      "why": "Ruiz saw much U.S. policy, including transitional bilingual programs, as framing minority languages as obstacles to English. He proposed the resource orientation as an alternative."
+    },
+    {
+      "id": "orientations-language-planning--4",
+      "concept": "orientations-language-planning",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "In Ruiz's framework, a policy that treats a minority language as an asset worth developing reflects the language-as-___ orientation.",
+      "answers": ["resource"],
+      "why": "The resource orientation sees value in the language itself. The rights orientation is about protecting speakers' access, and the problem orientation sees the language as an obstacle."
+    }
+  ]
+}
