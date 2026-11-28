@@ -1,0 +1,958 @@
+{
+  "concepts": [
+    {
+      "id": "error-analysis",
+      "strand": "learning",
+      "title": "Error Analysis and the Significance of Learner Errors",
+      "aka": [
+        "Corder's error analysis"
+      ],
+      "tier": "extended",
+      "order": 4,
+      "gist": "Learner errors are not random failures but clues to the rule system a learner is building, so studying them shows how acquisition works.",
+      "explain": [
+        "In 1967 S. Pit Corder argued that errors are among the most revealing things a learner produces. Under behaviorism, an error was a bad habit to be stamped out. Corder saw it as evidence that the learner was testing hypotheses about the new language, working with a system of their own that he called transitional competence.",
+        "He drew a key line between errors and mistakes. A mistake is a slip of performance, like a typo, that the speaker can fix once it is pointed out. An error is systematic: it reflects what the learner currently believes the rule to be, so it recurs and the learner cannot self-correct it. Forms like \"goed\" show learners building rules rather than copying what they hear.",
+        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacqueline Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
+      ],
+      "example": "An English learner writes \"Yesterday I goed to the beach and buyed a hat,\" and the same pattern shows up in every essay. That is an error: it shows she has worked out a past-tense rule and is applying it too widely. If she types \"I go home\" in a rushed chat message but changes it to \"went\" when she rereads it, that one is a mistake, a slip she can already fix herself.",
+      "whyItMatters": "It reframes errors for anxious students and for anyone reading placement essays: a systematic error is a sign of learning in progress, not of carelessness. It also explains why good teachers focus feedback on recurring patterns rather than on every slip.",
+      "sayIt": "Your errors are not proof that you are bad at this. Many of them show you have figured out a rule and are using it a bit too widely. That is your brain doing exactly what it should.",
+      "misconceptions": [
+        {
+          "myth": "Every error a learner makes is the same kind of problem and should be corrected.",
+          "reality": "Corder separated systematic errors, which reveal the learner's current rules, from mistakes, which are performance slips the learner can already fix. They call for different responses, and correcting every slip is neither possible nor especially useful."
+        },
+        {
+          "myth": "Learner errors mostly come from the first language.",
+          "reality": "Some do, but many, like \"goed\" or \"childs,\" are developmental. Learners from very different first-language backgrounds make them, which points to shared learning processes rather than transfer alone."
+        }
+      ],
+      "terms": [
+        {
+          "term": "error",
+          "def": "A systematic deviation from the target language that reflects the learner's current rule and that the learner cannot yet self-correct."
+        },
+        {
+          "term": "mistake",
+          "def": "A one-off slip caused by tiredness, hurry or distraction, which the speaker can usually fix when it is pointed out."
+        },
+        {
+          "term": "overgeneralization",
+          "def": "Applying a rule more widely than the language does, as in \"goed\" or \"mouses.\""
+        },
+        {
+          "term": "avoidance",
+          "def": "Steering around a structure a learner finds difficult, so it never shows up as an error at all."
+        }
+      ],
+      "people": [
+        "S. Pit Corder",
+        "Jacqueline Schachter"
+      ],
+      "sources": [
+        {
+          "cite": "Corder, S. P. (1967). The significance of learner's errors. International Review of Applied Linguistics in Language Teaching, 5(1–4), 161–170.",
+          "year": 1967,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/iral.1967.5.1-4.161"
+        },
+        {
+          "cite": "Corder, S. P. (1981). Error analysis and interlanguage. Oxford University Press.",
+          "year": 1981,
+          "kind": "book"
+        },
+        {
+          "cite": "Ellis, R., & Barkhuizen, G. (2005). Analysing learner language. Oxford University Press.",
+          "year": 2005,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "behaviorism-contrastive-analysis"
+      ],
+      "related": [
+        "interlanguage",
+        "crosslinguistic-influence",
+        "learner-corpora",
+        "written-corrective-feedback"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fossilization",
+      "strand": "learning",
+      "title": "Fossilization and Stabilization",
+      "aka": [
+        "stabilization",
+        "plateau"
+      ],
+      "tier": "extended",
+      "order": 7,
+      "gist": "Some features of a learner's language stop developing despite plenty of exposure and motivation; researchers debate whether that halt is permanent or a long plateau.",
+      "explain": [
+        "Larry Selinker introduced fossilization in 1972, in the same paper that named interlanguage. He observed that many adult learners keep certain non-target forms, such as a missing article or an unusual word order, for years. These forms can also come back after they seem to have been fixed, especially under stress or when the speaker's attention is elsewhere.",
+        "Proposed causes include age, first-language influence, little communicative need to change (the message already gets across), and a lack of useful feedback. Fossilization is usually selective: a learner can be highly advanced overall while one or two features stay stuck.",
+        "The hard part is proof. To show a form is permanent you would have to follow a learner for a very long time, and studies rarely do. Michael Long argued that most of the evidence shows only stabilization, a plateau that might still shift. ZhaoHong Han described fossilization as local to particular features and a matter of degree. Many researchers now prefer \"stabilization,\" and dynamic systems research treats plateaus as normal and potentially movable."
+      ],
+      "example": "A Vietnamese-speaking engineer has lived in Seattle for twenty years and writes polished technical reports. In casual speech she still says \"I go there yesterday\" and drops plural endings, although she knows the rules and uses them correctly in writing. Her English is advanced overall; a few forms in fast speech have stopped changing. Whether a focused course could move them is exactly the question the stabilization view keeps open.",
+      "whyItMatters": "Students who feel stuck after years of study or living abroad often believe they have hit a permanent wall. The honest picture is that plateaus are common and partly understood, and that targeted attention and feedback can sometimes move forms that exposure alone has not.",
+      "sayIt": "Plateaus are normal, even for very advanced speakers. Some habits settle because they already work for communication. That does not mean they are frozen forever; focused practice and feedback on those specific forms can still help.",
+      "misconceptions": [
+        {
+          "myth": "Fossilization proves that adults can never reach a high level in a new language.",
+          "reality": "Fossilization usually affects a few features in otherwise advanced speakers. And because permanence is very hard to prove, many researchers describe stabilization instead: a plateau, not a verdict."
+        }
+      ],
+      "terms": [
+        {
+          "term": "fossilization",
+          "def": "Selinker's term for non-target forms that persist in a learner's language and stop developing, regardless of further exposure or instruction."
+        },
+        {
+          "term": "stabilization",
+          "def": "A plateau in which a form stops changing for a period, without any claim that it can never change."
+        },
+        {
+          "term": "backsliding",
+          "def": "The reappearance of an earlier non-target form that a learner seemed to have moved past, often under pressure."
+        }
+      ],
+      "people": [
+        "Larry Selinker",
+        "Michael Long",
+        "ZhaoHong Han"
+      ],
+      "sources": [
+        {
+          "cite": "Selinker, L. (1972). Interlanguage. International Review of Applied Linguistics in Language Teaching, 10(1–4), 209–231.",
+          "year": 1972,
+          "kind": "article",
+          "url": "https://doi.org/10.1515/iral.1972.10.1-4.209"
+        },
+        {
+          "cite": "Long, M. H. (2003). Stabilization and fossilization in interlanguage development. In C. J. Doughty & M. H. Long (Eds.), The handbook of second language acquisition (pp. 487–535). Blackwell.",
+          "year": 2003,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1002/9780470756492.ch16"
+        },
+        {
+          "cite": "Han, Z. (2004). Fossilization in adult second language acquisition. Multilingual Matters.",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781853596889"
+        }
+      ],
+      "prereqs": [
+        "interlanguage"
+      ],
+      "related": [
+        "age-rate-vs-attainment",
+        "critical-period-hypothesis",
+        "complex-dynamic-systems-theory",
+        "oral-corrective-feedback"
+      ],
+      "hawaii": "Michael Long, whose critique of the evidence for permanent fossilization helped move the field toward talking about stabilization, spent over 20 years at the University of Hawaiʻi at Mānoa, where he was instrumental in developing one of the world's leading programs in second language acquisition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fundamental-difference-hypothesis",
+      "strand": "learning",
+      "title": "The Fundamental Difference Hypothesis",
+      "aka": [
+        "FDH",
+        "logical problem of foreign language learning"
+      ],
+      "tier": "extended",
+      "order": 8,
+      "gist": "Adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
+      "explain": [
+        "Robert Bley-Vroman started from a contrast. Children acquiring their first language almost always succeed, follow similar paths and end up with the same grammar. Adult learners vary enormously, rarely become indistinguishable from native speakers, often stabilize short of the target, and are clearly helped by instruction and motivation. He argued that these differences are too large to be differences of degree.",
+        "His Fundamental Difference Hypothesis says that the child's language-specific acquisition mechanism, which many linguists identify with Universal Grammar, is not available to adults in the same way. Adults work instead from their first language, which gives them a rough model of what a human language is like, plus general problem-solving abilities of the kind used to learn chess or chemistry.",
+        "Researchers who argue that adults keep full access to Universal Grammar, such as Bonnie Schwartz and Rex Sprouse, disputed this. They point to adult knowledge that seems too subtle to have been taught or carried over from the first language. Bley-Vroman revisited the hypothesis twenty years later, arguing that its core observation still needs explaining even as theories of grammar have changed. The debate now runs through work on age effects."
+      ],
+      "example": "Picture two newcomers to Japan: a four-year-old and her forty-year-old father. Within a few years the child sounds like her classmates, without lessons. The father studies hard and gets far, but his progress depends on his textbooks, his effort, his ear, and constant comparisons with English. Bley-Vroman would say they are not running the same process at different speeds. They are doing different things.",
+      "whyItMatters": "It gives a principled answer to why adult learners differ so widely, and why instruction, aptitude and motivation matter so much more for them than for small children. That helps when advising students who compare themselves with friends who grew up bilingual.",
+      "sayIt": "Adults don't learn languages the way toddlers do, and that is not a failure. You bring your first language and your problem-solving skills, which is exactly why good teaching and smart study habits help you so much.",
+      "misconceptions": [
+        {
+          "myth": "If adults just got the same exposure as children, they would learn the same way.",
+          "reality": "On this hypothesis adults use different mechanisms, so equal exposure would not produce equal results. Whether that is right is still debated, but exposure alone does not explain the gap between child and adult outcomes."
+        }
+      ],
+      "terms": [
+        {
+          "term": "domain-general learning",
+          "def": "Learning through general cognitive abilities, such as pattern finding and problem solving, that are not specific to language."
+        },
+        {
+          "term": "end state",
+          "def": "The grammar a learner ends up with once development has largely stopped."
+        },
+        {
+          "term": "full access",
+          "def": "The opposing view that adult learners can still draw on Universal Grammar, as children do."
+        }
+      ],
+      "people": [
+        "Robert Bley-Vroman",
+        "Bonnie D. Schwartz",
+        "Rex A. Sprouse"
+      ],
+      "sources": [
+        {
+          "cite": "Bley-Vroman, R. (1989). What is the logical problem of foreign language learning? In S. M. Gass & J. Schachter (Eds.), Linguistic perspectives on second language acquisition (pp. 41–68). Cambridge University Press.",
+          "year": 1989,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1017/cbo9781139524544.005"
+        },
+        {
+          "cite": "Bley-Vroman, R. (2009). The evolving context of the fundamental difference hypothesis. Studies in Second Language Acquisition, 31(2), 175–198.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263109090275"
+        },
+        {
+          "cite": "Mitchell, R., Myles, F., & Marsden, E. (2019). Second language learning theories (4th ed.). Routledge.",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781315617046"
+        }
+      ],
+      "prereqs": [
+        "innatism-universal-grammar",
+        "interlanguage"
+      ],
+      "related": [
+        "critical-period-hypothesis",
+        "age-rate-vs-attainment",
+        "language-aptitude",
+        "fossilization"
+      ],
+      "hawaii": "Robert Bley-Vroman is an emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa and a former chancellor of the university. The department lists his paper on the logical problem of foreign language learning among his most influential work.",
+      "confidence": "high"
+    },
+    {
+      "id": "skill-acquisition-theory",
+      "strand": "learning",
+      "title": "Skill Acquisition Theory",
+      "aka": [
+        "declarative-procedural model",
+        "automatization"
+      ],
+      "tier": "extended",
+      "order": 14,
+      "gist": "A language can be learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
+      "explain": [
+        "Skill acquisition theory comes from cognitive psychology, especially John R. Anderson's work on how people learn skills like solving geometry problems or programming. Learning starts with declarative knowledge, facts you can state (\"add -s after he, she, it\"). Practice turns it into procedural knowledge, the ability to do something without consulting the rule. With much more practice, performance becomes automatic: fast, accurate and needing little attention.",
+        "Robert DeKeyser brought the model into second language research. In a study where learners practiced a small artificial language over many sessions, errors and response times fell steadily with practice, in the pattern seen for other skills. The gains were also specific: comprehension practice improved comprehension more than production, and production practice the reverse.",
+        "The theory fits adults learning through instruction best, and it supports explicit teaching followed by plenty of meaningful practice. Critics doubt that practiced explicit knowledge ever becomes true implicit knowledge, the intuitive kind native speakers draw on; this is the interface debate. DeKeyser's answer is that automatized explicit knowledge may serve fluent use just as well."
+      ],
+      "example": "A student learning Spanish memorizes that \"gustar\" works backward: \"me gusta el café\" means the coffee pleases me. At first she builds each sentence slowly, checking the rule. After weeks of ordering food, describing hobbies and answering partners in class, she produces the forms in conversation without thinking. Written drills alone would have made her good at drills; the speaking practice is what made her fluent in speech.",
+      "whyItMatters": "It explains why knowing a rule and using it in conversation are different achievements, and why students who ace grammar tests can still freeze when speaking. It also justifies courses built around lots of meaningful practice, not just explanation.",
+      "sayIt": "Knowing the rule is step one. Using it without thinking takes lots of practice, and the practice has to look like what you want to do. If you want to speak well, you have to practice speaking.",
+      "misconceptions": [
+        {
+          "myth": "Once you understand a grammar rule, you should be able to use it in conversation.",
+          "reality": "Understanding gives you declarative knowledge. Turning it into fast, reliable use takes extensive practice, and that practice needs to resemble the real task, such as speaking under time pressure."
+        },
+        {
+          "myth": "Any kind of practice improves every skill equally.",
+          "reality": "Practice is largely skill-specific. Fill-in-the-blank drills mostly make you better at fill-in-the-blank drills; listening practice mostly builds listening."
+        }
+      ],
+      "terms": [
+        {
+          "term": "declarative knowledge",
+          "def": "Knowledge you can state, such as a grammar rule you could explain to someone."
+        },
+        {
+          "term": "procedural knowledge",
+          "def": "Knowledge of how to do something, used in performance without consulting a stated rule."
+        },
+        {
+          "term": "automaticity",
+          "def": "Fast, effortless, reliable performance that needs little conscious attention."
+        },
+        {
+          "term": "skill-specificity",
+          "def": "The finding that practice improves mainly the particular skill being practiced."
+        }
+      ],
+      "people": [
+        "Robert DeKeyser",
+        "John R. Anderson"
+      ],
+      "sources": [
+        {
+          "cite": "Anderson, J. R. (1983). The architecture of cognition. Harvard University Press.",
+          "year": 1983,
+          "kind": "book"
+        },
+        {
+          "cite": "DeKeyser, R. M. (1997). Beyond explicit rule learning: Automatizing second language morphosyntax. Studies in Second Language Acquisition, 19(2), 195–221.",
+          "year": 1997,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263197002040"
+        },
+        {
+          "cite": "DeKeyser, R. (2020). Skill acquisition theory. In B. VanPatten, G. D. Keating, & S. Wulff (Eds.), Theories in second language acquisition: An introduction (3rd ed., pp. 83–104). Routledge.",
+          "year": 2020,
+          "kind": "chapter",
+          "url": "https://doi.org/10.4324/9780429503986-5"
+        }
+      ],
+      "prereqs": [
+        "implicit-explicit-knowledge"
+      ],
+      "related": [
+        "ppp-lesson-model",
+        "teaching-speaking-caf",
+        "explicit-grammar-instruction",
+        "instructed-sla-effectiveness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "input-processing",
+      "strand": "learning",
+      "title": "Input Processing and Processing Instruction",
+      "aka": [
+        "processing instruction",
+        "structured input"
+      ],
+      "tier": "extended",
+      "order": 15,
+      "gist": "Learners take shortcuts to get meaning from input and skip grammar along the way; processing instruction redesigns input so the grammar has to be processed.",
+      "explain": [
+        "Bill VanPatten asked what learners actually do with input in real time. Working memory is limited, so learners, especially early on, process input for meaning first and grammar later, if at all. His model states this as principles. By the Primacy of Content Words principle, learners grab nouns and verbs before endings. By the Lexical Preference principle, if a word already carries a meaning, they skip the grammar that repeats it.",
+        "Another default is the First Noun Principle: learners tend to treat the first noun or pronoun in a sentence as the doer. In the Spanish \"La sigue el chico\" (the boy follows her), a learner may decide that she is following the boy. Each shortcut means some grammar never becomes intake, the part of input that learning can work on.",
+        "Processing instruction is the teaching technique built on the model. Learners get brief explicit information about the form and the misleading strategy, then do structured input activities, in which the meaning can only be understood by processing the form. Studies beginning with VanPatten and Teresa Cadierno in 1993 found gains in both comprehension and production. Debate continues over whether it beats well-designed output practice and how much the explanation adds."
+      ],
+      "example": "In a structured input activity on the Spanish past tense, the teacher removes words like \"ayer\" (yesterday). Students hear \"Hablé con mi madre\" or \"Hablo con mi madre\" and mark whether it already happened or happens regularly. With no time word to lean on, the verb ending is the only clue, so learners have to process it. Nobody has to produce the form; all the work is in comprehension.",
+      "whyItMatters": "It explains why learners can understand a passage perfectly and still miss the grammar inside it, and it is a clear case of research turning into a classroom technique. Students in teacher education courses will meet processing instruction as a model of research-based grammar teaching.",
+      "sayIt": "When you listen to a new language, your brain takes shortcuts to get the meaning and skips the grammar. Good activities take those shortcuts away, so the only way to understand is to notice the grammar.",
+      "misconceptions": [
+        {
+          "myth": "If learners understand a sentence, they must have processed its grammar.",
+          "reality": "Learners often get the meaning from content words, context and word order while skipping endings entirely. Comprehension and grammar processing can come apart, which is why processing instruction builds tasks where they cannot."
+        }
+      ],
+      "terms": [
+        {
+          "term": "processing instruction",
+          "def": "Grammar teaching that explains a form and the learner strategy that misses it, then gives structured input practice."
+        },
+        {
+          "term": "structured input",
+          "def": "Input designed so that learners must process a particular form to get the meaning right."
+        },
+        {
+          "term": "First Noun Principle",
+          "def": "The tendency to interpret the first noun or pronoun in a sentence as the one doing the action."
+        }
+      ],
+      "people": [
+        "Bill VanPatten",
+        "Teresa Cadierno"
+      ],
+      "sources": [
+        {
+          "cite": "VanPatten, B., & Cadierno, T. (1993). Explicit instruction and input processing. Studies in Second Language Acquisition, 15(2), 225–243.",
+          "year": 1993,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100011979"
+        },
+        {
+          "cite": "VanPatten, B. (1996). Input processing and grammar instruction in second language acquisition. Ablex.",
+          "year": 1996,
+          "kind": "book"
+        },
+        {
+          "cite": "VanPatten, B. (Ed.). (2004). Processing instruction: Theory, research, and commentary. Lawrence Erlbaum.",
+          "year": 2004,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "noticing-hypothesis"
+      ],
+      "related": [
+        "explicit-grammar-instruction",
+        "focus-on-form",
+        "working-memory-l2",
+        "word-classes"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "processability-theory",
+      "strand": "learning",
+      "title": "Processability Theory and the Teachability Hypothesis",
+      "aka": [
+        "Teachability Hypothesis",
+        "PT"
+      ],
+      "tier": "extended",
+      "order": 16,
+      "gist": "Learners can only produce the grammar their developing processing system can handle, so structures emerge in a fixed order and teaching works best on the next stage.",
+      "explain": [
+        "Manfred Pienemann's work grew out of research on learners of German, who acquired word-order rules in a fixed order, and his own classroom study found that teaching did not change it. His explanation is about speech production. To put a grammatical structure into a sentence, a speaker has to pass grammatical information between parts of that sentence, and learners build the procedures for doing so step by step.",
+        "At first learners produce only words and memorized chunks. Next they can mark information on a single word (a plural ending), then share it within a phrase (agreement inside a noun phrase), then across a whole sentence (subject-verb agreement), and finally between clauses. Each level depends on the one below, so none can be skipped. Processability Theory uses this hierarchy to predict stages across many languages.",
+        "The Teachability Hypothesis is the classroom corollary: instruction helps only when the learner is ready for the next stage. Teaching a structure two stages ahead will not make it appear in free speech, though teaching at the right moment can speed progress. The developmental order is widely supported. Teachability has had mixed support in later classroom studies, partly because readiness is hard to measure in a real class."
+      ],
+      "example": "English questions are the classic case. A learner may first ask \"You like coffee?\" with rising intonation, later front a question word without inverting (\"Where you are going?\"), then invert in simple questions (\"Is she here?\"), and only later produce \"Where are you going?\" A teacher who drills \"Where are you going?\" with a rising-intonation learner may hear it in drills but not in conversation. Taught one stage ahead, lessons can help.",
+      "whyItMatters": "It explains why students can produce a form perfectly in a drill and still not use it in conversation, and why curricula that follow developmental order make sense. It also gives a realistic message about pacing: some things cannot be rushed, but well-timed teaching helps.",
+      "sayIt": "Your brain builds grammar in a set order, a bit like levels in a game. You can't skip levels, but practicing at the right level moves you up faster. If something isn't sticking yet, it may just not be time.",
+      "misconceptions": [
+        {
+          "myth": "If a structure is taught clearly enough, any learner can start using it right away.",
+          "reality": "Learners can rehearse a structure in drills, but spontaneous use depends on whether their processing system has reached that stage. In Pienemann's study, instruction one step ahead worked and instruction further ahead did not, though later classroom studies are mixed."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Teachability Hypothesis",
+          "def": "Pienemann's claim that instruction can only help a learner acquire a structure they are developmentally ready for."
+        },
+        {
+          "term": "processing hierarchy",
+          "def": "The ordered set of procedures for exchanging grammatical information, from single words up to links between clauses."
+        },
+        {
+          "term": "emergence criterion",
+          "def": "Counting a structure as acquired when it first appears systematically and productively, not when it becomes highly accurate."
+        }
+      ],
+      "people": [
+        "Manfred Pienemann"
+      ],
+      "sources": [
+        {
+          "cite": "Pienemann, M. (1984). Psychological constraints on the teachability of languages. Studies in Second Language Acquisition, 6(2), 186–214.",
+          "year": 1984,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0272263100005015"
+        },
+        {
+          "cite": "Pienemann, M. (1998). Language processing and second language development: Processability theory. John Benjamins.",
+          "year": 1998,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/sibil.15"
+        },
+        {
+          "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
+          "year": 2021,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "developmental-sequences"
+      ],
+      "related": [
+        "instructed-sla-effectiveness",
+        "interlanguage",
+        "focus-on-form",
+        "language-curriculum-development"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "incidental-intentional-learning",
+      "strand": "learning",
+      "title": "Incidental and Intentional Learning, and Involvement Load",
+      "aka": [
+        "Involvement Load Hypothesis"
+      ],
+      "tier": "extended",
+      "order": 17,
+      "gist": "We pick up some language as a by-product of reading or listening for meaning and some by studying on purpose; retention depends on how deeply a task engages us.",
+      "explain": [
+        "Incidental learning happens while you are doing something else, such as following a story or playing a game, and words stick without your meaning to learn them. Intentional learning is deliberate: flashcards, word lists, studying for a quiz. In research the line is drawn with a simple test: in an incidental condition, learners are not told in advance that they will be tested.",
+        "Jan Hulstijn stressed that memory depends less on the learner's intention than on what the mind does with the item. Building on this, Batia Laufer and Hulstijn proposed the Involvement Load Hypothesis in 2001. A task's involvement has three parts: need (does the task require the word?), search (must you find its meaning or form?) and evaluation (must you compare it with other words or judge whether it fits?). Higher involvement, they predicted, means better retention.",
+        "As predicted, tasks that make learners use a new word in their own sentences generally beat reading with glosses. A 2021 meta-analysis by Akifumi Yanagisawa and Stuart Webb found the components unequal: evaluation helped most, then need, while search added little. How often learners met the word mattered too. Most researchers now see the two kinds of learning as partners: extensive input supplies many encounters, and deliberate study makes particular items stick sooner."
+      ],
+      "example": "Three groups meet the word \"pernicious.\" Group A reads a story with the word glossed in the margin. Group B reads the same story and answers questions that require the word. Group C writes their own paragraph using it, deciding how it fits. Group C's task has the highest involvement load, and in studies with this kind of design, groups like C usually remember more of the new words a week later.",
+      "whyItMatters": "Students often ask whether watching shows or reading for fun \"counts\" as study. It does, but slowly. The research gives a practical answer: combine lots of enjoyable input with some deliberate, effortful work on the words that matter most, such as using them in your own writing.",
+      "sayIt": "You do pick up words just by reading and watching, but slowly. Words stick much better when you have to work with them: look them up, choose between them, use them in your own sentences. Do both.",
+      "misconceptions": [
+        {
+          "myth": "Words picked up from reading for fun are learned effortlessly, so incidental learning is always the better route.",
+          "reality": "Incidental learning is real but slow, and each word needs many encounters. Deliberate study is usually a more efficient way to learn a particular set of words. Most researchers recommend combining the two rather than choosing one."
+        }
+      ],
+      "terms": [
+        {
+          "term": "incidental learning",
+          "def": "Learning that happens as a by-product of another activity; in experiments, learning without being told a test is coming."
+        },
+        {
+          "term": "intentional learning",
+          "def": "Deliberately setting out to learn particular items, such as studying a word list for a quiz."
+        },
+        {
+          "term": "involvement load",
+          "def": "Laufer and Hulstijn's measure of how much a task makes learners engage with a word, combining need, search and evaluation."
+        }
+      ],
+      "people": [
+        "Jan Hulstijn",
+        "Batia Laufer",
+        "Akifumi Yanagisawa",
+        "Stuart Webb"
+      ],
+      "sources": [
+        {
+          "cite": "Laufer, B., & Hulstijn, J. (2001). Incidental vocabulary acquisition in a second language: The construct of task-induced involvement. Applied Linguistics, 22(1), 1–26.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/22.1.1"
+        },
+        {
+          "cite": "Hulstijn, J. H., & Laufer, B. (2001). Some empirical evidence for the involvement load hypothesis in vocabulary acquisition. Language Learning, 51(3), 539–558.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/0023-8333.00164"
+        },
+        {
+          "cite": "Hulstijn, J. H. (2003). Incidental and intentional learning. In C. J. Doughty & M. H. Long (Eds.), The handbook of second language acquisition (pp. 349–381). Blackwell.",
+          "year": 2003,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1002/9780470756492.ch12"
+        },
+        {
+          "cite": "Yanagisawa, A., & Webb, S. (2021). To what extent does the involvement load hypothesis predict incidental L2 vocabulary learning? A meta-analysis. Language Learning, 71(2), 487–536.",
+          "year": 2021,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12444"
+        }
+      ],
+      "prereqs": [
+        "implicit-explicit-knowledge"
+      ],
+      "related": [
+        "vocabulary-instruction",
+        "intensive-and-extensive-reading",
+        "word-knowledge",
+        "digital-wilds-extramural-learning"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "error-analysis--1",
+      "concept": "error-analysis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student's essay contains \"He don't like it\" in every paragraph, plus one \"teh\" for \"the.\" Using Corder's distinction, how should a tutor read these two problems differently?",
+      "answer": "\"He don't\" recurs across the essay, so it is an error: it reflects the student's current rule for negation and agreement, and the student probably cannot fix it alone. \"Teh\" is a one-off typo, a mistake the student could correct on rereading. Feedback is better spent on the systematic error.",
+      "points": [
+        "Recurring, systematic forms are errors that reveal the learner's current rule",
+        "One-off slips the learner can self-correct are mistakes",
+        "Errors are evidence of a developing system and deserve the feedback"
+      ]
+    },
+    {
+      "id": "error-analysis--2",
+      "concept": "error-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher collects writing from learners of English whose first languages are Spanish and Japanese. Both groups often write \"childs\" and \"mouses.\" What is the best explanation?",
+      "choices": [
+        "Transfer of plural patterns from both first languages",
+        "Random slips caused by writing under time pressure",
+        "Overgeneralization of the regular plural rule as learners build a system",
+        "Avoidance of irregular nouns that the learners find difficult"
+      ],
+      "answer": 2,
+      "why": "The same error across very different first languages points to a shared developmental process: learners have found the -s rule and applied it too widely. Transfer would predict different errors for each group, slips would not be systematic, and avoidance would mean the nouns did not appear at all."
+    },
+    {
+      "id": "error-analysis--3",
+      "concept": "error-analysis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Corder's terms, a mistake is a systematic deviation that the learner cannot yet correct on their own.",
+      "answer": false,
+      "why": "That describes an error. A mistake is a performance slip, like a typo, that the speaker can fix once it is pointed out."
+    },
+    {
+      "id": "error-analysis--4",
+      "concept": "error-analysis",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each learner behavior to the best description.",
+      "pairs": [
+        [
+          "Writes \"goed\" and \"buyed\" in every essay",
+          "Systematic error from overgeneralization"
+        ],
+        [
+          "Says \"I go\" for \"I went\" when tired, then fixes it",
+          "Mistake"
+        ],
+        [
+          "Never uses relative clauses, always paraphrasing around them",
+          "Avoidance"
+        ]
+      ],
+      "why": "Errors recur and reveal a rule; mistakes are slips the speaker can repair. Avoidance is the trap Schachter pointed out: a structure the learner steers around never shows up as an error, so error counts alone can mislead."
+    },
+    {
+      "id": "fossilization--1",
+      "concept": "fossilization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A senior who spent two years in Japan says, \"I've made the same particle mistakes for five years, so I guess I've fossilized.\" What would you tell them, drawing on the current debate?",
+      "answer": "Plateaus like this are common and usually affect only a few features. Researchers find it very hard to prove a form can never change, so many speak of stabilization rather than permanent fossilization. Targeted attention and feedback on those particles may still move them.",
+      "points": [
+        "Plateaus are common and usually selective",
+        "Permanence is hard to prove; stabilization is the safer term",
+        "Focused attention and feedback can still help"
+      ]
+    },
+    {
+      "id": "fossilization--2",
+      "concept": "fossilization",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Selinker used the term ___ for the return of an earlier non-target form that a learner seemed to have moved past.",
+      "answers": [
+        "backsliding",
+        "back-sliding"
+      ],
+      "why": "Backsliding is when an old form reappears, often under stress or divided attention. It is one reason Selinker thought some forms were fossilized rather than gone."
+    },
+    {
+      "id": "fossilization--3",
+      "concept": "fossilization",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Fossilization usually affects a learner's whole language at once rather than particular features.",
+      "answer": false,
+      "why": "It is usually selective. A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck."
+    },
+    {
+      "id": "fossilization--4",
+      "concept": "fossilization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An advanced learner uses articles correctly in her writing, but her article errors come back when she presents at a conference under stress. Which interpretation fits current thinking best?",
+      "choices": [
+        "A stabilized feature resurfacing under pressure, not proof of permanence",
+        "Proof that she has fossilized and further instruction would be wasted",
+        "A sign that she has forgotten the article rule she once knew",
+        "Evidence that her first language has replaced her English grammar"
+      ],
+      "answer": 0,
+      "why": "Old forms reappearing when attention is stretched is classic backsliding, and her correct writing shows the knowledge is there. Calling it permanent claims more than the evidence shows, which is exactly Long's point about stabilization."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--1",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "According to the Fundamental Difference Hypothesis, what do adults rely on in place of the child's acquisition mechanism, and why would that make adult outcomes so variable?",
+      "answer": "Adults rely on their first language as a model of what a language is like, plus general problem-solving abilities. Because those resources depend on the individual (their first language, aptitude, effort, instruction and motivation), outcomes vary widely and full native-like success is rare.",
+      "points": [
+        "First-language knowledge serves as a model",
+        "General problem solving replaces a language-specific mechanism",
+        "These resources differ from person to person, so results vary"
+      ]
+    },
+    {
+      "id": "fundamental-difference-hypothesis--2",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which observation was central to Bley-Vroman's case for a fundamental difference?",
+      "choices": [
+        "Adults and children pass through identical stages at identical rates",
+        "Adult outcomes vary widely and fully native-like success is rare",
+        "Children benefit more from grammar lessons than adults do",
+        "Adults master pronunciation more easily than they master vocabulary"
+      ],
+      "answer": 1,
+      "why": "Children almost always succeed while adults vary enormously, and that contrast is what the hypothesis sets out to explain. Identical paths would argue against a difference, and instruction actually matters more for adults, not less."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--3",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Fundamental Difference Hypothesis holds that adult learners draw heavily on their first language as a model of how languages work.",
+      "answer": true,
+      "why": "That is one of its two main claims. The other is that adults use general problem-solving abilities rather than a language-specific mechanism."
+    },
+    {
+      "id": "fundamental-difference-hypothesis--4",
+      "concept": "fundamental-difference-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that adult learners know a subtle grammatical restriction that is never taught and does not exist in their first language. How does this bear on the Fundamental Difference Hypothesis?",
+      "choices": [
+        "It supports it, because the adults clearly used general problem solving",
+        "It is irrelevant, because the hypothesis is only about pronunciation",
+        "It supports it, because the knowledge must have come from the first language",
+        "It challenges it, because adults may still have language-specific access"
+      ],
+      "answer": 3,
+      "why": "Knowledge that was neither taught nor transferred is hard to explain with first-language knowledge and problem solving alone. This is the kind of evidence full-access researchers such as Schwartz and Sprouse use against the hypothesis."
+    },
+    {
+      "id": "skill-acquisition-theory--1",
+      "concept": "skill-acquisition-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student aced every grammar quiz in first-year French but freezes in conversation. How does Skill Acquisition Theory explain this, and what would it recommend?",
+      "answer": "The student has declarative knowledge of the rules and has practiced quiz-type tasks, but has not proceduralized the rules for speech. Practice is skill-specific, so the remedy is plenty of meaningful speaking practice that uses those forms, ideally under realistic time pressure.",
+      "points": [
+        "Knowing a rule is declarative knowledge, not yet procedural",
+        "Practice is skill-specific: quiz practice builds quiz skill",
+        "Speaking fluency needs extensive, meaningful speaking practice"
+      ]
+    },
+    {
+      "id": "skill-acquisition-theory--2",
+      "concept": "skill-acquisition-theory",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the stages of skill acquisition in order, from first to last.",
+      "sequence": [
+        "Declarative knowledge of the rule",
+        "Proceduralization through practice",
+        "Automatic use"
+      ],
+      "why": "Knowledge starts as something you can state, becomes something you can do with effort, and ends as something you do without thinking."
+    },
+    {
+      "id": "skill-acquisition-theory--3",
+      "concept": "skill-acquisition-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A business English teacher wants students to write professional emails faster and more accurately. Based on skill-specificity, which practice is most likely to help?",
+      "choices": [
+        "Listening to sample emails read aloud by a native speaker",
+        "Memorizing the rules for polite requests until recall is perfect",
+        "Fill-in-the-blank drills on isolated sentences with request forms",
+        "Timed practice writing real emails that need the target forms"
+      ],
+      "answer": 3,
+      "why": "Practice improves mainly the skill practiced, so the practice should look like the target task. Memorizing rules builds only declarative knowledge, blank-filling builds blank-filling, and listening builds comprehension more than writing."
+    },
+    {
+      "id": "skill-acquisition-theory--4",
+      "concept": "skill-acquisition-theory",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Skill Acquisition Theory holds that learning works best when learners never receive explicit rules and simply practice.",
+      "answer": false,
+      "why": "The theory starts from explicit, declarative knowledge and then uses practice to turn it into fast, automatic performance. Avoiding rules altogether is closer to purely input-based views."
+    },
+    {
+      "id": "input-processing--1",
+      "concept": "input-processing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A beginner hears \"Yesterday I walked to class\" and understands it perfectly. Why might she still learn nothing about the past-tense ending, according to VanPatten?",
+      "answer": "\"Yesterday\" already tells her the event is in the past, so by the Lexical Preference principle she can skip the -ed ending, which carries the same meaning. She processes for meaning first, and with limited capacity the redundant ending never becomes intake.",
+      "points": [
+        "Learners process input for meaning first",
+        "A word like \"yesterday\" makes the ending redundant",
+        "Redundant grammar is skipped and never becomes intake"
+      ]
+    },
+    {
+      "id": "input-processing--2",
+      "concept": "input-processing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner of Spanish hears \"Lo visita la mujer\" (the woman visits him) and understands it as \"He visits the woman.\" Which processing strategy best explains the misreading?",
+      "choices": [
+        "The Lexical Preference principle",
+        "The First Noun Principle",
+        "The Primacy of Content Words principle",
+        "Noticing the gap in her own output"
+      ],
+      "answer": 1,
+      "why": "She took the first pronoun, \"lo,\" as the doer of the action. Lexical Preference is about skipping grammar that a word already expresses, Primacy of Content Words is about grabbing nouns and verbs before endings, and noticing the gap concerns comparing one's own speech with others'."
+    },
+    {
+      "id": "input-processing--3",
+      "concept": "input-processing",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each input processing principle to what learners tend to do.",
+      "pairs": [
+        [
+          "Primacy of Content Words",
+          "Process nouns and verbs before grammatical endings"
+        ],
+        [
+          "Lexical Preference",
+          "Skip a form when a word already carries its meaning"
+        ],
+        [
+          "First Noun Principle",
+          "Take the first noun or pronoun as the doer"
+        ]
+      ],
+      "why": "All three are shortcuts for getting meaning quickly with limited capacity. Each one lets some grammar slip past unprocessed, which is what processing instruction targets."
+    },
+    {
+      "id": "input-processing--4",
+      "concept": "input-processing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In processing instruction, the learners' main activity is producing the target form in speaking and writing drills.",
+      "answer": false,
+      "why": "Processing instruction works through comprehension. Learners interpret structured input in which the form is the only route to the meaning; they do not have to produce it."
+    },
+    {
+      "id": "input-processing--5",
+      "concept": "input-processing",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What makes a structured input activity different from ordinary listening or reading practice?",
+      "choices": [
+        "Learners repeat the target form aloud until it becomes automatic",
+        "Learners get corrective feedback each time they say the form",
+        "Learners can get the meaning right only by processing the form",
+        "Learners read long authentic texts where the form appears often"
+      ],
+      "answer": 2,
+      "why": "Structured input removes the shortcuts, such as time words, so the form becomes the only clue to meaning. Repetition and feedback are output-based, and frequent exposure alone still lets learners skip the form."
+    },
+    {
+      "id": "processability-theory--1",
+      "concept": "processability-theory",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher says, \"We drilled inverted questions for three weeks and my beginners still say 'You like pizza?' in conversation.\" How would the Teachability Hypothesis explain this, and what would it suggest?",
+      "answer": "The learners are at an early question stage, and inversion is several stages beyond what their processing system can handle in spontaneous speech. Drills let them rehearse it, but it will not appear freely until they are ready. Teaching the next stage, such as fronting a question word or \"do\" (\"Do you like pizza?\"), is more likely to pay off.",
+      "points": [
+        "Spontaneous use depends on the learner's current stage",
+        "Structures far beyond that stage are not acquired from teaching",
+        "Instruction works best aimed at the next stage"
+      ]
+    },
+    {
+      "id": "processability-theory--2",
+      "concept": "processability-theory",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put these steps of Pienemann's processing hierarchy in order, from earliest to latest.",
+      "sequence": [
+        "Words and memorized chunks",
+        "Information marked on a single word",
+        "Information shared within a phrase",
+        "Information shared across the sentence",
+        "Information shared between clauses"
+      ],
+      "why": "Each procedure builds on the one below it, which is why the order cannot be skipped. Subject-verb agreement, for example, needs information to travel across the sentence, so it comes after phrase-level agreement."
+    },
+    {
+      "id": "processability-theory--3",
+      "concept": "processability-theory",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner of English regularly fronts question words without inverting (\"Where you are going?\"). What would the Teachability Hypothesis recommend teaching next?",
+      "choices": [
+        "Embedded questions such as \"I wonder where he is going\"",
+        "Rising-intonation questions to secure the basics first",
+        "No question forms until inversion appears on its own",
+        "Simple inverted questions such as \"Is she here?\""
+      ],
+      "answer": 3,
+      "why": "Simple inversion is the next stage up, so it is what this learner is ready for. Embedded questions are several stages further ahead, rising intonation is behind her, and waiting gives up the speed-up that well-timed teaching can bring."
+    },
+    {
+      "id": "processability-theory--4",
+      "concept": "processability-theory",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Processability Theory predicts that learners can skip a developmental stage if the structure is taught explicitly.",
+      "answer": false,
+      "why": "Each stage depends on the processing procedures of the one below, so stages cannot be skipped. Teaching can speed movement to the next stage, not leap over it."
+    },
+    {
+      "id": "processability-theory--5",
+      "concept": "processability-theory",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Pienemann's claim that instruction helps only when a learner is ready for the next developmental stage is called the ___ Hypothesis.",
+      "answers": [
+        "Teachability",
+        "teachability"
+      ],
+      "why": "The Teachability Hypothesis is the classroom side of Processability Theory: readiness limits what teaching can achieve."
+    },
+    {
+      "id": "incidental-intentional-learning--1",
+      "concept": "incidental-intentional-learning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks, \"If I watch Korean dramas every night, do I still need to study vocabulary?\" How would you answer using research on incidental and intentional learning?",
+      "answer": "Watching does build vocabulary incidentally, but slowly, and each word needs many encounters. Words stick better when a task makes you work with them: looking them up, choosing between them, using them in your own sentences. The best plan combines lots of enjoyable input with some deliberate study of the words that matter.",
+      "points": [
+        "Incidental learning is real but slow and needs many encounters",
+        "Deeper involvement (need, search, evaluation) improves retention",
+        "Combine extensive input with deliberate study"
+      ]
+    },
+    {
+      "id": "incidental-intentional-learning--2",
+      "concept": "incidental-intentional-learning",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each task feature to the component of involvement load it represents.",
+      "pairs": [
+        [
+          "The task cannot be completed without the word",
+          "Need"
+        ],
+        [
+          "The learner has to look up what the word means",
+          "Search"
+        ],
+        [
+          "The learner decides which of several words best fits a sentence",
+          "Evaluation"
+        ]
+      ],
+      "why": "Need is about whether the task requires the word, search about finding its meaning or form, and evaluation about comparing it with alternatives or judging its fit. Tasks with more of these tend to produce better retention."
+    },
+    {
+      "id": "incidental-intentional-learning--3",
+      "concept": "incidental-intentional-learning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher wants students to remember ten new words from a reading. Which follow-up task has the highest involvement load?",
+      "choices": [
+        "Rereading the text with the ten words glossed in the margin",
+        "Writing an original paragraph that uses each of the new words",
+        "Listening to a podcast in which the words occur several times",
+        "Copying the words and their definitions into a notebook"
+      ],
+      "answer": 1,
+      "why": "Writing with the words creates need and strong evaluation of how each word fits a context, the components that research links most to retention. Glossed reading and listening supply encounters with little involvement, and copying requires almost no judgment."
+    },
+    {
+      "id": "incidental-intentional-learning--4",
+      "concept": "incidental-intentional-learning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In research studies, learning is called incidental when learners are not told in advance that they will be tested on the items.",
+      "answer": true,
+      "why": "This is the standard operational definition. It does not mean learners pay no attention; it means they are not deliberately trying to memorize for a test."
+    }
+  ]
+}
