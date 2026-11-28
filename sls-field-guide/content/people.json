@@ -1115,5 +1115,567 @@
     "name": "Gregory Hadley",
     "knownFor": "Research on English for academic purposes in the neoliberal university.",
     "concepts": []
+  },
+  {
+    "id": "arthur-hughes",
+    "name": "Arthur Hughes",
+    "knownFor": "The teacher-oriented handbook Testing for Language Teachers, and early work on backwash, the effect of tests on teaching and learning.",
+    "concepts": []
+  },
+  {
+    "id": "robert-glaser",
+    "name": "Robert Glaser",
+    "years": "1921–2012",
+    "knownFor": "Introducing the term criterion-referenced measurement in 1963, for tests that report what a learner can do rather than how the learner ranks against others.",
+    "concepts": []
+  },
+  {
+    "id": "w-james-popham",
+    "name": "W. James Popham",
+    "knownFor": "Developing and promoting criterion-referenced measurement in educational testing, and later arguing for assessment that serves instruction.",
+    "concepts": []
+  },
+  {
+    "id": "thom-hudson",
+    "name": "Thom Hudson",
+    "knownFor": "Criterion-referenced language testing, including a book on it with James Dean Brown, and work on second language reading and performance assessment.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa."
+  },
+  {
+    "id": "michael-scriven",
+    "name": "Michael Scriven",
+    "years": "1928–2023",
+    "knownFor": "Coining the distinction between formative and summative evaluation in 1967, in work on evaluating educational programs.",
+    "concepts": []
+  },
+  {
+    "id": "benjamin-bloom",
+    "name": "Benjamin Bloom",
+    "years": "1913–1999",
+    "knownFor": "The taxonomy of educational objectives, mastery learning, and carrying the formative and summative distinction from program evaluation to the assessment of student learning.",
+    "concepts": []
+  },
+  {
+    "id": "paul-black",
+    "name": "Paul Black",
+    "knownFor": "With Dylan Wiliam, the 1998 review Assessment and Classroom Learning and the booklet Inside the Black Box, which made the research case for formative assessment.",
+    "concepts": []
+  },
+  {
+    "id": "dylan-wiliam",
+    "name": "Dylan Wiliam",
+    "knownFor": "With Paul Black, the 1998 review showing that formative assessment raises achievement, and later practical work on embedding it in classroom teaching.",
+    "concepts": []
+  },
+  {
+    "id": "lee-cronbach",
+    "name": "Lee Cronbach",
+    "years": "1916–2001",
+    "knownFor": "Coefficient alpha as a measure of test reliability, generalizability theory, and with Paul Meehl the 1955 paper that defined construct validity.",
+    "concepts": []
+  },
+  {
+    "id": "paul-meehl",
+    "name": "Paul Meehl",
+    "years": "1920–2003",
+    "knownFor": "With Lee Cronbach, the 1955 paper Construct Validity in Psychological Tests, which introduced construct validity to measurement.",
+    "concepts": []
+  },
+  {
+    "id": "lyle-bachman",
+    "name": "Lyle Bachman",
+    "knownFor": "The model of communicative language ability in Fundamental Considerations in Language Testing (1990), and with Adrian Palmer the notion of test usefulness and the assessment use argument.",
+    "concepts": []
+  },
+  {
+    "id": "samuel-messick",
+    "name": "Samuel Messick",
+    "years": "1931–1998",
+    "knownFor": "A unified view of validity as an argument about the interpretation and use of test scores, which includes the social consequences of testing.",
+    "concepts": []
+  },
+  {
+    "id": "tim-mcnamara",
+    "name": "Tim McNamara",
+    "knownFor": "Work on performance assessment and Rasch measurement in language testing, and on the social and political dimensions of language tests.",
+    "concepts": []
+  },
+  {
+    "id": "sara-cushing-weigle",
+    "name": "Sara Cushing Weigle",
+    "knownFor": "Research on the assessment of second language writing, including rater behaviour and scoring, and the book Assessing Writing (2002).",
+    "concepts": []
+  },
+  {
+    "id": "liz-hamp-lyons",
+    "name": "Liz Hamp-Lyons",
+    "knownFor": "Research on second language writing assessment, including rating scales and portfolio assessment, and on the ethics and impact of tests.",
+    "concepts": []
+  },
+  {
+    "id": "brian-north",
+    "name": "Brian North",
+    "knownFor": "Co-authoring the Common European Framework of Reference for Languages and developing the scaled can-do descriptors behind its proficiency levels.",
+    "concepts": []
+  },
+  {
+    "id": "glenn-fulcher",
+    "name": "Glenn Fulcher",
+    "knownFor": "Research on the testing of second language speaking and the design of rating scales, and widely used textbooks on language testing.",
+    "concepts": []
+  },
+  {
+    "id": "charles-alderson",
+    "name": "Charles Alderson",
+    "knownFor": "With Dianne Wall, the 1993 paper Does Washback Exist?, which called for empirical study of how tests affect teaching, and work on assessing reading and diagnostic testing.",
+    "concepts": []
+  },
+  {
+    "id": "dianne-wall",
+    "name": "Dianne Wall",
+    "knownFor": "With Charles Alderson, the 1993 paper Does Washback Exist? and a study in Sri Lanka of how a new examination affected classroom teaching.",
+    "concepts": []
+  },
+  {
+    "id": "liying-cheng",
+    "name": "Liying Cheng",
+    "knownFor": "Empirical studies of washback, notably of how a change to a public English examination in Hong Kong affected teaching and learning.",
+    "concepts": []
+  },
+  {
+    "id": "kathleen-bailey",
+    "name": "Kathleen Bailey",
+    "knownFor": "A 1996 review and model of washback in language testing, and diary studies of competitiveness and anxiety in classroom language learning.",
+    "concepts": []
+  },
+  {
+    "id": "antony-kunnan",
+    "name": "Antony Kunnan",
+    "knownFor": "A test fairness framework for language assessment that covers validity, absence of bias, access, administration and social consequences.",
+    "concepts": []
+  },
+  {
+    "id": "carsten-roever",
+    "name": "Carsten Roever",
+    "knownFor": "Work on the testing of second language pragmatics, and with Tim McNamara the book Language Testing: The Social Dimension (2006).",
+    "concepts": [],
+    "manoaAlum": true,
+    "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies (2001)."
+  },
+  {
+    "id": "xiaoming-xi",
+    "name": "Xiaoming Xi",
+    "knownFor": "The argument that fairness in language testing should be treated as part of validity, as comparable validity for all groups of test takers.",
+    "concepts": []
+  },
+  {
+    "id": "brian-lynch",
+    "name": "Brian Lynch",
+    "knownFor": "The context-adaptive model of language program evaluation and the book Language Program Evaluation: Theory and Practice (1996).",
+    "concepts": []
+  },
+  {
+    "id": "michael-quinn-patton",
+    "name": "Michael Quinn Patton",
+    "knownFor": "Utilization-focused evaluation, the principle that a program evaluation should be designed around its intended use by its intended users, and textbooks on qualitative evaluation methods.",
+    "concepts": []
+  },
+  {
+    "id": "zoltan-dornyei",
+    "name": "Zoltán Dörnyei",
+    "years": "1960–2022",
+    "knownFor": "The L2 Motivational Self System, built on the ideal L2 self, the ought-to L2 self and the learning experience, and wide-ranging work on motivation and individual differences.",
+    "concepts": []
+  },
+  {
+    "id": "eric-lenneberg",
+    "name": "Eric Lenneberg",
+    "years": "1921–1975",
+    "knownFor": "Biological Foundations of Language (1967), which proposed a critical period for language acquisition ending around puberty.",
+    "concepts": []
+  },
+  {
+    "id": "jacqueline-johnson",
+    "name": "Jacqueline Johnson",
+    "knownFor": "With Elissa Newport, the 1989 study of Chinese and Korean speakers that found English grammar attainment declined with later age of arrival in the United States.",
+    "concepts": []
+  },
+  {
+    "id": "elissa-newport",
+    "name": "Elissa Newport",
+    "knownFor": "With Jacqueline Johnson, the 1989 study of age of arrival and grammar attainment, and the less is more hypothesis about why children outperform adults in the long run.",
+    "concepts": []
+  },
+  {
+    "id": "david-birdsong",
+    "name": "David Birdsong",
+    "knownFor": "Research on age and ultimate attainment in a second language, including evidence that some late learners reach nativelike levels.",
+    "concepts": []
+  },
+  {
+    "id": "robin-scarcella",
+    "name": "Robin Scarcella",
+    "knownFor": "With Stephen Krashen and Michael Long, the 1979 review concluding that older learners are faster at first but younger starters reach higher eventual attainment.",
+    "concepts": []
+  },
+  {
+    "id": "catherine-snow",
+    "name": "Catherine Snow",
+    "knownFor": "With Marian Hoefnagel-Höhle, a 1978 study of English speakers learning Dutch in which older learners progressed faster at first, and research on child language and literacy development.",
+    "concepts": []
+  },
+  {
+    "id": "carmen-munoz",
+    "name": "Carmen Muñoz",
+    "knownFor": "The Barcelona Age Factor project, which found that an earlier start in classroom foreign language learning does not by itself produce better outcomes.",
+    "concepts": []
+  },
+  {
+    "id": "terence-odlin",
+    "name": "Terence Odlin",
+    "knownFor": "The book Language Transfer (1989), a standard survey of crosslinguistic influence in second language learning.",
+    "concepts": []
+  },
+  {
+    "id": "scott-jarvis",
+    "name": "Scott Jarvis",
+    "knownFor": "With Aneta Pavlenko, the book Crosslinguistic Influence in Language and Cognition (2008), and work on conceptual transfer and how transfer can be identified rigorously.",
+    "concepts": []
+  },
+  {
+    "id": "aneta-pavlenko",
+    "name": "Aneta Pavlenko",
+    "knownFor": "Research on bilingualism, emotion and thought, and with Scott Jarvis the book Crosslinguistic Influence in Language and Cognition (2008).",
+    "concepts": []
+  },
+  {
+    "id": "eric-kellerman",
+    "name": "Eric Kellerman",
+    "knownFor": "The ideas of transferability and psychotypology: learners transfer what they perceive as transferable, depending on how close and how marked they judge the two languages to be.",
+    "concepts": []
+  },
+  {
+    "id": "jacquelyn-schachter",
+    "name": "Jacquelyn Schachter",
+    "knownFor": "The 1974 paper An Error in Error Analysis, which showed that learners may avoid difficult structures such as relative clauses rather than make errors in them.",
+    "concepts": []
+  },
+  {
+    "id": "john-b-carroll",
+    "name": "John B. Carroll",
+    "years": "1916–2003",
+    "knownFor": "The Modern Language Aptitude Test, developed with Stanley Sapon, and a four-component model of foreign language aptitude.",
+    "concepts": []
+  },
+  {
+    "id": "peter-robinson",
+    "name": "Peter Robinson",
+    "knownFor": "The Cognition Hypothesis about task complexity and task sequencing, and the idea of aptitude complexes that suit learners to particular learning conditions.",
+    "concepts": [],
+    "manoaAlum": true,
+    "manoaNote": "Listed among the PhD alumni of the Department of Second Language Studies (1994)."
+  },
+  {
+    "id": "shaofeng-li",
+    "name": "Shaofeng Li",
+    "knownFor": "Meta-analyses of research on language aptitude and on the effectiveness of corrective feedback.",
+    "concepts": []
+  },
+  {
+    "id": "robert-gardner",
+    "name": "Robert Gardner",
+    "knownFor": "The socio-educational model of second language acquisition, the concept of integrative motivation, and the Attitude/Motivation Test Battery, in work begun with Wallace Lambert.",
+    "concepts": []
+  },
+  {
+    "id": "ema-ushioda",
+    "name": "Ema Ushioda",
+    "knownFor": "A person-in-context relational view of language learning motivation, qualitative research on motivation and autonomy, and collaboration with Zoltán Dörnyei.",
+    "concepts": []
+  },
+  {
+    "id": "ali-al-hoorie",
+    "name": "Ali Al-Hoorie",
+    "knownFor": "A 2018 meta-analysis of research on the L2 Motivational Self System, and critical work on how language learning motivation is measured.",
+    "concepts": []
+  },
+  {
+    "id": "elaine-horwitz",
+    "name": "Elaine Horwitz",
+    "knownFor": "With Michael Horwitz and Joann Cope, the 1986 concept of foreign language classroom anxiety and the scale used to measure it.",
+    "concepts": []
+  },
+  {
+    "id": "peter-macintyre",
+    "name": "Peter MacIntyre",
+    "knownFor": "The 1998 pyramid model of willingness to communicate in a second language, with Clément, Dörnyei and Noels, and research on language anxiety.",
+    "concepts": []
+  },
+  {
+    "id": "richard-sparks",
+    "name": "Richard Sparks",
+    "knownFor": "With Leonore Ganschow, the Linguistic Coding Differences Hypothesis, which links foreign language learning difficulties to first language skills, especially phonological and orthographic ones.",
+    "concepts": []
+  },
+  {
+    "id": "leonore-ganschow",
+    "name": "Leonore Ganschow",
+    "knownFor": "With Richard Sparks, the Linguistic Coding Differences Hypothesis, which traces foreign language learning difficulties to underlying first language skills.",
+    "concepts": []
+  },
+  {
+    "id": "richard-clement",
+    "name": "Richard Clément",
+    "knownFor": "The concept of linguistic self-confidence in second language motivation, and co-authorship of the 1998 model of willingness to communicate.",
+    "concepts": []
+  },
+  {
+    "id": "kimberly-noels",
+    "name": "Kimberly Noels",
+    "knownFor": "Applying self-determination theory, with its intrinsic and extrinsic orientations, to language learning motivation, and co-authorship of the 1998 model of willingness to communicate.",
+    "concepts": []
+  },
+  {
+    "id": "tomoko-yashima",
+    "name": "Tomoko Yashima",
+    "knownFor": "The concept of international posture, and studies of willingness to communicate among Japanese learners of English.",
+    "concepts": []
+  },
+  {
+    "id": "joy-reid",
+    "name": "Joy Reid",
+    "knownFor": "A 1987 survey of the perceptual learning style preferences of ESL students, which brought learning styles into language teaching.",
+    "concepts": []
+  },
+  {
+    "id": "harold-pashler",
+    "name": "Harold Pashler",
+    "knownFor": "Lead authorship of a 2008 review in psychology that found almost no sound evidence that matching instruction to learning styles improves learning.",
+    "concepts": []
+  },
+  {
+    "id": "joan-rubin",
+    "name": "Joan Rubin",
+    "knownFor": "The 1975 article What the Good Language Learner Can Teach Us, which launched research on language learning strategies.",
+    "concepts": []
+  },
+  {
+    "id": "rebecca-oxford",
+    "name": "Rebecca Oxford",
+    "knownFor": "A taxonomy of language learning strategies and the Strategy Inventory for Language Learning, set out in Language Learning Strategies (1990).",
+    "concepts": []
+  },
+  {
+    "id": "j-michael-omalley",
+    "name": "J. Michael O'Malley",
+    "knownFor": "With Anna Uhl Chamot, the classification of learning strategies as metacognitive, cognitive and social-affective, and the Cognitive Academic Language Learning Approach.",
+    "concepts": []
+  },
+  {
+    "id": "anna-uhl-chamot",
+    "name": "Anna Uhl Chamot",
+    "knownFor": "With J. Michael O'Malley, the classification of learning strategies as metacognitive, cognitive and social-affective, and the Cognitive Academic Language Learning Approach.",
+    "concepts": []
+  },
+  {
+    "id": "andrew-cohen",
+    "name": "Andrew Cohen",
+    "knownFor": "Research on strategies of language learning and language use, and on strategy instruction for learners.",
+    "concepts": []
+  },
+  {
+    "id": "henri-holec",
+    "name": "Henri Holec",
+    "knownFor": "The 1981 Council of Europe report that defined learner autonomy as the ability to take charge of one's own learning.",
+    "concepts": []
+  },
+  {
+    "id": "david-little",
+    "name": "David Little",
+    "knownFor": "The view of learner autonomy as a psychological capacity that develops through interdependence, and work on the European Language Portfolio.",
+    "concepts": []
+  },
+  {
+    "id": "phil-benson",
+    "name": "Phil Benson",
+    "knownFor": "The book Teaching and Researching Autonomy, a standard survey of learner autonomy in language learning, and research on language learning beyond the classroom.",
+    "concepts": []
+  },
+  {
+    "id": "barry-zimmerman",
+    "name": "Barry Zimmerman",
+    "knownFor": "A cyclical model of self-regulated learning in educational psychology, with phases of forethought, performance and self-reflection.",
+    "concepts": []
+  },
+  {
+    "id": "ron-darvin",
+    "name": "Ron Darvin",
+    "knownFor": "With Bonny Norton, the 2015 model of investment, which places investment at the intersection of identity, capital and ideology.",
+    "concepts": []
+  },
+  {
+    "id": "pierre-bourdieu",
+    "name": "Pierre Bourdieu",
+    "years": "1930–2002",
+    "knownFor": "The sociological concepts of habitus, field and cultural capital, and the idea of a linguistic market in which ways of speaking carry unequal value.",
+    "concepts": []
+  },
+  {
+    "id": "peter-ladefoged",
+    "name": "Peter Ladefoged",
+    "years": "1925–2006",
+    "knownFor": "Phonetic fieldwork on the sounds of the world's languages, and the standard textbook A Course in Phonetics.",
+    "concepts": []
+  },
+  {
+    "id": "kenneth-pike",
+    "name": "Kenneth Pike",
+    "years": "1912–2000",
+    "knownFor": "The terms stress-timed and syllable-timed for rhythm, the emic and etic distinction, and work on tone and intonation.",
+    "concepts": []
+  },
+  {
+    "id": "david-abercrombie",
+    "name": "David Abercrombie",
+    "years": "1909–1992",
+    "knownFor": "The strong claim that every language is either stress-timed or syllable-timed, in Elements of General Phonetics (1967).",
+    "concepts": []
+  },
+  {
+    "id": "bernard-comrie",
+    "name": "Bernard Comrie",
+    "years": "b. 1947",
+    "knownFor": "The reference works Aspect (1976) and Tense (1985), and research on language typology and universals.",
+    "concepts": []
+  },
+  {
+    "id": "zeno-vendler",
+    "name": "Zeno Vendler",
+    "years": "1921–2004",
+    "knownFor": "The four-way classification of verbs into states, activities, accomplishments and achievements, the basis of work on lexical aspect.",
+    "concepts": []
+  },
+  {
+    "id": "kathleen-bardovi-harlig",
+    "name": "Kathleen Bardovi-Harlig",
+    "knownFor": "Research on how learners acquire tense and aspect, including tests of the aspect hypothesis, and on interlanguage pragmatics.",
+    "concepts": []
+  },
+  {
+    "id": "marianne-celce-murcia",
+    "name": "Marianne Celce-Murcia",
+    "knownFor": "With Diane Larsen-Freeman, The Grammar Book for English language teachers, and work on teaching pronunciation and on models of communicative competence.",
+    "concepts": []
+  },
+  {
+    "id": "andrew-pawley",
+    "name": "Andrew Pawley",
+    "knownFor": "With Frances Syder, the 1983 paper on nativelike selection and nativelike fluency, which argued that fluent speakers rely on a large store of memorized sequences.",
+    "concepts": []
+  },
+  {
+    "id": "frances-syder",
+    "name": "Frances Syder",
+    "knownFor": "With Andrew Pawley, the 1983 paper on nativelike selection and nativelike fluency, a founding text for research on formulaic language.",
+    "concepts": []
+  },
+  {
+    "id": "john-sinclair",
+    "name": "John Sinclair",
+    "years": "1933–2007",
+    "knownFor": "Corpus linguistics and the COBUILD dictionary project, and the idiom principle, the claim that speakers largely choose semi-preconstructed phrases rather than single words.",
+    "concepts": []
+  },
+  {
+    "id": "alison-wray",
+    "name": "Alison Wray",
+    "knownFor": "The book Formulaic Language and the Lexicon (2002), with an influential definition of the formulaic sequence and an account of why speakers use them.",
+    "concepts": []
+  },
+  {
+    "id": "michael-lewis",
+    "name": "Michael Lewis",
+    "knownFor": "The Lexical Approach (1993), which argued that language teaching should centre on lexical chunks and collocation rather than on grammar rules.",
+    "concepts": []
+  },
+  {
+    "id": "j-l-austin",
+    "name": "J. L. Austin",
+    "years": "1911–1960",
+    "knownFor": "Speech act theory, set out in How to Do Things with Words: saying something is also doing something, with locutionary, illocutionary and perlocutionary acts.",
+    "concepts": []
+  },
+  {
+    "id": "john-searle",
+    "name": "John Searle",
+    "knownFor": "Developing speech act theory after Austin, including a five-way classification of illocutionary acts and the notion of indirect speech acts.",
+    "concepts": []
+  },
+  {
+    "id": "gabriele-kasper",
+    "name": "Gabriele Kasper",
+    "knownFor": "Foundational work in interlanguage pragmatics, including the cross-cultural study of requests and apologies with Shoshana Blum-Kulka and Juliane House, and conversation analysis of second language interaction.",
+    "concepts": [],
+    "manoa": true,
+    "manoaNote": "Retired professor of Second Language Studies at the University of Hawaiʻi at Mānoa, listed among its affiliate graduate faculty."
+  },
+  {
+    "id": "jenny-thomas",
+    "name": "Jenny Thomas",
+    "knownFor": "The 1983 paper Cross-Cultural Pragmatic Failure, which distinguished pragmalinguistic failure from sociopragmatic failure.",
+    "concepts": []
+  },
+  {
+    "id": "geoffrey-leech",
+    "name": "Geoffrey Leech",
+    "years": "1936–2014",
+    "knownFor": "Principles of Pragmatics (1983), with its politeness principle and the distinction between pragmalinguistics and sociopragmatics, and work on English grammar and corpora.",
+    "concepts": []
+  },
+  {
+    "id": "kenneth-rose",
+    "name": "Kenneth Rose",
+    "knownFor": "With Gabriele Kasper, the volumes Pragmatics in Language Teaching (2001) and Pragmatic Development in a Second Language (2002).",
+    "concepts": []
+  },
+  {
+    "id": "shoshana-blum-kulka",
+    "name": "Shoshana Blum-Kulka",
+    "knownFor": "Leading the Cross-Cultural Speech Act Realization Project, which compared requests and apologies across languages and among learners.",
+    "concepts": []
+  },
+  {
+    "id": "naoko-taguchi",
+    "name": "Naoko Taguchi",
+    "knownFor": "Research on how second language pragmatic competence develops, including pragmatic comprehension, the effects of study abroad and the teaching of pragmatics.",
+    "concepts": []
+  },
+  {
+    "id": "m-a-k-halliday",
+    "name": "M. A. K. Halliday",
+    "years": "1925–2018",
+    "knownFor": "Systemic functional linguistics, which treats language as a resource for making meaning in context, and the description of register through field, tenor and mode.",
+    "concepts": []
+  },
+  {
+    "id": "ruqaiya-hasan",
+    "name": "Ruqaiya Hasan",
+    "years": "1931–2015",
+    "knownFor": "With M. A. K. Halliday, Cohesion in English (1976), and the notion of generic structure potential in systemic functional linguistics.",
+    "concepts": []
+  },
+  {
+    "id": "douglas-biber",
+    "name": "Douglas Biber",
+    "knownFor": "Corpus-based multidimensional analysis of register variation, and the Longman Grammar of Spoken and Written English.",
+    "concepts": []
+  },
+  {
+    "id": "j-r-martin",
+    "name": "J. R. Martin",
+    "knownFor": "The Sydney School approach to genre within systemic functional linguistics, which defines genre as a staged, goal-oriented social process, and the appraisal framework.",
+    "concepts": []
   }
 ]

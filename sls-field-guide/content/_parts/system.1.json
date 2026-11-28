@@ -1,0 +1,981 @@
+{
+  "concepts": [
+    {
+      "id": "descriptive-vs-prescriptive-grammar",
+      "strand": "system",
+      "title": "Describing Language vs. Prescribing It",
+      "aka": [
+        "descriptivism and prescriptivism"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "Linguists describe the rules speakers actually follow instead of ruling on how people should talk, and by that measure every variety has a real grammar.",
+      "explain": [
+        "A prescriptive rule tells people how they ought to speak or write: do not end a sentence with a preposition, never say \"ain't\". A descriptive rule states what speakers of a variety actually do. English speakers say \"the big red ball\" and never \"the red big ball\". Nobody taught them that. It is grammar in the linguist's sense: the unconscious system that lets people build and understand sentences.",
+        "Looked at this way, no variety is broken. William Labov showed in the 1960s that African American English, widely dismissed as careless, follows rules as strict as those of classroom English. The same has been shown for Hawaiʻi Creole (Pidgin) and for every dialect that has been studied closely. A speaker can make a mistake in Pidgin, which is only possible because Pidgin has rules.",
+        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one."
+      ],
+      "example": "Pidgin has four words for negation, and speakers do not swap them freely. \"No\" goes before a plain verb (\"She no like go\"). \"Neva\" negates the past (\"I neva see um\"). \"Nomo\" means there is none (\"Nomo rice\"). \"Nat\" negates a description (\"He nat da boss\"). Say \"I nomo see um\" and a Pidgin speaker hears an error. Kent Sakoda and Jeff Siegel set these rules out in their grammar of Pidgin.",
+      "whyItMatters": "Students often arrive ashamed of how their family talks, or sure that linguistics is about correcting people. This distinction is among the first things a Second Language Studies course teaches, and it shapes how the field talks about Pidgin, accents and \"good English\". It lets you reassure a student without pretending the standard does not matter.",
+      "sayIt": "Linguists do not grade how people talk. We work out the rules people already follow. Pidgin has rules, texting has rules, your grandmother's dialect has rules. Standard English is one more set, worth learning, and no more logical than the rest.",
+      "misconceptions": [
+        {
+          "myth": "Pidgin is broken English with no grammar.",
+          "reality": "Pidgin is a creole language with its own sound system, vocabulary and grammar. Its rules differ from those of English, and speakers notice at once when someone gets them wrong."
+        },
+        {
+          "myth": "Descriptive linguists think anything goes and standards do not matter.",
+          "reality": "Describing is not the same as approving everything. Linguists recognize that standard forms open doors at school and work. They object only to the claim that other varieties are illogical or lazy."
+        }
+      ],
+      "terms": [
+        {
+          "term": "prescriptive rule",
+          "def": "A rule that says how people ought to speak or write, usually based on a formal written standard."
+        },
+        {
+          "term": "descriptive rule",
+          "def": "A statement of a pattern that speakers of a variety actually follow, whether or not anyone approves of it."
+        },
+        {
+          "term": "variety",
+          "def": "A neutral term for any form of a language, whether a national standard, a regional dialect or a creole."
+        }
+      ],
+      "people": [
+        "William Labov",
+        "Kent Sakoda",
+        "Jeff Siegel"
+      ],
+      "sources": [
+        {
+          "cite": "Labov, W. (1970). The logic of nonstandard English. In F. Williams (Ed.), Language and poverty: Perspectives on a theme (pp. 153–189). Markham.",
+          "year": 1970,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-0-12-754850-0.50014-3"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Pinker, S. (1994). The language instinct: How the mind creates language. William Morrow.",
+          "year": 1994,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "standard-language-ideology",
+        "difference-not-deficit",
+        "hawaii-creole-pidgin",
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "hawaii": "Pidgin Grammar (2003), by Kent Sakoda and Jeff Siegel, describes Hawaiʻi Creole the way any language is described, with rules for sounds, tense and negation. It is a practical demonstration that the language many local students grew up speaking is systematic.",
+      "confidence": "high"
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa",
+      "strand": "system",
+      "title": "Articulatory Phonetics and the IPA",
+      "tier": "core",
+      "order": 2,
+      "gist": "Every speech sound can be described by how the mouth makes it, and the International Phonetic Alphabet gives each sound one symbol that never changes.",
+      "explain": [
+        "Articulatory phonetics describes sounds by what the speaker's body does. A consonant gets three labels. Voicing: are the vocal folds vibrating? Place: where is the airflow blocked or narrowed, at the lips, the ridge behind the teeth, or the back of the mouth? Manner: how is it blocked, completely (a stop like [t]), partly with a hiss (a fricative like [s]), or with air sent through the nose (a nasal like [n])? So [b] is a voiced bilabial stop.",
+        "Vowels have no blockage, so they are described by the shape of the mouth: how high the tongue is, how far forward or back it sits, and whether the lips are rounded. The vowel in \"see\" is high and front with spread lips. The vowel in \"sue\" is high and back with rounded lips. Many languages, French and German among them, also have front rounded vowels, which English lacks.",
+        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), first devised by language teachers in the 1880s, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
+      ],
+      "example": "Say \"sss\" and then \"zzz\" with your fingers on your throat. The tongue and lips do not move, but a buzz switches on for [z]. That buzz is voicing, and it is the only difference between the two sounds. A Spanish-speaking learner who says \"sue\" for \"zoo\" does not need to hear the word again louder. She needs to know that everything about her [s] is already right except the voicing.",
+      "whyItMatters": "Pronunciation courses, speech technology and teacher training all use this vocabulary. If you can read a consonant chart, you can follow what a phonetics course covers, explain why it is hands-on and not memorization, and understand a student who says their trouble is with \"voicing\" or \"front vowels\".",
+      "sayIt": "Phonetics is the anatomy of speech. You learn exactly what your tongue, lips and voice are doing for each sound, plus an alphabet that can write any language the way it is actually pronounced.",
+      "misconceptions": [
+        {
+          "myth": "Adults simply cannot make sounds they did not grow up with.",
+          "reality": "Any typical vocal tract can make any speech sound. New sounds are hard because of habit and perception, and a clear description of place, manner and voicing gives a learner something concrete to adjust."
+        },
+        {
+          "myth": "The IPA is a phonetic respelling system for English.",
+          "reality": "It is language-neutral. The same symbol stands for the same sound whether the word is English, Hawaiian or Zulu, which is what makes it useful to teachers and researchers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "voicing",
+          "def": "Whether the vocal folds vibrate during a sound. [z] is voiced and [s] is voiceless."
+        },
+        {
+          "term": "place of articulation",
+          "def": "Where in the mouth a consonant is made, for example both lips (bilabial), the ridge behind the upper teeth (alveolar) or the soft palate at the back (velar)."
+        },
+        {
+          "term": "manner of articulation",
+          "def": "How the airflow is shaped for a consonant: stopped completely (stop), forced through a narrow gap (fricative) or sent through the nose (nasal)."
+        },
+        {
+          "term": "International Phonetic Alphabet",
+          "def": "A set of symbols, one per sound, used to write the pronunciation of any language without relying on its spelling."
+        }
+      ],
+      "people": [
+        "Peter Ladefoged"
+      ],
+      "sources": [
+        {
+          "cite": "International Phonetic Association. (1999). Handbook of the International Phonetic Association: A guide to the use of the International Phonetic Alphabet. Cambridge University Press.",
+          "year": 1999,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9780511807954"
+        },
+        {
+          "cite": "Ladefoged, P., & Johnson, K. (2015). A course in phonetics (7th ed.). Cengage Learning.",
+          "year": 2015,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "phonemes-and-allophones",
+        "pronunciation-intelligibility-principle",
+        "writing-systems-and-orthographic-depth",
+        "capt-speech-recognition"
+      ],
+      "hawaii": "The ʻokina in Hawaiian spelling stands for a glottal stop, [ʔ] in the IPA: a consonant made by briefly closing the vocal folds. English speakers produce one in the middle of \"uh-oh\" without having a letter for it.",
+      "confidence": "high"
+    },
+    {
+      "id": "phonemes-and-allophones",
+      "strand": "system",
+      "title": "Phonemes, Allophones and Minimal Pairs",
+      "tier": "core",
+      "order": 3,
+      "gist": "A phoneme is a sound category that can change a word's meaning in a particular language, and learners struggle most with contrasts their first language does not make.",
+      "explain": [
+        "Languages sort the endless variety of speech sounds into a small set of categories that matter for meaning. Each category is a phoneme, written between slashes. English treats /l/ and /r/ as different phonemes because swapping them changes the word: \"light\" and \"right\". A pair of words like that, differing in one sound, is a minimal pair, and finding one is the standard proof that two sounds are separate phonemes.",
+        "A phoneme is not one exact sound. The /p/ in \"pin\" comes with a puff of air, and the /p/ in \"spin\" does not. English speakers hear both as the same sound because the difference never distinguishes words. These predictable variants are allophones. What counts as an allophone depends on the language: in Thai, Hindi and Korean, that puff of air does distinguish words.",
+        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice."
+      ],
+      "example": "In Hawaiian, the ʻokina (a glottal stop) and vowel length are both phonemic. \"Kou\" means \"your\" and \"koʻu\" means \"my\". \"Pau\" is \"finished\", \"paʻu\" is \"soot\" and \"pāʻū\" is a woman's skirt. To an English speaker these can sound alike, because English uses neither feature to tell words apart. Leaving out the ʻokina or the kahakō (the macron that marks a long vowel) is a spelling error that can produce a different word.",
+      "whyItMatters": "It explains what an accent is and why a student's pronunciation trouble is often predictable from their first language. It is also the technical reason that writing Hawaiʻi and Mānoa correctly is not decoration: the ʻokina and kahakō mark real sound contrasts.",
+      "sayIt": "Every language decides which sound differences count. English cares about l and r. Japanese does not. Hawaiian cares about the ʻokina and vowel length. Learning a language partly means retraining your ear to hear differences you were raised to ignore.",
+      "misconceptions": [
+        {
+          "myth": "Learners who mix up two sounds are not listening carefully or not trying.",
+          "reality": "Their perception was shaped by their first language to treat those sounds as one. They can learn the contrast, but it takes targeted practice, not just more effort."
+        },
+        {
+          "myth": "The ʻokina is an apostrophe, a kind of punctuation.",
+          "reality": "It is a consonant letter standing for a glottal stop, as much a part of the word as k or p. Words with and without it are different words."
+        }
+      ],
+      "terms": [
+        {
+          "term": "phoneme",
+          "def": "A sound category that can distinguish one word from another in a particular language, written between slashes, as in /p/."
+        },
+        {
+          "term": "allophone",
+          "def": "One of the predictable pronunciations of a phoneme. Swapping allophones sounds odd but does not change the word."
+        },
+        {
+          "term": "minimal pair",
+          "def": "Two words that differ in exactly one sound, such as \"ship\" and \"sheep\", showing that the two sounds are separate phonemes."
+        },
+        {
+          "term": "kahakō",
+          "def": "The macron written over a Hawaiian vowel to show that it is long, as in the first vowel of Mānoa."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Swadesh, M. (1934). The phonemic principle. Language, 10(2), 117–129.",
+          "year": 1934,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/409603"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        },
+        {
+          "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "articulatory-phonetics-and-ipa"
+      ],
+      "related": [
+        "functional-load",
+        "crosslinguistic-influence",
+        "pronunciation-intelligibility-principle",
+        "syllable-structure-and-phonotactics"
+      ],
+      "hawaii": "Hawaiian has one of the smallest consonant inventories of any language, eight consonants including the ʻokina, and five vowels that each come short or long. With so few sounds, the glottal stop and vowel length do a great deal of the work of keeping words apart.",
+      "confidence": "high"
+    },
+    {
+      "id": "stress-rhythm-and-intonation",
+      "strand": "system",
+      "title": "Stress, Rhythm, Intonation and Tone",
+      "aka": [
+        "suprasegmentals",
+        "prosody"
+      ],
+      "tier": "core",
+      "order": 5,
+      "gist": "Beyond individual sounds, languages use stress, rhythm and pitch to signal meaning, and these features often shape how easily a speaker is understood.",
+      "explain": [
+        "Suprasegmentals, also called prosody, are the features that ride on top of consonants and vowels. Word stress makes one syllable longer, louder and higher: REcord is a noun, reCORD a verb. Sentence stress highlights the word that carries the point: \"I asked for TEA\" corrects a different mistake than \"I ASKED for tea\". Intonation is the pitch melody over a phrase, which can mark a question, an unfinished list or an attitude.",
+        "In tone languages, pitch does a different job: it distinguishes words. Mandarin \"ma\" means mother, hemp, horse or scold depending on its tone. Cantonese, Thai, Vietnamese and Yoruba work in a similar way. English uses pitch over phrases, not on single words, so English speakers learning Mandarin must attend to something their own language taught them to hear as mood.",
+        "Rhythm is the timing pattern. Kenneth Pike and David Abercrombie divided languages into stress-timed ones like English, with stresses at even intervals and other syllables squeezed between, and syllable-timed ones like Spanish, with syllables of even length. Measurement has not found those even intervals. The contrast is now treated as a tendency that follows from other facts, mainly whether a language reduces unstressed vowels and allows complex syllables.",
+        "Whether teachers should give priority to prosody or to individual sounds is debated. In listening experiments, shifting the stress in a word makes it harder to recognize, for native and non-native listeners alike. Research on English as a lingua franca, where non-native speakers talk with each other, suggests that some other features, such as stress-timed rhythm, matter little there. Most specialists now choose targets by their effect on intelligibility, not by category."
+      ],
+      "example": "A Spanish-speaking engineer pronounces \"development\" with four even syllables, stress near the end, and every vowel given its full value. Each consonant and vowel is accurate, yet colleagues ask her to repeat. English listeners find words partly by their stress pattern and by the weak, reduced syllables around it. When she lengthens the stressed syllable and lets the others shrink, the same sounds become much easier to follow.",
+      "whyItMatters": "Students often think pronunciation means individual sounds and are surprised when a class spends weeks on stress and rhythm. This is why. It also helps you explain tone to a student starting Mandarin, Cantonese, Thai or Vietnamese, and why a fluent speaker can still be hard to follow.",
+      "sayIt": "Pronunciation is the music as well as the notes. Where you put the stress and how your pitch moves can matter as much as getting each sound right, and in a tone language like Mandarin, pitch is part of the word itself.",
+      "misconceptions": [
+        {
+          "myth": "English is stress-timed and Spanish is syllable-timed, with stresses or syllables arriving at exactly equal intervals.",
+          "reality": "Acoustic measurements have not found equal intervals in either kind of language. Languages do sound rhythmically different, but along a continuum that reflects vowel reduction and syllable structure."
+        },
+        {
+          "myth": "You need a musical ear to learn a tone language.",
+          "reality": "Tone is ordinary phonology. Children acquire it as readily as consonants, and what matters is relative pitch within a speaker's own range, not musical talent."
+        }
+      ],
+      "terms": [
+        {
+          "term": "prosody",
+          "def": "The features of speech that extend over more than one sound: stress, rhythm, intonation and tone. Also called suprasegmentals."
+        },
+        {
+          "term": "word stress",
+          "def": "Extra length, loudness and pitch on one syllable of a word, as on the first syllable of \"TAble\"."
+        },
+        {
+          "term": "intonation",
+          "def": "The rise and fall of pitch across a phrase or sentence, used to signal things like questions, emphasis and attitude."
+        },
+        {
+          "term": "lexical tone",
+          "def": "Pitch used to distinguish one word from another, as in Mandarin, Thai or Yoruba."
+        }
+      ],
+      "people": [
+        "Kenneth Pike",
+        "David Abercrombie"
+      ],
+      "sources": [
+        {
+          "cite": "Dauer, R. M. (1983). Stress-timing and syllable-timing reanalyzed. Journal of Phonetics, 11(1), 51–62.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s0095-4470(19)30776-4"
+        },
+        {
+          "cite": "Field, J. (2005). Intelligibility and the listener: The role of lexical stress. TESOL Quarterly, 39(3).",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3588487"
+        },
+        {
+          "cite": "Celce-Murcia, M., Brinton, D. M., & Goodwin, J. M. (2010). Teaching pronunciation: A course book and reference guide (2nd ed.). Cambridge University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "connected-speech-processes",
+        "pronunciation-intelligibility-principle",
+        "english-as-lingua-franca",
+        "syllable-structure-and-phonotactics"
+      ],
+      "hawaii": "In Pidgin, yes-no questions usually end with falling pitch, dropping on the last syllable, where most varieties of American English rise. It is a local demonstration that intonation patterns are learned conventions that differ between varieties.",
+      "confidence": "high"
+    },
+    {
+      "id": "morphemes-inflection-and-derivation",
+      "strand": "system",
+      "title": "Morphemes: How Words Are Built",
+      "aka": [
+        "morphology"
+      ],
+      "tier": "core",
+      "order": 9,
+      "gist": "Words are built from morphemes, the smallest units of meaning; inflection adds grammatical information to a word, and derivation makes a new word.",
+      "explain": [
+        "A morpheme is the smallest piece of a language that carries meaning or grammatical function. \"Unhelpful\" has three: un-, help and -ful. \"Help\" is a free morpheme, because it can stand alone as a word. The other two are bound morphemes, which must attach to something. Affixes are bound morphemes added to a root: prefixes go before it, suffixes after.",
+        "Affixes do two different jobs. Derivation builds a new word, often in a new word class: teach becomes teacher, happy becomes unhappy and happiness. Inflection keeps the same word and adds grammatical information such as tense, number or agreement: walk, walks, walked, walking. By the usual textbook count, modern English has only eight inflectional suffixes. A dictionary gives derived words their own entries and lists inflected forms under one.",
+        "Languages differ sharply here. Mandarin has almost no inflection and uses separate words and word order instead. Turkish stacks suffixes in a row: \"evlerimde\" is ev-ler-im-de, \"in my houses\". Spanish packs person, number and tense into a single verb ending. Learners often leave endings off in speech, and even small, regular ones like the English third person -s are typically mastered late."
+      ],
+      "example": "Take \"unbelievably\". The root is \"believe\". Add -able and the verb becomes an adjective, believable. Add un- and the meaning reverses, unbelievable. Add -ly and it becomes an adverb. Those are three derivations, each making a new word. Now compare \"believes\" and \"believed\": the same word, in the same dictionary entry, with an inflection for person or tense. A learner who sees this can unpack long academic words instead of memorizing each one.",
+      "whyItMatters": "Morphology explains two things students ask about: why endings they \"know\" keep dropping out of their speech, and how to grow vocabulary faster by learning word parts. It is also a first step toward seeing how differently languages such as Japanese, Hawaiian and Spanish package grammar.",
+      "sayIt": "Words come apart like building blocks. Some pieces make new words, like -er in teacher. Others adjust a word for grammar, like the -es in teaches. Languages differ a lot in how many pieces they stack up.",
+      "misconceptions": [
+        {
+          "myth": "A morpheme is the same thing as a syllable.",
+          "reality": "Syllables are units of sound and morphemes are units of meaning. \"Banana\" has three syllables and one morpheme. \"Cats\" has one syllable and two morphemes."
+        },
+        {
+          "myth": "A learner who leaves off the past tense -ed has not learned the rule.",
+          "reality": "Learners can often state the rule and still omit the ending in real-time speech. Using inflection reliably is a late development, and the pattern is similar across many learners."
+        }
+      ],
+      "terms": [
+        {
+          "term": "morpheme",
+          "def": "The smallest unit of meaning or grammatical function in a language, such as \"cat\", un- or the plural -s."
+        },
+        {
+          "term": "bound morpheme",
+          "def": "A morpheme that cannot stand alone as a word and must attach to another, such as -ness or re-."
+        },
+        {
+          "term": "inflection",
+          "def": "Changing the form of a word to mark grammatical information such as tense, number or agreement, without making a new word."
+        },
+        {
+          "term": "derivation",
+          "def": "Forming a new word from an existing one, usually with a prefix or suffix, often changing its word class."
+        }
+      ],
+      "people": [
+        "Leonard Bloomfield"
+      ],
+      "sources": [
+        {
+          "cite": "Bloomfield, L. (1933). Language. Henry Holt.",
+          "year": 1933,
+          "kind": "book"
+        },
+        {
+          "cite": "Haspelmath, M., & Sims, A. D. (2010). Understanding morphology (2nd ed.). Hodder Education.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
+          "year": 2020,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "related": [
+        "word-classes",
+        "developmental-sequences",
+        "word-frequency-and-lexical-coverage",
+        "linguistic-typology"
+      ],
+      "hawaii": "Hawaiian verbs do not change form for tense, and only a few nouns change for plural (wahine, woman, becomes wāhine). Separate particles do that work. Derivation is productive: the prefix hoʻo- makes causatives, so nani (pretty) gives hoʻonani (to beautify).",
+      "confidence": "high"
+    },
+    {
+      "id": "word-classes",
+      "strand": "system",
+      "title": "Word Classes: Content Words and Function Words",
+      "aka": [
+        "parts of speech",
+        "lexical categories"
+      ],
+      "tier": "core",
+      "order": 10,
+      "gist": "Words are sorted into classes by how they behave in sentences, and the split between content words and function words explains much of what learners find hard.",
+      "explain": [
+        "School grammar defines a noun as a person, place or thing. Linguists define word classes by behavior. A noun is a word that can follow \"the\", take a plural and act as a subject. By that test \"destruction\" is a noun even though it names an action. In Lewis Carroll's line \"the slithy toves did gyre\", you know \"toves\" is a noun and \"gyre\" a verb without knowing what either means.",
+        "The classes fall into two groups. Content words (nouns, main verbs, adjectives, most adverbs) carry the message. They are open classes: languages add new ones constantly. Function words (articles, prepositions, pronouns, auxiliaries, conjunctions) hold the sentence together. They are closed classes, a small and stable set, yet they include nearly all of the most frequent words in English, such as \"the\", \"of\" and \"to\".",
+        "Function words are hard for learners for clear reasons. They are short, unstressed and often reduced in speech, so they are easy to miss. They carry little meaning on their own, so a learner busy with the message can skip them. And they do not map neatly across languages: Japanese, Korean, Mandarin and Russian have no articles, and prepositions rarely translate one for one. Article and preposition errors persist even at advanced levels."
+      ],
+      "example": "An early learner says, \"Yesterday teacher give me book.\" Every content word is there and the message gets through. What is missing is the function words and endings: \"the\", \"a\", the past tense. Now read a text message or a note to yourself: \"Meeting moved, call later.\" Fluent speakers drop the same items when space is short, because function words are the part a listener can most easily fill back in.",
+      "whyItMatters": "It explains a pattern advisors hear about constantly: students who communicate well but lose points on articles and prepositions. Those are not careless errors. They are among the last parts of a language to settle, and courses in pedagogical grammar and writing spend time on them for that reason.",
+      "sayIt": "Nouns and verbs carry your message, so they come first. The little words, like the, of and at, carry the grammar. They are quiet, they do not translate neatly, and they take the longest to get right. That is normal.",
+      "misconceptions": [
+        {
+          "myth": "A noun is a person, place or thing, and a verb is an action.",
+          "reality": "Meaning is an unreliable guide: \"arrival\" names an action and is a noun. Word classes are identified by where a word can go in a sentence and which endings it takes."
+        },
+        {
+          "myth": "Mistakes with small words like \"a\" and \"the\" show carelessness.",
+          "reality": "They reflect how hard these words are to perceive and how differently languages handle them. Speakers of languages without articles may need years to use them consistently."
+        }
+      ],
+      "terms": [
+        {
+          "term": "content word",
+          "def": "A noun, main verb, adjective or adverb: a word that carries the main meaning of a message."
+        },
+        {
+          "term": "function word",
+          "def": "A word such as an article, preposition, pronoun, auxiliary or conjunction, whose main job is grammatical."
+        },
+        {
+          "term": "open class",
+          "def": "A word class that readily accepts new members, such as nouns and verbs."
+        },
+        {
+          "term": "closed class",
+          "def": "A word class with a small, fixed membership that rarely gains new items, such as articles and prepositions."
+        }
+      ],
+      "people": [
+        "Charles Fries"
+      ],
+      "sources": [
+        {
+          "cite": "Fries, C. C. (1952). The structure of English: An introduction to the construction of English sentences. Harcourt, Brace.",
+          "year": 1952,
+          "kind": "book"
+        },
+        {
+          "cite": "Biber, D., Conrad, S., & Leech, G. (2002). Longman student grammar of spoken and written English. Longman.",
+          "year": 2002,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "morphemes-inflection-and-derivation"
+      ],
+      "related": [
+        "constituency-and-phrase-structure",
+        "connected-speech-processes",
+        "noticing-hypothesis",
+        "input-processing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tense-aspect-and-modality",
+      "strand": "system",
+      "title": "Tense, Aspect and Modality",
+      "tier": "core",
+      "order": 12,
+      "gist": "Tense places an event in time, aspect shows how it unfolds, and modality marks possibility or obligation, and languages divide these up in very different ways.",
+      "explain": [
+        "Tense locates an event in time relative to now: past, present or future. Aspect is about the shape of the event, not its date. \"She wrote\" and \"she was writing\" are both past, but the first presents the writing as a whole and the second shows it in progress. English marks two aspects, the progressive (be plus -ing) and the perfect (have plus a participle), and combines them with tense to produce the twelve \"tenses\" of textbook charts.",
+        "Verbs also have built-in time shapes, called lexical aspect. Zeno Vendler sorted them into four types: states (know), activities with no natural endpoint (run), accomplishments that build toward an endpoint (build a house) and achievements that happen in an instant (arrive). These interact with grammar: states resist the progressive, so \"I am knowing\" sounds odd. Learners tend to mark past first on verbs with clear endpoints and progressive first on activities, a pattern called the Aspect Hypothesis.",
+        "Modality expresses the speaker's stance toward an event: how likely it is, or how necessary or permitted. The same modal verb often does both jobs. \"You must be tired\" is an inference. \"You must be home by ten\" is an obligation. Modality also lives in words like \"probably\" and \"it seems\", which academic writers use to pitch a claim at the right strength.",
+        "Languages carve this territory differently. Mandarin has no tense inflection and relies on aspect markers and time words. Spanish forces a choice between two past forms that differ in aspect. So learners must do more than learn new forms. They have to mark distinctions their first language leaves unsaid, which is why these areas stay difficult long after the forms themselves are familiar."
+      ],
+      "example": "A Mandarin-speaking graduate student writes, \"I live in Honolulu for three years.\" She knows the present perfect and can recite its form. But Mandarin does not require a speaker to mark on the verb the link between a past starting point and now, so the need to choose \"have lived\" does not come up automatically. Her teacher's task is less to re-teach the form than to show when English demands it.",
+      "whyItMatters": "Verb forms take up a large share of most grammar syllabi and cause a lot of student frustration. Knowing that tense, aspect and modality are three separate systems helps you explain why \"the tenses\" take years, and why hedging words like \"may\" and \"might\" get taught in academic writing courses.",
+      "sayIt": "English verbs ask you three questions at once: when did it happen, is it finished or ongoing, and how sure are you? Your first language may not ask the same questions, which is why verb forms take so long to feel natural.",
+      "misconceptions": [
+        {
+          "myth": "English has twelve tenses.",
+          "reality": "Strictly, English verbs inflect for two tenses, past and present. The rest are combinations with the progressive and perfect aspects and with modals such as \"will\". The twelve-tense chart is a teaching convenience."
+        },
+        {
+          "myth": "Languages without verb tense cannot express time clearly.",
+          "reality": "They express it with time words, context and aspect markers. Every language can say when something happened. Languages differ in what the grammar forces speakers to state."
+        }
+      ],
+      "terms": [
+        {
+          "term": "tense",
+          "def": "Grammatical marking that locates an event in time, usually relative to the moment of speaking."
+        },
+        {
+          "term": "aspect",
+          "def": "Grammatical marking of how an event is viewed: as ongoing, completed, repeated or linked to a later time."
+        },
+        {
+          "term": "modality",
+          "def": "The expression of possibility, necessity, permission or degree of certainty, often through modal verbs such as \"may\" and \"must\"."
+        },
+        {
+          "term": "lexical aspect",
+          "def": "The time shape built into a verb's meaning, such as whether it describes a state, an ongoing activity or an event with an endpoint."
+        }
+      ],
+      "people": [
+        "Bernard Comrie",
+        "Zeno Vendler",
+        "Kathleen Bardovi-Harlig"
+      ],
+      "sources": [
+        {
+          "cite": "Comrie, B. (1976). Aspect: An introduction to the study of verbal aspect and related problems. Cambridge University Press.",
+          "year": 1976,
+          "kind": "book"
+        },
+        {
+          "cite": "Vendler, Z. (1957). Verbs and times. The Philosophical Review, 66(2).",
+          "year": 1957,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/2182371"
+        },
+        {
+          "cite": "Bardovi-Harlig, K. (2000). Tense and aspect in second language acquisition: Form, meaning, and use. Blackwell.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "word-classes"
+      ],
+      "related": [
+        "pedagogical-grammar-form-meaning-use",
+        "developmental-sequences",
+        "crosslinguistic-influence",
+        "linguistic-typology"
+      ],
+      "hawaii": "Pidgin marks tense and aspect with separate words before the verb: wen for past (\"She wen eat\"), stay for an action in progress (\"She stay eating\") and gon for future. Hawaiian also uses particles around the verb, such as ua, which marks a completed event.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "descriptive-vs-prescriptive-grammar--1",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"My family speaks Pidgin at home, so I guess I grew up with bad grammar.\" How would a linguist answer?",
+      "answer": "Pidgin has its own grammar: consistent rules that speakers follow and notice when broken, such as the different jobs of no, neva, nomo and nat. \"Bad grammar\" here only means \"different from the school standard\". Standard English is worth learning as an additional variety, but it is not more logical.",
+      "points": [
+        "Every variety, Pidgin included, is rule-governed",
+        "\"Bad\" is a social judgment, not a linguistic one",
+        "The standard still matters and can be added without replacing the home variety"
+      ]
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--2",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A writing tutor reads a first-year essay by a local student that contains several Pidgin structures. Which response best fits what linguists believe about language varieties?",
+      "choices": [
+        "Mark each Pidgin form as an error so she learns the logic of real English",
+        "Leave every form alone, since linguists hold that nothing should be corrected",
+        "Show where Pidgin and academic English differ and teach the second as an addition",
+        "Advise her to stop using Pidgin at home so it stops interfering with her writing"
+      ],
+      "answer": 2,
+      "why": "The descriptive view treats both as systematic varieties and the academic standard as a convention worth adding. The first choice assumes Pidgin is illogical, the second is the \"anything goes\" caricature, and the fourth asks her to give up a language to gain another."
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--3",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "It is possible to make a grammatical mistake in Pidgin.",
+      "answer": true,
+      "why": "Pidgin has rules, for example about which negative word goes where, so a sentence can break them. People who think of Pidgin as English with the rules removed get this one wrong."
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--4",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A rule that says how people ought to speak, such as \"never end a sentence with a preposition\", is called a ___ rule.",
+      "answers": [
+        "prescriptive",
+        "prescriptivist"
+      ],
+      "why": "Prescriptive rules prescribe, the way a doctor does. Descriptive rules describe what speakers actually do, such as putting \"big\" before \"red\"."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--1",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do phoneticians and pronunciation teachers write sounds in the IPA instead of ordinary spelling? Use an English example.",
+      "answer": "Spelling and sound do not match one to one. English spells the same vowel as \"see\", \"sea\", \"ski\" and \"key\", and one letter can stand for several sounds. The IPA gives each sound exactly one symbol, the same in every language, so a transcription shows what was actually said.",
+      "points": [
+        "English spelling is inconsistent: one sound, many spellings",
+        "IPA: one symbol per sound",
+        "The symbols mean the same thing across languages"
+      ]
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--2",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each consonant to its description by voicing, place and manner.",
+      "pairs": [
+        [
+          "[p]",
+          "Voiceless bilabial stop"
+        ],
+        [
+          "[m]",
+          "Voiced bilabial nasal"
+        ],
+        [
+          "[z]",
+          "Voiced alveolar fricative"
+        ],
+        [
+          "[k]",
+          "Voiceless velar stop"
+        ]
+      ],
+      "why": "Bilabial sounds use both lips, alveolar sounds the ridge behind the upper teeth, and velar sounds the back of the mouth. Stops block the air completely, fricatives hiss, and nasals send air through the nose."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--3",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English speaker learning French cannot produce the vowel in \"tu\". The teacher says: \"Say 'ee', hold your tongue exactly there, and now round your lips.\" Which feature is the teacher changing?",
+      "choices": [
+        "Tongue height, moving from a high vowel to a low one",
+        "Lip rounding, with the tongue position held constant",
+        "Tongue backness, moving from a front vowel to a back one",
+        "Voicing, moving from a voiceless vowel to a voiced one"
+      ],
+      "answer": 1,
+      "why": "The French vowel is high and front like \"ee\" but with rounded lips, a combination English lacks. The trap is backness: English speakers tend to substitute the vowel of \"sue\", which rounds the lips but also pulls the tongue back."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--4",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The sounds [s] and [z] are made with the tongue in the same position and differ only in whether the vocal folds vibrate.",
+      "answer": true,
+      "why": "Both are alveolar fricatives. [z] adds voicing, which you can feel as a buzz in the throat. Different letters make people assume the mouth is doing something different."
+    },
+    {
+      "id": "phonemes-and-allophones--1",
+      "concept": "phonemes-and-allophones",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Japanese-speaking student says she truly cannot hear the difference between \"light\" and \"right\". Explain what is going on, using the idea of the phoneme.",
+      "answer": "English treats /l/ and /r/ as two phonemes, but her first language does not use that contrast to distinguish words, so her perception groups both sounds into one category. It is not carelessness. With focused listening and production practice she can build the new contrast, though it takes time.",
+      "points": [
+        "/l/ and /r/ are separate phonemes in English but not in her first language",
+        "Perception is tuned early to first-language categories",
+        "The contrast can be learned with targeted practice"
+      ]
+    },
+    {
+      "id": "phonemes-and-allophones--2",
+      "concept": "phonemes-and-allophones",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In Spanish, the first d in \"dedo\" is a stop and the second is a softer sound much like the \"th\" in English \"then\". Spanish speakers hear both as the same d, and no two Spanish words differ only in these sounds. What is the relationship between the two sounds in Spanish?",
+      "choices": [
+        "They are two allophones of one phoneme, chosen by position",
+        "They are two phonemes, as shown by the minimal pair \"dedo\"",
+        "They are one allophone shared by two different phonemes",
+        "They are two phonemes that Spanish spelling writes alike"
+      ],
+      "answer": 0,
+      "why": "No minimal pair and a predictable distribution mean allophones of one phoneme. The same two sounds are separate phonemes in English (\"den\" and \"then\"), which shows that phoneme status belongs to a language, not to the sounds themselves."
+    },
+    {
+      "id": "phonemes-and-allophones--3",
+      "concept": "phonemes-and-allophones",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Two words that differ in exactly one sound, such as \"ship\" and \"sheep\", are called a ___.",
+      "answers": [
+        "minimal pair",
+        "minimal pairs"
+      ],
+      "why": "A minimal pair is the standard evidence that two sounds are separate phonemes in a language, and it is the basis of many pronunciation exercises."
+    },
+    {
+      "id": "phonemes-and-allophones--4",
+      "concept": "phonemes-and-allophones",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "If two sounds are physically different, they must be different phonemes.",
+      "answer": false,
+      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. Phonemes are about meaning contrasts, not acoustics."
+    },
+    {
+      "id": "phonemes-and-allophones--5",
+      "concept": "phonemes-and-allophones",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A colleague designing a flyer says the ʻokina and kahakō in Hawaiian words are optional styling. Using the word \"phonemic\", explain why they are not.",
+      "answer": "In Hawaiian the glottal stop and vowel length are phonemic: they distinguish words. \"Kou\" (your) and \"koʻu\" (my) differ only by the ʻokina, and \"pau\", \"paʻu\" and \"pāʻū\" are three different words. Dropping the marks is like dropping a consonant or swapping a vowel in English. It can turn one word into another.",
+      "points": [
+        "The ʻokina is a consonant (glottal stop), not punctuation",
+        "Vowel length, marked by the kahakō, also distinguishes words",
+        "Leaving them out can produce a different word"
+      ]
+    },
+    {
+      "id": "stress-rhythm-and-intonation--1",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Textbooks used to say English is \"stress-timed\" and Spanish is \"syllable-timed\". What did that claim mean, and how is it viewed now?",
+      "answer": "The claim was that English stresses come at equal intervals, with unstressed syllables squeezed in between, while Spanish syllables are each about the same length. Measurements did not find those equal intervals. The difference people hear is real but is a tendency along a continuum, produced by things like vowel reduction and complex syllables.",
+      "points": [
+        "Stress-timed: equal intervals between stresses. Syllable-timed: equal syllables",
+        "Acoustic measurement did not confirm equal timing",
+        "Now seen as a tendency that follows from vowel reduction and syllable structure"
+      ]
+    },
+    {
+      "id": "stress-rhythm-and-intonation--2",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English-speaking student of Mandarin means to say \"mother\" but pronounces \"ma\" with a rising pitch, the way English speakers sound unsure. Her teacher hears the word for \"hemp\". What has happened?",
+      "choices": [
+        "She stressed the wrong syllable of a word with two syllables",
+        "She used syllable-timed rhythm in a stress-timed language",
+        "She mixed up two allophones of one Mandarin vowel phoneme",
+        "She used phrase intonation where pitch distinguishes words"
+      ],
+      "answer": 3,
+      "why": "Mandarin is a tone language, so the pitch pattern on a syllable is part of the word. English uses rising pitch for attitude or questions, and carrying that habit over changes the word. Stress and rhythm are not the issue in a one-syllable word."
+    },
+    {
+      "id": "stress-rhythm-and-intonation--3",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the feature it illustrates.",
+      "pairs": [
+        [
+          "REcord (noun) vs. reCORD (verb)",
+          "Word stress"
+        ],
+        [
+          "\"I asked for TEA,\" not coffee",
+          "Sentence stress"
+        ],
+        [
+          "The voice rising at the end of \"Ready?\"",
+          "Intonation"
+        ],
+        [
+          "Mandarin \"ma\" as \"mother\" or \"horse\"",
+          "Lexical tone"
+        ]
+      ],
+      "why": "Word stress is fixed inside a word. Sentence stress moves to highlight the important word. Intonation is pitch over a whole phrase. Lexical tone is pitch that makes a syllable a different word."
+    },
+    {
+      "id": "stress-rhythm-and-intonation--4",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner who pronounces every consonant and vowel accurately will always be easy to understand.",
+      "answer": false,
+      "why": "Listeners also rely on stress and rhythm to find words. Accurate sounds with misplaced stress or no reduced syllables can still be hard to follow, as in the engineer example."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--1",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain the difference between inflection and derivation, and give an English example of each.",
+      "answer": "Inflection adjusts a word for grammar without making a new word: walk, walks, walked. Derivation creates a new word, often in a different word class: teach becomes teacher, happy becomes happiness. Inflected forms share one dictionary entry. Derived words get their own.",
+      "points": [
+        "Inflection marks grammatical information such as tense or number",
+        "Derivation makes a new word, often changing word class",
+        "A correct example of each"
+      ]
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--2",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner writes: \"Yesterday my teacher explain the rule and I understood it quick.\" Her tutor wants to separate the two problems. Which one involves a missing derivational morpheme?",
+      "choices": [
+        "\"explain\", because -ed would create a new verb from it",
+        "\"teacher\", because -er is an ending that marks agreement",
+        "\"understood\", because tense changes a verb's word class",
+        "\"quick\", because -ly would turn the adjective into an adverb"
+      ],
+      "answer": 3,
+      "why": "The suffix -ly builds a new word in a new class, which is derivation. The missing -ed on \"explain\" is inflection: same verb, marked for past. The trap is treating every ending as the same kind of thing."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--3",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A morpheme that cannot stand alone as a word, such as un- or -ness, is called a ___ morpheme.",
+      "answers": [
+        "bound"
+      ],
+      "why": "Bound morphemes must attach to something. Free morphemes, like \"help\", can be words by themselves."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--4",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each word to the best analysis of its parts.",
+      "pairs": [
+        [
+          "walked",
+          "Root plus inflectional suffix"
+        ],
+        [
+          "kindness",
+          "Root plus derivational suffix"
+        ],
+        [
+          "unfair",
+          "Derivational prefix plus root"
+        ],
+        [
+          "banana",
+          "A single morpheme"
+        ]
+      ],
+      "why": "The -ed marks tense on the same verb. The -ness turns an adjective into a noun, and un- makes a new adjective. \"Banana\" has three syllables but cannot be split into smaller meaningful parts."
+    },
+    {
+      "id": "word-classes--1",
+      "concept": "word-classes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Give three reasons why function words such as articles and prepositions are harder for learners than content words.",
+      "answer": "They are short, unstressed and reduced in speech, so they are hard to hear. They carry little meaning, so a learner focused on the message can ignore them and still understand. And they do not line up across languages: many languages have no articles, and prepositions do not translate one for one.",
+      "points": [
+        "Hard to perceive: short, unstressed, reduced",
+        "Low meaning value, so easy to skip",
+        "Poor match with the first language"
+      ]
+    },
+    {
+      "id": "word-classes--2",
+      "concept": "word-classes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In the invented sentence \"The blorps were flimming a zorky nate\", readers who have never seen these words agree that \"zorky\" is an adjective. What does this show?",
+      "choices": [
+        "Content words form a closed class that speakers memorize",
+        "Word classes are identified by position and form, not meaning",
+        "Function words carry most of the message in a sentence",
+        "Adjectives are best defined as words naming a quality"
+      ],
+      "answer": 1,
+      "why": "Nobody knows what \"zorky\" means, so meaning cannot be the clue. Its slot between \"a\" and a noun, and its -y ending, identify the class. The real function words (the, were, a) supply the frame, which is their job."
+    },
+    {
+      "id": "word-classes--3",
+      "concept": "word-classes",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because function words like \"the\" and \"of\" are the most frequent words in English, learners master them earlier than content words.",
+      "answer": false,
+      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so accurate use of articles and prepositions comes late, even though learners meet them constantly."
+    },
+    {
+      "id": "word-classes--4",
+      "concept": "word-classes",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Word classes such as nouns and verbs, which readily accept newly coined members, are called ___ classes.",
+      "answers": [
+        "open",
+        "open-class"
+      ],
+      "why": "New nouns and verbs appear all the time. Closed classes, such as articles and prepositions, almost never gain a member."
+    },
+    {
+      "id": "tense-aspect-and-modality--1",
+      "concept": "tense-aspect-and-modality",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Use the pair \"she wrote\" and \"she was writing\" to explain the difference between tense and aspect.",
+      "answer": "Both are past tense: tense says when the event is located relative to now. They differ in aspect, which is how the event is viewed. \"She wrote\" presents the writing as a complete whole. \"She was writing\" shows it in progress at some point in the past.",
+      "points": [
+        "Tense locates the event in time, and both forms are past",
+        "Aspect is the view of the event: whole versus in progress",
+        "The progressive is an aspect, not a separate tense"
+      ]
+    },
+    {
+      "id": "tense-aspect-and-modality--2",
+      "concept": "tense-aspect-and-modality",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A beginning learner reliably says \"he arrived\" and \"the cup broke\" but also says \"he run for an hour yesterday\" and \"she know him last year\". Which idea best accounts for the pattern?",
+      "choices": [
+        "Irregular verbs are always acquired before regular verbs",
+        "Frequent verbs get marked for tense before rare ones do",
+        "Past marking appears first on verbs with a clear endpoint",
+        "Her first language must lack any way to express the past"
+      ],
+      "answer": 2,
+      "why": "This is the Aspect Hypothesis. Arriving and breaking are instant events with an endpoint, so they attract past marking early. Running is an open-ended activity and knowing is a state, so marking comes later. Both groups include irregular verbs, which rules out the first choice."
+    },
+    {
+      "id": "tense-aspect-and-modality--3",
+      "concept": "tense-aspect-and-modality",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each verb phrase to its type in Vendler's classification.",
+      "pairs": [
+        [
+          "own a car",
+          "State"
+        ],
+        [
+          "swim",
+          "Activity"
+        ],
+        [
+          "write a letter",
+          "Accomplishment"
+        ],
+        [
+          "reach the summit",
+          "Achievement"
+        ]
+      ],
+      "why": "A state simply holds. An activity goes on with no built-in end. An accomplishment takes time and builds to an endpoint. An achievement happens in an instant."
+    },
+    {
+      "id": "tense-aspect-and-modality--4",
+      "concept": "tense-aspect-and-modality",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses obligation.",
+      "answer": false,
+      "why": "Here \"must\" marks an inference: the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". One modal verb, two kinds of modality."
+    },
+    {
+      "id": "tense-aspect-and-modality--5",
+      "concept": "tense-aspect-and-modality",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The system that expresses possibility, necessity and permission, often through verbs like \"may\" and \"must\", is called ___.",
+      "answers": [
+        "modality",
+        "mood and modality"
+      ],
+      "why": "Tense is about when, aspect is about how the event unfolds, and modality is about the speaker's stance toward it."
+    }
+  ]
+}

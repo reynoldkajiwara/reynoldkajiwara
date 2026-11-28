@@ -1,0 +1,2012 @@
+{
+  "concepts": [
+    {
+      "id": "descriptive-vs-prescriptive-grammar",
+      "strand": "system",
+      "title": "Describing Language vs. Prescribing It",
+      "aka": [
+        "descriptivism and prescriptivism"
+      ],
+      "tier": "core",
+      "order": 1,
+      "gist": "Linguists describe the rules speakers actually follow instead of ruling on how people should talk, and by that measure every variety has a real grammar.",
+      "explain": [
+        "A prescriptive rule tells people how they ought to speak or write: do not end a sentence with a preposition, never say \"ain't\". A descriptive rule states what speakers of a variety actually do. English speakers say \"the big red ball\" and never \"the red big ball\". Nobody taught them that. It is grammar in the linguist's sense: the unconscious system that lets people build and understand sentences.",
+        "Looked at this way, no variety is broken. William Labov showed in the 1960s that African American English, widely dismissed as careless, follows rules as strict as those of classroom English. The same has been shown for Hawaiʻi Creole (Pidgin) and for every dialect that has been studied closely. A speaker can make a mistake in Pidgin, which is only possible because Pidgin has rules.",
+        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one."
+      ],
+      "example": "Pidgin has four words for negation, and speakers do not swap them freely. \"No\" goes before a plain verb (\"She no like go\"). \"Neva\" negates the past (\"I neva see um\"). \"Nomo\" means there is none (\"Nomo rice\"). \"Nat\" negates a description (\"He nat da boss\"). Say \"I nomo see um\" and a Pidgin speaker hears an error. Kent Sakoda and Jeff Siegel set these rules out in their grammar of Pidgin.",
+      "whyItMatters": "Students often arrive ashamed of how their family talks, or sure that linguistics is about correcting people. This distinction is among the first things a Second Language Studies course teaches, and it shapes how the field talks about Pidgin, accents and \"good English\". It lets you reassure a student without pretending the standard does not matter.",
+      "sayIt": "Linguists do not grade how people talk. We work out the rules people already follow. Pidgin has rules, texting has rules, your grandmother's dialect has rules. Standard English is one more set, worth learning, and no more logical than the rest.",
+      "misconceptions": [
+        {
+          "myth": "Pidgin is broken English with no grammar.",
+          "reality": "Pidgin is a creole language with its own sound system, vocabulary and grammar. Its rules differ from those of English, and speakers notice at once when someone gets them wrong."
+        },
+        {
+          "myth": "Descriptive linguists think anything goes and standards do not matter.",
+          "reality": "Describing is not the same as approving everything. Linguists recognize that standard forms open doors at school and work. They object only to the claim that other varieties are illogical or lazy."
+        }
+      ],
+      "terms": [
+        {
+          "term": "prescriptive rule",
+          "def": "A rule that says how people ought to speak or write, usually based on a formal written standard."
+        },
+        {
+          "term": "descriptive rule",
+          "def": "A statement of a pattern that speakers of a variety actually follow, whether or not anyone approves of it."
+        },
+        {
+          "term": "variety",
+          "def": "A neutral term for any form of a language, whether a national standard, a regional dialect or a creole."
+        }
+      ],
+      "people": [
+        "William Labov",
+        "Kent Sakoda",
+        "Jeff Siegel"
+      ],
+      "sources": [
+        {
+          "cite": "Labov, W. (1970). The logic of nonstandard English. In F. Williams (Ed.), Language and poverty: Perspectives on a theme (pp. 153–189). Markham.",
+          "year": 1970,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1016/b978-0-12-754850-0.50014-3"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        },
+        {
+          "cite": "Pinker, S. (1994). The language instinct: How the mind creates language. William Morrow.",
+          "year": 1994,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "standard-language-ideology",
+        "difference-not-deficit",
+        "hawaii-creole-pidgin",
+        "pedagogical-grammar-form-meaning-use"
+      ],
+      "hawaii": "Pidgin Grammar (2003), by Kent Sakoda and Jeff Siegel, describes Hawaiʻi Creole the way any language is described, with rules for sounds, tense and negation. It is a practical demonstration that the language many local students grew up speaking is systematic.",
+      "confidence": "high"
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa",
+      "strand": "system",
+      "title": "Articulatory Phonetics and the IPA",
+      "tier": "core",
+      "order": 2,
+      "gist": "Every speech sound can be described by how the mouth makes it, and the International Phonetic Alphabet gives each sound one symbol that never changes.",
+      "explain": [
+        "Articulatory phonetics describes sounds by what the speaker's body does. A consonant gets three labels. Voicing: are the vocal folds vibrating? Place: where is the airflow blocked or narrowed, at the lips, the ridge behind the teeth, or the back of the mouth? Manner: how is it blocked, completely (a stop like [t]), partly with a hiss (a fricative like [s]), or with air sent through the nose (a nasal like [n])? So [b] is a voiced bilabial stop.",
+        "Vowels have no blockage, so they are described by the shape of the mouth: how high the tongue is, how far forward or back it sits, and whether the lips are rounded. The vowel in \"see\" is high and front with spread lips. The vowel in \"sue\" is high and back with rounded lips. Many languages, French and German among them, also have front rounded vowels, which English lacks.",
+        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), first devised by language teachers in the 1880s, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
+      ],
+      "example": "Say \"sss\" and then \"zzz\" with your fingers on your throat. The tongue and lips do not move, but a buzz switches on for [z]. That buzz is voicing, and it is the only difference between the two sounds. A Spanish-speaking learner who says \"sue\" for \"zoo\" does not need to hear the word again louder. She needs to know that everything about her [s] is already right except the voicing.",
+      "whyItMatters": "Pronunciation courses, speech technology and teacher training all use this vocabulary. If you can read a consonant chart, you can follow what a phonetics course covers, explain why it is hands-on and not memorization, and understand a student who says their trouble is with \"voicing\" or \"front vowels\".",
+      "sayIt": "Phonetics is the anatomy of speech. You learn exactly what your tongue, lips and voice are doing for each sound, plus an alphabet that can write any language the way it is actually pronounced.",
+      "misconceptions": [
+        {
+          "myth": "Adults simply cannot make sounds they did not grow up with.",
+          "reality": "Any typical vocal tract can make any speech sound. New sounds are hard because of habit and perception, and a clear description of place, manner and voicing gives a learner something concrete to adjust."
+        },
+        {
+          "myth": "The IPA is a phonetic respelling system for English.",
+          "reality": "It is language-neutral. The same symbol stands for the same sound whether the word is English, Hawaiian or Zulu, which is what makes it useful to teachers and researchers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "voicing",
+          "def": "Whether the vocal folds vibrate during a sound. [z] is voiced and [s] is voiceless."
+        },
+        {
+          "term": "place of articulation",
+          "def": "Where in the mouth a consonant is made, for example both lips (bilabial), the ridge behind the upper teeth (alveolar) or the soft palate at the back (velar)."
+        },
+        {
+          "term": "manner of articulation",
+          "def": "How the airflow is shaped for a consonant: stopped completely (stop), forced through a narrow gap (fricative) or sent through the nose (nasal)."
+        },
+        {
+          "term": "International Phonetic Alphabet",
+          "def": "A set of symbols, one per sound, used to write the pronunciation of any language without relying on its spelling."
+        }
+      ],
+      "people": [
+        "Peter Ladefoged"
+      ],
+      "sources": [
+        {
+          "cite": "International Phonetic Association. (1999). Handbook of the International Phonetic Association: A guide to the use of the International Phonetic Alphabet. Cambridge University Press.",
+          "year": 1999,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/9780511807954"
+        },
+        {
+          "cite": "Ladefoged, P., & Johnson, K. (2015). A course in phonetics (7th ed.). Cengage Learning.",
+          "year": 2015,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "phonemes-and-allophones",
+        "pronunciation-intelligibility-principle",
+        "writing-systems-and-orthographic-depth",
+        "capt-speech-recognition"
+      ],
+      "hawaii": "The ʻokina in Hawaiian spelling stands for a glottal stop, [ʔ] in the IPA: a consonant made by briefly closing the vocal folds. English speakers produce one in the middle of \"uh-oh\" without having a letter for it.",
+      "confidence": "high"
+    },
+    {
+      "id": "phonemes-and-allophones",
+      "strand": "system",
+      "title": "Phonemes, Allophones and Minimal Pairs",
+      "tier": "core",
+      "order": 3,
+      "gist": "A phoneme is a sound category that can change a word's meaning in a particular language, and learners struggle most with contrasts their first language does not make.",
+      "explain": [
+        "Languages sort the endless variety of speech sounds into a small set of categories that matter for meaning. Each category is a phoneme, written between slashes. English treats /l/ and /r/ as different phonemes because swapping them changes the word: \"light\" and \"right\". A pair of words like that, differing in one sound, is a minimal pair, and finding one is the standard proof that two sounds are separate phonemes.",
+        "A phoneme is not one exact sound. The /p/ in \"pin\" comes with a puff of air, and the /p/ in \"spin\" does not. English speakers hear both as the same sound because the difference never distinguishes words. These predictable variants are allophones. What counts as an allophone depends on the language: in Thai, Hindi and Korean, that puff of air does distinguish words.",
+        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice."
+      ],
+      "example": "In Hawaiian, the ʻokina (a glottal stop) and vowel length are both phonemic. \"Kou\" means \"your\" and \"koʻu\" means \"my\". \"Pau\" is \"finished\", \"paʻu\" is \"soot\" and \"pāʻū\" is a woman's skirt. To an English speaker these can sound alike, because English uses neither feature to tell words apart. Leaving out the ʻokina or the kahakō (the macron that marks a long vowel) is a spelling error that can produce a different word.",
+      "whyItMatters": "It explains what an accent is and why a student's pronunciation trouble is often predictable from their first language. It is also the technical reason that writing Hawaiʻi and Mānoa correctly is not decoration: the ʻokina and kahakō mark real sound contrasts.",
+      "sayIt": "Every language decides which sound differences count. English cares about l and r. Japanese does not. Hawaiian cares about the ʻokina and vowel length. Learning a language partly means retraining your ear to hear differences you were raised to ignore.",
+      "misconceptions": [
+        {
+          "myth": "Learners who mix up two sounds are not listening carefully or not trying.",
+          "reality": "Their perception was shaped by their first language to treat those sounds as one. They can learn the contrast, but it takes targeted practice, not just more effort."
+        },
+        {
+          "myth": "The ʻokina is an apostrophe, a kind of punctuation.",
+          "reality": "It is a consonant letter standing for a glottal stop, as much a part of the word as k or p. Words with and without it are different words."
+        }
+      ],
+      "terms": [
+        {
+          "term": "phoneme",
+          "def": "A sound category that can distinguish one word from another in a particular language, written between slashes, as in /p/."
+        },
+        {
+          "term": "allophone",
+          "def": "One of the predictable pronunciations of a phoneme. Swapping allophones sounds odd but does not change the word."
+        },
+        {
+          "term": "minimal pair",
+          "def": "Two words that differ in exactly one sound, such as \"ship\" and \"sheep\", showing that the two sounds are separate phonemes."
+        },
+        {
+          "term": "kahakō",
+          "def": "The macron written over a Hawaiian vowel to show that it is long, as in the first vowel of Mānoa."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Swadesh, M. (1934). The phonemic principle. Language, 10(2), 117–129.",
+          "year": 1934,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/409603"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        },
+        {
+          "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "articulatory-phonetics-and-ipa"
+      ],
+      "related": [
+        "functional-load",
+        "crosslinguistic-influence",
+        "pronunciation-intelligibility-principle",
+        "syllable-structure-and-phonotactics"
+      ],
+      "hawaii": "Hawaiian has one of the smallest consonant inventories of any language, eight consonants including the ʻokina, and five vowels that each come short or long. With so few sounds, the glottal stop and vowel length do a great deal of the work of keeping words apart.",
+      "confidence": "high"
+    },
+    {
+      "id": "stress-rhythm-and-intonation",
+      "strand": "system",
+      "title": "Stress, Rhythm, Intonation and Tone",
+      "aka": [
+        "suprasegmentals",
+        "prosody"
+      ],
+      "tier": "core",
+      "order": 5,
+      "gist": "Beyond individual sounds, languages use stress, rhythm and pitch to signal meaning, and these features often shape how easily a speaker is understood.",
+      "explain": [
+        "Suprasegmentals, also called prosody, are the features that ride on top of consonants and vowels. Word stress makes one syllable longer, louder and higher: REcord is a noun, reCORD a verb. Sentence stress highlights the word that carries the point: \"I asked for TEA\" corrects a different mistake than \"I ASKED for tea\". Intonation is the pitch melody over a phrase, which can mark a question, an unfinished list or an attitude.",
+        "In tone languages, pitch does a different job: it distinguishes words. Mandarin \"ma\" means mother, hemp, horse or scold depending on its tone. Cantonese, Thai, Vietnamese and Yoruba work in a similar way. English uses pitch over phrases, not on single words, so English speakers learning Mandarin must attend to something their own language taught them to hear as mood.",
+        "Rhythm is the timing pattern. Kenneth Pike and David Abercrombie divided languages into stress-timed ones like English, with stresses at even intervals and other syllables squeezed between, and syllable-timed ones like Spanish, with syllables of even length. Measurement has not found those even intervals. The contrast is now treated as a tendency that follows from other facts, mainly whether a language reduces unstressed vowels and allows complex syllables.",
+        "Whether teachers should give priority to prosody or to individual sounds is debated. In listening experiments, shifting the stress in a word makes it harder to recognize, for native and non-native listeners alike. Research on English as a lingua franca, where non-native speakers talk with each other, suggests that some other features, such as stress-timed rhythm, matter little there. Most specialists now choose targets by their effect on intelligibility, not by category."
+      ],
+      "example": "A Spanish-speaking engineer pronounces \"development\" with four even syllables, stress near the end, and every vowel given its full value. Each consonant and vowel is accurate, yet colleagues ask her to repeat. English listeners find words partly by their stress pattern and by the weak, reduced syllables around it. When she lengthens the stressed syllable and lets the others shrink, the same sounds become much easier to follow.",
+      "whyItMatters": "Students often think pronunciation means individual sounds and are surprised when a class spends weeks on stress and rhythm. This is why. It also helps you explain tone to a student starting Mandarin, Cantonese, Thai or Vietnamese, and why a fluent speaker can still be hard to follow.",
+      "sayIt": "Pronunciation is the music as well as the notes. Where you put the stress and how your pitch moves can matter as much as getting each sound right, and in a tone language like Mandarin, pitch is part of the word itself.",
+      "misconceptions": [
+        {
+          "myth": "English is stress-timed and Spanish is syllable-timed, with stresses or syllables arriving at exactly equal intervals.",
+          "reality": "Acoustic measurements have not found equal intervals in either kind of language. Languages do sound rhythmically different, but along a continuum that reflects vowel reduction and syllable structure."
+        },
+        {
+          "myth": "You need a musical ear to learn a tone language.",
+          "reality": "Tone is ordinary phonology. Children acquire it as readily as consonants, and what matters is relative pitch within a speaker's own range, not musical talent."
+        }
+      ],
+      "terms": [
+        {
+          "term": "prosody",
+          "def": "The features of speech that extend over more than one sound: stress, rhythm, intonation and tone. Also called suprasegmentals."
+        },
+        {
+          "term": "word stress",
+          "def": "Extra length, loudness and pitch on one syllable of a word, as on the first syllable of \"TAble\"."
+        },
+        {
+          "term": "intonation",
+          "def": "The rise and fall of pitch across a phrase or sentence, used to signal things like questions, emphasis and attitude."
+        },
+        {
+          "term": "lexical tone",
+          "def": "Pitch used to distinguish one word from another, as in Mandarin, Thai or Yoruba."
+        }
+      ],
+      "people": [
+        "Kenneth Pike",
+        "David Abercrombie"
+      ],
+      "sources": [
+        {
+          "cite": "Dauer, R. M. (1983). Stress-timing and syllable-timing reanalyzed. Journal of Phonetics, 11(1), 51–62.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s0095-4470(19)30776-4"
+        },
+        {
+          "cite": "Field, J. (2005). Intelligibility and the listener: The role of lexical stress. TESOL Quarterly, 39(3).",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3588487"
+        },
+        {
+          "cite": "Celce-Murcia, M., Brinton, D. M., & Goodwin, J. M. (2010). Teaching pronunciation: A course book and reference guide (2nd ed.). Cambridge University Press.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "phonemes-and-allophones"
+      ],
+      "related": [
+        "connected-speech-processes",
+        "pronunciation-intelligibility-principle",
+        "english-as-lingua-franca",
+        "syllable-structure-and-phonotactics"
+      ],
+      "hawaii": "In Pidgin, yes-no questions usually end with falling pitch, dropping on the last syllable, where most varieties of American English rise. It is a local demonstration that intonation patterns are learned conventions that differ between varieties.",
+      "confidence": "high"
+    },
+    {
+      "id": "morphemes-inflection-and-derivation",
+      "strand": "system",
+      "title": "Morphemes: How Words Are Built",
+      "aka": [
+        "morphology"
+      ],
+      "tier": "core",
+      "order": 9,
+      "gist": "Words are built from morphemes, the smallest units of meaning; inflection adds grammatical information to a word, and derivation makes a new word.",
+      "explain": [
+        "A morpheme is the smallest piece of a language that carries meaning or grammatical function. \"Unhelpful\" has three: un-, help and -ful. \"Help\" is a free morpheme, because it can stand alone as a word. The other two are bound morphemes, which must attach to something. Affixes are bound morphemes added to a root: prefixes go before it, suffixes after.",
+        "Affixes do two different jobs. Derivation builds a new word, often in a new word class: teach becomes teacher, happy becomes unhappy and happiness. Inflection keeps the same word and adds grammatical information such as tense, number or agreement: walk, walks, walked, walking. By the usual textbook count, modern English has only eight inflectional suffixes. A dictionary gives derived words their own entries and lists inflected forms under one.",
+        "Languages differ sharply here. Mandarin has almost no inflection and uses separate words and word order instead. Turkish stacks suffixes in a row: \"evlerimde\" is ev-ler-im-de, \"in my houses\". Spanish packs person, number and tense into a single verb ending. Learners often leave endings off in speech, and even small, regular ones like the English third person -s are typically mastered late."
+      ],
+      "example": "Take \"unbelievably\". The root is \"believe\". Add -able and the verb becomes an adjective, believable. Add un- and the meaning reverses, unbelievable. Add -ly and it becomes an adverb. Those are three derivations, each making a new word. Now compare \"believes\" and \"believed\": the same word, in the same dictionary entry, with an inflection for person or tense. A learner who sees this can unpack long academic words instead of memorizing each one.",
+      "whyItMatters": "Morphology explains two things students ask about: why endings they \"know\" keep dropping out of their speech, and how to grow vocabulary faster by learning word parts. It is also a first step toward seeing how differently languages such as Japanese, Hawaiian and Spanish package grammar.",
+      "sayIt": "Words come apart like building blocks. Some pieces make new words, like -er in teacher. Others adjust a word for grammar, like the -es in teaches. Languages differ a lot in how many pieces they stack up.",
+      "misconceptions": [
+        {
+          "myth": "A morpheme is the same thing as a syllable.",
+          "reality": "Syllables are units of sound and morphemes are units of meaning. \"Banana\" has three syllables and one morpheme. \"Cats\" has one syllable and two morphemes."
+        },
+        {
+          "myth": "A learner who leaves off the past tense -ed has not learned the rule.",
+          "reality": "Learners can often state the rule and still omit the ending in real-time speech. Using inflection reliably is a late development, and the pattern is similar across many learners."
+        }
+      ],
+      "terms": [
+        {
+          "term": "morpheme",
+          "def": "The smallest unit of meaning or grammatical function in a language, such as \"cat\", un- or the plural -s."
+        },
+        {
+          "term": "bound morpheme",
+          "def": "A morpheme that cannot stand alone as a word and must attach to another, such as -ness or re-."
+        },
+        {
+          "term": "inflection",
+          "def": "Changing the form of a word to mark grammatical information such as tense, number or agreement, without making a new word."
+        },
+        {
+          "term": "derivation",
+          "def": "Forming a new word from an existing one, usually with a prefix or suffix, often changing its word class."
+        }
+      ],
+      "people": [
+        "Leonard Bloomfield"
+      ],
+      "sources": [
+        {
+          "cite": "Bloomfield, L. (1933). Language. Henry Holt.",
+          "year": 1933,
+          "kind": "book"
+        },
+        {
+          "cite": "Haspelmath, M., & Sims, A. D. (2010). Understanding morphology (2nd ed.). Hodder Education.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
+          "year": 2020,
+          "kind": "book"
+        },
+        {
+          "cite": "Elbert, S. H., & Pukui, M. K. (1979). Hawaiian grammar. University Press of Hawaii.",
+          "year": 1979,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9780824840792"
+        }
+      ],
+      "related": [
+        "word-classes",
+        "developmental-sequences",
+        "word-frequency-and-lexical-coverage",
+        "linguistic-typology"
+      ],
+      "hawaii": "Hawaiian verbs do not change form for tense, and only a few nouns change for plural (wahine, woman, becomes wāhine). Separate particles do that work. Derivation is productive: the prefix hoʻo- makes causatives, so nani (pretty) gives hoʻonani (to beautify).",
+      "confidence": "high"
+    },
+    {
+      "id": "word-classes",
+      "strand": "system",
+      "title": "Word Classes: Content Words and Function Words",
+      "aka": [
+        "parts of speech",
+        "lexical categories"
+      ],
+      "tier": "core",
+      "order": 10,
+      "gist": "Words are sorted into classes by how they behave in sentences, and the split between content words and function words explains much of what learners find hard.",
+      "explain": [
+        "School grammar defines a noun as a person, place or thing. Linguists define word classes by behavior. A noun is a word that can follow \"the\", take a plural and act as a subject. By that test \"destruction\" is a noun even though it names an action. In Lewis Carroll's line \"the slithy toves did gyre\", you know \"toves\" is a noun and \"gyre\" a verb without knowing what either means.",
+        "The classes fall into two groups. Content words (nouns, main verbs, adjectives, most adverbs) carry the message. They are open classes: languages add new ones constantly. Function words (articles, prepositions, pronouns, auxiliaries, conjunctions) hold the sentence together. They are closed classes, a small and stable set, yet they include nearly all of the most frequent words in English, such as \"the\", \"of\" and \"to\".",
+        "Function words are hard for learners for clear reasons. They are short, unstressed and often reduced in speech, so they are easy to miss. They carry little meaning on their own, so a learner busy with the message can skip them. And they do not map neatly across languages: Japanese, Korean, Mandarin and Russian have no articles, and prepositions rarely translate one for one. Article and preposition errors persist even at advanced levels."
+      ],
+      "example": "An early learner says, \"Yesterday teacher give me book.\" Every content word is there and the message gets through. What is missing is the function words and endings: \"the\", \"a\", the past tense. Now read a text message or a note to yourself: \"Meeting moved, call later.\" Fluent speakers drop the same items when space is short, because function words are the part a listener can most easily fill back in.",
+      "whyItMatters": "It explains a pattern advisors hear about constantly: students who communicate well but lose points on articles and prepositions. Those are not careless errors. They are among the last parts of a language to settle, and courses in pedagogical grammar and writing spend time on them for that reason.",
+      "sayIt": "Nouns and verbs carry your message, so they come first. The little words, like the, of and at, carry the grammar. They are quiet, they do not translate neatly, and they take the longest to get right. That is normal.",
+      "misconceptions": [
+        {
+          "myth": "A noun is a person, place or thing, and a verb is an action.",
+          "reality": "Meaning is an unreliable guide: \"arrival\" names an action and is a noun. Word classes are identified by where a word can go in a sentence and which endings it takes."
+        },
+        {
+          "myth": "Mistakes with small words like \"a\" and \"the\" show carelessness.",
+          "reality": "They reflect how hard these words are to perceive and how differently languages handle them. Speakers of languages without articles may need years to use them consistently."
+        }
+      ],
+      "terms": [
+        {
+          "term": "content word",
+          "def": "A noun, main verb, adjective or adverb: a word that carries the main meaning of a message."
+        },
+        {
+          "term": "function word",
+          "def": "A word such as an article, preposition, pronoun, auxiliary or conjunction, whose main job is grammatical."
+        },
+        {
+          "term": "open class",
+          "def": "A word class that readily accepts new members, such as nouns and verbs."
+        },
+        {
+          "term": "closed class",
+          "def": "A word class with a small, fixed membership that rarely gains new items, such as articles and prepositions."
+        }
+      ],
+      "people": [
+        "Charles Fries"
+      ],
+      "sources": [
+        {
+          "cite": "Fries, C. C. (1952). The structure of English: An introduction to the construction of English sentences. Harcourt, Brace.",
+          "year": 1952,
+          "kind": "book"
+        },
+        {
+          "cite": "Biber, D., Conrad, S., & Leech, G. (2002). Longman student grammar of spoken and written English. Longman.",
+          "year": 2002,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "morphemes-inflection-and-derivation"
+      ],
+      "related": [
+        "constituency-and-phrase-structure",
+        "connected-speech-processes",
+        "noticing-hypothesis",
+        "input-processing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tense-aspect-and-modality",
+      "strand": "system",
+      "title": "Tense, Aspect and Modality",
+      "tier": "core",
+      "order": 12,
+      "gist": "Tense places an event in time, aspect shows how it unfolds, and modality marks possibility or obligation, and languages divide these up in very different ways.",
+      "explain": [
+        "Tense locates an event in time relative to now: past, present or future. Aspect is about the shape of the event, not its date. \"She wrote\" and \"she was writing\" are both past, but the first presents the writing as a whole and the second shows it in progress. English marks two aspects, the progressive (be plus -ing) and the perfect (have plus a participle), and combines them with tense to produce the twelve \"tenses\" of textbook charts.",
+        "Verbs also have built-in time shapes, called lexical aspect. Zeno Vendler sorted them into four types: states (know), activities with no natural endpoint (run), accomplishments that build toward an endpoint (build a house) and achievements that happen in an instant (arrive). These interact with grammar: states resist the progressive, so \"I am knowing\" sounds odd. Learners tend to mark past first on verbs with clear endpoints and progressive first on activities, a pattern called the Aspect Hypothesis.",
+        "Modality expresses the speaker's stance toward an event: how likely it is, or how necessary or permitted. The same modal verb often does both jobs. \"You must be tired\" is an inference. \"You must be home by ten\" is an obligation. Modality also lives in words like \"probably\" and \"it seems\", which academic writers use to pitch a claim at the right strength.",
+        "Languages carve this territory differently. Mandarin has no tense inflection and relies on aspect markers and time words. Spanish forces a choice between two past forms that differ in aspect. So learners must do more than learn new forms. They have to mark distinctions their first language leaves unsaid, which is why these areas stay difficult long after the forms themselves are familiar."
+      ],
+      "example": "A Mandarin-speaking graduate student writes, \"I live in Honolulu for three years.\" She knows the present perfect and can recite its form. But Mandarin does not require a speaker to mark on the verb the link between a past starting point and now, so the need to choose \"have lived\" does not come up automatically. Her teacher's task is less to re-teach the form than to show when English demands it.",
+      "whyItMatters": "Verb forms take up a large share of most grammar syllabi and cause a lot of student frustration. Knowing that tense, aspect and modality are three separate systems helps you explain why \"the tenses\" take years, and why hedging words like \"may\" and \"might\" get taught in academic writing courses.",
+      "sayIt": "English verbs ask you three questions at once: when did it happen, is it finished or ongoing, and how sure are you? Your first language may not ask the same questions, which is why verb forms take so long to feel natural.",
+      "misconceptions": [
+        {
+          "myth": "English has twelve tenses.",
+          "reality": "Strictly, English verbs inflect for two tenses, past and present. The rest are combinations with the progressive and perfect aspects and with modals such as \"will\". The twelve-tense chart is a teaching convenience."
+        },
+        {
+          "myth": "Languages without verb tense cannot express time clearly.",
+          "reality": "They express it with time words, context and aspect markers. Every language can say when something happened. Languages differ in what the grammar forces speakers to state."
+        }
+      ],
+      "terms": [
+        {
+          "term": "tense",
+          "def": "Grammatical marking that locates an event in time, usually relative to the moment of speaking."
+        },
+        {
+          "term": "aspect",
+          "def": "Grammatical marking of how an event is viewed: as ongoing, completed, repeated or linked to a later time."
+        },
+        {
+          "term": "modality",
+          "def": "The expression of possibility, necessity, permission or degree of certainty, often through modal verbs such as \"may\" and \"must\"."
+        },
+        {
+          "term": "lexical aspect",
+          "def": "The time shape built into a verb's meaning, such as whether it describes a state, an ongoing activity or an event with an endpoint."
+        }
+      ],
+      "people": [
+        "Bernard Comrie",
+        "Zeno Vendler",
+        "Kathleen Bardovi-Harlig"
+      ],
+      "sources": [
+        {
+          "cite": "Comrie, B. (1976). Aspect: An introduction to the study of verbal aspect and related problems. Cambridge University Press.",
+          "year": 1976,
+          "kind": "book"
+        },
+        {
+          "cite": "Vendler, Z. (1957). Verbs and times. The Philosophical Review, 66(2).",
+          "year": 1957,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/2182371"
+        },
+        {
+          "cite": "Bardovi-Harlig, K. (2000). Tense and aspect in second language acquisition: Form, meaning, and use. Blackwell.",
+          "year": 2000,
+          "kind": "book"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "word-classes"
+      ],
+      "related": [
+        "pedagogical-grammar-form-meaning-use",
+        "developmental-sequences",
+        "crosslinguistic-influence",
+        "linguistic-typology"
+      ],
+      "hawaii": "Pidgin marks tense and aspect with separate words before the verb: wen for past (\"She wen eat\"), stay for an action in progress (\"She stay eating\") and gon for future. Hawaiian also uses particles around the verb, such as ua, which marks a completed event.",
+      "confidence": "high"
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use",
+      "strand": "system",
+      "title": "Grammar in Three Dimensions: Form, Meaning, Use",
+      "aka": [
+        "pedagogical grammar",
+        "grammaring"
+      ],
+      "tier": "core",
+      "order": 14,
+      "gist": "Teaching a grammar structure means covering how it is formed, what it means, and when speakers choose it, and learners often struggle most with the last.",
+      "explain": [
+        "A pedagogical grammar is a description of a language written for teachers and learners, not for linguists. Diane Larsen-Freeman, working with Marianne Celce-Murcia, proposed that every structure be described along three dimensions. Form is how the structure is built and pronounced. Meaning is what it conveys. Use is when and why a speaker picks it over another structure that would mean nearly the same thing. She drew the three as wedges of a pie chart, each connected to the others.",
+        "The framework changes what counts as knowing grammar. A learner who can form the passive perfectly (\"The window was broken\") and knows what it means still has to learn when English speakers choose it: when the doer is unknown, obvious or beside the point. Larsen-Freeman calls the skill of using structures accurately, meaningfully and appropriately \"grammaring,\" to stress that grammar is something people do, not only something they know.",
+        "The practical advice is to ask which dimension is the real challenge for a given structure and a given group, and to spend class time there. For many structures that get taught again and again, the challenge is use, and drilling the form once more will not fix it. The framework is a planning tool for teachers more than a tested theory of learning, and the line between meaning and use can blur. It also leaves open whose usage counts as appropriate."
+      ],
+      "example": "An intermediate class has studied the present perfect three times. Everyone can produce \"I have seen that movie\" on a worksheet. In conversation they still say \"I have seen it yesterday,\" or avoid the tense entirely. The form (have plus past participle) is not the problem. What they have not worked out is the use: English picks the present perfect when the time is left unstated and the event still matters now, and switches to the simple past once a finished time is named.",
+      "whyItMatters": "It explains why a student can ace grammar tests and still sound off, and why a pedagogical grammar course is not a review of school rules. Future teachers learn to analyze a structure, find the hard part, and teach that. It also answers the student who asks, \"Didn't I already learn grammar?\"",
+      "sayIt": "Knowing a grammar point is three things: how to build it, what it means, and when to choose it. Most learners get stuck on the third, and that is what teachers learn to spot.",
+      "misconceptions": [
+        {
+          "myth": "If students can form a structure correctly, they have learned it.",
+          "reality": "Form is one dimension of three. Learners often produce a structure accurately in exercises and still do not know what sets it apart from its neighbors or when a speaker would choose it."
+        },
+        {
+          "myth": "Teaching grammar means explaining rules and then drilling them.",
+          "reality": "In this view grammar is a skill, so teaching targets whichever dimension is hard. That often means meaningful practice in which learners must choose between structures, not only fill in forms."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pedagogical grammar",
+          "def": "A description of a language designed for teaching and learning, organized around what learners need and find difficult."
+        },
+        {
+          "term": "form",
+          "def": "How a structure is built: its word order, endings, function words and pronunciation."
+        },
+        {
+          "term": "use",
+          "def": "When and why a speaker chooses one structure over another with a similar meaning, given the context and the listener."
+        },
+        {
+          "term": "grammaring",
+          "def": "Larsen-Freeman's term for grammar as a skill: using structures accurately, meaningfully and appropriately."
+        }
+      ],
+      "people": [
+        "Diane Larsen-Freeman",
+        "Marianne Celce-Murcia"
+      ],
+      "sources": [
+        {
+          "cite": "Celce-Murcia, M., & Larsen-Freeman, D. (1999). The grammar book: An ESL/EFL teacher's course (2nd ed.). Heinle & Heinle.",
+          "year": 1999,
+          "kind": "book"
+        },
+        {
+          "cite": "Larsen-Freeman, D. (2003). Teaching language: From grammar to grammaring. Heinle.",
+          "year": 2003,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "descriptive-vs-prescriptive-grammar",
+        "word-classes"
+      ],
+      "related": [
+        "tense-aspect-and-modality",
+        "spoken-and-written-grammar",
+        "explicit-grammar-instruction",
+        "focus-on-form"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "word-knowledge",
+      "strand": "system",
+      "title": "What It Means to Know a Word",
+      "aka": [
+        "vocabulary breadth and depth"
+      ],
+      "tier": "core",
+      "order": 16,
+      "gist": "Knowing a word means knowing its form, its meanings and its use, so how many words you know and how well you know them are different things.",
+      "explain": [
+        "Ask a learner whether they know the word \"commit\" and they may say yes because they can translate it. Paul Nation's widely used framework shows how much more there is. Knowing a word involves its form (how it sounds, how it is spelled, what parts it is made of), its meaning (the concept, its different senses, its associations) and its use (the grammar it takes, the words it keeps company with, and where it is appropriate).",
+        "Each of these can be known receptively, meaning you recognize it when you read or listen, or productively, meaning you can supply it when you speak or write. Receptive knowledge usually runs ahead. A learner may understand \"commit a crime\" long before producing it. Word knowledge also grows bit by bit across many encounters, so \"known\" and \"unknown\" are the two ends of a scale, not the two positions of a switch.",
+        "Researchers separate breadth, the number of words a person knows at least roughly, from depth, how well each one is known. Vocabulary size tests measure breadth, usually by checking that a learner can link a form to one meaning. Depth is harder to measure. Norbert Schmitt's review of the research concluded that the two go closely together for learners with small vocabularies and drift apart as vocabularies grow, with depth lagging behind. For teaching, meeting a word once on a list is a start, not the finish."
+      ],
+      "example": "A student knows that \"strong\" means powerful. She writes \"strong rain\" and \"a strong smoker.\" Both can be understood and both sound off, because English says \"heavy rain\" and \"a heavy smoker.\" She pronounces the word well and spells it correctly. On a vocabulary size test, \"strong\" counts as known. What she is missing sits in the use part of the word: which nouns it combines with. More reading and listening, plus some direct attention to word partners, will fill that in.",
+      "whyItMatters": "Students often judge their progress by how many flashcards they have cleared. This idea explains why a large word count can sit beside awkward writing, why wide reading matters, and why a vocabulary score on a placement test tells only part of the story.",
+      "sayIt": "Knowing a word is more than matching it to a translation. You also need how it sounds, which words go with it, and where it fits. That comes from meeting the word many times in real use.",
+      "misconceptions": [
+        {
+          "myth": "If you can translate a word, you know it.",
+          "reality": "A translation gives you one link between a form and a meaning. It does not give you the word's other senses, its grammar, its usual partners, or whether it is formal, casual or rude."
+        },
+        {
+          "myth": "A bigger vocabulary automatically means better speaking and writing.",
+          "reality": "Size tests mostly measure recognition. Using words well also depends on depth and on productive knowledge, which develop more slowly and need practice in actually using the words."
+        }
+      ],
+      "terms": [
+        {
+          "term": "receptive knowledge",
+          "def": "Knowing a word well enough to understand it when you read or hear it."
+        },
+        {
+          "term": "productive knowledge",
+          "def": "Knowing a word well enough to call it up and use it correctly in your own speech or writing."
+        },
+        {
+          "term": "breadth",
+          "def": "Vocabulary size: how many words a person knows at least at a basic level."
+        },
+        {
+          "term": "depth",
+          "def": "How well a word is known: its senses, grammar, collocations, associations and appropriate contexts."
+        }
+      ],
+      "people": [
+        "Paul Nation",
+        "Norbert Schmitt"
+      ],
+      "sources": [
+        {
+          "cite": "Richards, J. C. (1976). The role of vocabulary teaching. TESOL Quarterly, 10(1), 77–89.",
+          "year": 1976,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3585941"
+        },
+        {
+          "cite": "Nation, I. S. P. (2001). Learning vocabulary in another language. Cambridge University Press.",
+          "year": 2001,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9781139524759"
+        },
+        {
+          "cite": "Schmitt, N. (2014). Size and depth of vocabulary knowledge: What the research shows. Language Learning, 64(4), 913–951.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12077"
+        }
+      ],
+      "prereqs": [
+        "morphemes-inflection-and-derivation"
+      ],
+      "related": [
+        "word-frequency-and-lexical-coverage",
+        "formulaic-language-and-collocation",
+        "vocabulary-instruction",
+        "incidental-intentional-learning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "formulaic-language-and-collocation",
+      "strand": "system",
+      "title": "Formulaic Language and Collocation",
+      "aka": [
+        "chunks",
+        "prefabricated language",
+        "formulaic sequences"
+      ],
+      "tier": "core",
+      "order": 18,
+      "gist": "Fluent speakers rely on a huge stock of ready-made word combinations, which is why learner language can be fully grammatical and still sound unnatural.",
+      "explain": [
+        "Grammar allows far more sentences than people actually say. English speakers say \"I'm so sorry to keep you waiting\" and almost never \"I regret extremely that you were made to wait,\" though both follow the rules. Andrew Pawley and Frances Syder called this the puzzle of nativelike selection. Their answer was that fluent speakers know many thousands of ready-made sequences alongside the rules. Much of everyday language is remembered, not built fresh each time.",
+        "These sequences come in several kinds. Collocations are words that habitually go together, such as \"heavy rain\" or \"make a decision.\" Idioms have meanings you cannot work out from the parts, such as \"spill the beans.\" Lexical bundles are frequent strings like \"on the other hand.\" John Sinclair, working from large collections of real text called corpora, argued that speakers reach first for such semi-fixed chunks (he called this the idiom principle) and assemble word by word only when they must.",
+        "Alison Wray defines a formulaic sequence as one that appears to be stored and retrieved whole from memory. That saves processing effort, which helps explain fluent speech at normal speed. Adult learners, she argues, tend to break what they hear into single words and so miss which words belong together. Researchers still disagree about how to identify a formula and whether chunks are truly stored whole. Michael Lewis's Lexical Approach, which urged teaching chunks first, was influential but has been criticized for thin evidence."
+      ],
+      "example": "An advanced learner emails a professor: \"I want to do a question about the homework. I had a strong headache, so I could not make my homework on time. I am waiting for your answer.\" Every sentence can be understood and the grammar holds up. What marks it as learner language is the word partnerships. English speakers ask a question, have a bad headache, do their homework, and look forward to a reply. No grammar rule predicts these. They are learned as wholes.",
+      "whyItMatters": "It names the \"correct but odd\" feeling that students and instructors both notice, and it explains why advanced learners still gain from reading, listening and collecting phrases. It also underlies corpus tools, which show which words actually go together.",
+      "sayIt": "Sounding natural is less about grammar rules and more about knowing which words go together. Collect phrases, not only single words: \"make a decision,\" \"heavy traffic,\" \"I was wondering if.\"",
+      "misconceptions": [
+        {
+          "myth": "If a sentence is grammatically correct, it will sound natural.",
+          "reality": "Grammar permits many combinations that speakers never use. Naturalness depends on conventional word partnerships, which have to be picked up one by one through exposure and attention."
+        },
+        {
+          "myth": "Formulaic language just means idioms and proverbs.",
+          "reality": "Colorful idioms are a small part. Most formulaic language is plain: collocations, polite routines, and frequent bundles such as \"I don't know if\" or \"at the end of the.\""
+        }
+      ],
+      "terms": [
+        {
+          "term": "collocation",
+          "def": "A pair or group of words that habitually occur together, such as \"heavy rain\" or \"make a decision.\""
+        },
+        {
+          "term": "formulaic sequence",
+          "def": "A string of words that appears to be stored and retrieved from memory as a single unit."
+        },
+        {
+          "term": "lexical bundle",
+          "def": "A very frequent recurring string of words, such as \"on the other hand\" or \"as a result of.\""
+        },
+        {
+          "term": "idiom principle",
+          "def": "Sinclair's claim that speakers draw first on semi-fixed phrases and build word by word only when needed."
+        }
+      ],
+      "people": [
+        "Andrew Pawley",
+        "Frances Syder",
+        "John Sinclair",
+        "Alison Wray",
+        "Michael Lewis"
+      ],
+      "sources": [
+        {
+          "cite": "Pawley, A., & Syder, F. H. (1983). Two puzzles for linguistic theory: Nativelike selection and nativelike fluency. In J. C. Richards & R. W. Schmidt (Eds.), Language and communication (pp. 191–226). Longman.",
+          "year": 1983,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Sinclair, J. (1991). Corpus, concordance, collocation. Oxford University Press.",
+          "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Wray, A. (2002). Formulaic language and the lexicon. Cambridge University Press.",
+          "year": 2002,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511519772"
+        }
+      ],
+      "prereqs": [
+        "word-knowledge"
+      ],
+      "related": [
+        "construction-grammar",
+        "usage-based-approaches",
+        "corpus-basics",
+        "teaching-speaking-caf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "speech-acts",
+      "strand": "system",
+      "title": "Speech Acts: Doing Things with Words",
+      "aka": [
+        "speech act theory"
+      ],
+      "tier": "core",
+      "order": 21,
+      "gist": "When people talk they perform actions such as requesting, apologizing or refusing, and what a sentence literally says is often not the action it carries out.",
+      "explain": [
+        "The philosopher J. L. Austin pointed out that many utterances do not describe the world. They change it. \"I apologize,\" \"I promise to be there\" and \"You're hired\" are actions performed by speaking. He then widened the point: every utterance does something. He separated the words said (the locutionary act), what the speaker is doing in saying them (the illocutionary act, or force), and the effect on the listener (the perlocutionary act).",
+        "John Searle built on this. He sorted speech acts into five families: assertives, which state how things are; directives, which try to get the listener to do something; commissives, which commit the speaker; expressives, which convey feelings, as thanks and apologies do; and declarations, which change a situation by being said. He also described indirect speech acts. \"Can you pass the salt?\" has the form of a question about ability and the force of a request.",
+        "Indirectness is where language learners get caught, because the link between form and force is a matter of convention and differs across languages and communities. Critics, notably anthropologists, argue that the theory was built on English examples and on a picture of a lone speaker with private intentions, which fits some cultures better than others. Researchers who study recorded conversation add that actions are worked out across several turns. The core insight has held: to understand talk, ask what it is doing."
+      ],
+      "example": "A supervisor walks past an open window and says to a new employee, \"It's a bit cold in here, isn't it?\" Literally this is a remark about the temperature with a tag asking for agreement. A newcomer who answers \"Yes, it is\" and keeps typing has understood the sentence and missed the act. The supervisor was asking for the window to be closed. Nothing in the grammar says so. The listener has to read the situation and know the convention.",
+      "whyItMatters": "Much of an advisor's day is speech acts: requests, refusals, advice, apologies. Students from different backgrounds may phrase these in ways that sound blunt or vague without meaning to. The concept is also the foundation of pragmatics, so it is worth being able to explain in one breath.",
+      "sayIt": "Every time we speak we are doing something: asking, refusing, thanking. The words do not always match the action. \"Can you open the door?\" is not a question about your ability.",
+      "misconceptions": [
+        {
+          "myth": "The meaning of a sentence is what its words literally say.",
+          "reality": "Literal meaning is only the starting point. Listeners work out what the speaker is doing from context and convention, which is why one sentence can be a question, a request or a complaint."
+        },
+        {
+          "myth": "Being indirect means being unclear or evasive.",
+          "reality": "Conventional indirectness is often the normal, polite way to perform an act. \"Could you send me the form?\" is perfectly clear to anyone who knows the convention."
+        }
+      ],
+      "terms": [
+        {
+          "term": "performative",
+          "def": "An utterance that performs an action by being said, such as \"I promise\" or \"I resign.\""
+        },
+        {
+          "term": "illocutionary force",
+          "def": "What a speaker is doing in saying something: requesting, warning, promising, apologizing and so on."
+        },
+        {
+          "term": "indirect speech act",
+          "def": "An act performed by way of another, as when a question about ability (\"Can you...?\") works as a request."
+        },
+        {
+          "term": "directive",
+          "def": "A speech act that tries to get the listener to do something, such as a request, an order or a suggestion."
+        }
+      ],
+      "people": [
+        "J. L. Austin",
+        "John Searle"
+      ],
+      "sources": [
+        {
+          "cite": "Austin, J. L. (1962). How to do things with words. Oxford University Press.",
+          "year": 1962,
+          "kind": "book"
+        },
+        {
+          "cite": "Searle, J. R. (1969). Speech acts: An essay in the philosophy of language. Cambridge University Press.",
+          "year": 1969,
+          "kind": "book"
+        },
+        {
+          "cite": "Searle, J. R. (1976). A classification of illocutionary acts. Language in Society, 5(1), 1–23.",
+          "year": 1976,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0047404500006837"
+        },
+        {
+          "cite": "Yule, G. (1996). Pragmatics. Oxford University Press.",
+          "year": 1996,
+          "kind": "book"
+        }
+      ],
+      "related": [
+        "implicature-and-the-cooperative-principle",
+        "politeness-and-face",
+        "l2-pragmatics-and-pragmatic-failure",
+        "communicative-competence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure",
+      "strand": "system",
+      "title": "Second Language Pragmatics and Pragmatic Failure",
+      "aka": [
+        "interlanguage pragmatics",
+        "L2 pragmatics"
+      ],
+      "tier": "core",
+      "order": 24,
+      "gist": "Learners need both the language for doing things with words and the social sense of when to use it, and mistakes in the second get heard as rudeness.",
+      "explain": [
+        "Pragmatics is the study of how people use language in context to get things done and manage relationships. Second language pragmatics asks how learners come to do this in a new language. Jenny Thomas, building on Geoffrey Leech, drew a distinction that still organizes the field. Pragmalinguistic knowledge is the linguistic toolkit: the phrases and grammar available for requesting, refusing or apologizing. Sociopragmatic knowledge is the social judgment: how much directness, deference or apology a given situation and relationship call for.",
+        "Pragmatic failure happens when a listener takes a meaning the speaker did not intend. Thomas observed that it is treated differently from a grammar mistake. A wrong verb ending marks someone as a learner. A request that is too direct, or thanks that seem too thin, marks them as rude, pushy or cold, and listeners rarely realize language is the cause. Such missteps can come from carrying over first-language norms, and they occur even among very advanced learners.",
+        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot."
+      ],
+      "example": "A new international graduate student emails a professor she has never met: \"Professor, I want to join your seminar. Send me the syllabus.\" Her grammar is flawless. The professor reads the message as demanding. The student already had \"Could you\" and \"I was wondering if\" in her toolkit. What she lacked was the sociopragmatic sense that a first request to a professor in this setting calls for them. Nobody had told her, and nothing in a grammar book would.",
+      "whyItMatters": "This concept can change how you read an email or an office visit. A student who seems abrupt may be translating politeness norms, not showing disrespect. It also matters for the job search: cover letters, interviews and follow-up emails are pragmatic performances, and they can be taught.",
+      "sayIt": "If your grammar is off, people think you are still learning. If your politeness is off, they think it is your personality. So it is worth learning how requests and refusals actually work here.",
+      "misconceptions": [
+        {
+          "myth": "Advanced grammar and vocabulary bring appropriate politeness along with them.",
+          "reality": "Grammatical and pragmatic development are partly separate. Highly proficient learners can still misjudge directness, and beginners with a few well-chosen routines can come across as gracious."
+        },
+        {
+          "myth": "The goal is for learners to behave exactly like native speakers.",
+          "reality": "Learners need to know the local conventions and how they will be heard. Whether to follow them is their choice, and many settings have no single native norm to copy."
+        }
+      ],
+      "terms": [
+        {
+          "term": "pragmalinguistic knowledge",
+          "def": "Knowing the language forms available for performing an act, such as the ways to phrase and soften a request."
+        },
+        {
+          "term": "sociopragmatic knowledge",
+          "def": "Knowing what a situation and relationship call for: how direct, formal or apologetic to be, and with whom."
+        },
+        {
+          "term": "pragmatic failure",
+          "def": "A breakdown in which a listener takes a meaning or attitude the speaker did not intend."
+        },
+        {
+          "term": "pragmatic transfer",
+          "def": "Carrying the conventions of one language, such as how to refuse or thank, into another."
+        }
+      ],
+      "people": [
+        "Gabriele Kasper",
+        "Jenny Thomas",
+        "Geoffrey Leech",
+        "Kenneth Rose",
+        "Shoshana Blum-Kulka",
+        "Naoko Taguchi"
+      ],
+      "sources": [
+        {
+          "cite": "Thomas, J. (1983). Cross-cultural pragmatic failure. Applied Linguistics, 4(2), 91–112.",
+          "year": 1983,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/4.2.91"
+        },
+        {
+          "cite": "Kasper, G., & Rose, K. R. (2002). Pragmatic development in a second language. Blackwell.",
+          "year": 2002,
+          "kind": "book"
+        },
+        {
+          "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.",
+          "year": 2017,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "speech-acts"
+      ],
+      "related": [
+        "politeness-and-face",
+        "communicative-competence",
+        "crosslinguistic-influence",
+        "study-abroad-outcomes"
+      ],
+      "hawaii": "Gabriele Kasper, a retired professor in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for early work on speech act pragmatics. The university's National Foreign Language Resource Center publishes the Pragmatics & Language Learning series.",
+      "confidence": "high"
+    },
+    {
+      "id": "cohesion-and-coherence",
+      "strand": "system",
+      "title": "Cohesion and Coherence",
+      "tier": "core",
+      "order": 25,
+      "gist": "Cohesion is the visible wording that links sentences together, coherence is whether the text makes sense as a whole, and a text can have one without the other.",
+      "explain": [
+        "A text is more than a pile of correct sentences. M. A. K. Halliday and Ruqaiya Hasan described the resources English uses to tie sentences to one another, which they called cohesion. Reference points back with words like \"she\" or \"this.\" Substitution and ellipsis replace or drop what the reader can recover (\"Who called?\" \"Mele.\"). Conjunction signals logical links with words like \"however\" and \"so.\" Lexical cohesion repeats a word or uses related ones, such as \"dog,\" then \"puppy,\" then \"animal.\"",
+        "Coherence is different. It is the reader's or listener's sense that the text hangs together and has a point. It depends on the order of ideas, on shared background knowledge, and on the text doing what a text of its kind is expected to do. Henry Widdowson's well-known exchange shows coherence with no cohesive ties at all: \"That's the telephone.\" \"I'm in the bath.\" \"OK.\" We follow it because we recognize a request, an excuse and an acceptance.",
+        "The reverse also happens. A paragraph can be stitched together with pronouns and connectors and still go nowhere. That matters for teaching writing, because cohesive devices are easy to list and tempting to overteach. Studies of learner writing often find connectors such as \"moreover\" and \"on the other hand\" used heavily, or used where no such logical link exists. Cohesion helps a reader follow coherence that is already there. It cannot create it."
+      ],
+      "example": "A student writes: \"I moved to Honolulu last year. Moreover, Honolulu is on Oʻahu. On the other hand, Oʻahu has many beaches. Therefore, I like surfing.\" Each sentence repeats a word from the one before, and three of the four open with a connector. The paragraph is highly cohesive. It is not coherent, because the connectors promise an addition, a contrast and a conclusion that the ideas do not deliver. The writer needs a point and an order, not more linking words.",
+      "whyItMatters": "Instructors often write \"needs better flow\" on papers, and students respond by adding \"furthermore\" everywhere. Knowing the difference lets you point a student toward the right help: organize the ideas first, link them second. It is also basic vocabulary for any course on discourse or writing.",
+      "sayIt": "Linking words are like road signs. They help a reader follow a route that already exists. If the ideas are not in a sensible order, more signs will not help.",
+      "misconceptions": [
+        {
+          "myth": "Adding more transition words makes writing flow better.",
+          "reality": "Connectors only signal relationships that the ideas already have. Used where no such relationship exists, they mislead the reader and make the text harder to follow."
+        },
+        {
+          "myth": "Coherence is a property of the text alone.",
+          "reality": "Coherence is partly in the reader. A text that is perfectly clear to insiders who share the background can baffle someone who does not."
+        }
+      ],
+      "terms": [
+        {
+          "term": "cohesion",
+          "def": "The explicit links between parts of a text, made with pronouns, connectors, ellipsis and repeated or related words."
+        },
+        {
+          "term": "coherence",
+          "def": "The quality of making sense as a whole to a reader or listener, given the context and what they already know."
+        },
+        {
+          "term": "ellipsis",
+          "def": "Leaving out words that the listener or reader can recover from what came before."
+        },
+        {
+          "term": "lexical cohesion",
+          "def": "Linking parts of a text by repeating a word or using related words, such as synonyms or members of the same set."
+        }
+      ],
+      "people": [
+        "M. A. K. Halliday",
+        "Ruqaiya Hasan",
+        "Henry Widdowson"
+      ],
+      "sources": [
+        {
+          "cite": "Halliday, M. A. K., & Hasan, R. (1976). Cohesion in English. Longman.",
+          "year": 1976,
+          "kind": "book"
+        },
+        {
+          "cite": "Widdowson, H. G. (1978). Teaching language as communication. Oxford University Press.",
+          "year": 1978,
+          "kind": "book"
+        },
+        {
+          "cite": "Paltridge, B. (2012). Discourse analysis: An introduction (2nd ed.). Bloomsbury.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.5040/9781350934290"
+        }
+      ],
+      "related": [
+        "genre-and-register",
+        "systemic-functional-linguistics",
+        "teaching-writing-approaches"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "genre-and-register",
+      "strand": "system",
+      "title": "Genre and Register",
+      "tier": "core",
+      "order": 27,
+      "gist": "A genre is a recognizable kind of text with a shared purpose and expected stages, a register is the language typical of a situation, and both can be taught.",
+      "explain": [
+        "People recognize a recipe, a eulogy or a cover letter within seconds. A genre is a type of text, spoken or written, that a community uses again and again for the same purpose and that has settled into conventional stages. John Swales showed this for research article introductions, which typically make three moves: establish the territory, point to a gap (the niche), and occupy it with the present study. J. R. Martin, working on school writing in Australia, defined genre as a staged, goal-oriented social process.",
+        "Register is about the language itself. It is the set of features typical of a situation: who is communicating, about what, and through what channel. Douglas Biber's corpus studies count features across many texts and show, for instance, that conversation is full of pronouns and short clauses while academic prose packs information into long noun phrases. Scholars use the two terms in somewhat different ways. A common shorthand is that genre describes the whole text and its structure, and register describes the wording that runs through it.",
+        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge."
+      ],
+      "example": "A senior drafts her first cover letter. It opens \"Hey, I saw your ad and I think this job would be awesome for me,\" then tells her life story in order. A career advisor shows her three real letters. Together they find the stages: name the position, match your experience to its needs, ask for an interview. They also notice the register: full sentences, no slang, confident but not chatty. Her second draft follows the genre, and she can explain why.",
+      "whyItMatters": "Advising and job-search work is genre teaching: personal statements, résumés, cover letters, interviews, emails to professors. Seeing these as genres with stages and a register makes them teachable. It also reframes a weak first draft as unfamiliarity with a convention, not as poor writing ability.",
+      "sayIt": "Every kind of writing has its own unwritten rules: what goes first, what tone to take. Nobody is born knowing them. Look at a few good examples, find the pattern, then make it yours.",
+      "misconceptions": [
+        {
+          "myth": "Writing is one general skill, so good writers can write anything well.",
+          "reality": "Skill in one genre does not transfer automatically. A strong essayist may write a poor lab report or grant proposal until someone shows them how that genre works."
+        },
+        {
+          "myth": "Formal language is correct and informal language is sloppy.",
+          "reality": "Registers fit situations. A text message written like a legal contract is as much a mismatch as a contract written like a text message. Competent speakers command several registers."
+        }
+      ],
+      "terms": [
+        {
+          "term": "genre",
+          "def": "A recognizable type of spoken or written text with a shared purpose and conventional stages, such as a cover letter or a job interview."
+        },
+        {
+          "term": "register",
+          "def": "The kind of language typical of a situation, shaped by the topic, the relationship between participants, and the channel."
+        },
+        {
+          "term": "move",
+          "def": "A stretch of text that does one job toward the genre's purpose, such as pointing out a gap in earlier research."
+        },
+        {
+          "term": "discourse community",
+          "def": "A group that shares goals and the genres it uses to pursue them, such as researchers in one field."
+        }
+      ],
+      "people": [
+        "John Swales",
+        "Douglas Biber",
+        "J. R. Martin",
+        "Ken Hyland"
+      ],
+      "sources": [
+        {
+          "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.",
+          "year": 1990,
+          "kind": "book"
+        },
+        {
+          "cite": "Biber, D., & Conrad, S. (2009). Register, genre, and style. Cambridge University Press.",
+          "year": 2009,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511814358"
+        },
+        {
+          "cite": "Hyland, K. (2004). Genre and second language writing. University of Michigan Press.",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://doi.org/10.3998/mpub.23927"
+        }
+      ],
+      "prereqs": [
+        "cohesion-and-coherence"
+      ],
+      "related": [
+        "systemic-functional-linguistics",
+        "english-for-specific-purposes",
+        "teaching-writing-approaches",
+        "language-variation"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "descriptive-vs-prescriptive-grammar--1",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you, \"My family speaks Pidgin at home, so I guess I grew up with bad grammar.\" How would a linguist answer?",
+      "answer": "Pidgin has its own grammar: consistent rules that speakers follow and notice when broken, such as the different jobs of no, neva, nomo and nat. \"Bad grammar\" here only means \"different from the school standard\". Standard English is worth learning as an additional variety, but it is not more logical.",
+      "points": [
+        "Every variety, Pidgin included, is rule-governed",
+        "\"Bad\" is a social judgment, not a linguistic one",
+        "The standard still matters and can be added without replacing the home variety"
+      ]
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--2",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A writing tutor reads a first-year essay by a local student that contains several Pidgin structures. Which response best fits what linguists believe about language varieties?",
+      "choices": [
+        "Mark each Pidgin form as an error so she learns the logic of real English",
+        "Leave every form alone, since linguists hold that nothing should be corrected",
+        "Show where Pidgin and academic English differ and teach the second as an addition",
+        "Advise her to stop using Pidgin at home so it stops interfering with her writing"
+      ],
+      "answer": 2,
+      "why": "The descriptive view treats both as systematic varieties and the academic standard as a convention worth adding. The first choice assumes Pidgin is illogical, the second is the \"anything goes\" caricature, and the fourth asks her to give up a language to gain another."
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--3",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "It is possible to make a grammatical mistake in Pidgin.",
+      "answer": true,
+      "why": "Pidgin has rules, for example about which negative word goes where, so a sentence can break them. People who think of Pidgin as English with the rules removed get this one wrong."
+    },
+    {
+      "id": "descriptive-vs-prescriptive-grammar--4",
+      "concept": "descriptive-vs-prescriptive-grammar",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A rule that says how people ought to speak, such as \"never end a sentence with a preposition\", is called a ___ rule.",
+      "answers": [
+        "prescriptive",
+        "prescriptivist"
+      ],
+      "why": "Prescriptive rules prescribe, the way a doctor does. Descriptive rules describe what speakers actually do, such as putting \"big\" before \"red\"."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--1",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why do phoneticians and pronunciation teachers write sounds in the IPA instead of ordinary spelling? Use an English example.",
+      "answer": "Spelling and sound do not match one to one. English spells the same vowel as \"see\", \"sea\", \"ski\" and \"key\", and one letter can stand for several sounds. The IPA gives each sound exactly one symbol, the same in every language, so a transcription shows what was actually said.",
+      "points": [
+        "English spelling is inconsistent: one sound, many spellings",
+        "IPA: one symbol per sound",
+        "The symbols mean the same thing across languages"
+      ]
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--2",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each consonant to its description by voicing, place and manner.",
+      "pairs": [
+        [
+          "[p]",
+          "Voiceless bilabial stop"
+        ],
+        [
+          "[m]",
+          "Voiced bilabial nasal"
+        ],
+        [
+          "[z]",
+          "Voiced alveolar fricative"
+        ],
+        [
+          "[k]",
+          "Voiceless velar stop"
+        ]
+      ],
+      "why": "Bilabial sounds use both lips, alveolar sounds the ridge behind the upper teeth, and velar sounds the back of the mouth. Stops block the air completely, fricatives hiss, and nasals send air through the nose."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--3",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English speaker learning French cannot produce the vowel in \"tu\". The teacher says: \"Say 'ee', hold your tongue exactly there, and now round your lips.\" Which feature is the teacher changing?",
+      "choices": [
+        "Tongue height, moving from a high vowel to a low one",
+        "Lip rounding, with the tongue position held constant",
+        "Tongue backness, moving from a front vowel to a back one",
+        "Voicing, moving from a voiceless vowel to a voiced one"
+      ],
+      "answer": 1,
+      "why": "The French vowel is high and front like \"ee\" but with rounded lips, a combination English lacks. The trap is backness: English speakers tend to substitute the vowel of \"sue\", which rounds the lips but also pulls the tongue back."
+    },
+    {
+      "id": "articulatory-phonetics-and-ipa--4",
+      "concept": "articulatory-phonetics-and-ipa",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The sounds [s] and [z] are made with the tongue in the same position and differ only in whether the vocal folds vibrate.",
+      "answer": true,
+      "why": "Both are alveolar fricatives. [z] adds voicing, which you can feel as a buzz in the throat. Different letters make people assume the mouth is doing something different."
+    },
+    {
+      "id": "phonemes-and-allophones--1",
+      "concept": "phonemes-and-allophones",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Japanese-speaking student says she truly cannot hear the difference between \"light\" and \"right\". Explain what is going on, using the idea of the phoneme.",
+      "answer": "English treats /l/ and /r/ as two phonemes, but her first language does not use that contrast to distinguish words, so her perception groups both sounds into one category. It is not carelessness. With focused listening and production practice she can build the new contrast, though it takes time.",
+      "points": [
+        "/l/ and /r/ are separate phonemes in English but not in her first language",
+        "Perception is tuned early to first-language categories",
+        "The contrast can be learned with targeted practice"
+      ]
+    },
+    {
+      "id": "phonemes-and-allophones--2",
+      "concept": "phonemes-and-allophones",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In Spanish, the first d in \"dedo\" is a stop and the second is a softer sound much like the \"th\" in English \"then\". Spanish speakers hear both as the same d, and no two Spanish words differ only in these sounds. What is the relationship between the two sounds in Spanish?",
+      "choices": [
+        "They are two allophones of one phoneme, chosen by position",
+        "They are two phonemes, as shown by the minimal pair \"dedo\"",
+        "They are one allophone shared by two different phonemes",
+        "They are two phonemes that Spanish spelling writes alike"
+      ],
+      "answer": 0,
+      "why": "No minimal pair and a predictable distribution mean allophones of one phoneme. The same two sounds are separate phonemes in English (\"den\" and \"then\"), which shows that phoneme status belongs to a language, not to the sounds themselves."
+    },
+    {
+      "id": "phonemes-and-allophones--3",
+      "concept": "phonemes-and-allophones",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Two words that differ in exactly one sound, such as \"ship\" and \"sheep\", are called a ___.",
+      "answers": [
+        "minimal pair",
+        "minimal pairs"
+      ],
+      "why": "A minimal pair is the standard evidence that two sounds are separate phonemes in a language, and it is the basis of many pronunciation exercises."
+    },
+    {
+      "id": "phonemes-and-allophones--4",
+      "concept": "phonemes-and-allophones",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "If two sounds are physically different, they must be different phonemes.",
+      "answer": false,
+      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. Phonemes are about meaning contrasts, not acoustics."
+    },
+    {
+      "id": "phonemes-and-allophones--5",
+      "concept": "phonemes-and-allophones",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A colleague designing a flyer says the ʻokina and kahakō in Hawaiian words are optional styling. Using the word \"phonemic\", explain why they are not.",
+      "answer": "In Hawaiian the glottal stop and vowel length are phonemic: they distinguish words. \"Kou\" (your) and \"koʻu\" (my) differ only by the ʻokina, and \"pau\", \"paʻu\" and \"pāʻū\" are three different words. Dropping the marks is like dropping a consonant or swapping a vowel in English. It can turn one word into another.",
+      "points": [
+        "The ʻokina is a consonant (glottal stop), not punctuation",
+        "Vowel length, marked by the kahakō, also distinguishes words",
+        "Leaving them out can produce a different word"
+      ]
+    },
+    {
+      "id": "stress-rhythm-and-intonation--1",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Textbooks used to say English is \"stress-timed\" and Spanish is \"syllable-timed\". What did that claim mean, and how is it viewed now?",
+      "answer": "The claim was that English stresses come at equal intervals, with unstressed syllables squeezed in between, while Spanish syllables are each about the same length. Measurements did not find those equal intervals. The difference people hear is real but is a tendency along a continuum, produced by things like vowel reduction and complex syllables.",
+      "points": [
+        "Stress-timed: equal intervals between stresses. Syllable-timed: equal syllables",
+        "Acoustic measurement did not confirm equal timing",
+        "Now seen as a tendency that follows from vowel reduction and syllable structure"
+      ]
+    },
+    {
+      "id": "stress-rhythm-and-intonation--2",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An English-speaking student of Mandarin means to say \"mother\" but pronounces \"ma\" with a rising pitch, the way English speakers sound unsure. Her teacher hears the word for \"hemp\". What has happened?",
+      "choices": [
+        "She stressed the wrong syllable of a word with two syllables",
+        "She used syllable-timed rhythm in a stress-timed language",
+        "She mixed up two allophones of one Mandarin vowel phoneme",
+        "She used phrase intonation where pitch distinguishes words"
+      ],
+      "answer": 3,
+      "why": "Mandarin is a tone language, so the pitch pattern on a syllable is part of the word. English uses rising pitch for attitude or questions, and carrying that habit over changes the word. Stress and rhythm are not the issue in a one-syllable word."
+    },
+    {
+      "id": "stress-rhythm-and-intonation--3",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the feature it illustrates.",
+      "pairs": [
+        [
+          "REcord (noun) vs. reCORD (verb)",
+          "Word stress"
+        ],
+        [
+          "\"I asked for TEA,\" not coffee",
+          "Sentence stress"
+        ],
+        [
+          "The voice rising at the end of \"Ready?\"",
+          "Intonation"
+        ],
+        [
+          "Mandarin \"ma\" as \"mother\" or \"horse\"",
+          "Lexical tone"
+        ]
+      ],
+      "why": "Word stress is fixed inside a word. Sentence stress moves to highlight the important word. Intonation is pitch over a whole phrase. Lexical tone is pitch that makes a syllable a different word."
+    },
+    {
+      "id": "stress-rhythm-and-intonation--4",
+      "concept": "stress-rhythm-and-intonation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A learner who pronounces every consonant and vowel accurately will always be easy to understand.",
+      "answer": false,
+      "why": "Listeners also rely on stress and rhythm to find words. Accurate sounds with misplaced stress or no reduced syllables can still be hard to follow, as in the engineer example."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--1",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain the difference between inflection and derivation, and give an English example of each.",
+      "answer": "Inflection adjusts a word for grammar without making a new word: walk, walks, walked. Derivation creates a new word, often in a different word class: teach becomes teacher, happy becomes happiness. Inflected forms share one dictionary entry. Derived words get their own.",
+      "points": [
+        "Inflection marks grammatical information such as tense or number",
+        "Derivation makes a new word, often changing word class",
+        "A correct example of each"
+      ]
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--2",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner writes: \"Yesterday my teacher explain the rule and I understood it quick.\" Her tutor wants to separate the two problems. Which one involves a missing derivational morpheme?",
+      "choices": [
+        "\"explain\", because -ed would create a new verb from it",
+        "\"teacher\", because -er is an ending that marks agreement",
+        "\"understood\", because tense changes a verb's word class",
+        "\"quick\", because -ly would turn the adjective into an adverb"
+      ],
+      "answer": 3,
+      "why": "The suffix -ly builds a new word in a new class, which is derivation. The missing -ed on \"explain\" is inflection: same verb, marked for past. The trap is treating every ending as the same kind of thing."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--3",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A morpheme that cannot stand alone as a word, such as un- or -ness, is called a ___ morpheme.",
+      "answers": [
+        "bound"
+      ],
+      "why": "Bound morphemes must attach to something. Free morphemes, like \"help\", can be words by themselves."
+    },
+    {
+      "id": "morphemes-inflection-and-derivation--4",
+      "concept": "morphemes-inflection-and-derivation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each word to the best analysis of its parts.",
+      "pairs": [
+        [
+          "walked",
+          "Root plus inflectional suffix"
+        ],
+        [
+          "kindness",
+          "Root plus derivational suffix"
+        ],
+        [
+          "unfair",
+          "Derivational prefix plus root"
+        ],
+        [
+          "banana",
+          "A single morpheme"
+        ]
+      ],
+      "why": "The -ed marks tense on the same verb. The -ness turns an adjective into a noun, and un- makes a new adjective. \"Banana\" has three syllables but cannot be split into smaller meaningful parts."
+    },
+    {
+      "id": "word-classes--1",
+      "concept": "word-classes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Give three reasons why function words such as articles and prepositions are harder for learners than content words.",
+      "answer": "They are short, unstressed and reduced in speech, so they are hard to hear. They carry little meaning, so a learner focused on the message can ignore them and still understand. And they do not line up across languages: many languages have no articles, and prepositions do not translate one for one.",
+      "points": [
+        "Hard to perceive: short, unstressed, reduced",
+        "Low meaning value, so easy to skip",
+        "Poor match with the first language"
+      ]
+    },
+    {
+      "id": "word-classes--2",
+      "concept": "word-classes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In the invented sentence \"The blorps were flimming a zorky nate\", readers who have never seen these words agree that \"zorky\" is an adjective. What does this show?",
+      "choices": [
+        "Content words form a closed class that speakers memorize",
+        "Word classes are identified by position and form, not meaning",
+        "Function words carry most of the message in a sentence",
+        "Adjectives are best defined as words naming a quality"
+      ],
+      "answer": 1,
+      "why": "Nobody knows what \"zorky\" means, so meaning cannot be the clue. Its slot between \"a\" and a noun, and its -y ending, identify the class. The real function words (the, were, a) supply the frame, which is their job."
+    },
+    {
+      "id": "word-classes--3",
+      "concept": "word-classes",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because function words like \"the\" and \"of\" are the most frequent words in English, learners master them earlier than content words.",
+      "answer": false,
+      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so accurate use of articles and prepositions comes late, even though learners meet them constantly."
+    },
+    {
+      "id": "word-classes--4",
+      "concept": "word-classes",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Word classes such as nouns and verbs, which readily accept newly coined members, are called ___ classes.",
+      "answers": [
+        "open",
+        "open-class"
+      ],
+      "why": "New nouns and verbs appear all the time. Closed classes, such as articles and prepositions, almost never gain a member."
+    },
+    {
+      "id": "tense-aspect-and-modality--1",
+      "concept": "tense-aspect-and-modality",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Use the pair \"she wrote\" and \"she was writing\" to explain the difference between tense and aspect.",
+      "answer": "Both are past tense: tense says when the event is located relative to now. They differ in aspect, which is how the event is viewed. \"She wrote\" presents the writing as a complete whole. \"She was writing\" shows it in progress at some point in the past.",
+      "points": [
+        "Tense locates the event in time, and both forms are past",
+        "Aspect is the view of the event: whole versus in progress",
+        "The progressive is an aspect, not a separate tense"
+      ]
+    },
+    {
+      "id": "tense-aspect-and-modality--2",
+      "concept": "tense-aspect-and-modality",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A beginning learner reliably says \"he arrived\" and \"the cup broke\" but also says \"he run for an hour yesterday\" and \"she know him last year\". Which idea best accounts for the pattern?",
+      "choices": [
+        "Irregular verbs are always acquired before regular verbs",
+        "Frequent verbs get marked for tense before rare ones do",
+        "Past marking appears first on verbs with a clear endpoint",
+        "Her first language must lack any way to express the past"
+      ],
+      "answer": 2,
+      "why": "This is the Aspect Hypothesis. Arriving and breaking are instant events with an endpoint, so they attract past marking early. Running is an open-ended activity and knowing is a state, so marking comes later. Both groups include irregular verbs, which rules out the first choice."
+    },
+    {
+      "id": "tense-aspect-and-modality--3",
+      "concept": "tense-aspect-and-modality",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each verb phrase to its type in Vendler's classification.",
+      "pairs": [
+        [
+          "own a car",
+          "State"
+        ],
+        [
+          "swim",
+          "Activity"
+        ],
+        [
+          "write a letter",
+          "Accomplishment"
+        ],
+        [
+          "reach the summit",
+          "Achievement"
+        ]
+      ],
+      "why": "A state simply holds. An activity goes on with no built-in end. An accomplishment takes time and builds to an endpoint. An achievement happens in an instant."
+    },
+    {
+      "id": "tense-aspect-and-modality--4",
+      "concept": "tense-aspect-and-modality",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses obligation.",
+      "answer": false,
+      "why": "Here \"must\" marks an inference: the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". One modal verb, two kinds of modality."
+    },
+    {
+      "id": "tense-aspect-and-modality--5",
+      "concept": "tense-aspect-and-modality",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The system that expresses possibility, necessity and permission, often through verbs like \"may\" and \"must\", is called ___.",
+      "answers": [
+        "modality",
+        "mood and modality"
+      ],
+      "why": "Tense is about when, aspect is about how the event unfolds, and modality is about the speaker's stance toward it."
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--1",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"I can do every exercise on the passive, but my writing teacher says I use it in the wrong places.\" Using the three dimensions, explain what this student has and has not learned.",
+      "answer": "The student controls the form of the passive and very likely its meaning. What is missing is use: knowing when English speakers choose the passive, for example when the doer is unknown, obvious or unimportant. More form drills will not help. Practice should involve choosing between active and passive in context.",
+      "points": [
+        "Form is under control, and probably meaning too",
+        "The gap is use: when the passive is the better choice",
+        "Teaching should target the dimension that is actually hard"
+      ]
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--2",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher notices that her students form phrasal verbs correctly and understand them, but write \"The committee put off the vote\" in formal reports where \"postponed\" would suit better. Which dimension should her next lesson target?",
+      "choices": [
+        "Form, because the particle may be sitting in the wrong position",
+        "Meaning, because students have mixed up two similar definitions",
+        "Use, because the issue is where the structure fits and where not",
+        "Spelling, because phrasal verbs are sometimes written as one word"
+      ],
+      "answer": 2,
+      "why": "The students build the phrasal verb correctly and know what it means. What they have not learned is that phrasal verbs lean informal, which is a matter of use. Reteaching form or meaning is the trap: it is familiar, and it would not touch the problem."
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--3",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the three-dimensional framework, a learner who produces a structure with no errors of form has mastered that structure.",
+      "answer": false,
+      "why": "Form is one of three dimensions. A learner can build a structure perfectly and still not know what it means in contrast to its neighbors or when a speaker would choose it."
+    },
+    {
+      "id": "pedagogical-grammar-form-meaning-use--4",
+      "concept": "pedagogical-grammar-form-meaning-use",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each fact about the English present perfect to the dimension it belongs to.",
+      "pairs": [
+        [
+          "It is made with have plus a past participle",
+          "Form"
+        ],
+        [
+          "It connects a past event to the present moment",
+          "Meaning"
+        ],
+        [
+          "Speakers switch to the simple past once a finished time is named",
+          "Use"
+        ]
+      ],
+      "why": "How a structure is built is form, what it conveys is meaning, and when a speaker picks it over a near neighbor is use. Use is the one most often skipped in teaching."
+    },
+    {
+      "id": "word-knowledge--1",
+      "concept": "word-knowledge",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A learner says she knows 3,000 English words because she has cleared them in a flashcard app that shows each English word and asks for its translation. What does she probably know about those words, and what might be missing?",
+      "answer": "She has a receptive link between the written form and one meaning for each word, which is breadth. She may not be able to produce the words, may not know their other senses or their pronunciation, and has had little chance to learn their use: collocations, grammar and register. That depth comes from meeting and using the words in context.",
+      "points": [
+        "She has receptive form-meaning links: breadth",
+        "Productive knowledge may lag behind",
+        "Use (collocation, grammar, register) is not covered by translation",
+        "Depth grows through many encounters in context"
+      ]
+    },
+    {
+      "id": "word-knowledge--2",
+      "concept": "word-knowledge",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student writes \"I did a big mistake\" and \"She said me the answer.\" He can define both \"mistake\" and \"say\" accurately and pronounces them well. Which aspect of his word knowledge is weakest?",
+      "choices": [
+        "Form: how the two words are spelled and pronounced in English",
+        "Meaning: the concepts that the two words actually refer to",
+        "Breadth: the total number of English words he can recognize",
+        "Use: the word partners and grammar patterns the words take"
+      ],
+      "answer": 3,
+      "why": "He knows what the words mean and how they sound. The errors are in use: English says \"make a mistake\" and \"told me\" or \"said to me.\" Breadth is the tempting wrong answer, but learning more words would not fix how these two behave."
+    },
+    {
+      "id": "word-knowledge--3",
+      "concept": "word-knowledge",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each thing a learner might know about the word \"advice\" to the right label.",
+      "pairs": [
+        [
+          "It is stressed on the second syllable",
+          "Form"
+        ],
+        [
+          "It refers to an opinion about what someone should do",
+          "Meaning"
+        ],
+        [
+          "It is uncountable, so \"an advice\" is not said",
+          "Use"
+        ],
+        [
+          "She understands it in reading but never thinks of it when writing",
+          "Receptive, not yet productive"
+        ]
+      ],
+      "why": "Sound and spelling are form, the concept is meaning, and grammatical behavior is use. The last pair is a different distinction: whether the knowledge works for understanding only or for production too."
+    },
+    {
+      "id": "word-knowledge--4",
+      "concept": "word-knowledge",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A vocabulary size test that asks learners to match words with short definitions is mainly a measure of depth of word knowledge.",
+      "answer": false,
+      "why": "It measures breadth: how many words a learner can link to a meaning. Depth is how well each word is known, including its senses, collocations and grammar, and it takes other kinds of tasks to see."
+    },
+    {
+      "id": "word-knowledge--5",
+      "concept": "word-knowledge",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Knowledge that lets you understand a word when you read or hear it, without yet being able to use it yourself, is called ___ knowledge.",
+      "answers": [
+        "receptive",
+        "passive"
+      ],
+      "why": "Receptive knowledge usually runs ahead of productive knowledge, which is why learners understand far more words than they use."
+    },
+    {
+      "id": "formulaic-language-and-collocation--1",
+      "concept": "formulaic-language-and-collocation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student's essay has no grammar errors, but her instructor says it \"does not sound like English.\" Using the idea of formulaic language, explain what is probably going on and what would help.",
+      "answer": "Grammar allows many combinations that speakers never use. She is probably building sentences word by word and choosing word partners that the rules permit but convention does not. What helps is exposure plus attention to chunks: noticing and collecting collocations and common phrases in reading and listening, and checking word partners in a dictionary or corpus.",
+      "points": [
+        "Grammatical is not the same as conventional",
+        "The issue is word combinations: collocations and set phrases",
+        "Chunks are learned as wholes, not predicted by rules",
+        "Remedy: notice and collect phrases from real language"
+      ]
+    },
+    {
+      "id": "formulaic-language-and-collocation--2",
+      "concept": "formulaic-language-and-collocation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner speaks accurately but slowly. He builds each sentence one word at a time and pauses inside phrases, as in \"as a ... matter ... of fact.\" Which explanation fits research on formulaic language best?",
+      "choices": [
+        "He checks every sentence against grammar rules, which blocks fluency",
+        "He has few stored chunks, so he must assemble everything from scratch",
+        "He is not yet developmentally ready for complex sentence structures",
+        "He fears making errors, so his willingness to speak has dropped off"
+      ],
+      "answer": 1,
+      "why": "Retrieving a chunk whole saves processing effort, which is a large part of fluent speech. Pausing inside a fixed phrase suggests it is not stored as a unit. The other choices describe the Monitor, developmental readiness and anxiety, none of which explains the breaks inside phrases."
+    },
+    {
+      "id": "formulaic-language-and-collocation--3",
+      "concept": "formulaic-language-and-collocation",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each example to the kind of formulaic language it illustrates.",
+      "pairs": [
+        [
+          "\"make a decision\"",
+          "Collocation"
+        ],
+        [
+          "\"spill the beans\"",
+          "Idiom"
+        ],
+        [
+          "\"on the other hand\"",
+          "Lexical bundle"
+        ]
+      ],
+      "why": "A collocation is a habitual word partnership whose meaning is transparent. An idiom means something its parts do not. A lexical bundle is simply a very frequent string, often a piece of a sentence frame."
+    },
+    {
+      "id": "formulaic-language-and-collocation--4",
+      "concept": "formulaic-language-and-collocation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most formulaic language consists of colorful idioms such as \"kick the bucket.\"",
+      "answer": false,
+      "why": "Idioms are the memorable part, which is why people think of them first. Most formulaic language is plain: collocations, polite routines and frequent bundles that nobody notices until a learner gets one wrong."
+    },
+    {
+      "id": "speech-acts--1",
+      "concept": "speech-acts",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A roommate says, \"The trash is getting pretty full.\" Explain in speech act terms why this is probably more than a description, and what a listener needs in order to understand it.",
+      "answer": "The sentence has the form of a statement, but its illocutionary force is most likely a request (a directive) to take the trash out, possibly with a note of complaint. It is an indirect speech act. Nothing in the grammar marks it as a request, so the listener relies on the situation, the relationship and shared conventions.",
+      "points": [
+        "The literal form is a statement",
+        "Its force is a request, so it is a directive",
+        "It is an indirect speech act",
+        "Understanding depends on context and convention, not grammar"
+      ]
+    },
+    {
+      "id": "speech-acts--2",
+      "concept": "speech-acts",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An international student emails an instructor: \"I need the recommendation letter by Friday.\" The instructor feels ordered around. The student meant a polite request. In speech act terms, what went wrong?",
+      "choices": [
+        "The literal meaning was garbled, so the instructor misread the content",
+        "The student made a promise where an expression of thanks was needed",
+        "The request was made more directly than this relationship calls for",
+        "The student hinted so indirectly that the instructor missed the point"
+      ],
+      "answer": 2,
+      "why": "The content was clear and the act was the intended one, a directive. The trouble is the form chosen to carry it: a bare statement of need, where convention in this setting expects an indirect form such as \"Would you be able to...?\" The last choice describes the opposite problem."
+    },
+    {
+      "id": "speech-acts--3",
+      "concept": "speech-acts",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each utterance to its family in Searle's classification.",
+      "pairs": [
+        [
+          "\"The office closes at four.\"",
+          "Assertive"
+        ],
+        [
+          "\"Please sign here.\"",
+          "Directive"
+        ],
+        [
+          "\"I'll have the report to you by noon.\"",
+          "Commissive"
+        ],
+        [
+          "\"Thank you so much for coming.\"",
+          "Expressive"
+        ],
+        [
+          "\"I now pronounce you married.\"",
+          "Declaration"
+        ]
+      ],
+      "why": "Assertives state how things are, directives try to get the listener to act, commissives commit the speaker, expressives convey feeling, and declarations change a situation by being said. Commissives and directives are easy to mix up: ask who is supposed to do the action."
+    },
+    {
+      "id": "speech-acts--4",
+      "concept": "speech-acts",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In everyday use, \"Can you tell me where the library is?\" functions mainly as a question about the listener's ability.",
+      "answer": false,
+      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--1",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does a pragmatic mistake tend to cost a learner more socially than a grammar mistake does?",
+      "answer": "Listeners recognize a grammar error as a language error and make allowances. A pragmatic misstep, such as a request that is too direct, is not recognized as a language problem. It is read as a sign of character: rude, pushy or cold. The better the speaker's grammar, the less likely listeners are to blame language.",
+      "points": [
+        "Grammar errors mark someone as a learner",
+        "Pragmatic errors are attributed to personality or attitude",
+        "Listeners rarely realize language is the cause"
+      ]
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--2",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A learner knows that a request to her boss should be softened, but the only request form she can produce is \"Please give me Friday off.\" What kind of gap is this?",
+      "choices": [
+        "Sociopragmatic: she has misjudged what the relationship calls for",
+        "Pragmalinguistic: she lacks the language forms to soften a request",
+        "Grammatical: she has made an error in forming the imperative verb",
+        "Pragmatic transfer: she is following her first language's norms"
+      ],
+      "answer": 1,
+      "why": "Her social judgment is sound: she knows softening is needed. What she lacks is the linguistic toolkit, forms like \"I was wondering if I could.\" Sociopragmatic is the trap, because the result sounds like a social misjudgment even though the cause is a missing form."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--3",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each term to what it describes.",
+      "pairs": [
+        [
+          "Pragmalinguistic knowledge",
+          "The phrases and grammar available for performing an act"
+        ],
+        [
+          "Sociopragmatic knowledge",
+          "Judgment about what a situation and relationship call for"
+        ],
+        [
+          "Pragmatic failure",
+          "A listener takes a meaning the speaker did not intend"
+        ],
+        [
+          "Pragmatic transfer",
+          "Conventions from one language carried into another"
+        ]
+      ],
+      "why": "The first two are kinds of knowledge: the toolkit and the social judgment for using it. Failure is the outcome when things go wrong, and transfer is one common cause of it."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--4",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Once learners reach an advanced level of grammar and vocabulary, appropriate pragmatic use reliably follows.",
+      "answer": false,
+      "why": "Grammatical and pragmatic development are partly separate. Very advanced learners can still misjudge directness, and their good grammar makes listeners less forgiving, since the misstep no longer looks like a language problem."
+    },
+    {
+      "id": "l2-pragmatics-and-pragmatic-failure--5",
+      "concept": "l2-pragmatics-and-pragmatic-failure",
+      "type": "recall",
+      "difficulty": 3,
+      "prompt": "A training coordinator wants international teaching assistants to \"talk exactly like American instructors\" in office hours. What would current thinking in second language pragmatics say about that goal, and what would it suggest instead?",
+      "answer": "Copying native speakers is no longer treated as the required target. Teaching assistants need to know the local conventions and how their choices will be heard, and they need the forms to act on that knowledge. Whether to adopt each convention is their decision. Training should explain options and their effects explicitly and give practice, since pragmatics responds to instruction.",
+      "points": [
+        "Native-speaker imitation is not the required target",
+        "Learners need awareness of local norms and how they will be heard",
+        "Whether to follow a convention is the learner's choice",
+        "Explicit explanation plus practice tends to help"
+      ]
+    },
+    {
+      "id": "cohesion-and-coherence--1",
+      "concept": "cohesion-and-coherence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A tutor tells a student, \"Your essay needs more transitions.\" The student adds \"however\" and \"in addition\" to most sentences, and the essay gets worse. Explain why, using cohesion and coherence.",
+      "answer": "Transitions are cohesive devices: they signal relationships between ideas. They cannot create relationships that are not there. The essay's real problem was coherence, meaning the selection and order of ideas. Connectors added to a disorganized text promise contrasts and additions that do not exist, which misleads the reader. The fix is to reorganize first and link second.",
+      "points": [
+        "Connectors are cohesion, not coherence",
+        "Cohesion signals links, it does not create them",
+        "Misused connectors mislead the reader",
+        "Organize the ideas first, then add signals"
+      ]
+    },
+    {
+      "id": "cohesion-and-coherence--2",
+      "concept": "cohesion-and-coherence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two coworkers talk: \"Is Kimo coming to the meeting?\" \"Daycare closes at five.\" The exchange makes perfect sense to both. What does it illustrate?",
+      "choices": [
+        "Coherence without cohesion: the link is inferred from shared knowledge",
+        "Cohesion without coherence: the wording connects but the ideas do not",
+        "Lexical cohesion: the reply echoes a key word from the first question",
+        "Ellipsis: the reply drops words that the question had already supplied"
+      ],
+      "answer": 0,
+      "why": "No pronoun, connector or repeated word ties the reply to the question. It makes sense because both people know Kimo has a child to pick up. That is coherence built from shared knowledge, with no cohesive ties, like Widdowson's telephone exchange."
+    },
+    {
+      "id": "cohesion-and-coherence--3",
+      "concept": "cohesion-and-coherence",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each pair of sentences to the cohesive device that links them.",
+      "pairs": [
+        [
+          "\"Leilani called. She will be late.\"",
+          "Reference"
+        ],
+        [
+          "\"Who took the keys?\" \"Mele.\"",
+          "Ellipsis"
+        ],
+        [
+          "\"It rained. So we stayed in.\"",
+          "Conjunction"
+        ],
+        [
+          "\"Dogs need exercise. Puppies need training.\"",
+          "Lexical cohesion"
+        ]
+      ],
+      "why": "Reference points back with a pronoun. Ellipsis leaves out what can be recovered (\"Mele took the keys\"). Conjunction states a logical link. Lexical cohesion works through related vocabulary, here \"dogs\" and \"puppies.\""
+    },
+    {
+      "id": "cohesion-and-coherence--4",
+      "concept": "cohesion-and-coherence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A text in which every sentence is linked to the one before by a pronoun or a connector is, for that reason, coherent.",
+      "answer": false,
+      "why": "Cohesive ties can run through a text that goes nowhere. Coherence depends on the ideas, their order and what the reader knows. The belief that links guarantee sense is what leads students to overuse transition words."
+    },
+    {
+      "id": "genre-and-register--1",
+      "concept": "genre-and-register",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student who writes excellent literature essays gets a low grade on her first lab report and decides she \"can't write.\" How would the idea of genre reframe what happened?",
+      "answer": "Writing is not one general skill. A lab report is a different genre from a literary essay, with its own purpose, stages and register, and skill in one does not transfer automatically. She is unfamiliar with a convention, not unable to write. Looking at good examples and identifying the stages and typical language would get her there quickly.",
+      "points": [
+        "Genres have their own purposes, stages and language",
+        "Skill in one genre does not transfer automatically",
+        "The problem is unfamiliarity, not ability",
+        "Analyzing model texts makes the conventions learnable"
+      ]
+    },
+    {
+      "id": "genre-and-register--2",
+      "concept": "genre-and-register",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student's scholarship essay has the expected sections in the expected order, but it is full of slang, texting abbreviations and jokes. Which statement describes the problem most precisely?",
+      "choices": [
+        "The register suits the situation, but the genre stages are out of order",
+        "The text is cohesive, but it lacks the coherence that a reader needs",
+        "The grammar breaks prescriptive rules, though genre and register both fit",
+        "The genre structure is in place, but the register does not fit the situation"
+      ],
+      "answer": 3,
+      "why": "Genre concerns the whole text and its stages, which are fine here. Register concerns the wording typical of a situation, and casual conversational language does not match a scholarship application. Calling it a grammar problem is the trap: slang is not ungrammatical, it is out of place."
+    },
+    {
+      "id": "genre-and-register--3",
+      "concept": "genre-and-register",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the three moves that Swales found in research article introductions in their typical order.",
+      "sequence": [
+        "Establish the territory: show the topic matters",
+        "Establish a niche: point to a gap",
+        "Occupy the niche: present this study"
+      ],
+      "why": "The writer first shows that the area is worth attention, then finds something missing in it, then steps into that space with the present study. The gap in the middle is what gives the new study its reason to exist."
+    },
+    {
+      "id": "genre-and-register--4",
+      "concept": "genre-and-register",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In the study of language, \"genre\" refers only to literary categories such as the novel, the poem and the play.",
+      "answer": false,
+      "why": "That is the everyday sense of the word. In language study a genre is any recurring type of text with a shared purpose and conventional stages, spoken or written: a job interview, a lab report, a cover letter."
+    },
+    {
+      "id": "genre-and-register--5",
+      "concept": "genre-and-register",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The kind of language typical of a particular situation, such as casual conversation or academic prose, is called a ___.",
+      "answers": [
+        "register"
+      ],
+      "why": "Register is about the wording that runs through a text. Genre is about the type of text as a whole and the stages it moves through."
+    }
+  ]
+}
