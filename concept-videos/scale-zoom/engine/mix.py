@@ -10,6 +10,7 @@ https://github.com/lemomo-ai/lemo-opuscar , MIT licence (see engine/LICENSE-MIT.
 sampler (sample libraries fetched by the library) and its procedural sound effects (core/audio/sfx.py).
 """
 import json, os, sys, importlib.util
+sys.dont_write_bytecode = True   # no __pycache__ next to the score files
 import numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 LIB = os.environ['LIB']
@@ -116,14 +117,15 @@ mid = np.stack([bp(music[:, 0], 300, 4000), bp(music[:, 1], 300, 4000)], 1)
 music_d = (music - 0.45 * mid * vo_env[:, None]) * duck[:, None]
 fxd = fx * (1 - 0.3 * vo_env)[:, None]
 voice = np.stack([vo, vo], 1) * .55
-mix = music_d * 1.4 + fxd + voice
+MG = getattr(mod, 'MUSIC_GAIN', 1.4)
+mix = music_d * MG + fxd + voice
 mix = np.stack([compress(mix[:, 0], thr=.3, ratio=2.5), compress(mix[:, 1], thr=.3, ratio=2.5)], 1)
 f = np.clip((DUR - np.arange(N) / SR) / 0.4, 0, 1); mix *= f[:, None]
 mix = np.stack([limit(mix[:, 0]), limit(mix[:, 1])], 1)
 sf.write(os.path.join(OUT, 'mix.wav'), mix.astype(np.float32), SR)
 m = vo_env > .9
 if m.any():
-    rv = 20 * np.log10(np.sqrt((voice[m] ** 2).mean()) + 1e-9); rm = 20 * np.log10(np.sqrt(((music_d * 1.4)[m] ** 2).mean()) + 1e-9)
+    rv = 20 * np.log10(np.sqrt((voice[m] ** 2).mean()) + 1e-9); rm = 20 * np.log10(np.sqrt(((music_d * MG)[m] ** 2).mean()) + 1e-9)
     print(f'voice RMS {rv:.1f} dB, music under voice {rm:.1f} dB, difference {rv - rm:.1f} dB')
 used = sorted({e['inst'] for e in notes})
 cr = S.credits(used)

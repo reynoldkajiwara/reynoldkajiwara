@@ -14,7 +14,7 @@ function camAt(t) {
   // surface: tips framed; dive: down through the surface to the base; wide: the whole iceberg
   const zS = 1.2 * (1 + 0.03 * eio(seg(t, 0.5, DIVE.t0))), cS = -150;
   if (t < DIVE.t0) return { z: zS, C: [0, cS] };
-  const zB = 0.95, cB = 800, zW = 0.58, cW = 120;
+  const zB = 0.95, cB = 700, zW = 0.58, cW = 120;
   if (t < WIDE.t0) { const k = eio(seg(t, DIVE.t0, DIVE.t1)); return { z: zlog(t, DIVE.t0, DIVE.t1, zS, zB), C: [0, lerp(cS, cB, k)] }; }
   const k = eio(seg(t, WIDE.t0, WIDE.t1));
   return { z: zlog(t, WIDE.t0, WIDE.t1, zB, zW) * (1 + 0.02 * eio(seg(t, WIDE.t1, DUR))), C: [0, lerp(cB, cW, k)] };
@@ -68,7 +68,7 @@ function surfaceRush(t) {
 
 // ---------------- labels in world positions, chips that travel ----------------
 const at = (cam, p) => mapC(cam, p);
-const BASECHIPS = [{ s: 'concepts', p: [-210, 300], a: 2.7 }, { s: 'literacy skills', p: [150, 430], a: 3.82 }, { s: 'learning strategies', p: [-40, 640], a: 4.9 }];
+const BASECHIPS = [{ s: 'concepts', p: [-200, 430], a: 2.7 }, { s: 'literacy skills', p: [170, 570], a: 3.82 }, { s: 'learning strategies', p: [-30, 750], a: 4.9 }];
 const CARRY = [{ s: 'read', a: 1.42 }, { s: 'summarize', a: 2.42 }, { s: 'fractions', a: 3.78 }];
 const STAY = [{ s: 'vocabulary', a: 2.1 }, { s: 'grammar', a: 3.08 }, { s: 'writing system', a: 4.2 }];
 function chipsAndTrails(t, cam) {
@@ -80,7 +80,7 @@ function chipsAndTrails(t, cam) {
   });
   // the shared base, named as the narration names it
   BASECHIPS.forEach((c, i) => {
-    const k = backE(seg(t, v('x3') + c.a, v('x3') + c.a + 0.3), 2) * (1 - eio(seg(t, v('x4') + 4.0, v('x4') + 4.3)));
+    const k = backE(seg(t, v('x3') + c.a, v('x3') + c.a + 0.3), 2) * (1 - eio(seg(t, v('x4') + 1.0, v('x4') + 1.3)));
     const p = at(cam, c.p); chip(g(), p[0], p[1], c.s, { k, size: 34, fill: C.sun, shade: C.sunD });
   });
   // what carries over: read, summarize, fractions start at the Spanish tip, sink into the base, rise into the English tip
@@ -126,7 +126,7 @@ function topZone(t) {
   riseText(g(), 64, 300, 'Below the', A, t, 0.3, 5.3); riseText(g(), 64, 404, 'Waterline', A, t, 0.45, 5.4);
   block(t, v('x2') + 0.3, DIVE.t0 - 0.1, 'ON THE SURFACE', 'Different sounds, words, spelling');
   block(t, v('x3') + 1.6, v('x3') + 6.4, 'ONE SHARED BASE', 'Under both languages', { tagFill: C.sun });
-  block(t, v('x3') + 6.6, WIDE.t0 + 0.6, 'CUMMINS CALLED IT', 'Common underlying proficiency', { tagFill: C.sun });
+  block(t, v('x3') + 6.6, WIDE.t0 + 0.8, 'CUMMINS CALLED IT', 'Common underlying proficiency', { tagFill: C.sun });
   block(t, v('x4') + 1.2, v('x5'), 'TRANSFER', 'Not learned again', { tagFill: C.sun });
   block(t, v('x5') + 0.2, v('x6'), 'STILL NEEDED', 'The English words for it', { tagFill: C.coral });
   block(t, v('x6') + 0.2, v('x7'), 'NOT EVERYTHING CARRIES OVER', 'These must still be learned', { tagFill: C.coral });
@@ -203,8 +203,7 @@ function events() {
   ev.push({ t: DIVE.t1, type: 'arrive', pan: 0 });
   BASECHIPS.forEach(c => ev.push({ t: v('x3') + c.a, type: 'pop', pan: c.p[0] / 600 }));
   ev.push({ t: WIDE.t0, type: 'pull', d: WIDE.t1 - WIDE.t0 });
-  CARRY.forEach((c, i) => { ev.push({ t: v('x4') + c.a, type: 'pop', pan: -0.4 }); ev.push({ t: v('x4') + 4.4 + i * 0.15, type: 'stream', d: 1.2, pan: -0.3 }); ev.push({ t: v('x4') + 6.0 + i * 0.15, type: 'stream', d: 1.2, pan: 0.3 }); });
-  ev.push({ t: v('x4') + 7.3, type: 'flag', i: 1, pan: 0.4 });
+  CARRY.forEach((c, i) => { const a = v('x4') + c.a; ev.push({ t: a, type: 'pop', pan: -0.4 }); ev.push({ t: a + 0.45, type: 'stream', d: 0.8, pan: -0.3 }); ev.push({ t: a + 1.45, type: 'stream', d: 0.9, pan: 0.3 }); ev.push({ t: a + 2.35, type: 'flag', i, pan: 0.5 }); });
   ev.push({ t: v('x5') + 0.6, type: 'pop', pan: 0.4 });
   STAY.forEach(c => ev.push({ t: v('x6') + c.a, type: 'pop', pan: 0.45 }));
   ev.push({ t: FIRE - 0.35, type: 'zoom', pan: 0.6 }); ev.push({ t: FIRE, type: 'fire', pan: 0.6 });

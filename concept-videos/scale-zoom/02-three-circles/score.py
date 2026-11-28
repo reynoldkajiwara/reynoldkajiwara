@@ -2,6 +2,7 @@
 the Inner Circle on a soft vibraphone alone, the Outer Circle adds a walking marimba, the Expanding Circle adds harp and
 glockenspiel; the argument is the full band; the limits thin out to a bowed pad and single bells; the end resolves on G.
 """
+MUSIC_GAIN = 1.8   # this score is sparser: lift it to about 10 dB under the voice
 B = 60 / 90
 PULL = [(15.2, 16.9), (24.2, 25.9)]
 PROG = [[55, 59, 62, 67], [52, 55, 59, 64], [48, 52, 55, 60], [50, 54, 57, 62]]
@@ -46,7 +47,7 @@ def score(E, ev, dur):
         if e['type'] == 'land' and e['t'] > 49: E(e['t'], 'marimba', 67, .3, .3, .5)
     E(53.3, 'glockenspiel', 79, 1.0, .3, 0)
     # the end: back out, G major
-    end = 54.9
+    end = 55.1
     for i, p in enumerate([55, 59, 62, 67, 71, 74, 79, 83, 86]): E(end + 0.12 * i, 'harp', p, .9, .3 + .02 * i, -.4 + .1 * i)
     for p in [43, 55, 62, 67, 71]: E(end + 1.2, 'vibraphone', p, 2.4, .36, 0)
     E(end + 1.2, 'harp', 43, 2.0, .5, 0); E(end + 1.25, 'glockenspiel', 86, 1.4, .28, .2); E(end + 1.2, 'triangle', 'open', None, .28, .3)

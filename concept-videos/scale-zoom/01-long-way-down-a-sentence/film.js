@@ -224,8 +224,8 @@ function finale(t) {
   });
   // the bookend: the title comes back
   const A = { 'font-size': 96, 'font-weight': 700, fill: C.cream, 'letter-spacing': -1 };
-  riseText(g(), 64, 330, 'The Long Way', A, t, v('f2') + 0.4);
-  riseText(g(), 64, 436, 'Down a Sentence', A, t, v('f2') + 0.55);
+  riseText(g(), 64, 330, 'The Long Way', A, t, v('f2') - 0.2);
+  riseText(g(), 64, 436, 'Down a Sentence', A, t, v('f2') - 0.05);
 }
 
 // ---------------- the guide: one track in screen space ----------------
@@ -360,7 +360,7 @@ function events() {
   // back out, and the finale
   ev.push({ t: BACK.t0, type: 'pull', d: BACK.t1 - BACK.t0 });
   [0.1, 1.3, 2.3].forEach((d, i) => ev.push({ t: v('f1') + d, type: 'flag', i, pan: 0.1 }));
-  ev.push({ t: v('f2') + 0.4, type: 'word', pan: -0.5 }); ev.push({ t: v('f2') + 0.55, type: 'word', pan: -0.4 });
+  ev.push({ t: v('f2') - 0.2, type: 'word', pan: -0.5 }); ev.push({ t: v('f2') - 0.05, type: 'word', pan: -0.4 });
   return ev;
 }
 

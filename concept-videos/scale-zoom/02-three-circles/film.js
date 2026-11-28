@@ -1,12 +1,12 @@
 // Three Circles: Kachru's map of English, zooming OUT from the Inner Circle through the Outer to the Expanding Circle,
 // then the argument (norms, world Englishes) and the model's limits. One world, one camera; the circles are drawn to one scale.
 const VO_AT = { w1: 0.8, w2: 8.2, w3: 15.2, w4: 24.2, w5: 31.6, w6: 42.0, w7: 48.7 };
-const DUR = 57.6;
+const DUR = 58.6;
 const v = id => VO_AT[id];
 const R_IN = 170, R_OUT = 420, R_EXP = 1000;          // world units
 const CY = 800;                                        // the circles' centre on screen
 const PULL = [{ t0: 15.2, t1: 16.9, z0: 2.0, z1: 0.85 }, { t0: 24.2, t1: 25.9, z0: 0.85, z1: 0.38 }];
-const ENDPULL = { t0: 54.9, t1: 56.4, z1: 0.33 };
+const ENDPULL = { t0: 55.1, t1: 56.6, z1: 0.33 };
 
 function camAt(t) {
   let z = 2.0 * (1 + 0.04 * eio(seg(t, 1, 15.2)));
@@ -48,11 +48,11 @@ function topZone(t) {
   const A = { 'font-size': 112, 'font-weight': 700, fill: C.cream, 'letter-spacing': -1 };
   riseText(g(), 64, 400, 'Three Circles', A, t, 0.4, 5.6);
   // the three circles, each with its countries as the narration names them
-  block(t, v('w2') + 0.3, v('w3') + 0.4, 'INNER CIRCLE', 'English as the main first language', null);
-  countries(t, v('w2'), [4.28, 5.52, 6.0], ['United States', 'Britain', 'Australia'], v('w3') + 0.4);
-  block(t, v('w3') + 1.0, v('w4') + 0.4, 'OUTER CIRCLE', 'Official, everyday roles', null, { tagFill: C.mint });
-  countries(t, v('w3'), [6.16, 7.52, 7.88], ['India', 'Nigeria', 'Singapore'], v('w4') + 0.4);
-  block(t, v('w4') + 0.9, v('w5') + 0.6, 'EXPANDING CIRCLE', 'Mainly a foreign language', null, { tagFill: C.coral });
+  block(t, v('w2') + 0.3, v('w3') + 0.8, 'INNER CIRCLE', 'English as the main first language', null);
+  countries(t, v('w2'), [4.28, 5.52, 6.0], ['United States', 'Britain', 'Australia'], v('w3') + 0.8);
+  block(t, v('w3') + 1.2, v('w4') + 0.9, 'OUTER CIRCLE', 'Official, everyday roles', null, { tagFill: C.mint });
+  countries(t, v('w3'), [6.16, 7.52, 7.88], ['India', 'Nigeria', 'Singapore'], v('w4') + 0.9);
+  block(t, v('w4') + 1.3, v('w5') + 0.6, 'EXPANDING CIRCLE', 'Mainly a foreign language', null, { tagFill: C.coral });
   countries(t, v('w4'), [4.84, 5.72, 6.42], ['China', 'Japan', 'Brazil'], v('w5') + 0.6);
   // the argument: Kachru's three labels, then the plural
   legend(t, v('w5') + 1.1, v('w5') + 7.6);
@@ -64,9 +64,9 @@ function topZone(t) {
   }
   // the limits
   block(t, v('w6') + 0.6, v('w7') - 0.2, 'THE LIMITS', 'Sorted by nation and history', null, { tagFill: C.mist });
-  block(t, v('w7') + 0.2, v('w7') + 3.9, 'CANNOT PLACE', 'A Dutch engineer', 'who uses English all day', { tagFill: C.coral });
-  block(t, v('w7') + 4.1, ENDPULL.t0 + 0.2, 'AND STILL', 'The Inner Circle in the middle', null, { tagFill: C.sun });
-  riseText(g(), 64, 400, 'Three Circles', A, t, ENDPULL.t0 + 0.5);
+  block(t, v('w7') + 0.2, v('w7') + 3.35, 'CANNOT PLACE', 'A Dutch engineer', 'who uses English all day', { tagFill: C.coral });
+  block(t, v('w7') + 3.6, ENDPULL.t0 + 0.9, 'AND STILL', 'The Inner Circle in the middle', null, { tagFill: C.sun });
+  riseText(g(), 64, 400, 'Three Circles', A, t, ENDPULL.t0 + 1.25);
 }
 function countries(t, t0, at, names, tOut) {
   if (t < t0 || t > tOut + 0.4) return;
@@ -171,7 +171,7 @@ function draw(t) {
   topZone(t);
   const O = guidePose(t);
   guide(g(), O.x, O.y, O.s, O.P);
-  instrument(g(), t, 0.6, 'ZOOMED OUT TO', STOPS, levelAt, { changeAt });
+  instrument(g(), t, 0.6, 'ZOOMED OUT TO', STOPS, levelAt, { changeAt, plate: () => true });
   subtitles(g(), t, { plate: () => true });
 }
 
@@ -182,7 +182,7 @@ function events() {
   PULL.forEach(p => { ev.push({ t: p.t0, type: 'pull', d: p.t1 - p.t0 }); ev.push({ t: p.t0 + 0.4, type: 'grow', d: 1.0, pan: 0 }); ev.push({ t: p.t0 - 0.2, type: 'servo', d: 0.3, pitch: 0.8, pan: -0.7 }); });
   ev.push({ t: ENDPULL.t0, type: 'pull', d: ENDPULL.t1 - ENDPULL.t0 });
   [[v('w2'), [4.28, 5.52, 6.0]], [v('w3'), [6.16, 7.52, 7.88]], [v('w4'), [4.84, 5.72, 6.42]]].forEach(([t0, at]) => at.forEach((a, i) => ev.push({ t: t0 + a - 0.1, type: 'wipe', d: 0.3, pan: -0.6 + 0.2 * i })));
-  [v('w2') + 0.3, v('w3') + 1.0, v('w4') + 0.9, v('w6') + 0.6, v('w7') + 0.2, v('w7') + 4.1].forEach(a => ev.push({ t: a, type: 'wipe', d: 0.4, pan: -0.5 }));
+  [v('w2') + 0.3, v('w3') + 1.2, v('w4') + 1.3, v('w6') + 0.6, v('w7') + 0.2, v('w7') + 3.6].forEach(a => ev.push({ t: a, type: 'wipe', d: 0.4, pan: -0.5 }));
   for (let i = 0; i < 3; i++) ev.push({ t: v('w5') + 1.4 + i * 0.5, type: 'pop', pan: -0.6 });
   ev.push({ t: v('w5') + 8.0, type: 'word', pan: -0.5 }); ev.push({ t: v('w5') + 9.1, type: 'flag', i: 2, pan: -0.2 });
   ev.push({ t: ENG.t0, type: 'pop', pan: 0.6 }); ev.push({ t: v('w7') + 0.8, type: 'pop', pan: 0.7 });
@@ -190,7 +190,7 @@ function events() {
   for (const f of [FIRE.ring, FIRE.inner]) { ev.push({ t: f - 0.35, type: 'zoom', pan: -0.7 }); ev.push({ t: f, type: 'fire', pan: -0.7 }); for (let i = 0; i < 12; i++) ev.push({ t: f + 0.6 * Math.pow(i / 12, 0.9), type: 'dot', i, n: 12, pan: -0.7 + 0.06 * i }); ev.push({ t: f + 0.62, type: 'lock', pan: 0 }); }
   [0.9].forEach(l => ev.push({ t: l, type: 'flap', pan: -0.7 }));
   [4.1, 11.0, 20.2, 28.0, 36.0, 45.1, 56.6].forEach(b => ev.push({ t: b, type: 'blink', pan: -0.7 }));
-  ev.push({ t: ENDPULL.t0 + 0.5, type: 'word', pan: -0.5 });
+  ev.push({ t: ENDPULL.t0 + 1.25, type: 'word', pan: -0.5 });
   return ev;
 }
 

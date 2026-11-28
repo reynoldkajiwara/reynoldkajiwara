@@ -3,6 +3,7 @@ and vibraphone, bright and sparse. The dive: a falling harp run and a cymbal swe
 pad with a slow marimba pulse (the shared base), hand chimes for each named part. The stream at the end: harp arpeggios
 rising, resolving on A major.
 """
+MUSIC_GAIN = 1.8   # this score is sparser: lift it to about 10 dB under the voice
 B = 60 / 84
 DIVE = (10.9, 13.0)
 WIDE = (20.4, 22.2)
