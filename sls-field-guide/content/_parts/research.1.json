@@ -1,0 +1,661 @@
+{
+  "concepts": [
+    {
+      "id": "research-paradigms",
+      "strand": "research",
+      "title": "Research Paradigms: Quantitative, Qualitative and Critical",
+      "tier": "core",
+      "order": 1,
+      "gist": "Research traditions differ in what they count as knowledge: measuring and generalizing, interpreting meaning in context, or exposing and challenging inequity.",
+      "explain": [
+        "A paradigm is a set of shared assumptions about what is real, what counts as evidence, and what research is for. Quantitative research, rooted in a tradition called postpositivism, treats language learning as something that can be measured. It turns ideas into numbers, compares groups, and aims for findings that hold beyond the people studied. A typical question: does one kind of feedback produce higher test scores than another?",
+        "Qualitative research, often called interpretive, asks what an experience means to the people living it. It works with words and observations: interviews, field notes, recordings of classroom talk. It usually studies a few people in depth and aims for a rich, trustworthy account of one setting. Critical research adds a third purpose. It asks whose interests a language practice serves, and it treats research as a way to expose and reduce inequity.",
+        "The so-called paradigm wars cast these as rival camps. Most applied linguists now see them as tools for different questions, and mixed methods research deliberately combines them. A harder debate remains. Some scholars hold that the traditions rest on incompatible views of knowledge and cannot simply be blended. Others, often called pragmatists, say the research question should choose the method. Both positions are alive in the field today."
+      ],
+      "example": "Three researchers study the same intensive English program. One gives two hundred students a motivation questionnaire and relates the scores to grades. One spends a semester sitting in a single class and interviews six students about what speaking English there feels like. One examines the placement policy and asks why speakers of certain varieties of English keep landing in the lowest level, and who benefits. Same program, three kinds of knowledge.",
+      "whyItMatters": "Faculty in one department can disagree about what good research looks like because they work in different traditions. Knowing the paradigms helps you read a syllabus, match a student to a thesis advisor, and explain why a statistics course and an ethnography course belong in the same degree.",
+      "sayIt": "Some researchers count things to find patterns across many people. Some look closely at a few people to understand their experience. Some ask who gains and who loses. They are answering different questions, and you will meet all three here.",
+      "misconceptions": [
+        {
+          "myth": "Quantitative means numbers and qualitative means words, and that is the whole difference.",
+          "reality": "The deeper difference is in aims and assumptions. One tradition seeks general patterns through measurement. The other seeks the meaning of events for participants in a particular context. A qualitative study can count things, and a survey can include open comments."
+        },
+        {
+          "myth": "Qualitative research is the soft, less rigorous option.",
+          "reality": "It has its own demanding standards: long engagement in the setting, checking interpretations against several sources of evidence, and openness about the researcher's own position. It is judged by trustworthiness, not by statistical generalization."
+        }
+      ],
+      "terms": [
+        { "term": "paradigm", "def": "A shared set of assumptions about reality, knowledge and the purpose of research that shapes which questions and methods seem sensible." },
+        { "term": "postpositivism", "def": "The view that the world can be studied objectively through measurement and testing, while accepting that every finding is provisional and open to error." },
+        { "term": "interpretivism", "def": "The view that social reality is built from the meanings people give to events, so research must understand those meanings in context." },
+        { "term": "pragmatism", "def": "In research methods, the position that the question being asked, not a philosophical commitment, should decide which methods are used." }
+      ],
+      "people": ["Zoltán Dörnyei", "James Dean Brown", "Alison Mackey", "Susan Gass"],
+      "sources": [
+        { "cite": "Guba, E. G., & Lincoln, Y. S. (1994). Competing paradigms in qualitative research. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (pp. 105–117). Sage.", "year": 1994, "kind": "chapter" },
+        { "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.", "year": 2007, "kind": "book" },
+        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+      ],
+      "prereqs": [],
+      "related": ["mixed-methods-research", "trustworthiness-triangulation-reflexivity", "critical-applied-linguistics", "social-turn-firth-wagner"],
+      "confidence": "high"
+    },
+    {
+      "id": "reading-research-article",
+      "strand": "research",
+      "title": "How to Read a Research Article",
+      "aka": ["IMRaD", "critical appraisal"],
+      "tier": "core",
+      "order": 2,
+      "gist": "Empirical articles follow a set order, Introduction, Methods, Results and Discussion, and knowing each part's job lets you check whether the conclusions follow from the evidence.",
+      "explain": [
+        "Most reports of original research use the same four-part shape, known as IMRaD. The Introduction says what is already known, what is missing, and what this study asks. The Methods section says who took part, what they did, and how the data were analyzed. Results reports what was found. Discussion says what the findings mean, how they fit earlier work, and where the study falls short.",
+        "John Swales showed that introductions follow a predictable series of moves: establish that the topic matters, point to a gap in what is known, then present the study as filling it. Once you see the pattern, you can find the research questions in seconds. A practical reading order follows from this. Read the abstract, then the end of the introduction, then the tables and figures, then the methods, and the discussion last.",
+        "Critical appraisal means asking whether each part delivers. Do the methods actually answer the question? Who were the participants, and how many? Are the claims in the discussion bigger than the results support? Does the article name its own limitations? The structure fits experiments best. Ethnographies, case studies and conversation analyses often bend it, weaving findings and interpretation together. That is a difference of tradition, not a flaw."
+      ],
+      "example": "An abstract says a vocabulary app \"significantly improves learning.\" Reading the Methods, you find 24 volunteers from one class, tested the day after using the app, with no comparison group. The Results table shows an average gain of three words out of forty. The Discussion recommends the app for all learners. Each section is honest on its own. Read together, they show a conclusion much larger than the evidence.",
+      "whyItMatters": "Students get assigned research articles long before anyone shows them how to read one. A coordinator who can say \"start with the abstract, find the questions, then check the methods\" saves them hours. The same habit lets you weigh claims in a job talk or a vendor's brochure.",
+      "sayIt": "Don't read it like a novel. Read the abstract, find the research questions at the end of the introduction, look at the tables, and then ask one thing: do the methods really back up what the discussion claims?",
+      "misconceptions": [
+        {
+          "myth": "If it was published in a peer-reviewed journal, the conclusions can be taken as given.",
+          "reality": "Peer review screens out many problems, not all of them. Reviewers are a few busy volunteers. Published studies can still have small samples, weak measures or conclusions that overreach, which is why the methods section deserves your closest reading."
+        },
+        {
+          "myth": "The abstract tells you everything you need.",
+          "reality": "An abstract is a short summary written by the authors to attract readers. It rarely mentions limitations, and it can make a finding sound firmer or broader than the results section shows."
+        }
+      ],
+      "terms": [
+        { "term": "IMRaD", "def": "The standard structure of an empirical article: Introduction, Methods, Results and Discussion." },
+        { "term": "research gap", "def": "The missing piece in existing knowledge that an introduction points to in order to justify the study." },
+        { "term": "critical appraisal", "def": "Judging a study by checking whether its design, data and analysis actually support the conclusions it draws." },
+        { "term": "limitations", "def": "The weaknesses of a study that its authors acknowledge, usually near the end of the discussion." }
+      ],
+      "people": ["John Swales"],
+      "sources": [
+        { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" },
+        { "cite": "Porte, G. K. (2002). Appraising research in second language learning: A practical approach to critical analysis of quantitative research. John Benjamins.", "year": 2002, "kind": "book" },
+        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+      ],
+      "prereqs": ["research-paradigms"],
+      "related": ["genre-and-register", "internal-external-validity", "sampling-generalizability", "english-for-specific-purposes"],
+      "confidence": "high"
+    },
+    {
+      "id": "constructs-variables-operationalization",
+      "strand": "research",
+      "title": "Constructs, Variables and Operationalization",
+      "tier": "core",
+      "order": 3,
+      "gist": "Abstract ideas like proficiency or motivation must be turned into something observable, and a study's claims are only as good as that translation.",
+      "explain": [
+        "A construct is an abstract quality that cannot be seen directly: proficiency, motivation, anxiety, fluency. To study one, a researcher has to operationalize it, which means choosing something observable to stand for it. Motivation becomes a score on a questionnaire. Fluency becomes syllables per minute. Proficiency becomes a test result. Every such choice is an argument that the measure captures the idea, and readers are entitled to question it.",
+        "Once measured, constructs become variables, things that vary from person to person or from one time to another. The independent variable is what the researcher changes or compares, such as type of feedback. The dependent variable is the outcome, such as accuracy on a later test. A moderating variable changes how strong the effect is: feedback might help advanced learners more than beginners. Control variables are held constant so they cannot muddy the picture.",
+        "Two studies can use the same word and measure different things. One study's proficiency is a grammar quiz, another's is a rated conversation, a third's is years of study. Their results may disagree for that reason alone. This is why careful readers go to the instruments before the findings. It is also why many qualitative researchers decline to reduce a construct such as identity to a score at all."
+      ],
+      "example": "Three studies ask whether motivation predicts success. The first measures motivation with a twenty-item questionnaire. The second counts hours logged on a homework platform. The third asks teachers to rate each student's effort. A learner who loves Korean dramas but skips homework would score high in the first study and low in the other two. The studies share a word, not a construct.",
+      "whyItMatters": "Departments operationalize constantly. Student success becomes GPA, proficiency becomes a placement score, program quality becomes time to degree. Knowing that each number stands in for a bigger idea helps you read reports critically and explain to students what a score does and does not say about them.",
+      "sayIt": "You can't put motivation on a scale. Researchers pick something they can count to stand in for it. So always ask: what did they actually measure, and is that really the thing they are talking about?",
+      "misconceptions": [
+        {
+          "myth": "If two studies both measure proficiency, their results can be compared directly.",
+          "reality": "Only if they operationalized it in comparable ways. A multiple-choice grammar test and an oral interview tap different abilities, so a learner can rank high on one and low on the other."
+        },
+        {
+          "myth": "A number is objective, so a measured construct is the construct itself.",
+          "reality": "The number reflects the researcher's choices about what to count. A fluency score based on speed says nothing about whether listeners found the speaker easy to follow."
+        }
+      ],
+      "terms": [
+        { "term": "operationalization", "def": "Defining an abstract construct in terms of something observable and measurable, such as a test score or a count." },
+        { "term": "independent variable", "def": "The factor a researcher manipulates or compares to see whether it affects an outcome." },
+        { "term": "dependent variable", "def": "The outcome that is measured to see whether the independent variable made a difference." },
+        { "term": "moderating variable", "def": "A factor that changes the strength or direction of the relationship between the independent and dependent variables." }
+      ],
+      "sources": [
+        { "cite": "Cronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302.", "year": 1955, "kind": "article" },
+        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" },
+        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+      ],
+      "prereqs": ["research-paradigms"],
+      "related": ["construct-definition", "validity", "survey-questionnaire-research", "socio-educational-model-motivation"],
+      "confidence": "high"
+    },
+    {
+      "id": "sampling-generalizability",
+      "strand": "research",
+      "title": "Sampling and Who Research Speaks For",
+      "aka": ["sampling bias", "generalizability"],
+      "tier": "core",
+      "order": 4,
+      "gist": "Who took part in a study decides whom its findings can speak for, and second language research has leaned heavily on university students.",
+      "explain": [
+        "A population is everyone a researcher wants to say something about. A sample is the smaller group actually studied. With random sampling, every member of the population has an equal chance of being chosen, which lets findings generalize with a known margin of error. Language research almost never manages this. Most studies use convenience samples: whoever is available, usually the researcher's own students or volunteers from nearby classes.",
+        "The result is a skewed evidence base. Sible Andringa and Aline Godfroid, among others, have argued that the field's participants are mostly university students, mostly literate and well schooled, and mostly learning English or a handful of other major languages. Psychologists call such samples WEIRD: Western, educated, industrialized, rich and democratic. Reviews of study quality by Luke Plonsky add that samples are often small, which makes any single result unstable.",
+        "That matters because the missing learners may learn differently. Adults with little schooling, child migrants, refugees, heritage speakers and learners of Indigenous languages are all thinly represented. A finding about how literate undergraduates respond to grammar correction is not automatically a finding about them. Qualitative researchers answer the problem differently. They choose a few cases on purpose and describe them in detail, so readers can judge what transfers to their own setting."
+      ],
+      "example": "Martha Bigelow and Elaine Tarone asked a question the field had skipped: what if the learner cannot read? Working with Somali teenagers and young adults in Minnesota who had little formal schooling, their team found that the less literate learners had more trouble repeating back a corrected version of their own question. Research on oral feedback had been built almost entirely on literate students and had not been tested on anyone else.",
+      "whyItMatters": "Students arrive from very different lives. When research on language learners really means research on undergraduates in required English classes, advice drawn from it may not fit a heritage speaker, a returning adult or a refugee. Asking who was studied is the fastest check on any claim.",
+      "sayIt": "Whenever you read \"research shows,\" ask who was in the study. If it was two classes of college sophomores, it tells you something real about people like them, and much less about everyone else.",
+      "misconceptions": [
+        {
+          "myth": "A large sample is automatically a representative one.",
+          "reality": "Size reduces random error but does not fix bias. Five thousand volunteers from one app still tell you about people who chose that app. How participants were selected matters as much as how many there were."
+        },
+        {
+          "myth": "Qualitative studies with a handful of participants cannot tell us anything beyond those people.",
+          "reality": "They do not claim statistical generalization. They aim for transferability: enough detail about the people and the setting that a reader can judge how far the insights apply to a similar case."
+        }
+      ],
+      "terms": [
+        { "term": "population", "def": "The whole group a researcher wants to draw conclusions about." },
+        { "term": "convenience sample", "def": "Participants chosen because they are easy to reach, such as the researcher's own students." },
+        { "term": "sampling bias", "def": "A systematic difference between the people studied and the population the conclusions are meant to cover." },
+        { "term": "transferability", "def": "The qualitative counterpart of generalizability: how far findings from one richly described setting apply to another." }
+      ],
+      "people": ["Sible Andringa", "Aline Godfroid", "Luke Plonsky", "Elaine Tarone", "Martha Bigelow"],
+      "sources": [
+        { "cite": "Andringa, S., & Godfroid, A. (2020). Sampling bias and the problem of generalizability in applied linguistics. Annual Review of Applied Linguistics, 40, 134–142.", "year": 2020, "kind": "article" },
+        { "cite": "Plonsky, L. (2013). Study quality in SLA: An assessment of designs, analyses, and reporting practices in quantitative L2 research. Studies in Second Language Acquisition, 35(4), 655–687.", "year": 2013, "kind": "article" },
+        { "cite": "Tarone, E., Bigelow, M., & Hansen, K. (2009). Literacy and second language oracy. Oxford University Press.", "year": 2009, "kind": "book" }
+      ],
+      "prereqs": ["constructs-variables-operationalization"],
+      "related": ["internal-external-validity", "replication-open-science", "heritage-language-learners", "decolonizing-community-based-research"],
+      "confidence": "medium"
+    },
+    {
+      "id": "experimental-quasi-experimental-design",
+      "strand": "research",
+      "title": "Experimental and Quasi-Experimental Designs",
+      "tier": "core",
+      "order": 5,
+      "gist": "Experiments compare a group that gets a treatment with one that does not. True experiments assign people at random, and quasi-experiments use existing classes.",
+      "explain": [
+        "An experiment tests whether one thing causes another. One group receives a treatment, such as a new way of teaching the past tense. A control or comparison group does not. Both take a pretest before, a posttest right after, and ideally a delayed posttest weeks later to see whether the learning lasted. If the treatment group gains more, and the groups were otherwise alike, the treatment is the likely cause.",
+        "The phrase \"otherwise alike\" carries the weight. In a true experiment, people are assigned to groups at random, so differences in motivation, ability and background even out by chance. Schools rarely allow that. Students are already in classes, so researchers use those intact classes as groups. Donald Campbell and Julian Stanley called this a quasi-experiment, and they catalogued what can go wrong when groups were never equal to begin with.",
+        "Most classroom research on language teaching is quasi-experimental. It trades some certainty about cause for realism: real teachers, real classes, real semesters. Laboratory experiments offer tighter control but can feel unlike any classroom. Reviews of the field have criticized studies that skip the control group or the delayed posttest. No design proves that a method works everywhere. Each one rules out some rival explanations and leaves others open."
+      ],
+      "example": "A researcher wants to know whether practicing pronunciation with a speech app helps. She uses two sections of Spanish 101 taught by the same instructor. The 9:00 section uses the app for six weeks, and the 11:00 section does the usual drills. Both record the same sentences in week 1, week 7 and week 12. Because students chose their own sections, this is a quasi-experiment. Early risers might differ in ways that matter.",
+      "whyItMatters": "When someone says a teaching method is proven, this is the kind of study they usually mean. Knowing to ask about the control group, random assignment and the delayed posttest lets you tell a strong claim from a weak one, and helps students plan realistic thesis projects.",
+      "sayIt": "To show a method works, you need a group that got it and a similar group that didn't, tested before and after. And if nobody checked again a few weeks later, you don't know whether the learning stuck.",
+      "misconceptions": [
+        {
+          "myth": "If students score higher after a new method, the method worked.",
+          "reality": "Without a comparison group you cannot tell. Students also improve from ordinary class time, from practice with the test itself, and from being a few weeks further along. A control group shows what would have happened anyway."
+        },
+        {
+          "myth": "Quasi-experiments are flawed research and can be ignored.",
+          "reality": "They are often the only ethical and practical way to study real classrooms. Careful ones use pretests to check that groups start out similar, and they are honest about what the design cannot rule out."
+        }
+      ],
+      "terms": [
+        { "term": "control group", "def": "The group that does not receive the treatment, used to show what happens without it." },
+        { "term": "random assignment", "def": "Placing each participant in a group by chance, so that the groups are equal on average before the treatment." },
+        { "term": "intact class", "def": "An existing class used as a group in a study, because students cannot be reshuffled at random." },
+        { "term": "delayed posttest", "def": "A test given weeks or months after the treatment ends to see whether gains have lasted." }
+      ],
+      "people": ["Donald Campbell", "Julian Stanley"],
+      "sources": [
+        { "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.", "year": 1963, "kind": "chapter" },
+        { "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.", "year": 2002, "kind": "book" },
+        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+      ],
+      "prereqs": ["constructs-variables-operationalization", "sampling-generalizability"],
+      "related": ["internal-external-validity", "instructed-sla-effectiveness", "null-hypothesis-significance-testing", "classroom-observation-research"],
+      "confidence": "high"
+    },
+    {
+      "id": "internal-external-validity",
+      "strand": "research",
+      "title": "Internal and External Validity",
+      "tier": "core",
+      "order": 6,
+      "gist": "Internal validity asks whether the treatment really caused the result. External validity asks whether the result would hold for other people, places and tasks.",
+      "explain": [
+        "Internal validity is about cause inside the study. If the treatment group improved, was it the treatment or something else? Campbell and Stanley listed the usual suspects. History: something else happened during the study. Maturation: learners improved with time alone. Testing: taking the pretest taught them the test. Selection: the groups were different from the start. Attrition: the weakest students dropped out of one group, which lifted its average.",
+        "External validity is about reach outside the study. Would the same result appear with other learners, other languages, other teachers, other tasks? A finding from twenty-minute lab sessions with paid volunteers may not survive a fifteen-week course. A related idea, ecological validity, asks how closely the study's conditions resemble real life. Sampling is the main issue here. Results travel only as far as the people and settings that were studied.",
+        "The two often pull against each other. Tight control in a lab strengthens internal validity and makes the setting less natural. A study in real classrooms looks like life and lets in rival explanations. No single study maximizes both, so the field relies on many studies with different strengths. Note that this is the validity of a study's design. The validity of a test, in assessment, is a separate question about what scores mean."
+      ],
+      "example": "A program runs a summer pronunciation course and tests students in June and August. Scores rise. But half the class also spent July working at hotels, speaking English all day (history). Everyone had seen the test once already (testing). Six struggling students quit before August (attrition). Each is a threat to internal validity. And even a clean result would say little about winter evening classes for retirees, which is a question of external validity.",
+      "whyItMatters": "These two questions are the quickest way to weigh any claim that a program, method or app works. Did it really cause the gain? Would it work for our students? Program reviews, grant reports and vendor pitches all deserve both.",
+      "sayIt": "Ask two things about any study. First, are we sure the teaching caused the improvement, and not something else going on at the time? Second, would it work the same way for different students somewhere else?",
+      "misconceptions": [
+        {
+          "myth": "A carefully controlled laboratory study is the most trustworthy guide to classroom practice.",
+          "reality": "Control buys confidence about cause, not about reach. A tidy lab result may shrink or vanish with real classes, mixed levels and tired teachers. Classroom studies are needed to see whether it travels."
+        },
+        {
+          "myth": "Validity is a yes-or-no property that a study either has or lacks.",
+          "reality": "It is a matter of degree and of specific threats. Good researchers name the threats their design handles and the ones it leaves open."
+        }
+      ],
+      "terms": [
+        { "term": "history effect", "def": "An outside event during a study that could explain the results instead of the treatment." },
+        { "term": "maturation", "def": "Change in participants that comes simply from the passing of time, such as ordinary growth or continued exposure." },
+        { "term": "attrition", "def": "Loss of participants during a study, which can distort results if those who leave differ from those who stay." },
+        { "term": "ecological validity", "def": "How closely the tasks and conditions of a study resemble the real-world situations it is meant to inform." }
+      ],
+      "people": ["Donald Campbell", "Julian Stanley"],
+      "sources": [
+        { "cite": "Campbell, D. T., & Stanley, J. C. (1963). Experimental and quasi-experimental designs for research on teaching. In N. L. Gage (Ed.), Handbook of research on teaching (pp. 171–246). Rand McNally.", "year": 1963, "kind": "chapter" },
+        { "cite": "Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.", "year": 2002, "kind": "book" },
+        { "cite": "Mackey, A., & Gass, S. M. (2016). Second language research: Methodology and design (2nd ed.). Routledge.", "year": 2016, "kind": "book" }
+      ],
+      "prereqs": ["experimental-quasi-experimental-design"],
+      "related": ["sampling-generalizability", "validity", "replication-open-science", "trustworthiness-triangulation-reflexivity"],
+      "confidence": "high"
+    },
+    {
+      "id": "descriptive-statistics",
+      "strand": "research",
+      "title": "Descriptive Statistics",
+      "tier": "core",
+      "order": 11,
+      "gist": "Descriptive statistics summarize a set of scores: where the middle is, how spread out they are, and what shape they make.",
+      "explain": [
+        "Before any test of significance, a researcher should describe the data. Central tendency says where the middle is. The mean is the arithmetic average. The median is the middle score when all are lined up in order. The mode is the most common score. Dispersion says how spread out the scores are. The range runs from lowest to highest. The standard deviation is, roughly, the typical distance of a score from the mean.",
+        "Shape matters too. Many measures produce a normal distribution, the bell curve, with most scores near the middle and few at the ends. Others are skewed, with a long tail on one side. In a skewed set the mean gets pulled toward the tail, and the median is the better summary. Outliers, a few extreme scores, can do the same. Two classes can share a mean and look nothing alike.",
+        "Applied linguists such as Jenifer Larson-Hall have pressed the field to report descriptive statistics more fully: means, standard deviations, sample sizes and graphs of the actual data, not only a p-value. The reasoning is simple. Inferential tests assume things about the shape and spread of the data. If the description is missing, a reader cannot check those assumptions or judge how big a difference really is."
+      ],
+      "example": "Two sections take the same 100-point placement test, and both average 70. In Section A, nearly everyone scores between 65 and 75, a standard deviation of about 3. In Section B, half score near 50 and half near 90, a standard deviation of about 20. Section A can be taught as one group. Section B is really two classes sharing a room. The mean alone hides this completely.",
+      "whyItMatters": "Enrollment reports, placement results and course evaluations all arrive as averages. Asking for the spread, for the number of people behind an average, and for whether a few extreme cases are pulling it is the most useful habit for reading any table of numbers.",
+      "sayIt": "An average tells you the middle, not the story. Always ask how spread out the scores were and how many people there were. Two groups with the same average can be completely different.",
+      "misconceptions": [
+        {
+          "myth": "The mean is the best summary of any set of scores.",
+          "reality": "Only when scores are fairly symmetrical. With skewed data or outliers, such as time to degree when a few students take ten years, the median describes the typical case better."
+        },
+        {
+          "myth": "Descriptive statistics are the boring preliminaries before the real analysis.",
+          "reality": "They are the evidence. A significance test only says whether a difference is likely to be chance. The means and standard deviations tell you how large the difference is and whether it matters."
+        }
+      ],
+      "terms": [
+        { "term": "mean", "def": "The arithmetic average: the sum of all scores divided by the number of scores." },
+        { "term": "median", "def": "The middle score when all scores are ranked from lowest to highest." },
+        { "term": "standard deviation", "def": "A measure of spread: roughly, the typical distance of scores from the mean." },
+        { "term": "skewed distribution", "def": "A set of scores bunched at one end with a long tail toward the other, which pulls the mean away from the typical score." }
+      ],
+      "people": ["James Dean Brown", "Jenifer Larson-Hall"],
+      "sources": [
+        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" },
+        { "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.", "year": 2016, "kind": "book" },
+        { "cite": "Larson-Hall, J., & Plonsky, L. (2015). Reporting and interpreting quantitative research findings: What gets reported and recommendations for the field. Language Learning, 65(S1), 127–159.", "year": 2015, "kind": "article" }
+      ],
+      "prereqs": ["constructs-variables-operationalization"],
+      "related": ["null-hypothesis-significance-testing", "effect-size-confidence-intervals", "norm-vs-criterion-referenced", "item-analysis"],
+      "hawaii": "James Dean Brown, professor emeritus in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote guides that teach language teachers to read statistics, including Understanding Research in Second Language Learning.",
+      "confidence": "medium"
+    }
+  ],
+  "items": [
+    {
+      "id": "research-paradigms--1",
+      "concept": "research-paradigms",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks why the program makes her take both a statistics course and a qualitative methods course. Explain it using the idea of research paradigms.",
+      "answer": "The field asks different kinds of questions. Quantitative work measures and compares to find patterns that generalize. Qualitative work looks closely at a few people to understand what an experience means in context. Critical work asks who benefits. Each needs its own tools, and a graduate should be able to read all of them.",
+      "points": ["Paradigms differ in what counts as knowledge, not just numbers versus words", "Quantitative: measure, compare, generalize", "Qualitative: interpret meaning in a particular context", "Different questions call for different methods"]
+    },
+    {
+      "id": "research-paradigms--2",
+      "concept": "research-paradigms",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records dinner conversations in three immigrant homes for a year and interviews the parents to understand what keeping the home language means to them. Which tradition is this?",
+      "choices": [
+        "Postpositivist quantitative research, testing a causal hypothesis",
+        "Interpretive qualitative research, seeking meaning in context",
+        "Critical research, aimed chiefly at changing an unjust policy",
+        "Mixed methods research, combining test scores with interviews"
+      ],
+      "answer": 1,
+      "why": "A few families, studied in depth over time, to understand what a practice means to them: that is interpretive qualitative work. Nothing is measured or compared, so it is not quantitative or mixed, and the stated aim is understanding, not exposing inequity."
+    },
+    {
+      "id": "research-paradigms--3",
+      "concept": "research-paradigms",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each research question to the tradition it most naturally belongs to.",
+      "pairs": [
+        ["Does captioned video raise vocabulary scores more than uncaptioned video?", "Quantitative"],
+        ["What does being labeled an English learner mean to five high schoolers?", "Qualitative"],
+        ["Whose interests does an English-only workplace rule serve?", "Critical"]
+      ],
+      "why": "The first compares measured outcomes across groups. The second seeks the meaning of an experience for particular people. The third asks about power and who benefits, which is the mark of critical work."
+    },
+    {
+      "id": "research-paradigms--4",
+      "concept": "research-paradigms",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The only real difference between quantitative and qualitative research is that one uses numbers and the other uses words.",
+      "answer": false,
+      "why": "The kind of data is the surface. Underneath, the traditions differ in aims: finding general patterns through measurement versus understanding meaning in a particular context."
+    },
+    {
+      "id": "research-paradigms--5",
+      "concept": "research-paradigms",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which position holds that the research question, not a philosophical commitment, should decide which methods a study uses?",
+      "choices": [
+        "Postpositivism",
+        "Interpretivism",
+        "Critical theory",
+        "Pragmatism"
+      ],
+      "answer": 3,
+      "why": "Pragmatists choose whatever methods answer the question, which is the usual justification for mixed methods. The other three are each a stance on what knowledge is, and each tends to favor certain methods."
+    },
+    {
+      "id": "reading-research-article--1",
+      "concept": "reading-research-article",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student has 40 minutes to decide whether a research article is useful for her paper. What reading order would you suggest, and why does it work?",
+      "answer": "Read the abstract, then the end of the introduction to find the research questions, then the tables and figures, then the methods, and the discussion last. It works because articles follow a predictable structure, so you can go straight to the part that answers each question you have.",
+      "points": ["Abstract first, for the overall claim", "Research questions sit at the end of the introduction", "Check the methods before trusting the discussion", "The fixed IMRaD structure is what makes skipping around possible"]
+    },
+    {
+      "id": "reading-research-article--2",
+      "concept": "reading-research-article",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each section of an empirical article to its job.",
+      "pairs": [
+        ["Introduction", "States the gap and the research questions"],
+        ["Methods", "Describes participants, materials and procedure"],
+        ["Results", "Reports what was found, often in tables"],
+        ["Discussion", "Interprets the findings and admits limitations"]
+      ],
+      "why": "Each section answers one question: why the study was done, how, what turned up, and what it means. Knowing which is which tells you where to look."
+    },
+    {
+      "id": "reading-research-article--3",
+      "concept": "reading-research-article",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An article's discussion says its teaching method works for adult learners everywhere. The methods section describes 18 first-year students at one university. What is the most accurate appraisal?",
+      "choices": [
+        "The study must be wrong because its sample is under thirty",
+        "The claim is sound because the journal is peer reviewed",
+        "The conclusion reaches further than the evidence supports",
+        "The fault lies in the introduction, which missed the gap"
+      ],
+      "answer": 2,
+      "why": "Critical appraisal compares the size of the claim with the evidence. Eighteen students in one place may show something real, but not about adults everywhere. A small sample does not make a study wrong, and peer review does not guarantee that conclusions are measured."
+    },
+    {
+      "id": "reading-research-article--4",
+      "concept": "reading-research-article",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Research article introductions tend to follow a predictable pattern that ends by presenting the current study as filling a gap.",
+      "answer": true,
+      "why": "This is the pattern John Swales described: establish the topic, point to what is missing, then introduce the study. It is why the research questions are usually found at the end of the introduction."
+    },
+    {
+      "id": "constructs-variables-operationalization--1",
+      "concept": "constructs-variables-operationalization",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Two studies on whether anxiety hurts speaking reach opposite conclusions. Before deciding which one is right, what would you check, and why?",
+      "answer": "Check how each study operationalized anxiety and speaking. One may have used a questionnaire and the other a heart-rate monitor. One may have scored speaking by accuracy and the other by fluency. If the measures differ, the studies may not be about the same construct, so they do not truly contradict each other.",
+      "points": ["A construct is abstract and must be operationalized", "Look at the instruments each study used", "The same word can stand for different measures", "Different operationalizations can produce different results"]
+    },
+    {
+      "id": "constructs-variables-operationalization--2",
+      "concept": "constructs-variables-operationalization",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study compares pair work with individual work and tests grammar gains. Pair work turns out to help only students who already knew their partner. In this study, knowing the partner is acting as what?",
+      "choices": [
+        "A moderating variable, because it changes the size of the effect",
+        "The dependent variable, because it is the outcome being measured",
+        "The independent variable, because the researcher compared it",
+        "A control variable, because it was held the same for everyone"
+      ],
+      "answer": 0,
+      "why": "The independent variable is pair versus individual work, and the dependent variable is grammar gain. Familiarity changes how strongly one affects the other, which is what a moderator does. It was not held constant, so it is not a control variable."
+    },
+    {
+      "id": "constructs-variables-operationalization--3",
+      "concept": "constructs-variables-operationalization",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "A study tests whether the type of written feedback affects essay accuracy, and whether the effect differs by proficiency level. All students write on the same topic. Match each element to its role.",
+      "pairs": [
+        ["Type of written feedback", "Independent variable"],
+        ["Essay accuracy", "Dependent variable"],
+        ["Proficiency level", "Moderating variable"],
+        ["Essay topic", "Control variable"]
+      ],
+      "why": "Feedback type is what the researcher varies, and accuracy is the outcome. Proficiency may change how well feedback works. The topic is kept the same so that it cannot explain any difference."
+    },
+    {
+      "id": "constructs-variables-operationalization--4",
+      "concept": "constructs-variables-operationalization",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Deciding that fluency will be measured as syllables spoken per minute is an act of ___.",
+      "answers": ["operationalization", "operationalizing", "operationalisation", "operationalising"],
+      "why": "Operationalization turns an abstract construct into something that can be observed and counted. It is a choice, and a different choice, such as listener ratings, could give a different picture."
+    },
+    {
+      "id": "sampling-generalizability--1",
+      "concept": "sampling-generalizability",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A dean cites a study showing that a grammar app works for language learners. The study used 40 volunteers from an honors Spanish class. What would you want to point out?",
+      "answer": "The participants were a convenience sample of volunteers from an unusual group. Honors students who sign up for a study are likely more motivated and better schooled than most learners. The finding says something about learners like them. Whether it holds for other students would need to be tested with other groups.",
+      "points": ["It is a convenience sample of volunteers", "Honors students differ from the wider population of learners", "Findings speak for people like those studied", "Other groups would need their own studies"]
+    },
+    {
+      "id": "sampling-generalizability--2",
+      "concept": "sampling-generalizability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher wants to know how adult refugees with interrupted schooling learn to read English. She recruits 80 international graduate students because they are easy to reach. What is the main problem?",
+      "choices": [
+        "The sample is too small for any statistical test to be run",
+        "The sample does not represent the population in the question",
+        "Graduate students cannot give consent to a faculty researcher",
+        "The design has no delayed posttest to show lasting learning"
+      ],
+      "answer": 1,
+      "why": "This is sampling bias. Highly schooled graduate students differ from the target population on the very thing that matters, prior literacy. Eighty is not a small sample by the field's standards, and the other two choices concern ethics and design, not who was studied."
+    },
+    {
+      "id": "sampling-generalizability--3",
+      "concept": "sampling-generalizability",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Recruiting more participants removes sampling bias.",
+      "answer": false,
+      "why": "More people reduce random error, but if they are all drawn from the same narrow group the bias stays. How participants were selected matters as much as how many there were."
+    },
+    {
+      "id": "sampling-generalizability--4",
+      "concept": "sampling-generalizability",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Recruiting whoever happens to be available, such as the researcher's own students, produces a ___ sample.",
+      "answers": ["convenience"],
+      "why": "Convenience sampling is the norm in language research because it is practical. Its cost is that the findings may hold only for people like those who happened to be nearby."
+    },
+    {
+      "id": "experimental-quasi-experimental-design--1",
+      "concept": "experimental-quasi-experimental-design",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A teacher tells you her new vocabulary routine works because her class's scores rose from September to December. What is missing from that evidence, and what would a stronger design add?",
+      "answer": "There is no comparison group, so the gain could come from ordinary instruction, from four more months of exposure, or from practice with the test. A stronger design would pretest and posttest a similar class that did not use the routine, and test both again later to see whether the difference lasts.",
+      "points": ["No control or comparison group", "Gains could come from time, normal teaching or test practice", "Add a similar group without the routine, with pretest and posttest", "A delayed posttest shows whether learning lasted"]
+    },
+    {
+      "id": "experimental-quasi-experimental-design--2",
+      "concept": "experimental-quasi-experimental-design",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher flips a coin for each of 60 volunteers to decide who practices listening with captions and who without, then tests both groups. What kind of design is this?",
+      "choices": [
+        "A quasi-experiment, because the participants were volunteers",
+        "A case study, because only one treatment was being examined",
+        "A true experiment, because group assignment was left to chance",
+        "A longitudinal design, because testing came after the practice"
+      ],
+      "answer": 2,
+      "why": "Random assignment to groups is what makes an experiment true. The trap is the volunteers: how people were recruited affects whom the results speak for, but it is how they were assigned to groups that separates experiments from quasi-experiments."
+    },
+    {
+      "id": "experimental-quasi-experimental-design--3",
+      "concept": "experimental-quasi-experimental-design",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the steps of a typical classroom experiment in order, from first to last.",
+      "sequence": ["Pretest both groups", "Give the treatment to one group", "Posttest both groups", "Delayed posttest weeks later"],
+      "why": "The pretest shows where the groups start. The posttest shows the immediate effect. The delayed posttest shows whether the learning lasted beyond the lesson."
+    },
+    {
+      "id": "experimental-quasi-experimental-design--4",
+      "concept": "experimental-quasi-experimental-design",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A quasi-experiment differs from a true experiment mainly because it has no control group.",
+      "answer": false,
+      "why": "Both can have a control or comparison group. The difference is random assignment. A quasi-experiment uses groups that already exist, such as intact classes, so the groups may not have been equal at the start."
+    },
+    {
+      "id": "experimental-quasi-experimental-design--5",
+      "concept": "experimental-quasi-experimental-design",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A test given weeks after the treatment ends, to see whether the learning lasted, is called a ___ posttest.",
+      "answers": ["delayed"],
+      "why": "An immediate posttest can catch knowledge that fades within days. The delayed posttest is the evidence that something was actually learned."
+    },
+    {
+      "id": "internal-external-validity--1",
+      "concept": "internal-external-validity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A school reports that reading scores rose after it adopted a new reading program. Explain what questions internal validity and external validity would each raise.",
+      "answer": "Internal validity asks whether the program caused the rise. Other explanations include ordinary growth over the year, familiarity with the test, or a change in which students were tested. External validity asks whether the same result would appear in other schools, with other learners and teachers.",
+      "points": ["Internal: did the treatment cause the result?", "Rival explanations such as maturation, testing, selection or attrition", "External: would the result hold for other people and settings?", "A study can be strong on one and weak on the other"]
+    },
+    {
+      "id": "internal-external-validity--2",
+      "concept": "internal-external-validity",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each problem in a study to the threat to internal validity that it illustrates.",
+      "pairs": [
+        ["A hit English-language drama airs during the study", "History"],
+        ["Children get older and read better anyway", "Maturation"],
+        ["Students remember items from the pretest", "Testing"],
+        ["Weaker students drop out of one group", "Attrition"],
+        ["The treatment class was the honors section", "Selection"]
+      ],
+      "why": "Each is a rival explanation for a gain. History is an outside event, maturation is change with time, testing is practice with the instrument, attrition is who leaves, and selection is who was in each group to begin with."
+    },
+    {
+      "id": "internal-external-validity--3",
+      "concept": "internal-external-validity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A lab study randomly assigns learners to get explicit correction on articles or none. The corrected group does better on a test ten minutes later. A teacher doubts this would matter in her semester-long evening class. Her doubt concerns which quality?",
+      "choices": [
+        "Internal validity: whether the correction caused the gain",
+        "Reliability: whether the test gives consistent scores",
+        "Operationalization: whether articles were clearly defined",
+        "External validity: whether the result holds in other settings"
+      ],
+      "answer": 3,
+      "why": "Random assignment makes the causal claim fairly safe, so internal validity is not her worry. She is asking whether a short lab result travels to a real course, which is external validity."
+    },
+    {
+      "id": "internal-external-validity--4",
+      "concept": "internal-external-validity",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A study can have strong internal validity and weak external validity at the same time.",
+      "answer": true,
+      "why": "A tightly controlled lab experiment is the classic case. It can show clearly that the treatment caused the effect, while leaving open whether the effect appears in ordinary classrooms."
+    },
+    {
+      "id": "internal-external-validity--5",
+      "concept": "internal-external-validity",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Which of these most directly threatens a study's internal validity?",
+      "choices": [
+        "All participants were learners of English at one university",
+        "The groups differed in proficiency before the treatment began",
+        "The tasks were unlike anything done in an ordinary classroom",
+        "The study has not yet been repeated by any other research team"
+      ],
+      "answer": 1,
+      "why": "If the groups were unequal from the start, the treatment may not be what caused the difference. That is a selection threat. The other three limit how far the result reaches, which is external validity."
+    },
+    {
+      "id": "descriptive-statistics--1",
+      "concept": "descriptive-statistics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A report says the average time to degree in a program is 5.5 years. What follow-up questions would you ask before drawing a conclusion, and why?",
+      "answer": "Ask for the median, the spread and the number of students. A few students who took ten years would pull the mean up even if most finished in four. The standard deviation or range shows how varied the times are, and the count shows whether a handful of cases is driving the figure.",
+      "points": ["Ask for the median, because long cases skew the mean", "Ask for the spread: standard deviation or range", "Ask how many students the average is based on", "A mean alone can hide very different patterns"]
+    },
+    {
+      "id": "descriptive-statistics--2",
+      "concept": "descriptive-statistics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Nine students finish a certificate in 2 years and one takes 12. Which single number best describes how long the typical student takes?",
+      "choices": [
+        "The median, because one extreme case pulls the mean upward",
+        "The mean, because it gives every student's time equal weight",
+        "The range, because it shows the shortest and longest times",
+        "The standard deviation, because it captures the total spread"
+      ],
+      "answer": 0,
+      "why": "The median is 2 years, which matches what nine of ten students did. The mean is 3 years, a time nobody took, because one outlier drags it up. The range and standard deviation describe spread, not the typical case."
+    },
+    {
+      "id": "descriptive-statistics--3",
+      "concept": "descriptive-statistics",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each statistic to what it tells you.",
+      "pairs": [
+        ["Mean", "The arithmetic average of all scores"],
+        ["Median", "The middle score when scores are ranked"],
+        ["Mode", "The score that occurs most often"],
+        ["Standard deviation", "The typical distance of scores from the mean"],
+        ["Range", "The gap between the lowest and highest score"]
+      ],
+      "why": "The first three describe the middle of the data in different ways. The last two describe how spread out the scores are."
+    },
+    {
+      "id": "descriptive-statistics--4",
+      "concept": "descriptive-statistics",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "If two classes have the same mean score on a test, the two classes performed alike.",
+      "answer": false,
+      "why": "The mean says nothing about spread. One class may cluster tightly around the average while the other splits into very high and very low scorers. You need the standard deviation or a graph to see it."
+    }
+  ]
+}

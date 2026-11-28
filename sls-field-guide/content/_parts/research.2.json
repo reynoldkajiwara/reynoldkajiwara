@@ -1,0 +1,654 @@
+{
+  "concepts": [
+    {
+      "id": "null-hypothesis-significance-testing",
+      "strand": "research",
+      "title": "Significance Testing and p-Values",
+      "aka": ["NHST", "statistical significance"],
+      "tier": "core",
+      "order": 12,
+      "gist": "A p-value tells you how surprising a result would be if nothing were really going on, not how big or how important the result is.",
+      "explain": [
+        "Suppose a class taught with a new method scores higher than a comparison class. Was that the method, or just luck in who ended up in which room? Significance testing starts from a skeptical assumption called the null hypothesis: there is no real difference. It then asks how often chance alone would produce a gap at least this large. That probability is the p-value.",
+        "By convention, when p falls below .05 the result is called statistically significant and the null hypothesis is rejected. The cutoff is a habit, not a law of nature. A p-value also depends heavily on sample size. With enough learners a trivial difference becomes significant, and with a small class a real, useful difference can fail the test.",
+        "This is why applied linguistics has grown wary of leaning on p alone. Critics such as John Norris and Luke Plonsky point out that the field's studies are often small, that yes-or-no verdicts hide how much was learned, and that journals favor significant results. Some scholars would drop the test altogether. The more common advice is to report it alongside effect sizes and confidence intervals, and to read those first."
+      ],
+      "example": "Imagine a researcher comparing two vocabulary apps with 20 students each. The first group remembers 4 more words out of 40 on average, and the test gives p = .09. \"Not significant.\" She repeats the study with 200 students per group, finds the very same 4-word gap, and now p is below .001. Nothing about the apps changed. Only the sample size did, and with it the p-value.",
+      "whyItMatters": "Students and news stories treat \"significant\" as meaning \"big\" or \"proven.\" Knowing what a p-value can and cannot say lets you read a results section calmly, and helps you reassure a student whose thesis study came out \"not significant\" that this is not the same as finding nothing.",
+      "sayIt": "Significant just means the result would be surprising if nothing were going on. It does not tell you the effect is large or that it matters. For that, look at the effect size.",
+      "misconceptions": [
+        {
+          "myth": "A p-value of .03 means there is only a 3 percent chance the result is a fluke.",
+          "reality": "It means that if there were truly no effect, a result this large would turn up about 3 percent of the time. It describes the data under the null hypothesis, not the chance that the hypothesis is true."
+        },
+        {
+          "myth": "A non-significant result shows that the teaching method does not work.",
+          "reality": "It shows only that the study could not rule out chance. Small studies often miss real effects. Absence of evidence is not evidence of absence."
+        }
+      ],
+      "terms": [
+        { "term": "null hypothesis", "def": "The skeptical starting assumption that there is no difference between groups or no relationship between variables." },
+        { "term": "p-value", "def": "The probability of getting a result at least as extreme as the one observed, if the null hypothesis were true." },
+        { "term": "alpha", "def": "The cutoff chosen in advance for calling a result significant, by convention .05." },
+        { "term": "statistical power", "def": "The chance that a study will detect an effect that really exists. Small samples mean low power." }
+      ],
+      "people": ["James Dean Brown", "John Norris", "Luke Plonsky"],
+      "sources": [
+        { "cite": "Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129–133.", "year": 2016, "kind": "article" },
+        { "cite": "Norris, J. M. (2015). Statistical significance testing in second language research: Basic problems and suggestions for reform. Language Learning, 65(S1), 97–126.", "year": 2015, "kind": "article" },
+        { "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.", "year": 1988, "kind": "book" }
+      ],
+      "prereqs": ["descriptive-statistics", "experimental-quasi-experimental-design"],
+      "related": ["effect-size-confidence-intervals", "replication-open-science", "correlation-regression-models", "reading-research-article"],
+      "hawaii": "James Dean Brown, professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote widely used guides to reading statistical research on language learning, including Understanding Research in Second Language Learning.",
+      "confidence": "medium"
+    },
+    {
+      "id": "effect-size-confidence-intervals",
+      "strand": "research",
+      "title": "Effect Sizes and Confidence Intervals",
+      "tier": "core",
+      "order": 13,
+      "gist": "An effect size says how big a difference or relationship is, and a confidence interval says how precisely the study pinned it down.",
+      "explain": [
+        "A p-value answers \"could this be chance?\" An effect size answers the question people actually care about: how much? The most common one, Cohen's d, expresses the gap between two group averages in standard deviation units, so studies that used different tests can be compared. A d of 1.0 means the groups sit one full standard deviation apart. For relationships, the correlation r does the same job on a scale from -1 to 1.",
+        "A confidence interval puts a margin of error around the estimate. If a study reports d = 0.60 with a 95% interval from 0.10 to 1.10, the best guess is a moderate effect, but the data are compatible with anything from almost nothing to very large. Small samples give wide intervals. An interval that includes zero corresponds to a non-significant result, but it shows far more than the word \"non-significant\" does.",
+        "How big is big? Jacob Cohen offered rough labels for psychology: a d of 0.2 is small, 0.5 medium, 0.8 large. He meant them as a last resort. Luke Plonsky and Frederick Oswald examined a large body of second language studies and found that typical effects run larger, so they proposed benchmarks for the field: roughly 0.4 small, 0.7 medium and 1.0 large for comparisons between groups. Benchmarks are only a starting point. What an effect is worth still depends on cost, context and learners."
+      ],
+      "example": "Imagine two studies of the same pronunciation training. Study A, with 28 learners, reports d = 0.9, with a 95% confidence interval from 0.1 to 1.7. Study B, with 400 learners, reports d = 0.5, interval 0.3 to 0.7. A has the flashier number, but its interval is so wide that the true effect could be tiny or huge. B tells you much more: the training helps, by a modest but dependable amount.",
+      "whyItMatters": "Effect sizes turn \"studies show it works\" into \"here is how much.\" That is the number a program needs when deciding whether a tutoring scheme, an app or a study abroad term is worth its cost, and the number to ask for when a claim sounds too good.",
+      "sayIt": "Don't stop at whether it worked. Ask how much it helped, and how sure we are. The effect size gives you the first answer and the confidence interval gives you the second.",
+      "misconceptions": [
+        {
+          "myth": "A smaller p-value means a bigger effect.",
+          "reality": "A p-value mixes effect size with sample size. A huge study can get a tiny p from a trivial effect. Only the effect size tells you the magnitude."
+        },
+        {
+          "myth": "Cohen's small, medium and large labels apply in any field.",
+          "reality": "Cohen offered them as a fallback for psychology. Typical effects in second language research run larger, so the field uses higher benchmarks and, better still, compares each result with similar studies."
+        }
+      ],
+      "terms": [
+        { "term": "Cohen's d", "def": "The difference between two group means divided by their standard deviation, so the gap is expressed in standard deviation units." },
+        { "term": "confidence interval", "def": "A range of values around an estimate that shows how precisely it was measured. Narrower means more precise." },
+        { "term": "practical significance", "def": "Whether an effect is large enough to matter for real decisions, as opposed to merely unlikely to be chance." }
+      ],
+      "people": ["Jacob Cohen", "Luke Plonsky", "Frederick Oswald"],
+      "sources": [
+        { "cite": "Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum Associates.", "year": 1988, "kind": "book" },
+        { "cite": "Plonsky, L., & Oswald, F. L. (2014). How big is \"big\"? Interpreting effect sizes in L2 research. Language Learning, 64(4), 878–912.", "year": 2014, "kind": "article" },
+        { "cite": "Cumming, G. (2012). Understanding the new statistics: Effect sizes, confidence intervals, and meta-analysis. Routledge.", "year": 2012, "kind": "book" }
+      ],
+      "prereqs": ["null-hypothesis-significance-testing"],
+      "related": ["research-synthesis-meta-analysis", "instructed-sla-effectiveness", "replication-open-science", "descriptive-statistics"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ethnography",
+      "strand": "research",
+      "title": "Ethnography",
+      "tier": "core",
+      "order": 15,
+      "gist": "Ethnography means spending a long time inside a community or classroom, watching and taking part, to understand how people use language from their own point of view.",
+      "explain": [
+        "Ethnography comes from anthropology. The researcher joins the daily life of a group for months or years, a method called participant observation, and writes detailed field notes. Recordings, interviews and documents are added along the way. The goal is the insider's view, called the emic perspective: what the people themselves think they are doing when they tell a story, correct a child or stay silent in class.",
+        "Karen Watson-Gegeo set out what this means for language education. Real ethnography is long term, treats behavior as part of a whole cultural setting, and lets its questions sharpen as the fieldwork proceeds, guided by theory. She warned against what had been called \"blitzkrieg ethnography,\" a few classroom visits dressed up with the label. A short observation can be useful, but it is not ethnography.",
+        "The strength is depth. Ethnography shows why patterns exist, and it often overturns the assumption that a struggling group lacks language. The costs are time and scope: one site, studied by one person whose presence and background shape what is seen. Ethnographers respond by documenting their role openly and describing the setting richly enough for readers to judge what carries over. Critical ethnography goes further and asks how power and inequality shape what is observed."
+      ],
+      "example": "Shirley Brice Heath spent nearly a decade in two working-class communities in the Carolina Piedmont, one Black and one white, which she called Trackton and Roadville. She found that children in each were raised with different ways of telling stories and answering questions, and that neither matched what the town's schools expected. Trackton children were rarely asked questions that adults already knew the answer to, so that kind of teacher question puzzled them.",
+      "whyItMatters": "Ethnographic work is behind much of what the field knows about mismatches between home and school, heritage communities and classroom culture. When faculty or students say they are \"doing fieldwork,\" it explains why the project takes a year or more and cannot be rushed.",
+      "sayIt": "Ethnography is learning how a community uses language by being there, for a long time, and trying to see it the way the people in it do.",
+      "misconceptions": [
+        {
+          "myth": "Any study that uses classroom observation or interviews is an ethnography.",
+          "reality": "Those are tools ethnographers use. Ethnography also requires sustained time in the setting and an effort to explain behavior in its cultural context, from the participants' point of view."
+        },
+        {
+          "myth": "Findings from one community tell us nothing beyond that community.",
+          "reality": "They do not generalize statistically, but a rich account lets readers compare it with their own setting, and it can build or challenge theory. Heath's study reshaped thinking about literacy far beyond the Carolinas."
+        }
+      ],
+      "terms": [
+        { "term": "participant observation", "def": "Collecting data by taking part in a group's everyday activities over time while systematically recording what happens." },
+        { "term": "emic and etic", "def": "Emic is the insider's understanding of what is going on. Etic is the outside analyst's framework." },
+        { "term": "field notes", "def": "The detailed written record an ethnographer keeps of what was seen, heard and experienced." }
+      ],
+      "people": ["Karen Watson-Gegeo", "Shirley Brice Heath", "Kathryn Davis"],
+      "sources": [
+        { "cite": "Watson-Gegeo, K. A. (1988). Ethnography in ESL: Defining the essentials. TESOL Quarterly, 22(4), 575–592.", "year": 1988, "kind": "article" },
+        { "cite": "Heath, S. B. (1983). Ways with words: Language, life, and work in communities and classrooms. Cambridge University Press.", "year": 1983, "kind": "book" },
+        { "cite": "Davis, K. A. (1995). Qualitative theory and methods in applied linguistics research. TESOL Quarterly, 29(3), 427–453.", "year": 1995, "kind": "article" }
+      ],
+      "prereqs": ["research-paradigms"],
+      "related": ["language-socialization", "case-study-research", "classroom-observation-research", "culturally-sustaining-pedagogy-talk-story"],
+      "hawaii": "Close observational studies of how Hawaiian children talk with family and friends, including Karen Watson-Gegeo and Stephen Boggs's work on talk story, informed reading lessons at the Kamehameha Early Education Program that were built around that familiar way of speaking.",
+      "confidence": "medium"
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity",
+      "strand": "research",
+      "title": "Trustworthiness in Qualitative Research",
+      "aka": ["triangulation", "reflexivity", "positionality"],
+      "tier": "core",
+      "order": 22,
+      "gist": "Qualitative studies earn confidence through several kinds of evidence, rich description, checking back with participants and honesty about the researcher's own role, not through large samples.",
+      "explain": [
+        "A study of one classroom cannot point to sample size or a p-value. So how do readers know it is more than one person's impressions? Yvonna Lincoln and Egon Guba proposed judging qualitative work by its trustworthiness. Their four criteria are credibility, transferability, dependability and confirmability. They stand in for the quantitative ideals of internal validity, generalizability, reliability and objectivity.",
+        "Each has working methods. Triangulation checks a claim against more than one source, method or analyst, for example field notes, interviews and student writing. Member checking takes interpretations back to participants. Prolonged engagement guards against first impressions. Thick description, a term Clifford Geertz made famous, records context and meaning in enough detail that readers can judge whether findings transfer to their own setting. An audit trail documents how decisions were made.",
+        "Reflexivity is the researcher's ongoing examination of how their own background, language, status and relationships shaped the study. A positionality statement tells readers about it. The point is not confession. It is to give readers what they need to weigh the account. Scholars disagree about how far checklists should go: some argue that criteria modeled on quantitative ones miss what makes interpretive work good, and that sources which disagree can be a finding, not a failure."
+      ],
+      "example": "Imagine a researcher studying why heritage speakers stay quiet in a university Korean class. Her observation notes show them silent. In interviews they say they fear sounding childish. Their journals describe being corrected by relatives. She shares her draft with two of the students, who add that the teacher's praise of \"native-like\" classmates stung. In the write-up she explains that she is a heritage speaker herself, and how that helped her and may have steered her.",
+      "whyItMatters": "Students often think qualitative research is \"just opinions,\" or that eight participants cannot count as evidence. These standards answer both worries. They are also what a thesis committee will ask about, so knowing the vocabulary helps you prepare advisees.",
+      "sayIt": "With qualitative research, don't ask how many people were in it. Ask how the researcher knows: how long they were there, how many kinds of evidence agree, and whether the participants recognize themselves in it.",
+      "misconceptions": [
+        {
+          "myth": "Qualitative research is subjective, so one interpretation is as good as another.",
+          "reality": "Interpretations can be better or worse supported. Trustworthy studies show their evidence, check it across sources and with participants, and document how conclusions were reached."
+        },
+        {
+          "myth": "A good researcher keeps personal background out of the study.",
+          "reality": "No researcher is a blank slate, least of all one who spends months with people. Qualitative traditions treat the researcher as the instrument and ask that this influence be examined and disclosed, not denied."
+        }
+      ],
+      "terms": [
+        { "term": "triangulation", "def": "Checking a finding against multiple data sources, methods or analysts." },
+        { "term": "member checking", "def": "Returning data or interpretations to participants to see whether they find them accurate." },
+        { "term": "thick description", "def": "An account detailed enough to convey not just what people did but what it meant in context." },
+        { "term": "positionality", "def": "Where the researcher stands in relation to the participants and topic, including identity, language, status and relationships." }
+      ],
+      "people": ["Yvonna Lincoln", "Egon Guba", "Clifford Geertz"],
+      "sources": [
+        { "cite": "Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.", "year": 1985, "kind": "book" },
+        { "cite": "Geertz, C. (1973). Thick description: Toward an interpretive theory of culture. In The interpretation of cultures: Selected essays (pp. 3–30). Basic Books.", "year": 1973, "kind": "chapter" },
+        { "cite": "Dörnyei, Z. (2007). Research methods in applied linguistics: Quantitative, qualitative, and mixed methodologies. Oxford University Press.", "year": 2007, "kind": "book" }
+      ],
+      "prereqs": ["ethnography"],
+      "related": ["internal-external-validity", "qualitative-coding-thematic-analysis", "case-study-research", "decolonizing-community-based-research"],
+      "confidence": "high"
+    },
+    {
+      "id": "action-research",
+      "strand": "research",
+      "title": "Action Research and Practitioner Inquiry",
+      "aka": ["teacher research", "practitioner research"],
+      "tier": "core",
+      "order": 24,
+      "gist": "In action research, teachers study their own classrooms in repeated cycles of planning, acting, observing and reflecting, to improve their practice and sometimes to change unfair conditions.",
+      "explain": [
+        "Most research is done by outsiders who study a classroom and leave. Action research is done by the people inside it. A teacher picks a real puzzle (why do my students stop speaking in group work?), tries a change, gathers evidence on what happens, and thinks it over. The term goes back to the social psychologist Kurt Lewin in the 1940s, who wanted research that fed straight into social action.",
+        "The best-known model, from Stephen Kemmis and Robin McTaggart, is a spiral: plan, act, observe, reflect, then plan again in light of what was learned. What separates it from ordinary good teaching is that it is systematic. Data are collected deliberately, such as recordings, student work or short surveys, and the results are shared with colleagues. Anne Burns's guides made this model familiar to language teachers in many countries.",
+        "There are different views of what it is for. One version aims at solving practical problems and developing teachers. A critical version, which Graham Crookes argued for, asks teachers to examine and change the conditions that limit their students and themselves. Dick Allwright's Exploratory Practice puts understanding classroom life ahead of fixing it and treats learners as fellow inquirers. Skeptics question the rigor of teacher research and note that few teachers are given time for it."
+      ],
+      "example": "A community college ESL teacher notices that the same four students do all the talking. She plans a change: thirty seconds of silent thinking time, and a rule that each group member speaks before anyone speaks twice. For three weeks she tallies turns and collects exit slips. Participation evens out, but two quiet students write that the rule feels like pressure. In the next cycle she keeps the thinking time and lets students pass once.",
+      "whyItMatters": "Many capstone and practicum projects in Second Language Studies (SLS) are action research, and it is what schools mean by \"teacher inquiry.\" It is a strong answer for a student who loves teaching and assumes research is something other people do in labs.",
+      "sayIt": "You don't have to choose between being a teacher and being a researcher. Action research means picking a real problem in your own class, trying something, and collecting evidence about what happened.",
+      "misconceptions": [
+        {
+          "myth": "Action research is just reflecting on your teaching.",
+          "reality": "Reflection is one step of four. Action research also requires a planned change, systematic evidence about what happened, and usually sharing the results with others."
+        },
+        {
+          "myth": "Because it studies one teacher's class, it is not real research.",
+          "reality": "It does not aim to generalize. Its test is whether understanding and practice improved in that setting, and whether the account is careful enough to be useful to other teachers."
+        }
+      ],
+      "terms": [
+        { "term": "action research cycle", "def": "The repeating sequence of planning a change, acting on it, observing the results and reflecting, which leads to a new plan." },
+        { "term": "practitioner inquiry", "def": "An umbrella term for research carried out by teachers and other professionals on their own practice." },
+        { "term": "Exploratory Practice", "def": "Dick Allwright's approach, in which teachers and learners work together to understand puzzles of classroom life using normal classroom activities." }
+      ],
+      "people": ["Kurt Lewin", "Stephen Kemmis", "Anne Burns", "Graham Crookes", "Dick Allwright"],
+      "sources": [
+        { "cite": "Kemmis, S., & McTaggart, R. (Eds.). (1988). The action research planner (3rd ed.). Deakin University Press.", "year": 1988, "kind": "book" },
+        { "cite": "Crookes, G. (1993). Action research for second language teachers: Going beyond teacher research. Applied Linguistics, 14(2), 130–144.", "year": 1993, "kind": "article" },
+        { "cite": "Burns, A. (2010). Doing action research in English language teaching: A guide for practitioners. Routledge.", "year": 2010, "kind": "book" }
+      ],
+      "prereqs": ["research-paradigms"],
+      "related": ["classroom-observation-research", "critical-language-pedagogy", "postmethod-condition", "program-evaluation"],
+      "confidence": "high"
+    },
+    {
+      "id": "research-ethics",
+      "strand": "research",
+      "title": "Research Ethics, Consent and IRB Review",
+      "tier": "core",
+      "order": 25,
+      "gist": "Researchers owe participants a free and informed choice, privacy and protection from harm, and an Institutional Review Board checks the plan before any data are collected.",
+      "explain": [
+        "Language research needs people: their test scores, recordings, classroom talk and life stories. In the United States, the rules for treating them rest on the Belmont Report, which names three principles. Respect for persons means people choose freely, with full information, whether to take part. Beneficence means minimizing harm and maximizing benefit. Justice means the burdens and benefits of research are shared fairly.",
+        "In practice this becomes informed consent (a clear explanation of the study, its risks, and the right to quit at any time without penalty), confidentiality, and extra care with children and others who may not feel free to refuse. Before starting, researchers submit their plan to an Institutional Review Board (IRB), a university committee that must approve studies involving human participants. Student theses usually need approval too, and it cannot be granted after the data are collected.",
+        "Approval is where ethics starts, not where it ends. Applied linguists distinguish macroethics, the formal rules and review, from microethics, the judgment calls that come up mid-study: a participant says something they may regret, or a student feels unable to say no to a teacher. Lourdes Ortega argued that the field should also ask a larger question, for what and for whom is the research, and judge studies partly by their usefulness to society, including the people studied."
+      ],
+      "example": "Imagine a master's student who wants to record her own ESL students for her thesis. The IRB flags a problem: students may feel they cannot refuse their teacher. The fix is that a colleague collects the consent forms and keeps them sealed until grades are submitted, so the teacher does not know who agreed. Names are replaced with pseudonyms, and the recordings are kept on an encrypted drive and deleted on a set date.",
+      "whyItMatters": "Advisees planning an honors thesis or capstone that involves people need IRB approval before collecting data, and review takes time. Knowing the basics lets you warn them early, and helps you spot the quiet problems, like a tutor studying the students who depend on her.",
+      "sayIt": "If your project involves people, even a short survey of classmates, talk to your faculty advisor about IRB review before you collect anything. You can't get approval after the fact.",
+      "misconceptions": [
+        {
+          "myth": "Once the IRB approves a study, the ethical questions are settled.",
+          "reality": "Review covers the plan. Many ethical decisions arise later, in the moment, and the IRB cannot make them for you. Researchers stay responsible throughout, including for how they write about people."
+        },
+        {
+          "myth": "A signed consent form means the consent was truly voluntary.",
+          "reality": "A signature is only evidence. Consent can be compromised by power (a teacher asking her students), by language (a form the participant cannot fully read), or by pressure from an employer or community."
+        }
+      ],
+      "terms": [
+        { "term": "informed consent", "def": "A participant's voluntary agreement to take part, given after a clear explanation of the study, its risks and the right to withdraw." },
+        { "term": "Institutional Review Board", "def": "The committee at a U.S. institution that reviews and approves research with human participants before it begins." },
+        { "term": "confidentiality", "def": "The promise that what participants share will not be linked to their identity, usually kept through pseudonyms and secure storage." },
+        { "term": "microethics", "def": "The everyday ethical judgments a researcher makes during a study, beyond what formal review requires." }
+      ],
+      "people": ["Peter De Costa", "Lourdes Ortega"],
+      "sources": [
+        { "cite": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. (1979). The Belmont report: Ethical principles and guidelines for the protection of human subjects of research. U.S. Department of Health, Education, and Welfare.", "year": 1979, "kind": "report" },
+        { "cite": "Ortega, L. (2005). For what and for whom is our research? The ethical as transformative lens in instructed SLA. The Modern Language Journal, 89(3), 427–443.", "year": 2005, "kind": "article" },
+        { "cite": "De Costa, P. I. (Ed.). (2016). Ethics in applied linguistics research: Language researcher narratives. Routledge.", "year": 2016, "kind": "book" }
+      ],
+      "prereqs": ["research-paradigms"],
+      "related": ["decolonizing-community-based-research", "trustworthiness-triangulation-reflexivity", "action-research", "language-documentation-conservation"],
+      "confidence": "medium"
+    },
+    {
+      "id": "research-synthesis-meta-analysis",
+      "strand": "research",
+      "title": "Research Synthesis and Meta-Analysis",
+      "tier": "core",
+      "order": 27,
+      "gist": "A meta-analysis gathers every study on a question and combines their effect sizes, so we can see what the evidence shows as a whole.",
+      "explain": [
+        "One study rarely settles anything. Samples are small, settings differ, and results bounce around. A traditional literature review handles this by having an expert read and summarize, which leaves room for selective memory. A research synthesis is more disciplined: it states in advance how studies will be found and which will count, then codes each one the same way. Meta-analysis, a term coined by Gene Glass, adds the statistics: each result is converted to an effect size, and the effect sizes are averaged.",
+        "The result is an overall estimate with a confidence interval, plus something a single study cannot give: a look at what makes effects larger or smaller. Researchers compare subsets of studies, for example short and long treatments, or children and adults. These comparisons are called moderator analyses.",
+        "John Norris and Lourdes Ortega made the approach standard in the field in 2000 with a synthesis of studies on second language instruction. It showed that focused instruction leads to large and lasting gains and that explicit instruction outperformed implicit, while warning that most of the tests used favored explicit knowledge. Meta-analyses of feedback, vocabulary, study abroad and much else have followed.",
+        "The limits are real. A synthesis is only as good as the studies in it. Journals publish significant results more readily, so the average can be inflated (publication bias). And averaging studies that measured different things can produce a tidy number that means little. Good syntheses check for these problems and report what they find."
+      ],
+      "example": "Norris and Ortega searched for experimental studies of second language instruction published from 1980 to 1998 and found about fifty with enough data to combine. Across them, taught groups outscored comparison groups by close to one standard deviation, a large effect. No single study in the set could have supported a claim that broad. The synthesis also exposed a gap: many studies had left out basic statistics, so they could not be included.",
+      "whyItMatters": "When someone asks \"does grammar teaching work?\" or \"is feedback worth it?\", a meta-analysis is the strongest short answer the field has. Knowing how one is built also helps you see when a headline number rests on a few weak studies.",
+      "sayIt": "One study is one data point. A meta-analysis pulls all the studies on a question together and tells you the average effect and what changes it. It's the closest thing we have to the big picture.",
+      "misconceptions": [
+        {
+          "myth": "A meta-analysis is just a longer literature review.",
+          "reality": "A review summarizes in words what the author chose to read. A meta-analysis follows a stated search and inclusion procedure and combines results numerically, so another team could repeat it."
+        },
+        {
+          "myth": "A meta-analysis gives the final answer on a question.",
+          "reality": "Its answer is only as sound as the studies available. Weak designs, unpublished null results and mismatched measures can all skew the average, and new studies can change it."
+        }
+      ],
+      "terms": [
+        { "term": "meta-analysis", "def": "A statistical method that combines effect sizes from many studies of the same question into an overall estimate." },
+        { "term": "publication bias", "def": "The tendency for studies with significant results to be published more often, which inflates the apparent effect." },
+        { "term": "moderator", "def": "A feature of studies, such as learner age or length of treatment, that is tested to see whether it changes the size of the effect." },
+        { "term": "inclusion criteria", "def": "The rules, set in advance, for deciding which studies a synthesis will count." }
+      ],
+      "people": ["Gene Glass", "John Norris", "Lourdes Ortega"],
+      "sources": [
+        { "cite": "Glass, G. V. (1976). Primary, secondary, and meta-analysis of research. Educational Researcher, 5(10), 3–8.", "year": 1976, "kind": "article" },
+        { "cite": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.", "year": 2000, "kind": "article" },
+        { "cite": "Norris, J. M., & Ortega, L. (Eds.). (2006). Synthesizing research on language learning and teaching. John Benjamins.", "year": 2006, "kind": "book" }
+      ],
+      "prereqs": ["effect-size-confidence-intervals", "reading-research-article"],
+      "related": ["instructed-sla-effectiveness", "replication-open-science", "explicit-grammar-instruction", "oral-corrective-feedback"],
+      "hawaii": "John Norris and Lourdes Ortega both earned their PhDs in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Their 2000 synthesis is the study most often credited with making meta-analysis a standard tool in the field.",
+      "confidence": "medium"
+    }
+  ],
+  "items": [
+    {
+      "id": "null-hypothesis-significance-testing--1",
+      "concept": "null-hypothesis-significance-testing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student tells you her thesis found \"no significant difference\" between two ways of teaching kanji, so the method clearly makes no difference. What would you want her to understand?",
+      "answer": "Not significant means the study could not rule out chance. It does not show the effect is zero. With a small sample a real difference can easily fail the test, so she should look at how large the difference was and how precisely it was estimated before concluding anything.",
+      "points": ["Non-significant means chance was not ruled out, not that there is no effect", "Small samples often miss real effects", "Look at the size of the difference and its confidence interval"]
+    },
+    {
+      "id": "null-hypothesis-significance-testing--2",
+      "concept": "null-hypothesis-significance-testing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study of 12,000 app users reports that learners who turned on reminders scored significantly higher on a quiz, p < .001. The average difference was half a point out of 100. What is the most reasonable reading?",
+      "choices": [
+        "The effect must be very large, because the p-value is extremely small",
+        "The effect is probably real, but too small to matter much in practice",
+        "The result is probably a fluke, because the difference is so very tiny",
+        "The reminders are proven to cause learning, since chance is ruled out"
+      ],
+      "answer": 1,
+      "why": "With thousands of learners, even a trivial gap produces a tiny p-value. The p-value says the gap is unlikely to be chance. It says nothing about size, and half a point is negligible. The first choice is the classic trap of reading p as magnitude."
+    },
+    {
+      "id": "null-hypothesis-significance-testing--3",
+      "concept": "null-hypothesis-significance-testing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A p-value of .04 means there is a 4 percent chance that the null hypothesis is true.",
+      "answer": false,
+      "why": "This is the most common misreading. The p-value assumes the null hypothesis is true and asks how often data this extreme would turn up. It is not the probability that the hypothesis itself is true."
+    },
+    {
+      "id": "null-hypothesis-significance-testing--4",
+      "concept": "null-hypothesis-significance-testing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "With a large enough ___, even a trivial difference between two groups will come out statistically significant.",
+      "answers": ["sample", "sample size", "number of participants", "n"],
+      "why": "A p-value reflects both the size of the effect and the amount of data. More participants shrink p even when the difference stays the same, which is why significance cannot stand in for importance."
+    },
+    {
+      "id": "null-hypothesis-significance-testing--5",
+      "concept": "null-hypothesis-significance-testing",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to the term it defines.",
+      "pairs": [
+        ["The assumption that there is no real difference", "Null hypothesis"],
+        ["How often chance alone would give a result this extreme", "p-value"],
+        ["The cutoff set in advance, usually .05", "Alpha"],
+        ["The chance a study detects an effect that exists", "Statistical power"]
+      ],
+      "why": "The p-value is what the data give you. Alpha is the line you drew beforehand to compare it with. Power is about the study's ability to find a real effect, and it is low when samples are small."
+    },
+    {
+      "id": "effect-size-confidence-intervals--1",
+      "concept": "effect-size-confidence-intervals",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A flyer for a language program says a study found that it \"significantly improves speaking scores.\" What two further numbers would you ask for, and what would each tell you?",
+      "answer": "The effect size, which says how large the improvement was, and the confidence interval, which says how precisely it was estimated. Significance alone depends on sample size and says nothing about how much learners gained.",
+      "points": ["Effect size: how large the improvement is", "Confidence interval: how precisely it was estimated", "Significance alone says nothing about magnitude"]
+    },
+    {
+      "id": "effect-size-confidence-intervals--2",
+      "concept": "effect-size-confidence-intervals",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A small classroom study reports that peer feedback improved writing: d = 0.80, with a 95% confidence interval from -0.05 to 1.65. Which reading is best?",
+      "choices": [
+        "A large effect has now been firmly established by this study",
+        "Peer feedback clearly does not work, as the interval includes zero",
+        "The best guess is a sizable effect, but the estimate is very imprecise",
+        "The effect is small, because the value of d falls below a cutoff of 1.0"
+      ],
+      "answer": 2,
+      "why": "The point estimate is large, but the interval runs from slightly below zero to enormous, so the study cannot pin the effect down. Reading it as proof of a large effect ignores the width. Reading it as proof of no effect treats \"includes zero\" as \"is zero.\""
+    },
+    {
+      "id": "effect-size-confidence-intervals--3",
+      "concept": "effect-size-confidence-intervals",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each statistic to the question it answers.",
+      "pairs": [
+        ["p-value", "How surprising would this result be if there were no effect?"],
+        ["Cohen's d", "How far apart are two group averages, in standard deviation units?"],
+        ["Correlation r", "How strongly do two variables go together?"],
+        ["Confidence interval", "How precisely was the estimate pinned down?"]
+      ],
+      "why": "The p-value is about chance. Cohen's d and r are effect sizes: d for differences between groups, r for relationships. The confidence interval adds the margin of error."
+    },
+    {
+      "id": "effect-size-confidence-intervals--4",
+      "concept": "effect-size-confidence-intervals",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Typical effects in second language research are larger than in psychology generally, so the field's benchmarks for a \"small\" or \"large\" effect sit higher than Cohen's.",
+      "answer": true,
+      "why": "Plonsky and Oswald proposed roughly 0.4, 0.7 and 1.0 for small, medium and large differences between groups, against Cohen's 0.2, 0.5 and 0.8. Applying Cohen's labels to language studies makes ordinary results look impressive."
+    },
+    {
+      "id": "effect-size-confidence-intervals--5",
+      "concept": "effect-size-confidence-intervals",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Cohen's d expresses the gap between two group averages in ___ units, which lets studies that used different tests be compared.",
+      "answers": ["standard deviation", "standard-deviation", "SD"],
+      "why": "Dividing the difference by the standard deviation removes the original test's scale. A d of 1.0 means the groups are one standard deviation apart, whatever the test was."
+    },
+    {
+      "id": "ethnography--1",
+      "concept": "ethnography",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A classmate says, \"I observed an ESL class three times and interviewed the teacher, so my project is an ethnography.\" What is missing?",
+      "answer": "Observation and interviews are tools, not the method. Ethnography needs sustained time in the setting, participation in its daily life, and an effort to explain what people do in its cultural context and from their own point of view.",
+      "points": ["Long-term, sustained time in the setting", "Participant observation and the insider (emic) view", "Explaining behavior within its wider cultural context"]
+    },
+    {
+      "id": "ethnography--2",
+      "concept": "ethnography",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school notices that students from one neighborhood rarely answer teachers' questions in class. Which study would be the most ethnographic way to find out why?",
+      "choices": [
+        "Giving every student a questionnaire about anxiety when called on in class",
+        "Comparing the test scores of students who answer often and those who do not",
+        "Assigning classes at random to a new questioning technique and counting answers",
+        "Spending a year in homes and classrooms learning how questions are used in each"
+      ],
+      "answer": 3,
+      "why": "Ethnography looks for the participants' own understanding through long-term presence in their settings, which is how Heath found that home and school used questions differently. The other choices are a survey, a correlational comparison and an experiment."
+    },
+    {
+      "id": "ethnography--3",
+      "concept": "ethnography",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "An ethnographer tries to stay detached from the group being studied, observing from the outside and avoiding taking part in its activities.",
+      "answer": false,
+      "why": "That is the ideal of an experiment, not of ethnography. Ethnographers use participant observation: they join daily life over a long period, because the insider's view cannot be seen from the back of the room."
+    },
+    {
+      "id": "ethnography--4",
+      "concept": "ethnography",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The insider's own understanding of what is going on, which ethnography tries to capture, is called the ___ perspective.",
+      "answers": ["emic"],
+      "why": "Emic is the view from inside the community. Etic is the outside analyst's framework. The two are easy to swap, so link emic with the members themselves."
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity--1",
+      "concept": "trustworthiness-triangulation-reflexivity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says, \"My thesis only has six participants, so nobody will take it seriously.\" Using the idea of trustworthiness, how would you respond?",
+      "answer": "Qualitative work is not judged by sample size. It is judged by how well the account is supported: several kinds of evidence that are checked against each other, interpretations taken back to participants, description rich enough for readers to judge, and openness about the researcher's own role.",
+      "points": ["Qualitative work is judged by trustworthiness, not sample size", "Triangulation, member checking and thick description build credibility", "Reflexivity lets readers weigh the researcher's influence"]
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity--2",
+      "concept": "trustworthiness-triangulation-reflexivity",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each technique to what it does.",
+      "pairs": [
+        ["Triangulation", "Checks a claim against several sources or methods"],
+        ["Member checking", "Takes interpretations back to the participants"],
+        ["Thick description", "Records context in enough detail for readers to judge transfer"],
+        ["Audit trail", "Documents how research decisions were made"],
+        ["Reflexivity", "Examines how the researcher shaped the study"]
+      ],
+      "why": "Triangulation and member checking both test an interpretation, one against other evidence and one against the people it describes. Thick description serves the reader, and the audit trail and reflexivity make the researcher's process visible."
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity--3",
+      "concept": "trustworthiness-triangulation-reflexivity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher-researcher studying her own students' attitudes toward Pidgin grew up being told that Pidgin was \"broken English.\" What would reflexivity ask of her?",
+      "choices": [
+        "Examine and disclose how her history and her role as teacher shape the study",
+        "Hand the interviews to an outsider so that her history cannot affect the data",
+        "Add a questionnaire so the findings rest on numbers and not on her own reading",
+        "Leave her own history out of the report so readers attend only to the evidence"
+      ],
+      "answer": 0,
+      "why": "Reflexivity does not try to remove the researcher. It asks her to examine her influence and tell readers about it so they can weigh the account. The other choices all assume that a good study is one the researcher has been scrubbed out of."
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity--4",
+      "concept": "trustworthiness-triangulation-reflexivity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "If the different data sources in a triangulated study do not all point to the same conclusion, the study has failed.",
+      "answer": false,
+      "why": "Triangulation checks claims against more than one source, but sources can disagree for good reasons. What people say in interviews and what they do in class may differ, and that difference is often a finding worth reporting."
+    },
+    {
+      "id": "trustworthiness-triangulation-reflexivity--5",
+      "concept": "trustworthiness-triangulation-reflexivity",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Lincoln and Guba's criterion that takes the place of generalizability, asking whether readers can apply findings to their own setting, is ___.",
+      "answers": ["transferability"],
+      "why": "A qualitative study does not claim its findings hold everywhere. It gives a thick description so readers can judge the fit with their own context. Credibility, the usual wrong answer, is about whether the account is believable."
+    },
+    {
+      "id": "action-research--1",
+      "concept": "action-research",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A new teacher says, \"I think about my lessons every night, so I am already doing action research.\" What would need to be added?",
+      "answer": "Reflection is only one step. Action research also needs a deliberately planned change, evidence collected systematically about what happened, a cycle that repeats in light of what was learned, and usually some sharing of the results.",
+      "points": ["A deliberate, planned change", "Systematic collection of evidence", "A repeating cycle: plan, act, observe, reflect", "Sharing what was learned"]
+    },
+    {
+      "id": "action-research--2",
+      "concept": "action-research",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the steps of one action research cycle in order, from first to last.",
+      "sequence": ["Plan a change", "Act on the plan", "Observe and collect evidence", "Reflect on what happened"],
+      "why": "The cycle runs plan, act, observe, reflect, and the reflection feeds the next plan. That is why it is drawn as a spiral and not a straight line."
+    },
+    {
+      "id": "action-research--3",
+      "concept": "action-research",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A high school teacher finds that her English learners are scheduled into classes that shut them out of college-preparatory courses. With colleagues and students she documents the pattern and presents it to the school board. Which kind of inquiry does this best fit?",
+      "choices": [
+        "Exploratory Practice, since the aim is to understand and not to change",
+        "Practical action research, since she is refining a classroom technique",
+        "Critical action research, since it targets unjust conditions beyond the lesson",
+        "Quasi-experimental research, since two groups of students are compared"
+      ],
+      "answer": 2,
+      "why": "The critical version asks teachers to examine and change the conditions that limit their students. Here the problem is a school structure, not a teaching technique, and the goal is to change it. Exploratory Practice puts understanding ahead of fixing."
+    },
+    {
+      "id": "action-research--4",
+      "concept": "action-research",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The main goal of action research is to produce findings that generalize to classrooms everywhere.",
+      "answer": false,
+      "why": "Action research aims at understanding and improving practice in one setting. Other teachers may learn from a careful account, but that is a bonus, not the test of success. Judging it by generalizability applies the wrong standard."
+    },
+    {
+      "id": "research-ethics--1",
+      "concept": "research-ethics",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "An undergraduate wants to interview international students about discrimination for her honors thesis and plans to start next week. What should she do first, and what protections should her plan include?",
+      "answer": "She needs IRB approval before collecting any data, because it cannot be granted afterward. Her plan should include informed and voluntary consent with the right to withdraw, confidentiality through pseudonyms and secure storage, and care about the harm a sensitive topic could cause.",
+      "points": ["IRB approval before any data are collected", "Informed, voluntary consent with the right to withdraw", "Confidentiality: pseudonyms and secure storage", "Minimizing harm on a sensitive topic"]
+    },
+    {
+      "id": "research-ethics--2",
+      "concept": "research-ethics",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "During an approved interview study, a participant mentions that he is working without authorization, then keeps talking. Nothing in the approved plan covers this. What does the moment best illustrate?",
+      "choices": [
+        "A failure of the review board, which should have foreseen it",
+        "A breach of confidentiality that requires ending the study",
+        "A threat to validity, because the remark was off the topic",
+        "A microethical decision that formal review cannot settle"
+      ],
+      "answer": 3,
+      "why": "Review approves a plan in advance. It cannot foresee every disclosure, so the researcher has to decide on the spot what to record, keep and report. That is microethics. Nothing has been breached yet, and the issue is the participant's welfare, not data quality."
+    },
+    {
+      "id": "research-ethics--3",
+      "concept": "research-ethics",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each Belmont Report principle to what it requires.",
+      "pairs": [
+        ["Respect for persons", "People decide freely, with full information, whether to take part"],
+        ["Beneficence", "Harm is minimized and benefit is maximized"],
+        ["Justice", "The burdens and benefits of research are shared fairly"]
+      ],
+      "why": "Respect for persons is the basis of informed consent. Beneficence is about weighing risk against benefit. Justice asks who carries the burden of being studied and who gains from the results."
+    },
+    {
+      "id": "research-ethics--4",
+      "concept": "research-ethics",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A teacher who wants to study her own students can simply have them sign consent forms in class, because they already know and trust her.",
+      "answer": false,
+      "why": "Familiarity is the problem, not the solution. Students may feel they cannot refuse the person who grades them, so the consent is not clearly voluntary. A common fix is to have someone else collect the forms and hold them until grades are in."
+    },
+    {
+      "id": "research-synthesis-meta-analysis--1",
+      "concept": "research-synthesis-meta-analysis",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks why she should trust a meta-analysis over the single study her professor assigned. What would you say, and what caution would you add?",
+      "answer": "A meta-analysis combines many studies using a stated, repeatable procedure, so its estimate is steadier than any one result, and it can show what makes effects larger or smaller. The caution is that it is only as good as the studies in it, and publication bias can inflate the average.",
+      "points": ["Combines many studies, so the estimate is steadier than any single one", "Follows a stated, repeatable procedure for finding and including studies", "Can show what makes effects larger or smaller", "Only as good as its studies; publication bias can inflate it"]
+    },
+    {
+      "id": "research-synthesis-meta-analysis--2",
+      "concept": "research-synthesis-meta-analysis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A meta-analysis of 30 published studies finds a large average effect for a popular vocabulary app. A critic points out that the company also ran several trials that found nothing and never published them. Which problem is the critic raising?",
+      "choices": [
+        "Moderator effects, since app studies vary in length",
+        "Publication bias, since the null results are missing",
+        "Sampling error, since thirty studies are too few",
+        "Low reliability, since the tests were not the same"
+      ],
+      "answer": 1,
+      "why": "When studies that found nothing stay unpublished, the studies a synthesis can find are tilted toward positive results and the average is inflated. A moderator is a study feature that changes the effect, which is a different matter."
+    },
+    {
+      "id": "research-synthesis-meta-analysis--3",
+      "concept": "research-synthesis-meta-analysis",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A meta-analysis reaches its conclusion by counting how many studies found a significant result and how many did not.",
+      "answer": false,
+      "why": "That is vote counting, and it inherits every weakness of the p-value. A meta-analysis converts each study's result to an effect size and averages those, so small studies with real effects still contribute."
+    },
+    {
+      "id": "research-synthesis-meta-analysis--4",
+      "concept": "research-synthesis-meta-analysis",
+      "type": "order",
+      "difficulty": 2,
+      "prompt": "Put the main steps of a meta-analysis in order, from first to last.",
+      "sequence": ["State the question and the inclusion criteria", "Search systematically for studies", "Code each study and compute its effect size", "Combine the effect sizes and test moderators"],
+      "why": "The rules for what counts are set before the search, so the authors cannot pick studies to suit a conclusion. Only after every study is coded the same way are the effect sizes combined."
+    },
+    {
+      "id": "research-synthesis-meta-analysis--5",
+      "concept": "research-synthesis-meta-analysis",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "A feature of studies, such as learner age or length of treatment, that is tested to see whether it changes the size of an effect is called a ___.",
+      "answers": ["moderator", "moderator variable", "moderating variable"],
+      "why": "Moderator analyses are what let a synthesis say not only whether something works on average but for whom and under what conditions."
+    }
+  ]
+}
