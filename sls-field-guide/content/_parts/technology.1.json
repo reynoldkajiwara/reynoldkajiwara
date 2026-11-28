@@ -4,14 +4,17 @@
       "id": "call-history-phases",
       "strand": "technology",
       "title": "CALL and Its Three Phases",
-      "aka": ["computer-assisted language learning", "CALL"],
+      "aka": [
+        "computer-assisted language learning",
+        "CALL"
+      ],
       "tier": "core",
       "order": 1,
       "gist": "Computer-assisted language learning (CALL) is often told as three phases, from drills to communication to networks, each reflecting the teaching theory of its day.",
       "explain": [
         "Computer-assisted language learning (CALL) means any use of computers to learn or teach a language. Mark Warschauer and Deborah Healey gave the field its best-known history in three phases. Behaviorist CALL treated the computer as a tireless drill partner. Communicative CALL used simulations and text reconstruction to get learners using language, not just repeating it. Integrative CALL, built on multimedia and the internet, connected learners to real texts and real people.",
-        "The key point is that each phase followed a theory of learning, not a machine. Drills came from behaviorism and audiolingual teaching. Communicative software came from the communicative movement. Networked projects came from social views of learning. The phases also overlap: drill programs never went away, and today's vocabulary apps are their direct descendants.",
-        "Stephen Bax criticized the scheme as too tidy and its dates as unreliable. He proposed a different end point, normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy likewise showed that CALL has always been many things at once. Most scholars now use the three phases as a rough map, not a strict timeline."
+        "The key point is that each phase followed a theory of learning as much as a machine. Drills came from behaviorism and audiolingual teaching. Communicative software came from the communicative movement. Networked projects came from social views of learning. The phases also overlap: drill programs never went away, and today's vocabulary apps are their direct descendants.",
+        "Stephen Bax criticized the scheme's labels and dates as unreliable and proposed his own three approaches: restricted, open and integrated. His goal was normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy had likewise stressed how varied CALL has always been. Most scholars now use the phases as a rough map, not a strict timeline."
       ],
       "example": "Picture one Spanish learner across three eras. In the first, she types verb endings into a terminal that answers 'correct' or 'try again.' In the second, she and a partner argue in Spanish over a computer simulation about running a town, with the software as a prompt for talk. In the third, she builds a web page with a partner class in Mexico. Same goal, three different ideas of what the computer is for.",
       "whyItMatters": "Students and parents often judge a language program by its gadgets. This history gives you a better question: what view of learning sits behind the tool? It also helps you read course descriptions and software pitches, since a shiny new app can be a decades-old drill underneath.",
@@ -27,20 +30,54 @@
         }
       ],
       "terms": [
-        { "term": "CALL", "def": "Computer-assisted language learning: the study and practice of using computers and other digital tools to learn and teach languages." },
-        { "term": "normalization", "def": "Bax's term for the point at which a technology is so fully part of everyday teaching that it stops being noticed as technology." },
-        { "term": "integrative CALL", "def": "The phase in which multimedia and the internet tie language skills together and connect learners to authentic materials and communities." }
+        {
+          "term": "CALL",
+          "def": "Computer-assisted language learning: the study and practice of using computers and other digital tools to learn and teach languages."
+        },
+        {
+          "term": "normalization",
+          "def": "Bax's term for the point at which a technology is so fully part of everyday teaching that it stops being noticed as technology."
+        },
+        {
+          "term": "integrative CALL",
+          "def": "The phase in which multimedia and the internet tie language skills together and connect learners to authentic materials and communities."
+        }
       ],
-      "people": ["Mark Warschauer", "Deborah Healey", "Stephen Bax", "Michael Levy"],
+      "people": [
+        "Mark Warschauer",
+        "Deborah Healey",
+        "Stephen Bax",
+        "Michael Levy"
+      ],
       "sources": [
-        { "cite": "Warschauer, M., & Healey, D. (1998). Computers and language learning: An overview. Language Teaching, 31(2), 57–71.", "year": 1998, "kind": "article" },
-        { "cite": "Bax, S. (2003). CALL—past, present and future. System, 31(1), 13–28.", "year": 2003, "kind": "article" },
-        { "cite": "Levy, M. (1997). Computer-assisted language learning: Context and conceptualization. Oxford University Press.", "year": 1997, "kind": "book" }
+        {
+          "cite": "Warschauer, M., & Healey, D. (1998). Computers and language learning: An overview. Language Teaching, 31(2), 57–71.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0261444800012970"
+        },
+        {
+          "cite": "Bax, S. (2003). CALL – past, present and future. System, 31(1), 13–28.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s0346-251x(02)00071-4"
+        },
+        {
+          "cite": "Levy, M. (1997). Computer-assisted language learning: Context and conceptualization. Oxford University Press.",
+          "year": 1997,
+          "kind": "book",
+          "url": "https://doi.org/10.1093/oso/9780198236320.001.0001"
+        }
       ],
       "prereqs": [],
-      "related": ["tutor-tool-framework", "call-evaluation-criteria", "audiolingual-method", "communicative-language-teaching"],
-      "hawaii": "Mark Warschauer earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Language Learning & Technology, a leading open-access journal in the field, was launched in 1997 through the university's National Foreign Language Resource Center.",
-      "confidence": "medium"
+      "related": [
+        "tutor-tool-framework",
+        "call-evaluation-criteria",
+        "audiolingual-method",
+        "communicative-language-teaching"
+      ],
+      "hawaii": "Mark Warschauer earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Language Learning & Technology, an open-access journal in the field, is published by the university's National Foreign Language Resource Center.",
+      "confidence": "high"
     },
     {
       "id": "call-evaluation-criteria",
@@ -68,32 +105,67 @@
         }
       ],
       "terms": [
-        { "term": "language learning potential", "def": "The degree to which a task gives learners beneficial opportunities to focus on the form of the language while using it." },
-        { "term": "learner fit", "def": "How well a task matches the level, needs and characteristics of the particular learners who will do it." },
-        { "term": "judgmental and empirical evaluation", "def": "Judgmental evaluation analyzes a task on paper before use; empirical evaluation gathers data on what learners actually do and learn with it." }
+        {
+          "term": "language learning potential",
+          "def": "The degree to which a task gives learners beneficial opportunities to focus on the form of the language while using it."
+        },
+        {
+          "term": "learner fit",
+          "def": "How well a task matches the level, needs and characteristics of the particular learners who will do it."
+        },
+        {
+          "term": "judgmental and empirical evaluation",
+          "def": "Judgmental evaluation analyzes a task on paper before use; empirical evaluation gathers data on what learners actually do and learn with it."
+        }
       ],
-      "people": ["Carol Chapelle", "Philip Hubbard"],
+      "people": [
+        "Carol Chapelle",
+        "Philip Hubbard"
+      ],
       "sources": [
-        { "cite": "Chapelle, C. A. (2001). Computer applications in second language acquisition: Foundations for teaching, testing and research. Cambridge University Press.", "year": 2001, "kind": "book" },
-        { "cite": "Hubbard, P. (2006). Evaluating CALL software. In L. Ducate & N. Arnold (Eds.), Calling on CALL: From theory and research to new directions in foreign language teaching (pp. 313–338). CALICO.", "year": 2006, "kind": "chapter" },
-        { "cite": "Jamieson, J., Chapelle, C. A., & Preiss, S. (2005). CALL evaluation by developers, a teacher, and students. CALICO Journal, 23(1), 93–138.", "year": 2005, "kind": "article" }
+        {
+          "cite": "Chapelle, C. A. (2001). Computer applications in second language acquisition: Foundations for teaching, testing and research. Cambridge University Press.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Hubbard, P. (2006). Evaluating CALL software. In L. Ducate & N. Arnold (Eds.), Calling on CALL: From theory and research to new directions in foreign language teaching. CALICO.",
+          "year": 2006,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Jamieson, J., Chapelle, C. A., & Preiss, S. (2005). CALL evaluation by developers, a teacher, and students. CALICO Journal, 23(1), 93–138.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1558/cj.v23i1.93-138"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["test-usefulness-and-practicality", "focus-on-form", "materials-and-authenticity", "program-evaluation"],
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "test-usefulness-and-practicality",
+        "focus-on-form",
+        "materials-and-authenticity",
+        "program-evaluation"
+      ],
       "confidence": "high"
     },
     {
       "id": "cmc-modes",
       "strand": "technology",
       "title": "Computer-Mediated Communication: Synchronous and Asynchronous",
-      "aka": ["CMC", "SCMC and ACMC"],
+      "aka": [
+        "CMC",
+        "SCMC and ACMC"
+      ],
       "tier": "core",
       "order": 6,
       "gist": "Text chat, forums and video calls are different kinds of conversation, and each shapes who takes part, how fast, and what language learners produce.",
       "explain": [
         "Computer-mediated communication (CMC) is communication between people through networked devices. Researchers sort it two ways. By timing, it is synchronous (everyone present at once, as in text chat or a video call) or asynchronous (messages read and answered later, as in email or a forum). By channel, it is text, audio or video. These choices matter because each combination gives learners different amounts of time, pressure and support.",
         "Early classroom studies by Richard Kern, Mark Warschauer and others compared whole-class discussion in person with the same kind of discussion in writing on networked computers. Online, students produced more turns, participation was spread more evenly, and the language was often more complex. Quiet students wrote far more than they spoke, and teachers took a smaller share of the floor. Written chat also leaves a transcript, so learners can reread and notice forms.",
-        "Later work added limits. Those studies were small, and results vary with the task and the group. Chat can be fast and fragmented, with threads crossing and accuracy slipping. Forums give time to plan, which favors complexity but removes real-time pressure. Video restores voice, face and gesture and brings that pressure back. Robert Blake and others showed that learners negotiate meaning in chat much as they do in person. No mode is best; they do different jobs."
+        "Later work added limits. Those studies were small, and results vary with the task and the group. Chat can be fast and fragmented, with threads crossing and accuracy slipping. Forums give time to plan, which favors complexity but removes real-time pressure. Video restores voice, face and gesture and brings that pressure back. Robert Blake and others found that learners do negotiate meaning in chat, mostly over vocabulary. No mode is best; they do different jobs."
       ],
       "example": "In Warschauer's study of an advanced English writing class, small groups held discussions twice, once face to face and once in writing on networked computers. In person, a few students did most of the talking and some barely spoke. Online, participation was much more even, and the quietest students contributed far more. Their written turns also used more formal vocabulary and more complex sentences than their speech.",
       "whyItMatters": "Online and hybrid courses are now ordinary, and students ask whether they 'count.' Knowing what each mode is good for lets you explain why a course mixes forum posts with live sessions, and reassure a shy student that written discussion is real practice with real benefits.",
@@ -109,26 +181,63 @@
         }
       ],
       "terms": [
-        { "term": "synchronous CMC", "def": "Online communication in real time, with participants present together, such as text chat or a video call." },
-        { "term": "asynchronous CMC", "def": "Online communication with a delay between sending and reading, such as email, forums or recorded voice messages." },
-        { "term": "participation equality", "def": "How evenly turns are shared among the members of a discussion. Early studies found it higher in written online discussion than in face-to-face talk." }
+        {
+          "term": "synchronous CMC",
+          "def": "Online communication in real time, with participants present together, such as text chat or a video call."
+        },
+        {
+          "term": "asynchronous CMC",
+          "def": "Online communication with a delay between sending and reading, such as email, forums or recorded voice messages."
+        },
+        {
+          "term": "participation equality",
+          "def": "How evenly turns are shared among the members of a discussion. Early studies found it higher in written online discussion than in face-to-face talk."
+        }
       ],
-      "people": ["Mark Warschauer", "Richard Kern", "Robert Blake"],
+      "people": [
+        "Mark Warschauer",
+        "Richard Kern",
+        "Robert Blake"
+      ],
       "sources": [
-        { "cite": "Kern, R. G. (1995). Restructuring classroom interaction with networked computers: Effects on quantity and characteristics of language production. The Modern Language Journal, 79(4), 457–476.", "year": 1995, "kind": "article" },
-        { "cite": "Warschauer, M. (1996). Comparing face-to-face and electronic discussion in the second language classroom. CALICO Journal, 13(2–3), 7–26.", "year": 1996, "kind": "article" },
-        { "cite": "Blake, R. J. (2013). Brave new digital classroom: Technology and foreign language learning (2nd ed.). Georgetown University Press.", "year": 2013, "kind": "book" }
+        {
+          "cite": "Kern, R. G. (1995). Restructuring classroom interaction with networked computers: Effects on quantity and characteristics of language production. The Modern Language Journal, 79(4), 457–476.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1995.tb05445.x"
+        },
+        {
+          "cite": "Warschauer, M. (1996). Comparing face-to-face and electronic discussion in the second language classroom. CALICO Journal, 13(2–3), 7–26.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1558/cj.v13i2-3.7-26"
+        },
+        {
+          "cite": "Blake, R. J. (2013). Brave new digital classroom: Technology and foreign language learning (2nd ed.). Georgetown University Press.",
+          "year": 2013,
+          "kind": "book"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["interaction-hypothesis", "telecollaboration-virtual-exchange", "affordances", "willingness-to-communicate"],
-      "hawaii": "Mark Warschauer, whose comparison of face-to-face and electronic discussion is one of the founding studies in this area, earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa.",
-      "confidence": "medium"
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "interaction-hypothesis",
+        "telecollaboration-virtual-exchange",
+        "affordances",
+        "willingness-to-communicate"
+      ],
+      "hawaii": "Mark Warschauer, whose comparison of face-to-face and electronic discussion is an early study in this area, earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
     },
     {
       "id": "telecollaboration-virtual-exchange",
       "strand": "technology",
       "title": "Telecollaboration and Virtual Exchange",
-      "aka": ["online intercultural exchange", "eTandem"],
+      "aka": [
+        "online intercultural exchange",
+        "eTandem"
+      ],
       "tier": "core",
       "order": 7,
       "gist": "Virtual exchange links classes in different countries for sustained online collaboration, building language and intercultural skill when tasks and teacher guidance are carefully designed.",
@@ -151,26 +260,62 @@
         }
       ],
       "terms": [
-        { "term": "virtual exchange", "def": "Sustained, teacher-guided online collaboration between groups of learners in different places, built into their courses." },
-        { "term": "tandem learning", "def": "An exchange in which two people each learn the other's language and share their time equally between the two languages." },
-        { "term": "intercultural competence", "def": "The ability to interact effectively and appropriately with people from other cultural backgrounds, including seeing your own culture from outside." }
+        {
+          "term": "virtual exchange",
+          "def": "Sustained, teacher-guided online collaboration between groups of learners in different places, built into their courses."
+        },
+        {
+          "term": "tandem learning",
+          "def": "An exchange in which two people each learn the other's language and share their time equally between the two languages."
+        },
+        {
+          "term": "intercultural competence",
+          "def": "The ability to interact effectively and appropriately with people from other cultural backgrounds, including seeing your own culture from outside."
+        }
       ],
-      "people": ["Robert O'Dowd", "Julie Belz", "Steven Thorne", "Gilberte Furstenberg"],
+      "people": [
+        "Robert O'Dowd",
+        "Julie Belz",
+        "Steven Thorne",
+        "Gilberte Furstenberg"
+      ],
       "sources": [
-        { "cite": "Furstenberg, G., Levet, S., English, K., & Maillet, K. (2001). Giving a virtual voice to the silent language of culture: The Cultura project. Language Learning & Technology, 5(1), 55–102.", "year": 2001, "kind": "article" },
-        { "cite": "Belz, J. A. (2002). Social dimensions of telecollaborative foreign language study. Language Learning & Technology, 6(1), 60–81.", "year": 2002, "kind": "article" },
-        { "cite": "O'Dowd, R. (2018). From telecollaboration to virtual exchange: State-of-the-art and the role of UNICollaboration in moving forward. Journal of Virtual Exchange, 1, 1–23.", "year": 2018, "kind": "article" }
+        {
+          "cite": "Furstenberg, G., Levet, S., English, K., & Maillet, K. (2001). Giving a virtual voice to the silent language of culture: The Cultura project. Language Learning & Technology, 5(1), 55–102.",
+          "year": 2001,
+          "kind": "article"
+        },
+        {
+          "cite": "Belz, J. A. (2002). Social dimensions of telecollaborative foreign language study. Language Learning & Technology, 6(1), 60–81.",
+          "year": 2002,
+          "kind": "article"
+        },
+        {
+          "cite": "O'Dowd, R. (2018). From telecollaboration to virtual exchange: State-of-the-art and the role of UNICollaboration in moving forward. Journal of Virtual Exchange, 1, 1–23.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.14705/rpnet.2018.jve.1"
+        }
       ],
-      "prereqs": ["cmc-modes"],
-      "related": ["study-abroad-outcomes", "technology-mediated-tblt", "l2-pragmatics-and-pragmatic-failure", "online-blended-language-teaching"],
-      "hawaii": "An early landmark was a 1996 volume edited by Mark Warschauer, Telecollaboration in Foreign Language Learning, the proceedings of a symposium in Hawaiʻi published by the University of Hawaiʻi. Key studies cited here appeared in Language Learning & Technology, launched through the university's National Foreign Language Resource Center.",
-      "confidence": "medium"
+      "prereqs": [
+        "cmc-modes"
+      ],
+      "related": [
+        "study-abroad-outcomes",
+        "technology-mediated-tblt",
+        "l2-pragmatics-and-pragmatic-failure",
+        "online-blended-language-teaching"
+      ],
+      "hawaii": "An early landmark was Telecollaboration in Foreign Language Learning (1996), a volume edited by Mark Warschauer and published at the University of Hawaiʻi. Two studies cited here appeared in Language Learning & Technology, which the university's National Foreign Language Resource Center publishes.",
+      "confidence": "high"
     },
     {
       "id": "corpus-basics",
       "strand": "technology",
       "title": "Corpora, Concordances, Frequency and Collocation",
-      "aka": ["corpus linguistics"],
+      "aka": [
+        "corpus linguistics"
+      ],
       "tier": "core",
       "order": 10,
       "gist": "A corpus is a large, carefully chosen collection of real language that can be searched to show how words are actually used.",
@@ -193,32 +338,67 @@
         }
       ],
       "terms": [
-        { "term": "concordance", "def": "A display of every occurrence of a search word in a corpus, each shown with the words around it, usually centered in a column." },
-        { "term": "collocation", "def": "The tendency of certain words to occur together more often than chance would predict, as in 'heavy rain' or 'make a decision.'" },
-        { "term": "register", "def": "A variety of language tied to a situation of use, such as conversation, news writing or academic prose." }
+        {
+          "term": "concordance",
+          "def": "A display of every occurrence of a search word in a corpus, each shown with the words around it, usually centered in a column."
+        },
+        {
+          "term": "collocation",
+          "def": "The tendency of certain words to occur together more often than chance would predict, as in 'heavy rain' or 'make a decision.'"
+        },
+        {
+          "term": "register",
+          "def": "A variety of language tied to a situation of use, such as conversation, news writing or academic prose."
+        }
       ],
-      "people": ["John Sinclair", "Mark Davies", "Douglas Biber"],
+      "people": [
+        "John Sinclair",
+        "Mark Davies",
+        "Douglas Biber"
+      ],
       "sources": [
-        { "cite": "Sinclair, J. (1991). Corpus, concordance, collocation. Oxford University Press.", "year": 1991, "kind": "book" },
-        { "cite": "Biber, D., Conrad, S., & Reppen, R. (1998). Corpus linguistics: Investigating language structure and use. Cambridge University Press.", "year": 1998, "kind": "book" },
-        { "cite": "McEnery, T., & Hardie, A. (2012). Corpus linguistics: Method, theory and practice. Cambridge University Press.", "year": 2012, "kind": "book" }
+        {
+          "cite": "Sinclair, J. (1991). Corpus, concordance, collocation. Oxford University Press.",
+          "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Biber, D., Conrad, S., & Reppen, R. (1998). Corpus linguistics: Investigating language structure and use. Cambridge University Press.",
+          "year": 1998,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511804489"
+        },
+        {
+          "cite": "McEnery, T., & Hardie, A. (2012). Corpus linguistics: Method, theory and practice. Cambridge University Press.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/cbo9780511981395"
+        }
       ],
       "prereqs": [],
-      "related": ["data-driven-learning", "formulaic-language-and-collocation", "word-frequency-and-lexical-coverage", "usage-based-approaches"],
+      "related": [
+        "data-driven-learning",
+        "formulaic-language-and-collocation",
+        "word-frequency-and-lexical-coverage",
+        "usage-based-approaches"
+      ],
       "confidence": "high"
     },
     {
       "id": "data-driven-learning",
       "strand": "technology",
       "title": "Data-Driven Learning",
-      "aka": ["DDL", "classroom concordancing"],
+      "aka": [
+        "DDL",
+        "classroom concordancing"
+      ],
       "tier": "core",
       "order": 11,
       "gist": "In data-driven learning, students study real examples from a corpus and work out the patterns themselves, with the teacher as guide.",
       "explain": [
         "Data-driven learning (DDL) brings corpus tools into the classroom. Tim Johns, who named the approach, wanted to cut out the middleman. Learners do not receive a rule from a teacher or textbook. They examine concordance lines (rows of real examples with the search word lined up in the middle) and find the regularities for themselves. His slogan was that every student can be a Sherlock Holmes. The teacher sets up the puzzle and helps with the reasoning.",
         "DDL can be hands-on, with students running their own searches, or paper-based, with the teacher printing a selected set of lines. The second is the gentler start. The reasoning draws on familiar ideas: learners notice forms better when they discover them, many encounters with a word in context build knowledge of how it behaves, and the detective work builds independence.",
-        "The evidence is encouraging. A meta-analysis by Alex Boulton and Tom Cobb pooled dozens of studies and found large average gains, both from before to after and against comparison groups, with especially good results for vocabulary and phrase-level patterns. The cautions matter as well. Most studies involve university students at intermediate level or above, raw concordance lines can overwhelm beginners, and learners need training to read them. DDL is a strong supplement, not a full method."
+        "The evidence is encouraging. A meta-analysis by Alex Boulton and Tom Cobb pooled dozens of studies and found large average gains, both from before to after and against comparison groups, across areas including vocabulary and lexicogrammar. The cautions matter as well. Most studies involve university students, often at intermediate level or above, raw concordance lines can overwhelm beginners, and learners need training to read them. DDL is a strong supplement, not a full method."
       ],
       "example": "A writing teacher notices her students confuse 'depend on' and 'depend of.' She does not correct them. She hands out twenty lines from a corpus, each with 'depend' in the middle, and asks what word follows it. Within minutes the students see 'on' or 'upon' every time, and one spots that 'depending on' often opens a sentence. They then search their own essays for the verb and fix what they find.",
       "whyItMatters": "DDL is a concrete case of a principle the field returns to again and again: learners remember what they work out. It also gives students a lifelong tool. Someone who can check a corpus does not need a teacher on hand to settle every question of usage.",
@@ -234,25 +414,62 @@
         }
       ],
       "terms": [
-        { "term": "data-driven learning", "def": "An approach in which learners examine corpus examples directly and work out patterns of use for themselves." },
-        { "term": "concordance line", "def": "One row of a concordance: a single real example with the search word centered and its context on either side." },
-        { "term": "inductive learning", "def": "Working from examples to a generalization, as opposed to starting from a stated rule and applying it." }
+        {
+          "term": "data-driven learning",
+          "def": "An approach in which learners examine corpus examples directly and work out patterns of use for themselves."
+        },
+        {
+          "term": "concordance line",
+          "def": "One row of a concordance: a single real example with the search word centered and its context on either side."
+        },
+        {
+          "term": "inductive learning",
+          "def": "Working from examples to a generalization, as opposed to starting from a stated rule and applying it."
+        }
       ],
-      "people": ["Tim Johns", "Alex Boulton", "Tom Cobb"],
+      "people": [
+        "Tim Johns",
+        "Alex Boulton",
+        "Tom Cobb"
+      ],
       "sources": [
-        { "cite": "Johns, T. (1991). Should you be persuaded: Two samples of data-driven learning materials. In T. Johns & P. King (Eds.), Classroom concordancing (English Language Research Journal 4, pp. 1–16). University of Birmingham.", "year": 1991, "kind": "chapter" },
-        { "cite": "Boulton, A., & Cobb, T. (2017). Corpus use in language learning: A meta-analysis. Language Learning, 67(2), 348–393.", "year": 2017, "kind": "article" },
-        { "cite": "Boulton, A. (2010). Data-driven learning: Taking the computer out of the equation. Language Learning, 60(3), 534–572.", "year": 2010, "kind": "article" }
+        {
+          "cite": "Johns, T. (1991). Should you be persuaded: Two samples of data-driven learning materials. In T. Johns & P. King (Eds.), Classroom concordancing (English Language Research Journal 4). University of Birmingham.",
+          "year": 1991,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Boulton, A., & Cobb, T. (2017). Corpus use in language learning: A meta-analysis. Language Learning, 67(2), 348–393.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/lang.12224"
+        },
+        {
+          "cite": "Boulton, A. (2010). Data-driven learning: Taking the computer out of the equation. Language Learning, 60(3), 534–572.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-9922.2010.00566.x"
+        }
       ],
-      "prereqs": ["corpus-basics"],
-      "related": ["explicit-grammar-instruction", "noticing-hypothesis", "learner-autonomy-self-regulation", "vocabulary-instruction"],
-      "confidence": "medium"
+      "prereqs": [
+        "corpus-basics"
+      ],
+      "related": [
+        "explicit-grammar-instruction",
+        "noticing-hypothesis",
+        "learner-autonomy-self-regulation",
+        "vocabulary-instruction"
+      ],
+      "confidence": "high"
     },
     {
       "id": "mobile-assisted-language-learning",
       "strand": "technology",
       "title": "Mobile-Assisted Language Learning",
-      "aka": ["MALL", "mobile learning"],
+      "aka": [
+        "MALL",
+        "mobile learning"
+      ],
       "tier": "core",
       "order": 13,
       "gist": "Phones make short, frequent, anywhere practice possible, but learners use them less and more shallowly than designers expect unless mobile work is built into a course.",
@@ -275,19 +492,53 @@
         }
       ],
       "terms": [
-        { "term": "MALL", "def": "Mobile-assisted language learning: language learning supported by phones, tablets and other portable devices." },
-        { "term": "microlearning", "def": "Study broken into very short sessions, often a few minutes each, that fit into gaps in the day." },
-        { "term": "learner training", "def": "Teaching students how and why to use a tool for learning, not just how to operate it." }
+        {
+          "term": "MALL",
+          "def": "Mobile-assisted language learning: language learning supported by phones, tablets and other portable devices."
+        },
+        {
+          "term": "microlearning",
+          "def": "Study broken into very short sessions, often a few minutes each, that fit into gaps in the day."
+        },
+        {
+          "term": "learner training",
+          "def": "Teaching students how and why to use a tool for learning, not just how to operate it."
+        }
       ],
-      "people": ["Agnes Kukulska-Hulme", "Glenn Stockwell", "Jack Burston"],
+      "people": [
+        "Agnes Kukulska-Hulme",
+        "Glenn Stockwell",
+        "Jack Burston"
+      ],
       "sources": [
-        { "cite": "Kukulska-Hulme, A., & Shield, L. (2008). An overview of mobile assisted language learning: From content delivery to supported collaboration and interaction. ReCALL, 20(3), 271–289.", "year": 2008, "kind": "article" },
-        { "cite": "Stockwell, G. (2010). Using mobile phones for vocabulary activities: Examining the effect of the platform. Language Learning & Technology, 14(2), 95–110.", "year": 2010, "kind": "article" },
-        { "cite": "Burston, J. (2015). Twenty years of MALL project implementation: A meta-analysis of learning outcomes. ReCALL, 27(1), 4–20.", "year": 2015, "kind": "article" }
+        {
+          "cite": "Kukulska-Hulme, A., & Shield, L. (2008). An overview of mobile assisted language learning: From content delivery to supported collaboration and interaction. ReCALL, 20(3), 271–289.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0958344008000335"
+        },
+        {
+          "cite": "Stockwell, G. (2010). Using mobile phones for vocabulary activities: Examining the effect of platform. Language Learning & Technology, 14(2), 95–110.",
+          "year": 2010,
+          "kind": "article"
+        },
+        {
+          "cite": "Burston, J. (2015). Twenty years of MALL project implementation: A meta-analysis of learning outcomes. ReCALL, 27(1), 4–20.",
+          "year": 2015,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/s0958344014000159"
+        }
       ],
-      "prereqs": ["call-history-phases"],
-      "related": ["language-learning-apps", "spaced-repetition-systems", "learner-autonomy-self-regulation", "digital-wilds-extramural-learning"],
-      "confidence": "medium"
+      "prereqs": [
+        "call-history-phases"
+      ],
+      "related": [
+        "language-learning-apps",
+        "spaced-repetition-systems",
+        "learner-autonomy-self-regulation",
+        "digital-wilds-extramural-learning"
+      ],
+      "confidence": "high"
     }
   ],
   "items": [
@@ -298,7 +549,11 @@
       "difficulty": 2,
       "prompt": "A vendor tells your department that their new app is 'the future of language learning.' Using the history of CALL, what would you want to know before being impressed?",
       "answer": "What the app actually has learners do, and what view of learning that reflects. If it is mostly right-or-wrong drills, it is behaviorist CALL in new packaging. New hardware does not mean new pedagogy, and the older phases never went away.",
-      "points": ["Each phase followed a theory of learning, not a machine", "Ask what learners do: repeat, communicate, or take part in something real", "The phases overlap, so a new app can be an old drill"]
+      "points": [
+        "Each phase followed a theory of learning as much as a technology",
+        "Ask what learners do: repeat, communicate, or take part in something real",
+        "The phases overlap, so a new app can be an old drill"
+      ]
     },
     {
       "id": "call-history-phases--2",
@@ -307,9 +562,18 @@
       "difficulty": 1,
       "prompt": "Match each activity to the phase of CALL it best represents.",
       "pairs": [
-        ["Typing verb forms and getting 'correct' or 'try again'", "Behaviorist CALL"],
-        ["Partners talking through choices in a simulation", "Communicative CALL"],
-        ["Building a web project with a partner class abroad", "Integrative CALL"]
+        [
+          "Typing verb forms and getting 'correct' or 'try again'",
+          "Behaviorist CALL"
+        ],
+        [
+          "Partners talking through choices in a simulation",
+          "Communicative CALL"
+        ],
+        [
+          "Building a web project with a partner class abroad",
+          "Integrative CALL"
+        ]
       ],
       "why": "The phases differ in what the computer is for: a drill partner, a prompt for using language, or a gateway to real texts and people."
     },
@@ -344,7 +608,10 @@
       "type": "cloze",
       "difficulty": 2,
       "prompt": "Stephen Bax called the stage at which technology is so embedded in everyday teaching that nobody remarks on it ___.",
-      "answers": ["normalization", "normalisation"],
+      "answers": [
+        "normalization",
+        "normalisation"
+      ],
       "why": "Normalization was Bax's proposed goal for CALL: technology that is used as naturally as a book, and so stops being the point of the lesson."
     },
     {
@@ -354,7 +621,12 @@
       "difficulty": 2,
       "prompt": "A colleague wants the department to adopt a vocabulary game because students play it for hours. What would Chapelle's framework ask before agreeing?",
       "answer": "Whether the game has language learning potential, meaning it gets students to attend to language they do not yet control. Then whether it fits these learners, keeps a focus on meaning, resembles language use they care about, has good wider effects, and is practical to run. Time on task alone is not evidence of learning.",
-      "points": ["Engagement is not the same as learning", "Language learning potential comes first", "Fit is judged for these learners and this setting", "Look for evidence of what learners actually do and learn"]
+      "points": [
+        "Engagement is not the same as learning",
+        "Language learning potential comes first",
+        "Fit is judged for these learners and this setting",
+        "Look for evidence of what learners actually do and learn"
+      ]
     },
     {
       "id": "call-evaluation-criteria--2",
@@ -363,10 +635,22 @@
       "difficulty": 2,
       "prompt": "Match each evaluation question to the criterion it belongs to.",
       "pairs": [
-        ["Does it suit the level of these particular students?", "Learner fit"],
-        ["Is attention mainly on getting a message across?", "Meaning focus"],
-        ["Does it resemble language use outside the classroom?", "Authenticity"],
-        ["Do we have the machines, time and support to run it?", "Practicality"]
+        [
+          "Does it suit the level of these particular students?",
+          "Learner fit"
+        ],
+        [
+          "Is attention mainly on getting a message across?",
+          "Meaning focus"
+        ],
+        [
+          "Does it resemble language use outside the classroom?",
+          "Authenticity"
+        ],
+        [
+          "Do we have the machines, time and support to run it?",
+          "Practicality"
+        ]
       ],
       "why": "Each criterion asks a different question about the same task. Learner fit and authenticity are the easiest to confuse: one is about the learners' level and traits, the other about the link to real-world language use."
     },
@@ -402,7 +686,12 @@
       "difficulty": 2,
       "prompt": "A shy student worries that the written discussion board in her Korean class is 'not real practice.' Based on research on computer-mediated communication, what would you tell her?",
       "answer": "It is real practice of a different kind. Studies of written online discussion found more even participation, with quiet students contributing far more, and often more complex language, because there is time to plan and a record to reread. It complements speaking practice; it does not replace it.",
-      "points": ["Written online discussion tends to even out participation", "Time to plan supports more complex language", "The transcript lets learners reread and notice", "It complements speaking practice and does not replace it"]
+      "points": [
+        "Written online discussion tends to even out participation",
+        "Time to plan supports more complex language",
+        "The transcript lets learners reread and notice",
+        "It complements speaking practice and does not replace it"
+      ]
     },
     {
       "id": "cmc-modes--2",
@@ -411,10 +700,22 @@
       "difficulty": 1,
       "prompt": "Match each tool to its mode of computer-mediated communication.",
       "pairs": [
-        ["Email to an exchange partner", "Asynchronous text"],
-        ["Live typed chat during class", "Synchronous text"],
-        ["A video call with a tutor", "Synchronous video"],
-        ["A recorded voice message", "Asynchronous audio"]
+        [
+          "Email to an exchange partner",
+          "Asynchronous text"
+        ],
+        [
+          "Live typed chat during class",
+          "Synchronous text"
+        ],
+        [
+          "A video call with a tutor",
+          "Synchronous video"
+        ],
+        [
+          "A recorded voice message",
+          "Asynchronous audio"
+        ]
       ],
       "why": "Two questions sort every tool: are people present at the same time, and is the channel text, audio or video? The answers decide how much planning time and real-time pressure a learner gets."
     },
@@ -449,7 +750,9 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "Communication in which messages are read and answered later, as in email or a forum, is called ___ CMC.",
-      "answers": ["asynchronous"],
+      "answers": [
+        "asynchronous"
+      ],
       "why": "Asynchronous means not at the same time. Its opposite, synchronous CMC, has everyone present at once, as in a live chat or video call."
     },
     {
@@ -459,7 +762,11 @@
       "difficulty": 2,
       "prompt": "A dean proposes replacing a planned semester-long virtual exchange with a single video call between the two classes, since 'the point is contact.' What does the research say about that reasoning?",
       "answer": "Contact alone does not build understanding and can confirm stereotypes. Virtual exchange works because it is sustained, built on tasks that require real collaboration, and guided by teachers who help students interpret misunderstandings. A single call offers none of that.",
-      "points": ["Contact alone can reinforce stereotypes", "Exchanges need sustained, structured tasks", "Teacher mediation turns misunderstandings into learning"]
+      "points": [
+        "Contact alone can reinforce stereotypes",
+        "Exchanges need sustained, structured tasks",
+        "Teacher mediation turns misunderstandings into learning"
+      ]
     },
     {
       "id": "telecollaboration-virtual-exchange--2",
@@ -492,7 +799,11 @@
       "type": "order",
       "difficulty": 2,
       "prompt": "Put this common virtual exchange task sequence in order, from first to last.",
-      "sequence": ["Getting acquainted and exchanging information", "Comparing and analyzing the two cultures' practices", "Collaborating to produce something jointly"],
+      "sequence": [
+        "Getting acquainted and exchanging information",
+        "Comparing and analyzing the two cultures' practices",
+        "Collaborating to produce something jointly"
+      ],
       "why": "The sequence builds trust before it asks for analysis, and analysis before the hardest step, which is negotiating a shared product with partners who work differently."
     },
     {
@@ -502,7 +813,11 @@
       "difficulty": 2,
       "prompt": "A student asks whether 'do a mistake' or 'make a mistake' is right, and why. How could a corpus answer, and what concept is at work?",
       "answer": "Search a corpus for 'mistake' and look at the verbs beside it in the concordance lines: 'make' appears again and again and 'do' almost never. The concept is collocation. No grammar rule decides it; these words simply keep company in real use.",
-      "points": ["A concordance shows the word in many real contexts", "Collocation: words that habitually occur together", "The answer comes from evidence of use, not a rule or a hunch"]
+      "points": [
+        "A concordance shows the word in many real contexts",
+        "Collocation: words that habitually occur together",
+        "The answer comes from evidence of use, not a rule or a hunch"
+      ]
     },
     {
       "id": "corpus-basics--2",
@@ -511,10 +826,22 @@
       "difficulty": 1,
       "prompt": "Match each description to the corpus term.",
       "pairs": [
-        ["A principled collection of real texts", "Corpus"],
-        ["Every instance of a word shown in its context", "Concordance"],
-        ["Words ranked by how often they occur", "Frequency list"],
-        ["Words that habitually occur together", "Collocation"]
+        [
+          "A principled collection of real texts",
+          "Corpus"
+        ],
+        [
+          "Every instance of a word shown in its context",
+          "Concordance"
+        ],
+        [
+          "Words ranked by how often they occur",
+          "Frequency list"
+        ],
+        [
+          "Words that habitually occur together",
+          "Collocation"
+        ]
       ],
       "why": "The corpus is the collection. The other three are things you get from searching it: a ranking, a display of examples, and a pattern of words that keep company."
     },
@@ -549,7 +876,11 @@
       "type": "cloze",
       "difficulty": 1,
       "prompt": "A display that lines up every occurrence of a search word with its surrounding context is called a ___.",
-      "answers": ["concordance", "KWIC concordance", "concordance display"],
+      "answers": [
+        "concordance",
+        "KWIC concordance",
+        "concordance display"
+      ],
       "why": "A concordance puts many real examples of one word in a column so that patterns in what comes before and after it stand out."
     },
     {
@@ -558,8 +889,13 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "A teacher says, 'Why make students dig through examples when I can tell them the rule in ten seconds?' Give the case for data-driven learning, and one honest limit.",
-      "answer": "Learners who discover a pattern in real examples are more likely to notice and remember it, they see how the word actually behaves in context, and they gain a tool for answering their own questions later. Meta-analysis shows large average gains. The limit: it takes time and training, raw lines can overwhelm lower-level learners, and most evidence comes from intermediate and advanced university students.",
-      "points": ["Discovery supports noticing and memory", "Learners see real usage and gain independence", "Research shows solid gains, especially for vocabulary and phrases", "Needs guidance and training; evidence is thinner for beginners"]
+      "answer": "Learners who discover a pattern in real examples are more likely to notice and remember it, they see real usage, and they gain a tool for answering their own questions later. Meta-analysis shows large average gains. The limit: it takes time and training, raw lines can overwhelm lower-level learners, and most evidence comes from university students.",
+      "points": [
+        "Discovery supports noticing and memory",
+        "Learners see real usage and gain independence",
+        "Research shows large average gains, including for vocabulary and phrases",
+        "Needs guidance and training; evidence is thinner for beginners"
+      ]
     },
     {
       "id": "data-driven-learning--2",
@@ -582,9 +918,9 @@
       "concept": "data-driven-learning",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Most of the research supporting data-driven learning was done with university learners at intermediate level or above.",
+      "prompt": "Most of the research supporting data-driven learning was done with university students.",
       "answer": true,
-      "why": "The overall findings are positive, but the studies lean heavily toward that population. It is tempting to read a strong meta-analysis as proof that the approach works equally for everyone, including beginners and children."
+      "why": "The overall findings are positive, but the studies lean heavily toward university learners, often at intermediate level or above. It is tempting to read a strong meta-analysis as proof that the approach works equally for everyone, including beginners and children."
     },
     {
       "id": "data-driven-learning--4",
@@ -592,7 +928,12 @@
       "type": "order",
       "difficulty": 1,
       "prompt": "Put the steps of a typical paper-based data-driven learning activity in order.",
-      "sequence": ["The teacher selects concordance lines for a target word", "Students examine the lines, looking for a pattern", "Students state the pattern in their own words", "Students apply the pattern to their own writing"],
+      "sequence": [
+        "The teacher selects concordance lines for a target word",
+        "Students examine the lines, looking for a pattern",
+        "Students state the pattern in their own words",
+        "Students apply the pattern to their own writing"
+      ],
       "why": "The teacher prepares the data, but the students do the generalizing. The rule comes out of the examples, in the learners' own words, before it is put to use."
     },
     {
@@ -602,7 +943,12 @@
       "difficulty": 2,
       "prompt": "A student tells you she plans to skip second-year Japanese and 'just use an app on the bus.' What does research on mobile-assisted language learning suggest you say?",
       "answer": "Short daily practice on a phone is valuable, especially for vocabulary, so keep the habit. But studies find that learners left to themselves use mobile tools less, and more superficially, than they expect, and most mobile activities cover a narrow slice of language. Phone practice works best tied to a course that gives it purpose and adds speaking and interaction.",
-      "points": ["Phones suit short, frequent practice", "Voluntary use is usually lower and shallower than expected", "Most mobile content is narrow, often vocabulary and quizzes", "Mobile work is most effective when integrated into a course"]
+      "points": [
+        "Phones suit short, frequent practice",
+        "Voluntary use is usually lower and shallower than expected",
+        "Most mobile content is narrow, often vocabulary and quizzes",
+        "Mobile work is most effective when integrated into a course"
+      ]
     },
     {
       "id": "mobile-assisted-language-learning--2",
@@ -635,7 +981,9 @@
       "type": "cloze",
       "difficulty": 2,
       "prompt": "Teaching students how and why to use a device for study, not just how to operate it, is called learner ___.",
-      "answers": ["training"],
+      "answers": [
+        "training"
+      ],
       "why": "Learner training is one of the most consistent recommendations in MALL research. Students know how to work their phones; what they often lack is a sense of how to study with them."
     }
   ]
