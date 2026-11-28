@@ -266,7 +266,7 @@
       "explain": [
         "Jim Cummins contrasted two pictures of the bilingual mind. In the separate underlying proficiency picture, each language sits in its own balloon, and time spent filling one is time taken from the other. In the common underlying proficiency (CUP) picture, the languages are two peaks of one iceberg. They look separate on the surface, with different sounds, words and spelling, but they share a base of concepts, literacy skills and learning strategies.",
         "The interdependence hypothesis follows. Teaching that builds academic skills in one language also builds the base for the other. A child who has learned to read, to summarize or to understand fractions in Spanish does not learn those things again in English. She needs the English words and forms for what she already knows. Cummins added conditions: transfer depends on enough exposure to the second language and motivation to learn it.",
-        "The evidence is mostly indirect but consistent. Reading ability in the first and second language is related, and reviews such as the U.S. National Literacy Panel report found that students taught partly through their home language learned to read English at least as well as those taught only in English, despite less time in it. Transfer is not uniform. Sound awareness, reading strategies and concepts carry over more readily than vocabulary and grammar do, and related languages or shared scripts make it easier."
+        "The evidence is mostly indirect but consistent. Reading ability in the first and second language is related, and reviews such as the U.S. National Literacy Panel report found that students taught partly through their home language read English modestly better than those taught only in English, despite less time in it. Transfer is not uniform. Sound awareness, decoding, comprehension skills and concepts seem to carry over, but students still learn which spelling rules do not. A different script weakens the transfer of word reading skills, though not of comprehension."
       ],
       "example": "Two thirteen-year-olds arrive from Korea with almost no English. Jiwoo reads novels and writes essays in Korean. Minjun's schooling was interrupted for years. In the first months they sound alike in English. Two years on, Jiwoo is reading her science textbook with a dictionary, because she already knows what a hypothesis is and how a textbook chapter works. Minjun is learning English and learning to do school at the same time.",
       "whyItMatters": "It is the research answer to \"shouldn't they just use English?\" Students who keep reading and studying in their first language are also building the second. It also reminds you that strong prior schooling in any language is an asset, not a detour.",
@@ -295,7 +295,7 @@
       ],
       "prereqs": ["bics-calp"],
       "related": ["crosslinguistic-influence", "translanguaging", "dual-language-education", "writing-systems-and-orthographic-depth"],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "bilingual-education-models",

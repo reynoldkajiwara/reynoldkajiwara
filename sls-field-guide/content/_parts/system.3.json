@@ -364,10 +364,10 @@
       "explain": [
         "Languages differ in patterned, not random, ways. One classic measure is basic word order. English is subject-verb-object (The dog bit the man). Japanese and Korean are subject-object-verb. Hawaiian, like Welsh and Tagalog, puts the verb first. Subject-object-verb and subject-verb-object are by far the most common orders across the world's languages; verb-first languages are less common, and object-first ones are rare.",
         "Joseph Greenberg noticed that such choices travel together. Languages with the verb last tend to use postpositions (Japanese Tōkyō ni, 'to Tokyo') rather than prepositions, and to put a possessor before the noun. A second measure is morphology. Isolating languages such as Mandarin and Vietnamese use mostly unchanging words. Agglutinative languages such as Turkish, Japanese and Korean stack separable endings. Fusional languages such as Spanish and Russian pack several meanings into one ending: the -ó of habló marks person, number and past tense at once.",
-        "Typology gives teachers a map of likely difficulty. Some patterns are marked, meaning rarer across languages, and Fred Eckman proposed that features which differ from the first language and are also more marked are the hardest to learn. Typology describes tendencies, not laws: most generalizations have exceptions, and what learners find hard also depends on frequency, salience and teaching."
+        "Typology gives teachers a map of likely difficulty. Some patterns are marked, meaning rarer across languages, and Fred Eckman proposed that features which differ from the first language and are also more marked will be difficult, and the more marked, the harder. Typology describes tendencies, not laws: most generalizations have exceptions, and what learners find hard also depends on frequency, salience and teaching."
       ],
-      "example": "Take The teacher gave the book to the student. English: subject, verb, object. Japanese: Sensei ga gakusei ni hon o ataeta, literally 'teacher student-to book gave', with the verb last and a particle after each noun. Hawaiian starts with the verb, usually after a small marker of tense or aspect, and the subject follows it. A Japanese speaker learning English must move the verb forward and swap particles for prepositions; an English speaker learning Hawaiian must put the verb first.",
-      "whyItMatters": "Typology explains why the same course feels so different to students from different language backgrounds, for example why a Korean speaker may find Japanese grammar familiar but Spanish verb endings daunting. It is also a core idea in the introductory linguistics courses students take.",
+      "example": "Take The teacher gave the book to the student. English: subject, verb, object. Japanese: Sensei ga gakusei ni hon o ataeta, literally 'teacher student-to book gave', with the verb last and a particle after each noun. Hawaiian starts with the verb, often after a small marker of tense or aspect, and the subject follows it. A Japanese speaker learning English must move the verb forward and swap particles for prepositions; an English speaker learning Hawaiian must put the verb first.",
+      "whyItMatters": "Typology explains why the same course feels so different to students from different language backgrounds, for example why a Korean speaker may find Japanese grammar familiar but Spanish verb endings daunting. It also shows students that what feels hard in a new language depends partly on the language they already speak.",
       "sayIt": "Languages differ, but in patterns. Once you know whether a language puts its verb first, in the middle or last, and how it builds words, you can predict a lot about what will feel strange and what will feel familiar.",
       "misconceptions": [
         {
@@ -399,7 +399,7 @@
       ],
       "sources": [
         {
-          "cite": "Greenberg, J. H. (1963). Some universals of grammar with particular reference to the order of meaningful elements. In J. H. Greenberg (Ed.), Universals of language (pp. 73–113). MIT Press.",
+          "cite": "Greenberg, J. H. (1963). Some universals of grammar with particular reference to the order of meaningful elements. In J. H. Greenberg (Ed.), Universals of language (pp. 58–90). MIT Press.",
           "year": 1963,
           "kind": "chapter"
         },
@@ -432,7 +432,7 @@
         "third-language-acquisition"
       ],
       "hawaii": "Hawaiian is a verb-first language with little inflection: tense and aspect are shown by small particles before the verb, such as ua for a completed action, rather than by endings. For English-speaking learners of ʻŌlelo Hawaiʻi, putting the verb first is a basic adjustment.",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "spoken-and-written-grammar",

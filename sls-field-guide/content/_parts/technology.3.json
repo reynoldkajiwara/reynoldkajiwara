@@ -130,16 +130,16 @@
       "gist": "Pairing words with pictures, clickable glosses and same-language captions generally helps learners pick up vocabulary and follow speech, provided the extra input does not overload them.",
       "explain": [
         "Richard Mayer's cognitive theory of multimedia learning starts from a simple idea: people process words and pictures in partly separate channels, each with limited capacity. Information presented in both, well integrated, tends to be learned better than words alone. Mayer also showed the downside: piling on redundant or decorative material can overload working memory and make learning worse.",
-        "In language learning, the idea was tested on glosses, the short explanations attached to difficult words in a text. Dorothy Chun and Jan Plass found that learners reading a German story on screen remembered words best when a gloss paired a written definition with a picture. Many later studies point the same way: glosses help, and text-plus-image glosses often help most.",
-        "Captions are the video version. Same-language captions (English audio with English text) let learners map the sounds of fast speech onto words they can see. Research reviews report generally positive effects on listening comprehension and vocabulary. The limits are real: some beginners read and stop listening, effects depend on proficiency and video difficulty, and gains in recognizing words are larger than gains in using them."
+        "In language learning, the idea was tested on glosses, the short explanations attached to difficult words in a text. Dorothy Chun and Jan Plass found that university students of German reading texts on screen remembered words best when a gloss paired a written definition with a picture, rather than with a video clip or text alone. Later studies and reviews generally agree that glosses help, and that text-plus-image glosses can help more than text alone.",
+        "Captions are the video version. Same-language captions (English audio with English text) let learners map the sounds of fast speech onto words they can see. A 2013 meta-analysis found large average benefits for both listening comprehension and vocabulary. The limits are real: some beginners find captions distracting and struggle to follow sound, image and text at once, and captions work best when the video suits the learner's level."
       ],
       "example": "An intermediate English learner watches a ten-minute cooking video three times. The first time, with no captions, she catches the gist but misses \"simmer\" and \"a pinch of\". The second time, with English captions, she sees the words as she hears them and pauses to look one up. By the third viewing, without captions, she hears \"simmer\" clearly. The captions bridged the gap between the sound and the word.",
-      "whyItMatters": "Students often ask whether watching shows counts as studying. For learning the language itself, research tends to favor captions in the language being learned, while first-language subtitles mainly help with following the story. It is an easy habit to recommend, and it guides faculty building online materials.",
+      "whyItMatters": "Students often ask whether watching shows counts as studying. For learning the language itself, research on captions in the language being learned is generally positive for both listening and vocabulary. It is an easy habit to recommend, and it guides faculty building online materials.",
       "sayIt": "Turn on captions in the language you are learning, not your own. Seeing the words while you hear them helps you catch vocabulary in fast speech. Then rewatch without them to test your ears.",
       "misconceptions": [
         {
           "myth": "Watching with captions is cheating, because you read instead of listening.",
-          "reality": "For most learners, same-language captions support listening by linking sounds to words. The risk of reading instead of listening is real for some, which is why rewatching without captions is a good second step."
+          "reality": "For most learners, same-language captions support listening by linking sounds to words. Some beginners do find captions distracting, which is why rewatching without captions is a good second step."
         },
         {
           "myth": "The more pictures, sound and animation a lesson has, the better.",
@@ -193,7 +193,7 @@
         "working-memory-l2",
         "digital-wilds-extramural-learning"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "technology-mediated-tblt",
@@ -586,7 +586,7 @@
         "Watch with captions first, then rewatch the same scene without them"
       ],
       "answer": 3,
-      "why": "Captions help link sounds to words, but some learners read instead of listening. Rewatching without captions keeps the benefit and trains the ear. First-language subtitles help with the plot but do less for the language itself."
+      "why": "Captions help link sounds to words, but some beginners lean on the text or find it distracting. Rewatching without captions keeps the benefit and trains the ear. First-language subtitles would not give her practice matching the new language's sounds to its words."
     },
     {
       "id": "multimedia-glosses-captions--3",
