@@ -5,7 +5,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 
 | Path | What it is |
 |---|---|
-| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design` |
+| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design`, `language-program-administration`, `interpreting`, `international-education`, `academic-advising-student-affairs` |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -99,3 +99,15 @@ night, and the public places where people meet a product (station, clinic, bank,
 maths are drawn as icons, abstract marks and symbols, never words. New scene changes in `kit/paper.js` (additive; older
 films do not use them): `tiles` (a grid of squares flipping), `cube` (a turning paper box), `clockWipe` (a hand sweeping
 round a point), `barnDoor` (two doors swinging open), `crumple` (the frame balled up and tossed) and `wave` (water rising).
+
+## Seventh batch: four serve-family films
+
+`language-program-administration`, `interpreting`, `international-education` and `academic-advising-student-affairs` are three
+campus and office jobs and one spoken-language job, so each has its own world: a theatre (keeping a show staffed, sold and
+running), rooms split into two colour fields with the interpreter on the seam (unlike the river town of
+`translation-localization`, there is no water and no page), air travel at the turn of the day, and a giant board game whose
+track leads to graduation. On their end titles the note sits on an opaque panel, and where a busy prop is behind it, the prop
+fades as the title comes in. New scene changes in `kit/paper.js` (appended; older films do not use them): `curtain` (stage
+drapes close and open), `split` (the frame splits at the middle and its halves slide apart), `flip` (the whole frame turns
+like a card), `zoomThrough` (a push into a point of the frame) and `hinge` (the next frame swings down like a sign).
+Cameras that eased to rest on a middle key produced still stretches, so these films use one long slow move per scene.

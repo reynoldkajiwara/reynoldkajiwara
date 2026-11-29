@@ -338,3 +338,59 @@ export function wave(M, A, B, u, seed = 2) {
   M.save(); M.clip(p); M.translate(0, (1 - e) * 60); M.drawImage(B, 0, 0); M.restore();
   M.save(); M.strokeStyle = 'rgba(255,253,245,.9)'; M.lineWidth = 8; M.stroke(p); M.restore();
 }
+
+// ───────── scene changes added for the seventh batch (A and B are finished frames, u runs 0 → 1); older films do not use them
+// curtain: two stage drapes sweep in from the sides over A, meet in the middle, then draw back to show B
+export function curtain(M, A, B, u, col = '#A8323A', colD = '#7A1F2A') {
+  const close = eio(clamp(u / .45)), open = eio(clamp((u - .55) / .45)), c = u < .5 ? close : 1 - open;
+  M.drawImage(u < .5 ? A : B, 0, 0); if (c <= 0) return;
+  const half = W / 2 + 30;
+  for (const side of [-1, 1]) {
+    const w = half * c, x0 = side < 0 ? 0 : W - w;
+    M.save(); M.beginPath(); M.rect(x0, 0, w, H); M.clip();
+    M.shadowColor = 'rgba(40,10,10,.5)'; M.shadowBlur = 40; M.fillStyle = col; M.fillRect(x0 - 40, -20, w + 80, H + 40); M.shadowColor = 'transparent';
+    const folds = 7;
+    for (let i = 0; i < folds; i++) { const fx = x0 + (i + .5) * w / folds, fw = w / folds; const gr = M.createLinearGradient(fx - fw / 2, 0, fx + fw / 2, 0); gr.addColorStop(0, 'rgba(0,0,0,.18)'); gr.addColorStop(.5, 'rgba(255,220,200,.12)'); gr.addColorStop(1, 'rgba(0,0,0,.22)'); M.fillStyle = gr; M.fillRect(fx - fw / 2, 0, fw, H); }
+    M.fillStyle = colD; M.fillRect(side < 0 ? x0 + w - 10 : x0, 0, 10, H);
+    tex0b(M, x0, w); M.restore();
+  }
+  // the valance across the top
+  M.save(); M.shadowColor = 'rgba(40,10,10,.45)'; M.shadowBlur = 20; M.shadowOffsetY = 8; M.fillStyle = colD; M.beginPath(); M.moveTo(0, 0); M.lineTo(W, 0); M.lineTo(W, 120);
+  for (let i = 8; i >= 0; i--) M.quadraticCurveTo(i * W / 8 + W / 16, 190, i * W / 8, 120); M.closePath(); M.fill(); M.restore();
+}
+function tex0b(M, x, w) { M.save(); M.globalCompositeOperation = 'multiply'; M.globalAlpha = .45; M.fillStyle = M.createPattern(FIB, 'repeat'); M.fillRect(x, 0, w, H); M.restore(); }
+// split: A is cut down the middle; its left half slides up and its right half slides down, showing B settling in behind
+export function split(M, A, B, u) {
+  const e = eio(u), off = e * (H + 80), half = W / 2;
+  M.save(); const s = lerp(1.06, 1, eo(u)); M.translate(W / 2, H / 2); M.scale(s, s); M.translate(-W / 2, -H / 2); M.drawImage(B, 0, 0); M.restore();
+  if (e >= 1) return;
+  for (const side of [-1, 1]) {
+    M.save(); M.translate(0, side * off); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 36; M.fillStyle = '#FBF5E6';
+    const x0 = side < 0 ? 0 : half; M.fillRect(x0, 0, half, H); M.shadowColor = 'transparent'; M.drawImage(A, x0, 0, half, H, x0, 0, half, H);
+    M.fillStyle = 'rgba(255,253,245,.9)'; M.fillRect(side < 0 ? half - 5 : half, 0, 5, H); M.restore();
+  }
+}
+// flip: the whole frame turns over like a card about its vertical centre line; A on the front, B on the back
+export function flip(M, A, B, u) {
+  const e = eio(u), k = Math.cos(e * Math.PI), a = Math.abs(k), src = k > 0 ? A : B, s = 1 - .14 * Math.sin(e * Math.PI);
+  M.fillStyle = '#3A2A1E'; M.fillRect(0, 0, W, H);
+  M.save(); M.translate(W / 2, H / 2); M.scale(Math.max(.003, a) * s, s); M.translate(-W / 2, -H / 2);
+  M.shadowColor = 'rgba(0,0,0,.5)'; M.shadowBlur = 50; M.fillStyle = '#FBF5E6'; M.fillRect(0, 0, W, H); M.shadowColor = 'transparent'; M.drawImage(src, 0, 0);
+  M.fillStyle = `rgba(40,25,10,${.45 * (1 - a)})`; M.fillRect(0, 0, W, H); M.restore();
+}
+// zoomThrough: the camera pushes into a point of A (an opening, a window) until it fills the frame, and B grows out of it
+export function zoomThrough(M, A, B, u, x, y, kMax = 9) {
+  const e = eio(u), k = Math.exp(Math.log(kMax) * ei(clamp(u / .7))), fa = clamp((u - .35) / .45);
+  M.save(); M.translate(x, y); M.scale(k, k); M.translate(-x, -y); M.drawImage(A, 0, 0); M.restore();
+  if (fa <= 0) return;
+  const s = lerp(.55, 1, eo(fa)), cx = lerp(x, W / 2, eo(fa)), cy = lerp(y, H / 2, eo(fa));
+  M.save(); M.globalAlpha = eio(clamp(fa * 1.6)); M.translate(cx, cy); M.scale(s, s); M.translate(-W / 2, -H / 2);
+  M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 40; M.fillStyle = '#FBF5E6'; M.fillRect(0, 0, W, H); M.shadowColor = 'transparent'; M.drawImage(B, 0, 0); M.restore();
+  void e;
+}
+// hinge: B swings down over A like a sign hung from its top-left corner, overshoots a little and settles
+export function hinge(M, A, B, u) {
+  const e = clamp(u), r = (1 - spring(e, 0, .45, 1.6)) * -1.25;
+  M.drawImage(A, 0, 0); M.fillStyle = `rgba(40,25,10,${.3 * e})`; M.fillRect(0, 0, W, H);
+  M.save(); M.translate(0, 0); M.rotate(r); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 40; M.shadowOffsetY = 14; M.fillStyle = '#FBF5E6'; M.fillRect(0, 0, W, H); M.shadowColor = 'transparent'; M.drawImage(B, 0, 0); M.restore();
+}

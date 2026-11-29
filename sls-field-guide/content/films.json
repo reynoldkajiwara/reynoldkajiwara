@@ -152,5 +152,49 @@
     "src": "films/ux-research-content-design.mp4",
     "captions": "films/ux-research-content-design.vtt",
     "poster": "films/ux-research-content-design.jpg"
+  },
+  {
+    "id": "language-program-administration",
+    "kind": "pathway",
+    "ref": "language-program-administration",
+    "title": "Language program administration",
+    "seconds": 47,
+    "look": "cut-paper short",
+    "src": "films/language-program-administration.mp4",
+    "captions": "films/language-program-administration.vtt",
+    "poster": "films/language-program-administration.jpg"
+  },
+  {
+    "id": "interpreting",
+    "kind": "pathway",
+    "ref": "interpreting",
+    "title": "Interpreting in courts, hospitals and communities",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/interpreting.mp4",
+    "captions": "films/interpreting.vtt",
+    "poster": "films/interpreting.jpg"
+  },
+  {
+    "id": "international-education",
+    "kind": "pathway",
+    "ref": "international-education",
+    "title": "International education and study abroad",
+    "seconds": 47,
+    "look": "cut-paper short",
+    "src": "films/international-education.mp4",
+    "captions": "films/international-education.vtt",
+    "poster": "films/international-education.jpg"
+  },
+  {
+    "id": "academic-advising-student-affairs",
+    "kind": "pathway",
+    "ref": "academic-advising-student-affairs",
+    "title": "Academic advising and student affairs",
+    "seconds": 45,
+    "look": "cut-paper short",
+    "src": "films/academic-advising-student-affairs.mp4",
+    "captions": "films/academic-advising-student-affairs.vtt",
+    "poster": "films/academic-advising-student-affairs.jpg"
   }
 ]
