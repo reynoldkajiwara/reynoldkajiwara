@@ -14,7 +14,7 @@ import { layer, makeCanvas, smear } from './camera.js';
 let W = 1080, H = 1920, FY = 1480;
 export let g = null;           // the context being drawn into (scenes render offscreen for transitions)
 export let BOIL = 0;           // changes 12 times a second: cut shapes shift a hair, like stop motion
-export const QA = { boxes: [], cap: null };
+export const QA = { boxes: [], cap: null, labels: [] };
 let FIB = null, GRAIN = null, PATS = new Map();
 
 // ───────── textures (made once, seeded, so every render is identical)
@@ -55,7 +55,7 @@ function grainTexture(N = 256, seed = 7) {
 }
 export function init(w, h, fy) { W = w; H = h; FY = fy; FIB = fibreTexture(); GRAIN = grainTexture(); }
 export function use(ctx) { g = ctx; }
-export function frameStart(t) { BOIL = Math.floor(t * 12); QA.boxes = []; QA.cap = null; }
+export function frameStart(t) { BOIL = Math.floor(t * 12); QA.boxes = []; QA.cap = null; QA.labels = []; }
 const pat = (src) => { let m = PATS.get(g); if (!m) { m = new Map(); PATS.set(g, m); } if (!m.has(src)) m.set(src, g.createPattern(src, 'repeat')); return m.get(src); };
 export const jit = (k, a = 1) => (h1(k * 13.1 + BOIL * 7.7) - .5) * a;
 
@@ -82,7 +82,8 @@ export function ground(cam, col, depth = 1, a = .55) {
 // a flat band (wall, floor) with texture
 export function band(x, y, w, h, col, a = .45) { g.fillStyle = col; g.fillRect(x, y, w, h); tex(x, y, w, h, a); }
 export function label(text, x, y, size, col = '#2B2238', rot = 0, s = 1, weight = 800, font = 'Fraunces') {
-  if (s <= .001) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.font = `${weight} ${size}px ${font}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(text, 0, 0); g.restore();
+  if (s <= .001) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.font = `${weight} ${size}px ${font}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(text, 0, 0);
+  const m = g.getTransform(); QA.labels.push({ text, x: m.e, y: m.f, h: size * Math.hypot(m.b, m.d), a: g.globalAlpha }); g.restore();
 }
 // a paper tag with a word on it (width from the text)
 export function tag(text, x, y, size, bg, ink = '#2B2238', rot = 0, s = 1, k = 0) {
@@ -207,4 +208,69 @@ export function child(x, y, s, skin, top, k = 0, t = 0, look = 0) {
   g.fillStyle = '#1E1626'; g.beginPath(); g.arc(-18 + look * 8, -276, 6.5, 0, 6.3); g.arc(18 + look * 8, -276, 6.5, 0, 6.3); g.fill();
   g.strokeStyle = '#5A1E2A'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.arc(look * 6, -252, 12, .25, Math.PI - .25); g.stroke();
   g.restore();
+}
+
+// ───────── scene changes added for the fifth batch (A and B are finished frames, u runs 0 → 1)
+// blinds: the frame is cut into n paper strips that flip over one after another (top to bottom, or left to right); each strip
+// shows A on its front and B on its back, with the turning strip shaded as it goes edge-on
+export function blinds(M, A, B, u, n = 8, vertical = false) {
+  const L = vertical ? W : H, sw = L / n;
+  M.fillStyle = '#3A2A1E'; M.fillRect(0, 0, W, H);
+  for (let i = 0; i < n; i++) {
+    const v = eio(clamp(u * 1.6 - i / n * .6)), ang = v * Math.PI, k = Math.cos(ang), front = k > 0, src = front ? A : B, a = Math.abs(k);
+    const o = i * sw; M.save();
+    if (vertical) { M.translate(o + sw / 2, 0); M.scale(Math.max(.002, a), 1); M.drawImage(src, o, 0, sw + 1, H, -sw / 2, 0, sw + 1, H); }
+    else { M.translate(0, o + sw / 2); M.scale(1, Math.max(.002, a)); M.drawImage(src, 0, o, W, sw + 1, 0, -sw / 2, W, sw + 1); }
+    M.restore();
+    if (a < .98) { M.fillStyle = `rgba(40,25,10,${.4 * (1 - a)})`; if (vertical) M.fillRect(o + sw / 2 - a * sw / 2, 0, a * sw, H); else M.fillRect(0, o + sw / 2 - a * sw / 2, W, a * sw); }
+  }
+}
+// strips: A is snipped into n vertical strips that drop away one by one (each with a small spin), B is underneath
+export function strips(M, A, B, u, n = 7, seed = 3) {
+  M.drawImage(B, 0, 0); const sw = W / n;
+  for (let i = 0; i < n; i++) {
+    const d = h1(i * 3.7 + seed) * .35, v = clamp((u - d) / (1 - .35)), f = v * v;
+    if (f >= 1) continue;
+    M.save(); M.translate(i * sw + sw / 2, H / 2 + f * H * 1.25); M.rotate((h1(i + seed * 5) - .5) * .5 * f);
+    M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 24 * Math.min(1, f * 8); M.shadowOffsetY = 10; M.fillStyle = '#FBF5E6'; M.fillRect(-sw / 2, -H / 2, sw + 1, H); M.shadowColor = 'transparent';
+    M.drawImage(A, i * sw, 0, sw + 1, H, -sw / 2, -H / 2, sw + 1, H); M.restore();
+  }
+}
+// roll: A rolls up from the bottom like a paper blind; B is revealed below the roll, which carries a lit cylinder edge
+export function roll(M, A, B, u) {
+  const e = eio(u), y = lerp(H + 40, -140, e), R = lerp(26, 70, e);
+  M.drawImage(B, 0, 0); if (e >= 1) return;
+  M.save(); M.beginPath(); M.rect(0, 0, W, Math.max(0, y)); M.clip(); M.drawImage(A, 0, 0); M.restore();
+  const sh = M.createLinearGradient(0, y, 0, y + 90); sh.addColorStop(0, 'rgba(40,25,10,.35)'); sh.addColorStop(1, 'rgba(40,25,10,0)'); M.fillStyle = sh; M.fillRect(0, y, W, 90);
+  const cg = M.createLinearGradient(0, y - R, 0, y + R); cg.addColorStop(0, '#D9CBAA'); cg.addColorStop(.35, '#FFFDF4'); cg.addColorStop(.75, '#E9DDC0'); cg.addColorStop(1, '#BFAE8C');
+  M.save(); M.shadowColor = 'rgba(40,25,10,.4)'; M.shadowBlur = 20; M.shadowOffsetY = 8; M.fillStyle = cg; M.fillRect(-10, y - R, W + 20, R * 2); M.restore();
+  M.fillStyle = 'rgba(40,25,10,.12)'; for (let k = 1; k < 4; k++) M.fillRect(0, y - R + k * R / 2, W, 2);
+}
+// shapeIris: B shows through a shape cut in A (a door, a window, a book) that grows from its place in A until it fills the frame.
+// shape(g) traces the shape's path at its size in A around (0, 0); (x, y) is where it sits on screen in A; k0 its starting scale
+export function shapeIris(M, A, B, u, shape, x, y, k0 = 1, kMax = 14) {
+  const e = eio(u), k = k0 * Math.exp(Math.log(kMax / k0) * e), cx = lerp(x, W / 2, e), cy = lerp(y, H / 2, e);
+  M.drawImage(A, 0, 0); if (e >= 1) { M.drawImage(B, 0, 0); return; }
+  const p = new Path2D(), m = new DOMMatrix().translate(cx, cy).scale(k, k); p.addPath(shape(), m);
+  M.save(); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 30; M.fillStyle = '#FBF5E6'; M.fill(p); M.restore();
+  M.save(); M.clip(p); const s = lerp(1.12, 1, eo(u)); M.translate(W / 2, H / 2); M.scale(s, s); M.translate(-W / 2, -H / 2); M.drawImage(B, 0, 0); M.restore();
+  M.save(); M.strokeStyle = 'rgba(255,253,245,.9)'; M.lineWidth = 8; M.stroke(p); M.restore();
+}
+// peel: A is peeled off diagonally from one corner (dir 1: bottom-right, -1: bottom-left); its curled back is plain paper
+export function peel(M, A, B, u, dir = 1) {
+  const n = [dir * Math.SQRT1_2, Math.SQRT1_2], o = dir > 0 ? [0, 0] : [W, 0], proj = (x, y) => (x - o[0]) * n[0] + (y - o[1]) * n[1];
+  const Lmax = proj(dir > 0 ? W : 0, H), e = eio(u), p = lerp(Lmax + 10, -Lmax * .1, e);
+  M.drawImage(B, 0, 0); if (e >= 1) return;
+  const half = (s) => { const q = [o[0] + n[0] * p, o[1] + n[1] * p], T = [-n[1], n[0]], P = new Path2D();
+    P.moveTo(q[0] + T[0] * 5000, q[1] + T[1] * 5000); P.lineTo(q[0] - T[0] * 5000, q[1] - T[1] * 5000); P.lineTo(q[0] - T[0] * 5000 + s * n[0] * 5000, q[1] - T[1] * 5000 + s * n[1] * 5000); P.lineTo(q[0] + T[0] * 5000 + s * n[0] * 5000, q[1] + T[1] * 5000 + s * n[1] * 5000); P.closePath(); return P; };
+  M.save(); M.clip(half(-1)); M.drawImage(A, 0, 0); M.restore();
+  // the flap: the peeled part of the sheet, reflected across the fold line
+  const a = n[0], b = n[1], ox = o[0], oy = o[1];
+  M.save(); M.clip(half(-1));
+  M.setTransform(1 - 2 * a * a, -2 * a * b, -2 * a * b, 1 - 2 * b * b, 2 * (p + ox * a + oy * b) * a, 2 * (p + ox * a + oy * b) * b);
+  M.beginPath(); M.rect(0, 0, W, H); M.clip(); M.clip(half(1));
+  const q = [o[0] + n[0] * p, o[1] + n[1] * p], gr = M.createLinearGradient(q[0], q[1], q[0] + n[0] * 500, q[1] + n[1] * 500);
+  gr.addColorStop(0, '#CDBD98'); gr.addColorStop(.25, '#FFFDF4'); gr.addColorStop(1, '#EFE4C8');
+  M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 30; M.fillStyle = gr; M.fillRect(-W, -H, W * 3, H * 3); M.restore();
+  M.setTransform(1, 0, 0, 1, 0, 0);
 }

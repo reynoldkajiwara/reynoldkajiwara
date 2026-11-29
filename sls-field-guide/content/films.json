@@ -64,5 +64,49 @@
     "src": "films/language-revitalization-documentation.mp4",
     "captions": "films/language-revitalization-documentation.vtt",
     "poster": "films/language-revitalization-documentation.jpg"
+  },
+  {
+    "id": "efl-career-abroad",
+    "kind": "pathway",
+    "ref": "efl-career-abroad",
+    "title": "Career English teaching abroad",
+    "seconds": 50,
+    "look": "cut-paper short",
+    "src": "films/efl-career-abroad.mp4",
+    "captions": "films/efl-career-abroad.vtt",
+    "poster": "films/efl-career-abroad.jpg"
+  },
+  {
+    "id": "k12-world-languages",
+    "kind": "pathway",
+    "ref": "k12-world-languages",
+    "title": "Teaching world languages in K-12 schools",
+    "seconds": 49,
+    "look": "cut-paper short",
+    "src": "films/k12-world-languages.mp4",
+    "captions": "films/k12-world-languages.vtt",
+    "poster": "films/k12-world-languages.jpg"
+  },
+  {
+    "id": "corporate-training",
+    "kind": "pathway",
+    "ref": "corporate-training",
+    "title": "Corporate training and intercultural communication",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/corporate-training.mp4",
+    "captions": "films/corporate-training.vtt",
+    "poster": "films/corporate-training.jpg"
+  },
+  {
+    "id": "curriculum-materials-publishing",
+    "kind": "pathway",
+    "ref": "curriculum-materials-publishing",
+    "title": "Curriculum, materials and educational publishing",
+    "seconds": 49,
+    "look": "cut-paper short",
+    "src": "films/curriculum-materials-publishing.mp4",
+    "captions": "films/curriculum-materials-publishing.vtt",
+    "poster": "films/curriculum-materials-publishing.jpg"
   }
 ]

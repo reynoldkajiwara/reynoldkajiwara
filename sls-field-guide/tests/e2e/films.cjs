@@ -31,6 +31,8 @@ function makeFilmSite(dist, films = null) {
   fs.cpSync(dist, root, { recursive: true });
   fs.mkdirSync(path.join(root, 'films'), { recursive: true });
   for (const f of fs.readdirSync(FIXTURE)) if (/\.(mp4|vtt|jpg)$/.test(f)) fs.copyFileSync(path.join(FIXTURE, f), path.join(root, 'films', f));
+  // The pathway used for the missing-files case may have a real film by now: take its files out of the copy.
+  for (const f of fs.readdirSync(path.join(root, 'films'))) if (f.startsWith(`${MISSING}.`)) fs.rmSync(path.join(root, 'films', f));
   const content = JSON.parse(fs.readFileSync(path.join(root, 'content.json'), 'utf8'));
   const list = films || JSON.parse(fs.readFileSync(path.join(FIXTURE, 'films.json'), 'utf8'));
   for (const f of list) {
