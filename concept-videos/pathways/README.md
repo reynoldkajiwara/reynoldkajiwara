@@ -5,7 +5,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 
 | Path | What it is |
 |---|---|
-| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment` |
+| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation` |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -72,3 +72,13 @@ and its color becomes the next scene's ground), `tornWipe` and `pageTurn` (for t
 Phrases of two to five words pop in, each word lights as it is spoken (timings from the offline speech check), and accent
 words take a color. They stay inside the area every Shorts, Reels and TikTok player leaves clear (y 288 to 1248, x 120
 to 888). `glow` draws white type with a dark outline. `paper` draws ink on strips of paper tape.
+
+## The paper kit (`kit/paper.js`) and the caption check (`engine/qa.mjs`)
+
+The four films after the first two are built on `kit/paper.js`: paper shapes with a stronger fibre texture, a light grain
+over the frame, near-layer fillers (plants, books, mugs, chair backs, sheets, paper children) so the bottom third is never
+empty, more scene changes (`fold`, `deal`, `scissorIris`, `slide`), and closed-form springs (`SPR.text` damping 1.0,
+`SPR.card` 0.8, `SPR.body` 0.5). Their floor sits low in the frame and captions sit in a slot above the cast (y 400).
+`person()` records each character's box on screen; from the library root, `node <this folder>/engine/qa.mjs films/<id> .1`
+steps through a film and lists any frame where the caption box meets a character. Their sound events land one frame after
+the picture event they belong to.

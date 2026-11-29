@@ -188,3 +188,23 @@ export function capRect(M, chunk, X, Y, size = 88, maxw = 740) {   // approximat
   const lines = w > maxw ? 2 : 1, ww = Math.min(w, maxw + 60), hh = lines * size * 1.16 + 10;
   return { x0: X - ww / 2, x1: X + ww / 2, y0: Y - hh / 2, y1: Y + hh / 2 };
 }
+
+// ───────── closed-form springs: position of a unit step response at time t (pure function of t, so every frame is deterministic)
+// zeta = damping ratio (1.0 no overshoot: text and captions; 0.8 cards and props; 0.5 characters), f = natural frequency in Hz
+export function spring(t, t0, zeta = .8, f = 2.4) {
+  if (t <= t0) return 0; const w = 2 * Math.PI * f, x = t - t0;
+  if (zeta >= 1) return 1 - Math.exp(-w * x) * (1 + w * x);
+  const r = Math.sqrt(1 - zeta * zeta), wd = w * r;
+  return 1 - Math.exp(-zeta * w * x) * (Math.cos(wd * x) + zeta / r * Math.sin(wd * x));
+}
+export const SPR = { text: (t, t0) => spring(t, t0, 1.0, 3.2), card: (t, t0) => spring(t, t0, .8, 2.4), body: (t, t0) => spring(t, t0, .5, 2.0) };
+
+// a small seated or standing child in simple cut paper (classroom extras), feet at (x, y); not part of the main cast
+export function child(x, y, s, skin, top, k = 0, t = 0, look = 0) {
+  const bob = Math.sin(Math.floor(t * 12) / 12 * 3 + k) * 4;
+  g.save(); g.translate(x, y + bob); g.scale(s, s);
+  blob(0, -110, 82, 110, top, 70 + k, 1); blob(0, -270, 62, 66, skin, 80 + k, 1);
+  g.fillStyle = '#1E1626'; g.beginPath(); g.arc(-18 + look * 8, -276, 6.5, 0, 6.3); g.arc(18 + look * 8, -276, 6.5, 0, 6.3); g.fill();
+  g.strokeStyle = '#5A1E2A'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.arc(look * 6, -252, 12, .25, Math.PI - .25); g.stroke();
+  g.restore();
+}
