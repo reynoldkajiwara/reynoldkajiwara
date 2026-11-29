@@ -1,9 +1,9 @@
 # Credits
 
-Ten pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
+Fourteen pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
 assessment and test development* (`language-assessment`), *Teaching English to adults in the US* (`adult-esl-us`),
 *Teaching multilingual learners in K-12 schools* (`k12-multilingual-learners`), *Hawaiian immersion and Hawaiian-medium
-teaching* (`hawaiian-immersion`) *Language revitalization and documentation* (`language-revitalization-documentation`), *Career English teaching abroad* (`efl-career-abroad`), *Teaching world languages in K-12 schools* (`k12-world-languages`), *Corporate training and intercultural communication* (`corporate-training`) and *Curriculum, materials and educational publishing* (`curriculum-materials-publishing`). Cost: nothing. No paid service, no API key, no online voice, no
+teaching* (`hawaiian-immersion`) *Language revitalization and documentation* (`language-revitalization-documentation`), *Career English teaching abroad* (`efl-career-abroad`), *Teaching world languages in K-12 schools* (`k12-world-languages`), *Corporate training and intercultural communication* (`corporate-training`), *Curriculum, materials and educational publishing* (`curriculum-materials-publishing`), *Language-learning technology* (`language-learning-technology`), *Translation and localization* (`translation-localization`), *Computational linguistics, NLP and AI language data* (`nlp-ai-language-data`) and *UX research and content design* (`ux-research-content-design`). Cost: nothing. No paid service, no API key, no online voice, no
 image or video generation.
 
 ## Tools
@@ -33,7 +33,8 @@ image or video generation.
 ## Music and sound
 
 - **Versilian Community Sample Library** (VCSL), CC0 1.0, https://github.com/sgossner/VCSL : marimba, vibraphone, bowed
-  vibraphone, glockenspiel, xylophone, harp, hand chimes. The scores (`films/*/score.py`) are written in code.
+  vibraphone, glockenspiel, xylophone, harp, hand chimes; and, in the sixth batch, mbira, shaker, woodblock, strumstick,
+  recorder, tubular bells, harpsichord, hard vibraphone, frame drum, nepal bells and triangle. The scores (`films/*/score.py`) are written in code.
 - Sound effects (whooshes, whips, pops, stamps, paper, pencil, steps, ticks): synthesized in code. No recorded effects.
 
 ## Fonts

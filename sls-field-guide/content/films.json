@@ -108,5 +108,49 @@
     "src": "films/curriculum-materials-publishing.mp4",
     "captions": "films/curriculum-materials-publishing.vtt",
     "poster": "films/curriculum-materials-publishing.jpg"
+  },
+  {
+    "id": "language-learning-technology",
+    "kind": "pathway",
+    "ref": "language-learning-technology",
+    "title": "Language-learning technology",
+    "seconds": 49,
+    "look": "cut-paper short",
+    "src": "films/language-learning-technology.mp4",
+    "captions": "films/language-learning-technology.vtt",
+    "poster": "films/language-learning-technology.jpg"
+  },
+  {
+    "id": "translation-localization",
+    "kind": "pathway",
+    "ref": "translation-localization",
+    "title": "Translation and localization",
+    "seconds": 50,
+    "look": "cut-paper short",
+    "src": "films/translation-localization.mp4",
+    "captions": "films/translation-localization.vtt",
+    "poster": "films/translation-localization.jpg"
+  },
+  {
+    "id": "nlp-ai-language-data",
+    "kind": "pathway",
+    "ref": "nlp-ai-language-data",
+    "title": "Computational linguistics, NLP and AI language data",
+    "seconds": 50,
+    "look": "cut-paper short",
+    "src": "films/nlp-ai-language-data.mp4",
+    "captions": "films/nlp-ai-language-data.vtt",
+    "poster": "films/nlp-ai-language-data.jpg"
+  },
+  {
+    "id": "ux-research-content-design",
+    "kind": "pathway",
+    "ref": "ux-research-content-design",
+    "title": "UX research and content design",
+    "seconds": 50,
+    "look": "cut-paper short",
+    "src": "films/ux-research-content-design.mp4",
+    "captions": "films/ux-research-content-design.vtt",
+    "poster": "films/ux-research-content-design.jpg"
   }
 ]

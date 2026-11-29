@@ -45,3 +45,21 @@ finished (rendered, sheet checked, `qa.mjs` and freezedetect run, files in `sls-
 - `kit/paper.js`: `label` (and so `tag`) records each on-screen word label in `QA.labels`; new scene changes `blinds`
   (horizontal or vertical), `strips`, `roll`, `shapeIris`, `peel`.
 - `engine/qa.mjs`: also reports label echoes (an on-screen label sharing a word with the caption showing) and double captions.
+
+# Progress: the sixth batch (four tech-flavoured cut-paper films)
+
+All four are finished. Order: language-learning-technology, translation-localization, nlp-ai-language-data,
+ux-research-content-design. One film at a time, each finished (one full render, sheet checked, `qa.mjs` and freezedetect run,
+files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before the next.
+Each film was fixed on stills before its single full render; none needed a second render.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| language-learning-technology | done | 49.2 s | 7.5 MB | -14.4 LUFS; qa: 0 overlaps, 0 label echoes, 0 double captions; freezedetect (0.5 s): no still stretch; world: a city day out of doors; fixed on stills: window extras clipped to their windows, picnic props moved off the mentor, a kite moved out of the caption band, the dollhouse camera lowered so a top-room character cleared the caption |
+| translation-localization | done | 50.0 s | 7.4 MB | -14.2 LUFS; qa 0/0/0; freezedetect: none; world: a river town; "ATA" said as "American Translators Association" (the voice's "A T A" was heard as "ITI"); fixed on stills: attic reframed (window lowered, lamp and shelves), boats moved back from the quay, bridge lanterns brought into frame, exam desk lowered, lock characters moved in from the edges and given a quay to stand on |
+| nlp-ai-language-data | done | 50.0 s | 7.5 MB | -14.3 LUFS; qa 0/0/0; freezedetect: none; world: a hilltop at night; "vary" reworded to "differ" (heard as "very"); fixed on stills: market table lowered so the annotator shows, jars moved onto a wall, weathervane and slate brought into frame, stream camera and stones shifted so the student stays in frame, card and tags drawn in front of the two taggers |
+| ux-research-content-design | done | 49.6 s | 7.5 MB | -14.3 LUFS; qa 0/0/0; freezedetect: none; world: station, clinic, bank, office; fixed on stills: forms moved off the bank customers' faces, clinic clock, queue display and empty frames moved out of the caption band, review table lowered so the panel shows |
+
+## Shared changes in this batch (kit/)
+
+- `kit/paper.js`: new scene changes `tiles`, `cube`, `clockWipe`, `barnDoor`, `crumple`, `wave` (appended; no existing film uses them).

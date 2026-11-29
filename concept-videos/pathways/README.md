@@ -5,7 +5,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 
 | Path | What it is |
 |---|---|
-| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing` |
+| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design` |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -90,3 +90,12 @@ time, each line and its paper strip fading in and out as one piece, the old one 
 titles are shown in silence before the first line, so no on-screen words sit beside the caption that says them, and
 `engine/qa.mjs` now also lists label echoes (an on-screen label sharing a word with the caption showing) and frames with
 more than one caption. New scene changes in `kit/paper.js`: `blinds`, `strips`, `roll`, `shapeIris`, `peel`.
+
+## Sixth batch: four tech-flavoured films
+
+`language-learning-technology`, `translation-localization`, `nlp-ai-language-data` and `ux-research-content-design` are
+neighbours in subject, so each has its own world: a bright city day out of doors, a river town and its water, a hilltop at
+night, and the public places where people meet a product (station, clinic, bank, office). Interfaces, scripts, code and
+maths are drawn as icons, abstract marks and symbols, never words. New scene changes in `kit/paper.js` (additive; older
+films do not use them): `tiles` (a grid of squares flipping), `cube` (a turning paper box), `clockWipe` (a hand sweeping
+round a point), `barnDoor` (two doors swinging open), `crumple` (the frame balled up and tossed) and `wave` (water rising).
