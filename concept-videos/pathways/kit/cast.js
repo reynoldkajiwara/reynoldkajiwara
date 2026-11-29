@@ -252,7 +252,7 @@ export function drawPerson(g, id, P, t, look = 'glow') {
   const pr = P.prop;
   if (pr && PROPS[pr.type]) {
     const hand = pr.hand === 'L' ? arms.armL.hand : pr.hand === 'both' ? [(arms.armL.hand[0] + arms.armR.hand[0]) / 2, (arms.armL.hand[1] + arms.armR.hand[1]) / 2] : arms.armR.hand;
-    g.save(); g.translate(hand[0] + (pr.dx ?? 0), hand[1] + (pr.dy ?? -30)); g.scale(pr.s ?? 1, pr.s ?? 1); PROPS[pr.type](c, pr); g.restore();
+    g.save(); g.translate(hand[0] + (pr.dx ?? 0), hand[1] + (pr.dy ?? (pr.type === 'card' ? -78 : -30))); g.scale(pr.s ?? 1, pr.s ?? 1); PROPS[pr.type](c, pr); g.restore();
     // fingers over the prop
     if (pr.hand !== 'both') { const A = pr.hand === 'L' ? arms.armL : arms.armR; fillPart(circ(A.hand[0], A.hand[1], 17), c.skin, c.skinD, A.hand[1] - 17, A.hand[1] + 17); }
     else for (const A of [arms.armL, arms.armR]) fillPart(circ(A.hand[0], A.hand[1], 17), c.skin, c.skinD, A.hand[1] - 17, A.hand[1] + 17);

@@ -295,7 +295,7 @@ function classScene(t) {
 // ───────── scene 4: what it takes to get in
 function entryCam(t) {
   const t0 = TR[2].t0;
-  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -640, 1.05], [wt('t6', 5), -40, -740, 1.55], [wt('t6', 13), 40, -640, 1.4], [VO.t7 - .5, 0, -600, 1.3]]);
+  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -640, 1.05], [wt('t6', 5), -40, -810, 1.55], [wt('t6', 13), 40, -780, 1.4], [VO.t7 - .5, 0, -600, 1.3]]);
   const zt = TR[3].t0, v = eio(seg(t, zt - .1, zt + .5));
   c = { ...c, x: lerp(c.x, 0, v), y: lerp(c.y, -560, v), z: c.z * Math.exp(Math.log(3.2) * v) };
   return handheld(c, t, .9);
@@ -454,6 +454,7 @@ function frame(t) {
 }
 function title(a, t) {
   const M2 = M; M2.save(); M2.globalAlpha = a;
+  if (POSTER) M.translate(0, 500);   // on the poster the title sits under the characters
   const sc = M2.createLinearGradient(0, 300, 0, 1250); sc.addColorStop(0, 'rgba(6,8,30,0)'); sc.addColorStop(.35, 'rgba(6,8,30,.55)'); sc.addColorStop(.75, 'rgba(6,8,30,.55)'); sc.addColorStop(1, 'rgba(6,8,30,0)'); M2.fillStyle = sc; M2.fillRect(0, 300, W, 950);
   M2.textAlign = 'center'; M2.textBaseline = 'middle';
   M2.font = '600 40px Jost'; M2.fillStyle = '#9FE3FF'; M2.fillText('PATHWAYS · TEACH', 504, 760);

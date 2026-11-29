@@ -128,15 +128,15 @@ function titleScene(t) {
   // the cast peeks up from below, one by one
   const ids = [['colleague', -300, .2], ['student', 0, 0], ['mentor', 300, .35]];
   for (const [id, x, d] of ids) { const u = settle(t, VO.a2 + .6 + d, .6); if (u <= 0) continue;
-    person(id, { x, y: 300 - 330 * u, s: .78, turn: x / -800, gaze: [0, -.2], expr: 'pleased', armR: id === 'student' ? 'wave' : 'rest', armL: id === 'mentor' ? 'wave' : 'rest', noShadow: true }, t); }
-  cut(-700, -250, 1400, 1100, 40, '#E6B98C', 30, 1.4);   // a paper hill they stand behind
+    person(id, { x, y: 300 - 420 * u, s: .78, turn: x / -800, gaze: [0, -.2], expr: 'pleased', armR: id === 'student' ? 'wave' : 'rest', armL: id === 'mentor' ? 'wave' : 'rest', noShadow: true }, t); }
+  cut(-700, -250, 1400, 1100, 40, '#E48C5E', 30, 1.4);   // a paper hill they stand behind
   return cam;
 }
 
 // ───────── scenes 3-4: the corkboard (definition → tasks and rules → items, try-outs, item analysis)
 function boardCam(t) {
-  return handheld(camAt(t, [[TR[1].t0, -60, -560, 1.25], [VO.a3 + .4, -60, -560, 1.18], [wt('a3', 6), 120, -600, 1.08], [wt('a3', 11), 140, -620, 1.06],
-    [VO.a4 - .2, 700, -620, 1.15], [wt('a4', 5), 820, -600, 1.12], [wt('a4', 7), 1000, -620, 1.08], [VO.a5 - .4, 1020, -640, 1.15]]), t, .8);
+  return handheld(camAt(t, [[TR[1].t0, -60, -500, 1.25], [VO.a3 + .4, -60, -480, 1.18], [wt('a3', 6), 120, -470, 1.08], [wt('a3', 12) + .3, 140, -470, 1.06],
+    [VO.a4 + .4, 700, -470, 1.12], [wt('a4', 5), 820, -460, 1.1], [wt('a4', 7), 1000, -470, 1.06], [VO.a5 - .4, 1020, -480, 1.12]]), t, .8);
 }
 const ITEM_H = [.62, .48, .7, .18, .55];       // illustrative item results: one item performs badly and gets flagged
 function boardScene(t) {
@@ -201,7 +201,7 @@ function ratersScene(t) {
   const same = wt('a5', 14);
   const card = (id, x, turn) => person(id, { x, y: -60, s: 1.0, turn, noShadow: true, gaze: t < same - .4 ? [-Math.sign(x) * .7, .4] : [0, 0],
     expr: states(t, [[0, 'neutral'], [wt('a5', 9), 'curious'], [same, 'pleased']]), armR: states(t, [[0, 'rest'], [same - .25, 'raise', .18]]), armL: states(t, [[0, 'rest'], [wt('a5', 9), 'think'], [same - .4, 'rest']]),
-    prop: t > same - .25 ? { type: 'card', hand: 'R', text: '4', color: C.white, ink: C.teal, font: 'Fraunces', rot: x < 0 ? -.08 : .08 } : null, squash: -.14 * Math.exp(-Math.pow((t - same) / .1, 2)) }, t);
+    prop: t > same - .25 ? { type: 'card', hand: 'R', s: 1.25, dy: -100, text: '4', color: C.white, ink: C.teal, font: 'Fraunces', rot: x < 0 ? -.08 : .08 } : null, squash: -.14 * Math.exp(-Math.pow((t - same) / .1, 2)) }, t);
   const trainIn = settle(t, wt('a5', 6) - .3, .6);
   if (trainIn > 0) { g.save(); g.translate(0, (1 - trainIn) * 300); card('mentor', -230, .35); card('colleague', 230, -.35); g.restore(); }
   cut(-560, -240, 1120, 50, 14, C.tomato, 30, 1.2); cut(-520, -195, 1040, 195, 0, '#C8452F', 31, .6);
@@ -231,8 +231,8 @@ function homeScene(t) {
   cut(-640, -300, 560, 36, 12, C.teal, 2); cut(-610, -264, 28, 264, 8, C.tealD, 3); cut(-140, -264, 28, 264, 8, C.tealD, 4);
   person('colleague', { x: -330, y: -10, s: 1, sit: 1, turn: -.3, noShadow: true, gaze: [-.3, .6], expr: states(t, [[0, 'curious'], [wt('a6', 4), 'pleased']]), armR: 'type', armL: 'type', talk: 0 }, t);
   // the laptop, playing a spoken response
-  cut(-560, -470, 210, 150, 10, C.ink, 9); g.fillStyle = C.sky; g.fillRect(-545, -455, 180, 120); cut(-600, -320, 300, 20, 6, '#8C8C9C', 10);
-  for (let i = 0; i < 4; i++) { const a = 26 * Math.abs(Math.sin(onTwos(t) * 8 + i)); g.fillStyle = C.tomato; g.fillRect(-520 + i * 34, -395 - a / 2, 18, a); }
+  cut(-650, -450, 190, 135, 10, C.ink, 9); g.fillStyle = C.sky; g.fillRect(-636, -436, 162, 105); cut(-680, -318, 250, 18, 6, '#8C8C9C', 10);
+  for (let i = 0; i < 4; i++) { const a = 26 * Math.abs(Math.sin(onTwos(t) * 8 + i)); g.fillStyle = C.tomato; g.fillRect(-615 + i * 34, -385 - a / 2, 18, a); }
   // the door: rater, item writer
   const ds = settle(t, wt('a6', 12) - .3, .6), open = eo(seg(t, wt('a6', 13), wt('a6', 13) + .6));
   if (ds > 0) {
@@ -250,7 +250,7 @@ function homeScene(t) {
   return cam;
 }
 
-// ───────── scene 7: the catch — a small field
+// ───────── scene 7: the catch, a small field
 function fieldCam(t) { return handheld(camAt(t, [[TR[4].t0, 0, -330, 1.6], [VO.a7 + .8, 0, -330, 1.25], [wt('a7', 5), 0, -380, .95], [wt('a7', 14), -40, -420, .92], [wt('a7', 17), 100, -760, 1.02], [VO.a8, 120, -800, 1.06]]), t, .8); }
 function fieldScene(t) {
   const cam = fieldCam(t);
@@ -297,7 +297,7 @@ function studyScene(t) {
     expr: states(t, [[0, 'curious'], [b2 + .3, 'pleased']]), armR: states(t, [[0, 'rest'], [b1 - .2, 'present'], [b2 + .5, 'type'], [VEND('a8') + .2, 'wave']]), armL: states(t, [[0, 'rest'], [rT - .2, 'type']]) }, t);
   cut(-430, -460, 90, 250, 30, C.teal, 5); cut(-440, -220, 200, 26, 12, C.teal, 6);
   // two books land on the desk
-  const book = (y, txt, col, t0, k) => { const s = settle(t, t0, .5); if (s <= 0) return; g.save(); g.translate(180, y - (1 - Math.min(1, s)) * 200); g.rotate((k ? .03 : -.04) + jit(k, .01)); cut(-170, -30, 340, 60, 8, col, 40 + k); label(txt, 0, 2, 38, C.white, 0, 1, 800); g.restore(); };
+  const book = (y, txt, col, t0, k) => { const s = settle(t, t0, .5); if (s <= 0) return; g.save(); g.translate(200, y - (1 - Math.min(1, s)) * 200); g.rotate((k ? .03 : -.04) + jit(k, .01)); cut(-230, -30, 460, 60, 8, col, 40 + k); label(txt, 0, 2, 38, C.white, 0, 1, 800); g.restore(); };
   book(-262, 'Language assessment', C.tomato, b1 - .1, 0); book(-322, 'Statistics', C.teal, b2 - .1, 1);
   // the laptop running R, drawing a small chart
   const ls = settle(t, rT - .3, .5);
@@ -337,6 +337,7 @@ function frame(t) {
 }
 function title(a) {
   g = M; M.save(); M.globalAlpha = a;
+  if (POSTER) M.translate(0, 500);   // on the poster the title sits under the characters
   M.fillStyle = 'rgba(244,234,213,.55)'; M.fillRect(0, 560, W, 620);
   const k = back(clamp(a * 1.2));
   for (const [txt, y, col, bg, rot] of [['Language', 760, C.tomato, C.white, -.03], ['assessment', 900, C.ink, C.mustard, .02]]) {
