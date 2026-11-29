@@ -32,6 +32,7 @@ export const SAFE = { x: 504, y: 1190, maxw: 740 };
 export function drawCaptions(g, t, CH, style = 'glow', o = {}) {
   const c = CH.find(c => t >= c.t0 && t < c.t1); if (!c) return;
   const X = o.x ?? SAFE.x, Y = o.y ?? SAFE.y, MAXW = o.maxw ?? SAFE.maxw, paper = style === 'paper';
+  const grow = o.grow || pop;   // optional easing (t, t0, d) → scale; the default overshoots a little
   const out = 1 - seg(t, c.t1 - .12, c.t1), font = paper ? 'Fraunces' : 'Jost', wt = paper ? 800 : 800;
   let size = o.size ?? (paper ? 88 : 92); g.font = `${wt} ${size}px ${font}`;
   const space = () => g.measureText(' ').width * (paper ? 1.2 : 1.5);
@@ -46,7 +47,7 @@ export function drawCaptions(g, t, CH, style = 'glow', o = {}) {
   const lh = size * 1.16, y0 = Y - (lines.length - 1) * lh / 2;
   if (paper) {     // a strip of paper tape behind each line, slightly rotated, landing with a small overshoot
     lines.forEach((L, li) => {
-      const lw = L.reduce((a, i) => a + widths[i], 0) + space() * (L.length - 1), s = pop(t, c.t0 + li * .05, .3) * out;
+      const lw = L.reduce((a, i) => a + widths[i], 0) + space() * (L.length - 1), s = grow(t, c.t0 + li * .05, .3) * out;
       if (s <= 0) return;
       g.save(); g.translate(X, y0 + li * lh); g.rotate((li % 2 ? .012 : -.016) + (c.ws[0].t * 7 % 1 - .5) * .01); g.scale(s, s);
       g.shadowColor = 'rgba(60,35,15,.3)'; g.shadowBlur = 10; g.shadowOffsetY = 5; g.fillStyle = '#FFF9EA';
@@ -59,7 +60,7 @@ export function drawCaptions(g, t, CH, style = 'glow', o = {}) {
     let x = X - lw / 2;
     for (const i of L) {
       const wd = c.ws[i], y = y0 + li * lh + (paper ? size * .05 : 0);
-      const s = pop(t, c.t0 + i * .03, .24) * (1 + .06 * Math.exp(-Math.pow((t - wd.t - .08) / .12, 2)));
+      const s = grow(t, c.t0 + i * .03, .24) * (1 + .06 * Math.exp(-Math.pow((t - wd.t - .08) / .12, 2)));
       const said = clamp((t - wd.t + .04) / .09);
       if (s > 0) {
         g.save(); g.translate(x + widths[i] / 2, y); g.scale(s, s); g.globalAlpha = clamp(s) * out; g.textAlign = 'center'; g.textBaseline = 'middle';

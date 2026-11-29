@@ -282,7 +282,7 @@ function startScene(t) {
   person('mentor', { x: 240, y: -10, s: .98, turn: -.25, gaze: [-.6, -.2], expr: 'pleased', talk: t > wt('e8', 8) && t < VEND('e8') ? .6 : 0, armR: states(t, [[0, 'rest'], [wt('e8', 8) + .2, 'present']]), armL: 'rest' }, t);
   // an adult learner at the table, and the student volunteering beside him, then taking notes
   person('colleague', { x: -380, y: -4, s: .98, sit: 1, turn: .25, noShadow: true, gaze: t < wt('e8', 8) ? [.2, .7] : [.8, -.3], expr: states(t, [[0, 'curious'], [wt('e8', 5), 'pleased']]), armR: 'type', armL: 'rest' }, t);
-  desk(-640, -150, C.sage, C.sageD, 58); P.sheet(-400, -262, 160, 110, .05, 1, 59, 4, clamp((t - VO.e8) / 2), 'rgba(43,34,56,.55)');
+  desk(-640, -150, C.sage, C.sageD, 58); P.sheet(-430, -236, 170, 56, .03, 1, 59, 3, clamp((t - VO.e8) / 2), 'rgba(43,34,56,.55)');
   person('student', { x: -110, y: 0, s: 1.0, turn: keys(t, [[0, -.4], [wt('e8', 8) - .2, -.4], [wt('e8', 8) + .3, .5]]), gaze: t < wt('e8', 8) ? [-.7, .8] : [.9, -.2],
     expr: states(t, [[0, 'pleased'], [wt('e8', 8), 'curious'], [wt('e8', 14), 'pleased']]), armL: states(t, [[0, 'point'], [wt('e8', 8) - .2, 'rest']]),
     armR: states(t, [[0, 'rest'], [wt('e8', 8), 'hold'], [VEND('e8'), 'wave']]), prop: t > wt('e8', 8) && t < VEND('e8') ? { type: 'paper', hand: 'R', rot: .1 } : null }, t);
@@ -366,6 +366,7 @@ EV.push({ t: wt('e7', 5) - .1, type: 'flap', pan: -.3 }, { t: wt('e7', 5) + .2, 
 EV.push({ t: TR[5].t0, type: 'whip', d: .42 });
 for (const wi of [2, 8, 14]) { EV.push({ t: wt('e8', wi) - .25, type: 'paper', pan: 0 }); EV.push({ t: wt('e8', wi) + .5, type: 'tick', pan: .2 }); }
 EV.push({ t: wt('e8', 8), type: 'chalk', d: .8, pan: .4 }, { t: VEND('e8') + .3, type: 'title' });
+for (const e of EV) if (e.type !== 'vo' && e.type !== 'cue') e.t = +(e.t + 1 / 30).toFixed(3);   // each sound lands one frame after its picture event
 EV.sort((a, b) => a.t - b.t);
 
 window.DUR = DUR; window.EV = EV; window.CHUNKS = CHUNKS; window.VO = VO; window.QA = P.QA;

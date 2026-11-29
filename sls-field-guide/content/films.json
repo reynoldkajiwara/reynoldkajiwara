@@ -20,5 +20,49 @@
     "src": "films/language-assessment.mp4",
     "captions": "films/language-assessment.vtt",
     "poster": "films/language-assessment.jpg"
+  },
+  {
+    "id": "adult-esl-us",
+    "kind": "pathway",
+    "ref": "adult-esl-us",
+    "title": "Teaching English to adults in the US",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/adult-esl-us.mp4",
+    "captions": "films/adult-esl-us.vtt",
+    "poster": "films/adult-esl-us.jpg"
+  },
+  {
+    "id": "k12-multilingual-learners",
+    "kind": "pathway",
+    "ref": "k12-multilingual-learners",
+    "title": "Teaching multilingual learners in K-12 schools",
+    "seconds": 46,
+    "look": "cut-paper short",
+    "src": "films/k12-multilingual-learners.mp4",
+    "captions": "films/k12-multilingual-learners.vtt",
+    "poster": "films/k12-multilingual-learners.jpg"
+  },
+  {
+    "id": "hawaiian-immersion",
+    "kind": "pathway",
+    "ref": "hawaiian-immersion",
+    "title": "Hawaiian immersion and Hawaiian-medium teaching",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/hawaiian-immersion.mp4",
+    "captions": "films/hawaiian-immersion.vtt",
+    "poster": "films/hawaiian-immersion.jpg"
+  },
+  {
+    "id": "language-revitalization-documentation",
+    "kind": "pathway",
+    "ref": "language-revitalization-documentation",
+    "title": "Language revitalization and documentation",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/language-revitalization-documentation.mp4",
+    "captions": "films/language-revitalization-documentation.vtt",
+    "poster": "films/language-revitalization-documentation.jpg"
   }
 ]

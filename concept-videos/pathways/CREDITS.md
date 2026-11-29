@@ -1,7 +1,9 @@
 # Credits
 
-Two pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`) and *Language
-assessment and test development* (`language-assessment`). Cost: nothing. No paid service, no API key, no online voice, no
+Six pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
+assessment and test development* (`language-assessment`), *Teaching English to adults in the US* (`adult-esl-us`),
+*Teaching multilingual learners in K-12 schools* (`k12-multilingual-learners`), *Hawaiian immersion and Hawaiian-medium
+teaching* (`hawaiian-immersion`) and *Language revitalization and documentation* (`language-revitalization-documentation`). Cost: nothing. No paid service, no API key, no online voice, no
 image or video generation.
 
 ## Tools
@@ -12,7 +14,7 @@ image or video generation.
   sound effects (`core/audio/sfx.py`), mastering (`core/render/mux.sh`), subtitles (`core/render/srt.py`) and the contact
   sheet (`core/render/sheet.py`). `engine/mix.py` is adapted from this repository's Short, which adapted the library's demo
   mix (MIT notice in `engine/LICENSE-MIT.txt`). No library documentation is copied here.
-- **The kit** (`kit/cast.js`, `kit/camera.js`, `kit/captions.js`, `kit/util.js`): written for these films. The
+- **The kit** (`kit/cast.js`, `kit/camera.js`, `kit/captions.js`, `kit/util.js`, `kit/paper.js`, and `engine/qa.mjs`): written for these films. The
   characters, rooms, props and transitions are original and drawn in Canvas 2D code. No studio's characters are imitated.
 - **ffmpeg 7** static build by John Van Sickle (GPLv3), https://johnvansickle.com/ffmpeg/ , used for encoding.
 - **Chromium** (headless, via Playwright's browser install), BSD-style license, https://www.chromium.org/ .
@@ -22,7 +24,7 @@ image or video generation.
 
 ## Voice
 
-- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (second film), offline. Model and voices by
+- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (the other five), offline. Model and voices by
   hexgrad, Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M ; ONNX package https://github.com/thewh1teagle/kokoro-onnx (MIT).
 - Speech check and word timings: **faster-whisper** (MIT, https://github.com/SYSTRAN/faster-whisper) with Whisper `small.en` (MIT), offline.
 - Compared but not used: Piper 1.8 (`piper-tts`, GPL-3.0, https://github.com/OHF-Voice/piper1-gpl) with `en_US-lessac-high`

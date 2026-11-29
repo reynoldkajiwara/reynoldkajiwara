@@ -1,10 +1,10 @@
 [
- {"id":"k1","voice":"af_bella","speed":1.06,"text":"Some students learn English and grade-level content at the same time."},
- {"id":"k2","voice":"af_bella","speed":1.06,"text":"This path: teaching multilingual learners in K-12 schools."},
- {"id":"k3","voice":"af_bella","speed":1.06,"text":"You teach English language development, and help them reach grade-level content."},
- {"id":"k4","voice":"af_bella","speed":1.06,"text":"You screen new students, test them yearly with WIDA, co-plan with content teachers and reach out to families."},
- {"id":"k5","voice":"af_bella","speed":1.06,"text":"In Hawaii, students bring Pacific and Asian languages and Pidgin to school.","show":"In Hawaiʻi, students bring Pacific and Asian languages and Pidgin to school."},
- {"id":"k6","voice":"af_bella","speed":1.06,"text":"A Second Language Studies degree alone isn't a teaching license."},
- {"id":"k7","voice":"af_bella","speed":1.06,"text":"The catch: openings come from turnover, not growth, and pay against Hawaii's cost of living is a standing concern.","show":"The catch: openings come from turnover, not growth, and pay against Hawaiʻi's cost of living is a standing concern."},
- {"id":"k8","voice":"af_bella","speed":1.06,"text":"To start, meet a College of Education advisor early, and get hours in schools."}
+ {"id": "k1", "voice": "af_bella", "speed": 1.06, "text": "Some students learn English and grade-level content at the same time."},
+ {"id": "k2", "voice": "af_bella", "speed": 1.06, "text": "This path: teaching multilingual learners in K-12 schools."},
+ {"id": "k3", "voice": "af_bella", "speed": 1.06, "text": "You teach English language development, and help them reach grade-level content."},
+ {"id": "k4", "voice": "af_bella", "speed": 1.06, "text": "You screen new students, test them yearly with WIDA, co-plan with content teachers and reach out to families."},
+ {"id": "k5", "voice": "af_bella", "speed": 1.06, "text": "In Hawaii, students bring Pacific and Asian languages and Pidgin to school.", "show": "In Hawaiʻi, students bring Pacific and Asian languages and Pidgin to school.", "asr": "In Hawaii, students bring Pacific and Asian languages and pigeon to school."},
+ {"id": "k6", "voice": "af_bella", "speed": 1.06, "text": "A Second Language Studies degree alone isn't a teaching license.", "asr": "A second language study's degree alone isn't a teaching license."},
+ {"id": "k7", "voice": "af_bella", "speed": 1.06, "text": "The catch: openings come from turnover, not growth, and pay against Hawaii's cost of living is a standing concern.", "show": "The catch: openings come from turnover, not growth, and pay against Hawaiʻi's cost of living is a standing concern."},
+ {"id": "k8", "voice": "af_bella", "speed": 1.06, "text": "To start, meet a College of Education advisor early, and get hours in schools."}
 ]
