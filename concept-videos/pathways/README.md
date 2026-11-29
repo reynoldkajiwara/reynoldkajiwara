@@ -1,0 +1,74 @@
+# Pathway films
+
+Short vertical films (1080 x 1920, 30 fps, H.264 + AAC, under 8 MB) for the Aʻo study app's Pathways tab. Each film has a
+small original cast, camera moves and designed scene changes, and is drawn entirely in code. Rebuilding one costs nothing.
+
+| Path | What it is |
+|---|---|
+| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment` |
+| `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
+| `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
+| `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
+| `films/<id>/` | one film: `film.js` (the picture as a function of time), `vo/lines.json` (narration), `score.py`, `poster.json`, `FACTS.md` |
+| `kit/` | the shared character, camera, transition and caption modules, and the fonts |
+| `engine/` | the mixer and the WebVTT writer |
+| `TOOLKIT-RESEARCH.md`, `CREDITS.md` | tools considered, and every tool, font and sample with its license |
+
+## Rebuild
+
+You need Node 20+, ffmpeg 7+ first on `PATH`, a headless Chromium, and a local copy of
+[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) with its voice tier (Kokoro), the Whisper `small.en` model and the
+VCSL samples (setup as in `../shorts/README.md`). Then, from the repository root:
+
+```sh
+LIB=~/lemo-opuscar PLAYWRIGHT_CHROME=/path/to/chrome sh concept-videos/pathways/build.sh teach-abroad-programs
+```
+
+`build.sh` voices any line without a clip, runs the speech check, renders the picture (about 2 minutes on 4 CPUs),
+mixes score, effects and voice, masters to -14 LUFS, encodes a two-pass delivery file under 8 MB, writes the `.srt` and
+`.vtt`, the poster and the contact sheet. Set `SKIP_VIDEO=1` to redo only sound and delivery.
+
+## Add a pathway film
+
+1. Read the entry: `node -e 'console.log(require("./sls-field-guide/content/pathways.json").find(p=>p.id==="<id>"))'`.
+   Write the arc (hook, the work, getting in, an honest limit, first steps) using only its fields, and start `FACTS.md`.
+2. Copy the film folder for the look you want: `films/teach-abroad-programs/` (glowing gradients, deep palette, Jost) or
+   `films/language-assessment/` (cut paper with shadows, characters on twos, Fraunces). Rename it to the pathway id.
+3. Edit `vo/lines.json` (`text` is what the voice says; add `show` when the screen spelling differs, as for Hawaiʻi, and
+   `asr` when the speech check hears a name differently). Delete old `vo/*.wav`.
+4. In `film.js`: set `GAP` (pauses before lines), `CAP` (words per caption chunk and accent colors; they must add up to
+   each line's words), `TR` (scene changes) and one function per scene. Time actions with `wt(lineId, wordIndex)` so
+   they land on the spoken word.
+5. Set `poster.json` (`t` for the poster frame, `stills` for review stills), run `build.sh <id>`, then look at the sheet.
+
+## The character module (`kit/cast.js`)
+
+`drawPerson(g, id, pose, t, look)` draws one of three original characters: `student`, `mentor` (a teacher in the first
+film, a test developer in the second) and `colleague` (an officer, then a rater). `look` is `'glow'` (gradient-lit) or
+`'paper'` (flat cut paper whose parts cast small shadows on each other). The pose is plain data:
+
+- placement: `x`, `y` (the point between the feet), `s` (scale), `turn` (-1 to 1, a 2.5D head and body turn), `lean`, `sit`
+- face: `gaze` [x, y], `tilt`, `expr` (`neutral`, `curious`, `pleased`, `unsure`), `talk` (lip flap), `blink`
+- body: `armL` and `armR` (`rest`, `wave`, `point`, `hold`, `hip`, `raise`, `think`, `type`, `open`, `present`), `walk`
+  `{ph, amt}`, `squash` (+ squash, - stretch), `hop`
+- `prop`: `book`, `tablet`, `mic`, `paper`, `card` (with `text`), `diploma`, held in one hand or both
+
+Expressions and gestures can be timelines: `states(t, [[t0, 'rest'], [t1, 'wave']])` blends between them. Arms are solved
+with two-bone inverse kinematics toward each gesture's hand target, and every gesture change overshoots and settles. On
+its own, from `t`, the module adds breathing, automatic blinks (sometimes double), small eye darts, a sway and an idle
+head bob, so a character is never frozen. It returns anchors (`head`, `mouth`, `handL`, `handR`) for attaching speech
+bubbles or props. For a stop-motion feel, pass `onTwos(t)` (12 poses a second) as the paper film does.
+
+## Camera and transitions (`kit/camera.js`)
+
+`camAt(t, keys)` gives a camera `{x, y, z, r}` eased between keys. `follow` and `handheld` add tracking and a breathing
+drift, and `layer(g, cam, W, FY, depth)` sets up a parallax layer (depth below 1 is farther, above 1 is nearer). Scene
+changes composite two scenes rendered offscreen: `iris` (a match cut that opens from a shape both scenes share),
+`whip` (horizontal or vertical, with motion blur peaking at the fastest frame), `fillWith` (an object grows past the frame
+and its color becomes the next scene's ground), `tornWipe` and `pageTurn` (for the paper look).
+
+## Captions (`kit/captions.js`)
+
+Phrases of two to five words pop in, each word lights as it is spoken (timings from the offline speech check), and accent
+words take a color. They stay inside the area every Shorts, Reels and TikTok player leaves clear (y 288 to 1248, x 120
+to 888). `glow` draws white type with a dark outline. `paper` draws ink on strips of paper tape.

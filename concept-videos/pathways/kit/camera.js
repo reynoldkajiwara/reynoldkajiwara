@@ -1,5 +1,5 @@
 // Camera and transition kit for the pathway films (Canvas 2D, a pure function of t).
-// Camera: {x, y, z, r} — the world point (x, y) is drawn at the screen anchor (W/2, FY), z = zoom, r = roll.
+// Camera: {x, y, z, r}: the world point (x, y) is drawn at the screen anchor (W/2, FY), z = zoom, r = roll.
 //   camAt(t, KEYS)            keys [[t, x, y, z, r?], ...], eased both ways between keys (a camera move eases in and out)
 //   follow(cam, [x, y], w)    blend toward a moving subject (pan and follow)
 //   handheld(cam, t, amt)     a slow breathing drift so the frame is never dead still
