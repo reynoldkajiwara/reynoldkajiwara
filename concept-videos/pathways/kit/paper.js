@@ -394,3 +394,30 @@ export function hinge(M, A, B, u) {
   M.drawImage(A, 0, 0); M.fillStyle = `rgba(40,25,10,${.3 * e})`; M.fillRect(0, 0, W, H);
   M.save(); M.translate(0, 0); M.rotate(r); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 40; M.shadowOffsetY = 14; M.fillStyle = '#FBF5E6'; M.fillRect(0, 0, W, H); M.shadowColor = 'transparent'; M.drawImage(B, 0, 0); M.restore();
 }
+
+// ───────── scene changes added for the eighth batch (appended; no earlier film uses them)
+// flurry: a snow squall thickens over A until the frame is white, then thins away to show B
+export function flurry(M, A, B, u, seed = 5) {
+  const e = clamp(u), cover = Math.sin(e * Math.PI); M.drawImage(e < .5 ? A : B, 0, 0);
+  M.save(); M.fillStyle = `rgba(248,251,255,${.94 * Math.pow(cover, 1.5)})`; M.fillRect(0, 0, W, H);
+  const R = rng(seed); M.fillStyle = '#FFFFFF'; M.shadowColor = 'rgba(70,90,130,.28)'; M.shadowBlur = 10; M.shadowOffsetY = 4;
+  for (let i = 0; i < 150; i++) {
+    const x0 = R() * W, y0 = R() * H, r0 = 12 + R() * 44, sp = 300 + R() * 600, r = r0 * (.3 + cover * 1.5);
+    const y = (y0 + e * sp) % (H + 120) - 60, x = x0 + Math.sin(e * 6 + i) * 40;
+    M.globalAlpha = Math.min(1, cover * 1.8); M.beginPath(); M.arc(x, y, r, 0, 6.2832); M.fill();
+  }
+  M.restore();
+}
+// gust: a gust of paper leaves blows across the frame, thickest at the middle of the change, and carries A away to show B
+export function gust(M, A, B, u, seed = 4, cols = ['#D9822B', '#B8423A', '#E8B04A', '#7A9A4A', '#C46A3A']) {
+  const e = clamp(u), cover = Math.sin(e * Math.PI); M.drawImage(e < .5 ? A : B, 0, 0);
+  M.save(); M.fillStyle = `rgba(246,232,206,${.93 * Math.pow(cover, 1.5)})`; M.fillRect(0, 0, W, H);
+  const R = rng(seed); M.shadowColor = 'rgba(60,30,10,.3)'; M.shadowBlur = 8; M.shadowOffsetY = 4;
+  for (let i = 0; i < 170; i++) {
+    const x0 = R() * W, y0 = R() * H, sz = 26 + R() * 40, sp = .7 + R() * .6, col = cols[i % cols.length], rot = R() * 6.28;
+    const x = x0 + (e - .5) * W * 1.7 * sp, y = y0 + Math.sin(e * 5 + i) * 70, s = sz * (.3 + cover * 1.4);
+    M.save(); M.translate(x, y); M.rotate(rot + e * 4 * (i % 2 ? 1 : -1)); M.globalAlpha = Math.min(1, cover * 1.8); M.fillStyle = col;
+    M.beginPath(); M.moveTo(-s, 0); M.quadraticCurveTo(0, -s * .6, s, 0); M.quadraticCurveTo(0, s * .6, -s, 0); M.fill(); M.restore();
+  }
+  M.restore();
+}

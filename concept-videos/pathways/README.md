@@ -5,7 +5,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 
 | Path | What it is |
 |---|---|
-| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design`, `language-program-administration`, `interpreting`, `international-education`, `academic-advising-student-affairs` |
+| `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design`, `language-program-administration`, `interpreting`, `international-education`, `academic-advising-student-affairs`, `government-language-work`, `immigrant-services-language-access`, `speech-language-pathology`, `graduate-school-research` (all 22 pathways now have a film) |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -111,3 +111,15 @@ fades as the title comes in. New scene changes in `kit/paper.js` (appended; olde
 drapes close and open), `split` (the frame splits at the middle and its halves slide apart), `flip` (the whole frame turns
 like a card), `zoomThrough` (a push into a point of the frame) and `hinge` (the next frame swings down like a sign).
 Cameras that eased to rest on a middle key produced still stretches, so these films use one long slow move per scene.
+
+## Eighth batch: the last four films
+
+`government-language-work`, `immigrant-services-language-access`, `speech-language-pathology` and `graduate-school-research`
+complete the set: every one of the app's 22 pathways now has a film. Each has its own world, none used before: a railway
+through snowy mountains (three tracks for three kinds of job, barrier gates at a pass, a coastal branch line for the one
+exception), a community garden through a growing year (a vine pergola, a potting shed, a fence of notices in many kinds of
+marks), a pop-up book open on a desk (each place stands up from the gutter as its page arrives), and an archaeological dig
+through one long day (finds in a grid, a trench of layers, a stone arch of doors, a deep shaft). Clients and neighbours are
+drawn as people taking part, speech is abstract marks only, and no flag or emblem of any real country or agency appears (the
+hospitals carry a plain heart). New scene changes in `kit/paper.js` (appended; no earlier film uses them): `flurry` (a snow
+squall thickens and thins) and `gust` (a gust of paper leaves).
