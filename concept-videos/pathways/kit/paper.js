@@ -274,3 +274,67 @@ export function peel(M, A, B, u, dir = 1) {
   M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 30; M.fillStyle = gr; M.fillRect(-W, -H, W * 3, H * 3); M.restore();
   M.setTransform(1, 0, 0, 1, 0, 0);
 }
+
+// ───────── scene changes added for the sixth batch (A and B are finished frames, u runs 0 → 1); older films do not use them
+// tiles: the frame is a grid of paper squares that flip over in a diagonal wave from one corner (A on the front, B on the back)
+export function tiles(M, A, B, u, cols = 6, rows = 10, fromRight = false) {
+  const tw = W / cols, th = H / rows; M.drawImage(B, 0, 0); M.fillStyle = 'rgba(40,25,10,.18)'; M.fillRect(0, 0, W, H);
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const ii = fromRight ? cols - 1 - i : i, d = (ii / cols + j / rows) / 2, v = eio(clamp((u - d * .55) / .45)), k = Math.cos(v * Math.PI), a = Math.abs(k), src = k > 0 ? A : B;
+    const x = i * tw, y = j * th; M.save(); M.translate(x + tw / 2, y + th / 2); M.scale(Math.max(.002, a), 1 - .06 * (1 - a));
+    M.shadowColor = 'rgba(40,25,10,.35)'; M.shadowBlur = 12 * (1 - a); M.fillStyle = '#FBF5E6'; M.fillRect(-tw / 2, -th / 2, tw, th); M.shadowColor = 'transparent';
+    M.drawImage(src, x, y, tw + 1, th + 1, -tw / 2, -th / 2, tw + 1, th + 1); if (a < .98) { M.fillStyle = `rgba(40,25,10,${.35 * (1 - a)})`; M.fillRect(-tw / 2, -th / 2, tw + 1, th + 1); } M.restore();
+  }
+}
+// cube: the two frames are faces of a paper box that turns (dir 1: B comes in from the right); the face going edge-on darkens
+export function cube(M, A, B, u, dir = 1) {
+  const e = eio(u), xs = W * (1 - e); M.fillStyle = '#3A2A1E'; M.fillRect(0, 0, W, H);
+  const face = (src, x0, w, shade) => { if (w < 1) return; M.save(); const sq = 1 - .06 * Math.sin(e * Math.PI); M.translate(0, H / 2); M.scale(1, sq); M.translate(0, -H / 2); M.drawImage(src, x0, 0, w, H); M.fillStyle = `rgba(40,25,10,${shade})`; M.fillRect(x0, 0, w, H); M.restore(); };
+  if (dir > 0) { face(A, 0, xs, .5 * e); face(B, xs, W - xs, .5 * (1 - e)); } else { face(B, 0, W - xs, .5 * (1 - e)); face(A, W - xs, xs, .5 * e); }
+  const ex = dir > 0 ? xs : W - xs; M.fillStyle = 'rgba(255,253,245,.7)'; M.fillRect(ex - 3, 0, 6, H);
+}
+// clockWipe: a paper hand sweeps round (x, y) like a clock or a wheel; B shows in the swept part
+export function clockWipe(M, A, B, u, x = W / 2, y = H / 2, a0 = -Math.PI / 2) {
+  const e = eio(u), a1 = a0 + e * Math.PI * 2, R = Math.hypot(W, H);
+  M.drawImage(A, 0, 0); if (e <= 0) return; if (e >= 1) { M.drawImage(B, 0, 0); return; }
+  const p = new Path2D(); p.moveTo(x, y); p.arc(x, y, R, a0, a1); p.closePath();
+  M.save(); M.clip(p); M.drawImage(B, 0, 0); M.restore();
+  M.save(); M.translate(x, y); M.rotate(a1); M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 24; M.shadowOffsetY = 6; M.fillStyle = '#FBF5E6'; M.fillRect(-6, -14, R, 28); M.restore();
+  M.save(); M.shadowColor = 'rgba(40,25,10,.4)'; M.shadowBlur = 14; M.fillStyle = '#FBF5E6'; M.beginPath(); M.arc(x, y, 34, 0, 6.3); M.fill(); M.restore();
+}
+// barnDoor: A splits down the middle into two doors that swing open toward the viewer; B is behind, pushing in slightly
+export function barnDoor(M, A, B, u) {
+  const e = eio(u), k = Math.cos(e * Math.PI / 2), half = W / 2;
+  M.save(); const s = lerp(1.08, 1, e); M.translate(W / 2, H / 2); M.scale(s, s); M.translate(-W / 2, -H / 2); M.drawImage(B, 0, 0); M.restore();
+  if (k < .01) return;
+  const grow = 1 + .12 * (1 - k);
+  for (const side of [-1, 1]) {
+    M.save(); M.translate(side < 0 ? 0 : W, H / 2); M.scale(k * (side < 0 ? 1 : -1), grow); M.translate(0, -H / 2);
+    M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 40; M.fillStyle = '#F3E9D2'; M.fillRect(0, 0, half, H); M.shadowColor = 'transparent';
+    if (side < 0) M.drawImage(A, 0, 0, half, H, 0, 0, half, H); else { M.save(); M.scale(-1, 1); M.drawImage(A, half, 0, half, H, -half, 0, half, H); M.restore(); }
+    M.fillStyle = `rgba(40,25,10,${.4 * (1 - k)})`; M.fillRect(0, 0, half, H); M.restore();
+  }
+}
+// crumple: A shrinks into a crumpled paper ball (a lumpy, creased shape) that bounces off the bottom of the frame; B is underneath
+export function crumple(M, A, B, u, dir = 1) {
+  M.drawImage(B, 0, 0); if (u >= 1) return;
+  const c = eio(clamp(u / .55)), f = clamp((u - .5) / .5), s = lerp(1, .16, c), r = lerp(0, 1.1 * dir, c) + f * 3 * dir;
+  const x = W / 2 + f * W * .75 * dir, y = H / 2 + c * H * .12 - Math.sin(f * Math.PI) * H * .25 + f * f * H * .2;
+  const p = new Path2D(), n = 40, R0 = Math.hypot(W, H) / 2;
+  for (let i = 0; i <= n; i++) { const a = i / n * 6.2832, lump = 1 - c * (.15 + .25 * h1(i * 7.3)), rx = Math.max(W / 2 * (1 - c) + R0 * .5 * c, 1), ry = Math.max(H / 2 * (1 - c) + R0 * .5 * c, 1); const cx = Math.cos(a), cy = Math.sin(a), sq = Math.max(Math.abs(cx) / rx * R0, Math.abs(cy) / ry * R0) * (1 - c) + c; const rr = R0 / Math.max(sq, .001) * lump; i ? p.lineTo(cx * rr, cy * rr) : p.moveTo(cx * rr, cy * rr); }
+  p.closePath();
+  M.save(); M.translate(x, y); M.rotate(r); M.scale(s, s);
+  M.save(); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 40 / Math.max(s, .2); M.shadowOffsetY = 18 / Math.max(s, .2); M.fillStyle = '#F3E9D2'; M.fill(p); M.restore();
+  M.save(); M.clip(p); M.drawImage(A, -W / 2, -H / 2);
+  for (let i = 0; i < 9; i++) { const a = h1(i * 3.1) * 6.28; M.strokeStyle = `rgba(40,25,10,${.35 * c})`; M.lineWidth = 6 / Math.max(s, .2); M.beginPath(); M.moveTo(Math.cos(a) * R0 * .1, Math.sin(a) * R0 * .1); M.lineTo(Math.cos(a + .4) * R0, Math.sin(a + .4) * R0); M.stroke(); }
+  M.fillStyle = `rgba(40,25,10,${.2 * c})`; M.fill(p); M.restore(); M.restore();
+}
+// wave: B rises from below behind a wavy paper edge, like water filling the frame; A drifts up a little as it goes
+export function wave(M, A, B, u, seed = 2) {
+  const e = eio(u), y = lerp(H + 80, -120, e);
+  M.save(); M.translate(0, -e * 90); M.drawImage(A, 0, 0); M.restore();
+  const p = new Path2D(); p.moveTo(-20, H + 200); for (let x = -20; x <= W + 20; x += 20) p.lineTo(x, y + Math.sin(x / 120 + u * 9 + seed) * 34 + Math.sin(x / 47 + seed) * 10); p.lineTo(W + 20, H + 200); p.closePath();
+  M.save(); M.shadowColor = 'rgba(40,25,10,.4)'; M.shadowBlur = 30; M.shadowOffsetY = -10; M.fillStyle = '#FBF5E6'; M.fill(p); M.restore();
+  M.save(); M.clip(p); M.translate(0, (1 - e) * 60); M.drawImage(B, 0, 0); M.restore();
+  M.save(); M.strokeStyle = 'rgba(255,253,245,.9)'; M.lineWidth = 8; M.stroke(p); M.restore();
+}

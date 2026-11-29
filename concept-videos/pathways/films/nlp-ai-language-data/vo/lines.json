@@ -1,0 +1,9 @@
+[
+ {"id": "m1", "voice": "af_bella", "speed": 1.06, "text": "Engineers build and test speech recognition, machine translation and chatbots, and need programming and math."},
+ {"id": "m2", "voice": "af_bella", "speed": 1.06, "text": "Data roles annotate text and speech, write guidelines, and rate model output, including in languages other than English."},
+ {"id": "m3", "voice": "af_bella", "speed": 1.06, "text": "Writing a rating scale and getting raters to agree carries over directly from language assessment."},
+ {"id": "m4", "voice": "af_bella", "speed": 1.06, "text": "For engineering, a Second Language Studies degree alone is not enough; a computational linguistics master's is a common bridge.", "asr": "For engineering, a second language study's degree alone is not enough. A computational linguistics master's is a common bridge."},
+ {"id": "m5", "voice": "af_bella", "speed": 1.06, "text": "For annotation work, requirements differ, and language expertise is the main asset."},
+ {"id": "m6", "voice": "af_bella", "speed": 1.06, "text": "The catch: pay and conditions for annotation work differ widely, and the field changes fast."},
+ {"id": "m7", "voice": "af_bella", "speed": 1.06, "text": "To start, take Python and statistics, and try an annotation project to learn guidelines and agreement."}
+]
