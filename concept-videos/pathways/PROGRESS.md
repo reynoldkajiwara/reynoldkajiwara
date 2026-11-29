@@ -83,3 +83,21 @@ All four are finished. `npm run validate` (0 errors, the 5 existing content warn
 ## Shared changes in this batch (kit/)
 
 - `kit/paper.js`: new scene changes `curtain`, `split`, `flip`, `zoomThrough`, `hinge` (appended; no existing film uses them).
+
+# Progress: the eighth batch (the last four cut-paper films)
+
+Order: government-language-work, immigrant-services-language-access, speech-language-pathology, graduate-school-research. All
+four are finished, so all 22 pathways now have a film. One film at a time, each finished (stills checked and fixed before the
+full render, sheet checked, `qa.mjs`, freezedetect and the speech check run, files in `sls-field-guide/media/films/`, entry
+in `content/films.json`, `npm run validate` passing) before the next. Freezedetect was run with `n=0.003:d=0.5`.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| government-language-work | done | 47.6 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check: "USA Jobs" heard as "USAJobs" (format only; captioned "USAJOBS"); "U.S. work authorization" was heard as "you, S", so the line says "authorized to work in the United States"; world: a railway through snowy mountains (platform at dawn, classroom carriage, signal box at dusk, a terminus by a warm sea, barrier gates at a pass, a coastal branch line, a night halt in a blizzard, a rack railway to a summit); fixed on stills: learners given seats, papers moved off the analysts' faces, the summit noticeboard moved beside the student instead of behind her, the student's pointing arm turned towards it; fixed after the first render: the student walked through the mentor on the summit slope (start moved, mentor's point changed to a wave), a headland reshaped; two full renders |
+| immigrant-services-language-access | done | 47.9 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check: "grant-writing" heard as "Grand Triting", voiced as "grant writing" (caption keeps the hyphen); world: a community garden through a growing year (gate, vine pergola, potting shed, fence of notices, harvest table, autumn wind, porch hat rack, a year of weeks round a tree); fixed on stills: shed desk lowered so the case worker and client show, a long-haired client's hair was covering her face (redrawn behind the head), the umbrella put in the student's hand, the watering can given to the colleague instead of floating, the tree's crown filled in and neighbours moved off the trunk; one full render |
+| speech-language-pathology | done | 47.9 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: only the end title's last 0.5 s (intended hold); speech check 0 mismatches ("normally goes" was stressed oddly and reworded to "children normally develop"); world: a pop-up book open on a desk; fixed on stills: every pop-up piece was missing (a timing bug: the rise was evaluated at t = 0), the clinic table lowered so the child shows, the 400-hour clock moved off the student, the student brought in from the frame edge; re-voiced after the first render to say "at least" 400 hours as the entry does; two full renders |
+| graduate-school-research | done | 46.9 s | 7.7 MB | -14.1 LUFS; qa 0/0/0; freezedetect: only the end title's last 0.6 s (intended hold); speech check 0 mismatches ("US faculty" voiced as "American faculty"); world: an archaeological dig through one day (grid, field tent, trench, stone arch of doors, deep shaft, dusk camp, morning dig); fixed on stills: finds enlarged, the thesis scroll moved above the colleague's lamp, the MA key moved off the student's head, the seminar books moved off a learner's face, tents enlarged, the sun moved out of the caption band; fixed after the first render: the PhD key hung over the student's face on the ladder, the professor's pointing arm crossed the student; two full renders |
+
+## Shared changes in this batch (kit/)
+
+- `kit/paper.js`: new scene changes `flurry` (a snow squall) and `gust` (a gust of paper leaves), appended; no earlier film uses them.

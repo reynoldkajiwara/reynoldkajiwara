@@ -1,9 +1,9 @@
 # Credits
 
-Fourteen pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
+Twenty-two pathway films (one for every pathway) for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
 assessment and test development* (`language-assessment`), *Teaching English to adults in the US* (`adult-esl-us`),
 *Teaching multilingual learners in K-12 schools* (`k12-multilingual-learners`), *Hawaiian immersion and Hawaiian-medium
-teaching* (`hawaiian-immersion`) *Language revitalization and documentation* (`language-revitalization-documentation`), *Career English teaching abroad* (`efl-career-abroad`), *Teaching world languages in K-12 schools* (`k12-world-languages`), *Corporate training and intercultural communication* (`corporate-training`), *Curriculum, materials and educational publishing* (`curriculum-materials-publishing`), *Language-learning technology* (`language-learning-technology`), *Translation and localization* (`translation-localization`), *Computational linguistics, NLP and AI language data* (`nlp-ai-language-data`) *UX research and content design* (`ux-research-content-design`), *Language program administration* (`language-program-administration`), *Interpreting in courts, hospitals and communities* (`interpreting`), *International education and study abroad* (`international-education`) and *Academic advising and student affairs* (`academic-advising-student-affairs`). Cost: nothing. No paid service, no API key, no online voice, no
+teaching* (`hawaiian-immersion`) *Language revitalization and documentation* (`language-revitalization-documentation`), *Career English teaching abroad* (`efl-career-abroad`), *Teaching world languages in K-12 schools* (`k12-world-languages`), *Corporate training and intercultural communication* (`corporate-training`), *Curriculum, materials and educational publishing* (`curriculum-materials-publishing`), *Language-learning technology* (`language-learning-technology`), *Translation and localization* (`translation-localization`), *Computational linguistics, NLP and AI language data* (`nlp-ai-language-data`) *UX research and content design* (`ux-research-content-design`), *Language program administration* (`language-program-administration`), *Interpreting in courts, hospitals and communities* (`interpreting`), *International education and study abroad* (`international-education`), *Academic advising and student affairs* (`academic-advising-student-affairs`), *Government and defense language work* (`government-language-work`), *Immigrant services and language access* (`immigrant-services-language-access`), *Speech-language pathology* (`speech-language-pathology`) and *Graduate school, research and academia* (`graduate-school-research`). Cost: nothing. No paid service, no API key, no online voice, no
 image or video generation.
 
 ## Tools
@@ -24,7 +24,7 @@ image or video generation.
 
 ## Voice
 
-- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (the other nine), offline. Model and voices by
+- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (the other twenty-one), offline. Model and voices by
   hexgrad, Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M ; ONNX package https://github.com/thewh1teagle/kokoro-onnx (MIT).
 - Speech check and word timings: **faster-whisper** (MIT, https://github.com/SYSTRAN/faster-whisper) with Whisper `small.en` (MIT), offline.
 - Compared but not used: Piper 1.8 (`piper-tts`, GPL-3.0, https://github.com/OHF-Voice/piper1-gpl) with `en_US-lessac-high`
@@ -34,7 +34,7 @@ image or video generation.
 
 - **Versilian Community Sample Library** (VCSL), CC0 1.0, https://github.com/sgossner/VCSL : marimba, vibraphone, bowed
   vibraphone, glockenspiel, xylophone, harp, hand chimes; and, in the sixth batch, mbira, shaker, woodblock, strumstick,
-  recorder, tubular bells, harpsichord, hard vibraphone, frame drum, nepal bells and triangle. The scores (`films/*/score.py`) are written in code.
+  recorder, tubular bells, harpsichord, hard vibraphone, frame drum, nepal bells and triangle (the eighth batch uses only instruments already listed). The scores (`films/*/score.py`) are written in code.
 - Sound effects (whooshes, whips, pops, stamps, paper, pencil, steps, ticks): synthesized in code. No recorded effects.
 
 ## Fonts

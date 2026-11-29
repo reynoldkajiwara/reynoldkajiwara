@@ -196,5 +196,49 @@
     "src": "films/academic-advising-student-affairs.mp4",
     "captions": "films/academic-advising-student-affairs.vtt",
     "poster": "films/academic-advising-student-affairs.jpg"
+  },
+  {
+    "id": "government-language-work",
+    "kind": "pathway",
+    "ref": "government-language-work",
+    "title": "Government and defense language work",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/government-language-work.mp4",
+    "captions": "films/government-language-work.vtt",
+    "poster": "films/government-language-work.jpg"
+  },
+  {
+    "id": "immigrant-services-language-access",
+    "kind": "pathway",
+    "ref": "immigrant-services-language-access",
+    "title": "Immigrant services and language access",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/immigrant-services-language-access.mp4",
+    "captions": "films/immigrant-services-language-access.vtt",
+    "poster": "films/immigrant-services-language-access.jpg"
+  },
+  {
+    "id": "speech-language-pathology",
+    "kind": "pathway",
+    "ref": "speech-language-pathology",
+    "title": "Speech-language pathology",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/speech-language-pathology.mp4",
+    "captions": "films/speech-language-pathology.vtt",
+    "poster": "films/speech-language-pathology.jpg"
+  },
+  {
+    "id": "graduate-school-research",
+    "kind": "pathway",
+    "ref": "graduate-school-research",
+    "title": "Graduate school, research and academia",
+    "seconds": 47,
+    "look": "cut-paper short",
+    "src": "films/graduate-school-research.mp4",
+    "captions": "films/graduate-school-research.vtt",
+    "poster": "films/graduate-school-research.jpg"
   }
 ]
