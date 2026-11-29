@@ -63,3 +63,23 @@ Each film was fixed on stills before its single full render; none needed a secon
 ## Shared changes in this batch (kit/)
 
 - `kit/paper.js`: new scene changes `tiles`, `cube`, `clockWipe`, `barnDoor`, `crumple`, `wave` (appended; no existing film uses them).
+
+# Progress: the seventh batch (four serve-family cut-paper films)
+
+Order: language-program-administration, interpreting, international-education, academic-advising-student-affairs. One film at
+a time, each finished (stills checked and fixed before one full render, sheet checked, `qa.mjs`, freezedetect and the speech
+check run, files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before the next.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| language-program-administration | done | 46.6 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect (0.5 s): only the end title's last 0.8 s; speech check 0 mismatches ("TESOL" voiced as "tee-sol"); world: a theatre; fixed on stills: stage camera raised so the stalls show, backstage board lowered out of the caption band, box-office director raised above the counter, time pie moved onto the counter front, hoods lowered, seated student given her feet, ladder and icons moved into frame, amphitheatre extra and budget sheet moved |
+| interpreting | done | 47.5 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: only the end title's last 0.6 s (after a second render: two still stretches, on the stairs and in the flat at night, fixed with one long slow camera move per scene); speech check: "court interpreters" heard as "cord", reworded to "a court interpreter starts"; world: rooms split into two colour fields with the interpreter on the seam (no water, unlike translation-localization); fixed on stills: headset drawn on the interpreter (the cast's headset prop does not exist), judge raised above the bench, patient moved clear of the doctor, booth console lowered so she shows, tier board moved onto the wall, microphone moved off her face, an arm that crossed her face changed to a raise, noticeboard faded under the end-title note |
+| international-education | done | 47.2 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: only the end title's last 0.6 s; speech check 0 mismatches ("US" voiced as "U.S."); narration sped to 1.12 and two lines trimmed ("of it afterward", "a bachelor's") to stay under 48 s; world: air travel (departure lounge at sunset, arrivals belt, cabin, split-flap board, gate arch, airfield at dusk, campus lawn); fixed on stills: sun moved out of the caption band and the plane's path brought into frame, lounge seats raised, the student given her own cabin seat (she had been sitting on the seat backs), cap and hood moved out from behind the advisor, an arm pointing across a colleague changed to a raise, planes lowered into the dusk sky, tree moved off the newcomers and the advisor put behind the welcome table |
+| academic-advising-student-affairs | done | 44.9 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect (0.5 s): no still stretch (every camera is one slow move per scene); speech check: only "K through 12" written by Whisper as "K-12" (format only; caption shows "K through 12" so its words line up with the voice, and the "-12" word was split in `vo/words.json`); world: a giant board game; fixed on stills: the student hopping across the advisor replaced with a short forward hop, queue pawns moved into frame, the tutor no longer hidden behind the table, bubbles enlarged, fork re-laid so the two branches read, a pawn that floated before its square appeared, a bare wall given a window and clock, the walking advisor moved ahead and pointing forward instead of across the student |
+
+All four are finished. `npm run validate` (0 errors, the 5 existing content warnings), `npx tsc --noEmit`, `npm test` (15 files,
+255 tests) and `npm run build` pass in `sls-field-guide`. Nothing committed, pushed or deployed.
+
+## Shared changes in this batch (kit/)
+
+- `kit/paper.js`: new scene changes `curtain`, `split`, `flip`, `zoomThrough`, `hinge` (appended; no existing film uses them).
