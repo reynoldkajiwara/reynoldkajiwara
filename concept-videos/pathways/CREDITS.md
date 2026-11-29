@@ -1,9 +1,9 @@
 # Credits
 
-Six pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
+Ten pathway films for the Aʻo study app's Pathways tab: *Teaching English abroad* (`teach-abroad-programs`), *Language
 assessment and test development* (`language-assessment`), *Teaching English to adults in the US* (`adult-esl-us`),
 *Teaching multilingual learners in K-12 schools* (`k12-multilingual-learners`), *Hawaiian immersion and Hawaiian-medium
-teaching* (`hawaiian-immersion`) and *Language revitalization and documentation* (`language-revitalization-documentation`). Cost: nothing. No paid service, no API key, no online voice, no
+teaching* (`hawaiian-immersion`) *Language revitalization and documentation* (`language-revitalization-documentation`), *Career English teaching abroad* (`efl-career-abroad`), *Teaching world languages in K-12 schools* (`k12-world-languages`), *Corporate training and intercultural communication* (`corporate-training`) and *Curriculum, materials and educational publishing* (`curriculum-materials-publishing`). Cost: nothing. No paid service, no API key, no online voice, no
 image or video generation.
 
 ## Tools
@@ -24,7 +24,7 @@ image or video generation.
 
 ## Voice
 
-- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (the other five), offline. Model and voices by
+- **Kokoro-82M** (kokoro-onnx), voices `af_heart` (first film) and `af_bella` (the other nine), offline. Model and voices by
   hexgrad, Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M ; ONNX package https://github.com/thewh1teagle/kokoro-onnx (MIT).
 - Speech check and word timings: **faster-whisper** (MIT, https://github.com/SYSTRAN/faster-whisper) with Whisper `small.en` (MIT), offline.
 - Compared but not used: Piper 1.8 (`piper-tts`, GPL-3.0, https://github.com/OHF-Voice/piper1-gpl) with `en_US-lessac-high`

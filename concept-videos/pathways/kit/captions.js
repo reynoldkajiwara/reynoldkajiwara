@@ -78,3 +78,48 @@ export function drawCaptions(g, t, CH, style = 'glow', o = {}) {
     }
   });
 }
+
+// ───────── clean captions (films from the fifth batch on): one caption at a time, never two on top of each other.
+// Each line (its paper strip and its words together) moves as one piece: it fades and rises into place over 0.16 s, and leaves
+// as one piece (fade and lift) in the last 0.14 s of its time slot, so it is fully gone before the next caption starts.
+// Words are never scaled from zero, so no half-drawn, oversized or crossing letters appear while a caption changes.
+// o: {x, y, maxw, size, qa}; if o.qa is given it receives {drawn: number of captions drawn this frame, alpha}.
+export function drawCaptionsClean(g, t, CH, o = {}) {
+  if (o.qa) { o.qa.drawn = 0; o.qa.alpha = 0; }
+  const c = CH.find(c => t >= c.t0 && t < c.t1); if (!c) return null;
+  const IN = .16, OUT = .14, X = o.x ?? SAFE.x, Y = o.y ?? SAFE.y, MAXW = o.maxw ?? SAFE.maxw, font = 'Fraunces';
+  const ein = clamp((t - c.t0) / IN), aIn = ein * ein * (3 - 2 * ein), eout = clamp((t - (c.t1 - OUT)) / OUT), aOut = 1 - eout * eout * (3 - 2 * eout);
+  const alpha = Math.min(aIn, aOut); if (alpha <= .001) return null;
+  const dy = (1 - aIn) * 22 - (1 - aOut) * 18;
+  let size = o.size ?? 88; g.font = `800 ${size}px ${font}`;
+  const space = () => g.measureText(' ').width * 1.2;
+  let widths = c.ws.map(x => g.measureText(x.w).width), total = widths.reduce((a, b) => a + b, 0) + space() * (c.ws.length - 1);
+  let lines = [c.ws.map((_, i) => i)];
+  if (total > MAXW) {
+    let best = 1, bd = 1e9; for (let k = 1; k < c.ws.length; k++) { const a = widths.slice(0, k).reduce((p, q) => p + q, 0), b = widths.slice(k).reduce((p, q) => p + q, 0); if (Math.abs(a - b) < bd) { bd = Math.abs(a - b); best = k; } }
+    lines = [lines[0].slice(0, best), lines[0].slice(best)];
+    const mw = Math.max(...lines.map(L => L.reduce((a, i) => a + widths[i], 0) + space() * (L.length - 1)));
+    if (mw > MAXW) { size = Math.floor(size * MAXW / mw); g.font = `800 ${size}px ${font}`; widths = c.ws.map(x => g.measureText(x.w).width); }
+  }
+  const lh = size * 1.16, y0 = Y - (lines.length - 1) * lh / 2 + dy;
+  g.save(); g.globalAlpha = alpha;
+  lines.forEach((L, li) => {
+    const lw = L.reduce((a, i) => a + widths[i], 0) + space() * (L.length - 1);
+    g.save(); g.translate(X, y0 + li * lh); g.rotate((li % 2 ? .012 : -.016) + (c.ws[0].t * 7 % 1 - .5) * .01);
+    g.shadowColor = 'rgba(60,35,15,.3)'; g.shadowBlur = 10; g.shadowOffsetY = 5; g.fillStyle = '#FFF9EA';
+    const pad = 26, h = size * 1.08; g.beginPath(); g.moveTo(-lw / 2 - pad, -h / 2); for (let k = 0; k <= 6; k++) g.lineTo(-lw / 2 - pad + (k % 2 ? 5 : 0), -h / 2 + h * k / 6);
+    g.lineTo(lw / 2 + pad, h / 2); for (let k = 6; k >= 0; k--) g.lineTo(lw / 2 + pad - (k % 2 ? 5 : 0), -h / 2 + h * k / 6); g.closePath(); g.fill();
+    g.shadowColor = 'transparent'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    let x = -lw / 2;
+    for (const i of L) {
+      const wd = c.ws[i], said = clamp((t - wd.t + .04) / .09), cx = x + widths[i] / 2, y = size * .05;
+      g.globalAlpha = alpha; g.fillStyle = '#B9AE98'; g.fillText(wd.w, cx, y);
+      if (said > 0) { g.globalAlpha = alpha * said; g.fillStyle = wd.c || '#2B2238'; g.fillText(wd.w, cx, y); }
+      x += widths[i] + space();
+    }
+    g.restore();
+  });
+  g.restore();
+  if (o.qa) { o.qa.drawn = 1; o.qa.alpha = alpha; }
+  return c;
+}
