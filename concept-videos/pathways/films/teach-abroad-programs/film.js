@@ -320,13 +320,12 @@ function entryScene(t) {
     rr(-120, 38, 260, 26, 13, 'rgba(10,40,70,.35)'); check(220, 50, pop(t, wt('t5', 11), .4));
     g.restore(); glow(0, -740, 500, 'rgba(120,230,255,', .18 * cs); }
   // the officer at the counter
-  rr(140, -250, 520, 250, 30, vgrad(-250, 0, ['#2A8C9C', '#14596A'])); rr(130, -270, 540, 36, 18, '#3FB6C4');
   const stamp = wt('t5', 10);
-  drawPerson(g, 'colleague', { x: 400, y: -150, s: .92, turn: -.35, gaze: t < stamp ? [-.8, .2] : [-.4, .5], noShadow: true,
+  drawPerson(g, 'colleague', { x: 400, y: -40, s: .92, turn: -.35, gaze: t < stamp ? [-.8, .2] : [-.4, .5], noShadow: true,
     expr: states(t, [[0, 'neutral'], [wt('t5', 7), 'curious'], [stamp + .3, 'pleased']]),
     armL: states(t, [[0, 'rest'], [wt('t5', 7), 'present'], [stamp, 'hold'], [stamp + .8, 'rest']]), armR: states(t, [[0, 'rest'], [stamp - .25, 'raise', .2], [stamp, 'hold', .12], [stamp + .6, 'rest']]),
     prop: t > wt('t5', 7) && t < stamp + .8 ? { type: 'card', hand: 'L', color: '#2F4FA8', text: '' } : null, squash: .18 * Math.exp(-Math.pow((t - stamp) / .08, 2)) }, t);
-  rr(130, -120, 540, 120, 0, vgrad(-120, 0, ['#1E7A8A', '#0F4A5A']));
+  rr(140, -250, 520, 250, 30, vgrad(-250, 0, ['#2A8C9C', '#14596A'])); rr(130, -270, 540, 36, 18, '#3FB6C4');
   if (t > stamp) { const s = 1 - .3 * eo(seg(t, stamp, stamp + .2)); glow(330, -270, 160 * s, 'rgba(127,240,192,', .5 * (1 - seg(t, stamp, stamp + 1))); }
   // the student walks in with a diploma
   const wx = lerp(-760, -230, eo(seg(t, TR[2].t0, WALK_END))), walking = t < WALK_END - .1;
@@ -399,10 +398,10 @@ function catchScene(t) {
 const CLOCK = { x: 300, y: -860, r: 70 };
 function dawnCam(t) {
   const it = TR[4], e = it.t0 + it.d;
-  const target = tt => camAt(tt, [[e, 160, -620, 1.3], [VO.t8 + 1.6, 20, -260, 1.2], [VEND('t8') + .6, 0, -240, 1.12], [DUR, 0, -230, 1.1]]);
+  const target = tt => camAt(tt, [[e, 160, -560, 1.3], [e + 1.0, 20, -260, 1.2], [VO.t8 + 2.2, 10, -250, 1.18], [VEND('t8') + .6, 0, -240, 1.12], [DUR, 0, -230, 1.1]]);
   const m = tt => { const c = catchCam(tt), sx = (RING.x - c.x) * c.z + W / 2, sy = (RING.y - c.y) * c.z + FY, z = RING.r * c.z / CLOCK.r; return { x: CLOCK.x - (sx - W / 2) / z, y: CLOCK.y - (sy - FY) / z, z, r: 0 }; };
   if (t < e) return m(t);
-  const a = m(e), b = target(t), u = eio(seg(t, e, e + 1.2));
+  const a = m(e), b = target(t), u = eio(seg(t, e, e + .9));
   return { x: lerp(a.x, b.x, u), y: lerp(a.y, b.y, u), z: Math.exp(lerp(Math.log(a.z), Math.log(b.z), u)), r: 0 };
 }
 function dawnActors(t) {
