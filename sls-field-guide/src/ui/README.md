@@ -210,7 +210,7 @@ export interface IconProps {
 Names: `today` `field` `practice` `pathways` `notebook` `search` `close` `back` `forward` `chevron-down`
 `chevron-right` `link-out` `more` `check` `cross` `star` `star-filled` `flag` `target` `info` `warning` `note`
 `book` `clock` `calendar` `sliders` `cloud` `device` `place` `mic` `stop` `speaker` `sparkle` `shuffle` `plus`
-`trash` `download` `upload` `sun` `moon`. `ICON_NAMES` lists them at run time. `sparkle` is reserved for Claude
+`trash` `download` `upload` `sun` `moon` `play` `captions` `expand` `film`. `ICON_NAMES` lists them at run time. `sparkle` is reserved for Claude
 features. Icons take `currentColor`. No emoji anywhere.
 
 ### Page

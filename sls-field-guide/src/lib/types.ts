@@ -292,6 +292,33 @@ export interface Reading {
   url?: string;
 }
 
+export type FilmKind = 'pathway' | 'concept';
+
+/**
+ * A short explainer film (vertical 9:16, about 35 to 50 seconds) that belongs to a pathway or a concept.
+ * Listed in content/films.json; the files live in media/films/ and are served from films/ beside the page.
+ * Films are an addition to the text, never a replacement for it: every page reads complete without one.
+ */
+export interface Film {
+  /** kebab-case; the files are named after it: <id>.mp4, <id>.vtt, <id>.jpg. */
+  id: string;
+  kind: FilmKind;
+  /** The pathway id (kind 'pathway') or concept id (kind 'concept') it belongs to. */
+  ref: string;
+  /** What the player shows as its title, e.g. "Teaching English abroad". */
+  title: string;
+  /** Running time in whole seconds. */
+  seconds: number;
+  /** A short label for the kind of film, e.g. "explainer short". */
+  look?: string;
+  /** Paths relative to the site root, e.g. "films/teach-abroad-programs.mp4" (the bundle may add "?v=<hash>"). */
+  src: string;
+  /** WebVTT captions, e.g. "films/teach-abroad-programs.vtt". */
+  captions: string;
+  /** Poster image, 1080 x 1920 JPEG, e.g. "films/teach-abroad-programs.jpg". */
+  poster: string;
+}
+
 /** The single bundle the app loads. */
 export interface Content {
   version: string;
@@ -306,6 +333,8 @@ export interface Content {
   scenarios: DeskScenario[];
   courses: Course[];
   readings: Reading[];
+  /** Explainer films. Empty when none have been added. */
+  films: Film[];
 }
 
 // ───────────────────────────── State ─────────────────────────────

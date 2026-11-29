@@ -1,11 +1,14 @@
 // Shared loader + validator for /content. No dependencies.
 // Used by validate-content.mjs (CLI), build-content.mjs (bundle) and the test suite.
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, statSync, openSync, readSync, closeSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const CONTENT_DIR = join(ROOT, 'content');
+/** Where film files live. Paths in content/films.json ("films/<id>.mp4") are relative to this folder. */
+export const MEDIA_DIR = join(ROOT, 'media');
 
 export const STRAND_IDS = [
   'learning', 'learner', 'teaching', 'system', 'society', 'multilingual', 'assessment', 'research', 'technology',
@@ -58,6 +61,7 @@ export function loadContent(dir = CONTENT_DIR) {
     scenarios: opt('scenarios.json', []),
     courses: opt('courses.json', []),
     readings: opt('readings.json', []),
+    films: opt('films.json', []),
   };
 }
 
@@ -66,7 +70,7 @@ export function loadContent(dir = CONTENT_DIR) {
  * strict = cross-file references must resolve (use for the full set).
  * In non-strict mode unresolved references to other files are warnings, so a single file can be checked alone.
  */
-export function validate(c, { strict = true } = {}) {
+export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
   const errors = [];
   const warnings = [];
   const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -431,7 +435,98 @@ export function validate(c, { strict = true } = {}) {
     if (x.url != null && !/^https:\/\/\S+$/.test(x.url)) err(w, 'url must start with https://');
   }
 
+  // ── films ──
+  const films = c.films ?? [];
+  if (!Array.isArray(films)) err('films', 'films.json must be a list');
+  else {
+    unique('films', films, (f) => f?.id);
+    films.forEach((f, i) => {
+      const w = `film ${f?.id ?? `#${i}`}`;
+      if (!f || typeof f !== 'object' || Array.isArray(f)) return err(w, 'expected an object');
+      idOk(w, f.id);
+      if (!FILM_KINDS.includes(f.kind)) err(w, `kind must be one of ${FILM_KINDS.join(', ')}`);
+      else if (typeof f.ref !== 'string' || !f.ref) err(w, 'ref is required (the pathway or concept id the film belongs to)');
+      else if (!(f.kind === 'pathway' ? pathwayIds : conceptIds).has(f.ref)) ref(w, `ref "${f.ref}" is not a known ${f.kind}`);
+      text(`${w}.title`, f.title, 10);
+      if (f.look != null) text(`${w}.look`, f.look, 4);
+      if (!Number.isInteger(f.seconds) || f.seconds < 5 || f.seconds > 180) err(w, 'seconds must be a whole number of seconds between 5 and 180');
+      else if (f.seconds < 30 || f.seconds > 60) warn(w, `${f.seconds} seconds; pathway films run 35 to 50`);
+      for (const [k, ext] of [['src', 'mp4'], ['captions', 'vtt'], ['poster', 'jpg']]) {
+        const v = f[k];
+        if (typeof v !== 'string' || !FILM_PATH(ext).test(v)) {
+          err(`${w}.${k}`, `must look like "films/${typeof f.id === 'string' ? f.id : '<id>'}.${ext}"`);
+          continue;
+        }
+        if (typeof f.id === 'string' && v !== `films/${f.id}.${ext}`) warn(`${w}.${k}`, `name the file after the film: films/${f.id}.${ext}`);
+        const file = join(mediaRoot, v);
+        if (!existsSync(file)) {
+          ref(`${w}.${k}`, `file ${v} is not in ${MEDIA_LABEL(mediaRoot)}`);
+          continue;
+        }
+        const problem = filmFileProblem(file, ext);
+        if (problem) err(`${w}.${k}`, `${v}: ${problem}`);
+      }
+    });
+  }
+
   return { errors, warnings };
+}
+
+const FILM_KINDS = ['pathway', 'concept'];
+const FILM_PATH = (ext) => new RegExp(`^films/[a-z0-9][a-z0-9-]*\\.${ext}$`);
+const MEDIA_LABEL = (root) => (root.startsWith(ROOT) ? root.slice(ROOT.length + 1) || '.' : root);
+/** Size limits for film files, in bytes. */
+export const FILM_LIMITS = { mp4: 10 * 1024 * 1024, jpg: 300 * 1024, vtt: 200 * 1024 };
+
+function head(file, n) {
+  const fd = openSync(file, 'r');
+  try {
+    const buf = Buffer.alloc(n);
+    const got = readSync(fd, buf, 0, n, 0);
+    return buf.subarray(0, got);
+  } finally {
+    closeSync(fd);
+  }
+}
+
+/** What is wrong with a film file, or null: size limits and the first bytes of each type. */
+export function filmFileProblem(file, ext) {
+  const size = statSync(file).size;
+  if (size === 0) return 'the file is empty';
+  if (size > FILM_LIMITS[ext]) return `${(size / 1024 / 1024).toFixed(2)} MB; the limit is ${(FILM_LIMITS[ext] / 1024 / 1024).toFixed(ext === 'mp4' ? 0 : 2)} MB`;
+  const b = head(file, 16);
+  if (ext === 'mp4' && b.subarray(4, 8).toString('latin1') !== 'ftyp') return 'not an MP4 file (no ftyp box at the start)';
+  if (ext === 'jpg' && !(b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff)) return 'not a JPEG image';
+  if (ext === 'vtt' && !/^(?:\uFEFF)?WEBVTT(?:[ \t]|\r?\n|$)/.test(b.toString('utf8'))) return 'a WebVTT file must start with WEBVTT';
+  return null;
+}
+
+/**
+ * The films as they go into content.json: only those whose pathway or concept is in the bundle and
+ * whose files exist, with "?v=<hash of the file>" on each path so a changed file gets a new URL
+ * (the host can then cache films for a long time).
+ */
+export function bundleFilms(films, { pathwayIds, conceptIds, mediaRoot = MEDIA_DIR }) {
+  if (!Array.isArray(films)) return [];
+  const version = (p) => {
+    const file = join(mediaRoot, p);
+    if (!existsSync(file)) return null;
+    return `${p}?v=${createHash('sha1').update(readFileSync(file)).digest('hex').slice(0, 10)}`;
+  };
+  const out = [];
+  for (const f of films) {
+    if (!f || typeof f !== 'object') continue;
+    const known = f.kind === 'pathway' ? pathwayIds : f.kind === 'concept' ? conceptIds : null;
+    if (!known || !known.has(f.ref)) continue;
+    const ok = [['src', 'mp4'], ['captions', 'vtt'], ['poster', 'jpg']].every(([k, ext]) => typeof f[k] === 'string' && FILM_PATH(ext).test(f[k]));
+    if (!ok) continue;
+    const src = version(f.src);
+    const captions = version(f.captions);
+    const poster = version(f.poster);
+    if (!src || !captions || !poster) continue;
+    out.push({ ...f, src, captions, poster });
+  }
+  return out;
 }
 
 /** Summary counts for reporting. */
@@ -455,6 +550,7 @@ export function stats(c) {
     scenarios: c.scenarios.length,
     courses: c.courses.length,
     readings: c.readings.length,
+    films: (c.films ?? []).length,
     perStrand,
   };
 }

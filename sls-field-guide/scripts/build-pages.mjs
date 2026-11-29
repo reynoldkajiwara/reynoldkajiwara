@@ -8,9 +8,12 @@
  *                    head and body), with the stylesheet inlined. See docs/hosting-contract.md.
  *
  * Publish page.html with app.js and content.json beside it.
+ *
+ * Films: every file content.json's films name is copied from media/films/ to dist/films/ (plus an
+ * <id>.srt beside it when there is one), for the plain site. The artifact page does not show films.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -38,6 +41,29 @@ try {
   if (!Array.isArray(content.concepts) || content.concepts.length === 0) throw new Error('no concepts');
 } catch (e) {
   fail(`dist/content.json is not a content bundle (${e.message}).`);
+}
+
+// ── films: media/films/<file> -> dist/films/<file>, only the files the bundle names ──
+const MEDIA_FILMS = join(ROOT, 'media', 'films');
+const DIST_FILMS = join(DIST, 'films');
+rmSync(DIST_FILMS, { recursive: true, force: true });
+const bundledFilms = JSON.parse(readFileSync(join(DIST, 'content.json'), 'utf8')).films ?? [];
+let filmBytes = 0;
+const filmFiles = new Set();
+for (const f of Array.isArray(bundledFilms) ? bundledFilms : []) {
+  for (const k of ['src', 'captions', 'poster']) {
+    const rel = String(f?.[k] ?? '').split('?')[0];
+    if (!/^films\/[a-z0-9][a-z0-9-]*\.(mp4|vtt|jpg)$/.test(rel)) fail(`film ${f?.id}: ${k} "${f?.[k]}" is not a films/ path.`);
+    filmFiles.add(rel.slice('films/'.length));
+  }
+  if (typeof f?.id === 'string' && existsSync(join(MEDIA_FILMS, `${f.id}.srt`))) filmFiles.add(`${f.id}.srt`);
+}
+for (const name of filmFiles) {
+  const from = join(MEDIA_FILMS, name);
+  if (!existsSync(from)) fail(`media/films/${name} is named in content/films.json but is not there.`);
+  mkdirSync(DIST_FILMS, { recursive: true });
+  copyFileSync(from, join(DIST_FILMS, name));
+  filmBytes += statSync(from).size;
 }
 
 // ── names: one source of truth, src/lib/brand.ts ──
@@ -165,5 +191,6 @@ writeFileSync(join(DIST, 'page.html'), pageHtml);
 const kb = (f) => `${(statSync(join(DIST, f)).size / 1024).toFixed(1)} KB`;
 console.log(
   `build-pages: index.html ${kb('index.html')}, page.html ${kb('page.html')} ` +
-    `(with app.js ${kb('app.js')}, content.json ${kb('content.json')}); ${fontStylesheets.length} font stylesheet link(s); sw ${SW_VERSION}.`,
+    `(with app.js ${kb('app.js')}, content.json ${kb('content.json')}); ${fontStylesheets.length} font stylesheet link(s); sw ${SW_VERSION}; ` +
+    `${filmFiles.size ? `${filmFiles.size} film files (${(filmBytes / 1024 / 1024).toFixed(1)} MB) in dist/films` : 'no films'}.`,
 );
