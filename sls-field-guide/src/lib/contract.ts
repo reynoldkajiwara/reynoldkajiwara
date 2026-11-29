@@ -7,7 +7,7 @@
  */
 import type { Signal, ReadonlySignal } from '@preact/signals';
 import type {
-  CardState, Concept, Content, Course, Debate, DeskScenario, FieldNote, Grade, Item, Mastery,
+  CardState, Concept, Content, Course, Debate, DeskScenario, FieldNote, Film, FilmKind, Grade, Item, Mastery,
   Pathway, Person, Prefs, Reading, Strand, StrandId, TimelineEvent, UserState,
 } from './types';
 
@@ -44,6 +44,8 @@ export interface ContentIndex extends Content {
   glossary: GlossaryEntry[];
   readingsByStrand: Record<StrandId, Reading[]>;
   timelineByDecade: { decade: number; events: TimelineEvent[] }[];
+  /** Films by what they belong to: filmsByRef.pathway[pathwayId], filmsByRef.concept[conceptId]. */
+  filmsByRef: Record<FilmKind, Record<string, Film[]>>;
 }
 
 export interface ContentModule {

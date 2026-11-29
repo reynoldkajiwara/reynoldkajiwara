@@ -23,6 +23,19 @@ function topLevel(): boolean {
   }
 }
 
+/**
+ * True on the plain site build (dist/index.html) opened top-level, on any connection. Films use this:
+ * their files are published beside index.html, never beside the artifact page.
+ */
+export function isPlainSite(): boolean {
+  try {
+    if (typeof window === 'undefined' || typeof document === 'undefined') return false;
+    return !!document.querySelector('meta[name="ao-standalone"]') && topLevel();
+  } catch {
+    return false;
+  }
+}
+
 /** True on the plain site build (dist/index.html), top-level, over https or localhost. */
 export function isSiteApp(): boolean {
   try {

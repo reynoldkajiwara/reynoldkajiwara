@@ -4,7 +4,7 @@ import type { ReadonlySignal } from '@preact/signals';
 import type { ContentIndex, ContentModule, GlossaryEntry } from './contract';
 import { STRAND_IDS } from './types';
 import type {
-  Concept, Content, Course, Debate, Item, Person, Reading, StrandId, TimelineEvent,
+  Concept, Content, Course, Debate, Film, Item, Person, Reading, StrandId, TimelineEvent,
 } from './types';
 import { sanitizeContent } from './sanitize';
 import { fold } from './util';
@@ -60,6 +60,7 @@ export function indexContent(c: Content): ContentIndex {
   const scenarios = list<Content['scenarios'][number]>(c.scenarios);
   const courses = list<Course>(c.courses);
   const readings = list<Reading>(c.readings);
+  const films = list<Film>(c.films);
 
   const strandById = dict() as ContentIndex['strandById'];
   for (const s of strands) strandById[s.id] = s;
@@ -161,13 +162,23 @@ export function indexContent(c: Content): ContentIndex {
     .sort((a, b) => a[0] - b[0])
     .map(([decade, events]) => ({ decade, events }));
 
+  // Films: only those whose pathway or concept is in the bundle, shortest first within each.
+  const filmsByRef: ContentIndex['filmsByRef'] = { pathway: dict<Film[]>(), concept: dict<Film[]>() };
+  for (const f of films) {
+    const known = f.kind === 'pathway' ? pathwayById[f.ref] : f.kind === 'concept' ? conceptById[f.ref] : undefined;
+    if (known) push(filmsByRef[f.kind], f.ref, f);
+  }
+  for (const kind of ['pathway', 'concept'] as const) {
+    for (const ref of Object.keys(filmsByRef[kind])) filmsByRef[kind][ref].sort((a, b) => a.seconds - b.seconds);
+  }
+
   return {
     version: String(c.version ?? ''),
     builtAt: String(c.builtAt ?? ''),
-    strands, concepts, items, people, timeline, debates, pathways, scenarios, courses, readings,
+    strands, concepts, items, people, timeline, debates, pathways, scenarios, courses, readings, films,
     strandById, conceptById, conceptsByStrand, itemById, itemsByConcept, personById, peopleByConcept,
     pathwayById, debateById, debatesByConcept, scenarioById, courseBySlug, coursesByConcept, unlocks,
-    glossary, readingsByStrand, timelineByDecade,
+    glossary, readingsByStrand, timelineByDecade, filmsByRef,
   };
 }
 

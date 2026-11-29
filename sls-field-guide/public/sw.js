@@ -9,6 +9,9 @@
  *   - Page loads (navigations) are answered with the cached index.html, so the app opens offline.
  *   - Google Fonts (the stylesheet and the font files): cache-first, kept across versions.
  *   - Anything else from another origin is never touched or cached.
+ *   - Films (films/*) are never precached, cached or answered here: they go straight to the network,
+ *     so Range requests (which iOS Safari needs for video) reach the host untouched. Offline, the
+ *     film card says it needs a connection.
  *
  * The new worker waits until the page asks it to take over (the "A new version is ready" toast).
  */
@@ -33,6 +36,7 @@ const SHELL = [
 const scopeUrl = new URL(self.registration ? self.registration.scope : './', self.location.href);
 const shellPaths = new Set(SHELL.map((p) => new URL(p, scopeUrl).pathname));
 const indexUrl = new URL('./index.html', scopeUrl).href;
+const filmsPath = new URL('./films/', scopeUrl).pathname;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -86,6 +90,9 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
+
+  // Films: not ours to answer. Returning here leaves the request (and its Range header) to the browser.
+  if (url.origin === self.location.origin && url.pathname.startsWith(filmsPath)) return;
 
   if (url.origin !== self.location.origin) {
     if (FONT_HOSTS.includes(url.hostname)) event.respondWith(cacheFirst(request));

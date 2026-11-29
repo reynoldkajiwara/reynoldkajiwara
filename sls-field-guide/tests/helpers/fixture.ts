@@ -55,6 +55,7 @@ export function fixtureBundle(): Content {
     scenarios: c.scenarios.map((s) => ({ ...s, concepts: keep(s.concepts), pathways: (s.pathways ?? []).filter((id) => pathwayIds.has(id)) })),
     courses: c.courses.map((x) => ({ ...x, concepts: keep(x.concepts) })),
     readings: c.readings,
+    films: [],
   };
 }
 

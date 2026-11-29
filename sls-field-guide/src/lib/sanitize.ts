@@ -313,6 +313,32 @@ function fixReading(r: Rec, strands: ReadonlySet<string>): Fixed {
   return p.out;
 }
 
+/**
+ * A film file path: relative to the site root, inside films/, with the right extension, and nothing
+ * that could leave the folder or name another scheme. An optional "?v=<hash>" (added by the bundler) is kept.
+ */
+export function filmPath(x: unknown, ext: 'mp4' | 'vtt' | 'jpg'): x is string {
+  return typeof x === 'string' && new RegExp(`^films/[a-z0-9][a-z0-9-]*\\.${ext}(?:\\?v=[0-9a-f]{4,40})?$`).test(x);
+}
+
+const FILM_KINDS = ['pathway', 'concept'] as const;
+
+function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<string>): Fixed {
+  if (!FILM_KINDS.includes(r.kind as (typeof FILM_KINDS)[number])) return 'unknown kind';
+  if (!hasText(r.ref)) return 'no ref';
+  if (!(r.kind === 'pathway' ? pathways : concepts).has(r.ref)) return `no such ${r.kind as string}`;
+  if (!hasText(r.title)) return 'no title';
+  if (!filmPath(r.src, 'mp4')) return 'no usable src';
+  if (!filmPath(r.captions, 'vtt')) return 'no usable captions';
+  if (!filmPath(r.poster, 'jpg')) return 'no usable poster';
+  const secs = num(r.seconds);
+  if (secs === undefined || secs <= 0 || secs > 600) return 'no running time';
+  const p = new Patch(r);
+  if (secs !== r.seconds) p.set('seconds', secs);
+  p.optText('look');
+  return p.out;
+}
+
 // ───────────────────────── the bundle ─────────────────────────
 
 interface Tally {
@@ -395,6 +421,8 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
 
   const C = concepts.ids;
   const P = pathways.ids;
+  // After pathways and concepts: a film whose pathway or concept is gone is dropped with it.
+  const films = sweep(tally, 'film', c.films, (r) => fixFilm(r, P, C));
   const conceptRefs = (k: string, optional = false) => (p: Patch) => p.list(k, (v) => keepKnown(v, C), optional);
 
   prune(tally, concepts.list, (p) => {
@@ -426,6 +454,7 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
     scenarios: scenarios.list,
     courses: courses.list,
     readings: readings.list,
+    films: films.list,
   } as unknown as Content;
   return { content, dropped: tally.dropped, repaired: tally.repaired };
 }
