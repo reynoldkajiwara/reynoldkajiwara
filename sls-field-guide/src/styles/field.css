@@ -693,3 +693,34 @@
     grid-template-columns: var(--split-a, minmax(0, 1.6fr)) minmax(11rem, 1fr);
   }
 }
+
+/* ── A concept's film, at the head of the side column (after the entry on a phone) ── */
+.field-film {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.field-film + * {
+  margin-top: var(--sp-6);
+}
+
+.field-film__intro {
+  width: 100%;
+  margin: 0 0 var(--sp-2);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+@media (min-width: 37.5rem) {
+  .field-film {
+    align-items: flex-start;
+    --film-max-h: min(68vh, calc(100vh - 16rem));
+  }
+
+  .field-film__intro {
+    text-align: left;
+  }
+}

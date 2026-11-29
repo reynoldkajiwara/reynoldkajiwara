@@ -14,6 +14,8 @@ blank, unreadable or broken for the viewer, usually with no visible error.
   margin, `img{max-width:100%}`, and `[hidden]{display:none!important}`.
 - `<title>` is the app's name, within the first 8 KB: `Aʻo Field Guide`.
 - Files published beside the page (`app.js`, `content.json`) load by relative URL. `fetch('./content.json')` works.
+- Films (`films/*.mp4`) are not published with the artifact. The app shows film UI only where
+  `<meta name="ao-standalone">` is present (the plain site), so the artifact page shows none.
 
 ## Network
 

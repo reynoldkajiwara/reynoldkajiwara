@@ -49,6 +49,8 @@ export { FeedbackCard, AiNote } from './FeedbackCard';
 export type { FeedbackCardProps } from './FeedbackCard';
 export { ListenButton } from './ListenButton';
 export type { ListenButtonProps } from './ListenButton';
+export { FilmPlayer } from './FilmPlayer';
+export type { FilmPlayerProps } from './FilmPlayer';
 export { DictateButton } from './DictateButton';
 export type { DictateButtonProps } from './DictateButton';
 export { SearchPalette } from './SearchPalette';

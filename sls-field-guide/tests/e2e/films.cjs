@@ -1,0 +1,340 @@
+/*
+ * Film checks, run from smoke.cjs (and its --full run). Builds nothing and needs no real film.
+ *
+ * makeFilmSite(dist) copies dist to a temporary folder and puts the fixture films in
+ * (tests/fixtures/films: a 2-second 270 x 480 H.264 + AAC clip, its poster and captions, and films.json),
+ * the way a build with films would. It is served with Range support. Then, at phone size unless noted:
+ *
+ *   pathway page  the poster card sits after the summary and before "The work", nothing is loaded before
+ *                 the press, the play button is named for the film, Enter on it plays (the time advances),
+ *                 the English captions track is there and showing, the video was fetched with Range
+ *                 requests (206), the captions toggle works, a hidden tab pauses it, leaving the page pauses it
+ *   missing file  the "did not load" line and Try again, no broken player, no uncaught error
+ *   others        the hub's "Watch first" list and the film marker, a concept film, a pathway without one,
+ *                 Today's stretch card ("Includes a short film"), and no film UI in the artifact page
+ *   layout        the pathway page with a film at 390x844, 466x678, 626x890, 890x626 and 1280x800: no sideways
+ *                 scroll, the play button on screen and not under the tab bar, the card within the viewport's
+ *                 height, beside the text from 600px wide
+ */
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { serveStatic } = require('./serve.cjs');
+
+const FIXTURE = path.join(__dirname, '..', 'fixtures', 'films');
+const PATH_FILM = 'teach-abroad-programs';
+const MISSING = 'efl-career-abroad';
+
+/** A copy of dist with the fixture films in it. `films` overrides the fixture list. */
+function makeFilmSite(dist, films = null) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'ao-film-site-'));
+  fs.cpSync(dist, root, { recursive: true });
+  fs.mkdirSync(path.join(root, 'films'), { recursive: true });
+  for (const f of fs.readdirSync(FIXTURE)) if (/\.(mp4|vtt|jpg)$/.test(f)) fs.copyFileSync(path.join(FIXTURE, f), path.join(root, 'films', f));
+  const content = JSON.parse(fs.readFileSync(path.join(root, 'content.json'), 'utf8'));
+  const list = films || JSON.parse(fs.readFileSync(path.join(FIXTURE, 'films.json'), 'utf8'));
+  for (const f of list) {
+    const known = f.kind === 'pathway' ? content.pathways.some((p) => p.id === f.ref) : content.concepts.some((c) => c.id === f.ref);
+    if (!known) throw new Error(`fixture film ${f.id}: ${f.kind} "${f.ref}" is not in ${dist}/content.json`);
+  }
+  content.films = list;
+  fs.writeFileSync(path.join(root, 'content.json'), JSON.stringify(content));
+  return { root, content, films: list };
+}
+
+/** The artifact page, wrapped the way the host wraps it, at /artifact.html. */
+function artifactRoute(root) {
+  return (req, res, p) => {
+    if (p !== '/artifact.html') return false;
+    const html = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"></head><body>${fs.readFileSync(path.join(root, 'page.html'), 'utf8')}</body></html>`;
+    res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
+    res.end(html);
+    return true;
+  };
+}
+
+/** Local day number, as src/lib/dates.ts dayNumber(). */
+const dayNumber = (d) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
+
+async function run({ browser, dist, key, openPage, navigate, measure }) {
+  const failures = [];
+  let checks = 0;
+  const check = (ok, what) => { checks += 1; if (!ok) failures.push(what); return ok; };
+  const site = makeFilmSite(dist);
+  const log = [];
+  const server = await serveStatic(site.root, { cacheControl: 'no-store', extra: artifactRoute(site.root), log });
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const base = `${origin}/index.html`;
+  const film = site.films.find((f) => f.id === PATH_FILM);
+  const pathway = site.content.pathways.find((p) => p.id === PATH_FILM);
+  const concept = site.films.find((f) => f.kind === 'concept');
+  const filmless = site.content.pathways.find((p) => !site.films.some((f) => f.ref === p.id));
+  const PHONE = { width: 390, height: 844, scheme: 'light' };
+  /** Errors other than the missing film's own 404s and aborted media fetches when a film is left. */
+  // missing: the 404s are expected, and so is the console line Chromium writes for each (it names no URL).
+  const realErrors = (errs, missing = false) => errs.splice(0).filter((e) => !e.includes(`/films/${MISSING}.`) && !(/request failed: .*\/films\/.*ERR_ABORTED/.test(e)) && !(missing && /^console: Failed to load resource: .*404/.test(e)));
+  const errCheck = (errs, where, missing = false) => { const e = realErrors(errs, missing); check(e.length === 0, `${where}: ${e.join(' | ')}`); };
+  const fail = (where, e) => check(false, `${where}: ${String(e && e.message || e).split('\n')[0]}`);
+  const vid = (page) => page.locator('#main .ui-film video');
+
+  /** Wait in the page until the film's time has moved (or it played to its end). */
+  const advanced = (page, timeout = 8000) => page.waitForFunction(() => {
+    const v = document.querySelector('#main .ui-film video');
+    return v && (v.currentTime > 0.25 || v.ended);
+  }, null, { timeout }).then(() => true, () => false);
+
+  // ── the pathway page: card, keyboard, playback, captions, Range, pausing ──
+  {
+    const { ctx, page, errs } = await openPage(browser, base, { ...PHONE, key, hash: `path-${PATH_FILM}` });
+    const where = `#path-${PATH_FILM}`;
+    try {
+      await navigate(page, `path-${PATH_FILM}`);
+      const card = await page.evaluate(() => {
+        const fig = document.querySelector('#main .ui-film');
+        const work = [...document.querySelectorAll('#main h2')].find((h) => h.textContent.trim() === 'The work');
+        const header = document.querySelector('#main .ui-page-header');
+        const img = fig && fig.querySelector('img.ui-film__poster');
+        const v = fig && fig.querySelector('video');
+        const intro = document.querySelector('#main .path-filmed__intro');
+        return {
+          n: document.querySelectorAll('#main .ui-film').length,
+          afterHeader: !!(fig && header && header.compareDocumentPosition(fig) & Node.DOCUMENT_POSITION_FOLLOWING),
+          beforeWork: !!(fig && work && fig.compareDocumentPosition(work) & Node.DOCUMENT_POSITION_FOLLOWING),
+          poster: !!(img && img.complete && img.naturalWidth > 0),
+          src: v && v.getAttribute('src'), preload: v && v.preload, autoplay: v && v.autoplay, controls: v && v.controls,
+          intro: intro && intro.textContent.trim(),
+          meta: fig && fig.querySelector('.ui-film__meta').textContent.trim(),
+        };
+      });
+      check(card.n === 1, `${where}: ${card.n} film cards`);
+      check(card.afterHeader && card.beforeWork, `${where}: the film is not between the summary and "The work"`);
+      check(card.poster, `${where}: the poster did not load`);
+      check(card.src === null && card.preload === 'none' && !card.autoplay && !card.controls, `${where}: the film loads or plays before the press (${JSON.stringify(card)})`);
+      check(card.intro === `A ${film.seconds}-second look at this path`, `${where}: lead-in reads ${JSON.stringify(card.intro)}`);
+      check(/^2 seconds, test clip$/.test(card.meta || ''), `${where}: length line reads ${JSON.stringify(card.meta)}`);
+      check(!log.some((r) => r.path.endsWith('.mp4') || r.path.endsWith('.vtt')), `${where}: the film or captions were fetched before the press`);
+      const play = page.getByRole('button', { name: `Play the film: ${film.title}, 2 seconds`, exact: true });
+      check((await play.count()) === 1, `${where}: no play button named for the film`);
+
+      // Keyboard: Tab to the play button, see the focus ring, press Enter.
+      let focused = false;
+      for (let i = 0; i < 80 && !focused; i += 1) {
+        await page.keyboard.press('Tab');
+        focused = await page.evaluate(() => document.activeElement && document.activeElement.classList.contains('ui-film__start'));
+      }
+      check(focused, `${where}: Tab never reaches the play button`);
+      if (focused) {
+        const ring = await page.evaluate(() => { const b = document.activeElement; const cs = getComputedStyle(b); return { fv: b.matches(':focus-visible'), style: cs.outlineStyle, width: parseFloat(cs.outlineWidth) }; });
+        check(ring.fv && ring.style !== 'none' && ring.width >= 2, `${where}: no visible focus on the play button (${JSON.stringify(ring)})`);
+        await page.keyboard.press('Enter');
+      } else await play.click();
+      check(await advanced(page), `${where}: the film did not play after Enter`);
+      const after = await page.evaluate(async () => {
+        const v = document.querySelector('#main .ui-film video');
+        const t = v.querySelector('track');
+        const tt = v.textTracks[0];
+        const t0 = performance.now();
+        while (t && t.readyState !== 2 && performance.now() - t0 < 4000) await new Promise((r) => setTimeout(r, 50));
+        return {
+          src: v.getAttribute('src'), controls: v.controls, playsInline: v.playsInline, muted: v.muted,
+          track: t ? { kind: t.kind, srclang: t.srclang, isDefault: t.default, ready: t.readyState, cues: tt && tt.cues ? tt.cues.length : 0 } : null,
+          mode: tt && tt.mode,
+        };
+      });
+      check(after.controls && after.playsInline && !after.muted, `${where}: once playing: ${JSON.stringify(after)}`);
+      check(after.track && after.track.kind === 'captions' && after.track.srclang === 'en' && after.track.isDefault, `${where}: no default English captions track (${JSON.stringify(after.track)})`);
+      check(after.mode === 'showing' && after.track && after.track.ready === 2 && after.track.cues === 2, `${where}: captions not showing (${after.mode}, ${JSON.stringify(after.track)})`);
+      const mp4 = log.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
+      check(mp4.length > 0 && mp4.every((r) => r.range && r.status === 206), `${where}: the film was not fetched with Range requests (${JSON.stringify(mp4.slice(0, 3))})`);
+
+      // The captions toggle.
+      const cc = page.locator('#main .ui-film__tool', { hasText: 'Captions' });
+      await cc.click();
+      const off = await page.evaluate(() => [document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed'), document.querySelector('#main .ui-film video').textTracks[0].mode]);
+      await cc.click();
+      const on = await page.evaluate(() => [document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed'), document.querySelector('#main .ui-film video').textTracks[0].mode]);
+      check(off[0] === 'false' && off[1] === 'hidden' && on[0] === 'true' && on[1] === 'showing', `${where}: captions toggle off ${off}, on ${on}`);
+
+      // A hidden tab pauses the film.
+      const replay = () => page.evaluate(async () => {
+        const v = document.querySelector('#main .ui-film video');
+        v.currentTime = 0; v.loop = true;
+        try { await v.play(); } catch (e) { return `play() rejected: ${e.name}`; }
+        return v.paused ? 'still paused' : 'playing';
+      });
+      const r1 = await replay();
+      check(r1 === 'playing', `${where}: could not play again (${r1})`);
+      const hidden = await page.evaluate(async () => {
+        Object.defineProperty(document, 'hidden', { configurable: true, get: () => true });
+        document.dispatchEvent(new Event('visibilitychange'));
+        await new Promise((r) => setTimeout(r, 100));
+        const v = document.querySelector('#main .ui-film video');
+        const paused = v.paused;
+        delete document.hidden;
+        return paused;
+      });
+      check(hidden, `${where}: a hidden tab does not pause the film`);
+
+      // Leaving the page pauses it.
+      const r2 = await replay();
+      check(r2 === 'playing', `${where}: could not play again before leaving (${r2})`);
+      await page.evaluate(() => { window.__aoFilm = document.querySelector('#main .ui-film video'); });
+      await navigate(page, 'pathways');
+      const left = await page.evaluate(() => ({ paused: window.__aoFilm.paused, attached: document.contains(window.__aoFilm), cards: document.querySelectorAll('#main .ui-film').length }));
+      check(left.paused && !left.attached && left.cards === 0, `${where}: leaving the page: ${JSON.stringify(left)}`);
+
+      // The hub: "Watch first" lists the films' pathways, and their rows carry the film marker.
+      const hub = await page.evaluate(() => {
+        const h2 = [...document.querySelectorAll('#main h2')].map((h) => h.textContent.trim());
+        const sec = [...document.querySelectorAll('#main section')].find((s) => /Watch first/.test(s.querySelector('h2')?.textContent || ''));
+        return { first: h2[0], links: sec ? [...sec.querySelectorAll('a')].map((a) => a.getAttribute('href')) : [], marks: [...document.querySelectorAll('#main .path-row__film')].map((m) => m.textContent.trim()) };
+      });
+      check(hub.first === 'Watch first', `#pathways: the first section is ${JSON.stringify(hub.first)}, not "Watch first"`);
+      const filmedPaths = site.films.filter((f) => f.kind === 'pathway').map((f) => `#path-${f.ref}`);
+      check(filmedPaths.every((h) => hub.links.includes(h)) && hub.links.length === filmedPaths.length, `#pathways: "Watch first" links ${hub.links.join(', ')}`);
+      check(hub.marks.includes('Film, 2 seconds'), `#pathways: no "Film, 2 seconds" marker (${hub.marks.join(' | ')})`);
+
+      // A concept film, and a pathway without one.
+      await navigate(page, `c-${concept.ref}`);
+      const c = await page.evaluate(() => ({ n: document.querySelectorAll('#main .ui-film').length, intro: (document.querySelector('#main .field-film__intro') || {}).textContent }));
+      check(c.n === 1 && c.intro === 'A 2-second look at this idea', `#c-${concept.ref}: concept film ${JSON.stringify(c)}`);
+      await navigate(page, `path-${filmless.id}`);
+      const none = await page.evaluate(() => document.querySelectorAll('#main .ui-film, #main .path-filmed').length);
+      check(none === 0, `#path-${filmless.id}: film UI on a pathway without a film`);
+    } catch (e) { fail(where, e); }
+    errCheck(errs, where);
+    await ctx.close();
+  }
+
+  // ── a film whose files are missing ──
+  {
+    const where = `#path-${MISSING}`;
+    const { ctx, page, errs } = await openPage(browser, base, { ...PHONE, key, hash: `path-${MISSING}` });
+    try {
+      await navigate(page, `path-${MISSING}`);
+      await page.waitForTimeout(300);
+      const placeholder = await page.evaluate(() => (document.querySelector('#main .ui-film__placeholder') || {}).textContent);
+      check(placeholder === 'A film whose files are missing', `${where}: a missing poster shows ${JSON.stringify(placeholder)}, not the title`);
+      await page.locator('#main .ui-film__start').click();
+      const msg = page.locator('#main .ui-film__msg');
+      const shown = await msg.waitFor({ state: 'visible', timeout: 8000 }).then(() => true, () => false);
+      check(shown, `${where}: no error state after play`);
+      if (shown) {
+        const st = await page.evaluate(() => {
+          const v = document.querySelector('#main .ui-film video');
+          return { text: document.querySelector('#main .ui-film__msg-text').textContent, videoHidden: getComputedStyle(v).visibility === 'hidden', controls: v.controls };
+        });
+        check(st.text === 'This film did not load.' && st.videoHidden && !st.controls, `${where}: error state ${JSON.stringify(st)}`);
+        const again = page.getByRole('button', { name: 'Try again', exact: true });
+        check((await again.count()) === 1, `${where}: no Try again`);
+        await again.click();
+        const back = await msg.waitFor({ state: 'visible', timeout: 8000 }).then(() => true, () => false);
+        check(back, `${where}: Try again on a missing film does not settle back to the message`);
+      }
+      const text = await page.evaluate(() => document.getElementById('main').innerText);
+      check(/The work/.test(text) && /First steps/.test(text), `${where}: the page text is not complete beside a failed film`);
+      const other404 = log.filter((q) => q.status === 404 && !q.path.startsWith(`/films/${MISSING}.`));
+      check(other404.length === 0, `${where}: unexpected 404s ${other404.map((q) => q.path).join(', ')}`);
+    } catch (e) { fail(where, e); }
+    errCheck(errs, where, true);
+    await ctx.close();
+  }
+
+  // ── Today: a stretch pathway with a film says so ──
+  {
+    const where = '#today stretch';
+    // A day whose stretch is a pathway (kinds rotate by day number), every pathway with a film, one concept learned.
+    let day = new Date(); day.setHours(12, 0, 0, 0);
+    while (((dayNumber(day) % 3) + 3) % 3 !== 2) day = new Date(day.getTime() + 86400000);
+    const all = site.content.pathways.map((p) => ({ ...film, id: p.id, ref: p.id }));
+    const learnedAt = day.getTime() - 86400000;
+    const state = { v: 1, prefs: { welcomed: true, at: 1 }, concepts: { [site.content.concepts[0].id]: { seen: learnedAt, learned: learnedAt, at: learnedAt } } };
+    // Its own site (a service worker would answer content.json from its cache, past any test route).
+    const todaySite = makeFilmSite(dist, all);
+    const todayServer = await serveStatic(todaySite.root, { cacheControl: 'no-store' });
+    const todayBase = `http://127.0.0.1:${todayServer.address().port}/index.html`;
+    const { ctx, page, errs } = await openPage(browser, todayBase, { ...PHONE, key, hash: 'about', state });
+    try {
+      await page.clock.setFixedTime(day);
+      await page.goto(`${todayBase}#today`, { waitUntil: 'load' });
+      await navigate(page, 'today');
+      const st = await page.evaluate(() => ({ text: (document.querySelector('#main .today-stretch') || {}).innerText || '', film: (document.querySelector('#main .today-stretch__film') || {}).textContent || '' }));
+      check(st.text && st.film.trim() === 'Includes a short film, 2 seconds.', `${where}: stretch card ${JSON.stringify(st).slice(0, 200)}`);
+    } catch (e) { fail(where, e); }
+    errCheck(errs, where);
+    await ctx.close();
+    todayServer.close();
+    fs.rmSync(todaySite.root, { recursive: true, force: true });
+  }
+
+  // ── layout: the pathway page with a film at five sizes ──
+  for (const size of [
+    { name: 'phone', width: 390, height: 844 }, { name: 'fold-closed', width: 466, height: 678 },
+    { name: 'fold-open', width: 626, height: 890 }, { name: 'fold-side', width: 890, height: 626 },
+    { name: 'desk', width: 1280, height: 800 },
+  ]) {
+    for (const scheme of size.name === 'phone' || size.name === 'desk' ? ['light', 'dark'] : ['light']) {
+      const where = `layout ${size.name} ${scheme} ${size.width}x${size.height}`;
+      const { ctx, page, errs } = await openPage(browser, base, { width: size.width, height: size.height, scheme, key, hash: `path-${PATH_FILM}` });
+      try {
+        await navigate(page, `path-${PATH_FILM}`);
+        const m = await measure(page);
+        check(m.sw <= m.cw, `${where}: sideways scroll ${m.sw} > ${m.cw}`);
+        check(m.barTop === null || m.maxBottom <= m.barTop + 0.5, `${where}: under the tab bar: ${m.maxBottom} > ${m.barTop} (${m.last})`);
+        const geo = await page.evaluate(() => {
+          const fig = document.querySelector('#main .ui-film');
+          const btn = fig.querySelector('.ui-film__start');
+          btn.scrollIntoView({ block: 'center' });
+          const b = btn.getBoundingClientRect();
+          const f = fig.getBoundingClientRect();
+          const text = document.querySelector('#main .path-filmed__text').getBoundingClientRect();
+          const hit = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2);
+          const bar = document.querySelector('.shell-tabbar');
+          const barTop = bar && getComputedStyle(bar).display !== 'none' ? bar.getBoundingClientRect().top : innerHeight;
+          return {
+            reachable: !!hit && btn.contains(hit), onScreen: b.top >= 0 && b.bottom <= barTop + 0.5,
+            cardH: f.height, vh: innerHeight, vw: innerWidth, figLeft: f.left, figRight: f.right, figTop: f.top,
+            textLeft: text.left, textRight: text.right, textTop: text.top, textBottom: text.bottom,
+          };
+        });
+        check(geo.reachable && geo.onScreen, `${where}: the play button is not reachable (${JSON.stringify(geo)})`);
+        if (size.width >= 600) {
+          // Beside the text: the whole card fits on screen.
+          check(geo.cardH <= geo.vh - 64, `${where}: the film card is ${Math.round(geo.cardH)}px tall in a ${geo.vh}px viewport`);
+          check(geo.figLeft >= geo.textRight - 1 && geo.figTop < geo.textBottom, `${where}: the film is not beside the text (${JSON.stringify(geo)})`);
+        } else {
+          // Above the text on a phone: the card takes no more than about two thirds of the screen.
+          check(geo.cardH <= geo.vh * 0.72, `${where}: the film card is ${Math.round(geo.cardH)}px tall in a ${geo.vh}px viewport`);
+          const mid = (geo.figLeft + geo.figRight) / 2;
+          check(Math.abs(mid - geo.vw / 2) < 24 && geo.figTop < geo.textTop, `${where}: the film is not a centered card above the text (${JSON.stringify(geo)})`);
+        }
+      } catch (e) { fail(where, e); }
+      errCheck(errs, where);
+      await ctx.close();
+    }
+  }
+
+  // ── the artifact page: no film UI anywhere, even with films in content.json ──
+  {
+    const where = 'artifact page';
+    const from = log.length;
+    const { ctx, page, errs } = await openPage(browser, `${origin}/artifact.html`, { ...PHONE, key, hash: `path-${PATH_FILM}` });
+    try {
+      for (const r of [`path-${PATH_FILM}`, 'pathways', `c-${concept.ref}`, 'today']) {
+        await navigate(page, r);
+        const m = await measure(page);
+        check(!m.filmUi && m.h1s.length === 1, `${where} #${r}: film UI shown (h1 ${JSON.stringify(m.h1s[0])})`);
+      }
+      const fetched = log.slice(from).filter((q) => q.path.startsWith('/films/'));
+      check(fetched.length === 0, `${where}: fetched ${fetched.map((q) => q.path).join(', ')}`);
+    } catch (e) { fail(where, e); }
+    errCheck(errs, where);
+    await ctx.close();
+  }
+
+  server.close();
+  fs.rmSync(site.root, { recursive: true, force: true });
+  return { checks, failures };
+}
+
+module.exports = { run, makeFilmSite, artifactRoute, PATH_FILM };

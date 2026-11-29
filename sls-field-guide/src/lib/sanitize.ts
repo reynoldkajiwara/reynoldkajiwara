@@ -423,6 +423,8 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
   const P = pathways.ids;
   // After pathways and concepts: a film whose pathway or concept is gone is dropped with it.
   const films = sweep(tally, 'film', c.films, (r) => fixFilm(r, P, C));
+  // No films list is fine (a bundle from before films); anything else that is not a list is reported.
+  if (c.films !== undefined && !Array.isArray(c.films)) tally.dropped.push('films: not a list');
   const conceptRefs = (k: string, optional = false) => (p: Patch) => p.list(k, (v) => keepKnown(v, C), optional);
 
   prune(tally, concepts.list, (p) => {

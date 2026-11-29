@@ -540,3 +540,67 @@
 .path-find + * {
   margin-top: var(--sp-6);
 }
+
+/* ── Films ── */
+
+/* The marker on a pathway row that has a film. */
+.path-row__film {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+/* A pathway page with a film. Phone: the film first, centered, then the text. From 37.5rem: the text
+   in the wider column and the film in a side column, kept within the viewport's height. */
+.path-filmed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--sp-7);
+  min-width: 0;
+}
+
+.path-filmed__film,
+.path-filmed__text {
+  min-width: 0;
+}
+
+.path-filmed__film {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.path-filmed__intro {
+  width: 100%;
+  margin: 0 0 var(--sp-2);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+@media (min-width: 37.5rem) {
+  .path-filmed {
+    grid-template-columns: minmax(0, 40rem) auto;
+    grid-template-areas: "text film";
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--sp-6);
+  }
+
+  .path-filmed__text { grid-area: text; }
+
+  .path-filmed__film {
+    grid-area: film;
+    align-items: flex-start;
+    /* The whole card stays on screen: the frame leaves room for the bars, the title and the tools. */
+    --film-max-h: min(68vh, calc(100vh - 16rem));
+    width: min(15rem, calc(var(--film-max-h) * 9 / 16));
+  }
+
+  .path-filmed__intro {
+    text-align: left;
+  }
+}

@@ -3,6 +3,7 @@ import type { ComponentChildren } from 'preact';
 import { content } from '../../lib/content';
 import type { ContentIndex } from '../../lib/contract';
 import { dayNumber } from '../../lib/dates';
+import { filmFor, filmLength } from '../../lib/films';
 import { conceptMastery } from '../../lib/mastery';
 import { href } from '../../lib/router';
 import { state } from '../../lib/store';
@@ -91,6 +92,7 @@ export function PathwayRow({ pathway }: { pathway: Pathway }) {
   const s = state.value;
   const concepts = ix ? conceptsOf(ix, pathway.concepts) : [];
   const learned = learnedCount(s, concepts);
+  const film = filmFor(ix, 'pathway', pathway.id);
   return (
     <Row
       href={href('path', pathway.id)}
@@ -102,6 +104,12 @@ export function PathwayRow({ pathway }: { pathway: Pathway }) {
           {concepts.length ? (
             <span class="path-row__note">
               {learned} of {plural(concepts.length, 'idea', 'ideas')} learned
+            </span>
+          ) : null}
+          {film ? (
+            <span class="path-row__film">
+              <Icon name="film" size={14} />
+              Film, {filmLength(film.seconds)}
             </span>
           ) : null}
         </>

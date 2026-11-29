@@ -702,3 +702,11 @@
   margin-top: var(--sp-3);
   font-size: var(--text-sm);
 }
+
+/* A stretch pathway with a film says so. */
+.today-stretch__film {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--ink-muted);
+}

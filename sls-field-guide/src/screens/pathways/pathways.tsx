@@ -2,10 +2,11 @@
 import { signal } from '@preact/signals';
 import { useEffect } from 'preact/hooks';
 import { content } from '../../lib/content';
+import { filmFor, filmLeadIn, pathwaysWithFilms } from '../../lib/films';
 import { href, route } from '../../lib/router';
 import { state } from '../../lib/store';
 import {
-  Button, Callout, Chip, Cluster, EmptyState, Icon, Page, PageHeader, Section, Segmented, Stack, StrandMark,
+  Button, Callout, Chip, Cluster, EmptyState, FilmPlayer, Icon, Page, PageHeader, Section, Segmented, Stack, StrandMark,
 } from '../../ui';
 import {
   ConceptList, FAMILIES, NotFound, OutLink, PathwayRow, Row, UP, askerOf, conceptsOf, hostOf, isPracticed, learnedCount,
@@ -25,6 +26,7 @@ export function Pathways() {
   const info = FAMILIES.find((f) => f.value === family) ?? FAMILIES[0];
   const list = ix.pathways.filter((p) => p.family === family);
   const practiced = ix.scenarios.filter((q) => isPracticed(s, q.id)).length;
+  const filmed = pathwaysWithFilms(ix).map((id) => ix.pathwayById[id]);
 
   return (
     <Page>
@@ -32,6 +34,18 @@ export function Pathways() {
         title="Pathways"
         lede="What people do with Second Language Studies, and the first steps toward each kind of work."
       />
+
+      {filmed.length ? (
+        <Section title="Watch first" aside={filmed.length === 1 ? 'A short film' : plural(filmed.length, 'short film', 'short films')}>
+          <ul class="ui-rows path-watch">
+            {filmed.map((p) => (
+              <li key={p.id}>
+                <PathwayRow pathway={p} />
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
 
       <Section title="Kinds of work" aside={ix.pathways.length ? plural(ix.pathways.length, 'pathway', 'pathways') : undefined}>
         {ix.pathways.length === 0 ? (
@@ -122,6 +136,7 @@ export function PathwayPage() {
   const strands = p.draws.filter((id) => ix.strandById[id]);
   const asked = ix.scenarios.filter((q) => q.pathways?.includes(p.id));
   const links = p.links.filter((l) => l.url && l.label);
+  const film = filmFor(ix, 'pathway', p.id);
 
   const facts: { label: string; text: string }[] = [
     { label: 'What it is like', text: p.work },
@@ -131,20 +146,36 @@ export function PathwayPage() {
     { label: 'Example employers', text: p.employers.join(', ') },
   ].filter((f) => f.text);
 
+  const work = (
+    <Section title="The work">
+      <dl class="path-facts">
+        {facts.map((f) => (
+          <div class="path-facts__row" key={f.label}>
+            <dt class="path-facts__label">{f.label}</dt>
+            <dd class="path-facts__text">{f.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
+  );
+
+  // With a film the page takes the wide column, so the text keeps a full measure beside the film.
   return (
-    <Page>
+    <Page wide={!!film}>
       <PageHeader eyebrow={family ? `Pathway, ${family.label.toLowerCase()}` : 'Pathway'} title={p.title} lede={p.summary} back={UP} />
 
-      <Section title="The work">
-        <dl class="path-facts">
-          {facts.map((f) => (
-            <div class="path-facts__row" key={f.label}>
-              <dt class="path-facts__label">{f.label}</dt>
-              <dd class="path-facts__text">{f.text}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
+      {film ? (
+        // With a film: on a phone the film comes first, centered; from 37.5rem it sits beside the text.
+        <div class="path-filmed">
+          <div class="path-filmed__film">
+            <p class="path-filmed__intro">{filmLeadIn(film.seconds, 'this path')}</p>
+            <FilmPlayer film={film} />
+          </div>
+          <div class="path-filmed__text">{work}</div>
+        </div>
+      ) : (
+        work
+      )}
 
       {p.firstSteps.length ? (
         <Section title="First steps for an undergraduate">

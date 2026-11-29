@@ -14,6 +14,9 @@
  *      brings up the new worker.
  *   5. dist/page.html (the claude.ai artifact) has no manifest link and no service worker registration,
  *      and opened as a page it registers none.
+ *   6. Films (a copy of dist with the fixture films from tests/fixtures/films): under the worker a film
+ *      plays, fetched with Range requests answered 206 by the host (the worker leaves films alone) and
+ *      never cached; offline, the pathway page still renders and its film card says it needs a connection.
  *
  * Prints one line per check and exits 1 on any failure.
  */
@@ -191,6 +194,62 @@ const isPng = (buf) => buf && buf.length > 8 && buf.slice(0, 8).equals(Buffer.fr
   const regs = await apage.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).length);
   check('the artifact page, opened, registers no service worker', regs === 0, `${regs} registration(s)`);
   await actx.close();
+
+  // ── 6. films under the worker, online and offline ──
+  {
+    const { makeFilmSite, PATH_FILM } = require('./films.cjs');
+    const { serveStatic } = require('./serve.cjs');
+    const site = makeFilmSite(dist);
+    const flog = [];
+    const fserver = await serveStatic(site.root, { cacheControl: 'no-cache', log: flog });
+    const fbase = `http://localhost:${fserver.address().port}/index.html`;
+    const pathway = site.content.pathways.find((p) => p.id === PATH_FILM);
+    const fctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    await fctx.route(/fonts\.(googleapis|gstatic)\.com/, (q) => q.fulfill({ status: 200, contentType: 'text/css', body: '/* test */', headers: { 'access-control-allow-origin': '*' } }));
+    await fctx.addInitScript((k) => { try { if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ v: 1, prefs: { welcomed: true, at: 1 } })); } catch { /* fine */ } }, key);
+    const fpage = await fctx.newPage();
+    const ferrs = [];
+    fpage.on('pageerror', (e) => ferrs.push(`pageerror: ${e.message.slice(0, 200)}`));
+    fpage.on('console', (m) => { if (m.type() === 'error') ferrs.push(`console: ${m.text().slice(0, 200)}`); });
+    const fsettle = () => fpage.waitForFunction(() => !document.querySelector('.boot') && !document.querySelector('[aria-busy="true"]') && document.querySelector('h1'), null, { timeout: 15000 }).then(() => true, () => false);
+    await fpage.goto(`${fbase}#path-${PATH_FILM}`, { waitUntil: 'load' });
+    await fpage.evaluate(() => Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(r, 15000))]));
+    await fpage.reload({ waitUntil: 'load' });
+    await fsettle();
+    check('films: the pathway page is controlled by the worker', await fpage.evaluate(() => !!navigator.serviceWorker.controller));
+    await fpage.locator('#main .ui-film__start').click();
+    const played = await fpage.waitForFunction(() => { const v = document.querySelector('#main .ui-film video'); return v && (v.currentTime > 0.25 || v.ended); }, null, { timeout: 10000 }).then(() => true, () => false);
+    check('films: a film plays under the worker', played);
+    const mp4 = flog.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
+    check('films: the film reaches the host as Range requests answered 206', mp4.length > 0 && mp4.every((r) => r.range && r.status === 206), JSON.stringify(mp4.slice(0, 2)));
+    const cached = await fpage.evaluate(async () => {
+      const out = [];
+      for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (/\/films\//.test(r.url)) out.push(r.url);
+      return out;
+    });
+    check('films: nothing from films/ is cached by the worker', cached.length === 0, cached.join(', '));
+    check('films: no errors while online', ferrs.length === 0, ferrs.slice(0, 3).join(' | '));
+    ferrs.splice(0);
+    await fctx.setOffline(true);
+    await fpage.reload({ waitUntil: 'load' }).catch(() => undefined);
+    const ok = await fsettle();
+    const off = ok ? await fpage.evaluate(() => ({
+      h1: document.querySelector('h1').textContent.trim(),
+      text: document.getElementById('main').innerText.length,
+      msg: (document.querySelector('#main .ui-film__msg-text') || {}).textContent || '',
+      retry: [...document.querySelectorAll('#main .ui-film__msg button')].map((b) => b.textContent.trim()),
+    })) : { h1: '(nothing rendered)', text: 0, msg: '', retry: [] };
+    check('films: offline, the pathway page still renders', ok && off.h1.includes(pathway.title) && off.text > 500, `h1 ${JSON.stringify(off.h1).slice(0, 60)}, ${off.text} chars`);
+    check('films: offline, the film card says it needs a connection', off.msg === 'This film needs a connection.' && off.retry.includes('Try again'), JSON.stringify(off));
+    await fpage.locator('#main .ui-film__msg button').click().catch(() => undefined);
+    const still = await fpage.evaluate(() => (document.querySelector('#main .ui-film__msg-text') || {}).textContent || '');
+    check('films: offline, Try again keeps the calm message', still === 'This film needs a connection.', still);
+    check('films: no errors offline', ferrs.length === 0, ferrs.slice(0, 3).join(' | '));
+    await fctx.setOffline(false);
+    await fctx.close();
+    fserver.close();
+    fs.rmSync(site.root, { recursive: true, force: true });
+  }
 
   await browser.close();
   server.close();

@@ -1,0 +1,280 @@
+import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
+// @ts-ignore A plain .mjs module with no type declarations.
+import { bundleFilms, validate } from '../scripts/content-lib.mjs';
+// @ts-ignore A plain .mjs helper with no type declarations.
+import { loadFixture } from './helpers/load-fixture.mjs';
+// @ts-ignore A plain .mjs helper with no type declarations.
+import { FIXTURE_MEDIA, putFile, putGoodFilm, removeMedia, scratchMedia } from './helpers/film-files.mjs';
+import { indexContent, sanitizeContent } from '../src/lib/content';
+import { filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmsShown } from '../src/lib/films';
+import type { Content, Film } from '../src/lib/types';
+import { fixtureBundle } from './helpers/fixture';
+
+
+const film = (over: Partial<Film> = {}): Film => ({
+  id: 'teach-abroad-programs',
+  kind: 'pathway',
+  ref: 'teach-abroad-programs',
+  title: 'Teaching abroad, in brief',
+  seconds: 45,
+  look: 'explainer short',
+  src: 'films/teach-abroad-programs.mp4',
+  captions: 'films/teach-abroad-programs.vtt',
+  poster: 'films/teach-abroad-programs.jpg',
+  ...over,
+});
+
+/** The fixture content set with these films, validated against a media folder. */
+function check(films: unknown, mediaRoot = FIXTURE_MEDIA) {
+  const c = loadFixture();
+  c.films = films;
+  const { errors, warnings } = validate(c, { strict: true, mediaRoot });
+  return { errors: errors.filter((e: string) => e.startsWith('film')), warnings: warnings.filter((w: string) => w.startsWith('film')) };
+}
+
+describe('validate: films', () => {
+  it('accepts a good film whose files are there', () => {
+    const r = check([film()]);
+    expect(r.errors).toEqual([]);
+  });
+
+  it('accepts an empty list and a missing films.json', () => {
+    expect(check([]).errors).toEqual([]);
+    expect(check(undefined).errors).toEqual([]);
+  });
+
+  it('accepts a concept film', () => {
+    const r = check([film({ id: 'validity', kind: 'concept', ref: 'validity' })]);
+    expect(r.errors).toEqual([]);
+    // Its files are named after another film: a warning, not an error.
+    expect(r.warnings.some((w: string) => /name the file after the film/.test(w))).toBe(true);
+  });
+
+  it('rejects a ref that does not resolve, or resolves to the wrong kind', () => {
+    expect(check([film({ ref: 'no-such-pathway' })]).errors.join()).toMatch(/not a known pathway/);
+    expect(check([film({ kind: 'concept', ref: 'teach-abroad-programs' })]).errors.join()).toMatch(/not a known concept/);
+  });
+
+  it('rejects bad ids, kinds, duplicates, titles and running times', () => {
+    expect(check([film({ id: 'Teach Abroad' })]).errors.join()).toMatch(/kebab-case/);
+    expect(check([film({ kind: 'video' as Film['kind'] })]).errors.join()).toMatch(/kind must be one of/);
+    expect(check([film(), film()]).errors.join()).toMatch(/duplicate/);
+    expect(check([film({ title: 'Teaching abroad — in brief' })]).errors.join()).toMatch(/em dash/);
+    expect(check([film({ title: 'Teaching in Hawaii' })]).errors.join()).toMatch(/ʻokina/);
+    expect(check([film({ seconds: 4 })]).errors.join()).toMatch(/seconds/);
+    expect(check([film({ seconds: '45' as unknown as number })]).errors.join()).toMatch(/seconds/);
+    expect(check([film({ seconds: 75 })]).warnings.join()).toMatch(/35 to 50/);
+    expect(check(['not a film']).errors.join()).toMatch(/expected an object/);
+    expect(check({ films: true }).errors.join()).toMatch(/must be a list/);
+  });
+
+  it('rejects paths outside films/ or of the wrong type', () => {
+    expect(check([film({ src: '../secret.mp4' })]).errors.join()).toMatch(/src: must look like/);
+    expect(check([film({ src: 'https://example.com/a.mp4' })]).errors.join()).toMatch(/src: must look like/);
+    expect(check([film({ captions: 'films/teach-abroad-programs.srt' })]).errors.join()).toMatch(/captions: must look like/);
+    expect(check([film({ poster: 'films/teach-abroad-programs.png' })]).errors.join()).toMatch(/poster: must look like/);
+  });
+
+  it('rejects missing files', () => {
+    const r = check([film({ id: 'efl-career-abroad', ref: 'teach-abroad-programs', src: 'films/efl-career-abroad.mp4' })]);
+    expect(r.errors.join()).toMatch(/films\/efl-career-abroad\.mp4 is not in/);
+  });
+
+  describe('file checks', () => {
+    let root = '';
+    beforeAll(() => {
+      root = scratchMedia();
+    });
+    afterAll(() => removeMedia(root));
+    const put = (name: string, spec: string | { size: number; head?: string | number[]; at?: number }) => putFile(root, name, spec);
+    const good = () => putGoodFilm(root);
+    afterEach(good);
+
+    it('passes the copied fixture files', () => {
+      good();
+      expect(check([film()], root).errors).toEqual([]);
+    });
+
+    it('rejects a file that is not what its name says', () => {
+      put('teach-abroad-programs.mp4', 'not a video at all, just text');
+      put('teach-abroad-programs.vtt', '1\n00:00:00,000 --> 00:00:01,000\nAn SRT file renamed\n');
+      put('teach-abroad-programs.jpg', { size: 8, head: [0x89, 0x50, 0x4e, 0x47] });
+      const e = check([film()], root).errors.join('\n');
+      expect(e).toMatch(/not an MP4 file/);
+      expect(e).toMatch(/must start with WEBVTT/);
+      expect(e).toMatch(/not a JPEG image/);
+    });
+
+    it('rejects files over the size limits, and empty files', () => {
+      put('teach-abroad-programs.mp4', { size: 10 * 1024 * 1024 + 1, head: 'ftyp', at: 4 });
+      put('teach-abroad-programs.jpg', { size: 300 * 1024 + 1, head: [0xff, 0xd8, 0xff] });
+      put('teach-abroad-programs.vtt', '');
+      const e = check([film()], root).errors.join('\n');
+      expect(e).toMatch(/mp4: .*the limit is 10 MB/);
+      expect(e).toMatch(/jpg: .*the limit is 0\.29 MB/);
+      expect(e).toMatch(/vtt: .*empty/);
+    });
+
+    it('accepts a WebVTT file with a byte order mark', () => {
+      put('teach-abroad-programs.vtt', '﻿WEBVTT\n\n00:00.000 --> 00:01.000\nHi\n');
+      expect(check([film()], root).errors).toEqual([]);
+    });
+  });
+});
+
+describe('bundleFilms', () => {
+  const ids = { pathwayIds: new Set(['teach-abroad-programs']), conceptIds: new Set(['validity']), mediaRoot: FIXTURE_MEDIA };
+
+  it('stamps each path with a hash of its file', () => {
+    const [f] = bundleFilms([film()], ids);
+    expect(f.src).toMatch(/^films\/teach-abroad-programs\.mp4\?v=[0-9a-f]{10}$/);
+    expect(f.captions).toMatch(/^films\/teach-abroad-programs\.vtt\?v=[0-9a-f]{10}$/);
+    expect(f.poster).toMatch(/^films\/teach-abroad-programs\.jpg\?v=[0-9a-f]{10}$/);
+    expect(f.src.split('?v=')[1]).not.toBe(f.poster.split('?v=')[1]);
+    expect(f.title).toBe(film().title);
+    // The same file gives the same stamp, so an unchanged film keeps its URL across builds.
+    expect(bundleFilms([film()], ids)[0].src).toBe(f.src);
+  });
+
+  it('leaves out films whose ref is gone, whose kind is unknown, or whose files are missing', () => {
+    const out = bundleFilms(
+      [
+        film({ ref: 'gone' }),
+        film({ kind: 'concept', ref: 'validity' }),
+        film({ kind: 'clip' as Film['kind'] }),
+        film({ src: 'films/efl-career-abroad.mp4' }),
+        film({ poster: '/etc/passwd' }),
+        null,
+      ],
+      ids,
+    );
+    expect(out.map((f: Film) => `${f.kind}:${f.ref}`)).toEqual(['concept:validity']);
+    expect(bundleFilms(undefined, ids)).toEqual([]);
+  });
+});
+
+describe('sanitizeContent: films', () => {
+  const withFilms = (films: unknown): any => ({ ...JSON.parse(JSON.stringify(fixtureBundle())), films });
+
+  it('keeps good films as they are, including a ?v= stamp', () => {
+    const f = film({ src: 'films/teach-abroad-programs.mp4?v=0123abcd' });
+    const raw = withFilms([f, film({ id: 'v', kind: 'concept', ref: 'validity' })]);
+    const r = sanitizeContent(raw);
+    expect(r.dropped).toEqual([]);
+    expect(r.content.films).toHaveLength(2);
+    expect(r.content.films[0]).toBe(raw.films[0]);
+  });
+
+  it('treats a missing or malformed films list as no films', () => {
+    expect(sanitizeContent(withFilms(undefined)).content.films).toEqual([]);
+    expect(sanitizeContent(withFilms(undefined)).dropped).toEqual([]);
+    expect(sanitizeContent(withFilms(5)).dropped).toEqual(['films: not a list']);
+    expect(sanitizeContent(withFilms(5)).content.films).toEqual([]);
+    expect(sanitizeContent(withFilms({ a: 1 })).content.films).toEqual([]);
+  });
+
+  it('drops malformed films with a reason', () => {
+    const r = sanitizeContent(
+      withFilms([
+        film({ id: 'a', ref: 'gone' }),
+        film({ id: 'b', kind: 'concept', ref: 'teach-abroad-programs' }),
+        film({ id: 'c', kind: 'clip' as Film['kind'] }),
+        film({ id: 'd', src: 'javascript:alert(1)' }),
+        film({ id: 'e', src: 'films/../index.mp4' }),
+        film({ id: 'f', captions: 'films/x.srt' }),
+        film({ id: 'g', poster: 'https://example.com/p.jpg' }),
+        film({ id: 'h', seconds: -3 }),
+        film({ id: 'i', title: '  ' }),
+        { ...film({ id: 'j' }), ref: 7 },
+        film({ id: 'k' }),
+        film({ id: 'k' }),
+        'film',
+      ]),
+    );
+    expect(r.content.films.map((f) => f.id)).toEqual(['k']);
+    const why = r.dropped.join('\n');
+    for (const re of [/film a: no such pathway/, /film b: no such concept/, /film c: unknown kind/, /film d: no usable src/, /film e: no usable src/, /film f: no usable captions/, /film g: no usable poster/, /film h: no running time/, /film i: no title/, /film j: no ref/, /film k: duplicate id/, /film #12: not a record/]) {
+      expect(why).toMatch(re);
+    }
+  });
+
+  it('drops a film whose pathway was itself dropped', () => {
+    const raw = withFilms([film()]);
+    raw.pathways[0].title = '';
+    const r = sanitizeContent(raw);
+    expect(r.content.films).toEqual([]);
+    expect(r.dropped.join()).toMatch(/film teach-abroad-programs: no such pathway/);
+  });
+
+  it('repairs a running time given as text and drops a look that is not text', () => {
+    const r = sanitizeContent(withFilms([{ ...film(), seconds: '45', look: 3 }]));
+    expect(r.content.films[0].seconds).toBe(45);
+    expect(r.content.films[0].look).toBeUndefined();
+    expect(r.repaired).toBe(1);
+  });
+});
+
+describe('indexContent: filmsByRef', () => {
+  const bundle = (films: Film[]): Content => ({ ...fixtureBundle(), films });
+
+  it('files films under their pathway or concept, shortest first', () => {
+    const ix = indexContent(bundle([film({ id: 'long', seconds: 50 }), film({ id: 'short', seconds: 35 }), film({ id: 'v', kind: 'concept', ref: 'validity' })]));
+    expect(ix.filmsByRef.pathway['teach-abroad-programs'].map((f) => f.id)).toEqual(['short', 'long']);
+    expect(ix.filmsByRef.concept.validity.map((f) => f.id)).toEqual(['v']);
+    expect(ix.filmsByRef.concept['teach-abroad-programs']).toBeUndefined();
+    expect(ix.filmsByRef.pathway.constructor).toBeUndefined();
+    expect(ix.films).toHaveLength(3);
+  });
+
+  it('leaves out a film whose ref is not in the bundle, and copes with no films list', () => {
+    const ix = indexContent(bundle([film({ ref: 'gone' })]));
+    expect(Object.keys(ix.filmsByRef.pathway)).toEqual([]);
+    const none = indexContent({ ...fixtureBundle(), films: undefined } as unknown as Content);
+    expect(none.films).toEqual([]);
+    expect(Object.keys(none.filmsByRef.concept)).toEqual([]);
+  });
+
+  describe('filmFor and pathwaysWithFilms', () => {
+    afterEach(() => setFilmsShown(null));
+    const ix = indexContent(bundle([film(), film({ id: 'v', kind: 'concept', ref: 'validity' })]));
+
+    it('finds the film on the plain site', () => {
+      setFilmsShown(true);
+      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')?.id).toBe('teach-abroad-programs');
+      expect(filmFor(ix, 'concept', 'validity')?.id).toBe('v');
+      expect(filmFor(ix, 'pathway', 'language-assessment')).toBeUndefined();
+      expect(filmFor(ix, 'pathway', undefined)).toBeUndefined();
+      expect(pathwaysWithFilms(ix)).toEqual(['teach-abroad-programs']);
+    });
+
+    it('finds nothing where films are not shown (the artifact, or no page at all)', () => {
+      setFilmsShown(false);
+      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')).toBeUndefined();
+      expect(pathwaysWithFilms(ix)).toEqual([]);
+      setFilmsShown(null);
+      // Under Node there is no document, so detection says no.
+      expect(filmFor(ix, 'concept', 'validity')).toBeUndefined();
+    });
+  });
+});
+
+describe('film wording', () => {
+  it('says the length plainly', () => {
+    expect(filmLength(45)).toBe('45 seconds');
+    expect(filmLength(1)).toBe('1 second');
+    expect(filmLength(44.6)).toBe('45 seconds');
+    expect(filmLength(60)).toBe('1 minute');
+    expect(filmLength(71)).toBe('1 minute 11 seconds');
+    expect(filmLength(120)).toBe('2 minutes');
+  });
+
+  it('writes the lead-in with the right article', () => {
+    expect(filmLeadIn(45, 'this path')).toBe('A 45-second look at this path');
+    expect(filmLeadIn(8, 'this idea')).toBe('An 8-second look at this idea');
+    expect(filmLeadIn(18, 'this path')).toBe('An 18-second look at this path');
+    expect(filmLeadIn(11, 'this path')).toBe('An 11-second look at this path');
+    expect(filmLeadIn(38, 'this path')).toBe('A 38-second look at this path');
+    expect(filmLeadIn(85, 'this path')).toBe('An 85-second look at this path');
+    expect(filmLeadIn(120, 'this path')).toBe('A 2-minute look at this path');
+  });
+});

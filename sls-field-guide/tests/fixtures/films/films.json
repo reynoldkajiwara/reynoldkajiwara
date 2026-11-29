@@ -1,0 +1,35 @@
+[
+  {
+    "id": "teach-abroad-programs",
+    "kind": "pathway",
+    "ref": "teach-abroad-programs",
+    "title": "Teaching abroad, in brief",
+    "seconds": 2,
+    "look": "test clip",
+    "src": "films/teach-abroad-programs.mp4",
+    "captions": "films/teach-abroad-programs.vtt",
+    "poster": "films/teach-abroad-programs.jpg"
+  },
+  {
+    "id": "second-foreign-language-contexts",
+    "kind": "concept",
+    "ref": "second-foreign-language-contexts",
+    "title": "Second and foreign language contexts",
+    "seconds": 2,
+    "look": "test clip",
+    "src": "films/teach-abroad-programs.mp4",
+    "captions": "films/teach-abroad-programs.vtt",
+    "poster": "films/teach-abroad-programs.jpg"
+  },
+  {
+    "id": "efl-career-abroad",
+    "kind": "pathway",
+    "ref": "efl-career-abroad",
+    "title": "A film whose files are missing",
+    "seconds": 45,
+    "look": "test clip",
+    "src": "films/efl-career-abroad.mp4",
+    "captions": "films/efl-career-abroad.vtt",
+    "poster": "films/efl-career-abroad.jpg"
+  }
+]
