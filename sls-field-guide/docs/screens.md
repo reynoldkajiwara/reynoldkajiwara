@@ -43,7 +43,8 @@ The plan for the day, from `todayPlan()`.
      When nothing is due: "Nothing due. Your next review is <when>."
   2. *Learn*: the next concept (title, strand, the strand's question as context, about 4 minutes). Button:
      "Start lesson". Below it, the one or two after that, quietly.
-  3. *Stretch*: today's debate, desk question or pathway, as a single inviting card.
+  3. *Stretch*: today's debate, desk question or pathway, as a single inviting card. A pathway with a film
+     says "Includes a short film, 45 seconds."
 - **This week**: seven day marks showing which days had any study, and a plain sentence ("4 of the last 7 days").
 - **The field at a glance**: nine small strand meters (learned / total), each linking to its strand.
 - When the day is done: a calm finished state and three optional ways to keep going (another concept, a mixed
@@ -93,6 +94,7 @@ The map of the whole field: the screen that makes someone say "so that is what S
 Set like a dictionary entry. Calls `markSeen`.
 
 - Headword (title), the aka line, strand, tier, mastery mark, star toggle, Listen.
+- When the concept has a film (`content/films.json`, kind `concept`): the film at the head of the side column.
 - The gist, highlighted.
 - Primary action by state: not learned: "Start lesson" (`learn-<id>`); learned: "Practice" (`drill-<id>`) with the
   next review time; always: "Teach it back" (`teach-<id>`).
@@ -196,12 +198,14 @@ its concepts. Decade headers stick while scrolling.
 
 "What people do with Second Language Studies." Families as a segmented switch: **Teach**, **Build** (tests, materials,
 technology, products), **Serve** (advising, administration, community, government, international education),
-**Study** (further study, clinical and research routes). Pathway cards: title, summary, the strands it draws on.
+**Study** (further study, clinical and research routes). Pathway cards: title, summary, the strands it draws on, and "Film, 45 seconds" when it has a film.
+When at least one pathway has a film, a **Watch first** list of those pathways comes first.
 Two doors below: **The advising desk** and **Courses**.
 
 ### Pathway (`path-<id>`)
 
-Summary; what the work is like; what it takes to get in; where further study leads; example titles and employers;
+Summary; when the pathway has a film, the film (`FilmPlayer`) with a one-line lead-in ("A 45-second look at
+this path"), centered above the text on a phone and beside it from 37.5rem; what the work is like; what it takes to get in; where further study leads; example titles and employers;
 first steps for an undergraduate (a list); honest limits (caution callout); the Hawaiʻi angle (callout).
 **What it draws on**: its strands and its concepts as rows with mastery, "You have learned 4 of 9", and
 "Practice these" (`drill-path-<id>`). Links out (new tab).

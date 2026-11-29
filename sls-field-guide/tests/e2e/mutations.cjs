@@ -182,6 +182,24 @@ function mutations(base) {
       routes: [{ r: 'today', allow: ['loaderror'], button: 'Try again' }],
       after: ['loaderror'],
     },
+    {
+      name: 'films set to a number',
+      mutate: (c) => { c.films = 5; },
+      routes: [{ r: `path-${base.pathways[0].id}`, allow: ['entry'], h1: base.pathways[0].title }, { r: 'pathways', allow: ['entry'] }],
+    },
+    {
+      name: 'films with bad refs, paths and shapes',
+      mutate: (c) => {
+        const p = base.pathways[0].id;
+        c.films = [
+          null, 'film', { id: 'x' },
+          { id: 'gone', kind: 'pathway', ref: 'no-such-pathway', title: 'Gone', seconds: 40, src: 'films/gone.mp4', captions: 'films/gone.vtt', poster: 'films/gone.jpg' },
+          { id: 'evil', kind: 'pathway', ref: p, title: 'Evil', seconds: 40, src: 'javascript:alert(1)', captions: 'films/e.vtt', poster: 'films/e.jpg' },
+          { id: 'wrong-kind', kind: 'concept', ref: p, title: 'Wrong kind', seconds: 40, src: 'films/w.mp4', captions: 'films/w.vtt', poster: 'films/w.jpg' },
+        ];
+      },
+      routes: [{ r: `path-${base.pathways[0].id}`, allow: ['entry'], h1: base.pathways[0].title }, { r: 'pathways', allow: ['entry'] }, { r: `c-${c4.id}`, allow: ['entry'], h1: c4.title }],
+    },
   ];
 }
 

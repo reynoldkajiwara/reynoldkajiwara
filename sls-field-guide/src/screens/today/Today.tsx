@@ -8,6 +8,7 @@ import { nextInStrand, todayPlan } from '../../lib/plan';
 import { go, href } from '../../lib/router';
 import { session, startDaily } from '../../lib/session';
 import { dismissInstallHint, installHint } from '../../lib/install';
+import { filmFor, filmLength } from '../../lib/films';
 import { state } from '../../lib/store';
 import type { Concept, UserState } from '../../lib/types';
 import {
@@ -385,10 +386,17 @@ function Stretch({ stretch, s }: { stretch: TodayPlan['stretch']; s: UserState }
       </div>
     );
   }
+  const film = filmFor(content.value, 'pathway', stretch.pathway.id);
   return (
     <div class="today-stretch" data-strand={stretch.pathway.draws[0]}>
       <p class="today-stretch__quote">{stretch.pathway.title}</p>
       <p class="today-stretch__text">{stretch.pathway.summary}</p>
+      {film ? (
+        <p class="today-stretch__text today-stretch__film">
+          <Icon name="film" size={14} />
+          <span>Includes a short film, {filmLength(film.seconds)}.</span>
+        </p>
+      ) : null}
       <div class="today-step__action">
         <Button href={href('path', stretch.pathway.id)} iconAfter="chevron-right">
           See the pathway

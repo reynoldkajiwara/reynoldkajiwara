@@ -2,12 +2,13 @@
 import { useEffect, useState } from 'preact/hooks';
 import { content, slug } from '../../lib/content';
 import { dayNumber, untilLabel } from '../../lib/dates';
+import { filmFor, filmLeadIn } from '../../lib/films';
 import { conceptMastery } from '../../lib/mastery';
 import { href, route } from '../../lib/router';
 import { markSeen, setNote, state, toggleStar } from '../../lib/store';
 import type { Concept } from '../../lib/types';
 import {
-  AskClaude, Button, Callout, Cluster, ConceptLink, ConceptRow, ExampleBlock, Highlight, IconButton, ListenButton,
+  AskClaude, Button, Callout, Cluster, ConceptLink, ConceptRow, ExampleBlock, FilmPlayer, Highlight, IconButton, ListenButton,
   MasteryMark, Page, PageHeader, PersonChip, Prose, SayIt, Section, SourceList, StrandMark, TermList, TextArea,
   strandShort,
 } from '../../ui';
@@ -33,6 +34,7 @@ export function ConceptPage() {
   const learned = !!mine?.learned;
   const starred = !!mine?.starred;
   const mastery = conceptMastery(ix, s, c.id, today);
+  const film = filmFor(ix, 'concept', c.id);
 
   const dues = (ix.itemsByConcept[c.id] ?? []).map((i) => s.cards[i.id]?.due).filter((d): d is number => typeof d === 'number');
   const nextDue = dues.length ? Math.min(...dues) : null;
@@ -172,6 +174,12 @@ export function ConceptPage() {
       </article>
 
       <div class="field-concept__side">
+        {film ? (
+          <div class="field-film">
+            <p class="field-film__intro">{filmLeadIn(film.seconds, 'this idea')}</p>
+            <FilmPlayer film={film} />
+          </div>
+        ) : null}
         {c.people?.length ? (
           <div class="field-entry__part field-concept__people">
             <h2 class="field-entry__label">People</h2>

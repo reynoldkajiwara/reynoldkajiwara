@@ -20,12 +20,18 @@
  * no raw placeholders ("undefined", "NaN", "[object Object]") in the text. One page per setting is
  * reused and routes are reached by setting location.hash, so thousands of routes take minutes.
  *
+ * When content.json has no films (the real guide until films are added), every route must also show no
+ * film UI at all.
+ *
  * --flows (implied by --full) also runs the interaction flows in ./flows.cjs at phone size: lessons,
  * a mixed quiz, the daily review, search, filters, the field map, and first-render timings.
  *
+ * Always (unless --no-films): the film checks in ./films.cjs, against a copy of dist with the fixture films
+ * from tests/fixtures/films put in (the player, captions, pausing, the error and offline-free states, the
+ * hub and Today, layout at five sizes, and no film UI in the artifact page).
+ *
  * Prints a compact summary and exits 1 on any failure.
  */
-const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
@@ -47,6 +53,7 @@ const only = flag('--only');
 const verbose = bool('--verbose');
 const full = bool('--full');
 const noFlows = bool('--no-flows');
+const noFilms = bool('--no-films');
 const flows = !noFlows && (bool('--flows') || full);
 const dist = path.resolve(args[0] || path.join(__dirname, '..', '..', 'dist'));
 if (!fs.existsSync(path.join(dist, 'index.html')) || !fs.existsSync(path.join(dist, 'content.json'))) {
@@ -54,19 +61,9 @@ if (!fs.existsSync(path.join(dist, 'index.html')) || !fs.existsSync(path.join(di
   process.exit(2);
 }
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
-function serve(root) {
-  return new Promise((resolve) => {
-    const server = http.createServer((req, res) => {
-      let p = decodeURIComponent(req.url.split('?')[0]);
-      if (p.endsWith('/')) p += 'index.html';
-      const file = path.join(root, p);
-      if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
-      res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' });
-      fs.createReadStream(file).pipe(res);
-    }).listen(0, '127.0.0.1', () => resolve(server));
-  });
-}
+// A static server with Range support, as a real host has (video needs it).
+const { serveStatic } = require('./serve.cjs');
+const serve = (root) => serveStatic(root, { cacheControl: 'no-store' });
 
 /** Same algorithm as the router's cleanId, for course codes. */
 const slug = (s) => String(s).normalize('NFD').replace(/[̀-ͯʻ'’‘`]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -160,6 +157,7 @@ async function measure(page) {
     const main = document.getElementById('main');
     const text = (main ? main.innerText : document.body.innerText) || '';
     const sw = de.scrollWidth; const cw = de.clientWidth;
+    const filmUi = !!document.querySelector('.ui-film, video, .path-row__film, .path-filmed, .today-stretch__film, .field-film') || /\bWatch first\b/.test(text);
     window.scrollTo(0, de.scrollHeight);
     await frame(); await frame();
     const bar = document.querySelector('.shell-tabbar');
@@ -177,7 +175,7 @@ async function measure(page) {
       if (b.bottom > maxBottom) { maxBottom = b.bottom; last = `${el.tagName}.${String(el.className).slice(0, 30)}: ${(el.textContent || '').trim().slice(0, 30)}`; }
     }
     window.scrollTo(0, 0);
-    return { h1s, sw, cw, barTop, maxBottom: Math.round(maxBottom), last, text };
+    return { h1s, sw, cw, barTop, maxBottom: Math.round(maxBottom), last, text, filmUi };
   });
 }
 
@@ -201,7 +199,7 @@ async function openPage(browser, base, { width, height, scheme, key, hash = 'tod
   return { ctx, page, errs };
 }
 
-async function checkRoutes(browser, base, key, routes) {
+async function checkRoutes(browser, base, key, routes, noFilmsInContent) {
   // The sample run is cheap, so it covers both themes at both sizes; --full keeps to two settings for time.
   const settings = [
     { name: 'phone-light', width: 390, height: 844, scheme: 'light' },
@@ -255,6 +253,7 @@ async function checkRoutes(browser, base, key, routes) {
       else if (!m.h1s[0]) problems.push('h1 is empty');
       else if (h1 && !norm(m.h1s[0]).includes(norm(h1))) problems.push(`h1 ${JSON.stringify(m.h1s[0]).slice(0, 80)} does not name ${JSON.stringify(h1).slice(0, 80)}`);
       if (m.sw > m.cw) problems.push(`sideways scroll ${m.sw} > ${m.cw}`);
+      if (noFilmsInContent && m.filmUi) problems.push('film UI shown, but content.json has no films');
       if (!m.text.trim()) problems.push('main region has no visible text');
       if (m.barTop !== null && m.maxBottom > m.barTop + 0.5) problems.push(`under the tab bar: ${m.maxBottom} > ${m.barTop} (${m.last})`);
       const leak = m.text.match(PLACEHOLDER);
@@ -300,9 +299,16 @@ async function checkRoutes(browser, base, key, routes) {
   const browser = await chromium.launch();
   console.log(`${full ? 'Full' : 'Sample'} run: ${content.concepts.length} concepts, ${routes.length} routes x ${full ? 2 : 7} settings`);
 
-  const { settings, failures, byKind } = await checkRoutes(browser, base, key, routes);
+  const noFilmsInContent = !(Array.isArray(content.films) && content.films.length);
+  const { settings, failures, byKind } = await checkRoutes(browser, base, key, routes, noFilmsInContent);
   let flowResult = { checks: 0, failures: [], timings: [] };
   if (flows) flowResult = await require('./flows.cjs').run({ browser, base, key, content, openPage, navigate, slug, PLACEHOLDER, full });
+  if (!noFilms) {
+    const filmResult = await require('./films.cjs').run({ browser, dist, key, openPage, navigate, measure });
+    console.log(`films: ${filmResult.checks} checks, ${filmResult.failures.length} failed`);
+    flowResult.checks += filmResult.checks;
+    flowResult.failures.push(...filmResult.failures.map((f) => `films: ${f}`));
+  }
   await browser.close();
   server.close();
 
@@ -311,8 +317,8 @@ async function checkRoutes(browser, base, key, routes) {
     console.log(`${k.padEnd(10)}${String(row.n).padStart(7)}  ${settings.map((s) => (row.fail[s.name] ? `${row.fail[s.name]} FAIL` : 'ok').padEnd(13)).join('')}`);
   }
   const routeChecks = (routes.length + 2) * settings.length;
-  if (flows) {
-    console.log(`\nflows: ${flowResult.checks} checks, ${flowResult.failures.length} failed`);
+  if (flows || !noFilms) {
+    console.log(`\nflows and films: ${flowResult.checks} checks, ${flowResult.failures.length} failed`);
     for (const t of flowResult.timings) {
       if (t.note) console.log(`  ${t.name.padEnd(23)} ${String(Math.round(t.ms / 1000)).padStart(5)} s  (${t.note})`);
       else console.log(`  first render ${t.name.padEnd(10)} ${String(t.ms).padStart(5)} ms${t.repeat ? `  (repeat ${t.repeat.join(', ')} ms)` : ''}${t.ms > 1500 ? '  SLOW' : ''}`);
@@ -326,5 +332,5 @@ async function checkRoutes(browser, base, key, routes) {
     if (all.length > cap) console.log(`… and ${all.length - cap} more (use --verbose)`);
     process.exit(1);
   }
-  console.log(`\nAll ${routeChecks + flowResult.checks} checks passed (${routes.length} routes x ${settings.length} settings${flows ? `, ${flowResult.checks} flow checks` : ''}).`);
+  console.log(`\nAll ${routeChecks + flowResult.checks} checks passed (${routes.length} routes x ${settings.length} settings${flowResult.checks ? `, ${flowResult.checks} flow and film checks` : ''}).`);
 })().catch((e) => { console.error(e); process.exit(2); });

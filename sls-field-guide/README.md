@@ -65,11 +65,13 @@ This writes these files to `dist/`:
 - `page.html`: the same app as a fragment, for the claude.ai artifact host.
 - `app.js` and `content.json`: loaded by both pages from the same folder.
 - `manifest.webmanifest`, `sw.js` and `icons/`: the Home Screen app, used by `index.html` only.
+- `films/`: the explainer films named in `content/films.json`, copied from `media/films/` (plain site only).
 
 ## Publish it
 
 - As a static site: upload the whole `dist/` folder to any static host.
 - As a claude.ai artifact: publish `dist/page.html` with `app.js` and `content.json` beside it.
+  Films are not published there, and the artifact page shows no film UI.
 
 The artifact host has firm rules (no dialogs, one-word hash routes, color tokens only, and so on).
 They are listed in `docs/hosting-contract.md`. Read it before changing the shell, routing or styles.
@@ -82,7 +84,9 @@ never is: `page.html` carries no manifest and registers no service worker.
 - **Deploy to Vercel.** Import the repository and set the project's Root Directory to
   `sls-field-guide`. `vercel.json` there sets the build (`npm run build`), the output folder (`dist`)
   and the cache headers: `index.html` and `sw.js` are always revalidated, `app.js`, `app.css` and
-  `content.json` for at most five minutes.
+  `content.json` for at most five minutes, and `films/*` for a year (each film URL carries a hash of its
+  file, so a changed film gets a new URL). Vercel answers Range requests for static files, which iOS
+  Safari needs to play video. The service worker never caches films and leaves their requests alone.
 - **Add it to the Home Screen.** Open the site in Safari, tap Share, then Add to Home Screen. Today
   shows that hint once in a Safari tab until it is dismissed, and never inside the installed app.
 - **Where progress lives.** On the iPhone, in that app's own storage, and nowhere else: the Home
@@ -123,6 +127,32 @@ the browser ever reports two viewport segments, that gap is laid over the fold.
 3. Run `npm run validate` and fix what it reports. It checks ids, links between entries, required
    fields, length limits and house style (no em dashes, correct Hawaiian spelling).
 4. Run `npm run dev` and read the new entry in the app: the concept page, its lesson and its drill.
+
+## Add a film
+
+Short vertical explainer films can sit on a pathway page (and on a concept page). A page reads complete
+without its film, and a pathway or concept without one shows nothing. For each film:
+
+1. Put three files in `media/films/`, named after the film's id (use the pathway's id, for example
+   `teach-abroad-programs`): `<id>.mp4` (1080 x 1920, H.264 + AAC, 35 to 50 seconds, under 8 MB; the
+   build refuses over 10 MB), `<id>.vtt` (WebVTT captions, starting `WEBVTT`) and `<id>.jpg` (the poster,
+   1080 x 1920, under 200 KB; the build refuses over 300 KB). An `<id>.srt` may sit beside them; it is
+   copied too but not used by the player.
+2. Add an entry to `content/films.json` (it starts as `[]`):
+
+       { "id": "teach-abroad-programs", "kind": "pathway", "ref": "teach-abroad-programs",
+         "title": "Teaching abroad, in brief", "seconds": 45, "look": "explainer short",
+         "src": "films/teach-abroad-programs.mp4", "captions": "films/teach-abroad-programs.vtt",
+         "poster": "films/teach-abroad-programs.jpg" }
+
+   `kind` is `pathway` or `concept`, and `ref` is that pathway's or concept's id. `seconds` is the real
+   running time, `title` follows the house style (no em dashes, correct Hawaiian spelling).
+3. Run `npm run validate`, then `npm run build`. The film appears near the top of `#path-<ref>`, in
+   "Watch first" on `#pathways`, as a marker on its pathway row, and on Today when that pathway is the
+   day's stretch.
+
+Film-maker's notes are in `media/films/README.md`. The test clip in `tests/fixtures/films/` is test data:
+never copy it into `media/films/`.
 
 Ids are lowercase words joined by hyphens, because a route is a single hash word such as
 `#c-noticing-hypothesis`. Do not rename an id once learners have progress saved against it.

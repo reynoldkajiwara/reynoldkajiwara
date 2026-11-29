@@ -1223,6 +1223,29 @@ function receives an `AbortSignal` first; pass it on as `{ signal }`. The call i
 unmounts, never retries by itself, and a stop is not an error (`status` returns to `'idle'`). Only call `run`
 from a click, and hide the control when `can.value.ai` is false.
 
+### FilmPlayer
+
+```ts
+export interface FilmPlayerProps {
+  film: Film;        // from filmFor(ix, 'pathway' | 'concept', id) in lib/films.ts
+  class?: string;
+}
+```
+
+```tsx
+const film = filmFor(ix, 'pathway', p.id);   // undefined on the artifact page, or when there is none
+{film ? <FilmPlayer film={film} /> : null}
+```
+
+A vertical (9:16) explainer film, poster first, with a play button named "Play the film: <title>, <length>".
+Nothing loads before the press (`preload="none"`, no `src`); the press loads and plays it inline
+(`playsinline`) with the native controls and an English captions track on by default. Under it: title,
+length, a Captions toggle (`aria-pressed`) and "Watch full screen" where the Fullscreen API exists. It pauses
+when the page is left or the tab is hidden. Missing file or unsupported: "This film did not load." with Try
+again. Offline: "This film needs a connection." Never autoplays; the mute choice lasts while the app is open.
+The frame is at most `--film-max-h` tall (default `50vh`); set that on a wrapper to change it. Styles in
+`ui-film.css`, imported by the component.
+
 ### SearchPalette
 
 ```tsx
