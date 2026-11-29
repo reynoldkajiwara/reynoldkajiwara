@@ -1,0 +1,190 @@
+// Cut-paper toolkit for the pathway films made after the first two (shared, so each film's file holds only its scenes).
+// It fixes the three weak spots seen in the first films:
+//   1. an empty bottom third: films anchor the floor low (FY about 1480) and fill the space below with near layers
+//      (desk fronts, rugs, plants, book stacks: see `foreground`).
+//   2. captions crossing a character: every person drawn through `person()` records its box on screen, the film puts captions
+//      in a slot clear of the cast, and `window.QA` exposes both boxes so engine/qa.mjs can check every frame.
+//   3. faint paper: a stronger fibre-and-mottle texture on every ground and large shape (`tex`), plus a light grain that
+//      changes on twos over the whole frame (`grain`).
+// Use:  import * as P from './kit/paper.js';  P.init(W, H, FY);  per frame: P.frameStart(t); for each canvas: P.use(ctx); ...
+import { clamp, lerp, eio, eo, ei, h1, rng } from './util.js';
+import { drawPerson, CAST } from './cast.js';
+import { layer, makeCanvas, smear } from './camera.js';
+
+let W = 1080, H = 1920, FY = 1480;
+export let g = null;           // the context being drawn into (scenes render offscreen for transitions)
+export let BOIL = 0;           // changes 12 times a second: cut shapes shift a hair, like stop motion
+export const QA = { boxes: [], cap: null };
+let FIB = null, GRAIN = null, PATS = new Map();
+
+// ───────── textures (made once, seeded, so every render is identical)
+function valueNoise(N, cells, R) {
+  const grid = []; for (let i = 0; i <= cells; i++) { grid.push([]); for (let j = 0; j <= cells; j++) grid[i].push(R()); }
+  for (let i = 0; i <= cells; i++) grid[i][cells] = grid[i][0]; for (let j = 0; j <= cells; j++) grid[cells][j] = grid[0][j];
+  const out = new Float32Array(N * N), s = c => c * c * (3 - 2 * c);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const fx = x / N * cells, fy = y / N * cells, i = Math.floor(fx), j = Math.floor(fy), u = s(fx - i), v = s(fy - j);
+    out[y * N + x] = lerp(lerp(grid[j][i], grid[j][i + 1], u), lerp(grid[j + 1][i], grid[j + 1][i + 1], u), v);
+  }
+  return out;
+}
+function fibreTexture(N = 512, seed = 91) {
+  const c = makeCanvas(N, N), x = c.getContext('2d'), R = rng(seed);
+  const m1 = valueNoise(N, 6, R), m2 = valueNoise(N, 24, R), im = x.createImageData(N, N);
+  for (let i = 0; i < N * N; i++) {
+    const v = 214 + (m1[i] - .5) * 46 + (m2[i] - .5) * 22 + (R() - .5) * 26 - (R() < .012 ? 70 * R() : 0);
+    im.data[i * 4] = v; im.data[i * 4 + 1] = v * .975; im.data[i * 4 + 2] = v * .92; im.data[i * 4 + 3] = 255;
+  }
+  x.putImageData(im, 0, 0);
+  // fibres: short curved strokes, light and dark, drawn wrapped so the tile repeats without seams
+  x.lineCap = 'round';
+  for (let k = 0; k < 900; k++) {
+    const px = R() * N, py = R() * N, a = R() * 6.28, L = 6 + R() * 22, dark = R() < .55;
+    x.strokeStyle = dark ? `rgba(120,95,60,${.08 + R() * .14})` : `rgba(255,252,240,${.18 + R() * .3})`; x.lineWidth = .6 + R() * 1.2;
+    for (const ox of [-N, 0, N]) for (const oy of [-N, 0, N]) {
+      const sx = px + ox, sy = py + oy; if (sx < -30 || sx > N + 30 || sy < -30 || sy > N + 30) continue;
+      x.beginPath(); x.moveTo(sx, sy); x.quadraticCurveTo(sx + Math.cos(a + .6) * L * .5, sy + Math.sin(a + .6) * L * .5, sx + Math.cos(a) * L, sy + Math.sin(a) * L); x.stroke();
+    }
+  }
+  return c;
+}
+function grainTexture(N = 256, seed = 7) {
+  const c = makeCanvas(N, N), x = c.getContext('2d'), R = rng(seed), im = x.createImageData(N, N);
+  for (let i = 0; i < N * N; i++) { const v = 228 + (R() - .5) * 52; im.data[i * 4] = v; im.data[i * 4 + 1] = v * .98; im.data[i * 4 + 2] = v * .94; im.data[i * 4 + 3] = 255; }
+  x.putImageData(im, 0, 0); return c;
+}
+export function init(w, h, fy) { W = w; H = h; FY = fy; FIB = fibreTexture(); GRAIN = grainTexture(); }
+export function use(ctx) { g = ctx; }
+export function frameStart(t) { BOIL = Math.floor(t * 12); QA.boxes = []; QA.cap = null; }
+const pat = (src) => { let m = PATS.get(g); if (!m) { m = new Map(); PATS.set(g, m); } if (!m.has(src)) m.set(src, g.createPattern(src, 'repeat')); return m.get(src); };
+export const jit = (k, a = 1) => (h1(k * 13.1 + BOIL * 7.7) - .5) * a;
+
+// texture laid over a region (in the current transform): multiply keeps the colour, adds fibres and mottling
+export function tex(x, y, w, h, a = .5, path = null) {
+  g.save(); if (path) g.clip(path); g.globalCompositeOperation = 'multiply'; g.globalAlpha = a; g.fillStyle = pat(FIB); g.fillRect(x, y, w, h); g.restore();
+}
+export function shadowOn(d = 1) { g.shadowColor = 'rgba(70,40,18,.32)'; g.shadowBlur = 10 * d; g.shadowOffsetX = 3 * d; g.shadowOffsetY = 6 * d; }
+// a cut-paper rounded rectangle with its shadow; textured when big enough to read
+export function cut(x, y, w, h, r, col, k = 0, d = 1, rot = 0, ta = .32) {
+  g.save(); g.translate(x + w / 2, y + h / 2); g.rotate(rot + jit(k, .008)); shadowOn(d); g.fillStyle = col; const p = new Path2D(); p.roundRect(-w / 2, -h / 2, w, h, r); g.fill(p);
+  g.shadowColor = 'transparent'; if (ta > 0 && w * h > 9000) tex(-w / 2, -h / 2, w, h, ta, p); g.restore();
+}
+export function cutPath(p, col, d = 1, ta = .3) { g.save(); shadowOn(d); g.fillStyle = col; g.fill(p); g.shadowColor = 'transparent'; if (ta > 0) tex(-4000, -4000, 8000, 8000, ta, p); g.restore(); }
+export function blob(x, y, rx, ry, col, k = 0, d = 1, ta = .3) {
+  g.save(); g.translate(x, y); shadowOn(d); g.fillStyle = col; const p = new Path2D();
+  for (let i = 0; i <= 18; i++) { const a = i / 18 * 6.2832, r = 1 + .06 * Math.sin(a * 3 + k) + jit(k + i, .02); i ? p.lineTo(Math.cos(a) * rx * r, Math.sin(a) * ry * r) : p.moveTo(Math.cos(a) * rx * r, Math.sin(a) * ry * r); }
+  p.closePath(); g.fill(p); g.shadowColor = 'transparent'; if (ta > 0 && rx * ry > 2500) tex(-rx * 1.2, -ry * 1.2, rx * 2.4, ry * 2.4, ta, p); g.restore();
+}
+// the paper ground of a layer: flat colour plus the fibre texture, moving with the layer
+export function ground(cam, col, depth = 1, a = .55) {
+  layer(g, cam, W, FY, depth); g.fillStyle = col; g.fillRect(-5000, -5000, 10000, 10000); tex(-5000, -5000, 10000, 10000, a);
+}
+// a flat band (wall, floor) with texture
+export function band(x, y, w, h, col, a = .45) { g.fillStyle = col; g.fillRect(x, y, w, h); tex(x, y, w, h, a); }
+export function label(text, x, y, size, col = '#2B2238', rot = 0, s = 1, weight = 800, font = 'Fraunces') {
+  if (s <= .001) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.font = `${weight} ${size}px ${font}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(text, 0, 0); g.restore();
+}
+// a paper tag with a word on it (width from the text)
+export function tag(text, x, y, size, bg, ink = '#2B2238', rot = 0, s = 1, k = 0) {
+  if (s <= .001) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.font = `800 ${size}px Fraunces`; const w = g.measureText(text).width + size * 1.1;
+  cut(-w / 2, -size * .78, w, size * 1.56, 8, bg, k); label(text, 0, size * .04, size, ink); g.restore();
+}
+export function tape(x, y, w, rot, s = 1) { if (s <= 0) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.fillStyle = 'rgba(255,246,214,.78)'; g.fillRect(-w / 2, -16, w, 32); g.restore(); }
+export function pin(x, y, col = '#E2553E') { g.save(); shadowOn(.6); g.fillStyle = col; g.beginPath(); g.arc(x, y, 13, 0, 6.3); g.fill(); g.restore(); g.fillStyle = 'rgba(255,255,255,.5)'; g.beginPath(); g.arc(x - 4, y - 4, 4, 0, 6.3); g.fill(); }
+export function pencil(x, y, rot, s = 1, col = '#F0B23A') {
+  g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); shadowOn(.6); g.fillStyle = col; g.fillRect(-90, -11, 150, 22); g.restore();
+  g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.fillStyle = '#F6D7A8'; g.beginPath(); g.moveTo(60, -11); g.lineTo(92, 0); g.lineTo(60, 11); g.fill(); g.fillStyle = '#2B2238'; g.beginPath(); g.moveTo(82, -4); g.lineTo(92, 0); g.lineTo(82, 4); g.fill(); g.fillStyle = '#F2A99E'; g.fillRect(-104, -11, 16, 22); g.restore();
+}
+// a sheet of lined paper (writing, a worksheet); lines: how many text lines, filled 0..1 (written so far)
+export function sheet(x, y, w, h, rot = 0, s = 1, k = 0, lines = 5, filled = 1, ink = 'rgba(43,34,56,.5)') {
+  if (s <= 0) return; g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); cut(-w / 2, -h / 2, w, h, 8, '#FFFBF1', k);
+  const n = Math.ceil(lines * filled); g.fillStyle = ink;
+  for (let i = 0; i < n; i++) { const f = i === n - 1 ? (lines * filled - i) : 1; g.fillRect(-w / 2 + 22, -h / 2 + 30 + i * (h - 50) / lines, (w - 44) * (i % 3 === 2 ? .6 : .9) * clamp(f), 8); }
+  g.restore();
+}
+// ───────── fillers for the near layer (the bottom third), all original paper shapes
+export function plant(x, y, s = 1, k = 0, pot = '#E2553E', leaf = '#4E9A6B', leafD = '#357A52') {
+  g.save(); g.translate(x, y); g.scale(s, s);
+  for (let i = 0; i < 7; i++) { const a = -Math.PI / 2 + (i - 3) * .36 + Math.sin(BOIL * .9 + i + k) * .03, L = 170 + 60 * h1(i + k * 3);
+    g.save(); g.rotate(a + Math.PI / 2); const p = new Path2D(); p.moveTo(0, 0); p.quadraticCurveTo(-40, -L * .5, 0, -L); p.quadraticCurveTo(40, -L * .5, 0, 0); cutPath(p, i % 2 ? leaf : leafD, .8, .25); g.restore(); }
+  cut(-80, -10, 160, 150, 16, pot, k + 5, 1.1); cut(-92, -20, 184, 40, 10, pot, k + 6, .7); g.fillStyle = 'rgba(0,0,0,.08)'; g.fillRect(-80, 20, 160, 10);
+  g.restore();
+}
+export function books(x, y, s = 1, k = 0, cols = ['#2C8B83', '#E2553E', '#F0B23A', '#7E4E8C']) {
+  g.save(); g.translate(x, y); g.scale(s, s); let yy = 0;
+  cols.forEach((c, i) => { const w = 230 - i * 18 + 20 * h1(k + i), h = 46; cut(-w / 2 + (h1(k * 7 + i) - .5) * 30, yy - h, w, h, 6, c, k + i, .8); g.fillStyle = 'rgba(255,251,241,.55)'; g.fillRect(-w / 2 + 30, yy - h / 2 - 4, w * .4, 8); yy -= h + 2; });
+  g.restore();
+}
+export function mug(x, y, s = 1, col = '#2C8B83', k = 0) { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 12; g.beginPath(); g.arc(46, -50, 24, -1.2, 1.2); g.stroke(); cut(-46, -100, 92, 100, 12, col, k, .8); g.restore(); }
+// a row of chair backs seen from behind, as a foreground frame for a classroom
+export function chairBacks(x0, y, n, gap, s = 1, col = '#E2553E', colD = '#B9432F', k = 0) {
+  for (let i = 0; i < n; i++) { g.save(); g.translate(x0 + i * gap, y); g.scale(s, s); cut(-90, -260, 180, 150, 30, col, k + i, 1.2); cut(-70, -110, 26, 160, 8, colD, k + i + 20, .8); cut(44, -110, 26, 160, 8, colD, k + i + 40, .8); g.restore(); }
+}
+
+// ───────── the cast, with their screen boxes recorded for caption placement and the QA check
+export function person(id, pose, t, look = 'paper') {
+  const m = g.getTransform(), a = drawPerson(g, id, pose, t, look), s = (pose.s ?? 1) * CAST[id].h;
+  const xs = [a.handL[0], a.handR[0], a.head[0] - 95 * s, a.head[0] + 95 * s, (pose.x ?? 0) - 110 * s, (pose.x ?? 0) + 110 * s];
+  const ys = [a.top[1] - 20 * s, a.handL[1] - 25 * s, a.handR[1] - 25 * s, pose.y ?? 0];
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const x of [Math.min(...xs), Math.max(...xs)]) for (const y of [Math.min(...ys), Math.max(...ys)]) {
+    const X = m.a * x + m.c * y + m.e, Y = m.b * x + m.d * y + m.f; x0 = Math.min(x0, X); x1 = Math.max(x1, X); y0 = Math.min(y0, Y); y1 = Math.max(y1, Y);
+  }
+  QA.boxes.push({ id, x0, y0, x1, y1 });
+  return a;
+}
+
+// ───────── finishing passes on the main canvas
+export function grain(M, a = .2) {     // a light paper grain over the whole frame, moving on twos
+  M.save(); M.setTransform(1, 0, 0, 1, 0, 0); M.globalCompositeOperation = 'multiply'; M.globalAlpha = a;
+  M.translate(-(h1(BOIL) * 256 | 0), -(h1(BOIL + 9) * 256 | 0)); M.fillStyle = M.createPattern(GRAIN, 'repeat'); M.fillRect(0, 0, W + 512, H + 512); M.restore();
+  M.save(); M.setTransform(1, 0, 0, 1, 0, 0); M.globalCompositeOperation = 'multiply'; M.globalAlpha = a * .6; M.fillStyle = M.createPattern(FIB, 'repeat'); M.fillRect(0, 0, W, H); M.restore();
+}
+export function vignette(M, a = .26) {
+  M.save(); M.setTransform(1, 0, 0, 1, 0, 0); const vg = M.createRadialGradient(W / 2, H * .5, H * .3, W / 2, H * .5, H * .82); vg.addColorStop(0, 'rgba(60,30,10,0)'); vg.addColorStop(1, `rgba(60,30,10,${a})`); M.fillStyle = vg; M.fillRect(0, 0, W, H); M.restore();
+}
+
+// ───────── more scene changes for the paper look (A and B are finished frames, u runs 0 → 1)
+// fold: A's right half folds over onto its left like a greeting card (B shows beneath), then the folded card slides away
+export function fold(M, A, B, u) {
+  const e = eio(u), half = W / 2, f = clamp(e / .62), k = Math.cos(f * Math.PI), v = ei(clamp((e - .58) / .42));
+  M.drawImage(B, 0, 0); if (e >= 1) return;
+  M.save(); M.translate(-v * W * .8, v * 60); M.rotate(-v * .1);
+  M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 40 * (f > .5 ? 1 : f * 2); M.fillStyle = '#F3E9D2'; M.fillRect(0, 0, half, H); M.shadowColor = 'transparent';
+  M.drawImage(A, 0, 0, half, H, 0, 0, half, H);
+  M.translate(half, 0); M.scale(k, 1);
+  if (k > 0) { M.drawImage(A, half, 0, half, H, 0, 0, half, H); M.fillStyle = `rgba(40,25,10,${.45 * (1 - k)})`; M.fillRect(0, 0, half, H); }
+  else { M.fillStyle = '#F3E9D2'; M.fillRect(0, 0, half, H); tex0(M, half); M.fillStyle = `rgba(40,25,10,${.25 * (1 + k)})`; M.fillRect(0, 0, half, H); }
+  M.restore();
+}
+function tex0(M, w) { M.save(); M.globalCompositeOperation = 'multiply'; M.globalAlpha = .5; M.fillStyle = M.createPattern(FIB, 'repeat'); M.fillRect(0, 0, w, H); M.restore(); }
+// deal: B arrives as a fresh sheet dealt on top from below, with a little spin; A sinks back slightly
+export function deal(M, A, B, u, dir = 1) {
+  const e = eio(u), s = lerp(1, .94, e);
+  M.save(); M.fillStyle = '#3A2A1E'; M.fillRect(0, 0, W, H); M.translate(W / 2, H / 2); M.scale(s, s); M.translate(-W / 2, -H / 2); M.drawImage(A, 0, 0); M.fillStyle = `rgba(30,18,8,${.35 * e})`; M.fillRect(0, 0, W, H); M.restore();
+  const y = lerp(H * 1.05, 0, eo(u)), r = lerp(.14 * dir, 0, eo(u));
+  M.save(); M.translate(W / 2, y + H / 2); M.rotate(r); M.translate(-W / 2, -H / 2); M.shadowColor = 'rgba(40,25,10,.45)'; M.shadowBlur = 50; M.shadowOffsetY = -10; M.fillStyle = '#FBF5E6'; M.fillRect(0, 0, W, H); M.shadowColor = 'transparent'; M.drawImage(B, 0, 0); M.restore();
+}
+// scissor iris: B shows through a zigzag-edged hole cut from A, growing from (x, y)
+export function scissorIris(M, A, B, u, x, y, r0 = 20) {
+  const e = ei(clamp(u * 1.1)) * .25 + eio(u) * .75, r = lerp(r0, Math.hypot(Math.max(x, W - x), Math.max(y, H - y)) * 1.12, e);
+  M.drawImage(A, 0, 0); const p = new Path2D(), n = 72;
+  for (let i = 0; i <= n; i++) { const a = i / n * 6.2832, rr = r * (1 + (i % 2 ? .035 : -.035)); i ? p.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr) : p.moveTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); }
+  p.closePath(); M.save(); M.shadowColor = 'rgba(40,25,10,.5)'; M.shadowBlur = 24; M.fillStyle = '#FBF5E6'; M.fill(p); M.restore();
+  M.save(); M.clip(p); const s = lerp(1.1, 1, eo(u)); M.translate(x, y); M.scale(s, s); M.translate(-x, -y); M.drawImage(B, 0, 0); M.restore();
+}
+// slide: both frames move together as one long strip of paper (horizontal or vertical), with motion blur at the fastest frame
+let tmp = null;
+export function slide(M, A, B, u, dir = 1, vertical = false) {
+  const L = vertical ? H : W, e = eio(u), off = e * L * dir, sp = Math.max(0, 1 - Math.abs(u - .5) * 2.4) * L * .08;
+  if (!tmp) tmp = makeCanvas(W, H); const t = tmp.getContext('2d'); t.setTransform(1, 0, 0, 1, 0, 0); t.fillStyle = '#3A2A1E'; t.fillRect(0, 0, W, H);
+  if (vertical) { t.drawImage(A, 0, -off); t.drawImage(B, 0, dir * (L + 24) - off); } else { t.drawImage(A, -off, 0); t.drawImage(B, dir * (L + 24) - off, 0); }
+  M.save(); M.fillStyle = '#3A2A1E'; M.fillRect(0, 0, W, H); smear(M, tmp, vertical ? 0 : sp * dir, vertical ? sp * dir : 0, 7); M.restore();
+}
+
+// ───────── captions: the slot a chunk uses is fixed for the whole chunk (from the scene it starts in)
+export function capRect(M, chunk, X, Y, size = 88, maxw = 740) {   // approximate box of a caption (for the QA check)
+  M.save(); M.font = `800 ${size}px Fraunces`; const w = M.measureText(chunk.text).width + 60; M.restore();
+  const lines = w > maxw ? 2 : 1, ww = Math.min(w, maxw + 60), hh = lines * size * 1.16 + 10;
+  return { x0: X - ww / 2, x1: X + ww / 2, y0: Y - hh / 2, y1: Y + hh / 2 };
+}
