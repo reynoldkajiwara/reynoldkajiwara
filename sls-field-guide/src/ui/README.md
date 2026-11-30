@@ -210,7 +210,7 @@ export interface IconProps {
 Names: `today` `field` `practice` `pathways` `notebook` `search` `close` `back` `forward` `chevron-down`
 `chevron-right` `link-out` `more` `check` `cross` `star` `star-filled` `flag` `target` `info` `warning` `note`
 `book` `clock` `calendar` `sliders` `cloud` `device` `place` `mic` `stop` `speaker` `sparkle` `shuffle` `plus`
-`trash` `download` `upload` `sun` `moon` `play` `captions` `expand` `film`. `ICON_NAMES` lists them at run time. `sparkle` is reserved for Claude
+`trash` `download` `upload` `sun` `moon` `play` `pause` `speaker-off` `captions` `expand` `film`. `ICON_NAMES` lists them at run time. `sparkle` is reserved for Claude
 features. Icons take `currentColor`. No emoji anywhere.
 
 ### Page
@@ -1239,17 +1239,37 @@ const film = filmFor(ix, 'pathway', p.id);   // undefined when there is none; sh
 
 A vertical (9:16) explainer film, poster first, with a play button named "Play the film: <title>, <length>".
 Nothing loads before the press (`preload="none"`, no `src`); the press loads and plays it inline
-(`playsinline`) with the native controls and an English captions track on by default. Under it: title,
-length, a Captions toggle (`aria-pressed`) and "Watch full screen" where the Fullscreen API exists. It pauses
+(`playsinline`). Once started it shows its own controls along the bottom of the frame, not the browser's:
+Play/Pause, a "Position in the film" slider (spoken as "0:12 of 0:45") and Mute (`aria-pressed`). Under the
+frame: title, length, a Captions toggle (`aria-pressed`, on by default) and "Watch full screen". It pauses
 when the page is left or the tab is hidden. Missing file or unsupported: "This film did not load." with Try
 again. Offline: "This film needs a connection." A poster that does not load shows the title instead. The same
 holds on the artifact page, where the film files are supporting files beside the page and the host may
-block media. Captions differ by page: the plain site uses a `<track>` loading `film.captions` (the .vtt);
-the artifact page, whose host will not serve .vtt files, renders no `<track>` and builds the same English
-track from `film.cues` with `addTextTrack` and `VTTCue` (`attachCues` in `lib/films.ts`), so it never
-requests a captions file. Without those APIs the film plays without captions. Never autoplays; the mute choice lasts while the app is open.
-The frame is at most `--film-max-h` tall (default `50vh`); set that on a wrapper to change it. Styles in
-`ui-film.css`, imported by the component.
+block media.
+
+Captions, on both pages, are drawn by the player: a text overlay just above its controls, inside the frame,
+showing the cue active at the video's time (`captionAt(film.cues, t)` in `lib/films.ts`, followed on
+`timeupdate`, `seeked` and every animation frame while playing). It is `aria-hidden`, since the narration is
+the sound itself. The cues come from the bundle (`film.cues`), so no captions file is requested on either
+page (the artifact host will not serve .vtt files). The same cues also go into a text track (`attachCues`,
+`addTextTrack` + `VTTCue`) that is kept `hidden` while the overlay draws and `disabled` when captions are off;
+it is switched to `showing` only while the browser presents the video element itself (picture in picture, or a
+full screen the browser opened on the `<video>`), where the overlay cannot be seen. So captions are never drawn
+twice. Only a plain-site film with no cues in the bundle falls back to `<track src=film.captions default>`
+drawn by the browser.
+
+Full screen is the player's own, so the captions and controls come with it. "Watch full screen" uses the
+Fullscreen API on the frame (never the bare `<video>`) where `document.fullscreenEnabled` and
+`requestFullscreen` allow it (`fullscreenRoute` in `lib/films.ts`); otherwise, and if that request is refused
+(iPhone Safari has no element full screen; an iframe without `allow="fullscreen"` reports it disabled), the
+frame is fixed over the viewport (`100dvh`, black, the film `object-fit: contain`, bars clear of the safe-area
+insets), above the tab bar, with the page's scroll locked. Either way the frame becomes a `dialog`, focus moves
+to its "Close full screen" button, Tab stays inside, a Captions toggle is there too, Escape closes (the browser
+handles it on the API route), and closing restores scroll, layout (a spacer holds the frame's place) and focus
+on "Watch full screen". The video carries `controlsList="nofullscreen"` and no native controls, so on an
+iPhone there is no button that opens the system player (which would not show the overlay). Never autoplays;
+the mute choice lasts while the app is open. The frame is at most `--film-max-h` tall (default `50vh`); set
+that on a wrapper to change it. Styles in `ui-film.css`, imported by the component.
 
 ### SearchPalette
 

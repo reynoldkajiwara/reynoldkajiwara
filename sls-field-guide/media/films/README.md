@@ -4,7 +4,8 @@ What goes here, and how it reaches the app. The app shows films on the plain sit
 (`dist/index.html`, for example on Vercel) and on the claude.ai artifact page, where each film's
 `.mp4` and `.jpg` are published as supporting files at `films/<id>.*` beside the page. The artifact
 does not need the `.vtt` (its host will not serve one): the build reads each `.vtt` into cues in
-`content.json`, and the artifact page shows captions from those. The plain site loads the `.vtt` itself.
+`content.json`, and the player draws captions from those on both pages, in full screen too. The `.vtt` is
+still copied to the plain site, where it is only a fallback for a film whose cues are missing.
 
 ## What to deliver, per film
 

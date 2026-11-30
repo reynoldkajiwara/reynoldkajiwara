@@ -16,9 +16,11 @@ blank, unreadable or broken for the viewer, usually with no visible error.
 - Files published beside the page (`app.js`, `content.json`) load by relative URL. `fetch('./content.json')` works.
 - Films are published with the artifact as supporting files at `films/<id>.mp4` and `.jpg`, and load
   by relative URL like `content.json`. The host will not serve `.vtt` files, so the artifact needs none:
-  captions come from the cues the build writes into each film in `content.json` (`cues`), added to the
-  video with `addTextTrack` and `VTTCue` (no captions file, no `blob:` or `data:` URL). Where those are
-  missing the film plays without captions. On the artifact page (no `<meta name="ao-standalone">`)
+  captions come from the cues the build writes into each film in `content.json` (`cues`), which the
+  player draws itself as an overlay inside its frame (no captions file, no `blob:` or `data:` URL), so
+  they also show in its full-screen mode. The host's iframe may not allow the Fullscreen API: the player
+  then fills the iframe instead (fixed, `100dvh`, with a Close button and Escape), never the system's own
+  video player, which would not show the overlay. On the artifact page (no `<meta name="ao-standalone">`)
   the app asks for the bare paths, without the `?v=` stamp content.json carries for the plain site's
   cache. A film the host does not serve, or whose media it blocks, shows the poster placeholder or
   "This film did not load." with Try again; never a broken page.
