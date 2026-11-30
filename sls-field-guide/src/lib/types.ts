@@ -294,6 +294,9 @@ export interface Reading {
 
 export type FilmKind = 'pathway' | 'concept';
 
+/** One caption: start and end in seconds, the text, and the WebVTT cue settings when the file had any. */
+export type FilmCue = [start: number, end: number, text: string, settings?: string];
+
 /**
  * A short explainer film (vertical 9:16, about 35 to 50 seconds) that belongs to a pathway or a concept.
  * Listed in content/films.json; the files live in media/films/ and are served from films/ beside the page.
@@ -313,8 +316,13 @@ export interface Film {
   look?: string;
   /** Paths relative to the site root, e.g. "films/teach-abroad-programs.mp4" (the bundle may add "?v=<hash>"). */
   src: string;
-  /** WebVTT captions, e.g. "films/teach-abroad-programs.vtt". */
+  /** WebVTT captions, e.g. "films/teach-abroad-programs.vtt". The plain site loads this file in a <track>. */
   captions: string;
+  /**
+   * The same captions as cues, added by the bundler from the .vtt file. The artifact page shows these
+   * (its host will not serve .vtt files), so it never asks for the captions file.
+   */
+  cues?: FilmCue[];
   /** Poster image, 1080 x 1920 JPEG, e.g. "films/teach-abroad-programs.jpg". */
   poster: string;
 }

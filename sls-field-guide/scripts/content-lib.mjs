@@ -465,6 +465,8 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
         }
         const problem = filmFileProblem(file, ext);
         if (problem) err(`${w}.${k}`, `${v}: ${problem}`);
+        // The artifact page shows these cues from content.json, so the file must give at least one.
+        else if (ext === 'vtt' && !parseVtt(readFileSync(file, 'utf8')).length) err(`${w}.${k}`, `${v}: no caption cues could be read from it`);
       }
     });
   }
@@ -501,10 +503,41 @@ export function filmFileProblem(file, ext) {
   return null;
 }
 
+const VTT_TIME = String.raw`(?:(\d+):)?(\d{2}):(\d{2})\.(\d{3})`;
+const VTT_TIMING = new RegExp(String.raw`^${VTT_TIME}[ \t]+-->[ \t]+${VTT_TIME}(?:[ \t]+(.*))?$`);
+const vttSecs = (h, m, s, ms) => (Number(h || 0) * 3600000 + Number(m) * 60000 + Number(s) * 1000 + Number(ms)) / 1000;
+
+/**
+ * The cues of a WebVTT file as [start, end, text] or [start, end, text, settings] (seconds; settings is
+ * the cue settings text after the timing, e.g. "line:90% align:center"). NOTE, STYLE and REGION blocks,
+ * cue identifiers and cues with no text are left out. The artifact page builds its captions from these.
+ */
+export function parseVtt(text) {
+  if (typeof text !== 'string') return [];
+  const blocks = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split(/\n[ \t]*\n/);
+  if (!/^WEBVTT(?:[ \t]|\n|$)/.test(blocks[0] ?? '')) return [];
+  const cues = [];
+  for (const block of blocks.slice(1)) {
+    const lines = block.split('\n');
+    const at = lines.findIndex((l) => l.includes('-->'));
+    if (at < 0 || at > 1 || /^(NOTE|STYLE|REGION)(?:[ \t]|$)/.test(lines[0])) continue;
+    const m = VTT_TIMING.exec(lines[at].trim());
+    if (!m) continue;
+    const start = vttSecs(m[1], m[2], m[3], m[4]);
+    const end = vttSecs(m[5], m[6], m[7], m[8]);
+    const words = lines.slice(at + 1).join('\n').trim();
+    if (!words || !(end > start)) continue;
+    const settings = (m[9] ?? '').trim();
+    cues.push(settings ? [start, end, words, settings] : [start, end, words]);
+  }
+  return cues;
+}
+
 /**
  * The films as they go into content.json: only those whose pathway or concept is in the bundle and
  * whose files exist, with "?v=<hash of the file>" on each path so a changed file gets a new URL
- * (the host can then cache films for a long time).
+ * (the host can then cache films for a long time), and the captions' cues as `cues` (see parseVtt): the
+ * artifact page shows captions from these, because its host will not serve .vtt files.
  */
 export function bundleFilms(films, { pathwayIds, conceptIds, mediaRoot = MEDIA_DIR }) {
   if (!Array.isArray(films)) return [];
@@ -524,7 +557,8 @@ export function bundleFilms(films, { pathwayIds, conceptIds, mediaRoot = MEDIA_D
     const captions = version(f.captions);
     const poster = version(f.poster);
     if (!src || !captions || !poster) continue;
-    out.push({ ...f, src, captions, poster });
+    const cues = parseVtt(readFileSync(join(mediaRoot, f.captions), 'utf8'));
+    out.push(cues.length ? { ...f, src, captions, poster, cues } : { ...f, src, captions, poster });
   }
   return out;
 }

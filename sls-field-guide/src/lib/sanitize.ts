@@ -323,6 +323,18 @@ export function filmPath(x: unknown, ext: 'mp4' | 'vtt' | 'jpg'): x is string {
 
 const FILM_KINDS = ['pathway', 'concept'] as const;
 
+const isCue = (c: unknown): boolean =>
+  Array.isArray(c) && (c.length === 3 || (c.length === 4 && isStr(c[3]))) &&
+  Number.isFinite(c[0]) && Number.isFinite(c[1]) && (c[0] as number) >= 0 && (c[1] as number) > (c[0] as number) && hasText(c[2]);
+
+/** The same list when every cue is well formed; otherwise the good ones, or undefined when none is. */
+function cueList(v: unknown): unknown[] | undefined {
+  if (!Array.isArray(v)) return undefined;
+  if (v.every(isCue)) return v.length ? v : undefined;
+  const ok = v.filter(isCue);
+  return ok.length ? ok : undefined;
+}
+
 function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<string>): Fixed {
   if (!FILM_KINDS.includes(r.kind as (typeof FILM_KINDS)[number])) return 'unknown kind';
   if (!hasText(r.ref)) return 'no ref';
@@ -336,6 +348,11 @@ function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<st
   const p = new Patch(r);
   if (secs !== r.seconds) p.set('seconds', secs);
   p.optText('look');
+  // Bad cues only cost the artifact page its captions; the film itself stays.
+  if (r.cues !== undefined) {
+    const cues = cueList(r.cues);
+    if (cues !== r.cues) p.set('cues', cues);
+  }
   return p.out;
 }
 

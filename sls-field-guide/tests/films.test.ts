@@ -1,13 +1,13 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 // @ts-ignore A plain .mjs module with no type declarations.
-import { bundleFilms, validate } from '../scripts/content-lib.mjs';
+import { bundleFilms, parseVtt, validate } from '../scripts/content-lib.mjs';
 // @ts-ignore A plain .mjs helper with no type declarations.
 import { loadFixture } from './helpers/load-fixture.mjs';
 // @ts-ignore A plain .mjs helper with no type declarations.
 import { FIXTURE_MEDIA, putFile, putGoodFilm, removeMedia, scratchMedia } from './helpers/film-files.mjs';
 import { indexContent, sanitizeContent } from '../src/lib/content';
-import { filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmStamps } from '../src/lib/films';
-import type { Content, Film } from '../src/lib/types';
+import { applyCueSettings, attachCues, captionsFromCues, filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmStamps } from '../src/lib/films';
+import type { Content, Film, FilmCue } from '../src/lib/types';
 import { fixtureBundle } from './helpers/fixture';
 
 
@@ -119,6 +119,54 @@ describe('validate: films', () => {
       put('teach-abroad-programs.vtt', '﻿WEBVTT\n\n00:00.000 --> 00:01.000\nHi\n');
       expect(check([film()], root).errors).toEqual([]);
     });
+
+    it('rejects a WebVTT file that gives no cues', () => {
+      put('teach-abroad-programs.vtt', 'WEBVTT\n\nNOTE nothing timed here\n');
+      expect(check([film()], root).errors.join('\n')).toMatch(/captions: films\/teach-abroad-programs\.vtt: no caption cues/);
+      put('teach-abroad-programs.vtt', 'WEBVTT\n\n00:00:01.000 --> 00:00:01.000\nNo time at all\n');
+      expect(check([film()], root).errors.join('\n')).toMatch(/no caption cues/);
+    });
+  });
+});
+
+describe('parseVtt', () => {
+  it('reads plain cues', () => {
+    expect(parseVtt('WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nA test clip for the film player.\n\n00:00:01.000 --> 00:00:02.000\nCaptions are on by default.\n')).toEqual([
+      [0, 1, 'A test clip for the film player.'],
+      [1, 2, 'Captions are on by default.'],
+    ]);
+  });
+
+  it('takes hours or none, identifiers, CRLF, a byte order mark and text on several lines', () => {
+    const text = '\uFEFFWEBVTT - English\r\n\r\n1\r\n01:02:03.450 --> 01:02:04.001\r\nfirst line\r\nsecond line\r\n\r\nintro\r\n00:09.270 --> 00:10.770\r\nshort form\r\n';
+    expect(parseVtt(text)).toEqual([
+      [3723.45, 3724.001, 'first line\nsecond line'],
+      [9.27, 10.77, 'short form'],
+    ]);
+  });
+
+  it('keeps cue settings and leaves out NOTE, STYLE and REGION blocks, empty cues and backward times', () => {
+    const text = [
+      'WEBVTT',
+      'NOTE a comment\n00:00:00.000 --> 00:00:01.000 is not a cue',
+      'STYLE\n::cue { color: yellow }',
+      'REGION\nid:low',
+      '00:00:00.000 --> 00:00:01.500 line:90% position:50%,center align:start\nPlaced',
+      '00:00:02.000 --> 00:00:03.000\n   ',
+      '00:00:04.000 --> 00:00:03.000\nBackwards',
+      '00:00:05,000 --> 00:00:06,000\nSRT commas',
+      '00:00:07.000 --> 00:00:08.000\n<i>Kept</i> as written',
+    ].join('\n\n');
+    expect(parseVtt(text)).toEqual([
+      [0, 1.5, 'Placed', 'line:90% position:50%,center align:start'],
+      [7, 8, '<i>Kept</i> as written'],
+    ]);
+  });
+
+  it('reads nothing from a file that is not WebVTT', () => {
+    expect(parseVtt('1\n00:00:00,000 --> 00:00:01,000\nAn SRT file\n')).toEqual([]);
+    expect(parseVtt('')).toEqual([]);
+    expect(parseVtt(undefined)).toEqual([]);
   });
 });
 
@@ -134,6 +182,14 @@ describe('bundleFilms', () => {
     expect(f.title).toBe(film().title);
     // The same file gives the same stamp, so an unchanged film keeps its URL across builds.
     expect(bundleFilms([film()], ids)[0].src).toBe(f.src);
+  });
+
+  it('carries the captions as cues, for the artifact page', () => {
+    const [f] = bundleFilms([film()], ids);
+    expect(f.cues).toEqual([
+      [0, 1, 'A test clip for the film player.'],
+      [1, 2, 'Captions are on by default.'],
+    ]);
   });
 
   it('leaves out films whose ref is gone, whose kind is unknown, or whose files are missing', () => {
@@ -206,6 +262,18 @@ describe('sanitizeContent: films', () => {
     expect(r.dropped.join()).toMatch(/film teach-abroad-programs: no such pathway/);
   });
 
+  it('keeps good cues as they are and drops bad ones, never the film', () => {
+    const good: FilmCue[] = [[0, 1, 'One'], [1, 2.5, 'Two', 'line:90%']];
+    const raw = withFilms([film({ id: 'a', cues: good }), { ...film({ id: 'b' }), cues: [[0, 1, 'Fine'], [2, 1, 'Backwards'], [0, 1, ' '], ['0', 1, 'x'], [0, 1, 'x', 5], 'cue'] }, { ...film({ id: 'c' }), cues: 'all of them' }, { ...film({ id: 'd' }), cues: [[NaN, 1, 'x']] }]);
+    const r = sanitizeContent(raw);
+    expect(r.content.films.map((f) => f.id)).toEqual(['a', 'b', 'c', 'd']);
+    expect(r.content.films[0]).toBe(raw.films[0]);
+    expect(r.content.films[1].cues).toEqual([[0, 1, 'Fine']]);
+    expect(r.content.films[2].cues).toBeUndefined();
+    expect(r.content.films[3].cues).toBeUndefined();
+    expect('cues' in r.content.films[3]).toBe(false);
+  });
+
   it('repairs a running time given as text and drops a look that is not text', () => {
     const r = sanitizeContent(withFilms([{ ...film(), seconds: '45', look: 3 }]));
     expect(r.content.films[0].seconds).toBe(45);
@@ -272,6 +340,78 @@ describe('indexContent: filmsByRef', () => {
       setFilmStamps(null);
       expect(filmFor(ix, 'pathway', 'teach-abroad-programs')?.src).toBe('films/teach-abroad-programs.mp4');
     });
+  });
+});
+
+describe('captions on the artifact page', () => {
+  class FakeCue {
+    line: number | 'auto' = 'auto';
+    snapToLines = true;
+    lineAlign = 'start';
+    position: number | 'auto' = 'auto';
+    positionAlign = 'auto';
+    size = 100;
+    align = 'center';
+    vertical = '';
+    constructor(readonly startTime: number, readonly endTime: number, readonly text: string) {
+      if (text === 'boom') throw new Error('bad cue');
+    }
+  }
+  const fakeVideo = () => {
+    const tracks: { kind: string; label: string; language: string; mode: string; cues: FakeCue[]; addCue(c: FakeCue): void }[] = [];
+    const v = {
+      tracks,
+      addTextTrack(kind: string, label: string, language: string) {
+        const t = { kind, label, language, mode: 'hidden', cues: [] as FakeCue[], addCue(c: FakeCue) { this.cues.push(c); } };
+        tracks.push(t);
+        return t;
+      },
+    };
+    return v as unknown as HTMLVideoElement & { tracks: typeof tracks };
+  };
+  const g = globalThis as { VTTCue?: unknown };
+  afterEach(() => {
+    delete g.VTTCue;
+    setFilmStamps(null);
+  });
+
+  it('builds captions from cues everywhere but the plain site', () => {
+    setFilmStamps(true);
+    expect(captionsFromCues()).toBe(false);
+    setFilmStamps(false);
+    expect(captionsFromCues()).toBe(true);
+  });
+
+  it('adds one English captions track with every cue, and no file', () => {
+    g.VTTCue = FakeCue;
+    const v = fakeVideo();
+    const t = attachCues(v, [[0, 1, 'One'], [1, 2, 'boom'], [2, 3, 'Three', 'line:90% position:40%,line-left size:80% align:start vertical:rl']]);
+    expect(t).toBe(v.tracks[0]);
+    expect(v.tracks).toHaveLength(1);
+    expect(v.tracks[0]).toMatchObject({ kind: 'captions', label: 'English', language: 'en', mode: 'hidden' });
+    // The cue the browser refused is skipped; the rest are there, the placed one placed.
+    expect(v.tracks[0].cues.map((c) => [c.startTime, c.endTime, c.text])).toEqual([[0, 1, 'One'], [2, 3, 'Three']]);
+    expect(v.tracks[0].cues[0]).toMatchObject({ line: 'auto', snapToLines: true, align: 'center' });
+    expect(v.tracks[0].cues[1]).toMatchObject({ line: 90, snapToLines: false, position: 40, positionAlign: 'line-left', size: 80, align: 'start', vertical: 'rl' });
+  });
+
+  it('reads line numbers, line alignment, and skips settings it does not know or the browser refuses', () => {
+    const c = new FakeCue(0, 1, 'x');
+    Object.defineProperty(c, 'align', { set() { throw new Error('nope'); }, get: () => 'center' });
+    applyCueSettings(c as unknown as TextTrackCue, 'line:-2,end align:middle size:wide region:low position:auto');
+    expect(c).toMatchObject({ line: -2, snapToLines: true, lineAlign: 'end', size: 100, position: 'auto', align: 'center' });
+  });
+
+  it('plays on without captions where the browser has no addTextTrack or VTTCue, or there are no cues', () => {
+    expect(attachCues(fakeVideo(), [[0, 1, 'One']])).toBeNull();
+    g.VTTCue = FakeCue;
+    expect(attachCues({} as HTMLVideoElement, [[0, 1, 'One']])).toBeNull();
+    const throws = { addTextTrack() { throw new Error('not here'); } } as unknown as HTMLVideoElement;
+    expect(attachCues(throws, [[0, 1, 'One']])).toBeNull();
+    const v = fakeVideo();
+    expect(attachCues(v, undefined)).toBeNull();
+    expect(attachCues(v, [])).toBeNull();
+    expect(v.tracks).toHaveLength(0);
   });
 });
 

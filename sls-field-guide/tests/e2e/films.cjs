@@ -13,9 +13,11 @@
  *   others        the hub's "Watch first" list and the film marker, a concept film, a pathway without one,
  *                 Today's stretch card ("Includes a short film")
  *   artifact page the same films from supporting files beside page.html, asked for by bare path (the host
- *                 here answers 404 to films/ requests with a query string): poster, playback, captions,
- *                 the hub and a concept film; a film whose files were not published and a host that blocks
- *                 media both show the placeholder and "This film did not load." with the page whole
+ *                 here answers 404 to films/ requests with a query string, and to every .vtt request):
+ *                 poster, playback, captions built from content.json's cues (no <track>, no .vtt request
+ *                 at all, the cue on screen, the toggle), the hub and a concept film; a film whose files were
+ *                 not published and a host that blocks media both show the placeholder and "This film did
+ *                 not load." with the page whole
  *   layout        the pathway page with a film at 390x844, 466x678, 626x890, 890x626 and 1280x800: no sideways
  *                 scroll, the play button on screen and not under the tab bar, the card within the viewport's
  *                 height, beside the text from 600px wide
@@ -24,6 +26,8 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { serveStatic } = require('./serve.cjs');
+// The build's own WebVTT reader, so the fixture films carry cues the way content.json does.
+const { parseVtt } = require('../../scripts/content-lib.mjs');
 
 const FIXTURE = path.join(__dirname, '..', 'fixtures', 'films');
 const PATH_FILM = 'teach-abroad-programs';
@@ -43,9 +47,13 @@ function makeFilmSite(dist, films = null) {
     const known = f.kind === 'pathway' ? content.pathways.some((p) => p.id === f.ref) : content.concepts.some((c) => c.id === f.ref);
     if (!known) throw new Error(`fixture film ${f.id}: ${f.kind} "${f.ref}" is not in ${dist}/content.json`);
   }
-  content.films = list;
+  // As bundleFilms does: each film whose captions file is there carries its cues.
+  content.films = list.map((f) => {
+    const vtt = path.join(FIXTURE, path.basename(String(f.captions).split('?')[0]));
+    return f.cues || !fs.existsSync(vtt) ? f : { ...f, cues: parseVtt(fs.readFileSync(vtt, 'utf8')) };
+  });
   fs.writeFileSync(path.join(root, 'content.json'), JSON.stringify(content));
-  return { root, content, films: list };
+  return { root, content, films: content.films };
 }
 
 /** The artifact page, wrapped the way the host wraps it, at /artifact.html. */
@@ -329,10 +337,13 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
     const aSite = makeFilmSite(dist, list);
     const alog = [];
     const queried = [];
+    const vttAsked = [];
     const page404 = artifactRoute(aSite.root);
     const aServer = await serveStatic(aSite.root, {
       cacheControl: 'no-store', log: alog,
       extra: (req, res, p) => {
+        // Like the claude.ai host: it will not serve captions files at all.
+        if (p.endsWith('.vtt')) { vttAsked.push(req.url); res.writeHead(404); res.end('no .vtt here'); return true; }
         if (p.startsWith('/films/') && req.url.includes('?')) { queried.push(req.url); res.writeHead(404); res.end('no query strings here'); return true; }
         return page404(req, res, p);
       },
@@ -343,6 +354,8 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
     {
       const where = 'artifact page';
       const { ctx, page, errs } = await openPage(browser, aUrl, { ...PHONE, key, hash: `path-${PATH_FILM}` });
+      const vttSeen = [];
+      ctx.on('request', (q) => { if (/\.vtt(?:[?#]|$)/.test(q.url())) vttSeen.push(q.url()); });
       try {
         const marker = await page.evaluate(() => !!document.querySelector('meta[name="ao-standalone"]'));
         check(!marker, `${where}: the page carries the plain-site marker`);
@@ -360,13 +373,32 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
         check(await advanced(page), `${where} #path-${PATH_FILM}: the film did not play`);
         const after = await page.evaluate(async () => {
           const v = document.querySelector('#main .ui-film video');
-          const t = v.querySelector('track');
-          const t0 = performance.now();
-          while (t && t.readyState !== 2 && performance.now() - t0 < 4000) await new Promise((r) => setTimeout(r, 50));
-          return { src: v.getAttribute('src'), track: t && t.getAttribute('src'), ready: t && t.readyState, mode: v.textTracks[0] && v.textTracks[0].mode };
+          v.pause();
+          v.currentTime = 0.5;
+          await new Promise((r) => { v.addEventListener('seeked', r, { once: true }); setTimeout(r, 2000); });
+          await new Promise((r) => setTimeout(r, 100));
+          const tt = [...v.textTracks];
+          const t = tt[0];
+          return {
+            src: v.getAttribute('src'), trackEls: v.querySelectorAll('track').length, n: tt.length,
+            kind: t && t.kind, label: t && t.label, language: t && t.language, mode: t && t.mode,
+            cues: t && t.cues ? [...t.cues].map((c) => c.text) : null,
+            active: t && t.activeCues ? [...t.activeCues].map((c) => c.text) : null,
+          };
         });
-        check(after.src === `films/${PATH_FILM}.mp4` && after.track === `films/${PATH_FILM}.vtt`, `${where}: film paths ${JSON.stringify(after)}`);
-        check(after.ready === 2 && after.mode === 'showing', `${where}: captions not showing (${JSON.stringify(after)})`);
+        check(after.src === `films/${PATH_FILM}.mp4`, `${where}: film path ${JSON.stringify(after.src)}`);
+        check(after.trackEls === 0 && after.n === 1 && after.kind === 'captions' && after.language === 'en' && after.label === 'English', `${where}: not one English captions track built in the page (${JSON.stringify(after)})`);
+        check(after.mode === 'showing' && JSON.stringify(after.cues) === JSON.stringify(['A test clip for the film player.', 'Captions are on by default.']), `${where}: captions not showing from the bundle's cues (${JSON.stringify(after)})`);
+        check(JSON.stringify(after.active) === JSON.stringify(['A test clip for the film player.']), `${where}: the caption is not on screen at 0.5s (${JSON.stringify(after.active)})`);
+
+        // The captions toggle works on the built track too.
+        const cc = page.locator('#main .ui-film__tool', { hasText: 'Captions' });
+        const modes = [];
+        for (let i = 0; i < 2; i += 1) {
+          await cc.click();
+          modes.push(await page.evaluate(() => `${document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed')}/${document.querySelector('#main .ui-film video').textTracks[0].mode}`));
+        }
+        check(modes.join() === 'false/hidden,true/showing', `${where}: captions toggle ${modes.join()}`);
         const mp4 = alog.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
         check(mp4.length > 0 && mp4.every((r) => r.status === 206), `${where}: the film was not served (${JSON.stringify(mp4.slice(0, 3))})`);
 
@@ -382,6 +414,7 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
           check(m.h1s.length === 1 && m.sw <= m.cw, `${where} #${r}: h1s ${JSON.stringify(m.h1s)}, scroll ${m.sw} > ${m.cw}`);
         }
         check(queried.length === 0, `${where}: asked for films with a query string: ${queried.join(', ')}`);
+        check(vttAsked.length === 0 && vttSeen.length === 0, `${where}: asked for a captions file: ${[...vttAsked, ...vttSeen].join(', ')}`);
       } catch (e) { fail(where, e); }
       errCheck(errs, where);
       await ctx.close();

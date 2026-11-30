@@ -1244,7 +1244,10 @@ length, a Captions toggle (`aria-pressed`) and "Watch full screen" where the Ful
 when the page is left or the tab is hidden. Missing file or unsupported: "This film did not load." with Try
 again. Offline: "This film needs a connection." A poster that does not load shows the title instead. The same
 holds on the artifact page, where the film files are supporting files beside the page and the host may
-block media. Never autoplays; the mute choice lasts while the app is open.
+block media. Captions differ by page: the plain site uses a `<track>` loading `film.captions` (the .vtt);
+the artifact page, whose host will not serve .vtt files, renders no `<track>` and builds the same English
+track from `film.cues` with `addTextTrack` and `VTTCue` (`attachCues` in `lib/films.ts`), so it never
+requests a captions file. Without those APIs the film plays without captions. Never autoplays; the mute choice lasts while the app is open.
 The frame is at most `--film-max-h` tall (default `50vh`); set that on a wrapper to change it. Styles in
 `ui-film.css`, imported by the component.
 

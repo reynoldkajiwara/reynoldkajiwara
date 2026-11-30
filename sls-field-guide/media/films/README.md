@@ -2,7 +2,9 @@
 
 What goes here, and how it reaches the app. The app shows films on the plain site
 (`dist/index.html`, for example on Vercel) and on the claude.ai artifact page, where each film's
-`.mp4`, `.vtt` and `.jpg` are published as supporting files at `films/<id>.*` beside the page.
+`.mp4` and `.jpg` are published as supporting files at `films/<id>.*` beside the page. The artifact
+does not need the `.vtt` (its host will not serve one): the build reads each `.vtt` into cues in
+`content.json`, and the artifact page shows captions from those. The plain site loads the `.vtt` itself.
 
 ## What to deliver, per film
 
@@ -12,7 +14,7 @@ as the film's id and file name:
 | File | What | Limits |
 | --- | --- | --- |
 | `<id>.mp4` | the film: vertical 1080 x 1920, H.264 video + AAC audio, `+faststart` | 35 to 50 seconds, under 8 MB (the build refuses over 10 MB) |
-| `<id>.vtt` | English captions, WebVTT (the first line is `WEBVTT`) | timed to the narration |
+| `<id>.vtt` | English captions, WebVTT (the first line is `WEBVTT`); cue settings such as `line:` or `align:` are kept | timed to the narration, at least one cue |
 | `<id>.jpg` | the poster: a still that reads well small, 1080 x 1920 JPEG | under 200 KB (the build refuses over 300 KB) |
 | `<id>.srt` | optional: the same captions as SRT | copied beside the film, not used by the player |
 
