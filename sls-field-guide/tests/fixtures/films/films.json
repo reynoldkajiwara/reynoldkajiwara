@@ -22,6 +22,17 @@
     "poster": "films/teach-abroad-programs.jpg"
   },
   {
+    "id": "course-sls-302",
+    "kind": "course",
+    "ref": "sls-302",
+    "title": "SLS 302, in brief",
+    "seconds": 2,
+    "look": "test clip",
+    "src": "films/teach-abroad-programs.mp4",
+    "captions": "films/teach-abroad-programs.vtt",
+    "poster": "films/teach-abroad-programs.jpg"
+  },
+  {
     "id": "efl-career-abroad",
     "kind": "pathway",
     "ref": "efl-career-abroad",

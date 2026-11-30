@@ -321,7 +321,11 @@ export function filmPath(x: unknown, ext: 'mp4' | 'vtt' | 'jpg'): x is string {
   return typeof x === 'string' && new RegExp(`^films/[a-z0-9][a-z0-9-]*\\.${ext}(?:\\?v=[0-9a-f]{4,40})?$`).test(x);
 }
 
-const FILM_KINDS = ['pathway', 'concept'] as const;
+const FILM_KINDS = ['pathway', 'concept', 'course'] as const;
+
+/** A course's id in routes and film refs: the same slug as lib/content.ts slug() (not imported, to keep this module free of cycles). */
+const courseSlug = (code: string): string =>
+  code.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[ʻ'’‘`]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 const isCue = (c: unknown): boolean =>
   Array.isArray(c) && (c.length === 3 || (c.length === 4 && isStr(c[3]))) &&
@@ -335,10 +339,10 @@ function cueList(v: unknown): unknown[] | undefined {
   return ok.length ? ok : undefined;
 }
 
-function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<string>): Fixed {
+function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<string>, courses: ReadonlySet<string>): Fixed {
   if (!FILM_KINDS.includes(r.kind as (typeof FILM_KINDS)[number])) return 'unknown kind';
   if (!hasText(r.ref)) return 'no ref';
-  if (!(r.kind === 'pathway' ? pathways : concepts).has(r.ref)) return `no such ${r.kind as string}`;
+  if (!(r.kind === 'pathway' ? pathways : r.kind === 'course' ? courses : concepts).has(r.ref)) return `no such ${r.kind as string}`;
   if (!hasText(r.title)) return 'no title';
   if (!filmPath(r.src, 'mp4')) return 'no usable src';
   if (!filmPath(r.captions, 'vtt')) return 'no usable captions';
@@ -438,8 +442,10 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
 
   const C = concepts.ids;
   const P = pathways.ids;
-  // After pathways and concepts: a film whose pathway or concept is gone is dropped with it.
-  const films = sweep(tally, 'film', c.films, (r) => fixFilm(r, P, C));
+  // Course films name the course by its slug ("sls-302"), as its route does.
+  const K = new Set([...courses.ids].map(courseSlug));
+  // After pathways, concepts and courses: a film whose pathway, concept or course is gone is dropped with it.
+  const films = sweep(tally, 'film', c.films, (r) => fixFilm(r, P, C, K));
   // No films list is fine (a bundle from before films); anything else that is not a list is reported.
   if (c.films !== undefined && !Array.isArray(c.films)) tally.dropped.push('films: not a list');
   const conceptRefs = (k: string, optional = false) => (p: Patch) => p.list(k, (v) => keepKnown(v, C), optional);

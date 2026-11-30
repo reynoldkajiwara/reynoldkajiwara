@@ -3,7 +3,7 @@
 A 2-second 270 x 480 H.264 + AAC test clip with its poster and captions, and `films.json`, which the
 end-to-end suites (`tests/e2e/films.cjs`, `tests/e2e/pwa.cjs`) put into a copy of `dist/` so the film
 player can be tested without any real film. `efl-career-abroad` is listed on purpose with no files,
-to test the "did not load" state. These are test data, not pathway films: never copy them into
+to test the "did not load" state. `course-sls-302` reuses the same clip as a course film (kind `course`). These are test data, not pathway films: never copy them into
 `media/films/`.
 
 Made with:

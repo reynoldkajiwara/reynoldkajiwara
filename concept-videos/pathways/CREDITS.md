@@ -34,7 +34,7 @@ image or video generation.
 
 - **Versilian Community Sample Library** (VCSL), CC0 1.0, https://github.com/sgossner/VCSL : marimba, vibraphone, bowed
   vibraphone, glockenspiel, xylophone, harp, hand chimes; and, in the sixth batch, mbira, shaker, woodblock, strumstick,
-  recorder, tubular bells, harpsichord, hard vibraphone, frame drum, nepal bells and triangle (the eighth batch uses only instruments already listed). The scores (`films/*/score.py`) are written in code.
+  recorder, tubular bells, harpsichord, hard vibraphone, frame drum, nepal bells and triangle (the eighth batch and the course films use only instruments already listed). The scores (`films/*/score.py`) are written in code.
 - Sound effects (whooshes, whips, pops, stamps, paper, pencil, steps, ticks): synthesized in code. No recorded effects.
 
 ## Fonts
@@ -49,3 +49,34 @@ image or video generation.
 Every statement comes from the app's verified pathway entries. Each film's `FACTS.md` traces them field by field.
 Program names (JET, EPIK, Fulbright, TAPIF, NALCAP, TFETP) are named as facts from the entry. Nothing imitates those
 programs' sites or branding. The eligibility page in the first film is a plain drawing.
+
+## Course films
+
+Short films for the app's course pages, one per course in `sls-field-guide/content/courses.json`, made with the same tools,
+voice (Kokoro `af_bella`), samples (VCSL) and fonts as the pathway films above, at no cost. Every statement comes from the
+course's entry (code, title, description) or from the concept files it links to; each film's `FACTS.md` traces them. No
+university logo or seal, flag or real person appears.
+
+| Course | Title | Film | State |
+|---|---|---|---|
+| SLS 130 | Introduction to Pidgin in Hawaiʻi | `course-sls-130` | done |
+| SLS 150 | Learning Languages and Communicating Interculturally in a Global Multilingual World | `course-sls-150` | done |
+| SLS 170 | Language by the Numbers | `course-sls-170` | done |
+| SLS 218 | Introduction to Second Language Learning and Technology | `course-sls-218` | pending |
+| SLS 250 | Topics in Learning and Using Second Languages | `course-sls-250` | pending |
+| SLS 280 | Bilingualism: Cognition and Culture | `course-sls-280` | pending |
+| SLS 301 | Basic Language Concepts for Second Language Learning, Teaching, and Use | `course-sls-301` | pending |
+| SLS 302 | Second Language Learning | `course-sls-302` | pending |
+| SLS 303 | Second Language Teaching | `course-sls-303` | pending |
+| SLS 304 | Sociolinguistics of Multilingualism | `course-sls-304` | pending |
+| SLS 311 | Second Language Testing | `course-sls-311` | pending |
+| SLS 312 | Techniques in Second Language Teaching: Reading and Writing | `course-sls-312` | pending |
+| SLS 313 | Techniques in Second Language Teaching: Listening and Speaking | `course-sls-313` | pending |
+| SLS 318 | Digital Literacies, Media and Language Learning | `course-sls-318` | pending |
+| SLS 408 | Multilingual Education | `course-sls-408` | pending |
+| SLS 430 | Pidgin and Creole English in Hawaiʻi | `course-sls-430` | pending |
+| SLS 455 | Learning and Teaching World Languages | `course-sls-455` | pending |
+| SLS 460 | English Phonology | `course-sls-460` | pending |
+| SLS 475 | Practicum for Future Language Professionals | `course-sls-475` | pending |
+| SLS 480 | (Alpha) Topics in Second Language Studies | `course-sls-480` | pending |
+| SLS 485 | Professionalism in SLS | `course-sls-485` | pending |

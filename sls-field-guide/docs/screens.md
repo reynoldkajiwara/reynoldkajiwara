@@ -219,8 +219,11 @@ first steps for an undergraduate (a list); honest limits (caution callout); the 
 
 ### Courses (`courses`) and Course (`course-<slug>`)
 
-- List: code, title, a line about it.
-- Page: about; "Ideas a student is likely to meet" as concept rows with mastery; the public source link; and the
+- List: code, title, a line about it; "Film, 45 seconds" when the course has a film (`content/films.json`, kind
+  `course`, `ref` the course slug such as `sls-302`).
+- Page: about; when the course has a film, the film (`FilmPlayer`) with the lead-in "A 45-second look at this
+  course", placed as on a pathway page (first and centered on a phone, beside the ideas from 37.5rem); "Ideas a
+  student is likely to meet" as concept rows with mastery; the public source link; and the
   standing note: "Drawn from the public catalog. For requirements and current offerings, see the handbook and catalog."
 
 ---

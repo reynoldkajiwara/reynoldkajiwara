@@ -162,13 +162,15 @@ export function indexContent(c: Content): ContentIndex {
     .sort((a, b) => a[0] - b[0])
     .map(([decade, events]) => ({ decade, events }));
 
-  // Films: only those whose pathway or concept is in the bundle, shortest first within each.
-  const filmsByRef: ContentIndex['filmsByRef'] = { pathway: dict<Film[]>(), concept: dict<Film[]>() };
+  // Films: only those whose pathway, concept or course is in the bundle, shortest first within each.
+  // A course film's ref is the course's slug (the id in its route: "sls-302").
+  const filmsByRef: ContentIndex['filmsByRef'] = { pathway: dict<Film[]>(), concept: dict<Film[]>(), course: dict<Film[]>() };
   for (const f of films) {
-    const known = f.kind === 'pathway' ? pathwayById[f.ref] : f.kind === 'concept' ? conceptById[f.ref] : undefined;
+    const known =
+      f.kind === 'pathway' ? pathwayById[f.ref] : f.kind === 'concept' ? conceptById[f.ref] : f.kind === 'course' ? courseBySlug[f.ref] : undefined;
     if (known) push(filmsByRef[f.kind], f.ref, f);
   }
-  for (const kind of ['pathway', 'concept'] as const) {
+  for (const kind of ['pathway', 'concept', 'course'] as const) {
     for (const ref of Object.keys(filmsByRef[kind])) filmsByRef[kind][ref].sort((a, b) => a.seconds - b.seconds);
   }
 

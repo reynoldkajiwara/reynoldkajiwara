@@ -155,6 +155,8 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
   // ── concepts ──
   const conceptIds = new Set(c.concepts.map((x) => x.id));
   const pathwayIds = new Set(c.pathways.map((x) => x.id));
+  // A course's id (its route and a course film's ref) is the slug of its code: "SLS 302" -> "sls-302".
+  const courseIds = new Set((c.courses ?? []).map((x) => slug(x?.code ?? '')));
   unique('concepts', c.concepts, (x) => x.id);
   const conceptRefs = (where, v, { self } = {}) => {
     if (v == null) return;
@@ -445,12 +447,14 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
       if (!f || typeof f !== 'object' || Array.isArray(f)) return err(w, 'expected an object');
       idOk(w, f.id);
       if (!FILM_KINDS.includes(f.kind)) err(w, `kind must be one of ${FILM_KINDS.join(', ')}`);
-      else if (typeof f.ref !== 'string' || !f.ref) err(w, 'ref is required (the pathway or concept id the film belongs to)');
-      else if (!(f.kind === 'pathway' ? pathwayIds : conceptIds).has(f.ref)) ref(w, `ref "${f.ref}" is not a known ${f.kind}`);
+      else if (typeof f.ref !== 'string' || !f.ref) err(w, 'ref is required (the pathway, concept or course id the film belongs to)');
+      else if (!(f.kind === 'pathway' ? pathwayIds : f.kind === 'course' ? courseIds : conceptIds).has(f.ref)) {
+        ref(w, `ref "${f.ref}" is not a known ${f.kind}${f.kind === 'course' ? ' (a course id is the slug of its code, e.g. "sls-302")' : ''}`);
+      }
       text(`${w}.title`, f.title, 10);
       if (f.look != null) text(`${w}.look`, f.look, 4);
       if (!Number.isInteger(f.seconds) || f.seconds < 5 || f.seconds > 180) err(w, 'seconds must be a whole number of seconds between 5 and 180');
-      else if (f.seconds < 30 || f.seconds > 60) warn(w, `${f.seconds} seconds; pathway films run 35 to 50`);
+      else if (f.seconds < 30 || f.seconds > 60) warn(w, `${f.seconds} seconds; films run 35 to 50`);
       for (const [k, ext] of [['src', 'mp4'], ['captions', 'vtt'], ['poster', 'jpg']]) {
         const v = f[k];
         if (typeof v !== 'string' || !FILM_PATH(ext).test(v)) {
@@ -474,7 +478,7 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
   return { errors, warnings };
 }
 
-const FILM_KINDS = ['pathway', 'concept'];
+const FILM_KINDS = ['pathway', 'concept', 'course'];
 const FILM_PATH = (ext) => new RegExp(`^films/[a-z0-9][a-z0-9-]*\\.${ext}$`);
 const MEDIA_LABEL = (root) => (root.startsWith(ROOT) ? root.slice(ROOT.length + 1) || '.' : root);
 /** Size limits for film files, in bytes. */
@@ -534,12 +538,12 @@ export function parseVtt(text) {
 }
 
 /**
- * The films as they go into content.json: only those whose pathway or concept is in the bundle and
+ * The films as they go into content.json: only those whose pathway, concept or course is in the bundle and
  * whose files exist, with "?v=<hash of the file>" on each path so a changed file gets a new URL
  * (the host can then cache films for a long time), and the captions' cues as `cues` (see parseVtt): the
  * artifact page shows captions from these, because its host will not serve .vtt files.
  */
-export function bundleFilms(films, { pathwayIds, conceptIds, mediaRoot = MEDIA_DIR }) {
+export function bundleFilms(films, { pathwayIds, conceptIds, courseIds = new Set(), mediaRoot = MEDIA_DIR }) {
   if (!Array.isArray(films)) return [];
   const version = (p) => {
     const file = join(mediaRoot, p);
@@ -549,7 +553,7 @@ export function bundleFilms(films, { pathwayIds, conceptIds, mediaRoot = MEDIA_D
   const out = [];
   for (const f of films) {
     if (!f || typeof f !== 'object') continue;
-    const known = f.kind === 'pathway' ? pathwayIds : f.kind === 'concept' ? conceptIds : null;
+    const known = f.kind === 'pathway' ? pathwayIds : f.kind === 'concept' ? conceptIds : f.kind === 'course' ? courseIds : null;
     if (!known || !known.has(f.ref)) continue;
     const ok = [['src', 'mp4'], ['captions', 'vtt'], ['poster', 'jpg']].every(([k, ext]) => typeof f[k] === 'string' && FILM_PATH(ext).test(f[k]));
     if (!ok) continue;

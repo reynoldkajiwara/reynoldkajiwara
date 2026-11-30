@@ -225,8 +225,9 @@ Fix every `ERROR`. Read every `warn` and fix the ones that are real.
 
 ## Adding a film
 
-Explainer films are optional extras on pathway and concept pages. The text must stand on its own: never
+Explainer films are optional extras on pathway, course and concept pages. The text must stand on its own: never
 write "see the film" or put anything only in a film. To add one, put `<id>.mp4`, `<id>.vtt` and `<id>.jpg`
-in `media/films/` and list the film in `content/films.json` (`id`, `kind` `pathway` or `concept`, `ref`,
+in `media/films/` and list the film in `content/films.json` (`id`, `kind` `pathway`, `concept` or `course`, `ref`
+(for a course, the slug of its code: `sls-302`, with the film id `course-sls-302`),
 `title`, `seconds`, `look`, `src`, `captions`, `poster`). The full steps and file limits are in the README
 under "Add a film"; `npm run validate` checks the entry, the files and their sizes.

@@ -10,7 +10,8 @@ still copied to the plain site, where it is only a fallback for a film whose cue
 ## What to deliver, per film
 
 For a pathway, use the pathway's id from `content/pathways.json` (for example `teach-abroad-programs`)
-as the film's id and file name:
+as the film's id and file name. For a course, use `course-` and the course's id, which is the slug of its
+code in `content/courses.json` (`SLS 130` is `sls-130`, so the film is `course-sls-130`):
 
 | File | What | Limits |
 | --- | --- | --- |
@@ -39,7 +40,8 @@ Captions are on by default. Nothing plays until the viewer presses play, and sou
          "poster": "films/teach-abroad-programs.jpg"
        }
 
-   `kind` is `pathway` or `concept` (a concept film uses a concept's id as `ref`). `seconds` is the real
+   `kind` is `pathway`, `concept` or `course` (a concept film uses a concept's id as `ref`; a course film
+   uses the course's slug, such as `"ref": "sls-130"`, with `"look": "cut-paper short"`). `seconds` is the real
    running time in whole seconds. `look` is a short label shown after the length. Titles follow the
    house style: no em dashes, no exclamation marks, Hawaiʻi with the ʻokina.
 3. From `sls-field-guide/`: `npm run validate` (checks the entry, that the files are here, their types and

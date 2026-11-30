@@ -18,13 +18,15 @@
  *                 focus; then a hidden tab pauses it, leaving the page pauses it
  *   missing file  the "did not load" line and Try again, no broken player, no uncaught error
  *   others        the hub's "Watch first" list and the film marker, a concept film, a pathway without one,
- *                 Today's stretch card ("Includes a short film")
+ *                 a course film (the card before the ideas, "A 2-second look at this course", the marker in
+ *                 the course list, playback) and a course without one, Today's stretch card ("Includes a short film")
  *   artifact page the same films from supporting files beside page.html, asked for by bare path (the host
  *                 here answers 404 to films/ requests with a query string, and to every .vtt request):
  *                 poster, playback, captions built from content.json's cues (no <track>, no .vtt request
  *                 at all) and the same captionAndFullScreenChecks, then inside an iframe that does not allow
  *                 full screen (as the host's): the page route fills the iframe with the caption on screen;
- *                 the hub and a concept film; a film whose files were
+ *                 the hub, a concept film, a course film (poster, bare path, playback) and a course without
+ *                 one; a film whose files were
  *                 not published and a host that blocks media both show the placeholder and "This film did
  *                 not load." with the page whole
  *   layout        the pathway page with a film at 390x844, 466x678, 626x890, 890x626 and 1280x800: no sideways
@@ -36,7 +38,7 @@ const os = require('os');
 const path = require('path');
 const { serveStatic } = require('./serve.cjs');
 // The build's own WebVTT reader, so the fixture films carry cues the way content.json does.
-const { parseVtt } = require('../../scripts/content-lib.mjs');
+const { parseVtt, slug } = require('../../scripts/content-lib.mjs');
 
 const FIXTURE = path.join(__dirname, '..', 'fixtures', 'films');
 const PATH_FILM = 'teach-abroad-programs';
@@ -53,7 +55,9 @@ function makeFilmSite(dist, films = null) {
   const content = JSON.parse(fs.readFileSync(path.join(root, 'content.json'), 'utf8'));
   const list = films || JSON.parse(fs.readFileSync(path.join(FIXTURE, 'films.json'), 'utf8'));
   for (const f of list) {
-    const known = f.kind === 'pathway' ? content.pathways.some((p) => p.id === f.ref) : content.concepts.some((c) => c.id === f.ref);
+    const known = f.kind === 'pathway' ? content.pathways.some((p) => p.id === f.ref)
+      : f.kind === 'course' ? content.courses.some((c) => slug(c.code) === f.ref)
+        : content.concepts.some((c) => c.id === f.ref);
     if (!known) throw new Error(`fixture film ${f.id}: ${f.kind} "${f.ref}" is not in ${dist}/content.json`);
   }
   // As bundleFilms does: each film whose captions file is there carries its cues.
@@ -240,6 +244,9 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
   const pathway = site.content.pathways.find((p) => p.id === PATH_FILM);
   const concept = site.films.find((f) => f.kind === 'concept');
   const filmless = site.content.pathways.find((p) => !site.films.some((f) => f.ref === p.id));
+  // Course films are named by the course's slug, the id in its route (#course-sls-302).
+  const courseFilm = site.films.find((f) => f.kind === 'course');
+  const filmlessCourse = site.content.courses.map((c) => slug(c.code)).find((id) => !site.films.some((f) => f.kind === 'course' && f.ref === id));
   const PHONE = { width: 390, height: 844, scheme: 'light' };
   /** Errors other than the missing film's own 404s and aborted media fetches when a film is left. */
   // missing: the 404s are expected, and so is the console line Chromium writes for each (it names no URL).
@@ -369,6 +376,35 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
       await navigate(page, `path-${filmless.id}`);
       const none = await page.evaluate(() => document.querySelectorAll('#main .ui-film, #main .path-filmed').length);
       check(none === 0, `#path-${filmless.id}: film UI on a pathway without a film`);
+
+      // A course film: the marker in the course list, the card after the header and before the ideas, playback.
+      await navigate(page, 'courses');
+      const list = await page.evaluate((href) => {
+        const row = [...document.querySelectorAll('#main a')].find((a) => a.getAttribute('href') === href);
+        return { marks: [...document.querySelectorAll('#main .path-row__film')].map((m) => m.textContent.trim()), inRow: !!(row && row.querySelector('.path-row__film')) };
+      }, `#course-${courseFilm.ref}`);
+      check(list.inRow && list.marks.length === site.films.filter((f) => f.kind === 'course').length, `#courses: the film marker ${JSON.stringify(list)}`);
+      await navigate(page, `course-${courseFilm.ref}`);
+      const cc = await page.evaluate(() => {
+        const fig = document.querySelector('#main .ui-film');
+        const ideas = [...document.querySelectorAll('#main h2')].find((h) => /Ideas a student is likely to meet/.test(h.textContent));
+        const header = document.querySelector('#main .ui-page-header');
+        const v = fig && fig.querySelector('video');
+        return {
+          n: document.querySelectorAll('#main .ui-film').length,
+          intro: (document.querySelector('#main .path-filmed__intro') || {}).textContent,
+          afterHeader: !!(fig && header && header.compareDocumentPosition(fig) & Node.DOCUMENT_POSITION_FOLLOWING),
+          beforeIdeas: !!(fig && ideas && fig.compareDocumentPosition(ideas) & Node.DOCUMENT_POSITION_FOLLOWING),
+          src: v && v.getAttribute('src'), preload: v && v.preload,
+        };
+      });
+      check(cc.n === 1 && cc.intro === 'A 2-second look at this course' && cc.afterHeader && cc.beforeIdeas, `#course-${courseFilm.ref}: course film ${JSON.stringify(cc)}`);
+      check(cc.src === null && cc.preload === 'none', `#course-${courseFilm.ref}: the film loads before the press (${JSON.stringify(cc)})`);
+      await page.getByRole('button', { name: `Play the film: ${courseFilm.title}, 2 seconds`, exact: true }).click();
+      check(await advanced(page), `#course-${courseFilm.ref}: the course film did not play`);
+      await navigate(page, `course-${filmlessCourse}`);
+      const noneC = await page.evaluate(() => ({ ui: document.querySelectorAll('#main .ui-film, #main .path-filmed').length, h2: [...document.querySelectorAll('#main h2')].map((h) => h.textContent.trim()) }));
+      check(noneC.ui === 0 && noneC.h2.some((t) => /Ideas a student/.test(t)), `#course-${filmlessCourse}: a course without a film ${JSON.stringify(noneC)}`);
     } catch (e) { fail(where, e); }
     errCheck(errs, where);
     await ctx.close();
@@ -550,6 +586,20 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
         await navigate(page, `c-${concept.ref}`);
         const c = await page.evaluate(() => document.querySelectorAll('#main .ui-film').length);
         check(c === 1, `${where} #c-${concept.ref}: ${c} film cards`);
+        // A course film, by bare path beside the page, and a course without one.
+        await navigate(page, `course-${courseFilm.ref}`);
+        const ac = await page.evaluate(() => {
+          const img = document.querySelector('#main .ui-film img.ui-film__poster');
+          return { n: document.querySelectorAll('#main .ui-film').length, intro: (document.querySelector('#main .path-filmed__intro') || {}).textContent, poster: !!(img && img.complete && img.naturalWidth > 0), posterSrc: img && img.getAttribute('src') };
+        });
+        check(ac.n === 1 && ac.intro === 'A 2-second look at this course' && ac.poster && ac.posterSrc === courseFilm.poster.split('?')[0], `${where} #course-${courseFilm.ref}: ${JSON.stringify(ac)}`);
+        await page.getByRole('button', { name: `Play the film: ${courseFilm.title}, 2 seconds`, exact: true }).click();
+        check(await advanced(page), `${where} #course-${courseFilm.ref}: the course film did not play`);
+        const acSrc = await page.evaluate(() => document.querySelector('#main .ui-film video').getAttribute('src'));
+        check(acSrc === courseFilm.src.split('?')[0], `${where} #course-${courseFilm.ref}: film path ${JSON.stringify(acSrc)}`);
+        await navigate(page, `course-${filmlessCourse}`);
+        const acNone = await page.evaluate(() => document.querySelectorAll('#main .ui-film, #main .path-filmed').length);
+        check(acNone === 0, `${where} #course-${filmlessCourse}: film UI on a course without a film`);
         for (const r of [`path-${filmless.id}`, 'today']) {
           await navigate(page, r);
           const m = await measure(page);
