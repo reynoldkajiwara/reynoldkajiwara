@@ -77,6 +77,9 @@ university logo or seal, flag or real person appears.
 | SLS 430 | Pidgin and Creole English in Hawaiʻi | `course-sls-430` | done |
 | SLS 455 | Learning and Teaching World Languages | `course-sls-455` | done |
 | SLS 460 | English Phonology | `course-sls-460` | done |
-| SLS 475 | Practicum for Future Language Professionals | `course-sls-475` | pending |
-| SLS 480 | (Alpha) Topics in Second Language Studies | `course-sls-480` | pending |
-| SLS 485 | Professionalism in SLS | `course-sls-485` | pending |
+| SLS 475 | Practicum for Future Language Professionals | `course-sls-475` | done |
+| SLS 480 | (Alpha) Topics in Second Language Studies | `course-sls-480` | done |
+| SLS 485 | Professionalism in SLS | `course-sls-485` | done |
+
+All 21 course films are done (the last three, SLS 475, 480 and 485, in batch 6). They use only the tools, voice, samples and fonts
+listed above; no new instrument, font or tool was added.

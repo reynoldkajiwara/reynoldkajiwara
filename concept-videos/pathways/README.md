@@ -6,7 +6,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 | Path | What it is |
 |---|---|
 | `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design`, `language-program-administration`, `interpreting`, `international-education`, `academic-advising-student-affairs`, `government-language-work`, `immigrant-services-language-access`, `speech-language-pathology`, `graduate-school-research` (all 22 pathways now have a film) |
-| `out/course-sls-<n>.mp4` | course films (from November 2026), one per course in `sls-field-guide/content/courses.json`, named `course-<course id>`; see "Course films" below and PROGRESS.md for which are done |
+| `out/course-sls-<n>.mp4` | course films (from November 2026), one per course in `sls-field-guide/content/courses.json`, named `course-<course id>`; all 21 courses now have a film; see "Course films" below and PROGRESS.md |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -209,3 +209,22 @@ then lights in a pattern, a ringing room for presenting and tutoring, two hand b
 of word pairs, and a dusk square ringing strong and weak beside "REcord" and "reCORD"). SLS 430 is a neighbour of SLS 130 and uses a
 different world and different ideas; Pidgin is shown only as the concept file's own sentences, as data with a grammar, and never
 voiced. The English words on screen in SLS 460 are only its concept files' examples. No changes to `kit/` or `engine/`.
+
+
+### Course films, batch 6 (SLS 475, 480, 485)
+
+The last three course films, so every one of the app's 21 courses now has a film. Each has its own world, none used before: a
+building site where a new schoolhouse goes up (SLS 475: the student arrives at the gate and is handed a book by her mentor teacher,
+a blueprint and a real wall meet where a beam is lowered onto its line, a toolbox of tools from other courses, a clipboard tally of
+who talks, the questions and how errors are handled, an arch built over wooden centering that is taken away piece by piece, and a
+sign allowing only one colour of speech taken down while the children's own colours hold up the new one), a kite day on a beach
+(SLS 480: a kite whose face changes as it climbs for a variable-topic course, a kite with an icon for each area the entry names, a
+coached kite that climbs faster and higher than one on the wind alone, a kite built from a frame, a tail chosen for the wind, a line
+of linked speech bubbles and a knot worked loose, and three researchers at sunset with a chart of many figures, a magnifier over a
+few and a balance), and a photographer's studio and darkroom (SLS 485: a pyramid of framed prints with a capstone set on top, prints
+of the major coming up under a red light, a values card, three lenses and a portfolio case, a portfolio of a plant growing print by
+print with one rainy print set aside and a card of criteria, a ring of plan, act, observe and reflect round the student's own class,
+and a box of "one best method" that opens empty while she builds a frame to fit her own students and setting). SLS 480 is a topics
+course, so its film names no theme; its areas are icons on screen, never words or letters, and its ideas are "ideas linked to this
+course". Languages are colours and marks; no language, flag, country or group is named or shown, and no English word appears on
+screen except the titles and the end-title quotes. No changes to `kit/` or `engine/`.
