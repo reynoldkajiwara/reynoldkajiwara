@@ -161,3 +161,19 @@ discourse; morpheme beads; a learner's cloth with a rule of its own; "goed" as a
 names no theme and introduces its ideas as "ideas linked to this course". The only English examples on screen (SLS 301) are the
 concept files' own. No changes to `kit/` or `engine/`.
 
+
+### Course films, batch 3 (SLS 302, 303, 304, 311)
+
+Four more course films, each in its own world, none used before: a frozen lake and its small indoor rink through a winter day
+(SLS 302: a warming hut settling onto new foundations, a learner surrounded by talk on the busy lake, a rink board comparing
+what the two places supply, an order at a cocoa stand that breaks down and is mended, and a rule card put away as the skating
+becomes fast and automatic), a forest summer camp (SLS 303: a signpost of many ways of teaching, a lesson spoken round the
+campfire, speech bubbles that become stepping stones to a flag, a recast and a prompt on the dock at sunset, and a cabin where a
+question-answer-feedback loop gives way to pair and group talk), a radio station on a hill through an evening (SLS 304: four
+meters for the four themes, a wall of call-in windows, a hallway where faintly tinted visors tie two guests' ways of talking to
+tags and a door opens for one of them, and a dial the host turns to fit each caller), and a weather station on a high meadow
+(SLS 311: readings that gather as dots and are read as a range, a medal that will not stick to the instrument while pillars of
+evidence and theory hold up a reading and the decision taken from it, and a ribbon that washes back from the test to the
+lesson). No English word appears in these four films except their titles; speech is abstract marks. In SLS 304 the two guests are
+drawn alike, so that the only difference between them is how they talk, and no language, accent or group is named or shown. No
+changes to `kit/` or `engine/`.

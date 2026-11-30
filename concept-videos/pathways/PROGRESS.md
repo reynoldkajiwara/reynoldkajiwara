@@ -185,3 +185,51 @@ committed, pushed or deployed.
 - `qa.mjs` needs `LIB` and `PLAYWRIGHT_CHROME` in the environment (run it from the library root as in "Resume").
 - Remaining courses, in courses.json order: SLS 302, 303, 304, 311, 312, 313, 318, 408, 430, 455, 460, 475, 480, 485.
 
+
+# Progress: course films, batch 3 of 6 (SLS 302, SLS 303, SLS 304, SLS 311)
+
+Order: course-sls-302, course-sls-303, course-sls-304, course-sls-311. One film at a time, each finished (lines voiced and
+speech-checked first, stills checked and fixed before the full render, sheet checked, `qa.mjs`, freezedetect `n=0.003:d=0.5`,
+loudness and faststart checked, files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate`
+passing) before the next. One render process at a time.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-302 | done | 41.2 s | 7.76 MB | -14.1 LUFS; voice 11.5 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording; world: a frozen lake and its indoor rink through a winter day (shore and warming hut, busy lake, rink with a board, cocoa stand, evening track); ideas: learning contexts, the interaction hypothesis, skill acquisition; fixed on stills: the stand's vendor was hidden behind the counter (counter lowered, vendor raised on a step), lake extras made smaller and set back, the rink clock moved in from the frame edge and given ticks, a rule card whose two arrows read as "77" redrawn as two skates in a V, board legend icons enlarged; the first build stopped in the mixer (a tune index past the chord), fixed and re-mixed with `SKIP_VIDEO=1`; one full render |
+| course-sls-303 | done | 46.3 s | 7.75 MB | -14.1 LUFS; voice 17.5 dB over music; qa 0/0/0; freezedetect: none after the second render (the first had a 0.63 s still stretch at the start of the dock scene; fixed with a wider camera move and livelier water); speech check 0 mismatches, no rewording; world: a forest summer camp (trail signpost, campfire, creek of bubble stepping stones, dock at sunset, cabin at night); ideas: Communicative Language Teaching, oral corrective feedback, IRF and pair and group work; fixed on stills: stepping stones moved under the learner's feet and spaced apart, the flag and the bank-side partner brought in from the frame edges, the cabin teacher and a camper moved so they no longer overlap or leave the frame, a cut-off lantern and tiny turn-token chips removed, pair-work bubbles fade as the end title comes in; two full renders |
+| course-sls-304 | done | 45.4 s | 7.79 MB | -14.1 LUFS; voice 18.0 dB over music; qa 0/0/0; freezedetect: none after the second render (the first had a 0.5 s still stretch at the start of the dial scene; fixed with a wider camera move and an idling needle); speech check 0 mismatches, no rewording (it wrote the colon in s1 as a "–" word, removed from `vo/words.json`); world: a radio station on a hill through an evening (mast over a town, meter wall, call-in windows, hallway, dial); ideas: language ideologies, speech communities and repertoires (code-switching and language variation were skipped because SLS 130 and SLS 280 use them); the two hallway guests share one skin tone and figure so only their way of talking differs; fixed on stills: hallway re-laid out (guests in front, bench behind, door brought in from the edge, light from the door), dial scene re-spaced, meter icons enlarged; fixed after renders: the colleague and then the mentor were clipped at the frame edge in the dial scene; three full renders |
+| course-sls-311 | done | 42.2 s | 7.79 MB | -14.1 LUFS; voice 15.6 dB over music (21.7 dB at first: music too quiet, so `MUSIC_GAIN = 2.4` and re-mixed with `SKIP_VIDEO=1`); qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording; world: a weather station on a high meadow (instruments, instrument hut with a tall gauge, noon meadow with pillars, a training shelter in a shower); ideas: reliability, validity, washback; fixed on stills: the raters, the mentor and the lesson board brought in from the frame edges, reading icons and dots enlarged; one full render |
+
+Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 302: flurry, barnDoor, hinge,
+cube; 303: gust (leaves), wave, peel, vertical blinds; 304: zoomThrough (the studio window), split, curtain (sound curtains),
+clockWipe (round the dial); 311: vertical slide, shapeIris (a raindrop), fold. Instruments are all VCSL ones already listed in
+CREDITS.md (302: harp, glockenspiel, triangle, bowed vibraphone, marimba, xylophone; 303: strumstick, frame drum, recorder,
+marimba, woodblock, hard vibraphone, harp; 304: marimba, vibraphone, shaker, glockenspiel, xylophone, bowed vibraphone, harp;
+311: harpsichord, marimba, shaker, nepal bells, hard vibraphone, bowed vibraphone, recorder; all with hand chimes and tubular
+bells for events and a harp run at the end). No English example words appear on screen in these four films.
+
+In `sls-field-guide`: `npm run validate` (0 errors, the 5 known content warnings), `npx tsc --noEmit`, `npm test` (15 files, 276
+tests) and `npm run build` pass. The browser suites (`npm run e2e`, `e2e:pwa`, `e2e:mutations`) were not run in this batch.
+Nothing committed, pushed or deployed.
+
+## For the next batch (batch 4 of 6; read this and the batch 1 and 2 notes first)
+
+- Worlds used by course films so far (do not repeat): a neighbourhood afternoon (130), a museum visit (150), a covered market hall
+  (170), an evening fair of machines (218), a bakery morning (250), a harbour town under a lighthouse (280), a weaver's studio
+  (301), a frozen lake and indoor rink in winter (302), a forest summer camp (303), a radio station on a hill (304), a weather
+  station on a high meadow (311). The 22 pathway films' worlds are listed in the batches above.
+- Concepts already used by course films (pick others where a course links them): grep the "concept" ids out of
+  films/course-sls-*/FACTS.md and count them. SLS 312 and 313 are teaching-technique neighbours of SLS 303 (which used CLT,
+  oral corrective feedback and IRF).
+- Voice and check the lines before writing `film.js` (`core/tts/tts.py` then `core/tts/asr_check.py`, as `build.sh` does), so
+  every `wt(id, i)` uses real word timings. If the speech check lists punctuation as a word (a "–" for a colon), delete that
+  entry from `vo/words.json` so the indices match the text.
+- Still stretches: freezedetect caught the first 0.5 s of a scene twice in this batch, where the camera eased in from rest and
+  nothing else moved; give such scenes a wider camera move from the start and one idle motion (water, a needle).
+- Characters near the frame edge: at camera zoom z the visible half-width is 540 / z world units around `cam.x`; keep each
+  character's x within about that minus 110 for the whole scene (check both camera end points), as the edge clipping found here
+  was all at a scene's first or last camera key.
+- `MUSIC_GAIN`: aim for 12 to 18 dB of voice over music; 311 came out at 21.7 dB with 1.2 and needed 2.4.
+- A helper used here, `<scratchpad>/chk3.sh <id>` (qa.mjs, freezedetect, size, loudness, faststart), is not in the repository;
+  the same commands are easy to rerun by hand (see "Resume" at the top).
+- Remaining courses, in courses.json order: SLS 312, 313, 318, 408, 430, 455, 460, 475, 480, 485.
