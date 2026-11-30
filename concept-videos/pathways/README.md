@@ -194,3 +194,18 @@ and a foreign language context, a nursery where one young tree loses its first b
 the hill where two branches share one root ball). Languages are colours and marks; no language, flag, country or group is named
 or shown. No English word appears in these four films except their titles and the end-title quote. No changes to `kit/` or
 `engine/`.
+
+
+### Course films, batch 5 (SLS 430, 455, 460)
+
+Three more course films, each in its own world, none used before: an island bus route through a day (SLS 430: a bus whose sign lights
+an hourglass, a magnifier and a chalkboard for the history, description and teaching of Pidgin and Creole English in Hawaiʻi; a ride
+whose windows show the topics as speech marks; a library stop where recordings become the concept file's four Pidgin sentences,
+sorted on the timetable board by their word for "not"; and a school stop where a child's home-language bubble is the base a second
+one is built on), a hot-air balloon meet on a plain (SLS 455: a screen on a tripod for the hybrid course, five balloons for the five
+topics, a tethered basket given a job card and a tool only when needed, an altimeter read in flight and a rosette on landing, and an
+evening glow where a lesson is drawn up as a blueprint) and a bell tower over a town square (SLS 460: bells whose sound spreads and
+then lights in a pattern, a ringing room for presenting and tutoring, two hand bells for "light" and "right", a thick and a thin rope
+of word pairs, and a dusk square ringing strong and weak beside "REcord" and "reCORD"). SLS 430 is a neighbour of SLS 130 and uses a
+different world and different ideas; Pidgin is shown only as the concept file's own sentences, as data with a grammar, and never
+voiced. The English words on screen in SLS 460 are only its concept files' examples. No changes to `kit/` or `engine/`.

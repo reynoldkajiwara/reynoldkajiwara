@@ -74,9 +74,9 @@ university logo or seal, flag or real person appears.
 | SLS 313 | Techniques in Second Language Teaching: Listening and Speaking | `course-sls-313` | done |
 | SLS 318 | Digital Literacies, Media and Language Learning | `course-sls-318` | done |
 | SLS 408 | Multilingual Education | `course-sls-408` | done |
-| SLS 430 | Pidgin and Creole English in Hawaiʻi | `course-sls-430` | pending |
-| SLS 455 | Learning and Teaching World Languages | `course-sls-455` | pending |
-| SLS 460 | English Phonology | `course-sls-460` | pending |
+| SLS 430 | Pidgin and Creole English in Hawaiʻi | `course-sls-430` | done |
+| SLS 455 | Learning and Teaching World Languages | `course-sls-455` | done |
+| SLS 460 | English Phonology | `course-sls-460` | done |
 | SLS 475 | Practicum for Future Language Professionals | `course-sls-475` | pending |
 | SLS 480 | (Alpha) Topics in Second Language Studies | `course-sls-480` | pending |
 | SLS 485 | Professionalism in SLS | `course-sls-485` | pending |
