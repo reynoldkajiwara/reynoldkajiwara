@@ -72,8 +72,8 @@ This writes these files to `dist/`:
 - As a static site: upload the whole `dist/` folder to any static host.
 - As a claude.ai artifact: publish `dist/page.html` with `app.js` and `content.json` beside it, and
   each `films/<id>.mp4` and `films/<id>.jpg` at those same relative paths. The `.vtt` and `.srt` files
-  are not needed (the host will not serve `.vtt`): the artifact page builds its captions from the cues
-  the build puts in `content.json`, and never asks for a captions file. It asks for the bare paths, without
+  are not needed (the host will not serve `.vtt`): the player draws its captions from the cues the build
+  puts in `content.json` (on both pages, and in its own full-screen mode), and never asks for a captions file. It asks for the bare paths, without
   the `?v=` stamp. A film whose files are left out or blocked shows "This film did not load."; the rest
   of the page is unaffected.
 
@@ -140,7 +140,8 @@ without its film, and a pathway or concept without one shows nothing. For each f
 1. Put three files in `media/films/`, named after the film's id (use the pathway's id, for example
    `teach-abroad-programs`): `<id>.mp4` (1080 x 1920, H.264 + AAC, 35 to 50 seconds, under 8 MB; the
    build refuses over 10 MB), `<id>.vtt` (WebVTT captions, starting `WEBVTT`, with at least one cue; the
-   plain site loads it, and the build copies its cues into `content.json` for the artifact page) and `<id>.jpg` (the poster,
+   the build copies its cues into `content.json`, which the player draws its captions from; the plain site
+   keeps the file only as a fallback) and `<id>.jpg` (the poster,
    1080 x 1920, under 200 KB; the build refuses over 300 KB). An `<id>.srt` may sit beside them; it is
    copied too but not used by the player.
 2. Add an entry to `content/films.json` (it starts as `[]`):

@@ -6,7 +6,7 @@ import { loadFixture } from './helpers/load-fixture.mjs';
 // @ts-ignore A plain .mjs helper with no type declarations.
 import { FIXTURE_MEDIA, putFile, putGoodFilm, removeMedia, scratchMedia } from './helpers/film-files.mjs';
 import { indexContent, sanitizeContent } from '../src/lib/content';
-import { applyCueSettings, attachCues, captionsFromCues, filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmStamps } from '../src/lib/films';
+import { applyCueSettings, attachCues, captionAt, captionsFromCues, clock, cueText, filmFor, fullscreenRoute, filmLeadIn, filmLength, pathwaysWithFilms, setFilmStamps } from '../src/lib/films';
 import type { Content, Film, FilmCue } from '../src/lib/types';
 import { fixtureBundle } from './helpers/fixture';
 
@@ -343,7 +343,7 @@ describe('indexContent: filmsByRef', () => {
   });
 });
 
-describe('captions on the artifact page', () => {
+describe('the captions track', () => {
   class FakeCue {
     line: number | 'auto' = 'auto';
     snapToLines = true;
@@ -375,7 +375,7 @@ describe('captions on the artifact page', () => {
     setFilmStamps(null);
   });
 
-  it('builds captions from cues everywhere but the plain site', () => {
+  it('never asks for a captions file anywhere but the plain site', () => {
     setFilmStamps(true);
     expect(captionsFromCues()).toBe(false);
     setFilmStamps(false);
@@ -412,6 +412,54 @@ describe('captions on the artifact page', () => {
     expect(attachCues(v, undefined)).toBeNull();
     expect(attachCues(v, [])).toBeNull();
     expect(v.tracks).toHaveLength(0);
+  });
+});
+
+describe('the player\'s own captions and full screen', () => {
+  const cues: FilmCue[] = [[0, 1, 'A test clip for the film player.'], [1, 2, 'Captions are <i>on</i> by default.'], [1.5, 2, 'Tom &amp; Jerry', 'line:90%']];
+
+  it('shows the cue that is active at a time, end exclusive, and nothing between or outside cues', () => {
+    expect(captionAt(cues, 0)).toBe('A test clip for the film player.');
+    expect(captionAt(cues, 0.5)).toBe('A test clip for the film player.');
+    expect(captionAt(cues, 1)).toBe('Captions are on by default.');
+    expect(captionAt(cues, 2)).toBe('');
+    expect(captionAt(cues, -1)).toBe('');
+    expect(captionAt([[0, 1, 'a'], [3, 4, 'b']], 2)).toBe('');
+    expect(captionAt(undefined, 0.5)).toBe('');
+    expect(captionAt(cues, Number.NaN)).toBe('');
+  });
+
+  it('puts cues that overlap on separate lines, in the order they are listed', () => {
+    expect(captionAt(cues, 1.75)).toBe('Captions are on by default.\nTom & Jerry');
+    expect(captionAt([[1, 3, 'second'], [0, 2, 'first']], 1.5)).toBe('second\nfirst');
+  });
+
+  it('drops WebVTT tags and reads entities', () => {
+    expect(cueText('<v Kai>Aloha</v> <c.yellow>and</c> <00:00:01.000>welcome')).toBe('Aloha and welcome');
+    expect(cueText('a &lt;b&gt; &amp; c&nbsp;d')).toBe('a <b> & c\u00a0d');
+    expect(cueText('line one\nline two')).toBe('line one\nline two');
+  });
+
+  it('goes full screen on the element where the Fullscreen API allows it, and on the page otherwise', () => {
+    const fn = () => undefined;
+    expect(fullscreenRoute({ fullscreenEnabled: true }, { requestFullscreen: fn })).toBe('element');
+    expect(fullscreenRoute({ webkitFullscreenEnabled: true }, { webkitRequestFullscreen: fn })).toBe('element');
+    // iPhone Safari: no element full screen at all.
+    expect(fullscreenRoute({}, {})).toBe('page');
+    // An iframe without permission reports it disabled.
+    expect(fullscreenRoute({ fullscreenEnabled: false }, { requestFullscreen: fn })).toBe('page');
+    expect(fullscreenRoute({ fullscreenEnabled: true }, {})).toBe('page');
+    expect(fullscreenRoute(null, { requestFullscreen: fn })).toBe('page');
+    const throwing = Object.defineProperty({}, 'fullscreenEnabled', { get() { throw new Error('denied'); } });
+    expect(fullscreenRoute(throwing, { requestFullscreen: fn })).toBe('page');
+  });
+
+  it('says a position in the film as minutes and seconds', () => {
+    expect(clock(0)).toBe('0:00');
+    expect(clock(7.9)).toBe('0:07');
+    expect(clock(65)).toBe('1:05');
+    expect(clock(-3)).toBe('0:00');
+    expect(clock(Number.NaN)).toBe('0:00');
   });
 });
 

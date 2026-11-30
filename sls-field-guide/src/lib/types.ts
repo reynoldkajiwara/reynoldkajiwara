@@ -316,11 +316,11 @@ export interface Film {
   look?: string;
   /** Paths relative to the site root, e.g. "films/teach-abroad-programs.mp4" (the bundle may add "?v=<hash>"). */
   src: string;
-  /** WebVTT captions, e.g. "films/teach-abroad-programs.vtt". The plain site loads this file in a <track>. */
+  /** WebVTT captions, e.g. "films/teach-abroad-programs.vtt". Copied beside the film; the player reads it only on the plain site when the bundle has no cues. */
   captions: string;
   /**
-   * The same captions as cues, added by the bundler from the .vtt file. The artifact page shows these
-   * (its host will not serve .vtt files), so it never asks for the captions file.
+   * The same captions as cues, added by the bundler from the .vtt file. The player draws its captions
+   * from these on both pages (see FilmPlayer), so neither page asks for the captions file.
    */
   cues?: FilmCue[];
   /** Poster image, 1080 x 1920 JPEG, e.g. "films/teach-abroad-programs.jpg". */

@@ -7,15 +7,24 @@
  *
  *   pathway page  the poster card sits after the summary and before "The work", nothing is loaded before
  *                 the press, the play button is named for the film, Enter on it plays (the time advances),
- *                 the English captions track is there and showing, the video was fetched with Range
- *                 requests (206), the captions toggle works, a hidden tab pauses it, leaving the page pauses it
+ *                 the player's own controls (no native ones), one English captions track built from the
+ *                 bundle's cues (no <track>, no .vtt request), the video fetched with Range requests (206);
+ *                 then captionAndFullScreenChecks: the overlay shows the active cue at 0.5s and 1.5s while
+ *                 the track stays hidden (never both), the toggle hides and shows it, picture in picture
+ *                 hands over to the native track and back, and full screen by the Fullscreen API and by the
+ *                 page route (the API taken away, as on an iPhone): the frame fills the viewport, the caption
+ *                 and controls are on screen and apart, nothing of the page shows over it, focus on Close and
+ *                 kept inside, the toggle works there, Escape or Close gives back the same scroll, layout and
+ *                 focus; then a hidden tab pauses it, leaving the page pauses it
  *   missing file  the "did not load" line and Try again, no broken player, no uncaught error
  *   others        the hub's "Watch first" list and the film marker, a concept film, a pathway without one,
  *                 Today's stretch card ("Includes a short film")
  *   artifact page the same films from supporting files beside page.html, asked for by bare path (the host
  *                 here answers 404 to films/ requests with a query string, and to every .vtt request):
  *                 poster, playback, captions built from content.json's cues (no <track>, no .vtt request
- *                 at all, the cue on screen, the toggle), the hub and a concept film; a film whose files were
+ *                 at all) and the same captionAndFullScreenChecks, then inside an iframe that does not allow
+ *                 full screen (as the host's): the page route fills the iframe with the caption on screen;
+ *                 the hub and a concept film; a film whose files were
  *                 not published and a host that blocks media both show the placeholder and "This film did
  *                 not load." with the page whole
  *   layout        the pathway page with a film at 390x844, 466x678, 626x890, 890x626 and 1280x800: no sideways
@@ -65,6 +74,154 @@ function artifactRoute(root) {
     res.end(html);
     return true;
   };
+}
+
+/**
+ * The iframe a claude.ai-like host puts the artifact page in: from another origin (open the host at
+ * localhost, the page comes from 127.0.0.1), with no allow="fullscreen", below a bar of the host's own.
+ */
+function hostRoute(root) {
+  const page = artifactRoute(root);
+  return (req, res, p) => {
+    if (p === '/host.html') {
+      const hash = new URL(req.url, 'http://x').searchParams.get('r') || '';
+      const framePath = `http://127.0.0.1:${req.socket.localPort}/artifact.html`;
+      const html = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{margin:0;height:100%;background:#eee}header{height:56px}iframe{display:block;width:100%;height:calc(100% - 56px);border:0}</style></head><body><header>host</header><iframe id="art" title="artifact" sandbox="allow-scripts allow-same-origin" src="${framePath}${hash ? `#${hash}` : ''}"></iframe></body></html>`;
+      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
+      res.end(html);
+      return true;
+    }
+    return page(req, res, p);
+  };
+}
+
+const CUE_1 = 'A test clip for the film player.';
+const CUE_2 = 'Captions are on by default.';
+
+/**
+ * In the page: pause the film, put it at `t` seconds, and report what the player shows. Works in any frame.
+ * `cc` is the overlay's text ('' when none), `mode` the hidden text track's mode, rects for the full-screen checks.
+ */
+const filmState = (page, t) => page.evaluate(async (t) => {
+  const v = document.querySelector('#main .ui-film video');
+  if (t !== null) {
+    v.pause();
+    if (Math.abs(v.currentTime - t) > 0.01) {
+      const done = new Promise((r) => { v.addEventListener('seeked', r, { once: true }); setTimeout(r, 2000); });
+      v.currentTime = t;
+      await done;
+    }
+  }
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const q = (sel) => document.querySelector(`#main .ui-film ${sel}`);
+  const rect = (el) => { if (!el) return null; const b = el.getBoundingClientRect(); return { l: b.left, t: b.top, r: b.right, b: b.bottom, w: b.width, h: b.height }; };
+  const cc = q('.ui-film__cc');
+  const tracks = [...v.textTracks];
+  const frame = q('.ui-film__frame');
+  const vis = (el) => !!el && getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none' && el.getClientRects().length > 0;
+  return {
+    t: v.currentTime,
+    cc: cc ? cc.textContent : '', ccVisible: vis(cc), ccHidden: cc ? cc.getAttribute('aria-hidden') : null,
+    modes: tracks.map((x) => x.mode), trackEls: v.querySelectorAll('track').length,
+    pressed: q('.ui-film__tools .ui-film__tool').getAttribute('aria-pressed'),
+    full: frame.className, role: frame.getAttribute('role'),
+    vw: innerWidth, vh: innerHeight, scrollY, htmlOverflow: document.documentElement.style.overflow, bodyOverflow: document.body.style.overflow,
+    frame: rect(frame), video: rect(v), ccRect: rect(cc && cc.firstElementChild), bar: rect(q('.ui-film__bar')), top: rect(q('.ui-film__top')),
+    close: rect(q('.ui-film__top [aria-label="Close full screen"]')),
+    // What a tap at the caption and at the bottom of the screen lands on: the player, not the page's tab bar.
+    hitCc: (() => { const b = cc && cc.firstElementChild && cc.firstElementChild.getBoundingClientRect(); if (!b) return null; const h = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return !!h && frame.contains(h); })(),
+    hitBottom: (() => { const h = document.elementFromPoint(innerWidth / 2, innerHeight - 4); return !!h && frame.contains(h); })(),
+    active: document.activeElement && (document.activeElement.getAttribute('aria-label') || document.activeElement.textContent.trim() || document.activeElement.tagName).slice(0, 40),
+    activeInFrame: frame.contains(document.activeElement),
+    fsEl: document.fullscreenElement ? document.fullscreenElement.className : null,
+  };
+}, t);
+
+/** Inside the viewport (1px slack). */
+const within = (r, s) => !!r && r.l >= -1 && r.t >= -1 && r.r <= s.vw + 1 && r.b <= s.vh + 1;
+const overlaps = (a, b) => !!a && !!b && a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
+
+/**
+ * The player's own captions and full screen, on a page where the film at #main is already playing:
+ * the overlay follows the cues, the toggle, the swap to the native track in picture in picture, and both
+ * full-screen routes (the Fullscreen API on the frame, and the page route an iPhone gets, emulated by
+ * taking the API away). Returns nothing; reports through check().
+ */
+async function captionAndFullScreenChecks(page, where, check) {
+  // The overlay shows the active cue; the text track behind it is never showing at the same time.
+  const a = await filmState(page, 0.5);
+  check(a.cc === CUE_1 && a.ccVisible && a.ccHidden === 'true', `${where}: at 0.5s the overlay shows ${JSON.stringify(a.cc)} (visible ${a.ccVisible}, aria-hidden ${a.ccHidden})`);
+  check(a.modes.length === 1 && a.modes[0] === 'hidden', `${where}: the captions track is ${JSON.stringify(a.modes)} under the overlay, not one hidden track`);
+  const b = await filmState(page, 1.5);
+  check(b.cc === CUE_2 && b.modes[0] !== 'showing', `${where}: at 1.5s the overlay shows ${JSON.stringify(b.cc)} (track ${b.modes})`);
+
+  // The toggle hides and shows the overlay; off is off everywhere.
+  const cc = page.locator('#main .ui-film__tools .ui-film__tool', { hasText: 'Captions' });
+  await cc.click();
+  const off = await filmState(page, 0.5);
+  check(off.pressed === 'false' && off.cc === '' && off.modes[0] === 'disabled', `${where}: captions off: pressed ${off.pressed}, overlay ${JSON.stringify(off.cc)}, track ${off.modes}`);
+  await cc.click();
+  const on = await filmState(page, 0.5);
+  check(on.pressed === 'true' && on.cc === CUE_1 && on.modes[0] === 'hidden', `${where}: captions on again: pressed ${on.pressed}, overlay ${JSON.stringify(on.cc)}, track ${on.modes}`);
+
+  // Where the browser presents the video itself (picture in picture here), its own track takes over, and back.
+  await page.evaluate(() => document.querySelector('#main .ui-film video').dispatchEvent(new Event('enterpictureinpicture')));
+  const pip = await filmState(page, null);
+  await page.evaluate(() => document.querySelector('#main .ui-film video').dispatchEvent(new Event('leavepictureinpicture')));
+  const back = await filmState(page, null);
+  check(pip.modes[0] === 'showing' && pip.cc === '' && back.modes[0] === 'hidden' && back.cc === CUE_1, `${where}: native presentation: track ${pip.modes} overlay ${JSON.stringify(pip.cc)}, after: track ${back.modes} overlay ${JSON.stringify(back.cc)}`);
+
+  for (const route of ['element', 'page']) {
+    const w = `${where}, full screen by ${route === 'page' ? 'the page route (no Fullscreen API, as on an iPhone)' : 'the Fullscreen API'}`;
+    if (route === 'page') {
+      await page.evaluate(() => {
+        for (const k of ['requestFullscreen', 'webkitRequestFullscreen', 'webkitRequestFullScreen']) { delete Element.prototype[k]; delete HTMLElement.prototype[k]; }
+        for (const k of ['fullscreenEnabled', 'webkitFullscreenEnabled']) Object.defineProperty(document, k, { configurable: true, get: () => undefined });
+      });
+    }
+    // Scroll the page a little, so closing must give the same place back.
+    await page.evaluate(() => { const f = document.querySelector('#main .ui-film'); f.scrollIntoView({ block: 'center' }); scrollBy(0, 37); });
+    const before = await filmState(page, 0.5);
+    const fullBtn = page.locator('#main .ui-film__tools .ui-film__tool', { hasText: 'Watch full screen' });
+    await fullBtn.click();
+    const opened = await page.waitForFunction((cls) => !!document.querySelector(`#main .ui-film__frame--${cls}`), route, { timeout: 4000 }).then(() => true, () => false);
+    check(opened, `${w}: the player did not go full screen this way`);
+    if (!opened) {
+      if (route === 'element') await page.evaluate(() => document.fullscreenElement && document.exitFullscreen()).catch(() => undefined);
+      continue;
+    }
+    const f = await filmState(page, 0.5);
+    check(f.frame.l <= 1 && f.frame.t <= 1 && Math.abs(f.frame.w - f.vw) <= 1 && Math.abs(f.frame.h - f.vh) <= 1, `${w}: the frame does not fill the ${f.vw}x${f.vh} viewport (${JSON.stringify(f.frame)})`);
+    // The video box fills the screen (the film letterboxed inside it), whatever the file's own size.
+    check(within(f.video, f) && Math.abs(f.video.w - f.vw) <= 1 && Math.abs(f.video.h - f.vh) <= 1, `${w}: the video does not fill the ${f.vw}x${f.vh} viewport (${JSON.stringify(f.video)})`);
+    check(f.cc === CUE_1 && f.ccVisible && within(f.ccRect, f) && f.hitCc, `${w}: the caption is not on screen in full screen (${JSON.stringify({ cc: f.cc, vis: f.ccVisible, r: f.ccRect, hit: f.hitCc })})`);
+    check(f.modes[0] === 'hidden', `${w}: the native track is ${f.modes} beside the overlay (would draw twice)`);
+    check(within(f.close, f) && within(f.bar, f) && within(f.top, f), `${w}: controls off screen (close ${JSON.stringify(f.close)}, bar ${JSON.stringify(f.bar)})`);
+    check(!overlaps(f.ccRect, f.bar) && !overlaps(f.ccRect, f.top), `${w}: the caption overlaps the controls (cc ${JSON.stringify(f.ccRect)}, bar ${JSON.stringify(f.bar)}, top ${JSON.stringify(f.top)})`);
+    check(f.hitBottom, `${w}: the page's tab bar or content shows over the full-screen player`);
+    check(f.role === 'dialog' && f.active === 'Close full screen', `${w}: role ${f.role}, focus on ${JSON.stringify(f.active)}`);
+    if (route === 'page') check(f.htmlOverflow === 'hidden' && f.bodyOverflow === 'hidden', `${w}: the page behind still scrolls (${f.htmlOverflow}/${f.bodyOverflow})`);
+    else check(/ui-film__frame/.test(f.fsEl || ''), `${w}: the full-screen element is ${JSON.stringify(f.fsEl)}, not the player's frame`);
+    // The caption toggle inside full screen.
+    await page.locator('#main .ui-film__top .ui-film__chip', { hasText: 'Captions' }).click();
+    const fOff = await filmState(page, null);
+    await page.locator('#main .ui-film__top .ui-film__chip', { hasText: 'Captions' }).click();
+    const fOn = await filmState(page, null);
+    check(fOff.cc === '' && fOff.pressed === 'false' && fOn.cc === CUE_1 && fOn.modes[0] === 'hidden', `${w}: the captions toggle in full screen: off ${JSON.stringify(fOff.cc)}, on ${JSON.stringify(fOn.cc)} (${fOn.modes})`);
+    // Tab stays in the player.
+    let escaped = false;
+    for (let i = 0; i < 8; i += 1) { await page.keyboard.press('Tab'); if (!(await page.evaluate(() => !!document.activeElement.closest('.ui-film__frame--full')))) escaped = true; }
+    check(!escaped, `${w}: Tab leaves the full-screen player`);
+    // Close: Escape on the page route, the Close button on the API route (the browser owns Escape there).
+    if (route === 'page') await page.keyboard.press('Escape');
+    else await page.locator('#main .ui-film__top [aria-label="Close full screen"]').click();
+    const closed = await page.waitForFunction(() => !document.querySelector('#main .ui-film__frame--full') && !document.fullscreenElement, null, { timeout: 4000 }).then(() => true, () => false);
+    const after = await filmState(page, 0.5);
+    check(closed, `${w}: did not close (${after.full}, fullscreen element ${after.fsEl})`);
+    check(Math.abs(after.scrollY - before.scrollY) <= 1 && after.htmlOverflow === before.htmlOverflow && after.bodyOverflow === before.bodyOverflow, `${w}: closing did not restore scroll (${before.scrollY} -> ${after.scrollY}) or overflow (${after.htmlOverflow}/${after.bodyOverflow})`);
+    check(['l', 't', 'w', 'h'].every((k) => Math.abs(after.frame[k] - before.frame[k]) <= 1), `${w}: closing did not restore the layout (${JSON.stringify(before.frame)} -> ${JSON.stringify(after.frame)})`);
+    check(after.active === 'Watch full screen' && after.role === null && after.cc === CUE_1, `${w}: after closing: focus ${JSON.stringify(after.active)}, role ${after.role}, overlay ${JSON.stringify(after.cc)}`);
+  }
 }
 
 /** Local day number, as src/lib/dates.ts dayNumber(). */
@@ -143,31 +300,28 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
         await page.keyboard.press('Enter');
       } else await play.click();
       check(await advanced(page), `${where}: the film did not play after Enter`);
-      const after = await page.evaluate(async () => {
+      const after = await page.evaluate(() => {
         const v = document.querySelector('#main .ui-film video');
-        const t = v.querySelector('track');
+        const bar = document.querySelector('#main .ui-film__bar');
         const tt = v.textTracks[0];
-        const t0 = performance.now();
-        while (t && t.readyState !== 2 && performance.now() - t0 < 4000) await new Promise((r) => setTimeout(r, 50));
         return {
           src: v.getAttribute('src'), controls: v.controls, playsInline: v.playsInline, muted: v.muted,
-          track: t ? { kind: t.kind, srclang: t.srclang, isDefault: t.default, ready: t.readyState, cues: tt && tt.cues ? tt.cues.length : 0 } : null,
-          mode: tt && tt.mode,
+          trackEls: v.querySelectorAll('track').length, n: v.textTracks.length,
+          track: tt ? { kind: tt.kind, language: tt.language, label: tt.label, cues: tt.cues ? tt.cues.length : 0 } : null,
+          bar: bar ? [...bar.querySelectorAll('button, input')].map((x) => x.getAttribute('aria-label')) : null,
         };
       });
-      check(after.controls && after.playsInline && !after.muted, `${where}: once playing: ${JSON.stringify(after)}`);
-      check(after.track && after.track.kind === 'captions' && after.track.srclang === 'en' && after.track.isDefault, `${where}: no default English captions track (${JSON.stringify(after.track)})`);
-      check(after.mode === 'showing' && after.track && after.track.ready === 2 && after.track.cues === 2, `${where}: captions not showing (${after.mode}, ${JSON.stringify(after.track)})`);
+      // Our own controls, never the browser's (whose full-screen button would lose the captions on an iPhone).
+      check(!after.controls && after.playsInline && !after.muted, `${where}: once playing: ${JSON.stringify(after)}`);
+      check(JSON.stringify(after.bar) === JSON.stringify(['Pause', 'Position in the film', 'Mute']) || JSON.stringify(after.bar) === JSON.stringify(['Play', 'Position in the film', 'Mute']), `${where}: the player's controls are ${JSON.stringify(after.bar)}`);
+      // The plain site draws captions from the bundle's cues too: no <track>, no captions file.
+      check(after.trackEls === 0 && after.n === 1 && after.track && after.track.kind === 'captions' && after.track.language === 'en' && after.track.cues === 2, `${where}: not one English captions track built from the cues (${JSON.stringify(after)})`);
       const mp4 = log.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
       check(mp4.length > 0 && mp4.every((r) => r.range && r.status === 206), `${where}: the film was not fetched with Range requests (${JSON.stringify(mp4.slice(0, 3))})`);
 
-      // The captions toggle.
-      const cc = page.locator('#main .ui-film__tool', { hasText: 'Captions' });
-      await cc.click();
-      const off = await page.evaluate(() => [document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed'), document.querySelector('#main .ui-film video').textTracks[0].mode]);
-      await cc.click();
-      const on = await page.evaluate(() => [document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed'), document.querySelector('#main .ui-film video').textTracks[0].mode]);
-      check(off[0] === 'false' && off[1] === 'hidden' && on[0] === 'true' && on[1] === 'showing', `${where}: captions toggle off ${off}, on ${on}`);
+      // The player's own captions, the toggle, and full screen by both routes.
+      await captionAndFullScreenChecks(page, where, check);
+      check(!log.some((r) => r.path.endsWith('.vtt')), `${where}: a captions file was fetched though the cues are in the bundle`);
 
       // A hidden tab pauses the film.
       const replay = () => page.evaluate(async () => {
@@ -338,7 +492,7 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
     const alog = [];
     const queried = [];
     const vttAsked = [];
-    const page404 = artifactRoute(aSite.root);
+    const page404 = hostRoute(aSite.root);
     const aServer = await serveStatic(aSite.root, {
       cacheControl: 'no-store', log: alog,
       extra: (req, res, p) => {
@@ -371,34 +525,22 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
         check(card.src === null && card.preload === 'none', `${where} #path-${PATH_FILM}: the film loads before the press (${JSON.stringify(card)})`);
         await page.getByRole('button', { name: `Play the film: ${film.title}, 2 seconds`, exact: true }).click();
         check(await advanced(page), `${where} #path-${PATH_FILM}: the film did not play`);
-        const after = await page.evaluate(async () => {
+        const after = await page.evaluate(() => {
           const v = document.querySelector('#main .ui-film video');
-          v.pause();
-          v.currentTime = 0.5;
-          await new Promise((r) => { v.addEventListener('seeked', r, { once: true }); setTimeout(r, 2000); });
-          await new Promise((r) => setTimeout(r, 100));
           const tt = [...v.textTracks];
           const t = tt[0];
           return {
-            src: v.getAttribute('src'), trackEls: v.querySelectorAll('track').length, n: tt.length,
-            kind: t && t.kind, label: t && t.label, language: t && t.language, mode: t && t.mode,
+            src: v.getAttribute('src'), trackEls: v.querySelectorAll('track').length, n: tt.length, controls: v.controls,
+            kind: t && t.kind, label: t && t.label, language: t && t.language,
             cues: t && t.cues ? [...t.cues].map((c) => c.text) : null,
-            active: t && t.activeCues ? [...t.activeCues].map((c) => c.text) : null,
           };
         });
         check(after.src === `films/${PATH_FILM}.mp4`, `${where}: film path ${JSON.stringify(after.src)}`);
-        check(after.trackEls === 0 && after.n === 1 && after.kind === 'captions' && after.language === 'en' && after.label === 'English', `${where}: not one English captions track built in the page (${JSON.stringify(after)})`);
-        check(after.mode === 'showing' && JSON.stringify(after.cues) === JSON.stringify(['A test clip for the film player.', 'Captions are on by default.']), `${where}: captions not showing from the bundle's cues (${JSON.stringify(after)})`);
-        check(JSON.stringify(after.active) === JSON.stringify(['A test clip for the film player.']), `${where}: the caption is not on screen at 0.5s (${JSON.stringify(after.active)})`);
+        check(after.trackEls === 0 && after.n === 1 && after.kind === 'captions' && after.language === 'en' && after.label === 'English' && !after.controls, `${where}: not one English captions track built in the page (${JSON.stringify(after)})`);
+        check(JSON.stringify(after.cues) === JSON.stringify([CUE_1, CUE_2]), `${where}: the track does not carry the bundle's cues (${JSON.stringify(after.cues)})`);
 
-        // The captions toggle works on the built track too.
-        const cc = page.locator('#main .ui-film__tool', { hasText: 'Captions' });
-        const modes = [];
-        for (let i = 0; i < 2; i += 1) {
-          await cc.click();
-          modes.push(await page.evaluate(() => `${document.querySelector('#main .ui-film__tool').getAttribute('aria-pressed')}/${document.querySelector('#main .ui-film video').textTracks[0].mode}`));
-        }
-        check(modes.join() === 'false/hidden,true/showing', `${where}: captions toggle ${modes.join()}`);
+        // The overlay, the toggle, and full screen by both routes, as on the plain site.
+        await captionAndFullScreenChecks(page, where, check);
         const mp4 = alog.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
         check(mp4.length > 0 && mp4.every((r) => r.status === 206), `${where}: the film was not served (${JSON.stringify(mp4.slice(0, 3))})`);
 
@@ -417,6 +559,42 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
         check(vttAsked.length === 0 && vttSeen.length === 0, `${where}: asked for a captions file: ${[...vttAsked, ...vttSeen].join(', ')}`);
       } catch (e) { fail(where, e); }
       errCheck(errs, where);
+      await ctx.close();
+    }
+
+    // Inside an iframe like the claude.ai host's, which does not allow the Fullscreen API: the page route
+    // fills the iframe, with the caption on screen, and Escape gives the page back.
+    {
+      const where = 'artifact page in a host iframe';
+      const ctx = await browser.newContext({ viewport: { width: PHONE.width, height: PHONE.height }, colorScheme: 'light', deviceScaleFactor: 1 });
+      await ctx.route(/fonts\.(googleapis|gstatic)\.com/, (q) => q.fulfill({ status: 200, contentType: 'text/css', body: '' }));
+      await ctx.addInitScript((k) => { try { if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ v: 1, prefs: { welcomed: true, at: 1 } })); } catch { /* fine */ } }, key);
+      const page = await ctx.newPage();
+      const errs = [];
+      page.on('pageerror', (e) => errs.push(`pageerror: ${e.message.slice(0, 300)}`));
+      page.on('console', (m) => { if (m.type() === 'error') errs.push(`console: ${m.text().slice(0, 300)}`); });
+      try {
+        await page.goto(`${aUrl.replace('127.0.0.1', 'localhost').replace('/artifact.html', '/host.html')}?r=path-${PATH_FILM}`, { waitUntil: 'load' });
+        const art = page.frameLocator('#art');
+        await art.locator('#main .ui-film__start').waitFor({ timeout: 15000 });
+        const fr = page.frames().find((x) => /\/artifact\.html/.test(x.url()));
+        const allowed = await fr.evaluate(() => document.fullscreenEnabled);
+        check(allowed === false, `${where}: the test iframe allows full screen (${allowed}), so it is not like the host`);
+        await art.locator('#main .ui-film__start').click();
+        const moved = await fr.waitForFunction(() => { const v = document.querySelector('#main .ui-film video'); return v && (v.currentTime > 0.25 || v.ended); }, null, { timeout: 8000 }).then(() => true, () => false);
+        check(moved, `${where}: the film did not play`);
+        await art.locator('#main .ui-film__tools .ui-film__tool', { hasText: 'Watch full screen' }).click();
+        const opened = await fr.waitForFunction(() => !!document.querySelector('#main .ui-film__frame--page'), null, { timeout: 4000 }).then(() => true, () => false);
+        check(opened, `${where}: the page route did not open`);
+        const f = await filmState(fr, 0.5);
+        check(f.frame && Math.abs(f.frame.w - f.vw) <= 1 && Math.abs(f.frame.h - f.vh) <= 1 && f.frame.t <= 1, `${where}: the player does not fill the iframe (${JSON.stringify(f.frame)} in ${f.vw}x${f.vh})`);
+        check(f.cc === CUE_1 && within(f.ccRect, f) && f.hitCc && f.modes[0] === 'hidden' && within(f.close, f), `${where}: caption ${JSON.stringify(f.cc)} at ${JSON.stringify(f.ccRect)}, track ${f.modes}, close ${JSON.stringify(f.close)}`);
+        await page.keyboard.press('Escape');
+        const closed = await fr.waitForFunction(() => !document.querySelector('#main .ui-film__frame--full'), null, { timeout: 4000 }).then(() => true, () => false);
+        check(closed, `${where}: Escape did not close it`);
+      } catch (e) { fail(where, e); }
+      const other = errs.filter((e) => !/request failed: .*\/films\/.*ERR_ABORTED/.test(e));
+      check(other.length === 0, `${where}: ${other.join(' | ')}`);
       await ctx.close();
     }
 
@@ -475,4 +653,4 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
   return { checks, failures };
 }
 
-module.exports = { run, makeFilmSite, artifactRoute, PATH_FILM };
+module.exports = { run, makeFilmSite, artifactRoute, hostRoute, filmState, PATH_FILM, CUE_1 };

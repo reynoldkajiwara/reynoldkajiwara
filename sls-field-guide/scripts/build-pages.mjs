@@ -13,7 +13,7 @@
  * <id>.srt beside it when there is one). Both pages show films: the plain site from dist/films/, the
  * artifact page from the same files published as supporting files at films/<id>.mp4|.jpg. The artifact
  * needs no .vtt or .srt: its host will not serve .vtt, so the page shows captions from the cues in
- * content.json and never requests a captions file (the plain site loads the .vtt).
+ * content.json and never requests a captions file (the plain site does the same; its .vtt is a fallback).
  */
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';

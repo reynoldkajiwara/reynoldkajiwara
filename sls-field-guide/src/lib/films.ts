@@ -11,9 +11,14 @@
  * by path, and the page must not depend on how it treats a query string. The switch is the plain site's
  * marker, <meta name="ao-standalone"> (see isPlainSite in lib/install.ts).
  *
- * Captions follow the same switch. The plain site loads films/<id>.vtt in a <track> (and caches it
- * offline). The artifact host will not serve .vtt files, so the artifact page never asks for one: it builds
- * the track from the cues the bundler put in content.json (attachCues), with no file, blob: or data: URL.
+ * Captions are drawn by FilmPlayer itself, on both pages, from the cues the bundler put in content.json
+ * (film.cues): a text overlay inside the player, so they stay on screen in its full-screen mode too (the
+ * native players of iOS, and some hosts' iframes, do not reliably draw a script-built text track). The
+ * same cues also go into a text track (attachCues) that is kept hidden, and only shown when the video
+ * itself is presented natively (picture in picture, or a full screen the browser opened on the video
+ * element), where the overlay cannot be seen. No captions file, blob: or data: URL is ever asked for on
+ * the artifact page (its host will not serve .vtt). Only a plain-site film with no cues in the bundle falls
+ * back to its .vtt in a <track>.
  */
 import type { ContentIndex } from './contract';
 import { isPlainSite } from './install';
@@ -32,7 +37,7 @@ export function setFilmStamps(v: boolean | null): void {
   stamped = v;
 }
 
-/** True where captions come from the bundle's cues rather than a <track> file: every page but the plain site. */
+/** True where a captions file must never be asked for (every page but the plain site): captions come only from the bundle's cues. */
 export function captionsFromCues(): boolean {
   return !keepStamps();
 }
@@ -94,6 +99,60 @@ export function attachCues(video: HTMLVideoElement, cues: readonly FilmCue[] | u
   } catch {
     return null;
   }
+}
+
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', nbsp: '\u00a0', lrm: '', rlm: '', quot: '"', apos: "'" };
+
+/** A cue's text as plain lines: WebVTT tags (<i>, <c.x>, <v Name>, timestamps) dropped, entities read. */
+export function cueText(text: string): string {
+  return text
+    .replace(/<[^>]*>/g, '')
+    .replace(/&(amp|lt|gt|nbsp|lrm|rlm|quot|apos);/g, (_, e: string) => ENTITIES[e])
+    .trim();
+}
+
+/**
+ * The caption to show at `t` seconds: the text of every cue with start <= t < end, one per line in the
+ * order listed; '' when none is. Cues come sorted from the bundler, but this does not rely on it.
+ */
+export function captionAt(cues: readonly FilmCue[] | undefined, t: number): string {
+  if (!cues || !Number.isFinite(t)) return '';
+  const out: string[] = [];
+  for (const [start, end, text] of cues) if (start <= t && t < end) out.push(cueText(text));
+  return out.filter(Boolean).join('\n');
+}
+
+/** Just enough of the Fullscreen API to decide; the real document and element fit it. */
+export interface FullscreenDoc {
+  fullscreenEnabled?: boolean;
+  webkitFullscreenEnabled?: boolean;
+}
+export interface FullscreenEl {
+  requestFullscreen?: unknown;
+  webkitRequestFullscreen?: unknown;
+}
+
+/**
+ * How the player goes full screen: 'element' where the Fullscreen API works on an ordinary element
+ * (desktop browsers, Android, iPad), so the whole player, captions and controls included, fills the screen;
+ * 'page' everywhere else (iPhone Safari has no element full screen, and an iframe without permission
+ * reports it disabled), where the player fills the page's viewport instead.
+ */
+export function fullscreenRoute(doc: FullscreenDoc | null | undefined, el: FullscreenEl | null | undefined): 'element' | 'page' {
+  try {
+    if (!doc || !el) return 'page';
+    if (doc.fullscreenEnabled === true && typeof el.requestFullscreen === 'function') return 'element';
+    if (doc.webkitFullscreenEnabled === true && typeof el.webkitRequestFullscreen === 'function') return 'element';
+  } catch {
+    /* a host that throws on the question: use the page */
+  }
+  return 'page';
+}
+
+/** "0:07", "1:05": a time in the film, for the position slider's spoken value. */
+export function clock(seconds: number): string {
+  const n = Math.max(0, Math.floor(Number.isFinite(seconds) ? seconds : 0));
+  return `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
 }
 
 const bare = (p: string) => p.split(/[?#]/, 1)[0];
