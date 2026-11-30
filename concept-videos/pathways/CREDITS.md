@@ -70,10 +70,10 @@ university logo or seal, flag or real person appears.
 | SLS 303 | Second Language Teaching | `course-sls-303` | done |
 | SLS 304 | Sociolinguistics of Multilingualism | `course-sls-304` | done |
 | SLS 311 | Second Language Testing | `course-sls-311` | done |
-| SLS 312 | Techniques in Second Language Teaching: Reading and Writing | `course-sls-312` | pending |
-| SLS 313 | Techniques in Second Language Teaching: Listening and Speaking | `course-sls-313` | pending |
-| SLS 318 | Digital Literacies, Media and Language Learning | `course-sls-318` | pending |
-| SLS 408 | Multilingual Education | `course-sls-408` | pending |
+| SLS 312 | Techniques in Second Language Teaching: Reading and Writing | `course-sls-312` | done |
+| SLS 313 | Techniques in Second Language Teaching: Listening and Speaking | `course-sls-313` | done |
+| SLS 318 | Digital Literacies, Media and Language Learning | `course-sls-318` | done |
+| SLS 408 | Multilingual Education | `course-sls-408` | done |
 | SLS 430 | Pidgin and Creole English in Hawaiʻi | `course-sls-430` | pending |
 | SLS 455 | Learning and Teaching World Languages | `course-sls-455` | pending |
 | SLS 460 | English Phonology | `course-sls-460` | pending |

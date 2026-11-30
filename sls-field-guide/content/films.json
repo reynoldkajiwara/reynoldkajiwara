@@ -361,5 +361,49 @@
     "src": "films/course-sls-311.mp4",
     "captions": "films/course-sls-311.vtt",
     "poster": "films/course-sls-311.jpg"
+  },
+  {
+    "id": "course-sls-312",
+    "kind": "course",
+    "ref": "sls-312",
+    "title": "SLS 312, Techniques in Second Language Teaching: Reading and Writing",
+    "seconds": 42,
+    "look": "cut-paper short",
+    "src": "films/course-sls-312.mp4",
+    "captions": "films/course-sls-312.vtt",
+    "poster": "films/course-sls-312.jpg"
+  },
+  {
+    "id": "course-sls-313",
+    "kind": "course",
+    "ref": "sls-313",
+    "title": "SLS 313, Techniques in Second Language Teaching: Listening and Speaking",
+    "seconds": 41,
+    "look": "cut-paper short",
+    "src": "films/course-sls-313.mp4",
+    "captions": "films/course-sls-313.vtt",
+    "poster": "films/course-sls-313.jpg"
+  },
+  {
+    "id": "course-sls-318",
+    "kind": "course",
+    "ref": "sls-318",
+    "title": "SLS 318, Digital Literacies, Media and Language Learning",
+    "seconds": 44,
+    "look": "cut-paper short",
+    "src": "films/course-sls-318.mp4",
+    "captions": "films/course-sls-318.vtt",
+    "poster": "films/course-sls-318.jpg"
+  },
+  {
+    "id": "course-sls-408",
+    "kind": "course",
+    "ref": "sls-408",
+    "title": "SLS 408, Multilingual Education",
+    "seconds": 41,
+    "look": "cut-paper short",
+    "src": "films/course-sls-408.mp4",
+    "captions": "films/course-sls-408.vtt",
+    "poster": "films/course-sls-408.jpg"
   }
 ]

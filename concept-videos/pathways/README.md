@@ -177,3 +177,20 @@ evidence and theory hold up a reading and the decision taken from it, and a ribb
 lesson). No English word appears in these four films except their titles; speech is abstract marks. In SLS 304 the two guests are
 drawn alike, so that the only difference between them is how they talk, and no language, accent or group is named or shown. No
 changes to `kit/` or `engine/`.
+
+
+### Course films, batch 4 (SLS 312, 313, 318, 408)
+
+Four more course films, each in its own world, none used before: a village post office through a day (SLS 312: letters opened
+and cards written at the counter, a wall of pigeonholes surveyed and a parcel re-wrapped to fit, one short letter studied under a
+magnifier beside a sack of easy postcards read for pleasure, and a writing room where a copy is stamped from a model, drafts pass
+back and forth, and a board shows how three kinds of letter are shaped), a desert canyon through a day (SLS 313: arcs crossing
+from the rim, a big drum remade to fit the student's hands, a voice that falls into grouped pebbles beside a thought bubble of
+context, and a rope bridge where the student's own bold pattern of speech is understood while a plain stencil is set aside), an
+undersea research station by a reef (SLS 318: media as signs, a course path and an app screen in the design lab, a collage of
+video, image and link tiles beside one printed page, and a submarine dock where the student picks a route and pushes aside a
+stop card) and a terraced orchard through a season (SLS 408: trees of many fruit colours, a packing shed with windows on a second
+and a foreign language context, a nursery where one young tree loses its first branch and another keeps both, and a cut-away of
+the hill where two branches share one root ball). Languages are colours and marks; no language, flag, country or group is named
+or shown. No English word appears in these four films except their titles and the end-title quote. No changes to `kit/` or
+`engine/`.

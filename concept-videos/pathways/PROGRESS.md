@@ -233,3 +233,56 @@ Nothing committed, pushed or deployed.
 - A helper used here, `<scratchpad>/chk3.sh <id>` (qa.mjs, freezedetect, size, loudness, faststart), is not in the repository;
   the same commands are easy to rerun by hand (see "Resume" at the top).
 - Remaining courses, in courses.json order: SLS 312, 313, 318, 408, 430, 455, 460, 475, 480, 485.
+
+# Progress: course films, batch 4 of 6 (SLS 312, SLS 313, SLS 318, SLS 408)
+
+Order: course-sls-312, course-sls-313, course-sls-318, course-sls-408. One film at a time, each finished (lines voiced and
+speech-checked first, stills checked and fixed before the full render, sheet and poster checked, `qa.mjs`, freezedetect
+`n=0.003:d=0.5`, loudness and faststart checked, files in `sls-field-guide/media/films/`, entry in `content/films.json`,
+`npm run validate` passing) before the next. One render process at a time.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-312 | done | 42.1 s | 7.83 MB | -14.2 LUFS; voice 17.4 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording ("self-chosen" was split in two by the check and joined again in `vo/words.json`); world: a village post office through a day (counter, sorting room of pigeonholes, reading room, writing room); ideas: intensive and extensive reading, product/process/genre approaches to writing (not named); fixed on stills: cameras raised and zoomed in so the cast is larger and the near layer shows, the pigeonhole wall lowered out of the caption band, the reading room re-laid (desk, lamp and armchair brought in from the frame edges; the colleague moved from under the desk to beside it), the mentor moved off the colleague in the writing room, the walking student stopped short of the frame edge, a window moved off the board; one full render |
+| course-sls-313 | done | 41.1 s | 7.71 MB | -14.1 LUFS; voice 16.5 dB over music (19.3 dB at first, so `MUSIC_GAIN = 2.2`); qa 0/0/0; freezedetect: none after the third render (the first stopped in the mixer: an `arc` sound event needs `d`; the second had 0.5 s still stretches just after the opening title and at the end of the bridge scene, fixed with birds and a tumbleweed on the rim, a drifting opening title and a bobbing bubble and lantern); speech check: "for teaching listening and speaking" was heard as "teaching, listening, and speaking" (a list of three), so the voice says "for the teaching of listening and speaking" (end title keeps the description's words); world: a desert canyon through a day (rim at sunrise, ranger hut, canyon floor at noon, rope bridge at sunset); ideas: teaching listening as a process, the intelligibility principle (oral corrective feedback and IRF skipped: SLS 303 used them); fixed on stills: canyon walls brought in so they show, pebble ledge raised off the student's head, sun moved out of the caption band, lantern and check moved in from the edge, the student's expression on "not to sound like a native speaker" changed from unsure to neutral; three full renders |
+| course-sls-318 | done | 44.3 s | 7.79 MB | -14.1 LUFS; voice 14.4 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording; world: an undersea research station by a reef (commons with portholes, design lab, observation dome, submarine dock); ideas: multiliteracies and digital literacies, learner agency (affordances and the digital divide skipped: used before); fixed on stills: signs flying from the tablet kept inside the frame and enlarged, the rings of speech bubbles in the lab enlarged; a caption chunk count fixed before the first still; one full render |
+| course-sls-408 | done | 41.4 s | 7.76 MB | -14.1 LUFS; voice 14.5 dB over music (10.0 dB at first with `MUSIC_GAIN = 2.0`, so 1.2 and re-mixed with `SKIP_VIDEO=1`); qa 0/0/0; freezedetect: only the end title's last 0.5 s (intended hold); speech check 0 mismatches, no rewording (the colon in s3 written as a "–" word, removed from `vo/words.json`); "(ESL/EFL)" not voiced, shown on the end title; world: a terraced orchard on a hillside through a season (terraces in spring, packing shed, nursery in summer, a cut-away of the hill at evening); ideas: weak and strong program goals (not named), interdependence and common underlying proficiency, with the ESL/EFL contexts concept for the two windows; fixed on stills: the cutting board moved out from behind the front tree, nursery trees enlarged and moved in from the frame edges, the root scene camera lowered so the crown, book and lamp leave the caption band; fixed after the render: the poster frame moved from 30.5 s (heads under the title panel) to 10.8 s; one full render |
+
+Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 312: deal, scissorIris (from a
+pigeonhole), crumple; 313: barnDoor, gust (sand colours), split; 318: cube, zoomThrough (the lab porthole), wave; 408: hinge,
+strips, horizontal blinds. Instruments are all VCSL ones already listed in CREDITS.md (312: strumstick, mbira, woodblock,
+xylophone, recorder, bowed vibraphone, glockenspiel; 313: marimba, frame drum, strumstick, triangle, woodblock, xylophone, recorder,
+bowed vibraphone; 318: harp, vibraphone, glockenspiel, marimba, woodblock, bowed vibraphone, hand chimes, xylophone; 408: marimba,
+strumstick, harp, shaker, woodblock, recorder, glockenspiel, bowed vibraphone; all with hand chimes and tubular bells for events
+and a harp run at the end). No English example words appear on screen in these four films (only their titles and the end-title
+quote).
+
+In `sls-field-guide`: `npm run validate` (0 errors, the 5 known content warnings), `npx tsc --noEmit`, `npm test` (15 files, 276
+tests) and `npm run build` pass. The browser suites (`npm run e2e`, `e2e:pwa`, `e2e:mutations`) were not run in this batch.
+Nothing committed, pushed or deployed.
+
+## For the next batch (batch 5 of 6; read this and the batch 1 to 3 notes first)
+
+- Worlds used by course films so far (do not repeat): a neighbourhood afternoon (130), a museum visit (150), a covered market hall
+  (170), an evening fair of machines (218), a bakery morning (250), a harbour town under a lighthouse (280), a weaver's studio
+  (301), a frozen lake and indoor rink in winter (302), a forest summer camp (303), a radio station on a hill (304), a weather
+  station on a high meadow (311), a village post office (312), a desert canyon (313), an undersea station and reef (318), a
+  terraced orchard (408). The 22 pathway films' worlds are listed in the batches above.
+- Concepts used by course films: grep the concept ids out of `films/course-sls-*/FACTS.md` (this batch added
+  intensive-and-extensive-reading, teaching-writing-approaches, teaching-listening, pronunciation-intelligibility-principle,
+  multiliteracies-digital-literacies, learner-agency, bilingual-education-models, linguistic-interdependence-cup,
+  teaching-contexts-esl-efl). SLS 430 neighbours SLS 130 (Pidgin); SLS 455 neighbours 303/312/313 (teaching).
+- A film under 40 s: lengthen the gaps (`GAP`) and the end hold a little (313 used 1.6 s before s1, 0.6 s between lines and a
+  2.6 s end) rather than adding words.
+- The speech check can hear a list where none is meant ("for teaching listening and speaking" as three items); check its
+  punctuation, not just its words, and reword the line if the meaning changes.
+- Sound events: `arc` needs `d` (as `wipe`, `whip`, `stream`, `grow` do); `dot` needs `i` and `n`.
+- Poster: the poster panel covers screen y 170 to 1030, so pick a poster time when the cast's heads are below about y 1100 (408's
+  first choice hid their heads). The poster can be redone without a re-render: `still.mjs ... --q poster=1` then the JPEG loop in
+  `build.sh`, and copy it to `sls-field-guide/media/films/`.
+- Camera framing used here: `y` about -190, `z` about 1.0 keeps a 0.86-scale cast in the lower half with the near layer showing;
+  keep anything above world y of about -1300 (at that camera) out of the caption band.
+- `MUSIC_GAIN` came out at 1.2 to 2.2 for 12 to 18 dB; score densities differ, so check the mixer's "difference" line every time.
+- A helper used here, `<scratchpad>/addcourse.sh <n> <seconds> "<title>"` (copies the four files and appends the films.json
+  entry), is not in the repository.
+- Remaining courses, in courses.json order: SLS 430, 455, 460, 475, 480, 485.
