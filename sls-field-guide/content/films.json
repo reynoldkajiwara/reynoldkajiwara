@@ -273,5 +273,49 @@
     "src": "films/course-sls-170.mp4",
     "captions": "films/course-sls-170.vtt",
     "poster": "films/course-sls-170.jpg"
+  },
+  {
+    "id": "course-sls-218",
+    "kind": "course",
+    "ref": "sls-218",
+    "title": "SLS 218, Introduction to Second Language Learning and Technology",
+    "seconds": 44,
+    "look": "cut-paper short",
+    "src": "films/course-sls-218.mp4",
+    "captions": "films/course-sls-218.vtt",
+    "poster": "films/course-sls-218.jpg"
+  },
+  {
+    "id": "course-sls-250",
+    "kind": "course",
+    "ref": "sls-250",
+    "title": "SLS 250, Topics in Learning and Using Second Languages",
+    "seconds": 43,
+    "look": "cut-paper short",
+    "src": "films/course-sls-250.mp4",
+    "captions": "films/course-sls-250.vtt",
+    "poster": "films/course-sls-250.jpg"
+  },
+  {
+    "id": "course-sls-280",
+    "kind": "course",
+    "ref": "sls-280",
+    "title": "SLS 280, Bilingualism: Cognition and Culture",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/course-sls-280.mp4",
+    "captions": "films/course-sls-280.vtt",
+    "poster": "films/course-sls-280.jpg"
+  },
+  {
+    "id": "course-sls-301",
+    "kind": "course",
+    "ref": "sls-301",
+    "title": "SLS 301, Basic Language Concepts",
+    "seconds": 42,
+    "look": "cut-paper short",
+    "src": "films/course-sls-301.mp4",
+    "captions": "films/course-sls-301.vtt",
+    "poster": "films/course-sls-301.jpg"
   }
 ]

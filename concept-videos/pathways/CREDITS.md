@@ -62,10 +62,10 @@ university logo or seal, flag or real person appears.
 | SLS 130 | Introduction to Pidgin in Hawaiʻi | `course-sls-130` | done |
 | SLS 150 | Learning Languages and Communicating Interculturally in a Global Multilingual World | `course-sls-150` | done |
 | SLS 170 | Language by the Numbers | `course-sls-170` | done |
-| SLS 218 | Introduction to Second Language Learning and Technology | `course-sls-218` | pending |
-| SLS 250 | Topics in Learning and Using Second Languages | `course-sls-250` | pending |
-| SLS 280 | Bilingualism: Cognition and Culture | `course-sls-280` | pending |
-| SLS 301 | Basic Language Concepts for Second Language Learning, Teaching, and Use | `course-sls-301` | pending |
+| SLS 218 | Introduction to Second Language Learning and Technology | `course-sls-218` | done |
+| SLS 250 | Topics in Learning and Using Second Languages | `course-sls-250` | done |
+| SLS 280 | Bilingualism: Cognition and Culture | `course-sls-280` | done |
+| SLS 301 | Basic Language Concepts for Second Language Learning, Teaching, and Use | `course-sls-301` | done |
 | SLS 302 | Second Language Learning | `course-sls-302` | pending |
 | SLS 303 | Second Language Teaching | `course-sls-303` | pending |
 | SLS 304 | Sociolinguistics of Multilingualism | `course-sls-304` | pending |

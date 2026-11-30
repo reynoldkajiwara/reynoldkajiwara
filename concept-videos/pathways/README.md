@@ -148,3 +148,16 @@ The rules for a course film's content differ from a pathway film's, because a co
 
 Stills for review: from the library root, `node core/render/still.mjs <film> <t> ... --size 1080x1920 --out <dir>` (the size
 flag matters: the default is landscape and squashes the frame).
+
+### Course films, batch 2 (SLS 218, 250, 280, 301)
+
+Four more course films, each in its own world, none used before: an evening fair of machines (SLS 218: a wheel of language
+technologies, a weighing stall for pros and cons, a project tent, a fortune-machine tutor and two screens as a tool), a bakery
+through one morning (SLS 250: learning, using and maintaining as shaping dough, selling across the counter and feeding a starter
+jar; a menu board whose heading card changes for each offering, carrying abstract marks only, because the entry names no theme),
+a harbour town under a lighthouse (SLS 280: a town of many kinds of mark, a fog of rumour cleared from a stack of evidence, a
+ferry conversation that switches mark at a joint) and a weaver's studio (SLS 301: four stations for sound, words, sentences and
+discourse; morpheme beads; a learner's cloth with a rule of its own; "goed" as a clue). SLS 250 is a topics course, so its film
+names no theme and introduces its ideas as "ideas linked to this course". The only English examples on screen (SLS 301) are the
+concept files' own. No changes to `kit/` or `engine/`.
+

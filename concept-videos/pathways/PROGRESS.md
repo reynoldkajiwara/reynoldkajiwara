@@ -135,10 +135,53 @@ Shared changes: none to `kit/` or `engine/`. The course films use only existing 
 - Stills: `node core/render/still.mjs <film> <t> ... --size 1080x1920 --out <dir>` (without `--size` the frame is landscape).
 - `dot` sound events need `i` and `n` fields (engine/mix.py); `bubble` takes an optional `n`.
 - In a non-interactive shell run `build.sh` with bash (`sh -c "time ..."` fails: `time` is not a command in sh).
-- Remaining courses, in courses.json order: SLS 218, 250, 280, 301, 302, 303, 304, 311, 312, 313, 318, 408, 430, 455, 460,
+- Remaining courses (as of batch 1), in courses.json order: SLS 218, 250, 280, 301, 302, 303, 304, 311, 312, 313, 318, 408, 430, 455, 460,
   475, 480, 485 (CREDITS.md keeps the done/pending table). SLS 430 (Pidgin and Creole English in Hawaiʻi) is a neighbour of
   SLS 130: give it a different world and different ideas.
 
 All three are finished. In `sls-field-guide`: `npm run validate` (0 errors, the 5 known warnings), `npx tsc --noEmit`, `npm test`
 (15 files, 276 tests), `npm run build`, `npm run e2e` (580 checks, 195 of them flow and film checks), `npm run e2e:pwa` (45) and
 `npm run e2e:mutations` (70) pass. Nothing committed, pushed or deployed.
+
+# Progress: course films, batch 2 of 6 (SLS 218, SLS 250, SLS 280, SLS 301)
+
+Order: course-sls-218, course-sls-250, course-sls-280, course-sls-301. One film at a time, each finished (stills checked and fixed
+before the full render, sheet checked, `qa.mjs`, freezedetect `n=0.003:d=0.5` and the speech check run, files in
+`sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before the next. At most two render
+processes ran at once (a film's full render alongside the next film's stills).
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-218 | done | 44.1 s | 7.7 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording; world: an evening fair of machines (gate and wheel of language technologies, weighing stall, project tent, fortune-machine booth, two screens across the fairground, two identical stalls, gates to the big ride); fixed on stills: the dusk sky bands moved so the indigo evening shows, the balance scaled up and lowered, the partner-class tablet and characters moved in from the frame edges, bubbles enlarged, the mentor and colleague at the gates stepped back so the student walks in front; poster moved from 16.5 s to 15.2 s; one full render |
+| course-sls-250 | done | 42.7 s | 7.7 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording; world: a bakery through one morning (front room at dawn, menu board, long table, inside the oven, bench, a family kitchen at home); a topics course, so no theme or topic is named or implied (heading and topic cards carry abstract marks) and the ideas are "ideas linked to this course"; fixed on stills: the dough moved out from behind the bakers, characters moved in from the frame edges, the good/bad sorter brought in earlier, the oven racks lowered and its loaves and dial icons enlarged, bubbles enlarged; one full render |
+| course-sls-280 | done | 48.3 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check 0 mismatches; the first h1 ("both as a feature of whole societies, and as a characteristic of individual speakers") ran the film to 49.9 s, so it was shortened to "as a feature of whole societies, and of individual speakers" and re-voiced; world: a harbour town under a lighthouse (the town on its hill, the newsstand in fog, the fish market, the ferry, the lamp room); fixed on stills: the wide camera raised so the quay shows, the lighthouse and the evidence stack brought into frame, bar cards with a fish and a house icon added for the two settings, the headline moved in from the edge; fixed after the first render: the fog drifted over the people at the newsstand (now drawn behind them), and the voice sat only 9.1 dB over the dense harp score, so `MUSIC_GAIN = 1.0` in `score.py` (12.1 dB after, re-mixed with `SKIP_VIDEO=1`); two full renders |
+| course-sls-301 | done | 41.6 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none after the second render (the first had one 0.53 s still stretch at 16.8 s, the bead board after the tiles change; fixed with a wider camera move and a bobbing bead); speech check 0 mismatches, no rewording; world: a weaver's studio (four stations for sound, words, sentences and discourse; the worktable; the bead board; the loom; the pinboard); the only English words on screen are the concept files' own examples (un-help-ful; teach, -er, teacher, -es; walked, played, goed), never voiced, and none shares a word with a caption; fixed on stills: the bead board given a dark felt so it reads against the wall, the bead pieces enlarged and re-centred; two full renders; films.json title shortened to "SLS 301, Basic Language Concepts" (the full title is 12 words; the film shows it in full) |
+
+Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 218: clockWipe (from the wheel's
+hub), barnDoor, curtain, tiles, slide, fold; 250: flurry (as a cloud of flour), zoomThrough (the oven window), strips, cube,
+scissorIris (the starter jar); 280: wave, blinds, peel (right corner), zoomThrough (the lamp-room window); 301: roll, tiles,
+shapeIris (a bead shape), flip. Instruments are all VCSL ones already listed in CREDITS.md (218: glockenspiel, marimba, triangle,
+vibraphone, harpsichord; 250: mbira, marimba, woodblock, vibraphone, harp; 280: harp, marimba, hand chimes, frame drum; 301:
+xylophone, strumstick, marimba, shaker, recorder).
+
+In `sls-field-guide`: `npm run validate` (0 errors, the 5 known warnings), `npx tsc --noEmit`, `npm test` (15 files, 276 tests)
+and `npm run build` pass. The browser suites (`npm run e2e`, `e2e:pwa`, `e2e:mutations`) were not run in this batch. Nothing
+committed, pushed or deployed.
+
+## For the next batch (batch 3 of 6; read this and batch 1's notes first)
+
+- Worlds used by course films so far (do not repeat): a neighbourhood afternoon (130), a museum visit (150), a covered market hall
+  (170), an evening fair of machines (218), a bakery morning (250), a harbour town under a lighthouse (280), a weaver's studio
+  (301). The 22 pathway films' worlds are listed in the batches above.
+- A long line can be split across two scenes with a scene change on a word (`wt(id, i)`), as 218 (t4) and 250 (b3) do.
+- A film over 50 s: shorten the longest line (paraphrase recorded in FACTS.md) rather than speeding the voice, then delete its
+  `.wav` and re-voice. Keep every line at speed 1.08.
+- `engine/mix.py` prints "voice RMS ..., difference N dB" after mixing; below about 10 dB, lower the music with `MUSIC_GAIN` in
+  the film's `score.py` and re-mix with `SKIP_VIDEO=1` (no re-render).
+- Topics courses (SLS 480 is the next): name no theme, describe what the entry says about offerings, and introduce concepts as
+  "ideas linked to this course" (see `films/course-sls-250/FACTS.md`).
+- English example words on screen must come from a concept file and must not share a word with the caption showing (qa.mjs counts
+  label echoes); see `films/course-sls-301/FACTS.md`.
+- `qa.mjs` needs `LIB` and `PLAYWRIGHT_CHROME` in the environment (run it from the library root as in "Resume").
+- Remaining courses, in courses.json order: SLS 302, 303, 304, 311, 312, 313, 318, 408, 430, 455, 460, 475, 480, 485.
+
