@@ -286,3 +286,54 @@ Nothing committed, pushed or deployed.
 - A helper used here, `<scratchpad>/addcourse.sh <n> <seconds> "<title>"` (copies the four files and appends the films.json
   entry), is not in the repository.
 - Remaining courses, in courses.json order: SLS 430, 455, 460, 475, 480, 485.
+
+# Progress: course films, batch 5 of 6 (SLS 430, SLS 455, SLS 460)
+
+Order: course-sls-430, course-sls-455, course-sls-460. One film at a time, each finished (lines voiced and speech-checked first,
+stills checked and fixed before the full render, sheet and poster checked, `qa.mjs`, freezedetect `n=0.003:d=0.5`, loudness and
+faststart checked, files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before the
+next. One render process at a time; one full render per film.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-430 | done | 41.9 s | 7.84 MB | -14.1 LUFS; voice 14.0 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording ("pidgin" heard correctly); world: an island bus route through a day (roadside shelter, inside the bus, a library stop with a timetable board, a school stop); ideas: describing the rules speakers follow (`descriptive-vs-prescriptive-grammar`), the home language as something to build on (`pidgin-in-hawaii-schools`, `difference-not-deficit`); the only Pidgin on screen is that concept file's example, verbatim, as four data cards; fixed on stills: the bus moved in so it is not cut off and its sign enlarged, window bubbles, neighbours' bubbles and the school bubbles enlarged, the plank moved to sit between the two stacked bubbles, the background bus brought into frame; one full render |
+| course-sls-455 | done | 48.2 s | 7.73 MB | -14.0 LUFS; voice 15.4 dB over music (20.1 dB at first with `MUSIC_GAIN = 1.4`, so 2.4 and re-mixed with `SKIP_VIDEO=1`); qa 0/0/0; freezedetect: none; speech check: "under way" written as "underway" (text changed to match, same sound, not re-voiced); "technology-intensive" and "task-based" split by the check and joined in `vo/words.json`; world: a hot-air balloon meet on a plain (dawn launch field, five topic balloons, a tethered basket, an afternoon flight, the evening glow); ideas: task-based teaching, formative and summative assessment, online and blended courses built for talk; fixed on stills: the basket front lowered (it hid the crew up to their heads), the altimeter moved off the balloon's path, a stray flight trail removed, the tangled bubble enlarged; poster moved from 10.5 s (a glow behind the mentor) to 5.6 s without a re-render; one full render |
+| course-sls-460 | done | 40.4 s | 7.81 MB | -14.1 LUFS; voice 15.7 dB over music (12.5 dB at first with 1.6, so 1.1); qa 0/0/0; freezedetect: none; speech check 0 mismatches ("mix-ups" joined in `vo/words.json`); about 37 s with the usual gaps, so the gaps were lengthened (1.7 s before s1, 0.85 s between, 2.8 s end hold) as the batch 4 note says; world: a bell tower over a town square through a day (square, ringing room, a pair of hand bells, rope room, dusk square); ideas: phonemes (light/right), functional load (light · right, collect · correct, thigh · thy), stress, rhythm and pitch (REcord/reCORD), all words from the concept files and never voiced; fixed on stills: the colleague brought in from the frame edge, the rope-room beam lowered out of the caption band, blank filler cards removed, the tangled bubble moved off a word card, a purple sky band showing between the dusk houses replaced; one full render |
+
+Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 430: horizontal slide, torn wipe
+(`kit/camera.js`), fold; 455: vertical slide up, iris (`kit/camera.js`) from a balloon, clock wipe round the altimeter, vertical
+blinds; 460: zoomThrough into the belfry, cube, barnDoor, roll. Instruments are all VCSL ones already listed in CREDITS.md (430:
+marimba, strumstick, harp, shaker, woodblock, recorder, glockenspiel, bowed vibraphone, as copied from 408's score; 455:
+harpsichord, xylophone, marimba, triangle, glockenspiel, woodblock, frame drum, bowed and hard vibraphone, nepal bells; 460: tubular
+bells for the tower, harp, marimba, recorder, glockenspiel, bowed vibraphone, vibraphone; all with hand chimes and a harp run at the
+end).
+
+In `sls-field-guide`: `npm run validate` (0 errors, the 5 known content warnings), `npx tsc --noEmit`, `npm test` (15 files, 276
+tests) and `npm run build` pass. The browser suites (`npm run e2e`, `e2e:pwa`, `e2e:mutations`) were not run in this batch.
+Nothing committed, pushed or deployed.
+
+## For the next batch (batch 6 of 6: SLS 475, 480, 485; read this and the batch 1 to 4 notes first)
+
+- Worlds used by course films so far (do not repeat): a neighbourhood afternoon (130), a museum visit (150), a covered market hall
+  (170), an evening fair of machines (218), a bakery morning (250), a harbour town under a lighthouse (280), a weaver's studio
+  (301), a frozen lake and indoor rink in winter (302), a forest summer camp (303), a radio station on a hill (304), a weather
+  station on a high meadow (311), a village post office (312), a desert canyon (313), an undersea station and reef (318), a
+  terraced orchard (408), an island bus route (430), a hot-air balloon meet on a plain (455), a bell tower over a town square
+  (460). The 22 pathway films' worlds are listed in the batches above (the ux film has a station hall, the government film a
+  railway).
+- Concepts used by course films: grep "concept `" out of `films/course-sls-*/FACTS.md`. This batch added
+  descriptive-vs-prescriptive-grammar, pidgin-in-hawaii-schools, difference-not-deficit, task-based-language-teaching,
+  formative-vs-summative-assessment, online-blended-language-teaching, phonemes-and-allophones, functional-load,
+  stress-rhythm-and-intonation.
+- SLS 480 is a topics course: name no theme, introduce concepts as "ideas linked to this course" (see `films/course-sls-250/FACTS.md`).
+  SLS 475 (practicum) and 485 (professionalism) are neighbours of each other and of the pathway films about careers; give each its
+  own world.
+- Hyphenated words ("technology-intensive", "mix-ups") are split in two by the speech check; join the halves in `vo/words.json`
+  before writing `CAP` (a small Python loop that appends any word starting with "-" to the one before does it).
+- The speech check may write a two-word phrase as one ("under way" as "underway"); if the sound is the same, change the line's
+  text to match rather than re-voicing.
+- Short lines: SLS 460 came out at about 37 s; 1.7 s before s1, 0.85 s gaps and a 2.8 s end hold brought it to 40.4 s.
+- `MUSIC_GAIN` this batch: 1.2 (430, copied score), 2.4 (455), 1.1 (460, a busier score). Always read the mixer's "difference" line.
+- A soft glow drawn behind a character reads as a yellow blob on a poster; pick a poster time when no such glow is up.
+- Unknown sound-event types (460's `bell`) are ignored by `engine/mix.py`, so a film's `score.py` can use them to place notes.
+- Remaining courses, in courses.json order: SLS 475, 480, 485.

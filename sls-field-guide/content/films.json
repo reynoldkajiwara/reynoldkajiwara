@@ -405,5 +405,38 @@
     "src": "films/course-sls-408.mp4",
     "captions": "films/course-sls-408.vtt",
     "poster": "films/course-sls-408.jpg"
+  },
+  {
+    "id": "course-sls-430",
+    "kind": "course",
+    "ref": "sls-430",
+    "title": "SLS 430, Pidgin and Creole English in Hawaiʻi",
+    "seconds": 42,
+    "look": "cut-paper short",
+    "src": "films/course-sls-430.mp4",
+    "captions": "films/course-sls-430.vtt",
+    "poster": "films/course-sls-430.jpg"
+  },
+  {
+    "id": "course-sls-455",
+    "kind": "course",
+    "ref": "sls-455",
+    "title": "SLS 455, Learning and Teaching World Languages",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/course-sls-455.mp4",
+    "captions": "films/course-sls-455.vtt",
+    "poster": "films/course-sls-455.jpg"
+  },
+  {
+    "id": "course-sls-460",
+    "kind": "course",
+    "ref": "sls-460",
+    "title": "SLS 460, English Phonology",
+    "seconds": 40,
+    "look": "cut-paper short",
+    "src": "films/course-sls-460.mp4",
+    "captions": "films/course-sls-460.vtt",
+    "poster": "films/course-sls-460.jpg"
   }
 ]
