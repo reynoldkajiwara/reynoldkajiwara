@@ -317,5 +317,49 @@
     "src": "films/course-sls-301.mp4",
     "captions": "films/course-sls-301.vtt",
     "poster": "films/course-sls-301.jpg"
+  },
+  {
+    "id": "course-sls-302",
+    "kind": "course",
+    "ref": "sls-302",
+    "title": "SLS 302, Second Language Learning",
+    "seconds": 41,
+    "look": "cut-paper short",
+    "src": "films/course-sls-302.mp4",
+    "captions": "films/course-sls-302.vtt",
+    "poster": "films/course-sls-302.jpg"
+  },
+  {
+    "id": "course-sls-303",
+    "kind": "course",
+    "ref": "sls-303",
+    "title": "SLS 303, Second Language Teaching",
+    "seconds": 46,
+    "look": "cut-paper short",
+    "src": "films/course-sls-303.mp4",
+    "captions": "films/course-sls-303.vtt",
+    "poster": "films/course-sls-303.jpg"
+  },
+  {
+    "id": "course-sls-304",
+    "kind": "course",
+    "ref": "sls-304",
+    "title": "SLS 304, Sociolinguistics of Multilingualism",
+    "seconds": 45,
+    "look": "cut-paper short",
+    "src": "films/course-sls-304.mp4",
+    "captions": "films/course-sls-304.vtt",
+    "poster": "films/course-sls-304.jpg"
+  },
+  {
+    "id": "course-sls-311",
+    "kind": "course",
+    "ref": "sls-311",
+    "title": "SLS 311, Second Language Testing",
+    "seconds": 42,
+    "look": "cut-paper short",
+    "src": "films/course-sls-311.mp4",
+    "captions": "films/course-sls-311.vtt",
+    "poster": "films/course-sls-311.jpg"
   }
 ]

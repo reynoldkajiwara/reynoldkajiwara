@@ -66,10 +66,10 @@ university logo or seal, flag or real person appears.
 | SLS 250 | Topics in Learning and Using Second Languages | `course-sls-250` | done |
 | SLS 280 | Bilingualism: Cognition and Culture | `course-sls-280` | done |
 | SLS 301 | Basic Language Concepts for Second Language Learning, Teaching, and Use | `course-sls-301` | done |
-| SLS 302 | Second Language Learning | `course-sls-302` | pending |
-| SLS 303 | Second Language Teaching | `course-sls-303` | pending |
-| SLS 304 | Sociolinguistics of Multilingualism | `course-sls-304` | pending |
-| SLS 311 | Second Language Testing | `course-sls-311` | pending |
+| SLS 302 | Second Language Learning | `course-sls-302` | done |
+| SLS 303 | Second Language Teaching | `course-sls-303` | done |
+| SLS 304 | Sociolinguistics of Multilingualism | `course-sls-304` | done |
+| SLS 311 | Second Language Testing | `course-sls-311` | done |
 | SLS 312 | Techniques in Second Language Teaching: Reading and Writing | `course-sls-312` | pending |
 | SLS 313 | Techniques in Second Language Teaching: Listening and Speaking | `course-sls-313` | pending |
 | SLS 318 | Digital Literacies, Media and Language Learning | `course-sls-318` | pending |
