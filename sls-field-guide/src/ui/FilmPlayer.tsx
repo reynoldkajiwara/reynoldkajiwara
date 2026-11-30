@@ -1,7 +1,7 @@
 import { signal } from '@preact/signals';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import '../styles/ui-film.css';
-import { filmLength } from '../lib/films';
+import { attachCues, captionsFromCues, filmLength } from '../lib/films';
 import type { Film } from '../lib/types';
 import { Icon } from './Icon';
 
@@ -45,6 +45,9 @@ export function FilmPlayer({ film, class: cls }: FilmPlayerProps) {
   const captionsRef = useRef(captions);
   captionsRef.current = captions;
   const length = filmLength(film.seconds);
+  /** The artifact page builds its captions track from the bundle's cues instead of a <track> file. */
+  const [fromCues] = useState(captionsFromCues);
+  const cuesAdded = useRef(false);
 
   useEffect(() => {
     setCanFull(fullscreenAvailable());
@@ -83,6 +86,10 @@ export function FilmPlayer({ film, class: cls }: FilmPlayerProps) {
     if (!started) return;
     const v = video.current;
     if (!v) return;
+    if (fromCues && !cuesAdded.current) {
+      cuesAdded.current = true;
+      attachCues(v, film.cues);
+    }
     applyCaptions(captionsRef.current);
     const onChange = () => {
       const t = Array.from(v.textTracks).find((x) => x.kind === 'captions');
@@ -171,7 +178,7 @@ export function FilmPlayer({ film, class: cls }: FilmPlayerProps) {
               keepMuted.value = (e.currentTarget as HTMLVideoElement).muted;
             }}
           >
-            {started ? <track kind="captions" srclang="en" label="English" src={film.captions} default /> : null}
+            {started && !fromCues ? <track kind="captions" srclang="en" label="English" src={film.captions} default /> : null}
           </video>
         ) : null}
 

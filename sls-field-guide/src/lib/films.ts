@@ -10,10 +10,14 @@
  * artifact page asks for the bare path instead (films/<id>.mp4): the artifact host serves supporting files
  * by path, and the page must not depend on how it treats a query string. The switch is the plain site's
  * marker, <meta name="ao-standalone"> (see isPlainSite in lib/install.ts).
+ *
+ * Captions follow the same switch. The plain site loads films/<id>.vtt in a <track> (and caches it
+ * offline). The artifact host will not serve .vtt files, so the artifact page never asks for one: it builds
+ * the track from the cues the bundler put in content.json (attachCues), with no file, blob: or data: URL.
  */
 import type { ContentIndex } from './contract';
 import { isPlainSite } from './install';
-import type { Film, FilmKind } from './types';
+import type { Film, FilmCue, FilmKind } from './types';
 
 let stamped: boolean | null = null;
 
@@ -26,6 +30,70 @@ function keepStamps(): boolean {
 /** For tests: force the answer (null goes back to detecting). */
 export function setFilmStamps(v: boolean | null): void {
   stamped = v;
+}
+
+/** True where captions come from the bundle's cues rather than a <track> file: every page but the plain site. */
+export function captionsFromCues(): boolean {
+  return !keepStamps();
+}
+
+type CueLike = TextTrackCue & {
+  vertical?: string; line?: number | 'auto'; lineAlign?: string; snapToLines?: boolean;
+  position?: number | 'auto'; positionAlign?: string; size?: number; align?: string;
+};
+
+const pct = (v: string) => (/^\d+(?:\.\d+)?%$/.test(v) ? Number(v.slice(0, -1)) : null);
+
+/** Apply WebVTT cue settings ("line:90% position:50%,center align:start" ...). A value the browser refuses is skipped. */
+export function applyCueSettings(cue: CueLike, settings: string): void {
+  for (const pair of settings.trim().split(/\s+/)) {
+    const [name, value = ''] = pair.split(':', 2);
+    const [v, how] = value.split(',', 2);
+    try {
+      if (name === 'vertical' && (v === 'rl' || v === 'lr')) cue.vertical = v;
+      else if (name === 'line') {
+        const p = pct(v);
+        if (p !== null) { cue.snapToLines = false; cue.line = p; }
+        else if (/^-?\d+$/.test(v)) { cue.snapToLines = true; cue.line = Number(v); }
+        if (how) cue.lineAlign = how;
+      } else if (name === 'position') {
+        const p = pct(v);
+        if (p !== null) cue.position = p;
+        if (how) cue.positionAlign = how;
+      } else if (name === 'size') {
+        const p = pct(v);
+        if (p !== null) cue.size = p;
+      } else if (name === 'align' && v) cue.align = v;
+    } catch {
+      /* this browser does not take that setting */
+    }
+  }
+}
+
+/**
+ * Add an English captions track built from `cues` to the video, with no file to fetch. Returns the track,
+ * or null when there are no cues or the browser has no addTextTrack or VTTCue (the film then plays
+ * without captions). The track starts hidden; the player shows it.
+ */
+export function attachCues(video: HTMLVideoElement, cues: readonly FilmCue[] | undefined): TextTrack | null {
+  if (!cues || !cues.length) return null;
+  try {
+    const Cue = (globalThis as { VTTCue?: new (start: number, end: number, text: string) => CueLike }).VTTCue;
+    if (typeof video.addTextTrack !== 'function' || typeof Cue !== 'function') return null;
+    const track = video.addTextTrack('captions', 'English', 'en');
+    for (const [start, end, text, settings] of cues) {
+      try {
+        const cue = new Cue(start, end, text);
+        if (settings) applyCueSettings(cue, settings);
+        track.addCue(cue);
+      } catch {
+        /* one bad cue does not cost the rest */
+      }
+    }
+    return track;
+  } catch {
+    return null;
+  }
 }
 
 const bare = (p: string) => p.split(/[?#]/, 1)[0];
