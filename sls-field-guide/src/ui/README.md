@@ -1233,7 +1233,7 @@ export interface FilmPlayerProps {
 ```
 
 ```tsx
-const film = filmFor(ix, 'pathway', p.id);   // undefined on the artifact page, or when there is none
+const film = filmFor(ix, 'pathway', p.id);   // undefined when there is none; shown on both pages
 {film ? <FilmPlayer film={film} /> : null}
 ```
 
@@ -1242,7 +1242,9 @@ Nothing loads before the press (`preload="none"`, no `src`); the press loads and
 (`playsinline`) with the native controls and an English captions track on by default. Under it: title,
 length, a Captions toggle (`aria-pressed`) and "Watch full screen" where the Fullscreen API exists. It pauses
 when the page is left or the tab is hidden. Missing file or unsupported: "This film did not load." with Try
-again. Offline: "This film needs a connection." Never autoplays; the mute choice lasts while the app is open.
+again. Offline: "This film needs a connection." A poster that does not load shows the title instead. The same
+holds on the artifact page, where the film files are supporting files beside the page and the host may
+block media. Never autoplays; the mute choice lasts while the app is open.
 The frame is at most `--film-max-h` tall (default `50vh`); set that on a wrapper to change it. Styles in
 `ui-film.css`, imported by the component.
 

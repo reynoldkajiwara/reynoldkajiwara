@@ -28,7 +28,8 @@
  *
  * Always (unless --no-films): the film checks in ./films.cjs, against a copy of dist with the fixture films
  * from tests/fixtures/films put in (the player, captions, pausing, the error and offline-free states, the
- * hub and Today, layout at five sizes, and no film UI in the artifact page).
+ * hub and Today, layout at five sizes, and the same films on the artifact page, including missing and
+ * blocked film files).
  *
  * Prints a compact summary and exits 1 on any failure.
  */

@@ -1,36 +1,56 @@
 /**
  * Explainer films: which one belongs to a pathway or concept, and how to talk about its length.
  *
- * Films are shown on the plain site only. Their files are published in films/ beside dist/index.html;
- * the claude.ai artifact page (dist/page.html) is published without them, so there every film UI is
- * hidden. The switch is the same marker the Home Screen app uses (<meta name="ao-standalone">).
+ * Films are shown on both pages. Their files are published in films/ beside dist/index.html (the plain
+ * site) and, as supporting files at the same relative paths, beside the claude.ai artifact page
+ * (dist/page.html). Where a film file is missing or blocked, FilmPlayer shows its poster placeholder or
+ * "This film did not load." and the page reads complete without it.
+ *
+ * Paths in content.json carry "?v=<hash>" so the plain site's host can cache films for a year. The
+ * artifact page asks for the bare path instead (films/<id>.mp4): the artifact host serves supporting files
+ * by path, and the page must not depend on how it treats a query string. The switch is the plain site's
+ * marker, <meta name="ao-standalone"> (see isPlainSite in lib/install.ts).
  */
 import type { ContentIndex } from './contract';
 import { isPlainSite } from './install';
 import type { Film, FilmKind } from './types';
 
-let shown: boolean | null = null;
+let stamped: boolean | null = null;
 
-/** True where films can play: the plain site. Read once; the answer cannot change while the page is open. */
-export function filmsShown(): boolean {
-  if (shown === null) shown = isPlainSite();
-  return shown;
+/** True where film URLs keep their ?v= stamp: the plain site. Read once; it cannot change while the page is open. */
+function keepStamps(): boolean {
+  if (stamped === null) stamped = isPlainSite();
+  return stamped;
 }
 
 /** For tests: force the answer (null goes back to detecting). */
-export function setFilmsShown(v: boolean | null): void {
-  shown = v;
+export function setFilmStamps(v: boolean | null): void {
+  stamped = v;
 }
 
-/** The film for a pathway or concept, or undefined when there is none or films are not shown here. */
+const bare = (p: string) => p.split(/[?#]/, 1)[0];
+const unstamped = new WeakMap<Film, Film>();
+
+/** The film as this page should load it: as bundled on the plain site, with bare paths elsewhere. */
+function forHere(f: Film | undefined): Film | undefined {
+  if (!f || keepStamps()) return f;
+  let out = unstamped.get(f);
+  if (!out) {
+    out = { ...f, src: bare(f.src), captions: bare(f.captions), poster: bare(f.poster) };
+    unstamped.set(f, out);
+  }
+  return out;
+}
+
+/** The film for a pathway or concept, or undefined when there is none. */
 export function filmFor(ix: ContentIndex | null | undefined, kind: FilmKind, ref: string | undefined): Film | undefined {
-  if (!ix || !ref || !filmsShown()) return undefined;
-  return ix.filmsByRef?.[kind]?.[ref]?.[0];
+  if (!ix || !ref) return undefined;
+  return forHere(ix.filmsByRef?.[kind]?.[ref]?.[0]);
 }
 
-/** Pathways that have a film, in the bundle's order. Empty where films are not shown. */
+/** Pathways that have a film, in the bundle's order. */
 export function pathwaysWithFilms(ix: ContentIndex | null | undefined): string[] {
-  if (!ix || !filmsShown()) return [];
+  if (!ix) return [];
   return ix.pathways.filter((p) => ix.filmsByRef?.pathway?.[p.id]?.length).map((p) => p.id);
 }
 
