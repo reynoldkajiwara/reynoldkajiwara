@@ -1227,7 +1227,7 @@ from a click, and hide the control when `can.value.ai` is false.
 
 ```ts
 export interface FilmPlayerProps {
-  film: Film;        // from filmFor(ix, 'pathway' | 'concept', id) in lib/films.ts
+  film: Film;        // from filmFor(ix, 'pathway' | 'concept' | 'course', id) in lib/films.ts (a course id is its slug, 'sls-302')
   class?: string;
 }
 ```

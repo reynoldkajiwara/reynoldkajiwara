@@ -240,5 +240,38 @@
     "src": "films/graduate-school-research.mp4",
     "captions": "films/graduate-school-research.vtt",
     "poster": "films/graduate-school-research.jpg"
+  },
+  {
+    "id": "course-sls-130",
+    "kind": "course",
+    "ref": "sls-130",
+    "title": "SLS 130, Introduction to Pidgin in Hawaiʻi",
+    "seconds": 45,
+    "look": "cut-paper short",
+    "src": "films/course-sls-130.mp4",
+    "captions": "films/course-sls-130.vtt",
+    "poster": "films/course-sls-130.jpg"
+  },
+  {
+    "id": "course-sls-150",
+    "kind": "course",
+    "ref": "sls-150",
+    "title": "SLS 150, Learning Languages and Communicating Interculturally",
+    "seconds": 42,
+    "look": "cut-paper short",
+    "src": "films/course-sls-150.mp4",
+    "captions": "films/course-sls-150.vtt",
+    "poster": "films/course-sls-150.jpg"
+  },
+  {
+    "id": "course-sls-170",
+    "kind": "course",
+    "ref": "sls-170",
+    "title": "SLS 170, Language by the Numbers",
+    "seconds": 46,
+    "look": "cut-paper short",
+    "src": "films/course-sls-170.mp4",
+    "captions": "films/course-sls-170.vtt",
+    "poster": "films/course-sls-170.jpg"
   }
 ]

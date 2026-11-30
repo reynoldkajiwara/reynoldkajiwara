@@ -6,6 +6,7 @@ small original cast, camera moves and designed scene changes, and is drawn entir
 | Path | What it is |
 |---|---|
 | `out/<id>.mp4` | the films, named by pathway id: `teach-abroad-programs`, `language-assessment`, `adult-esl-us`, `k12-multilingual-learners`, `hawaiian-immersion`, `language-revitalization-documentation`, `efl-career-abroad`, `k12-world-languages`, `corporate-training`, `curriculum-materials-publishing`, `language-learning-technology`, `translation-localization`, `nlp-ai-language-data`, `ux-research-content-design`, `language-program-administration`, `interpreting`, `international-education`, `academic-advising-student-affairs`, `government-language-work`, `immigrant-services-language-access`, `speech-language-pathology`, `graduate-school-research` (all 22 pathways now have a film) |
+| `out/course-sls-<n>.mp4` | course films (from November 2026), one per course in `sls-field-guide/content/courses.json`, named `course-<course id>`; see "Course films" below and PROGRESS.md for which are done |
 | `out/vtt/<id>.vtt`, `out/srt/<id>.srt` | captions (also burned into the picture as kinetic captions) |
 | `out/posters/<id>.jpg` | poster for the video player (1080 x 1920 JPEG, under 200 KB) |
 | `out/sheets/`, `out/stills/` | 12-frame contact sheets and full-size stills |
@@ -123,3 +124,27 @@ through one long day (finds in a grid, a trench of layers, a stone arch of doors
 drawn as people taking part, speech is abstract marks only, and no flag or emblem of any real country or agency appears (the
 hospitals carry a plain heart). New scene changes in `kit/paper.js` (appended; no earlier film uses them): `flurry` (a snow
 squall thickens and thins) and `gust` (a gust of paper leaves).
+
+## Course films (from batch 1 of 6)
+
+The app's 21 courses (`sls-field-guide/content/courses.json`) get a film each, in six batches, made with the same kit, engine
+and `build.sh` as the pathway films. A course's id is the slug of its code, as in its route (`#course-sls-130`): `SLS 130` is
+`sls-130`, so its film id, folder and files are `course-sls-130` (`films/course-sls-130/`, `out/course-sls-130.mp4`), and its
+`content/films.json` entry has `"kind": "course"`, `"ref": "sls-130"`, `"look": "cut-paper short"`. The app shows a course film
+on the course page, placed as on a pathway page, with a "Film, 45 seconds" marker on its row in the course list.
+
+The rules for a course film's content differ from a pathway film's, because a course entry is short:
+
+- State only what the entry says (`code`, `title`, `about`) and, for ideas, what the concepts it links to say. Never state
+  instructors, terms or schedules, prerequisites, credits, focus designations, grading or workload (the entries hold none).
+- Build the film around what the course is about: say the code, then two or three ideas from its linked concepts, shown
+  concretely. "One idea you would explore", never a promise ("you will master").
+- The end title gives the code and title, a line from the description, and "To see when SLS <n> is offered, check the current
+  catalog or ask the department." The note sits on an opaque panel that drops in with the note already written, so it reads
+  from its first frame, and the title strips keep a slight drift so the last seconds are not a frozen hold.
+- `FACTS.md` maps every narrated and on-screen claim to the entry field or concept file it comes from, and records paraphrase.
+- Hawaiian words keep their ʻokina and kahakō on screen; Pidgin is shown with respect as a language, never as dialogue for the
+  voice (see `films/course-sls-130/FACTS.md`).
+
+Stills for review: from the library root, `node core/render/still.mjs <film> <t> ... --size 1080x1920 --out <dir>` (the size
+flag matters: the default is landscape and squashes the frame).

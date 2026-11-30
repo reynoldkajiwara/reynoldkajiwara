@@ -134,8 +134,8 @@ the browser ever reports two viewport segments, that gap is laid over the fold.
 
 ## Add a film
 
-Short vertical explainer films can sit on a pathway page (and on a concept page). A page reads complete
-without its film, and a pathway or concept without one shows nothing. For each film:
+Short vertical explainer films can sit on a pathway page, a course page (and on a concept page). A page
+reads complete without its film, and a pathway, course or concept without one shows nothing. For each film:
 
 1. Put three files in `media/films/`, named after the film's id (use the pathway's id, for example
    `teach-abroad-programs`): `<id>.mp4` (1080 x 1920, H.264 + AAC, 35 to 50 seconds, under 8 MB; the
@@ -151,11 +151,14 @@ without its film, and a pathway or concept without one shows nothing. For each f
          "src": "films/teach-abroad-programs.mp4", "captions": "films/teach-abroad-programs.vtt",
          "poster": "films/teach-abroad-programs.jpg" }
 
-   `kind` is `pathway` or `concept`, and `ref` is that pathway's or concept's id. `seconds` is the real
-   running time, `title` follows the house style (no em dashes, correct Hawaiian spelling).
-3. Run `npm run validate`, then `npm run build`. The film appears near the top of `#path-<ref>`, in
+   `kind` is `pathway`, `concept` or `course`, and `ref` is that pathway's or concept's id, or the
+   course's id: the slug of its code, as in its route (`SLS 302` is `sls-302`; a course film's own id is
+   `course-sls-302`). `seconds` is the real running time, `title` follows the house style (no em dashes,
+   correct Hawaiian spelling).
+3. Run `npm run validate`, then `npm run build`. A pathway film appears near the top of `#path-<ref>`, in
    "Watch first" on `#pathways`, as a marker on its pathway row, and on Today when that pathway is the
-   day's stretch.
+   day's stretch. A course film appears near the top of `#course-<ref>` and as a marker on its row in
+   `#courses`.
 
 Film-maker's notes are in `media/films/README.md`. The test clip in `tests/fixtures/films/` is test data:
 never copy it into `media/films/`.

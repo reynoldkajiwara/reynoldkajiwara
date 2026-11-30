@@ -1,10 +1,11 @@
 /** Courses: the department's courses mapped to the ideas a student is likely to meet in them. */
 import { signal } from '@preact/signals';
 import { content, slug } from '../../lib/content';
+import { filmFor, filmLeadIn, filmLength } from '../../lib/films';
 import { href, route } from '../../lib/router';
 import { state } from '../../lib/store';
 import type { Course } from '../../lib/types';
-import { Button, Cluster, EmptyState, Page, PageHeader, Section, Stack, TextInput } from '../../ui';
+import { Button, Cluster, EmptyState, FilmPlayer, Icon, Page, PageHeader, Section, Stack, TextInput } from '../../ui';
 import { ConceptList, NotFound, OutLink, Row, UP, conceptsOf, hostOf, learnedCount, plural } from './shared';
 
 const COURSES = { href: href('courses'), label: 'Courses' };
@@ -88,6 +89,7 @@ export function Courses() {
                     {list.map((c) => {
                       const concepts = conceptsOf(ix, c.concepts);
                       const learned = learnedCount(s, concepts);
+                      const film = filmFor(ix, 'course', slug(c.code));
                       return (
                         <li key={c.code}>
                           <Row
@@ -97,10 +99,20 @@ export function Courses() {
                             text={c.about}
                             clamp
                             meta={
-                              concepts.length ? (
-                                <span class="path-row__note">
-                                  {plural(concepts.length, 'idea', 'ideas')}, {learned} learned
-                                </span>
+                              concepts.length || film ? (
+                                <>
+                                  {concepts.length ? (
+                                    <span class="path-row__note">
+                                      {plural(concepts.length, 'idea', 'ideas')}, {learned} learned
+                                    </span>
+                                  ) : null}
+                                  {film ? (
+                                    <span class="path-row__film">
+                                      <Icon name="film" size={14} />
+                                      Film, {filmLength(film.seconds)}
+                                    </span>
+                                  ) : null}
+                                </>
                               ) : undefined
                             }
                           />
@@ -129,12 +141,10 @@ export function CoursePage() {
   const concepts = conceptsOf(ix, c.concepts);
   const learned = learnedCount(s, concepts);
   const nextUp = concepts.find((k) => !s.concepts[k.id]?.learned);
+  const film = filmFor(ix, 'course', slug(c.code));
 
-  return (
-    <Page>
-      <PageHeader eyebrow={c.code} title={c.title} lede={c.about} back={COURSES} />
-
-      <Section
+  const ideas = (
+    <Section
         title="Ideas a student is likely to meet"
         aside={concepts.length ? `You have learned ${learned} of ${concepts.length}` : undefined}
       >
@@ -157,6 +167,25 @@ export function CoursePage() {
           />
         )}
       </Section>
+  );
+
+  // As on a pathway page: with a film the page takes the wide column; on a phone the film comes first,
+  // centered, and from 37.5rem it sits beside the text.
+  return (
+    <Page wide={!!film}>
+      <PageHeader eyebrow={c.code} title={c.title} lede={c.about} back={COURSES} />
+
+      {film ? (
+        <div class="path-filmed">
+          <div class="path-filmed__film">
+            <p class="path-filmed__intro">{filmLeadIn(film.seconds, 'this course')}</p>
+            <FilmPlayer film={film} />
+          </div>
+          <div class="path-filmed__text">{ideas}</div>
+        </div>
+      ) : (
+        ideas
+      )}
 
       <Section title="Source">
         <Stack gap={3}>

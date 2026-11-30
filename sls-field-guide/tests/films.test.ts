@@ -50,6 +50,18 @@ describe('validate: films', () => {
     expect(r.warnings.some((w: string) => /name the file after the film/.test(w))).toBe(true);
   });
 
+  it('accepts a course film, whose ref is the slug of the course code', () => {
+    const r = check([film({ id: 'course-sls-302', kind: 'course', ref: 'sls-302' })]);
+    expect(r.errors).toEqual([]);
+  });
+
+  it('rejects a course film whose ref is not a course id', () => {
+    expect(check([film({ id: 'course-sls-999', kind: 'course', ref: 'sls-999' })]).errors.join()).toMatch(/not a known course/);
+    // The code itself is not the id: the id is its slug.
+    expect(check([film({ kind: 'course', ref: 'SLS 302' })]).errors.join()).toMatch(/not a known course.*sls-302/);
+    expect(check([film({ kind: 'course', ref: 'teach-abroad-programs' })]).errors.join()).toMatch(/not a known course/);
+  });
+
   it('rejects a ref that does not resolve, or resolves to the wrong kind', () => {
     expect(check([film({ ref: 'no-such-pathway' })]).errors.join()).toMatch(/not a known pathway/);
     expect(check([film({ kind: 'concept', ref: 'teach-abroad-programs' })]).errors.join()).toMatch(/not a known concept/);
@@ -192,6 +204,14 @@ describe('bundleFilms', () => {
     ]);
   });
 
+  it('keeps a course film only when its course is in the bundle', () => {
+    const withCourses = { ...ids, courseIds: new Set(['sls-302']) };
+    expect(bundleFilms([film({ kind: 'course', ref: 'sls-302' })], withCourses).map((f: Film) => f.ref)).toEqual(['sls-302']);
+    expect(bundleFilms([film({ kind: 'course', ref: 'sls-303' })], withCourses)).toEqual([]);
+    // Without a course list (an older caller), no course film is kept.
+    expect(bundleFilms([film({ kind: 'course', ref: 'sls-302' })], ids)).toEqual([]);
+  });
+
   it('leaves out films whose ref is gone, whose kind is unknown, or whose files are missing', () => {
     const out = bundleFilms(
       [
@@ -254,6 +274,19 @@ describe('sanitizeContent: films', () => {
     }
   });
 
+  it('keeps a course film whose ref is a course slug, and drops one whose course is not there', () => {
+    const r = sanitizeContent(
+      withFilms([
+        film({ id: 'course-sls-302', kind: 'course', ref: 'sls-302' }),
+        film({ id: 'course-sls-999', kind: 'course', ref: 'sls-999' }),
+        film({ id: 'by-code', kind: 'course', ref: 'SLS 302' }),
+      ]),
+    );
+    expect(r.content.films.map((f) => f.id)).toEqual(['course-sls-302']);
+    expect(r.dropped.join('\n')).toMatch(/film course-sls-999: no such course/);
+    expect(r.dropped.join('\n')).toMatch(/film by-code: no such course/);
+  });
+
   it('drops a film whose pathway was itself dropped', () => {
     const raw = withFilms([film()]);
     raw.pathways[0].title = '';
@@ -292,6 +325,17 @@ describe('indexContent: filmsByRef', () => {
     expect(ix.filmsByRef.concept['teach-abroad-programs']).toBeUndefined();
     expect(ix.filmsByRef.pathway.constructor).toBeUndefined();
     expect(ix.films).toHaveLength(3);
+  });
+
+  it('files course films under the course slug, and finds them with filmFor', () => {
+    const ix = indexContent(bundle([film({ id: 'course-sls-302', kind: 'course', ref: 'sls-302' }), film({ id: 'gone', kind: 'course', ref: 'sls-999' })]));
+    expect(ix.filmsByRef.course['sls-302'].map((f) => f.id)).toEqual(['course-sls-302']);
+    expect(ix.filmsByRef.course['sls-999']).toBeUndefined();
+    expect(filmFor(ix, 'course', 'sls-302')?.id).toBe('course-sls-302');
+    expect(filmFor(ix, 'course', 'sls-303')).toBeUndefined();
+    // A course film is not a pathway's or a concept's.
+    expect(filmFor(ix, 'pathway', 'sls-302')).toBeUndefined();
+    expect(pathwaysWithFilms(ix)).toEqual([]);
   });
 
   it('leaves out a film whose ref is not in the bundle, and copes with no films list', () => {

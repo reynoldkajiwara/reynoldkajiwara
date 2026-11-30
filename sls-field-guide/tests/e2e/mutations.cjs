@@ -196,9 +196,11 @@ function mutations(base) {
           { id: 'gone', kind: 'pathway', ref: 'no-such-pathway', title: 'Gone', seconds: 40, src: 'films/gone.mp4', captions: 'films/gone.vtt', poster: 'films/gone.jpg' },
           { id: 'evil', kind: 'pathway', ref: p, title: 'Evil', seconds: 40, src: 'javascript:alert(1)', captions: 'films/e.vtt', poster: 'films/e.jpg' },
           { id: 'wrong-kind', kind: 'concept', ref: p, title: 'Wrong kind', seconds: 40, src: 'films/w.mp4', captions: 'films/w.vtt', poster: 'films/w.jpg' },
+          { id: 'course-gone', kind: 'course', ref: 'sls-999', title: 'No such course', seconds: 40, src: 'films/cg.mp4', captions: 'films/cg.vtt', poster: 'films/cg.jpg' },
+          { id: 'course-by-code', kind: 'course', ref: base.courses[0].code, title: 'Ref by code', seconds: 40, src: 'films/cc.mp4', captions: 'films/cc.vtt', poster: 'films/cc.jpg' },
         ];
       },
-      routes: [{ r: `path-${base.pathways[0].id}`, allow: ['entry'], h1: base.pathways[0].title }, { r: 'pathways', allow: ['entry'] }, { r: `c-${c4.id}`, allow: ['entry'], h1: c4.title }],
+      routes: [{ r: `path-${base.pathways[0].id}`, allow: ['entry'], h1: base.pathways[0].title }, { r: 'pathways', allow: ['entry'] }, { r: `c-${c4.id}`, allow: ['entry'], h1: c4.title }, { r: 'courses', allow: ['entry'] }],
     },
   ];
 }

@@ -100,8 +100,8 @@ const body = {
   scenarios: c.scenarios.map((s) => ({ ...s, concepts: keepConcepts(s.concepts), pathways: (s.pathways || []).filter((id) => pathwayIds.has(id)) })),
   courses: c.courses.map((x) => ({ ...x, concepts: keepConcepts(x.concepts) })),
   readings: c.readings,
-  // Films whose pathway or concept is here and whose files are in media/films, each path stamped with its file's hash.
-  films: bundleFilms(c.films, { pathwayIds, conceptIds, mediaRoot: MEDIA_DIR }),
+  // Films whose pathway, concept or course is here and whose files are in media/films, each path stamped with its file's hash.
+  films: bundleFilms(c.films, { pathwayIds, conceptIds, courseIds: new Set(c.courses.map((x) => slug(x.code))), mediaRoot: MEDIA_DIR }),
 };
 const version = createHash('sha1').update(JSON.stringify(body)).digest('hex').slice(0, 10);
 const out = { version, builtAt: new Date().toISOString().slice(0, 10), ...body };

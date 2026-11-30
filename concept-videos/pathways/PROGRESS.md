@@ -101,3 +101,44 @@ in `content/films.json`, `npm run validate` passing) before the next. Freezedete
 ## Shared changes in this batch (kit/)
 
 - `kit/paper.js`: new scene changes `flurry` (a snow squall) and `gust` (a gust of paper leaves), appended; no earlier film uses them.
+
+# Progress: course films, batch 1 of 6 (SLS 130, SLS 150, SLS 170)
+
+The user asked for "a video for each course": the 21 courses in `sls-field-guide/content/courses.json`, in six batches. This
+batch also added app support (film kind `course`). Order: course-sls-130, course-sls-150, course-sls-170. One film at a time,
+each finished (stills checked and fixed before the full render, sheet checked, `qa.mjs`, freezedetect `n=0.003:d=0.5` and the
+speech check run, files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before
+the next.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-130 | done | 44.8 s | 7.8 MB | -14.0 LUFS; qa 0/0/0; freezedetect: none; speech check: "contemporary Pidgin" heard as "contemporary pigeon" (a homophone), reworded to "Pidgin as it is spoken today"; "Hawaii" voiced once and heard correctly (Hawaiʻi with the ʻokina on screen); world: one neighbourhood through an afternoon (porch, cane-field edge, schoolyard, library, a street of three places, a crossroads, a linguist's study); the one Pidgin line on screen is the concept file's own example ("I neva eat" / "I didn't eat"); fixed on stills: street camera keyed to stop at each place as it is named, crossroads settings and the ranking stand brought into frame, the library table moved behind the cast; fixed after the first render: a still stretch at the start of the study (faster camera move) and the end-title hold (title strips given a slight drift); two full renders |
+| course-sls-150 | done | 41.9 s | 7.7 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check: "And cases of" heard as "In cases of", reworded to "There are cases of ... too"; world: one visit to a museum of languages (lobby, stone hall with a floor timeline, hall of today, portrait gallery of three generations, a glass case, a turntable stage, the learning studio at closing); fixed on stills: a framed picture that read as a bar chart replaced with a scene of today, portrait bubbles enlarged, the bubble garland moved out of the caption band, the guide moved in from the frame edge; one full render |
+| course-sls-170 | done | 46.1 s | 7.8 MB | -14.1 LUFS; qa 0/0/0; freezedetect: none; speech check: "analyses" was voiced so that it was heard as "analyzes" (a different word), so the voice says "analysis" in both places (the end title keeps "analyses"); "p-value" heard correctly; world: a covered market hall through one day (a stall at dawn, a pegboard chart, two bead racks, a chance drum and bell-shaped heap, a tape measure, a funnel into a questionnaire, a reading table under the hall clock); fixed on stills: bubbles and jars enlarged, the chance drum redrawn as a wheel (it read as a sign), the tape measure and gap bracket enlarged, the claim balloon brought in earlier; the first build stopped in the mixer (a `dot` sound event needs `i` and `n`), fixed and re-mixed with `SKIP_VIDEO=1`; one full render |
+
+Shared changes: none to `kit/` or `engine/`. The course films use only existing kit functions and scene changes, in new orders
+(130: peel, deal, hinge, strips, roll, split; 150: zoomThrough, shapeIris (picture frame), vertical blinds, fold, cube, flip;
+170: tiles, vertical slide, crumple, iris, page turn, clock wipe).
+
+## For the next batch (read this first)
+
+- Course id scheme: a course's id is `slug(code)` (`SLS 302` -> `sls-302`), the id in its route `#course-sls-302`. Film id,
+  folder and files: `course-<id>` (`films/course-sls-302/`, `out/course-sls-302.mp4`). films.json entry: `"kind": "course"`,
+  `"ref": "<id>"`, `"look": "cut-paper short"`, title "SLS <n>, <course title>" (keep it to 10 words or fewer, or validate warns:
+  SLS 150's title was shortened for that reason).
+- Content rules and end-title wording: README.md, "Course films". Course entries are short, so each film is "the code + what
+  you would explore" with two or three ideas from the linked concepts (`node` over `content/concepts/*.json`, matching the
+  entry's `concepts` ids). FACTS.md per film; copy the shape of `films/course-sls-170/FACTS.md`.
+- Start a film by copying a course film folder (film.js, score.py, index.html, poster.json, vo/lines.json); the three use
+  different worlds, palettes, instruments and scene-change orders, and later films should not repeat them (worlds so far:
+  a neighbourhood afternoon, a museum visit, a covered market hall).
+- Stills: `node core/render/still.mjs <film> <t> ... --size 1080x1920 --out <dir>` (without `--size` the frame is landscape).
+- `dot` sound events need `i` and `n` fields (engine/mix.py); `bubble` takes an optional `n`.
+- In a non-interactive shell run `build.sh` with bash (`sh -c "time ..."` fails: `time` is not a command in sh).
+- Remaining courses, in courses.json order: SLS 218, 250, 280, 301, 302, 303, 304, 311, 312, 313, 318, 408, 430, 455, 460,
+  475, 480, 485 (CREDITS.md keeps the done/pending table). SLS 430 (Pidgin and Creole English in Hawaiʻi) is a neighbour of
+  SLS 130: give it a different world and different ideas.
+
+All three are finished. In `sls-field-guide`: `npm run validate` (0 errors, the 5 known warnings), `npx tsc --noEmit`, `npm test`
+(15 files, 276 tests), `npm run build`, `npm run e2e` (580 checks, 195 of them flow and film checks), `npm run e2e:pwa` (45) and
+`npm run e2e:mutations` (70) pass. Nothing committed, pushed or deployed.

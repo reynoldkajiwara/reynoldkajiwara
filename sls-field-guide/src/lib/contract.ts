@@ -44,7 +44,7 @@ export interface ContentIndex extends Content {
   glossary: GlossaryEntry[];
   readingsByStrand: Record<StrandId, Reading[]>;
   timelineByDecade: { decade: number; events: TimelineEvent[] }[];
-  /** Films by what they belong to: filmsByRef.pathway[pathwayId], filmsByRef.concept[conceptId]. */
+  /** Films by what they belong to: filmsByRef.pathway[pathwayId], filmsByRef.concept[conceptId], filmsByRef.course[courseSlug]. */
   filmsByRef: Record<FilmKind, Record<string, Film[]>>;
 }
 

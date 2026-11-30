@@ -292,13 +292,13 @@ export interface Reading {
   url?: string;
 }
 
-export type FilmKind = 'pathway' | 'concept';
+export type FilmKind = 'pathway' | 'concept' | 'course';
 
 /** One caption: start and end in seconds, the text, and the WebVTT cue settings when the file had any. */
 export type FilmCue = [start: number, end: number, text: string, settings?: string];
 
 /**
- * A short explainer film (vertical 9:16, about 35 to 50 seconds) that belongs to a pathway or a concept.
+ * A short explainer film (vertical 9:16, about 35 to 50 seconds) that belongs to a pathway, a concept or a course.
  * Listed in content/films.json; the files live in media/films/ and are served from films/ beside the page.
  * Films are an addition to the text, never a replacement for it: every page reads complete without one.
  */
@@ -306,7 +306,7 @@ export interface Film {
   /** kebab-case; the files are named after it: <id>.mp4, <id>.vtt, <id>.jpg. */
   id: string;
   kind: FilmKind;
-  /** The pathway id (kind 'pathway') or concept id (kind 'concept') it belongs to. */
+  /** The pathway id (kind 'pathway'), concept id (kind 'concept') or course id (kind 'course': slug of the code, e.g. "sls-302") it belongs to. */
   ref: string;
   /** What the player shows as its title, e.g. "Teaching English abroad". */
   title: string;

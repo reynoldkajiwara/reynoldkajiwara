@@ -1,5 +1,5 @@
 /**
- * Explainer films: which one belongs to a pathway or concept, and how to talk about its length.
+ * Explainer films: which one belongs to a pathway, concept or course, and how to talk about its length.
  *
  * Films are shown on both pages. Their files are published in films/ beside dist/index.html (the plain
  * site) and, as supporting files at the same relative paths, beside the claude.ai artifact page
@@ -169,7 +169,7 @@ function forHere(f: Film | undefined): Film | undefined {
   return out;
 }
 
-/** The film for a pathway or concept, or undefined when there is none. */
+/** The film for a pathway, concept or course (ref: the course's slug, "sls-302"), or undefined when there is none. */
 export function filmFor(ix: ContentIndex | null | undefined, kind: FilmKind, ref: string | undefined): Film | undefined {
   if (!ix || !ref) return undefined;
   return forHere(ix.filmsByRef?.[kind]?.[ref]?.[0]);
