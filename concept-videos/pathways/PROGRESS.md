@@ -337,3 +337,38 @@ Nothing committed, pushed or deployed.
 - A soft glow drawn behind a character reads as a yellow blob on a poster; pick a poster time when no such glow is up.
 - Unknown sound-event types (460's `bell`) are ignored by `engine/mix.py`, so a film's `score.py` can use them to place notes.
 - Remaining courses, in courses.json order: SLS 475, 480, 485.
+
+# Progress: course films, batch 6 of 6 (SLS 475, SLS 480, SLS 485)
+
+Order: course-sls-475, course-sls-480, course-sls-485. One film at a time, each finished (lines voiced and speech-checked first,
+stills checked and fixed before the full render, sheet and poster checked, `qa.mjs`, freezedetect `n=0.003:d=0.5`, loudness and
+faststart checked, files in `sls-field-guide/media/films/`, entry in `content/films.json`, `npm run validate` passing) before the
+next. One render process at a time. **All 21 course films are now done**, so every course in `courses.json` has a film.
+
+| Film | State | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-475 | done | 48.4 s | 7.79 MB | -14.0 LUFS; voice 15.0 dB over music (`MUSIC_GAIN = 1.6`); qa 0/0/0; freezedetect: none; speech check 0 mismatches; the first s3 (with "instead of guessing what makes a class work") ran the film to about 50.7 s, so that clause was cut and s3 re-voiced; world: a building site where a schoolhouse goes up (site gate and crane, a blueprint and a real wall, the finished classroom, a doorway arch over centering, the finished school in late afternoon); ideas: classroom observation, the ZPD and scaffolding, using learners' own languages; fixed on stills: the site gate brought in from the frame edge, desks drawn in front of the seated children, the student and clipboard moved in from the right edge, the arch enlarged, the late-afternoon school redrawn as one plastered building (the half-built wing behind the lifted bubble read as clutter), window bubbles and trees removed there so the children's bubbles read, the sun moved out of the caption band; one full render |
+| course-sls-480 | done | 47.1 s | 7.78 MB | -14.1 LUFS; voice 16.3 dB over music (`MUSIC_GAIN = 1.6`); qa 0/0/0; freezedetect: none; speech check 0 mismatches ("variable-topic" split by the check and joined in `vo/words.json`; the letters E, N, P, R, U heard correctly); a topics course: no theme named, the areas shown as icons on kites (never words or letters), the number of areas not said; world: a kite day on a beach (hut, sand, an awning, sunset shore); ideas: does instruction make a difference, communicative competence, research paradigms; fixed on stills: the sun removed (it read as a blob beside the magnifier), the crowd of small figures moved into the chart card (it sat behind the colleague's head), the balance moved in from the frame edge, an arm pointing out of frame changed to a raise; fixed after the first render: the reel of string sat over the student's face (moved along the table) and the first kite faded too early, leaving the sky empty before the area kites; two full renders |
+| course-sls-485 | done | 49.4 s | 7.82 MB | -14.1 LUFS; voice 14.7 dB over music (`MUSIC_GAIN = 1.6`); qa 0/0/0; freezedetect: none; speech check 0 mismatches ("SLS 485" written as "SLS-485", still two words); the first voicing ran to about 51 s, so s2 (the longest line, the course description) lost "different", "in the field" and "formally" and was re-voiced; world: a photographer's studio and darkroom (a pyramid of frames, red safelight and trays, an album table, the student's own classroom, a lawn at dusk); ideas: portfolios (alternative assessment), action research, the postmethod condition; fixed on stills: the rainy print enlarged and set aside onto the table, the cycle's marks shown from "classrooms" and pulsed on each word, the "reflect" mark redrawn as a thought bubble (it read as a letter C), the gift box, camera and children re-laid so nothing overlaps, the children slide in when the viewfinder opens, the built frame and the student moved in from the frame edges; one full render |
+
+Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 475: slide, hinge, tiles (from the
+right), split; 480: peel (bottom-left), vertical blinds, wave; 485: curtain (as a darkroom curtain), shapeIris (a hexagonal lens
+aperture), flip, fold. Instruments are all VCSL ones already listed in CREDITS.md (475: marimba, woodblock, strumstick, xylophone,
+recorder, glockenspiel, bowed vibraphone, harp, vibraphone; 480: marimba, hard vibraphone, shaker, harp, recorder, harpsichord,
+bowed vibraphone, vibraphone, nepal bells, triangle, glockenspiel; 485: marimba, harp, glockenspiel, bowed vibraphone, frame drum,
+vibraphone, mbira, recorder, strumstick, woodblock; all with hand chimes and a harp run at the end). Each score is new (key, tempo,
+progression and tune), not a copy of an earlier `score.py`. No English example words appear on screen in these three films (only
+their titles and the end-title quotes).
+
+In `sls-field-guide`: `npm run validate` (0 errors, the 5 known content warnings), `npx tsc --noEmit`, `npm test` (15 files, 276
+tests) and `npm run build` pass. The browser suites (`npm run e2e`, `e2e:pwa`, `e2e:mutations`) were not run in this batch.
+Nothing committed, pushed or deployed.
+
+## Worlds used by all 21 course films (for any later film)
+
+A neighbourhood afternoon (130), a museum visit (150), a covered market hall (170), an evening fair of machines (218), a bakery
+morning (250), a harbour town under a lighthouse (280), a weaver's studio (301), a frozen lake and indoor rink (302), a forest summer
+camp (303), a radio station on a hill (304), a weather station on a high meadow (311), a village post office (312), a desert canyon
+(313), an undersea station and reef (318), a terraced orchard (408), an island bus route (430), a hot-air balloon meet (455), a bell
+tower over a town square (460), a building site where a schoolhouse goes up (475), a kite day on a beach (480), a photographer's
+studio and darkroom (485).

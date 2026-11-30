@@ -438,5 +438,38 @@
     "src": "films/course-sls-460.mp4",
     "captions": "films/course-sls-460.vtt",
     "poster": "films/course-sls-460.jpg"
+  },
+  {
+    "id": "course-sls-475",
+    "kind": "course",
+    "ref": "sls-475",
+    "title": "SLS 475, Practicum for Future Language Professionals",
+    "seconds": 48,
+    "look": "cut-paper short",
+    "src": "films/course-sls-475.mp4",
+    "captions": "films/course-sls-475.vtt",
+    "poster": "films/course-sls-475.jpg"
+  },
+  {
+    "id": "course-sls-480",
+    "kind": "course",
+    "ref": "sls-480",
+    "title": "SLS 480, (Alpha) Topics in Second Language Studies",
+    "seconds": 47,
+    "look": "cut-paper short",
+    "src": "films/course-sls-480.mp4",
+    "captions": "films/course-sls-480.vtt",
+    "poster": "films/course-sls-480.jpg"
+  },
+  {
+    "id": "course-sls-485",
+    "kind": "course",
+    "ref": "sls-485",
+    "title": "SLS 485, Professionalism in SLS",
+    "seconds": 49,
+    "look": "cut-paper short",
+    "src": "films/course-sls-485.mp4",
+    "captions": "films/course-sls-485.vtt",
+    "poster": "films/course-sls-485.jpg"
   }
 ]
