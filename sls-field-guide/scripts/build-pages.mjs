@@ -7,10 +7,12 @@
  *   dist/page.html   the claude.ai artifact page: a FRAGMENT (the host supplies doctype, html,
  *                    head and body), with the stylesheet inlined. See docs/hosting-contract.md.
  *
- * Publish page.html with app.js and content.json beside it.
+ * Publish page.html with app.js, content.json and the film files (below) beside it.
  *
  * Films: every file content.json's films name is copied from media/films/ to dist/films/ (plus an
- * <id>.srt beside it when there is one), for the plain site. The artifact page does not show films.
+ * <id>.srt beside it when there is one). Both pages show films: the plain site from dist/films/, the
+ * artifact page from the same files published as supporting files at films/<id>.mp4|.vtt|.jpg (the .srt
+ * files are never requested by the page, so the artifact does not need them).
  */
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';

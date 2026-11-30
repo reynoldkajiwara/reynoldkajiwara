@@ -14,8 +14,11 @@ blank, unreadable or broken for the viewer, usually with no visible error.
   margin, `img{max-width:100%}`, and `[hidden]{display:none!important}`.
 - `<title>` is the app's name, within the first 8 KB: `Aʻo Field Guide`.
 - Files published beside the page (`app.js`, `content.json`) load by relative URL. `fetch('./content.json')` works.
-- Films (`films/*.mp4`) are not published with the artifact. The app shows film UI only where
-  `<meta name="ao-standalone">` is present (the plain site), so the artifact page shows none.
+- Films are published with the artifact as supporting files at `films/<id>.mp4`, `.vtt` and `.jpg`,
+  and load by relative URL like `content.json`. On the artifact page (no `<meta name="ao-standalone">`)
+  the app asks for the bare paths, without the `?v=` stamp content.json carries for the plain site's
+  cache. A film the host does not serve, or whose media it blocks, shows the poster placeholder or
+  "This film did not load." with Try again; never a broken page.
 
 ## Network
 

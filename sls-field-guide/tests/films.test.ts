@@ -6,7 +6,7 @@ import { loadFixture } from './helpers/load-fixture.mjs';
 // @ts-ignore A plain .mjs helper with no type declarations.
 import { FIXTURE_MEDIA, putFile, putGoodFilm, removeMedia, scratchMedia } from './helpers/film-files.mjs';
 import { indexContent, sanitizeContent } from '../src/lib/content';
-import { filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmsShown } from '../src/lib/films';
+import { filmFor, filmLeadIn, filmLength, pathwaysWithFilms, setFilmStamps } from '../src/lib/films';
 import type { Content, Film } from '../src/lib/types';
 import { fixtureBundle } from './helpers/fixture';
 
@@ -235,25 +235,42 @@ describe('indexContent: filmsByRef', () => {
   });
 
   describe('filmFor and pathwaysWithFilms', () => {
-    afterEach(() => setFilmsShown(null));
-    const ix = indexContent(bundle([film(), film({ id: 'v', kind: 'concept', ref: 'validity' })]));
+    afterEach(() => setFilmStamps(null));
+    const stamped = film({ src: 'films/teach-abroad-programs.mp4?v=0123abcd45', captions: 'films/teach-abroad-programs.vtt?v=1111111111', poster: 'films/teach-abroad-programs.jpg?v=2222222222' });
+    const ix = indexContent(bundle([stamped, film({ id: 'v', kind: 'concept', ref: 'validity' })]));
 
-    it('finds the film on the plain site', () => {
-      setFilmsShown(true);
-      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')?.id).toBe('teach-abroad-programs');
+    it('finds the film on the plain site, with its ?v= stamps', () => {
+      setFilmStamps(true);
+      const f = filmFor(ix, 'pathway', 'teach-abroad-programs');
+      expect(f?.id).toBe('teach-abroad-programs');
+      expect(f?.src).toBe('films/teach-abroad-programs.mp4?v=0123abcd45');
+      expect(f?.poster).toBe('films/teach-abroad-programs.jpg?v=2222222222');
       expect(filmFor(ix, 'concept', 'validity')?.id).toBe('v');
       expect(filmFor(ix, 'pathway', 'language-assessment')).toBeUndefined();
       expect(filmFor(ix, 'pathway', undefined)).toBeUndefined();
+      expect(filmFor(null, 'pathway', 'teach-abroad-programs')).toBeUndefined();
       expect(pathwaysWithFilms(ix)).toEqual(['teach-abroad-programs']);
     });
 
-    it('finds nothing where films are not shown (the artifact, or no page at all)', () => {
-      setFilmsShown(false);
-      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')).toBeUndefined();
-      expect(pathwaysWithFilms(ix)).toEqual([]);
-      setFilmsShown(null);
-      // Under Node there is no document, so detection says no.
-      expect(filmFor(ix, 'concept', 'validity')).toBeUndefined();
+    it('finds the film on the artifact page too, with bare paths beside the page', () => {
+      setFilmStamps(false);
+      const f = filmFor(ix, 'pathway', 'teach-abroad-programs');
+      expect(f).toMatchObject({
+        id: 'teach-abroad-programs',
+        title: stamped.title,
+        seconds: stamped.seconds,
+        src: 'films/teach-abroad-programs.mp4',
+        captions: 'films/teach-abroad-programs.vtt',
+        poster: 'films/teach-abroad-programs.jpg',
+      });
+      // The same object each time, and the bundle's own film is left as it was.
+      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')).toBe(f);
+      expect(ix.filmsByRef.pathway['teach-abroad-programs'][0].src).toBe(stamped.src);
+      expect(filmFor(ix, 'concept', 'validity')?.src).toBe('films/teach-abroad-programs.mp4');
+      expect(pathwaysWithFilms(ix)).toEqual(['teach-abroad-programs']);
+      // Under Node there is no plain-site marker, so detection gives bare paths.
+      setFilmStamps(null);
+      expect(filmFor(ix, 'pathway', 'teach-abroad-programs')?.src).toBe('films/teach-abroad-programs.mp4');
     });
   });
 });

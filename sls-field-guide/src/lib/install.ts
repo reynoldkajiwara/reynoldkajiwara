@@ -24,8 +24,9 @@ function topLevel(): boolean {
 }
 
 /**
- * True on the plain site build (dist/index.html) opened top-level, on any connection. Films use this:
- * their files are published beside index.html, never beside the artifact page.
+ * True on the plain site build (dist/index.html) opened top-level, on any connection. Films use this only
+ * to choose their URLs: the plain site keeps the ?v= stamps, the artifact page asks for bare paths
+ * (lib/films.ts). Films themselves are shown on both pages.
  */
 export function isPlainSite(): boolean {
   try {

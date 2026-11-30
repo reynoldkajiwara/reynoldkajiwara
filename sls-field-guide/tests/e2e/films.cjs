@@ -11,7 +11,11 @@
  *                 requests (206), the captions toggle works, a hidden tab pauses it, leaving the page pauses it
  *   missing file  the "did not load" line and Try again, no broken player, no uncaught error
  *   others        the hub's "Watch first" list and the film marker, a concept film, a pathway without one,
- *                 Today's stretch card ("Includes a short film"), and no film UI in the artifact page
+ *                 Today's stretch card ("Includes a short film")
+ *   artifact page the same films from supporting files beside page.html, asked for by bare path (the host
+ *                 here answers 404 to films/ requests with a query string): poster, playback, captions,
+ *                 the hub and a concept film; a film whose files were not published and a host that blocks
+ *                 media both show the placeholder and "This film did not load." with the page whole
  *   layout        the pathway page with a film at 390x844, 466x678, 626x890, 890x626 and 1280x800: no sideways
  *                 scroll, the play button on screen and not under the tab bar, the card within the viewport's
  *                 height, beside the text from 600px wide
@@ -316,22 +320,121 @@ async function run({ browser, dist, key, openPage, navigate, measure }) {
     }
   }
 
-  // ── the artifact page: no film UI anywhere, even with films in content.json ──
+  // ── the artifact page: films shown from supporting files beside the page, by bare path ──
+  // Its own copy, with ?v= stamps on every path as a real build writes them, served by a host that
+  // answers 404 to any films/ request carrying a query string: the page must ask for the bare paths.
   {
-    const where = 'artifact page';
-    const from = log.length;
-    const { ctx, page, errs } = await openPage(browser, `${origin}/artifact.html`, { ...PHONE, key, hash: `path-${PATH_FILM}` });
-    try {
-      for (const r of [`path-${PATH_FILM}`, 'pathways', `c-${concept.ref}`, 'today']) {
-        await navigate(page, r);
+    const stamp = (x) => `${x}?v=0123456789`;
+    const list = JSON.parse(fs.readFileSync(path.join(FIXTURE, 'films.json'), 'utf8')).map((f) => ({ ...f, src: stamp(f.src), captions: stamp(f.captions), poster: stamp(f.poster) }));
+    const aSite = makeFilmSite(dist, list);
+    const alog = [];
+    const queried = [];
+    const page404 = artifactRoute(aSite.root);
+    const aServer = await serveStatic(aSite.root, {
+      cacheControl: 'no-store', log: alog,
+      extra: (req, res, p) => {
+        if (p.startsWith('/films/') && req.url.includes('?')) { queried.push(req.url); res.writeHead(404); res.end('no query strings here'); return true; }
+        return page404(req, res, p);
+      },
+    });
+    const aUrl = `http://127.0.0.1:${aServer.address().port}/artifact.html`;
+
+    // Playback, the hub, a concept film and Today.
+    {
+      const where = 'artifact page';
+      const { ctx, page, errs } = await openPage(browser, aUrl, { ...PHONE, key, hash: `path-${PATH_FILM}` });
+      try {
+        const marker = await page.evaluate(() => !!document.querySelector('meta[name="ao-standalone"]'));
+        check(!marker, `${where}: the page carries the plain-site marker`);
+        await navigate(page, `path-${PATH_FILM}`);
+        const card = await page.evaluate(() => {
+          const fig = document.querySelector('#main .ui-film');
+          const img = fig && fig.querySelector('img.ui-film__poster');
+          const v = fig && fig.querySelector('video');
+          return { n: document.querySelectorAll('#main .ui-film').length, poster: !!(img && img.complete && img.naturalWidth > 0), posterSrc: img && img.getAttribute('src'), src: v && v.getAttribute('src'), preload: v && v.preload };
+        });
+        check(card.n === 1, `${where} #path-${PATH_FILM}: ${card.n} film cards`);
+        check(card.poster && card.posterSrc === `films/${PATH_FILM}.jpg`, `${where} #path-${PATH_FILM}: poster ${JSON.stringify(card)}`);
+        check(card.src === null && card.preload === 'none', `${where} #path-${PATH_FILM}: the film loads before the press (${JSON.stringify(card)})`);
+        await page.getByRole('button', { name: `Play the film: ${film.title}, 2 seconds`, exact: true }).click();
+        check(await advanced(page), `${where} #path-${PATH_FILM}: the film did not play`);
+        const after = await page.evaluate(async () => {
+          const v = document.querySelector('#main .ui-film video');
+          const t = v.querySelector('track');
+          const t0 = performance.now();
+          while (t && t.readyState !== 2 && performance.now() - t0 < 4000) await new Promise((r) => setTimeout(r, 50));
+          return { src: v.getAttribute('src'), track: t && t.getAttribute('src'), ready: t && t.readyState, mode: v.textTracks[0] && v.textTracks[0].mode };
+        });
+        check(after.src === `films/${PATH_FILM}.mp4` && after.track === `films/${PATH_FILM}.vtt`, `${where}: film paths ${JSON.stringify(after)}`);
+        check(after.ready === 2 && after.mode === 'showing', `${where}: captions not showing (${JSON.stringify(after)})`);
+        const mp4 = alog.filter((r) => r.path === `/films/${PATH_FILM}.mp4`);
+        check(mp4.length > 0 && mp4.every((r) => r.status === 206), `${where}: the film was not served (${JSON.stringify(mp4.slice(0, 3))})`);
+
+        await navigate(page, 'pathways');
+        const hub = await page.evaluate(() => ({ first: (document.querySelector('#main h2') || {}).textContent, marks: [...document.querySelectorAll('#main .path-row__film')].map((m) => m.textContent.trim()) }));
+        check(hub.first && hub.first.trim() === 'Watch first' && hub.marks.includes('Film, 2 seconds'), `${where} #pathways: ${JSON.stringify(hub)}`);
+        await navigate(page, `c-${concept.ref}`);
+        const c = await page.evaluate(() => document.querySelectorAll('#main .ui-film').length);
+        check(c === 1, `${where} #c-${concept.ref}: ${c} film cards`);
+        for (const r of [`path-${filmless.id}`, 'today']) {
+          await navigate(page, r);
+          const m = await measure(page);
+          check(m.h1s.length === 1 && m.sw <= m.cw, `${where} #${r}: h1s ${JSON.stringify(m.h1s)}, scroll ${m.sw} > ${m.cw}`);
+        }
+        check(queried.length === 0, `${where}: asked for films with a query string: ${queried.join(', ')}`);
+      } catch (e) { fail(where, e); }
+      errCheck(errs, where);
+      await ctx.close();
+    }
+
+    // A film whose files were not published: placeholder, then "did not load", and the page stays whole.
+    {
+      const where = `artifact page #path-${MISSING}`;
+      const { ctx, page, errs } = await openPage(browser, aUrl, { ...PHONE, key, hash: `path-${MISSING}` });
+      try {
+        await navigate(page, `path-${MISSING}`);
+        await page.waitForTimeout(300);
+        const placeholder = await page.evaluate(() => (document.querySelector('#main .ui-film__placeholder') || {}).textContent);
+        check(placeholder === 'A film whose files are missing', `${where}: a missing poster shows ${JSON.stringify(placeholder)}`);
+        await page.locator('#main .ui-film__start').click();
+        const shown = await page.locator('#main .ui-film__msg').waitFor({ state: 'visible', timeout: 8000 }).then(() => true, () => false);
+        const text = await page.evaluate(() => ({ msg: (document.querySelector('#main .ui-film__msg-text') || {}).textContent, main: document.getElementById('main').innerText }));
+        check(shown && text.msg === 'This film did not load.', `${where}: error state ${JSON.stringify(text.msg)}`);
+        check(/The work/.test(text.main) && /First steps/.test(text.main), `${where}: the page text is not complete beside a failed film`);
+      } catch (e) { fail(where, e); }
+      errCheck(errs, where, true);
+      await ctx.close();
+    }
+
+    // A host that blocks media: every films/ request fails. Placeholder and "did not load", no page error.
+    {
+      const where = 'artifact page, media blocked';
+      const { ctx, page, errs } = await openPage(browser, aUrl, { ...PHONE, key, hash: `path-${PATH_FILM}` });
+      await ctx.route(/\/films\//, (q) => q.abort('blockedbyclient'));
+      try {
+        // The page opened before the block was in place: load it again under the block.
+        await page.reload({ waitUntil: 'load' });
+        await navigate(page, `path-${PATH_FILM}`);
+        await page.waitForTimeout(300);
+        const placeholder = await page.evaluate(() => (document.querySelector('#main .ui-film__placeholder') || {}).textContent);
+        check(placeholder === film.title, `${where}: a blocked poster shows ${JSON.stringify(placeholder)}, not the title`);
+        await page.locator('#main .ui-film__start').click();
+        const shown = await page.locator('#main .ui-film__msg').waitFor({ state: 'visible', timeout: 8000 }).then(() => true, () => false);
+        const st = await page.evaluate(() => ({ msg: (document.querySelector('#main .ui-film__msg-text') || {}).textContent, h1: document.querySelectorAll('h1').length, main: document.getElementById('main').innerText }));
+        check(shown && st.msg === 'This film did not load.', `${where}: error state ${JSON.stringify(st.msg)}`);
+        check(st.h1 === 1 && /The work/.test(st.main), `${where}: the page is not whole (${st.h1} h1)`);
+        await navigate(page, 'pathways');
         const m = await measure(page);
-        check(!m.filmUi && m.h1s.length === 1, `${where} #${r}: film UI shown (h1 ${JSON.stringify(m.h1s[0])})`);
-      }
-      const fetched = log.slice(from).filter((q) => q.path.startsWith('/films/'));
-      check(fetched.length === 0, `${where}: fetched ${fetched.map((q) => q.path).join(', ')}`);
-    } catch (e) { fail(where, e); }
-    errCheck(errs, where);
-    await ctx.close();
+        check(m.h1s.length === 1, `${where} #pathways: h1s ${JSON.stringify(m.h1s)}`);
+      } catch (e) { fail(where, e); }
+      // The blocked requests and Chromium's console lines for them are expected; nothing else is.
+      const other = errs.splice(0).filter((e) => !/\/films\/.*ERR_BLOCKED_BY_CLIENT/.test(e) && !/^console: Failed to load resource: net::ERR_BLOCKED_BY_CLIENT/.test(e));
+      check(other.length === 0, `${where}: ${other.join(' | ')}`);
+      await ctx.close();
+    }
+
+    aServer.close();
+    fs.rmSync(aSite.root, { recursive: true, force: true });
   }
 
   server.close();

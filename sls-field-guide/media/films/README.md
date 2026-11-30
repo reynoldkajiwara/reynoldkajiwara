@@ -1,7 +1,8 @@
 # media/films: the explainer films
 
-What goes here, and how it reaches the app. The app shows a film only on the plain site
-(`dist/index.html`, for example on Vercel); the claude.ai artifact page shows none.
+What goes here, and how it reaches the app. The app shows films on the plain site
+(`dist/index.html`, for example on Vercel) and on the claude.ai artifact page, where each film's
+`.mp4`, `.vtt` and `.jpg` are published as supporting files at `films/<id>.*` beside the page.
 
 ## What to deliver, per film
 

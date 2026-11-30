@@ -65,13 +65,16 @@ This writes these files to `dist/`:
 - `page.html`: the same app as a fragment, for the claude.ai artifact host.
 - `app.js` and `content.json`: loaded by both pages from the same folder.
 - `manifest.webmanifest`, `sw.js` and `icons/`: the Home Screen app, used by `index.html` only.
-- `films/`: the explainer films named in `content/films.json`, copied from `media/films/` (plain site only).
+- `films/`: the explainer films named in `content/films.json`, copied from `media/films/` (used by both pages).
 
 ## Publish it
 
 - As a static site: upload the whole `dist/` folder to any static host.
-- As a claude.ai artifact: publish `dist/page.html` with `app.js` and `content.json` beside it.
-  Films are not published there, and the artifact page shows no film UI.
+- As a claude.ai artifact: publish `dist/page.html` with `app.js` and `content.json` beside it, and
+  each `films/<id>.mp4`, `films/<id>.vtt` and `films/<id>.jpg` at those same relative paths (the `.srt`
+  files are not needed; the page never asks for them). The artifact page asks for the bare paths, without
+  the `?v=` stamp. A film whose files are left out or blocked shows "This film did not load."; the rest
+  of the page is unaffected.
 
 The artifact host has firm rules (no dialogs, one-word hash routes, color tokens only, and so on).
 They are listed in `docs/hosting-contract.md`. Read it before changing the shell, routing or styles.
