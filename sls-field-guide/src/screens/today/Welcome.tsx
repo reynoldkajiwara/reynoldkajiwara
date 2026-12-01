@@ -7,7 +7,7 @@ import { can } from '../../lib/platform';
 import { go, route } from '../../lib/router';
 import { deviceStorage, setPrefs, state } from '../../lib/store';
 import type { Goal, Prefs as PrefsState, StrandId } from '../../lib/types';
-import { Button, Icon, Meter, Page, PageHeader, RadioCards } from '../../ui';
+import { AudienceNote, Button, Icon, Meter, Page, PageHeader, RadioCards } from '../../ui';
 import { FocusPicker, GOAL_OPTIONS, MINUTE_OPTIONS, NEW_FOR_MINUTES, focusForGoals } from './shared';
 
 const STEPS = 3;
@@ -71,6 +71,8 @@ export function Welcome() {
           ) : undefined
         }
       />
+
+      <AudienceNote class="today-welcome__audience" />
 
       <div class="today-welcome__progress">
         <p class="today-welcome__count" ref={countRef} tabIndex={-1}>

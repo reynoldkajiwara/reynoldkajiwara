@@ -12,7 +12,11 @@
       "Suggest one introductory course and one department talk as a low-cost test of interest."
     ],
     "avoid": "Reciting the official definition with its list of five disciplines. It is accurate and tells a first-year student nothing. Also avoid selling the major as a teaching certificate.",
-    "concepts": ["interlanguage", "age-rate-vs-attainment", "oral-corrective-feedback", "language-maintenance-shift", "douglas-fir-transdisciplinary-framework"]
+    "concepts": ["interlanguage", "age-rate-vs-attainment", "oral-corrective-feedback", "language-maintenance-shift", "douglas-fir-transdisciplinary-framework"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" },
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "sls-vs-linguistics",
@@ -26,7 +30,11 @@
       "Neither is a wrong choice early on. Take an introductory course in each, then read the current catalog together to see what counts where."
     ],
     "avoid": "Running down linguistics as abstract or impractical. It is a neighboring field with shared roots, and some students belong there. Do not promise that courses carry over between the majors without checking.",
-    "concepts": ["descriptive-vs-prescriptive-grammar", "interlanguage", "error-analysis", "linguistic-typology"]
+    "concepts": ["descriptive-vs-prescriptive-grammar", "interlanguage", "error-analysis", "linguistic-typology"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" },
+      { "label": "UH Mānoa Department of Linguistics", "url": "https://manoa.hawaii.edu/linguistics/" }
+    ]
   },
   {
     "id": "just-teaching-english",
@@ -41,7 +49,11 @@
     ],
     "avoid": "Saying 'you can do anything with it.' It sounds like a dodge. Name specific jobs, and say which ones need a further credential.",
     "concepts": ["teaching-contexts-esl-efl", "needs-analysis", "language-policy-planning", "assessment-testing-evaluation"],
-    "pathways": ["corporate-training", "language-assessment", "academic-advising-student-affairs", "international-education"]
+    "pathways": ["corporate-training", "language-assessment", "academic-advising-student-affairs", "international-education"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "sls-vs-language-major",
@@ -56,7 +68,11 @@
     ],
     "avoid": "Recruiting them away from Japanese. If the goal is proficiency, the language department is the right home, and this major is the complement.",
     "concepts": ["skill-acquisition-theory", "fossilization", "l2-pragmatics-and-pragmatic-failure", "crosslinguistic-influence"],
-    "pathways": ["k12-world-languages", "international-education"]
+    "pathways": ["k12-world-languages", "international-education"],
+    "links": [
+      { "label": "UH Mānoa SLS: minors", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/minors.php" },
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "teach-hawaii-public-schools",
@@ -72,7 +88,12 @@
     ],
     "avoid": "Describing the licensure route from memory, or implying the major 'counts toward' a license. Look up the current rules together, or hand off to the College of Education.",
     "concepts": ["bics-calp", "english-learner-labels", "pidgin-in-hawaii-schools", "content-based-instruction-and-clil"],
-    "pathways": ["k12-multilingual-learners", "k12-world-languages"]
+    "pathways": ["k12-multilingual-learners", "k12-world-languages"],
+    "links": [
+      { "label": "Hawaiʻi Teacher Standards Board: licenses and permits", "url": "https://www.hawaiiteacherstandardsboard.org/apps/pages/index.jsp?uREC_ID=4411937&type=d&pREC_ID=2643625" },
+      { "label": "UH Mānoa College of Education", "url": "https://coe.hawaii.edu/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "korean-and-technology",
@@ -87,7 +108,10 @@
     ],
     "avoid": "Promising a tech career from this degree alone. Without programming and statistics beside it, the engineering roles stay closed.",
     "concepts": ["language-learning-apps", "call-evaluation-criteria", "corpus-basics", "learner-corpora", "large-language-models-basics"],
-    "pathways": ["language-learning-technology", "nlp-ai-language-data", "translation-localization"]
+    "pathways": ["language-learning-technology", "nlp-ai-language-data", "translation-localization"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "loves-grammar",
@@ -134,7 +158,76 @@
     ],
     "avoid": "Presenting the major as the route in, or quoting licensing steps from memory. Also avoid treating immersion as just another teaching job.",
     "concepts": ["hawaiian-language-revitalization", "immersion-education", "new-speakers", "language-revitalization-approaches"],
-    "pathways": ["hawaiian-immersion", "language-revitalization-documentation"]
+    "pathways": ["hawaiian-immersion", "language-revitalization-documentation"],
+    "links": [
+      { "label": "Kahuawaiola: program requirements", "url": "https://olelo.hawaii.edu/en/khuok/mokunakalaiike/mulipuka/kwo/na-koina" },
+      { "label": "UH Mānoa College of Education", "url": "https://coe.hawaii.edu/" },
+      { "label": "Hawaiʻi Teacher Standards Board: licenses and permits", "url": "https://www.hawaiiteacherstandardsboard.org/apps/pages/index.jsp?uREC_ID=4411937&type=d&pREC_ID=2643625" }
+    ]
+  },
+  {
+    "id": "declare-the-major",
+    "who": "prospective student",
+    "ask": "I think I want to major in Second Language Studies. How do I actually declare it? Is there an application, or do I just start taking the classes?",
+    "underneath": "The steps to make it official, and whether anything stands between them and the major.",
+    "points": [
+      "Welcome the decision, then show them where the steps are written. The department's page for the bachelor's degree (BA) has a section on declaring the major. Read it together instead of describing it from memory.",
+      "Book an advising appointment to declare. It is a good moment to look at the whole plan, not only a form.",
+      "If they are not yet a UH Mānoa student, open the department's contact page together. It lists how to book advising.",
+      "Ask what drew them to the major. The answer shapes which first courses and which experiences to suggest.",
+      "If they are also thinking about a second major or a minor, treat that as its own conversation and check its steps on the official pages too."
+    ],
+    "avoid": "Saying 'just take the classes,' or walking them through forms from memory. Steps and forms change, so open the current page. Do not guess at how courses they have already taken will count.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "identity-investment"],
+    "pathways": ["academic-advising-student-affairs"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" },
+      { "label": "UH Mānoa SLS: contact and advising", "url": "https://manoa.hawaii.edu/sls/contact/contact_us/index.php" }
+    ],
+    "checked": "2026-12"
+  },
+  {
+    "id": "transfer-credits",
+    "who": "prospective student",
+    "ask": "I have about forty credits from a community college, including a linguistics class and two semesters of Japanese. Will those count toward this major, or am I starting over?",
+    "underneath": "Whether time and money already spent will carry over, and how long the degree will take.",
+    "points": [
+      "Say plainly that you cannot answer course by course today. How credits transfer is settled by an official evaluation of their transcripts, not by an advisor's guess.",
+      "Open the University of Hawaiʻi transfer database together. It shows how courses have transferred before, and it says itself that it is a guide, not a promise.",
+      "Separate two questions: whether a course transfers to the university, and whether it then counts toward the major. The department answers the second, once the first is settled.",
+      "Ask them to bring unofficial transcripts and course descriptions to an advising appointment, so the conversation starts from their real record.",
+      "Reassure without promising. Many students arrive with credits from other campuses, and planning around them is routine work."
+    ],
+    "avoid": "Promising that a course will count before the official evaluation, or saying that it will not. Both are guesses. Do not estimate a graduation date until the evaluation is in.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "proficiency-frameworks-actfl-cefr"],
+    "links": [
+      { "label": "UH System: course transfer database", "url": "https://www.hawaii.edu/transfer/transfer-database.php" },
+      { "label": "UH Mānoa Admissions: transfer students", "url": "https://manoa.hawaii.edu/admissions/transfer/" },
+      { "label": "UH Mānoa SLS: contact and advising", "url": "https://manoa.hawaii.edu/sls/contact/contact_us/index.php" }
+    ],
+    "checked": "2026-12"
+  },
+  {
+    "id": "minor-or-double-major",
+    "who": "prospective student",
+    "ask": "I'm a psychology major, and I keep taking language classes for fun. Should I add Second Language Studies as a minor, or go all the way to a double major? How would I even start?",
+    "underneath": "Whether more credentials are worth the time, and how to add one without delaying graduation.",
+    "points": [
+      "Start with why. Ask what they want it for: teaching, graduate school, research on bilingual minds, work with multilingual clients. The goal decides how much is worth adding.",
+      "Open the department's minors page and its bachelor's degree (BA) page together. The minors page describes the department's minors and how to declare one. The BA page covers a double major.",
+      "Look at their STAR degree check and the current catalog together to see how much each choice would add to the terms they have left.",
+      "Suggest they also talk with their psychology advisor. Each program advises on its own courses, and both should see the plan.",
+      "Book an advising appointment with the department before they file anything, so the whole plan is checked once."
+    ],
+    "avoid": "Promising that courses will count toward both programs, or that a double major fits in four years. Both depend on the catalog and their own record, so check before answering.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "individual-differences", "bilingual-language-processing"],
+    "pathways": ["graduate-school-research", "speech-language-pathology"],
+    "links": [
+      { "label": "UH Mānoa SLS: minors", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/minors.php" },
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" },
+      { "label": "UH Mānoa SLS: contact and advising", "url": "https://manoa.hawaii.edu/sls/contact/contact_us/index.php" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "not-want-to-teach",
@@ -150,7 +243,10 @@
     ],
     "avoid": "Persuading them to give teaching another try, or listing twenty careers. Two realistic options with next steps are worth more than a brochure.",
     "concepts": ["needs-analysis", "program-evaluation", "survey-questionnaire-research", "interviews-narrative-inquiry"],
-    "pathways": ["ux-research-content-design", "corporate-training", "international-education", "academic-advising-student-affairs"]
+    "pathways": ["ux-research-content-design", "corporate-training", "international-education", "academic-advising-student-affairs"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" }
+    ]
   },
   {
     "id": "japanese-and-business",
@@ -166,7 +262,11 @@
     ],
     "avoid": "Telling them language skills are always in demand. Employers hire for a job. Proficiency plus a demonstrated skill gets hired, and enthusiasm for Japan does not.",
     "concepts": ["politeness-and-face", "l2-pragmatics-and-pragmatic-failure", "needs-analysis", "english-for-specific-purposes", "proficiency-frameworks-actfl-cefr"],
-    "pathways": ["corporate-training", "international-education", "translation-localization", "teach-abroad-programs"]
+    "pathways": ["corporate-training", "international-education", "translation-localization", "teach-abroad-programs"],
+    "links": [
+      { "label": "JET Program USA: eligibility criteria", "url": "https://jetprogramusa.org/eligibility-criteria/" },
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "immigrant-families",
@@ -182,7 +282,10 @@
     ],
     "avoid": "Romanticizing the work or skipping the pay conversation. Also avoid treating them as a ready-made interpreter. That undersells the profession and can put them in situations they are not trained for.",
     "concepts": ["linguistic-human-rights", "family-language-policy", "additive-subtractive-bilingualism", "needs-analysis", "heritage-language-learners"],
-    "pathways": ["immigrant-services-language-access", "interpreting", "adult-esl-us"]
+    "pathways": ["immigrant-services-language-access", "interpreting", "adult-esl-us"],
+    "links": [
+      { "label": "Hawaiʻi Office of Language Access", "url": "https://health.hawaii.gov/ola/" }
+    ]
   },
   {
     "id": "heritage-ilokano",
@@ -197,7 +300,10 @@
       "Speaking and reading can be built. Look in the current catalog together for Ilokano courses, and ask about sections suited to heritage learners."
     ],
     "avoid": "Quick reassurance followed by a course suggestion. Stay with the shame first. Never call their Ilokano 'broken' or 'kitchen' language, even in sympathy.",
-    "concepts": ["heritage-language-learners", "defining-bilingualism", "language-maintenance-shift", "language-attitudes-prestige", "identity-investment"]
+    "concepts": ["heritage-language-learners", "defining-bilingualism", "language-maintenance-shift", "language-attitudes-prestige", "identity-investment"],
+    "links": [
+      { "label": "UH Mānoa Ilokano Language and Literature Program", "url": "https://manoa.hawaii.edu/ilokano/" }
+    ]
   },
   {
     "id": "wants-speech-pathology",
@@ -213,7 +319,10 @@
     ],
     "avoid": "Saying the major 'prepares you for' speech pathology and leaving it there. Without the prerequisites planned in, they lose time after graduating.",
     "concepts": ["simultaneous-sequential-bilingualism", "difference-not-deficit", "articulatory-phonetics-and-ipa", "phonemes-and-allophones", "test-fairness-and-bias"],
-    "pathways": ["speech-language-pathology"]
+    "pathways": ["speech-language-pathology"],
+    "links": [
+      { "label": "UH Mānoa CSD: prerequisite program", "url": "https://csd.jabsom.hawaii.edu/prerequisite-program/index.html" }
+    ]
   },
   {
     "id": "teach-abroad-after-graduation",
@@ -229,7 +338,11 @@
     ],
     "avoid": "Answering the certificate question from memory, or assuming they hold a US passport. Citizenship rules decide eligibility, so ask before recommending a program.",
     "concepts": ["teaching-contexts-esl-efl", "communicative-language-teaching", "native-speakerism", "l1-use-in-the-classroom"],
-    "pathways": ["teach-abroad-programs", "efl-career-abroad"]
+    "pathways": ["teach-abroad-programs", "efl-career-abroad"],
+    "links": [
+      { "label": "JET Program USA: eligibility criteria", "url": "https://jetprogramusa.org/eligibility-criteria/" },
+      { "label": "EPIK: eligibility", "url": "https://www.epik.go.kr/web/epik/contents/Eligibility" }
+    ]
   },
   {
     "id": "accent-and-hiring",
@@ -245,7 +358,12 @@
     ],
     "avoid": "Saying the bias does not exist, or sending them to 'accent reduction.' The first is false, and the second confirms the idea that their accent is the problem.",
     "concepts": ["pronunciation-intelligibility-principle", "native-speakerism", "nnest-movement", "english-as-lingua-franca", "accent-bias-linguistic-discrimination"],
-    "pathways": ["efl-career-abroad", "adult-esl-us"]
+    "pathways": ["efl-career-abroad", "adult-esl-us"],
+    "links": [
+      { "label": "TESOL: statement on nonnative English-speaking teachers (PDF)", "url": "https://www.tesol.org/media/d2gfeisk/position-statement-against-nnest-discrimination-march-2006-1.pdf" },
+      { "label": "UH Mānoa Center for Academic Spoken English", "url": "https://manoa.hawaii.edu/case/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "why-statistics",
@@ -261,7 +379,10 @@
     ],
     "avoid": "Promising it will be easy, or agreeing that they will never use it. Do not state which course satisfies what without checking.",
     "concepts": ["descriptive-statistics", "effect-size-confidence-intervals", "reading-research-article", "language-assessment-literacy"],
-    "pathways": ["language-assessment", "ux-research-content-design", "language-learning-technology"]
+    "pathways": ["language-assessment", "ux-research-content-design", "language-learning-technology"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "ai-tools-in-class",
@@ -292,7 +413,11 @@
     ],
     "avoid": "Recruiting for your own graduate program, or treating graduate school as the default next step. Do not quote deadlines or eligibility from memory.",
     "concepts": ["action-research", "teaching-contexts-esl-efl", "reading-research-article", "postmethod-condition"],
-    "pathways": ["graduate-school-research", "teach-abroad-programs", "efl-career-abroad"]
+    "pathways": ["graduate-school-research", "teach-abroad-programs", "efl-career-abroad"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA+MA Pathway", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ba+ma-pathway.php" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "speaking-anxiety",
@@ -307,7 +432,11 @@
       "If dropping would affect a requirement or their timeline, check the catalog and their degree audit together before deciding."
     ],
     "avoid": "Telling them to relax, or agreeing that they are not a language person. Do not answer the drop question before seeing what it does to their degree plan.",
-    "concepts": ["foreign-language-anxiety", "willingness-to-communicate", "foreign-language-enjoyment", "learner-beliefs-mindsets", "teaching-speaking-caf"]
+    "concepts": ["foreign-language-anxiety", "willingness-to-communicate", "foreign-language-enjoyment", "learner-beliefs-mindsets", "teaching-speaking-caf"],
+    "links": [
+      { "label": "STAR degree check (UH sign-in)", "url": "https://www.star.hawaii.edu/studentinterface/" },
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
   },
   {
     "id": "pidgin-speaker-teaching",
@@ -323,7 +452,75 @@
     ],
     "avoid": "Advising them to 'just speak proper English at work.' It repeats the insult. Also avoid pretending the bias has disappeared.",
     "concepts": ["hawaii-creole-pidgin", "pidgin-in-hawaii-schools", "standard-language-ideology", "speech-community-repertoire", "culturally-sustaining-pedagogy-talk-story"],
-    "pathways": ["k12-multilingual-learners"]
+    "pathways": ["k12-multilingual-learners"],
+    "links": [
+      { "label": "Sato Center for Pidgin, Creole and Dialect Studies", "url": "https://www.hawaii.edu/satocenter/" },
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" }
+    ]
+  },
+  {
+    "id": "what-to-take-first",
+    "who": "current major",
+    "ask": "I just declared the major. What should I take first? I don't want to waste a semester on the wrong classes.",
+    "underneath": "A sensible order, and reassurance that one semester's choice will not derail them.",
+    "points": [
+      "Open the current catalog's sample plan for the major and the department's page for the bachelor's degree (BA) together. Plan from the official pages, not from what a friend took.",
+      "Look at their STAR degree check with them, so the plan starts from what they have already done.",
+      "Check which courses are offered next term on the department's course pages. A course in a sample plan is not offered every semester.",
+      "Ask what they want from the major. Someone drawn to teaching and someone drawn to Pidgin and language in Hawaiʻi may start with different courses.",
+      "Set up regular advising, so the plan is revised each term instead of guessed."
+    ],
+    "avoid": "Handing over a list of courses from memory, or naming prerequisites without checking. Course rules and schedules change, so read them together from the current pages.",
+    "concepts": ["douglas-fir-transdisciplinary-framework", "hawaii-creole-pidgin", "learner-agency"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: BA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1814" },
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" },
+      { "label": "STAR degree check (UH sign-in)", "url": "https://www.star.hawaii.edu/studentinterface/" }
+    ],
+    "checked": "2026-12"
+  },
+  {
+    "id": "on-track-to-graduate",
+    "who": "current major",
+    "ask": "I'm a junior. Am I on track to graduate in four years? I honestly can't tell what I still need.",
+    "underneath": "Worry about time and money, and a need to see the whole picture in one place.",
+    "points": [
+      "Do not answer from memory. Open their STAR degree check together and read what it shows as done, in progress and still needed.",
+      "Compare it with the current catalog, and look into anything that seems wrong, such as a transfer course or an approved substitution that does not appear.",
+      "Check what is offered in the terms they have left. A plan that depends on one course in one semester needs a backup.",
+      "Send each open question to the office that decides it: the department for the major, and the college advising center for general requirements.",
+      "End with a written plan, term by term, and a date to look at it again together."
+    ],
+    "avoid": "A cheerful 'you're fine' or a worried 'you're behind' before the degree check is open. Do not quote credit totals or rules yourself. The degree check and the catalog are the record.",
+    "concepts": ["learner-agency", "learner-autonomy-self-regulation"],
+    "links": [
+      { "label": "STAR degree check (UH sign-in)", "url": "https://www.star.hawaii.edu/studentinterface/" },
+      { "label": "UH Mānoa: Arts, Languages & Letters Advising Center", "url": "https://manoa.hawaii.edu/advising/" },
+      { "label": "UH Mānoa SLS: contact and advising", "url": "https://manoa.hawaii.edu/sls/contact/contact_us/index.php" }
+    ],
+    "checked": "2026-12"
+  },
+  {
+    "id": "getting-into-practicum",
+    "who": "current major",
+    "ask": "How do I get into the practicum, SLS 475? I want real classroom experience before I graduate, but I don't know when to take it or what I need first.",
+    "underneath": "How to plan for a hands-on course, and whether they are ready for it.",
+    "points": [
+      "Open the current catalog entry for SLS 475 together and read what it lists for taking the course. Do not recite it from memory.",
+      "Check when it is offered on the department's course pages, and plan back from that term.",
+      "Ask what kind of classroom they hope to see: children or adults, English or another language. That shapes the conversation about where they might observe.",
+      "Send them to department advising for how placements are arranged and how early to ask. The catalog describes work with mentor teachers at cooperating schools, so timing matters.",
+      "If they want experience sooner, suggest tutoring or volunteering now. It gives the practicum more to build on."
+    ],
+    "avoid": "Promising a placement, a particular school or a semester. Do not state prerequisites or deadlines from memory. Read the catalog together and ask the department.",
+    "concepts": ["classroom-observation-research", "zpd-scaffolding", "l1-use-in-the-classroom"],
+    "pathways": ["k12-multilingual-learners", "adult-esl-us"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: SLS 475", "url": "https://catalog.manoa.hawaii.edu/preview_course_nopop.php?catoid=4&coid=74728" },
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" },
+      { "label": "UH Mānoa SLS: contact and advising", "url": "https://manoa.hawaii.edu/sls/contact/contact_us/index.php" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "parent-jobs",
@@ -339,7 +536,10 @@
     ],
     "avoid": "Skills talk ('critical thinking, intercultural communication') in place of job titles and numbers. A worried parent hears that as evasion. Do not promise placement.",
     "concepts": ["teaching-contexts-esl-efl", "needs-analysis", "proficiency-frameworks-actfl-cefr"],
-    "pathways": ["teach-abroad-programs", "academic-advising-student-affairs", "international-education", "adult-esl-us"]
+    "pathways": ["teach-abroad-programs", "academic-advising-student-affairs", "international-education", "adult-esl-us"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" }
+    ]
   },
   {
     "id": "parent-bilingual-delay",
@@ -402,7 +602,11 @@
     ],
     "avoid": "A flat yes or no. Also avoid presenting the combined pathway as the plan before checking eligibility, and before the student has said she wants graduate school.",
     "concepts": ["teaching-contexts-esl-efl", "english-for-specific-purposes", "program-evaluation"],
-    "pathways": ["teach-abroad-programs", "corporate-training", "k12-multilingual-learners", "graduate-school-research"]
+    "pathways": ["teach-abroad-programs", "corporate-training", "k12-multilingual-learners", "graduate-school-research"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA+MA Pathway", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ba+ma-pathway.php" },
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" }
+    ]
   },
   {
     "id": "parent-study-abroad",
@@ -418,7 +622,10 @@
     ],
     "avoid": "Saying immersion always works. Some students come home with little gain. Do not quote costs or scholarship amounts yourself.",
     "concepts": ["study-abroad-outcomes", "interaction-hypothesis", "language-learning-apps", "telecollaboration-virtual-exchange", "willingness-to-communicate"],
-    "pathways": ["international-education"]
+    "pathways": ["international-education"],
+    "links": [
+      { "label": "UH Mānoa Study Abroad Center", "url": "https://www.studyabroad.hawaii.edu/" }
+    ]
   },
   {
     "id": "colleague-what-field-studies",
@@ -433,7 +640,10 @@
       "Offer a connection: you can point them to colleagues who work on supporting multilingual students in content courses."
     ],
     "avoid": "A lecture on the field's history, or bristling at 'English classes.' Two good examples and an offer of help do more than a definition.",
-    "concepts": ["douglas-fir-transdisciplinary-framework", "research-paradigms", "psycholinguistic-online-methods", "validity"]
+    "concepts": ["douglas-fir-transdisciplinary-framework", "research-paradigms", "psycholinguistic-online-methods", "validity"],
+    "links": [
+      { "label": "UH Mānoa Department of Second Language Studies", "url": "https://manoa.hawaii.edu/sls/" }
+    ]
   },
   {
     "id": "colleague-pidgin-broken-english",
@@ -448,7 +658,11 @@
       "Mention the department's Sato Center, which studies Pidgin, as a resource."
     ],
     "avoid": "Scolding the colleague, or implying that anything goes in a lab report. They are right that students need the genre. They are wrong about why students lack it.",
-    "concepts": ["hawaii-creole-pidgin", "pidgins-and-creoles", "difference-not-deficit", "genre-and-register", "standard-language-ideology"]
+    "concepts": ["hawaii-creole-pidgin", "pidgins-and-creoles", "difference-not-deficit", "genre-and-register", "standard-language-ideology"],
+    "links": [
+      { "label": "Sato Center for Pidgin, Creole and Dialect Studies", "url": "https://www.hawaii.edu/satocenter/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "colleague-test-score",
@@ -463,7 +677,10 @@
       "For campus support and the requirement itself, look at the current university pages. Do not quote policy from memory."
     ],
     "avoid": "Agreeing that she 'shouldn't have been admitted,' or defending the test as proof she is fine. The score did its limited job, and the rest is teaching.",
-    "concepts": ["standardized-proficiency-tests", "standard-setting-and-cut-scores", "validity", "bics-calp", "english-for-specific-purposes"]
+    "concepts": ["standardized-proficiency-tests", "standard-setting-and-cut-scores", "validity", "bics-calp", "english-for-specific-purposes"],
+    "links": [
+      { "label": "UH Mānoa English Language Institute", "url": "https://manoa.hawaii.edu/eli/" }
+    ]
   },
   {
     "id": "colleague-ai-detector",
@@ -478,7 +695,10 @@
       "For the reporting procedure itself, follow the current campus policy, read fresh."
     ],
     "avoid": "Treating the percentage as proof, or assuring the colleague that she surely did not use AI. You do not know either way, and the next step is a conversation.",
-    "concepts": ["ai-detection-academic-integrity", "large-language-models-basics", "machine-translation-language-learning", "test-fairness-and-bias"]
+    "concepts": ["ai-detection-academic-integrity", "large-language-models-basics", "machine-translation-language-learning", "test-fairness-and-bias"],
+    "links": [
+      { "label": "UH Mānoa Office of Student Conduct", "url": "https://manoa.hawaii.edu/studentconduct/" }
+    ]
   },
   {
     "id": "colleague-grammar-errors",
@@ -509,7 +729,12 @@
     ],
     "avoid": "Confirming that 'some people just can't,' or insisting that 'anyone can if they try.' The first closes a door, and the second blames her.",
     "concepts": ["language-aptitude", "specific-learning-differences", "learner-beliefs-mindsets", "foreign-language-anxiety", "language-learning-strategies"],
-    "pathways": ["academic-advising-student-affairs"]
+    "pathways": ["academic-advising-student-affairs"],
+    "links": [
+      { "label": "KOKUA Program: services for students with disabilities", "url": "https://www.hawaii.edu/kokua/" },
+      { "label": "UH Mānoa General Education: Hawaiian or second language", "url": "https://manoa.hawaii.edu/gened/req/hsl/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "employer-what-graduates-do",
@@ -525,7 +750,10 @@
     ],
     "avoid": "Overselling, or vouching for an individual applicant's abilities that you have not seen. Describe the training, and let the candidate and the portfolio make the case.",
     "concepts": ["needs-analysis", "genre-and-register", "l2-pragmatics-and-pragmatic-failure", "survey-questionnaire-research"],
-    "pathways": ["ux-research-content-design", "corporate-training"]
+    "pathways": ["ux-research-content-design", "corporate-training"],
+    "links": [
+      { "label": "UH Mānoa SLS: BA program, advising and careers", "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php" }
+    ]
   },
   {
     "id": "employer-native-speakers-only",
@@ -557,7 +785,11 @@
     ],
     "avoid": "Saying yes to be helpful. It puts patients and students at risk. Do not explain the clinic's legal obligations yourself. Point them to the proper office.",
     "concepts": ["defining-bilingualism", "linguistic-human-rights", "needs-analysis", "genre-and-register"],
-    "pathways": ["interpreting", "immigrant-services-language-access"]
+    "pathways": ["interpreting", "immigrant-services-language-access"],
+    "links": [
+      { "label": "Hawaiʻi Office of Language Access", "url": "https://health.hawaii.gov/ola/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "employer-workplace-english",
@@ -589,7 +821,13 @@
     ],
     "avoid": "Encouraging the dream without the numbers, or talking them out of it. Give the odds, then help them test the interest at low cost.",
     "concepts": ["research-paradigms", "reading-research-article", "instructed-sla-effectiveness"],
-    "pathways": ["graduate-school-research", "efl-career-abroad"]
+    "pathways": ["graduate-school-research", "efl-career-abroad"],
+    "links": [
+      { "label": "UH Mānoa SLS: PhD program", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/phd-program.php" },
+      { "label": "UH Mānoa SLS: MA program", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ma-program.php" },
+      { "label": "AAUP: tenure and contingency data, fall 2023", "url": "https://www.aaup.org/academe/issues/spring-2025/data-snapshot-tenure-and-contingency-us-higher-education-fall-2023" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "applicant-career-changer",
@@ -605,7 +843,11 @@
     ],
     "avoid": "Guaranteeing admission, or listing requirements from memory. Encourage honestly and send them to the official pages.",
     "concepts": ["douglas-fir-transdisciplinary-framework", "research-paradigms", "experimental-quasi-experimental-design", "identity-investment"],
-    "pathways": ["graduate-school-research", "adult-esl-us", "immigrant-services-language-access"]
+    "pathways": ["graduate-school-research", "adult-esl-us", "immigrant-services-language-access"],
+    "links": [
+      { "label": "UH Mānoa SLS: graduate admissions and deadlines", "url": "https://manoa.hawaii.edu/sls/academics/admissions1.php" },
+      { "label": "UH Mānoa SLS: MA program", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ma-program.php" }
+    ]
   },
   {
     "id": "applicant-ma-and-license",
@@ -621,7 +863,13 @@
     ],
     "avoid": "Letting them enroll on a wrong assumption because the program wants applicants. Do not describe licensure routes or permits from memory.",
     "concepts": ["english-learner-labels", "bics-calp", "content-based-instruction-and-clil", "us-bilingual-education-policy"],
-    "pathways": ["k12-multilingual-learners", "adult-esl-us", "graduate-school-research"]
+    "pathways": ["k12-multilingual-learners", "adult-esl-us", "graduate-school-research"],
+    "links": [
+      { "label": "UH Mānoa Catalog 2026–2027: MA in Second Language Studies", "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=2002" },
+      { "label": "Hawaiʻi Teacher Standards Board: licenses and permits", "url": "https://www.hawaiiteacherstandardsboard.org/apps/pages/index.jsp?uREC_ID=4411937&type=d&pREC_ID=2643625" },
+      { "label": "UH Mānoa College of Education", "url": "https://coe.hawaii.edu/" }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "applicant-experienced-teacher",
@@ -637,7 +885,10 @@
     ],
     "avoid": "Implying that their teaching has been uninformed, or selling the degree as a sure promotion.",
     "concepts": ["postmethod-condition", "action-research", "oral-corrective-feedback", "instructed-sla-effectiveness", "language-assessment-literacy"],
-    "pathways": ["efl-career-abroad", "language-program-administration", "graduate-school-research"]
+    "pathways": ["efl-career-abroad", "language-program-administration", "graduate-school-research"],
+    "links": [
+      { "label": "UH Mānoa SLS: MA program", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ma-program.php" }
+    ]
   },
   {
     "id": "applicant-statement-of-purpose",
@@ -653,6 +904,10 @@
     ],
     "avoid": "Offering a template, or rewriting it for them. Do not name a faculty member as a likely advisor without knowing whether that person is taking students.",
     "concepts": ["third-language-acquisition", "crosslinguistic-influence", "teaching-listening", "reading-research-article"],
-    "pathways": ["graduate-school-research"]
+    "pathways": ["graduate-school-research"],
+    "links": [
+      { "label": "UH Mānoa SLS: graduate admissions and deadlines", "url": "https://manoa.hawaii.edu/sls/academics/admissions1.php" },
+      { "label": "UH Mānoa SLS: MA program", "url": "https://manoa.hawaii.edu/sls/academics/grad-programs/ma-program.php" }
+    ]
   }
 ]

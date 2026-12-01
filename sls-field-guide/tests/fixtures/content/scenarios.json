@@ -17,7 +17,14 @@
     "pathways": [
       "teach-abroad-programs",
       "language-assessment"
-    ]
+    ],
+    "links": [
+      {
+        "label": "UH Mānoa SLS: BA program, advising and careers",
+        "url": "https://manoa.hawaii.edu/sls/academics/ug-programs/ba-program.php"
+      }
+    ],
+    "checked": "2026-12"
   },
   {
     "id": "pidgin-broken-english",

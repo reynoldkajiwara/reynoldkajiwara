@@ -436,6 +436,10 @@
 
 /* ───────────────────────── Welcome ───────────────────────── */
 
+.today-welcome__audience {
+  margin-bottom: var(--sp-5);
+}
+
 .today-welcome__progress {
   display: flex;
   flex-direction: column;

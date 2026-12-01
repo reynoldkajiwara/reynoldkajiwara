@@ -33,6 +33,11 @@ Three short steps on one screen-flow, each skippable, under a minute in total.
 Finish sets `welcomed` and goes to the first lesson (`learn-<first concept in the plan>`). Say in one line where
 progress is kept (this device, or the Claude account when available).
 
+Under the header, on every step, the audience note (`AudienceNote`): "This is an advisor's study tool. If you are a student
+with a question about your own plan, contact Second Language Studies (SLS) advising. Nothing you type here is sent to the
+department." The link goes to the department's public Contact Us page (`src/lib/official.ts`). The link is public, so a
+student must never mistake the guide, or the desk, for a way to ask the department something.
+
 ### Today (`today`)
 
 The plan for the day, from `todayPlan()`.
@@ -64,7 +69,8 @@ on or off (with one line on why they help), calm motion. **Your data**: where it
 What this is and who it is for. How learning works here (five lines). **How the content was made and checked**:
 drafted by an AI model from the published literature, fact-checked against sources, each concept lists its sources,
 errors are possible, and what to do on finding one (check the cited source; note it in the notebook). Program facts
-come from the department's public pages; requirements live in the handbook and catalog. Keyboard shortcuts.
+come from the department's public pages; requirements and current offerings live on the department's BA page, in the
+current catalog and with SLS advising, each a real link (`src/lib/official.ts`). Keyboard shortcuts.
 Type credits (Gentium and Atkinson Hyperlegible, SIL Open Font License). Content version and build date.
 
 ---
@@ -207,24 +213,35 @@ Two doors below: **The advising desk** and **Courses**.
 Summary; when the pathway has a film, the film (`FilmPlayer`) with a one-line lead-in ("A 45-second look at
 this path"), centered above the text on a phone and beside it from 37.5rem; what the work is like; what it takes to get in; where further study leads; example titles and employers;
 first steps for an undergraduate (a list); honest limits (caution callout); the Hawaiʻi angle (callout).
+Under the film, one line: "Before you plan, check the sources listed below.", where "sources listed below" is a button
+that moves to the **Sources to check** section and puts focus on its heading (a hash link would change the route).
 **What it draws on**: its strands and its concepts as rows with mastery, "You have learned 4 of 9", and
-"Practice these" (`drill-path-<id>`). Links out (new tab).
+"Practice these" (`drill-path-<id>`). **Sources to check**: its links out (new tab), and, when the pathway has `checked`,
+"Checked Dec 2026. Rules change, so confirm on the official page."
 
 ### The advising desk (`desk`) and a question (`ask-<id>`)
 
-- List: grouped by who is asking, showing each question in their words and whether you have practised it.
-- Page: the question as a quotation; "What is really being asked" behind a reveal; a text area (with dictation) for
-  your answer, saved by `setDeskAnswer`; "Compare" shows what a strong answer covers as a checklist, and the tempting
-  answer to avoid; Claude feedback when available (`ai.reviewDeskAnswer`); related concepts and pathways.
+- List: the audience note under the header (as on Welcome); grouped by who is asking, showing each question in their
+  words and whether you have practised it; at the foot, **Official pages**: the department's BA page, the current catalog
+  and SLS advising, with "The desk is practice in how to answer. This guide does not state requirements. For requirements
+  and current offerings, check the official pages above."
+- Page: the question as a quotation; under "Your answer", the audience note first; "What is really being asked" behind a
+  reveal; a text area (with dictation) for your answer, saved by `setDeskAnswer`; "Compare" shows what a strong answer
+  covers as a checklist, and the tempting answer to avoid; Claude feedback when available (`ai.reviewDeskAnswer`);
+  **Where to check**: the question's own `links` (official pages its answer sends the reader to) and its `checked` line,
+  when it has them; related concepts and pathways.
 
 ### Courses (`courses`) and Course (`course-<slug>`)
 
 - List: code, title, a line about it; "Film, 45 seconds" when the course has a film (`content/films.json`, kind
   `course`, `ref` the course slug such as `sls-302`).
 - Page: about; when the course has a film, the film (`FilmPlayer`) with the lead-in "A 45-second look at this
-  course", placed as on a pathway page (first and centered on a phone, beside the ideas from 37.5rem); "Ideas a
-  student is likely to meet" as concept rows with mastery; the public source link; and the
-  standing note: "Drawn from the public catalog. For requirements and current offerings, see the handbook and catalog."
+  course", placed as on a pathway page (first and centered on a phone, beside the ideas from 37.5rem), and under it the
+  film's own closing line with real links: "To see when SLS 302 is offered, check the current catalog or ask the
+  department."; "Ideas a student is likely to meet" as concept rows with mastery; **Source and official pages**: the
+  course in the public catalog, the department's BA page, the current catalog and SLS advising, then the standing note:
+  "Drawn from the public catalog. This guide does not state requirements. For requirements and current offerings, check
+  the official pages above." The course list ends with the same official pages and note.
 
 ---
 

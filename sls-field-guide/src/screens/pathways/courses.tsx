@@ -6,12 +6,13 @@ import { href, route } from '../../lib/router';
 import { state } from '../../lib/store';
 import type { Course } from '../../lib/types';
 import { Button, Cluster, EmptyState, FilmPlayer, Icon, Page, PageHeader, Section, Stack, TextInput } from '../../ui';
-import { ConceptList, NotFound, OutLink, Row, UP, conceptsOf, hostOf, learnedCount, plural } from './shared';
+import { CATALOG, SLS_ADVISING } from '../../lib/official';
+import { ConceptList, NotFound, OfficialSources, Row, UP, conceptsOf, learnedCount, plural } from './shared';
 
 const COURSES = { href: href('courses'), label: 'Courses' };
 
-/** The standing note: the guide maps ideas, it never states policy. */
-const STANDING = 'Drawn from the public catalog. For requirements and current offerings, see the handbook and catalog.';
+/** The standing note's lead: the guide maps ideas from the catalog, it never states policy. */
+const DRAWN = 'Drawn from the public catalog.';
 
 /** The search last typed, kept while the app is open so coming back from a course lands where you were. */
 const query = signal('');
@@ -125,7 +126,9 @@ export function Courses() {
             })
           )}
 
-          <p class="path-standing">{STANDING}</p>
+          <Section title="Official pages">
+            <OfficialSources lead={DRAWN} />
+          </Section>
         </>
       )}
     </Page>
@@ -180,6 +183,17 @@ export function CoursePage() {
           <div class="path-filmed__film">
             <p class="path-filmed__intro">{filmLeadIn(film.seconds, 'this course')}</p>
             <FilmPlayer film={film} />
+            <p class="path-filmed__after">
+              To see when {c.code} is offered, check the{' '}
+              <a href={CATALOG.url} target="_blank" rel="noopener">
+                current catalog<span class="u-visually-hidden"> (opens in a new tab)</span>
+              </a>{' '}
+              or{' '}
+              <a href={SLS_ADVISING.url} target="_blank" rel="noopener">
+                ask the department<span class="u-visually-hidden"> (opens in a new tab)</span>
+              </a>
+              .
+            </p>
           </div>
           <div class="path-filmed__text">{ideas}</div>
         </div>
@@ -187,14 +201,8 @@ export function CoursePage() {
         ideas
       )}
 
-      <Section title="Source">
-        <Stack gap={3}>
-          <div class="path-out-row path-out-row--ruled">
-            <OutLink url={c.sourceUrl}>{c.code} in the public catalog</OutLink>
-            <span class="path-out-row__host">{hostOf(c.sourceUrl)}</span>
-          </div>
-          <p class="path-standing">{STANDING}</p>
-        </Stack>
+      <Section title="Source and official pages">
+        <OfficialSources lead={DRAWN} first={[{ label: `${c.code} in the public catalog`, url: c.sourceUrl }]} />
       </Section>
     </Page>
   );

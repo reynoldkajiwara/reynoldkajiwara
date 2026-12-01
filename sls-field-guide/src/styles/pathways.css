@@ -364,6 +364,32 @@
   margin-top: var(--sp-5);
 }
 
+/* Official pages: the link rows, then the standing note close under them. */
+.path-official > * + .path-standing {
+  margin-top: var(--sp-3);
+}
+
+/* "Checked Dec 2026. Rules change, so confirm on the official page." */
+.path-checked {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+.path-checked > svg {
+  flex: none;
+  margin-top: 0.2em;
+}
+
+/* The audience note under the desk's header. */
+.path-audience {
+  margin-bottom: var(--sp-5);
+}
+
 /* ── The desk: filters ── */
 
 .path-filters {
@@ -581,6 +607,36 @@
   text-align: center;
 }
 
+/* The pointer under a film: where to check before planning. */
+.path-filmed__after {
+  width: 100%;
+  max-width: 22rem;
+  margin: var(--sp-3) 0 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+  text-align: center;
+}
+
+/* A button that reads as a link: it moves within the page, so it is not a route. */
+.path-jump {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-ink);
+  font: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  cursor: pointer;
+}
+
+.path-jump:hover {
+  text-decoration-color: currentColor;
+}
+
 @media (min-width: 37.5rem) {
   .path-filmed {
     grid-template-columns: minmax(0, 40rem) auto;
@@ -600,7 +656,8 @@
     width: min(15rem, calc(var(--film-max-h) * 9 / 16));
   }
 
-  .path-filmed__intro {
+  .path-filmed__intro,
+  .path-filmed__after {
     text-align: left;
   }
 }

@@ -18,6 +18,8 @@ const SOURCE_KINDS = ['book', 'article', 'chapter', 'report', 'web'];
 const PATHWAY_FAMILIES = ['teach', 'build', 'serve', 'study'];
 const ASKERS = ['prospective student', 'current major', 'parent', 'colleague', 'employer', 'graduate applicant'];
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** A `checked` date: year and month. */
+const CHECKED_RE = /^\d{4}-(?:0[1-9]|1[0-2])$/;
 
 export const slug = (s) =>
   String(s)
@@ -136,6 +138,23 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
       if (seen.has(k)) err(where, `duplicate "${k}"`);
       seen.add(k);
     }
+  };
+
+  // Links out (a pathway's sources, a desk question's official pages): a short label and an https address.
+  const links = (w, v) => {
+    unique(`${w}.links`, v, (l) => l?.url);
+    v.forEach((l, i) => {
+      text(`${w}.links[${i}].label`, l?.label, 10);
+      if (!/^https:\/\/\S+$/.test(l?.url || '')) err(`${w}.links[${i}]`, 'url must start with https://');
+    });
+  };
+  // When the facts were last re-checked against their sources: a year and month, "2026-12", never in the future.
+  const checked = (w, v) => {
+    if (v == null) return;
+    if (typeof v !== 'string' || !CHECKED_RE.test(v)) return err(`${w}.checked`, `"${v}" must be a year and month, like "2026-12"`);
+    const now = new Date();
+    const thisMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
+    if (v > thisMonth) err(`${w}.checked`, `${v} is in the future`);
   };
 
   // ── strands ──
@@ -391,12 +410,8 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
     if (list(`${w}.firstSteps`, p.firstSteps, 2, 4)) p.firstSteps.forEach((t, i) => text(`${w}.firstSteps[${i}]`, t, 35));
     if (p.caveats != null) text(`${w}.caveats`, p.caveats, 60);
     if (p.hawaii != null) text(`${w}.hawaii`, p.hawaii, 60);
-    if (list(`${w}.links`, p.links, 1, 6)) {
-      p.links.forEach((l, i) => {
-        text(`${w}.links[${i}].label`, l.label, 10);
-        if (!/^https:\/\/\S+$/.test(l.url || '')) err(`${w}.links[${i}]`, 'url must start with https://');
-      });
-    }
+    if (list(`${w}.links`, p.links, 1, 6)) links(w, p.links);
+    checked(w, p.checked);
   }
 
   // ── desk scenarios ──
@@ -411,6 +426,9 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
     text(`${w}.avoid`, s.avoid, 45);
     if (list(`${w}.concepts`, s.concepts, 1, 6)) conceptRefs(`${w}.concepts`, s.concepts);
     pathwayRefs(`${w}.pathways`, s.pathways);
+    // Official pages the answer sends the reader to: optional, the same shape as a pathway's links.
+    if (s.links != null && list(`${w}.links`, s.links, 1, 3)) links(w, s.links);
+    checked(w, s.checked);
   }
 
   // ── courses ──

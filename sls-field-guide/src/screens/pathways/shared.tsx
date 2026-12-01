@@ -4,6 +4,7 @@ import { content } from '../../lib/content';
 import type { ContentIndex } from '../../lib/contract';
 import { dayNumber } from '../../lib/dates';
 import { filmFor, filmLength } from '../../lib/films';
+import { OFFICIAL_SOURCES, checkedLabel, type OfficialLink } from '../../lib/official';
 import { conceptMastery } from '../../lib/mastery';
 import { href } from '../../lib/router';
 import { state } from '../../lib/store';
@@ -147,6 +148,45 @@ export function OutLink({ url, children }: { url: string; children: ComponentChi
       <Icon name="link-out" size={16} />
       <span class="u-visually-hidden"> (opens in a new tab)</span>
     </a>
+  );
+}
+
+/** Links out as ruled rows, each with the site it goes to. */
+export function LinkRows({ links }: { links: readonly OfficialLink[] }) {
+  return (
+    <ul class="ui-rows">
+      {links.map((l) => (
+        <li key={l.url} class="path-out-row">
+          <OutLink url={l.url}>{l.label}</OutLink>
+          <span class="path-out-row__host">{hostOf(l.url)}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** "Checked Dec 2026. Rules change, so confirm on the official page." Nothing when there is no valid date. */
+export function CheckedNote({ checked }: { checked?: string }) {
+  const when = checkedLabel(checked);
+  if (!when) return null;
+  return (
+    <p class="path-checked">
+      <Icon name="check" size={14} />
+      <span>Checked {when}. Rules change, so confirm on the official page.</span>
+    </p>
+  );
+}
+
+/** The standing note wherever the guide meets policy: it never states requirements, these pages do. */
+export const STANDING = 'This guide does not state requirements. For requirements and current offerings, check the official pages above.';
+
+/** The department's BA page, the current catalog and SLS advising (after any `first` links), with the standing note under them. */
+export function OfficialSources({ lead, first = [] }: { lead?: string; first?: readonly OfficialLink[] }) {
+  return (
+    <div class="path-official">
+      <LinkRows links={[...first, ...OFFICIAL_SOURCES]} />
+      <p class="path-standing">{lead ? `${lead} ${STANDING}` : STANDING}</p>
+    </div>
   );
 }
 

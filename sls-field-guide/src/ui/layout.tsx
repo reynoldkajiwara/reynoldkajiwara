@@ -66,11 +66,13 @@ export interface SectionProps {
   aside?: ComponentChildren;
   children: ComponentChildren;
   class?: string;
+  /** An id for the section, so a button on the page can move to it. Never a route: routes are hash words. */
+  id?: string;
 }
 
-export function Section({ title, aside, children, class: cls }: SectionProps) {
+export function Section({ title, aside, children, class: cls, id }: SectionProps) {
   return (
-    <section class={cx('ui-section', cls)}>
+    <section class={cx('ui-section', cls)} id={id}>
       <div class="ui-section__head">
         <h2 class="ui-section__title">{title}</h2>
         {aside ? <div class="ui-section__aside">{aside}</div> : null}

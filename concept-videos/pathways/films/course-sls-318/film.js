@@ -287,6 +287,9 @@ function title(a, t) {
 const EV = [];
 for (const L of LINES) EV.push({ t: VO[L.id], type: 'vo', id: L.id });
 for (const c of CHUNKS) EV.push({ t: +c.t0.toFixed(3), type: 'cue', t1: +c.t1.toFixed(3), text: c.text });
+// The end title's note, as the last caption (it is on the card, not in the voice), so the .srt, .vtt and the app's cues carry it too.
+// It starts with the card, or when the last spoken caption ends if that is later, so two captions never overlap.
+EV.push({ t: +Math.max(TSTART(), CHUNKS[CHUNKS.length - 1].t1).toFixed(3), type: 'cue', t1: DUR, text: 'To see when SLS 318 is offered,\ncheck the current catalog or ask the department.' });
 for (let i = 0; i < 3; i++) EV.push({ t: .12 + i * .16, type: 'pop', pan: -.3 + i * .3 });
 EV.push({ t: VO.s1 - .5, type: 'title' });
 EV.push({ t: wt('s1', 3) - .2, type: 'blink', pan: -.1 }, { t: wt('s1', 4) - .1, type: 'blink', pan: 0 }, { t: wt('s1', 6) - .2, type: 'blink', pan: .1 }, { t: wt('s1', 10) - .2, type: 'whip', d: .5, pan: -.3 }, { t: wt('s1', 12) - .2, type: 'bubble', pan: -.2 }, { t: wt('s1', 13) - .1, type: 'bubble', pan: .3 }, { t: wt('s1', 15) - .3, type: 'grow', d: 1.0, pan: -.3 });

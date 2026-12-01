@@ -9,9 +9,20 @@ import {
   Button, Callout, Chip, Cluster, EmptyState, FilmPlayer, Icon, Page, PageHeader, Section, Segmented, Stack, StrandMark,
 } from '../../ui';
 import {
-  ConceptList, FAMILIES, NotFound, OutLink, PathwayRow, Row, UP, askerOf, conceptsOf, hostOf, isPracticed, learnedCount,
+  CheckedNote, ConceptList, FAMILIES, LinkRows, NotFound, PathwayRow, Row, UP, askerOf, conceptsOf, isPracticed, learnedCount,
   plural, type Family,
 } from './shared';
+
+const SOURCES_ID = 'path-sources';
+
+/** Move to the pathway's sources and put focus on their heading, as a link within the page would. */
+function toSources() {
+  const heading = document.getElementById(SOURCES_ID)?.querySelector<HTMLElement>('h2');
+  if (!heading) return;
+  heading.setAttribute('tabindex', '-1');
+  heading.scrollIntoView({ block: 'start' });
+  heading.focus({ preventScroll: true });
+}
 
 /** The family last looked at, kept while the app is open so coming back from a pathway lands where you were. */
 const chosenFamily = signal<Family | null>(null);
@@ -170,6 +181,15 @@ export function PathwayPage() {
           <div class="path-filmed__film">
             <p class="path-filmed__intro">{filmLeadIn(film.seconds, 'this path')}</p>
             <FilmPlayer film={film} />
+            {links.length ? (
+              <p class="path-filmed__after">
+                Before you plan, check the{' '}
+                <button type="button" class="path-jump" onClick={toSources}>
+                  sources listed below
+                </button>
+                .
+              </p>
+            ) : null}
           </div>
           <div class="path-filmed__text">{work}</div>
         </div>
@@ -253,15 +273,11 @@ export function PathwayPage() {
       ) : null}
 
       {links.length ? (
-        <Section title="Links">
-          <ul class="ui-rows">
-            {links.map((l) => (
-              <li key={l.url} class="path-out-row">
-                <OutLink url={l.url}>{l.label}</OutLink>
-                <span class="path-out-row__host">{hostOf(l.url)}</span>
-              </li>
-            ))}
-          </ul>
+        <Section title="Sources to check" id={SOURCES_ID}>
+          <Stack gap={3}>
+            <LinkRows links={links} />
+            <CheckedNote checked={p.checked} />
+          </Stack>
         </Section>
       ) : null}
     </Page>

@@ -1,6 +1,7 @@
 /** About: what this is, how learning works here, how the content was made and checked, and this copy's version. */
 import { APP_NAME } from '../../lib/brand';
 import { content } from '../../lib/content';
+import { CATALOG, SLS_ADVISING, SLS_BA, type OfficialLink } from '../../lib/official';
 import { can } from '../../lib/platform';
 import { href } from '../../lib/router';
 import { Callout, Page, PageHeader, Prose, Section, Stack, StatLine } from '../../ui';
@@ -25,6 +26,16 @@ const KEYS: { keys: string[]; join?: string; does: string }[] = [
   { keys: ['Enter'], does: 'Continue to the next question' },
   { keys: ['Arrow keys'], does: 'Move within a row of tabs or a switch' },
 ];
+
+/** A link to one of the department's official pages, opening in a new tab. */
+function OffLink({ link, children }: { link: OfficialLink; children: string }) {
+  return (
+    <a href={link.url} target="_blank" rel="noopener">
+      {children}
+      <span class="u-visually-hidden"> (opens in a new tab)</span>
+    </a>
+  );
+}
 
 function builtOn(iso: string): string {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso.trim());
@@ -87,15 +98,23 @@ export function About() {
               waiting the next time you meet the idea.
             </p>
           </Callout>
-          <Prose
-            paragraphs={[
-              'Program facts, such as courses and what they cover, come only from the department’s public pages and link back to them. This guide never states policy. Degree requirements live in the department handbook and the university catalog, and those are the places to check before advising anyone.',
-              // Only where Claude features exist (inside the claude.ai artifact); the plain site has none.
-              ...(can.value.ai
-                ? ['Answers and feedback from Claude, where they appear, are marked as such. They can be wrong too, and the sources on the entry stay the authority.']
-                : []),
-            ]}
-          />
+          <div class="ui-prose">
+            <p>
+              Program facts, such as courses and what they cover, come only from the department’s public pages and link
+              back to them. This guide never states policy. Degree requirements and current offerings live on the
+              department’s <OffLink link={SLS_BA}>Bachelor of Arts page</OffLink>, in the{' '}
+              <OffLink link={CATALOG}>current University of Hawaiʻi at Mānoa Catalog</OffLink>, and with{' '}
+              <OffLink link={SLS_ADVISING}>Second Language Studies (SLS) advising</OffLink>. Those are the places to
+              check before advising anyone.
+            </p>
+            {/* Only where Claude features exist (inside the claude.ai artifact); the plain site has none. */}
+            {can.value.ai ? (
+              <p>
+                Answers and feedback from Claude, where they appear, are marked as such. They can be wrong too, and the
+                sources on the entry stay the authority.
+              </p>
+            ) : null}
+          </div>
         </Stack>
       </Section>
 

@@ -223,6 +223,29 @@ node scripts/validate-content.mjs                             # the whole set, s
 
 Fix every `ERROR`. Read every `warn` and fix the ones that are real.
 
+## Advising desk questions
+
+The desk (`content/scenarios.json`, edited directly; currently 48 questions) holds questions people bring to an advisor,
+each with what a strong answer covers. The guide never states policy, and that matters most here: a desk answer says what
+a good advisor does and where to look (the student's STAR degree check, the catalog, the department's pages, the office
+that decides), never a requirement, prerequisite, credit count, deadline or rule. Every question has an `avoid` note: the
+tempting answer and why it fails, usually a promise or a rule recited from memory.
+
+| Field | Job | Limit |
+| --- | --- | --- |
+| `id`, `who` | kebab-case id; who is asking: `prospective student`, `current major`, `parent`, `colleague`, `employer`, `graduate applicant` | |
+| `ask` | The question, in their own voice | 50 words |
+| `underneath` | What is really being asked | 30 words |
+| `points` | 3 to 5 things a strong answer covers | 40 words each |
+| `avoid` | The tempting answer to avoid, and why | 45 words |
+| `concepts` | 1 to 6 concept ids behind a good answer | |
+| `pathways` | optional pathway ids it touches | |
+| `links` | optional: 1 to 3 official pages the answer sends the reader to, `{ "label", "url" }` (as on a pathway); shown under **Where to check** | label 10 words, https only |
+| `checked` | optional: the year and month (`"2026-12"`) the answer's facts about official pages were last re-checked against them; shown as "Checked Dec 2026. Rules change, so confirm on the official page." | not in the future |
+
+Link only to public pages you have opened and confirmed, and set `checked` only when you re-checked the facts against them.
+Pathways take the same optional `checked` field, under the same rule.
+
 ## Adding a film
 
 Explainer films are optional extras on pathway, course and concept pages. The text must stand on its own: never

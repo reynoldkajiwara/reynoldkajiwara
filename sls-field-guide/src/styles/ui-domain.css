@@ -511,6 +511,28 @@ a.ui-person:hover {
   content: close-quote;
 }
 
+/* ── Audience note: who the guide is for (AudienceNote) ── */
+
+.ui-audience {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  max-width: var(--w-measure);
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+.ui-audience > svg {
+  flex: none;
+  margin-top: 0.15em;
+}
+
+.ui-audience > span {
+  min-width: 0;
+}
+
 /* ── Callout ── */
 
 .ui-callout {

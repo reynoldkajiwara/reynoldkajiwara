@@ -266,6 +266,8 @@ export interface SectionProps {
   aside?: ComponentChildren;
   children: ComponentChildren;
   class?: string;
+  /** An id, so a button on the page can move to the section. Never a route. */
+  id?: string;
 }
 ```
 
@@ -989,6 +991,17 @@ export interface CalloutProps {
 ```
 
 A string child becomes a paragraph. `hawaii` only when content has a real `hawaii` field.
+
+### AudienceNote
+
+```tsx
+<AudienceNote />            // or <AudienceNote class="today-welcome__audience" /> for spacing from an area sheet
+```
+
+One small muted line with an info icon: "This is an advisor's study tool. If you are a student with a question about your
+own plan, contact Second Language Studies (SLS) advising. Nothing you type here is sent to the department." The link goes
+to the department's Contact Us page (`SLS_ADVISING` in `src/lib/official.ts`) in a new tab. Used on Welcome, the desk and
+a desk question, where a student could take the guide for a way to ask the department something.
 
 ## Copy rules
 
