@@ -4,10 +4,23 @@
 // classrooms, people, books and plain buildings; no Hawaiian cultural imagery is drawn, and speech bubbles hold only abstract marks.
 // Floor low in frame, a near layer across the bottom third, captions in a slot above the cast; springs from kit/paper.js.
 // Scene changes: a worksheet grows to fill the frame, a scissor-cut iris, a slide up, a torn wipe, a whip, a dealt sheet, a page turn.
+// Revision (December 2026): a history beat (why Hawaiian left the schools in 1896, and who brought it back from 1984) replaces the
+// spoken title; the gate for "high proficiency" is now a staircase the student climbs with help; h6 no longer voices the place names.
 import { clamp, lerp, seg, eio, eo, h1, keys, states, onTwos } from './kit/util.js';
 import { camAt, handheld, layer, makeCanvas, whip, tornWipe, pageTurn, fillWith } from './kit/camera.js';
 import { buildChunks, drawCaptions } from './kit/captions.js';
 import * as P from './kit/paper.js';
+import { CAST } from './kit/cast.js';
+
+// The community members in the history beat are full characters, drawn by the kit's own character builder (three cast entries
+// added here, in this film only; kit/ is unchanged): an elder with grey hair and glasses in a sage cardigan, a parent with a dark
+// bob in a plum sweater, and an educator with short hair in a saffron sweater. They walk up together and open the school door.
+CAST.elder = { skin: '#C68A5E', skinD: '#965E3A', hair: '#D6D2DA', hairL: '#EEEBF0', style: 'short', top: '#6E8E6A', topD: '#4E6C4C', inner: '#F6EFDF',
+  pants: '#4A4A3A', pantsD: '#30301F', shoe: '#3A2A22', shoeD: '#22160F', h: .97, w: 1.02, glasses: true, seed: 71, cheek: '#D8826A' };
+CAST.parent = { skin: '#8E5A3A', skinD: '#643C24', hair: '#1E1412', hairL: '#3E2C24', style: 'bob', top: '#9A4E86', topD: '#723664', trim: '#E2B6D6',
+  pants: '#2E3F60', pantsD: '#1D2840', shoe: '#2A2A33', shoeD: '#16161C', h: .98, w: 1.0, glasses: false, seed: 73, cheek: '#B8664E' };
+CAST.educator = { skin: '#E0AE84', skinD: '#B07E56', hair: '#2E2220', hairL: '#4E3A34', style: 'short', top: '#E8A23A', topD: '#B8782A', trim: '#F8D89A',
+  pants: '#3B3551', pantsD: '#26213A', shoe: '#6B3D2E', shoeD: '#45261C', h: 1.02, w: 1.0, glasses: false, seed: 79, cheek: '#E0907A' };
 
 const W = innerWidth, H = innerHeight, FY = 1540;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
@@ -20,18 +33,18 @@ const { cut, blob, band, label, tag, tape, SPR } = P;
 const g = () => P.g;
 
 // ───────── timing
-const GAP = { h1: .35, h2: .5, h3: .5, h4: .45, h5: .55, h6: .5, h7: .6, h8: .55 };
+const GAP = { h1: .35, h1b: .5, h3: .65, h4: .45, h5: .55, h6: .5, h7: .6, h8: .55 };
 const VO = {}; let cur = 0;
 for (const L of LINES) { cur += GAP[L.id]; VO[L.id] = cur; cur += DURS[L.id]; }
 const VEND = id => VO[id] + DURS[id];
 const DUR = +(VEND('h8') + 3.0).toFixed(2);
 const wt = (id, i) => VO[id] + Math.max(0, WORDS[id][Math.min(i, WORDS[id].length - 1)][1]);
 const TR = [
-  { a: 'room', b: 'title', kind: 'torn', t0: VO.h2 - .5, d: .75 },
-  { a: 'title', b: 'make', kind: 'whip', t0: VO.h3 - .4, d: .42 },
+  { a: 'room', b: 'history', kind: 'torn', t0: VO.h1b - .5, d: .75 },
+  { a: 'history', b: 'make', kind: 'whip', t0: VO.h3 - .4, d: .42 },
   { a: 'make', b: 'daily', kind: 'fill', t0: VO.h4 - .5, d: .75 },
-  { a: 'daily', b: 'gate', kind: 'vslide', t0: VO.h5 - .5, d: .6 },
-  { a: 'gate', b: 'programs', kind: 'deal', t0: VO.h6 - .45, d: .65 },
+  { a: 'daily', b: 'climb', kind: 'vslide', t0: VO.h5 - .5, d: .6 },
+  { a: 'climb', b: 'programs', kind: 'deal', t0: VO.h6 - .45, d: .65 },
   { a: 'programs', b: 'catch', kind: 'page', t0: VO.h7 - .55, d: .8 },
   { a: 'catch', b: 'start', kind: 'iris', t0: VO.h8 - .5, d: .7 },
 ];
@@ -45,11 +58,11 @@ const C = { cream: '#F4EAD5', glass: '#D5EBE3', sand: '#EAD7B5', plum: '#7E4E8C'
 const ACC = { R: '#C8402B', T: '#1E7A72', P: '#7E4E8C' };
 const CAP = {
   h1: [[3, 4, 2, 3], { 4: ACC.R, 6: ACC.T, 8: ACC.P, 11: ACC.P }],
-  h2: [[3, 2, 3], { 3: ACC.R, 4: ACC.R, 6: ACC.T }],
+  h1b: [[4, 3, 3, 3, 3], { 1: ACC.R, 3: ACC.R, 6: ACC.T, 8: ACC.P, 10: ACC.T, 12: ACC.T, 15: ACC.P }],
   h3: [[4, 3, 3, 3], { 3: ACC.R, 7: ACC.T, 10: ACC.P, 12: ACC.P }],
   h4: [[3, 3, 3, 3], { 5: ACC.R, 7: ACC.T, 8: ACC.T, 10: ACC.P, 11: ACC.P }],
   h5: [[4, 4, 4, 4], { 1: ACC.R, 3: ACC.T, 6: ACC.R, 7: ACC.R, 14: ACC.P, 15: ACC.P }],
-  h6: [[3, 4, 3, 3], { 4: ACC.R, 5: ACC.T, 6: ACC.T, 9: ACC.P, 12: ACC.P }],
+  h6: [[3, 4], { 1: ACC.P, 4: ACC.R, 5: ACC.T, 6: ACC.T }],
   h7: [[2, 3, 4, 4, 2, 3], { 1: ACC.R, 6: ACC.R, 13: ACC.T, 14: ACC.T }],
   h8: [[2, 4, 3, 3], { 3: ACC.T, 5: ACC.R, 7: ACC.R, 10: ACC.P }],
 };
@@ -94,22 +107,55 @@ function roomScene(t) {
   return cam;
 }
 
-// ───────── 2. the title
-function titleCam(t) { return lift(handheld(camAt(t, [[TR[0].t0, 0, -280, 1.1], [VEND('h2'), 0, -260, 1.0], [TR[1].t0 + .3, 0, -260, 1.02]]), t, .6)); }
-function titleScene(t) {
-  const cam = titleCam(t);
-  P.ground(cam, C.sand, .7); layer(g(), cam, W, FY, 1); wall(C.sand, C.kraftD);
-  [['Hawaiian immersion', -900, C.teal, C.white, -.025, 3], ['and Hawaiian-medium', -770, C.ink, C.saffron, .02, 6], ['teaching', -640, C.plum, C.white, -.02, 8]].forEach(([txt, y, ink, bg, rot, wi], i) => {
-    const s = SPR.text(t, wt('h2', wi) - .3); if (s <= 0) return;
-    g().save(); g().translate(0, y); g().rotate(rot + P.jit(i, .01)); g().scale(s, s); g().font = '800 78px Fraunces'; const w = g().measureText(txt).width + 60;
-    cut(-w / 2, -52, w, 104, 6, bg, i + 40); label(txt, 0, 4, 78, ink); tape(-w / 2 + 20, -44, 90, -.5); g().restore();
-  });
-  // the language, named as in the entry
-  tag('ʻŌlelo Hawaiʻi', -10, -548, 40, C.sky, C.ink, .02, SPR.card(t, wt('h2', 4)), 50);
-  [['colleague', -320, .2], ['mentor', 0, 0], ['student', 320, .35]].forEach(([id, x, d]) => { const u = SPR.body(t, VO.h2 + .2 + d); if (u <= 0) return;
-    person(id, { x, y: 380 - 380 * u, s: .96, turn: x / -900, gaze: [0, -.6], expr: 'pleased', armR: id === 'student' ? 'wave' : 'rest', armL: 'rest', noShadow: true }, t); });
+// ───────── 2. why and who: an 1896 law shut Hawaiian out of the schoolroom; from 1984 families and educators open a new door
+// (no Hawaiian cultural imagery: plain buildings, everyday clothes; bubbles hold abstract marks only)
+function door(x, w, h, open, col, k) {   // a door whose bottom is on the floor at x; open 0 (shut) .. 1 (swung in)
+  cut(x - w / 2 - 10, -h - 10, w + 20, h + 10, 6, C.ink, k, .8);
+  g().fillStyle = 'rgba(255,214,140,' + (.25 + .7 * open) + ')'; g().fillRect(x - w / 2, -h, w, h);
+  const dw = w * (1 - .82 * open); cut(x - w / 2, -h, dw, h, 4, col, k + 1, 1.1);
+  if (dw > 30) { g().fillStyle = C.ink; g().beginPath(); g().arc(x - w / 2 + dw - 18, -h * .48, 7, 0, 6.3); g().fill(); }
+}
+function historyCam(t) { return lift(handheld(camAt(t, [[TR[0].t0, -330, -250, 1.08], [wt('h1b', 6) + .1, -300, -250, 1.04], [wt('h1b', 9), 210, -250, .98], [TR[1].t0 + .3, 240, -260, 1.0]]), t, .6)); }
+function historyScene(t) {
+  const cam = historyCam(t);
+  P.ground(cam, '#EFE6D2', .7); layer(g(), cam, W, FY, .5);
+  for (let i = 0; i < 5; i++) blob(-1000 + i * 460, -1420 + (i % 2) * 60, 160, 50, C.white, i + 90, .5);
+  layer(g(), cam, W, FY, 1);
+  band(-3500, 0, 7000, 2000, '#CFC4AA', .5);
+  // the old schoolhouse, in faded paper: the door is open and children's talk comes out, until the law shuts it
+  const shut = eio(seg(t, wt('h1b', 3) - .05, wt('h1b', 3) + .45));
+  cut(-780, -620, 520, 620, 10, '#D8CDB8', 1, 1.1);
+  const r0 = new Path2D(); r0.moveTo(-810, -610); r0.lineTo(-520, -800); r0.lineTo(-230, -610); r0.closePath(); P.cutPath(r0, '#8E8272', 1.1);
+  for (const wx of [-720, -400]) { cut(wx - 45, -470, 90, 110, 6, shut > .5 ? '#9EA6A8' : '#C6D6D6', 2, .4); }
+  door(-560, 120, 240, 1 - shut, '#9A7A5A', 4);
+  const nt = SPR.card(t, wt('h1b', 3) + .35); if (nt > 0) { g().save(); g().translate(-575, -150); g().rotate(.06); g().scale(nt, nt); cut(-34, -44, 68, 88, 4, '#F4EFE2', 6, .8);
+    g().fillStyle = 'rgba(43,34,56,.45)'; for (let i = 0; i < 4; i++) g().fillRect(-22, -30 + i * 18, 44 - (i % 2) * 12, 6); g().restore(); P.pin(-575, -186, '#8E8272'); }   // a posted notice, no words
+  bubble(-520, -720 + Math.sin(onTwos(t) * 2) * 5, .7 * (1 - eio(seg(t, wt('h1b', 3), wt('h1b', 3) + .4))), '#8E8272', C.teal, 8);
+  P.child(-690, 0, .78, '#A0663F', '#A89A80', 30, t, .5); P.child(-410, 0, .74, '#7A4A30', '#9C9282', 31, t, -.5);
+  // the new school: a bright small building with its sign, Pūnana Leo (the first opened in 1984)
+  cut(130, -540, 480, 540, 10, '#FFF3DC', 50, 1.2);
+  const r1 = new Path2D(); r1.moveTo(100, -530); r1.lineTo(370, -720); r1.lineTo(640, -530); r1.closePath(); P.cutPath(r1, C.teal, 1.2);
+  for (const wx of [210, 530]) cut(wx - 45, -420, 90, 110, 6, C.sky, 52, .4);
+  const opn = eio(seg(t, wt('h1b', 13) - .1, wt('h1b', 13) + .5));
+  door(360, 120, 240, opn, C.saffron, 54);
+  tag('Pūnana Leo', 370, -486, 32, C.white, C.ink, -.02, SPR.card(t, wt('h1b', 7)), 56);
+  // families and educators arrive and open it together; talk comes out of the open door
+  const walkX = (x0, x1, t0, t1) => lerp(x0, x1, eio(seg(t, t0, t1)));
+  const moving = (t0, t1) => t > t0 && t < t1 ? { ph: t * 8, amt: 1 } : null;
+  const pA = [wt('h1b', 6) + .3, wt('h1b', 10) - .1], eA = [wt('h1b', 6) + .6, wt('h1b', 11)], dA = [wt('h1b', 9) - .2, wt('h1b', 12) + .1];   // they walk in from off frame, past the old school
+  const bk = wt('h1b', 15);
+  person('elder', { x: walkX(-1180, -40, ...eA), y: 0, s: .98, turn: moving(...eA) ? .8 : .3, walk: moving(...eA), gaze: [.6, -.2], expr: states(t, [[0, 'neutral'], [eA[1], 'pleased']]),
+    talk: t > bk - .3 && t < bk + .6 ? .55 : 0, armR: states(t, [[0, 'rest'], [bk - .3, 'open']]), armL: 'rest' }, t);
+  person('parent', { x: walkX(-1080, 130, ...pA), y: 0, s: .98, turn: moving(...pA) ? .8 : .35, walk: moving(...pA), gaze: [.7, -.2], expr: states(t, [[0, 'curious'], [wt('h1b', 13), 'pleased']]),
+    talk: t > wt('h1b', 13) + .2 && t < bk + .4 ? .5 : 0, armR: states(t, [[0, 'rest'], [wt('h1b', 12), 'present']]), armL: 'rest' }, t);
+  P.child(walkX(-1000, 215, pA[0] + .1, pA[1] + .2) + 90 * eio(seg(t, bk, bk + .8)), 0, .74, '#C98E66', C.coral, 33, t, .5);
+  person('educator', { x: walkX(800, 520, ...dA), y: 0, s: 1.0, turn: moving(...dA) ? -.8 : -.35, walk: moving(...dA), gaze: [-.7, -.1], expr: 'pleased',
+    talk: t > bk && t < bk + .7 ? .55 : 0, armL: states(t, [[0, 'rest'], [wt('h1b', 13) - .2, 'present'], [bk + .3, 'wave']]), armR: 'rest' }, t);
+  bubble(30, -640 + Math.sin(onTwos(t) * 2 + 1) * 5, .6 * SPR.card(t, bk - .1), C.white, C.teal, 60);
+  bubble(620, -660 + Math.sin(onTwos(t) * 2 + 2) * 5, .55 * SPR.card(t, bk + .15), C.white, C.coral, 62);
   layer(g(), cam, W, FY, 1.3);
-  for (let i = 0; i < 8; i++) blob(-1300 + i * 380, 200 + (i % 2) * 40, 250, 190, i % 2 ? C.leafD : C.leaf, i + 60, 1.1);
+  band(-3000, 200, 6000, 900, '#B8AC8E', .4);
+  P.plant(-520, 260, 1.2, 7, C.plum, C.leaf, C.leafD); P.plant(640, 260, 1.25, 8, C.saffron, C.leaf, C.leafD);
   return cam;
 }
 
@@ -127,6 +173,9 @@ function makeScene(t) {
   // materials stack up as she writes them; then an assessment page
   const nM = Math.floor(clamp((t - wt('h3', 7)) / 1.2) * 5);
   for (let i = 0; i < nM; i++) P.sheet(-30 + i * 6, -820 - i * 26, 230, 160, (h1(i) - .5) * .12, 1, 20 + i, 4, 1);
+  // the pages she writes are in the language itself: the top one is headed ʻŌlelo Hawaiʻi (spelled as in the entry's `work`)
+  if (nM > 0) { const i = nM - 1; g().save(); g().translate(-30 + i * 6, -820 - i * 26); g().rotate((h1(i) - .5) * .12); g().fillStyle = '#FFFBF1'; g().fillRect(-100, -58, 200, 42);
+    label('ʻŌlelo Hawaiʻi', 0, -37, 26, C.plum, 0, 1, 800); g().restore(); }
   if (nM > 0) tag('materials', -20, -1010, 34, C.saffron, C.ink, -.02, SPR.card(t, wt('h3', 10) - .1), 26);
   const qs = SPR.card(t, wt('h3', 12) - .25);
   if (qs > 0) { g().save(); g().translate(QUIZ.x, QUIZ.y); g().rotate(.04); g().scale(qs, qs); cut(-150, -190, 300, 380, 8, C.white, 30); label('assessment', 0, -140, 32, C.plum, 0, 1, 800);
@@ -167,42 +216,64 @@ function dailyScene(t) {
   return cam;
 }
 
-// ───────── 5. the real gate: high proficiency in Hawaiian; and a public school post also needs a license
-function gateCam(t) { return lift(handheld(camAt(t, [[TR[3].t0, 0, -320, 1.12], [VO.h5 + .8, -20, -270, 1.0], [TR[4].t0 + .2, 40, -280, 1.04]]), t, .7)); }
-function gateScene(t) {
-  const cam = gateCam(t);
+// ───────── 5. high proficiency in Hawaiian, drawn as a staircase the student is climbing (built step by step, with a teacher
+// above and a colleague below helping), up to a school; a public school post also needs a license (a wordless card)
+const STEP = k => ({ x0: -300 + 100 * k, top: -80 * (k + 1) });
+function climbCam(t) { return lift(handheld(camAt(t, [[TR[3].t0, -70, -300, .98], [VO.h5 + .8, -40, -290, .93], [TR[4].t0 + .2, -10, -300, .95]]), t, .7)); }
+function climbScene(t) {
+  const cam = climbCam(t);
   P.ground(cam, '#DDE9EF', .7); layer(g(), cam, W, FY, 1); wall('#DDE9EF', '#BCA98A');
-  // a paper gate with its sign
-  const gs = SPR.card(t, wt('h5', 6) - .3);
-  cut(-440, -900, 60, 900, 8, C.tealD, 1, 1.2); cut(-40, -900, 60, 900, 8, C.tealD, 2, 1.2);
-  cut(-460, -920, 500, 40, 10, C.teal, 3, 1.1);   // top beam
-  for (let i = 0; i < 6; i++) cut(-360 + i * 58, -880, 24, 880, 6, C.teal, 4 + i, .7);   // pickets
-  if (gs > 0) { g().save(); g().translate(-210, -1000); g().scale(gs * .92, gs * .92); cut(-260, -70, 520, 140, 10, C.white, 10, 1.1); label('high proficiency', 0, -16, 38, C.teal, 0, 1, 800); label('in Hawaiian', 0, 30, 34, C.ink, 0, 1, 700); g().restore(); }
-  // a public school building, and the license card that lands on it
-  cut(150, -820, 440, 820, 10, '#F2E2C6', 20, 1.2); cut(120, -860, 500, 60, 8, C.coral, 21); label('public school', 370, -760, 34, C.ink, 0, 1, 800);
-  for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) cut(195 + c * 135, -680 + r * 200, 85, 120, 6, C.sky, 22 + r * 3 + c, .4);
+  // the school on its terrace at the top
+  cut(200, -400, 400, 400, 8, '#C9B48E', 1, 1.1);
+  cut(225, -860, 340, 460, 10, '#F2E2C6', 2, 1.2); cut(205, -900, 380, 56, 8, C.coral, 3);
+  for (const wx of [275, 515]) for (let r = 0; r < 2; r++) cut(wx - 32, -790 + r * 150, 64, 100, 6, C.sky, 4 + r, .4);
+  door(500, 100, 200, eio(seg(t, wt('h5', 10), wt('h5', 11))) * .6, C.teal, 8);
+  // the steps: blocks of stacked pages; the next step rises from the floor as she needs it, raised with others' help
+  const cols = [C.teal, C.saffron, C.plum, C.coral, C.leaf], rise = [1, 1, 1, eo(seg(t, wt('h5', 4) - .1, wt('h5', 4) + .45)), eo(seg(t, wt('h5', 8), wt('h5', 8) + .45))];
+  for (let k = 0; k < 5; k++) { const s = STEP(k), h = -s.top * rise[k]; if (h <= 1) continue;
+    cut(s.x0, -h, 100, h, 6, cols[k], 10 + k, 1.1); g().fillStyle = 'rgba(255,251,241,.55)'; for (let j = 1; j * 22 < h - 8; j++) g().fillRect(s.x0 + 10, -h + j * 22, 80, 4); }
+  // the path's name, laid along the stairs (it appears after the caption that says it)
+  tag('high proficiency in Hawaiian', -70, -165, 36, C.white, C.ink, -.67, SPR.card(t, wt('h5', 4) + .05), 20);
+  // the license card lands on the terrace wall, beside the door: a seal and lines, no words
   const ls = SPR.card(t, wt('h5', 14) - .25);
-  if (ls > 0) { g().save(); g().translate(370, -330); g().rotate(-.05); g().scale(ls * .9, ls * .9); cut(-170, -90, 340, 180, 12, C.saffron, 30, 1.2); label('teaching', 0, -26, 40, C.ink, 0, 1, 800); label('license', 0, 26, 40, C.ink, 0, 1, 800); g().restore(); }
-  person('student', { x: -200, y: 0, s: 1.04, turn: keys(t, [[0, -.1], [wt('h5', 9), -.1], [wt('h5', 10), .5]]), gaze: t < wt('h5', 9) ? [0, -1] : [.9, -.3], expr: states(t, [[0, 'curious'], [wt('h5', 6), 'unsure'], [wt('h5', 12), 'curious']]),
-    armL: states(t, [[0, 'rest'], [wt('h5', 4), 'think'], [wt('h5', 9), 'rest']]), armR: 'rest' }, t);
+  if (ls > 0) { g().save(); g().translate(310, -230); g().rotate(-.05); g().scale(ls * .8, ls * .8); cut(-110, -80, 220, 160, 12, C.saffron, 30, 1.2);
+    g().fillStyle = C.coralD; g().beginPath(); g().arc(-50, 0, 34, 0, 6.3); g().fill(); g().fillStyle = 'rgba(43,34,56,.45)'; for (let i = 0; i < 3; i++) g().fillRect(0, -30 + i * 26, 76 - i * 14, 9); g().restore(); }
+  // the student climbs from step to step
+  const hops = [[wt('h5', 1) - .1, 0, 1], [wt('h5', 3), 1, 2], [wt('h5', 6), 2, 3]];
+  let k0 = 0, k1 = 0, u = 1; for (const [th, a, b] of hops) if (t >= th) { k0 = a; k1 = b; u = eio(seg(t, th, th + .38)); }
+  const sx = k => STEP(k).x0 + 50, sy = k => STEP(k).top;
+  const inHop = u < 1 && t >= hops[0][0];
+  person('student', { x: lerp(sx(k0), sx(k1), u), y: lerp(sy(k0), sy(k1), u) - Math.sin(u * Math.PI) * 34 * (inHop ? 1 : 0), s: .98, turn: .45, walk: inHop ? { ph: t * 8, amt: 1 } : null,
+    gaze: t < wt('h5', 9) ? [.7, -.5] : [.8, -.3], expr: states(t, [[0, 'curious'], [wt('h5', 7), 'pleased']]),
+    armR: states(t, [[0, 'rest'], [wt('h5', 6) + .3, 'present']]), armL: 'rest' }, t);
+  // a teacher on the terrace reaches down to her; a colleague at the foot of the stairs talks her up
+  person('mentor', { x: 335, y: -400, s: .96, turn: -.45, gaze: [-.8, .4], expr: 'pleased', talk: t > wt('h5', 4) && t < wt('h5', 7) ? .5 : 0,
+    armL: states(t, [[0, 'rest'], [wt('h5', 4) - .2, 'present']]), armR: 'rest' }, t);
+  person('colleague', { x: -470, y: 0, s: .98, turn: .45, gaze: [.6, -.6], expr: 'pleased', talk: t > VO.h5 + .1 && t < wt('h5', 3) ? .5 : 0,
+    armR: states(t, [[0, 'present'], [wt('h5', 8), 'raise']]), armL: 'rest' }, t);
+  bubble(-380, -640 + Math.sin(onTwos(t) * 2) * 5, .55 * SPR.card(t, VO.h5 + .1) * (1 - seg(t, wt('h5', 4), wt('h5', 4) + .3)), C.white, C.teal, 40);
+  bubble(250, -930 + Math.sin(onTwos(t) * 2 + 1) * 5, .55 * SPR.card(t, wt('h5', 4)) * (1 - seg(t, wt('h5', 8), wt('h5', 8) + .3)), C.white, C.plum, 42);
   layer(g(), cam, W, FY, 1.3);
-  P.chairBacks(-640, 230, 4, 420, 1.12, C.plum, C.plumD, 60);
+  band(-3000, 240, 6000, 900, '#A88158', .5); P.plant(-640, 260, 1.3, 9, C.teal, C.leaf, C.leafD); P.plant(620, 260, 1.25, 10, C.plum, C.leaf, C.leafD);
   return cam;
 }
 
 // ───────── 6. two programs that can directly certify immersion teachers
-function progCam(t) { return lift(handheld(camAt(t, [[TR[4].t0, 0, -300, 1.08], [wt('h6', 7), 0, -280, .97], [TR[5].t0 + .2, 0, -300, 1.0]]), t, .7)); }
+// (h6 now ends at "teachers"; the two program cards come in on "programs" and are read on screen, not voiced)
+const P1 = () => wt('h6', 1) - .2, P2 = () => wt('h6', 1) + .35;
+function progCam(t) { return lift(handheld(camAt(t, [[TR[4].t0, 0, -300, 1.08], [wt('h6', 4), 0, -280, .97], [TR[5].t0 + .2, 0, -300, 1.0]]), t, .7)); }
 function progScene(t) {
   const cam = progCam(t);
   P.ground(cam, '#F2E5D0', .7); layer(g(), cam, W, FY, 1); wall('#F2E5D0', C.kraftD);
   tag('certify Kaiapuni teachers', 0, -1000, 34, C.white, C.ink, -.02, SPR.card(t, wt('h6', 4) - .1), 1);
-  [[-260, 9, C.teal, ['College of Education', 'UH Mānoa']], [260, 12, C.plum, ['Ka Haka ʻUla O Keʻelikōlani', 'UH Hilo']]].forEach(([x, wi, col, lines], i) => {
-    const s = SPR.card(t, wt('h6', wi) - .3); if (s <= 0) return;
+  [[-260, P1, C.teal, ['College of Education', 'UH Mānoa']], [260, P2, C.plum, ['Ka Haka ʻUla O Keʻelikōlani', 'UH Hilo']]].forEach(([x, at, col, lines], i) => {
+    const s = SPR.card(t, at()); if (s <= 0) return;
     g().save(); g().translate(x, -760); g().rotate((i ? .03 : -.03)); g().scale(s, s); cut(-245, -140, 490, 280, 14, col, 10 + i, 1.2);
     label(lines[0], 0, -40, lines[0].length > 22 ? 30 : 36, C.white, 0, 1, 800); label(lines[1], 0, 40, 44, C.saffron, 0, 1, 800); g().restore(); P.tape(x, -900, 100, i ? .1 : -.1);
   });
-  person('student', { x: -40, y: 0, s: 1.04, turn: keys(t, [[0, 0], [wt('h6', 8), -.4], [wt('h6', 11), .4]]), gaze: t < wt('h6', 8) ? [0, -.8] : t < wt('h6', 11) ? [-.8, -.7] : [.8, -.7], expr: states(t, [[0, 'curious'], [wt('h6', 12), 'pleased']]),
-    armL: states(t, [[0, 'rest'], [wt('h6', 8), 'point'], [wt('h6', 11), 'rest']]), armR: states(t, [[0, 'rest'], [wt('h6', 11), 'point']]) }, t);
+  const L1 = P1() + .3, L2 = wt('h6', 4) + .2;
+  person('student', { x: -40, y: 0, s: 1.04, turn: keys(t, [[0, 0], [L1, -.4], [L2, .4]]), gaze: t < L1 ? [0, -.8] : t < L2 ? [-.8, -.7] : [.8, -.7], expr: states(t, [[0, 'curious'], [wt('h6', 6), 'pleased']]),
+    armL: states(t, [[0, 'rest'], [L1, 'point'], [L2, 'rest']]), armR: states(t, [[0, 'rest'], [L2, 'point']]) }, t);
   person('mentor', { x: 420, y: 10, s: 1.0, turn: -.4, gaze: [-.7, -.2], expr: 'pleased', armR: 'rest', armL: 'rest' }, t);
   layer(g(), cam, W, FY, 1.3);
   cut(-1100, 110, 2200, 50, 14, C.teal, 50, 1.2); cut(-1080, 155, 2160, 900, 6, C.tealD, 51, .6);
@@ -260,7 +331,7 @@ function startScene(t) {
 
 // ───────── frame
 const A = makeCanvas(W, H), B = makeCanvas(W, H), Ag = A.getContext('2d'), Bg = B.getContext('2d');
-const SCN = { room: roomScene, title: titleScene, make: makeScene, daily: dailyScene, gate: gateScene, programs: progScene, catch: catchScene, start: startScene };
+const SCN = { room: roomScene, history: historyScene, make: makeScene, daily: dailyScene, climb: climbScene, programs: progScene, catch: catchScene, start: startScene };
 function drawScene(id, t, ctx) { P.use(ctx); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = C.cream; ctx.fillRect(0, 0, W, H); const c = SCN[id](t); ctx.setTransform(1, 0, 0, 1, 0, 0); return c; }
 function frame(t) {
   P.frameStart(t);
@@ -308,9 +379,9 @@ for (const c of CHUNKS) EV.push({ t: +c.t0.toFixed(3), type: 'cue', t1: +c.t1.to
 for (let i = 0; i < 3; i++) EV.push({ t: wt('h1', 3) + i * .18 - .2, type: 'paper', pan: -.4 + .4 * i });
 for (let i = 0; i < 13; i++) EV.push({ t: wt('h1', 8) - .2 + i * (wt('h1', 11) + .5 - wt('h1', 8)) / 13, type: 'dot', i: Math.min(i, 12), n: 13, pan: -.5 + i * .08 });
 EV.push({ t: TR[0].t0, type: 'tear', d: .75 });
-for (const wi of [3, 6, 8]) EV.push({ t: wt('h2', wi) - .3, type: 'paper', pan: 0 });
-EV.push({ t: wt('h2', 4), type: 'pop', pan: 0 });
-for (const d of [.2, .4, .55]) EV.push({ t: VO.h2 + d, type: 'pop', pan: [-.4, 0, .4][[.2, .4, .55].indexOf(d)] });
+EV.push({ t: wt('h1b', 3) + .3, type: 'arrive', pan: -.4 }, { t: wt('h1b', 6) + .2, type: 'pull', d: 1.6 }, { t: wt('h1b', 7), type: 'paper', pan: .3 });
+for (let k = 0; k < 6; k++) EV.push({ t: wt('h1b', 7) + .3 + k * .45, type: 'step', pan: -.3 + k * .1 });
+EV.push({ t: wt('h1b', 13) - .1, type: 'flap', pan: .3 }, { t: wt('h1b', 15) - .1, type: 'bubble', n: 3, pan: .2 }, { t: wt('h1b', 15) + .15, type: 'pop', pan: .4 });
 EV.push({ t: TR[1].t0, type: 'whip', d: .42 });
 EV.push({ t: wt('h3', 1) - .2, type: 'paper', pan: -.4 }, { t: wt('h3', 3) - .1, type: 'pop', pan: -.3 });
 for (let i = 0; i < 5; i++) EV.push({ t: wt('h3', 7) + (i + 1) * .24, type: 'paper', pan: 0 });
@@ -319,9 +390,11 @@ EV.push({ t: TR[2].t0, type: 'grow', d: .75 });
 for (const d of [0, .45, .9]) EV.push({ t: wt('h4', 5) + d, type: 'bubble', n: 3, pan: -.4 + d });
 EV.push({ t: wt('h4', 9), type: 'pull', d: 1.4 });
 EV.push({ t: TR[3].t0, type: 'whip', d: .6 });
-EV.push({ t: wt('h5', 6) - .3, type: 'land', pan: -.3 }, { t: wt('h5', 14) - .25, type: 'stamp', pan: .3 });
+EV.push({ t: VO.h5 + .1, type: 'bubble', n: 3, pan: -.4 }, { t: wt('h5', 4) - .1, type: 'grow', d: .5, pan: .1 }, { t: wt('h5', 4) + .05, type: 'paper', pan: -.1 }, { t: wt('h5', 8), type: 'grow', d: .5, pan: .2 });
+for (const wi of [1, 3, 6]) EV.push({ t: wt('h5', wi) + (wi === 1 ? -.1 : 0) + .3, type: 'step', pan: -.2 + wi * .04 });
+EV.push({ t: wt('h5', 14) - .25, type: 'stamp', pan: .3 });
 EV.push({ t: TR[4].t0, type: 'toss', pan: 0 }, { t: TR[4].t0 + .5, type: 'land', pan: 0 });
-EV.push({ t: wt('h6', 4) - .1, type: 'paper', pan: 0 }, { t: wt('h6', 9) - .3, type: 'land', pan: -.3 }, { t: wt('h6', 12) - .3, type: 'land', pan: .3 });
+EV.push({ t: wt('h6', 4) - .1, type: 'paper', pan: 0 }, { t: P1(), type: 'land', pan: -.3 }, { t: P2(), type: 'land', pan: .3 });
 EV.push({ t: TR[5].t0, type: 'flip' });
 for (let i = 0; i < 8; i++) EV.push({ t: wt('h7', 5) - .2 + (i + 1) / 8 * 1.4, type: 'land', pan: -.3 });
 EV.push({ t: wt('h7', 12) - .3, type: 'paper', pan: .3 }, { t: wt('h7', 13) - .1, type: 'arc', d: .6, pan: .3 }, { t: wt('h7', 14), type: 'pop', pan: .1 }, { t: wt('h7', 15), type: 'pop', pan: .5 });
