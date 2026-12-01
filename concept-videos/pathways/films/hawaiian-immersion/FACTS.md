@@ -26,7 +26,7 @@ Care taken with this film:
 | "ʻŌlelo Hawaiʻi" | on screen, heading of the teacher's own materials | `work` ("ʻŌlelo Hawaiʻi, the Hawaiian language") |
 | Published resources are thin, so teachers often write their own materials and assessments | voice h3; a shelf with two books tagged "published resources" and "thin"; a stack tagged "materials"; a page "assessment" | `work` ("Because published resources are thin, teachers often write their own materials and assessments") |
 | The classroom is part of bringing a language back into daily use | voice h4; people talking on a plain street (abstract bubbles) | `work` ("The classroom is also part of a larger effort to bring a language back into daily use") |
-| High proficiency in Hawaiian is the real gate | voice h5; a staircase tagged "high proficiency in Hawaiian" that the student climbs, its next steps rising as she goes, with a teacher above and a colleague below encouraging her | `entry` ("High proficiency in Hawaiian is the real gate"); `caveats` ("reaching that level takes years of study") |
+| High proficiency in Hawaiian is the real climb (the entry says "gate"; paraphrased, see below) | voice h5; a staircase tagged "high proficiency in Hawaiian" that the student climbs, its next steps rising as she goes, with a teacher above and a colleague below encouraging her | `entry` ("High proficiency in Hawaiian is the real gate"); `caveats` ("reaching that level takes years of study") |
 | Public schools also need a teaching license | voice h5; a wordless license card (seal and lines) at a plain school | `entry` ("a public school post also needs a teaching license") |
 | Two programs can directly certify immersion teachers (voice); signs "College of Education, UH Mānoa" and "Ka Haka ʻUla O Keʻelikōlani, UH Hilo"; tag "certify Kaiapuni teachers" | voice h6; on screen | `entry` ("The Department of Education names two programs that can directly certify Kaiapuni teachers: the College of Education at UH Mānoa, and Ka Haka ʻUla O Keʻelikōlani at UH Hilo") |
 | Reaching that level takes years of study | voice h7; a growing stack of books tagged "years of study" | `caveats` ("reaching that level takes years of study") |
@@ -55,7 +55,7 @@ read as Hawaiian keeping people out. Changes:
   (the place names stay on the two program cards). Only h1b and h6 were voiced (Kokoro af_bella, speed 1.05, as every line of
   this film); h1, h3, h4, h5, h7 and h8 are byte-identical.
 - The gate is replaced by a staircase of page-stacked steps leading to a school; the student climbs it, the next steps rise as
-  she needs them, a teacher reaches out from the top and a colleague at the foot talks her up. h5's narration is unchanged.
+  she needs them, a teacher reaches out from the top and a colleague at the foot talks her up. h5's narration is unchanged. (Changed afterwards; see the next section.)
 - On screen, Hawaiian: "Pūnana Leo" on the new school (history scene) and "ʻŌlelo Hawaiʻi" heading the teacher's own materials
   (the materials scene; the title scene that held it is gone), both spelled as in the app's content.
 - The community members in the history beat (an elder, a parent, an educator) are full characters from the kit's character
@@ -64,3 +64,19 @@ read as Hawaiian keeping people out. Changes:
 - The license card and the school in the climb scene carry no words, so they no longer echo the caption.
 
 This revision was checked against the app's own text only. It does not replace review by Hawaiian-speaking community members.
+
+## Revision, December 2026: "climb" for "gate" in h5
+
+After the staircase replaced the gate, h5 still said "...is the real gate", so the words no longer matched the picture and "gate"
+kept the sense of keeping people out that the revision meant to remove. h5 now reads "High proficiency in Hawaiian is the real
+climb, and public schools also need a teaching license." One word changed; the line keeps its meaning and its 16 words.
+
+- Source and paraphrase: the entry's `entry` says "High proficiency in Hawaiian is the real gate"; "the real climb" keeps "real"
+  (it is the main requirement) and draws on `caveats` ("reaching that level takes years of study") for the image of a long
+  climb. No new fact is stated. The voice still says only the English word "Hawaiian".
+- Only h5 was re-voiced (Kokoro af_bella, speed 1.05), in a scratch folder, and its clip, `dur.json` and `words.json` entries
+  merged by hand; h1, h1b, h3, h4, h6, h7 and h8 are byte-identical. The speech check heard the line word for word (0 mismatches).
+- The caption chunks are unchanged in shape (4, 4, 4, 4): "is the real climb," replaces "is the real gate,", with the same
+  accent. The strip "high proficiency in Hawaiian" on the stairs still comes in after its caption has gone and shares no word with
+  "is the real climb,".
+

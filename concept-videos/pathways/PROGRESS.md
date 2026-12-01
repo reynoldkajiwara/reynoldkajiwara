@@ -476,3 +476,18 @@ sources: `films/hawaiian-immersion/FACTS.md`, "Revision, December 2026". No chan
   Copied mp4, vtt, srt and jpg to `sls-field-guide/media/films/`; `content/films.json` "seconds" 48 -> 50 (nothing else there).
 
 - course-sls-475 (December 2026, accuracy fix): s4 was "Another: learners can do more with skilled help than alone, and good help is tuned to that gap, then gradually withdrawn as they take over" (unattributed); it is now "Another, from sociocultural theory: learners can do more with skilled help than alone, and good help fits that gap, then fades as they take over", following the `zpd-scaffolding` gist without naming scholars ("holds that" was cut: with it the film ran to about 50.1-50.4 s). Only s4 re-voiced (af_bella, speed 1.08; 8.9 s, was 7.7); s1, s2, s3, s5 byte-identical; speech check 0 mismatches. `film.js`: s4 word references and caption chunks moved to the new words, and the arch scene's pier courses now drop into place over 0.6 s (the first render held still for 1.3 s during the longer opening). Two full renders. 49.57 s (was 48.4), 7.79 MB, -14.0 LUFS, voice 15.1 dB over music, `moov` before `mdat`; qa 0/0/0; freezedetect none; srt/vtt regenerated (closing-line cue kept); poster byte-identical (9.3 s, before s4). `content/films.json` seconds 48 to 49; mp4, vtt, srt copied to `sls-field-guide/media/films/`.
+
+# hawaiian-immersion: h5 says "climb", not "gate" (December 2026)
+
+- h5 now reads "High proficiency in Hawaiian is the real climb, and public schools also need a teaching license." (was "...the
+  real gate, ..."), to match the staircase and drop the keeping-out sense. One word changed, 16 words as before, so word indices
+  and caption chunks (4, 4, 4, 4) are unchanged. Paraphrase of the entry's "real gate" recorded in `films/hawaiian-immersion/FACTS.md`.
+- Only h5 re-voiced (Kokoro af_bella, speed 1.05) in a scratch folder and merged by hand (clip, `dur.json` 5.926 -> 6.096 s,
+  `words.json` h5 entry); h1, h1b, h3, h4, h6, h7, h8 byte-identical. `build.sh` voiced nothing. Speech check on a copy of all
+  eight clips: 0 mismatches, word timings identical to `vo/words.json`.
+- The first render had a 0.5 s still stretch at 24.4 s (the climb camera eased to rest on a middle key); `climbCam` is now one
+  long move (end key -10, -295, .93). Two full renders.
+- Result: 49.70 s (was 49.53), 7.79 MB (7,790,984 bytes; was 7,784,158), -14.1 LUFS master (delivery file measures -14.3, as
+  before), voice 11.3 dB over music (was 11.6), 1080x1920, `moov` before `mdat`; freezedetect `n=0.003:d=0.5`: none; `qa.mjs`
+  0 overlaps, 0 double captions, 136 label echoes (135 before), all from the original word tags, none from the h5 scene.
+  Poster (13.2 s) byte-identical. Copied mp4, vtt and srt to `sls-field-guide/media/films/`; `content/films.json` unchanged (50).
