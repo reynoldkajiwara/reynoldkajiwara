@@ -91,11 +91,20 @@ export function dueItems(ix: ContentIndex, s: UserState, today: number): string[
     return ca.due - cb.due || retrievability(ca, today) - retrievability(cb, today) || (a < b ? -1 : 1);
   });
   // Questions not yet seen, from concepts learned on an earlier day, join the queue on their own.
+  // A question that tells two concepts apart waits until every concept it names was learned before today.
+  const learnedBefore = (cid: string) => {
+    const c = s.concepts[cid];
+    return Boolean(c?.learned) && dayNumber(new Date(c.learned as number)) < today;
+  };
   const fresh: string[] = [];
   for (const [cid, c] of Object.entries(s.concepts)) {
     if (!c.learned || !ix.conceptById[cid]) continue;
     if (dayNumber(new Date(c.learned)) >= today) continue;
-    for (const it of ix.itemsByConcept[cid] ?? []) if (!s.cards[it.id]) fresh.push(it.id);
+    for (const it of ix.itemsByConcept[cid] ?? []) {
+      if (s.cards[it.id]) continue;
+      if ((it.contrasts ?? []).some((other) => ix.conceptById[other] && !learnedBefore(other))) continue;
+      fresh.push(it.id);
+    }
   }
   fresh.sort();
   return due.concat(fresh);

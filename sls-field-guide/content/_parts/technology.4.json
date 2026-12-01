@@ -848,9 +848,9 @@
       "scenario": true,
       "prompt": "A tech company offers a tribal nation a free app that will put all its elders' recordings online for anyone to use. Based on revitalization scholarship, what should the community weigh first?",
       "choices": [
-        "Who owns and controls the recordings, and whether some knowledge should stay restricted",
+        "Who owns and controls the recordings, and whether some knowledge stays restricted",
         "Whether the app uses enough game features to keep young learners motivated",
-        "Whether the recordings can be machine-translated into English for wider reach",
+        "Whether the recordings can be machine-translated into English to reach more people",
         "Whether elders' speech meets a standard pronunciation for the language"
       ],
       "answer": 0,

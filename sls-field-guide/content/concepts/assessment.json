@@ -2295,6 +2295,22 @@
       "why": "A percentile compares a person with a group. A statement of what someone can do compares them with objectives. A cut score is a pass mark that can be attached to either kind of test, so it does not by itself make a test criterion-referenced."
     },
     {
+      "id": "norm-vs-criterion-referenced--6",
+      "concept": "norm-vs-criterion-referenced",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A program's final oral exam lists six tasks, such as ordering a meal and giving directions. Every student who can do at least five of them passes, however many classmates also pass. Which term best describes this exam?",
+      "choices": [
+        "Formative assessment",
+        "Norm-referenced",
+        "Diagnostic",
+        "Criterion-referenced"
+      ],
+      "answer": 3,
+      "why": "Scores are read against defined tasks, and everyone who meets the standard passes, as on a driving test: criterion-referenced. A norm-referenced exam would read each score against other test takers. The results are not used to guide teaching or to pinpoint gaps, so it is neither formative nor diagnostic."
+    },
+    {
       "id": "formative-vs-summative-assessment--1",
       "concept": "formative-vs-summative-assessment",
       "type": "recall",
@@ -2328,9 +2344,9 @@
       "concept": "formative-vs-summative-assessment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Whether an assessment is formative or summative depends mainly on its format, for example a quiz versus a final exam.",
-      "answer": false,
-      "why": "It depends on use. The same task can be formative when the results guide what happens next and summative when they are recorded as a grade. Format is the common but mistaken shortcut."
+      "prompt": "Whether an assessment is formative or summative depends mainly on how its results are used, not on its format.",
+      "answer": true,
+      "why": "The same task is formative when its results guide what happens next and summative when they are recorded as a grade. The common shortcut, that quizzes are formative and final exams are summative, mistakes format for use."
     },
     {
       "id": "formative-vs-summative-assessment--4",
@@ -2342,6 +2358,22 @@
         "summative"
       ],
       "why": "Summative assessment looks back and sums up. Formative assessment happens during learning and is used to shape what comes next."
+    },
+    {
+      "id": "formative-vs-summative-assessment--5",
+      "concept": "formative-vs-summative-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Halfway through the term, a teacher gives her class last year's final exam. She records no marks, goes through the answers to see which topics most students missed, and reteaches those topics the next week. How is she using the exam?",
+      "choices": [
+        "Summatively, since it is a final exam",
+        "Formatively, since the results shape her next lessons",
+        "As a norm-referenced test, since she compares her students",
+        "As dynamic assessment, since she helps students as they work"
+      ],
+      "answer": 1,
+      "why": "The label depends on use, not format. A final exam whose results guide what happens next is being used formatively. Calling it summative because it is a final exam is the classic shortcut. She does not rank students or help them during the test."
     },
     {
       "id": "construct-definition--1",
@@ -2483,6 +2515,25 @@
       "why": "The standard error of measurement expresses unreliability in score points. It is what lets a tester report a score as a band instead of a single exact number."
     },
     {
+      "id": "reliability--6",
+      "concept": "reliability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A reading test gives almost the same scores when students retake it a week later, and two raters agree closely. Its passages are all short pieces about sports, and a program uses it to place students into academic reading courses. Which quality is most in question?",
+      "choices": [
+        "Practicality",
+        "Validity",
+        "Reliability",
+        "Washback"
+      ],
+      "answer": 1,
+      "why": "Retest and rater agreement show the scores are consistent, so reliability is not the problem. The doubt is whether scores on short sports passages support the use the program makes of them, which is validity. A test can be highly consistent and still measure the wrong thing.",
+      "contrasts": [
+        "validity"
+      ]
+    },
+    {
       "id": "validity--1",
       "concept": "validity",
       "type": "recall",
@@ -2600,7 +2651,7 @@
         "Scoring, because the machine may be marking responses inaccurately",
         "Generalization, because another form might give a different score",
         "Extrapolation, because scores may not reflect real academic language use",
-        "Decision, because the cut score for admission was set much too low"
+        "Decision, because the cut score for admission was simply set much too low"
       ],
       "answer": 2,
       "why": "The scores are consistent, so scoring and generalization look fine. The problem is that high scorers struggle, which questions whether scores tell us about academic listening outside the test. A low cut score would explain low scorers being admitted, not high scorers struggling."
@@ -2674,8 +2725,8 @@
       "scenario": true,
       "prompt": "A teacher replaces a read-aloud speaking test with a task in which pairs plan a trip together, drawing on their background knowledge, strategies and opinions. Which quality has she most clearly increased?",
       "choices": [
-        "Practicality, because the task is quicker to give and to score",
-        "Interactiveness, because the task engages more of the learners' abilities",
+        "Practicality, because the task is quicker for the teacher to give and to score",
+        "Interactiveness, because it engages more of the learners' abilities",
         "Reliability, because open tasks produce more consistent scores",
         "Impact, because pair tasks always lower students' test anxiety"
       ],
@@ -2737,7 +2788,7 @@
       "prompt": "A placement test has 80 multiple-choice grammar and vocabulary items. Students who place high still struggle to write from sources in first-year composition. What is the most likely explanation?",
       "choices": [
         "The test samples isolated elements and never asks students to integrate skills",
-        "The test is too unreliable to separate stronger students from weaker ones",
+        "The test is too unreliable to separate the stronger students from the weaker ones",
         "The test is criterion-referenced when it should be norm-referenced",
         "The test has too few items for its scores to be meaningful at all"
       ],
@@ -3294,9 +3345,9 @@
       "concept": "standardized-proficiency-tests",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "An applicant who scores just above a university's minimum has clearly demonstrated stronger English than one who scores just below it.",
-      "answer": false,
-      "why": "Every score carries measurement error, so a small gap around a cutoff is not a meaningful difference in ability. The cutoff is a policy line the institution has drawn."
+      "prompt": "An applicant who scores just above a university's minimum has not necessarily shown stronger English than one who scores just below it.",
+      "answer": true,
+      "why": "Every score carries measurement error, so a small gap around a cutoff is not a meaningful difference in ability. The tempting mistake is to read the cutoff, a policy line the institution has drawn, as a line in ability."
     },
     {
       "id": "standardized-proficiency-tests--4",
@@ -3330,7 +3381,7 @@
         "Its human examiners were giving inconsistent speaking scores",
         "It was offered only at test centers, which limited access",
         "Its short tasks covered little of the extended language use study requires",
-        "Its scores were reported on a scale that universities could not read"
+        "Its scores were reported on a scale that universities could not easily read"
       ],
       "answer": 2,
       "why": "The worry was about coverage of the construct: short, machine-scored tasks may not sample the long listening, speaking and writing that university work demands. The first two choices describe the opposite of the test's design, which is at home and machine-scored."
@@ -3369,9 +3420,9 @@
       "concept": "washback",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Washback is, by definition, a harmful effect of testing on teaching.",
-      "answer": false,
-      "why": "Washback is any effect of a test on teaching and learning. It is positive when the best preparation is practicing the real skill, and negative when it narrows learning to test formats."
+      "prompt": "Washback, the effect of a test on teaching and learning, can be positive as well as harmful.",
+      "answer": true,
+      "why": "Washback is positive when the best preparation is practicing the real skill, and negative when it narrows learning to test formats. The myth is that washback always means harmful teaching to the test."
     },
     {
       "id": "washback--4",
@@ -3399,6 +3450,22 @@
       ],
       "answer": 3,
       "why": "This is Hughes's advice: test directly the abilities you want students to develop. An indirect test of speaking invites students to study the indirect format instead of speaking."
+    },
+    {
+      "id": "washback--6",
+      "concept": "washback",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A national university entrance exam adds a speaking section. Within a year, tutoring companies sell speaking courses, publishers print new preparation books, and families spend more on test preparation. Which term best names these effects beyond the classroom?",
+      "choices": [
+        "Reliability",
+        "Washback",
+        "Impact",
+        "Practicality"
+      ],
+      "answer": 2,
+      "why": "Washback is a test's effect on teaching and learning. Impact is the wider term for its effects beyond the classroom: on publishers, tutoring and what families spend. The two are easy to blur because impact includes washback, but these effects reach well past any lesson."
     },
     {
       "id": "alternative-assessment--1",
@@ -3868,9 +3935,9 @@
       "concept": "student-learning-outcomes-assessment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "An exit survey asking graduates how well they think they learned to write research papers is direct evidence of that outcome.",
-      "answer": false,
-      "why": "Surveys report perceptions of learning, which makes them indirect evidence. Direct evidence would be the research papers themselves, scored against criteria."
+      "prompt": "An exit survey asking graduates how well they think they learned to write research papers is indirect evidence of that outcome.",
+      "answer": true,
+      "why": "Surveys report perceptions of learning, which makes them indirect evidence. Direct evidence would be the research papers themselves, scored against criteria. The trap is treating graduates' confidence as proof of their ability."
     },
     {
       "id": "student-learning-outcomes-assessment--4",

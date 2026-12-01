@@ -103,6 +103,12 @@ interface ItemBase {
   concept: string;
   /** 1 = recognise, 2 = explain or distinguish, 3 = apply to a new case. */
   difficulty: 1 | 2 | 3;
+  /**
+   * Optional: other concepts this item tells `concept` apart from (a "which concept is this?" item).
+   * Such an item waits for review until all of its concepts are learned, is left out of the lesson,
+   * and is placed next to items of those concepts in a session.
+   */
+  contrasts?: string[];
 }
 
 /** Multiple choice with exactly one right answer. Set `scenario` when the stem is a situation to diagnose. */

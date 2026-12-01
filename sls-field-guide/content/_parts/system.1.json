@@ -704,9 +704,9 @@
       "concept": "phonemes-and-allophones",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If two sounds are physically different, they must be different phonemes.",
-      "answer": false,
-      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. Phonemes are about meaning contrasts, not acoustics."
+      "prompt": "Two sounds that are physically different can still belong to the same phoneme.",
+      "answer": true,
+      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. The trap is thinking phonemes are about acoustics rather than meaning contrasts."
     },
     {
       "id": "phonemes-and-allophones--5",
@@ -885,9 +885,9 @@
       "concept": "word-classes",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Because function words like \"the\" and \"of\" are the most frequent words in English, learners master them earlier than content words.",
-      "answer": false,
-      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so accurate use of articles and prepositions comes late, even though learners meet them constantly."
+      "prompt": "Although function words like \"the\" and \"of\" are the most frequent words in English, learners often master them late.",
+      "answer": true,
+      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so article and preposition errors persist even at advanced levels. The tempting assumption is that what learners meet most, they learn first."
     },
     {
       "id": "word-classes--4",
@@ -961,9 +961,9 @@
       "concept": "tense-aspect-and-modality",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses obligation.",
-      "answer": false,
-      "why": "Here \"must\" marks an inference: the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". One modal verb, two kinds of modality."
+      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses an inference, not an obligation.",
+      "answer": true,
+      "why": "Here \"must\" means the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". The trap is assuming one modal verb carries one kind of meaning."
     },
     {
       "id": "tense-aspect-and-modality--5",

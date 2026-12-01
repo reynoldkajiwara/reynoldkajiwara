@@ -623,9 +623,9 @@
       "scenario": true,
       "prompt": "Students ace a gap-fill on the present perfect, but a week later they almost never use it in a free discussion. Which explanation fits second language acquisition research best?",
       "choices": [
-        "The presentation was too short, so the rule never reached memory",
+        "The presentation was too short, so the rule never reached long-term memory",
         "Learners acquire forms gradually on their own path, not on the syllabus schedule",
-        "The class had too little controlled practice to form good habits",
+        "The class got too little controlled practice to form strong habits of correct use",
         "The discussion lowered their motivation, which blocked the form"
       ],
       "answer": 1,
@@ -653,6 +653,25 @@
       "prompt": "Task-based teaching typically starts with meaningful use and deals with form as needs arise, roughly the reverse of the PPP order.",
       "answer": true,
       "why": "PPP puts the form first and free use last. Task-based teaching puts the task first and attends to form when learners need it. That contrast is at the center of the debate about how courses should be built."
+    },
+    {
+      "id": "ppp-lesson-model--5",
+      "concept": "ppp-lesson-model",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Pairs plan a weekend for a visiting friend, using whatever English they have, and report their plans to the class. Only then does the teacher point out the \"going to\" forms many of them reached for, and the class practices them. Which approach does this lesson follow?",
+      "choices": [
+        "Grammar-translation",
+        "Audiolingual drilling",
+        "Presentation, practice, production",
+        "Task-based teaching"
+      ],
+      "answer": 3,
+      "why": "Meaningful use comes first and form is dealt with as needs appear: the task-based order, roughly the reverse of PPP, which would present \"going to\", practice it under control and only then free it. Grammar-translation and drilling play no part here.",
+      "contrasts": [
+        "task-based-language-teaching"
+      ]
     },
     {
       "id": "task-complexity-and-sequencing--1",
@@ -819,7 +838,7 @@
       "choices": [
         "The test is fine, since grammar underlies presentation skills",
         "Objectives and assessment are misaligned, so one should be revised",
-        "The objectives should change, since tests define a curriculum",
+        "The objectives should change, since a program's tests define its curriculum",
         "Teachers should teach to the test so that scores go up"
       ],
       "answer": 1,
@@ -884,8 +903,8 @@
       "choices": [
         "Learners write ten passive sentences from a model and check them",
         "Learners hear the passive rule, then translate a set of examples",
-        "Learners hear passives and pick the matching picture, where first-noun guessing fails",
-        "Learners talk freely about animals while the teacher recasts errors"
+        "Learners match spoken passives to pictures, where first-noun guessing fails",
+        "Learners talk freely about animals while the teacher recasts each of their errors"
       ],
       "answer": 2,
       "why": "Processing instruction targets comprehension: structured input that can only be understood by processing the form, here the passive. Writing sentences is production practice, translation is Grammar-Translation, and recasting during free talk is implicit corrective feedback."
@@ -944,8 +963,8 @@
       "prompt": "A writing-center tutor has thirty minutes with a student whose essay has dozens of errors of many kinds. What does research on written feedback suggest?",
       "choices": [
         "Correct every error so the student sees a full model of accuracy",
-        "Skip grammar entirely, since Truscott showed correction never helps",
-        "Rewrite the essay for the student so the final draft is error-free",
+        "Skip grammar entirely, since Truscott showed that correction never helps writers",
+        "Rewrite the essay for the student so that the final draft is completely error-free",
         "Target one or two recurring patterns and have the student use them in new writing"
       ],
       "answer": 3,

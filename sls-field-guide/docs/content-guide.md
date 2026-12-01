@@ -118,10 +118,15 @@ They are how the reader actually learns, so they deserve as much care as the ent
 - Test understanding, never trivia. No "in what year". Names only when the person is the point.
 - **Multiple choice:** exactly 4 choices, one clearly best. Wrong choices must be things a
   half-informed person would actually pick, ideally real neighbouring concepts. Keep all four
-  about the same length. Never "all of the above" or "none of the above". Vary the position of
-  the right answer.
+  about the same length, and do not let the right answer be the longest: a careful, qualified
+  answer tends to run long, so trim it or give a distractor its own clause ("because..."). Across
+  a strand the right answer should be the longest choice in only about a quarter to a third of
+  items, and not usually the shortest either. Never "all of the above" or "none of the above".
+  Vary the position of the right answer.
 - **True/false:** a single claim, unambiguous, with a real reason someone might get it wrong.
-  Mix true and false. Common myths make good false statements.
+  Keep each strand between 40% and 60% true. Common myths make good false statements, and the
+  nuanced position a myth gets wrong makes a good true one: "Washback can be positive as well as
+  harmful" teaches as much as its false twin. In the `why` of a true statement, name the myth.
 - **Cloze:** one blank written as `___`, whose answer is a specific term. List accepted variants
   in `answers`.
 - **Match:** 3 to 5 pairs that are easy to confuse (a set of feedback types, a set of validity
@@ -129,6 +134,17 @@ They are how the reader actually learns, so they deserve as much care as the ent
 - **Order:** only when the sequence is real (stages of a process, steps of a procedure).
 - `why` explains the right answer and names the trap. It is feedback, so make it teach.
 - An item must be answerable from the entry plus general sense. Do not test facts the entry never states.
+- **Which concept is this?** The distinctions students most often miss sit inside a strand:
+  reliability or validity, a recast or a prompt, focus on form or focus on forms, a pidgin or a
+  creole. A discrimination item is a multiple-choice item with `"scenario": true` whose stem is a
+  short, realistic case and whose choices are look-alike concept names (four, as for any
+  multiple-choice item; fill out a two-way contrast with two more neighbours that are clearly wrong).
+  Its `why` says what tells them apart. Attach it to one of the concepts it discriminates. When the
+  answer depends on a second concept's entry, list that concept in `contrasts` (1 to 3 ids, each
+  one the concept lists in `related` or that lists it). An item with `contrasts` is left out of
+  the lesson, joins review only once every concept it names was learned on an earlier day, and is
+  placed next to items of those concepts in a session. The scenario must agree with every named
+  concept's own entry.
 
 ```json
 [
@@ -149,9 +165,9 @@ They are how the reader actually learns, so they deserve as much care as the ent
     "scenario": true,
     "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
     "choices": [
-      "It makes a form more likely to be noticed while students stay focused on meaning",
+      "It makes the form more likely to be noticed while students focus on meaning",
       "It lowers anxiety so that more input gets through to the learner",
-      "It forces learners to produce the form, which tests their hypotheses",
+      "It forces learners to produce the form, which lets them test their hypotheses",
       "It delays the form until learners are developmentally ready for it"
     ],
     "answer": 0,
@@ -212,7 +228,8 @@ Field reference for a concept (all required unless marked optional): `id`, `stra
 `misconceptions` (optional), `terms` (optional), `people` (optional list of full names), `sources`
 (1 to 4, or 5 when the fifth backs the `hawaii` or `manoa` note, of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
 `prereqs` (optional), `related`, `hawaii` (optional), `manoa` (optional), `confidence` (`"high"` or `"medium"`).
-Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type.
+Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type,
+and optionally `contrasts` (a list of 1 to 3 related concept ids the item also tells apart).
 
 ## Checking your work
 
@@ -227,6 +244,19 @@ node scripts/validate-content.mjs                             # the whole set, s
 ```
 
 Fix every `ERROR`. Read every `warn` and fix the ones that are real.
+
+Three warnings look at a whole strand file, because they catch habits no single item shows. A
+test-wise reader could use any of them to score well without knowing the concepts.
+
+- **Answer position:** more than 40% of a strand's multiple-choice answers in one position.
+- **Longest answer:** in more than 15% of a strand's multiple-choice items the right answer is
+  longer than every other choice by more than 10% (in characters). The warning names the first few
+  items. Trim the answer or lengthen the distractors; the answer must stay the same idea and every
+  distractor must stay clearly wrong.
+- **True/false balance:** fewer than 40% or more than 60% of a strand's true/false items are true.
+  Rewrite a myth as the true, nuanced statement its `why` already explains, or the reverse.
+
+Each needs enough items to judge (12 multiple-choice or 8 true/false in the file).
 
 ## Advising desk questions
 

@@ -680,7 +680,7 @@
         "It confirms that a critical period ends abruptly at puberty",
         "It shows that age of arrival is unrelated to final attainment",
         "It supports age effects but weakens the case for a closing window",
-        "It proves that adults acquire grammar faster than children do"
+        "It proves that adults acquire grammar faster than young children do"
       ],
       "answer": 2,
       "why": "A window that closes should leave a visible break: steep decline up to a point, then a flat line. A steady slope across the lifespan shows that age matters while pointing away from a sharp biological cutoff. This is the argument Birdsong and others make."
@@ -690,9 +690,9 @@
       "concept": "critical-period-hypothesis",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "The Critical Period Hypothesis claims that adults cannot learn a second language.",
-      "answer": false,
-      "why": "The claim is about nativelike ultimate attainment becoming rare after a certain age, not about whether adults can learn. Adults reach high proficiency all the time. This is the most common misreading of the hypothesis."
+      "prompt": "The Critical Period Hypothesis is a claim that nativelike attainment becomes rare after a certain age, not a claim that adults cannot learn a second language.",
+      "answer": true,
+      "why": "Adults reach high proficiency all the time. The debate is about how often late starters become indistinguishable from native speakers. Reading the hypothesis as \"adults cannot learn\" is its most common misreading."
     },
     {
       "id": "critical-period-hypothesis--4",

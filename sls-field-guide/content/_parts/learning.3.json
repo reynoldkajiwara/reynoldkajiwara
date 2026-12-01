@@ -561,9 +561,9 @@
       "scenario": true,
       "prompt": "A researcher collects writing from learners of English whose first languages are Spanish and Japanese. Both groups often write \"childs\" and \"mouses.\" What is the best explanation?",
       "choices": [
-        "Transfer of plural patterns from both first languages",
+        "Transfer of plural patterns from both of the learners' first languages",
         "Random slips caused by writing under time pressure",
-        "Overgeneralization of the regular plural rule as learners build a system",
+        "Overgeneralizing the regular plural rule while building a system",
         "Avoidance of irregular nouns that the learners find difficult"
       ],
       "answer": 2,
@@ -601,6 +601,22 @@
       "why": "Errors recur and reveal a rule; mistakes are slips the speaker can repair. Avoidance is the trap Schachter pointed out: a structure the learner steers around never shows up as an error, so error counts alone can mislead."
     },
     {
+      "id": "error-analysis--5",
+      "concept": "error-analysis",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "In a rushed text message a learner writes \"I see her yesterday\", rereads it and changes \"see\" to \"saw\" without help. In her essays she uses the past tense correctly. In Corder's terms, what was the first version?",
+      "choices": [
+        "An error",
+        "A mistake",
+        "Fossilization",
+        "Transfer"
+      ],
+      "answer": 1,
+      "why": "She fixes it herself and gets the form right elsewhere, so it is a performance slip: a mistake. An error is systematic; it recurs and the learner cannot yet correct it alone. Nothing suggests the form is stuck for good or comes from her first language."
+    },
+    {
       "id": "fossilization--1",
       "concept": "fossilization",
       "type": "recall",
@@ -630,9 +646,9 @@
       "concept": "fossilization",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Fossilization usually affects a learner's whole language at once rather than particular features.",
-      "answer": false,
-      "why": "It is usually selective. A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck."
+      "prompt": "Fossilization usually affects particular features of a learner's language rather than the whole language at once.",
+      "answer": true,
+      "why": "A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck. The tempting picture of a whole language frozen in place is what makes fossilization sound like a verdict on adult learners."
     },
     {
       "id": "fossilization--4",

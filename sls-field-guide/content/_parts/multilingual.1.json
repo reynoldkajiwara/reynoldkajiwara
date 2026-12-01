@@ -373,9 +373,9 @@
       "concept": "defining-bilingualism",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Under Grosjean's definition, a person must have native-like command of both languages to be called bilingual.",
-      "answer": false,
-      "why": "That is the older definition Grosjean set aside. He defines bilinguals by regular use of two or more languages, whatever their level in each."
+      "prompt": "Under Grosjean's definition, a person who uses two languages in everyday life counts as bilingual, whatever their level in each.",
+      "answer": true,
+      "why": "Grosjean defines bilinguals by regular use of two or more languages. The older definition he set aside, native-like control of both, is the common belief, and by that test almost nobody qualifies."
     },
     {
       "id": "defining-bilingualism--4",
@@ -464,9 +464,9 @@
       "concept": "code-switching",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Studies of bilingual communities find that switching languages inside a sentence is most common among speakers with weak command of both languages.",
-      "answer": false,
-      "why": "Poplack found the reverse. Switching inside a sentence means fitting two grammars together on the fly, and the most balanced bilinguals did it most."
+      "prompt": "Poplack found that switching languages inside a sentence was most common among the bilinguals strongest in both languages.",
+      "answer": true,
+      "why": "Switching inside a sentence means fitting two grammars together on the fly, so it takes skill. The myth is that people switch because they do not know either language well enough to finish a sentence."
     },
     {
       "id": "code-switching--4",
@@ -589,6 +589,22 @@
       "prompt": "When a second language is learned at the cost of the first, the result is called ___ bilingualism.",
       "answers": ["subtractive"],
       "why": "Subtractive bilingualism replaces the first language. Additive bilingualism keeps it growing alongside the new one."
+    },
+    {
+      "id": "additive-subtractive-bilingualism--5",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A girl who speaks her family's language at home enters a school that teaches only in English and never uses her home language. By sixth grade her English is strong, she answers her parents in English, and she struggles to talk with her grandparents. Which term fits?",
+      "choices": [
+        "Subtractive bilingualism",
+        "Additive bilingualism",
+        "Simultaneous bilingualism",
+        "Language maintenance"
+      ],
+      "answer": 0,
+      "why": "English has come at the cost of her first language, because school gave the home language no support: Lambert's subtractive bilingualism. Additive would mean English joined a first language that stayed strong. She learned English after her home language, and that language is being lost, not maintained."
     },
     {
       "id": "bics-calp--1",

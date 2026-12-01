@@ -598,9 +598,9 @@
       "concept": "call-history-phases",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In the three-phase account of CALL, drill-and-practice software disappeared once communicative CALL arrived.",
-      "answer": false,
-      "why": "The phases overlap. Drills never went away, and many vocabulary apps today are their descendants. The word 'phases' tempts people to imagine clean replacement."
+      "prompt": "In the three-phase account of CALL, the phases overlap, and drill-and-practice software never disappeared.",
+      "answer": true,
+      "why": "Drills never went away, and many vocabulary apps today are their descendants. The word 'phases' tempts people to imagine each phase cleanly replacing the one before."
     },
     {
       "id": "call-history-phases--5",
@@ -740,9 +740,9 @@
       "concept": "cmc-modes",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Early studies comparing face-to-face class discussion with written online discussion found that the teacher and a few confident students dominated even more online.",
-      "answer": false,
-      "why": "They found the reverse: participation was more evenly spread online and teachers took a smaller share of the floor. It is easy to assume that technology amplifies the loudest voices, as it can on social media."
+      "prompt": "Early studies comparing face-to-face class discussion with written online discussion found participation more evenly spread online.",
+      "answer": true,
+      "why": "Quiet students wrote far more than they spoke, and teachers took a smaller share of the floor. It is easy to assume that technology amplifies the loudest voices, as it can on social media. Later work added that those studies were small."
     },
     {
       "id": "cmc-modes--5",
@@ -866,9 +866,9 @@
       "concept": "corpus-basics",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If a word combination never appears in a large corpus, that proves the combination is ungrammatical.",
-      "answer": false,
-      "why": "A corpus shows what has occurred, not what is impossible. A perfectly good phrase may simply not have turned up, especially if it is rare or belongs to a register the corpus does not sample."
+      "prompt": "If a word combination never appears in a large corpus, that alone does not prove the combination is ungrammatical.",
+      "answer": true,
+      "why": "A corpus shows what has occurred, not what is impossible. A perfectly good phrase may simply not have turned up, especially if it is rare or belongs to a register the corpus does not sample. The trap is reading absence as proof."
     },
     {
       "id": "corpus-basics--5",

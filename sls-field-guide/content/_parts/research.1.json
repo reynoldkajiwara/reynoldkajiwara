@@ -787,9 +787,9 @@
       "concept": "sampling-generalizability",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Recruiting more participants removes sampling bias.",
-      "answer": false,
-      "why": "More people reduce random error, but if they are all drawn from the same narrow group the bias stays. How participants were selected matters as much as how many there were."
+      "prompt": "Recruiting more participants reduces random error but does not remove sampling bias.",
+      "answer": true,
+      "why": "If everyone is drawn from the same narrow group, adding more of them leaves the bias in place. How participants were selected matters as much as how many there were. The myth is that a large sample is automatically a representative one."
     },
     {
       "id": "sampling-generalizability--4",
@@ -851,9 +851,9 @@
       "concept": "experimental-quasi-experimental-design",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A quasi-experiment differs from a true experiment mainly because it has no control group.",
-      "answer": false,
-      "why": "Both can have a control or comparison group. The difference is random assignment. A quasi-experiment uses groups that already exist, such as intact classes, so the groups may not have been equal at the start."
+      "prompt": "The key difference between a true experiment and a quasi-experiment is random assignment, not whether there is a control group.",
+      "answer": true,
+      "why": "Both can have a control or comparison group. A quasi-experiment uses groups that already exist, such as intact classes, so they may not have been equal at the start. The tempting mistake is to think a quasi-experiment simply lacks a control group."
     },
     {
       "id": "experimental-quasi-experimental-design--5",
@@ -951,6 +951,22 @@
       "why": "If the groups were unequal from the start, the treatment may not be what caused the difference. That is a selection threat. The other three limit how far the result reaches, which is external validity."
     },
     {
+      "id": "internal-external-validity--6",
+      "concept": "internal-external-validity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that a class taught with a new app outscored a comparison class. Critics point out that the app class had the school's most experienced teacher and the comparison class had a first-year teacher. Which quality of the study do they doubt?",
+      "choices": [
+        "Internal validity",
+        "External validity",
+        "Ecological validity",
+        "Reliability of the scores"
+      ],
+      "answer": 0,
+      "why": "The question is whether the app caused the gain or something else did, here the teacher: a rival explanation inside the study, so internal validity. External validity asks whether a result holds for other people and settings, ecological validity how lifelike the conditions are, and reliability whether scores are consistent."
+    },
+    {
       "id": "descriptive-statistics--1",
       "concept": "descriptive-statistics",
       "type": "recall",
@@ -1015,9 +1031,9 @@
       "concept": "descriptive-statistics",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If two classes have the same mean score on a test, the two classes performed alike.",
-      "answer": false,
-      "why": "The mean says nothing about spread. One class may cluster tightly around the average while the other splits into very high and very low scorers. You need the standard deviation or a graph to see it."
+      "prompt": "Two classes with the same mean score on a test may still have performed quite differently.",
+      "answer": true,
+      "why": "The mean says nothing about spread. One class may cluster tightly around the average while the other splits into very high and very low scorers. The standard deviation or a graph shows it. The trap is treating equal means as equal performance."
     }
   ]
 }

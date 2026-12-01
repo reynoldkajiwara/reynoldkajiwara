@@ -539,7 +539,7 @@
         "Give students the transcript to read first so they understand the content",
         "Use longer, harder recordings so students are pushed beyond their level",
         "Add a stage where students discuss how they listened and plan the next attempt",
-        "Show the questions only afterward so students cannot predict the content"
+        "Show the questions only afterward so that students cannot predict the content at all"
       ],
       "answer": 2,
       "why": "Metacognitive instruction has learners plan, monitor and evaluate their listening, which teaches the process rather than just testing it. Reading the transcript first turns it into a reading task, harder recordings alone teach nothing new, and blocking prediction throws away useful top-down processing."
@@ -596,7 +596,7 @@
       "scenario": true,
       "prompt": "A teacher wants students to use more ambitious, varied language in a discussion task, instead of safe, simple sentences. Which change to the task is most likely to help?",
       "choices": [
-        "Cut the time allowed so that students have to respond quickly",
+        "Cut the time allowed so that students have to respond much more quickly",
         "Give students several minutes beforehand to plan what they will say",
         "Correct every error immediately while students are speaking",
         "Have students speak with no preparation to build spontaneity"
@@ -728,10 +728,10 @@
       "scenario": true,
       "prompt": "An academic writing teacher notices that students revise diligently but still miss what their professors expect in a literature review. Which addition best fits a genre approach?",
       "choices": [
-        "More drafting rounds with peer feedback on clarity",
+        "More rounds of drafting, with peer feedback focused on clarity",
         "A grammar unit on the tenses used in summaries",
-        "Analyzing published literature reviews to see how and why they are organized",
-        "Free writing to build confidence before formal assignments"
+        "Studying published literature reviews for how and why they are organized",
+        "Free writing to build confidence before students attempt formal assignments"
       ],
       "answer": 2,
       "why": "Genre teaching works from real examples of the target text and explains their organization and purpose. More drafting is a process move the students already do, and grammar work or free writing does not show them what readers expect."
@@ -840,7 +840,7 @@
         "Running whole conversation activities in English to save time",
         "Giving a quick English translation of an abstract word",
         "Explaining a complicated task procedure in English",
-        "Comparing a French structure with its English equivalent"
+        "Comparing a French structure with its closest English equivalent"
       ],
       "answer": 0,
       "why": "Principled own-language use supports target-language work; replacing the speaking practice itself removes what learners most need. The other three are standard examples of purposeful use."
@@ -898,7 +898,7 @@
         "Drop it and use only the textbook's scripted recordings",
         "Keep it but add support, such as a preview of key words and a simple task",
         "Play it repeatedly without support until students adjust to the speed",
-        "Replace it with its transcript, since reading is easier than listening"
+        "Replace it with its printed transcript, since reading is easier than listening"
       ],
       "answer": 1,
       "why": "The pragmatic view keeps the real text and adapts the task and support to the learners. Dropping it loses the real language, unsupported repetition risks discouragement, and a transcript turns a listening lesson into a reading one."

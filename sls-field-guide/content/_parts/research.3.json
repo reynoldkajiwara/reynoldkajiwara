@@ -595,7 +595,7 @@
       "prompt": "A researcher translates an English motivation questionnaire into Vietnamese and plans to send it to 500 students next week. What is the most important missing step?",
       "choices": [
         "Piloting the translated version with a small group and revising it",
-        "Adding more items so that the alpha value is likely to rise",
+        "Adding more items so that the alpha value for each scale is likely to rise",
         "Switching from a five-point to a seven-point rating scale",
         "Offering a prize to every student who completes the survey"
       ],
@@ -749,10 +749,10 @@
       "difficulty": 2,
       "prompt": "What does regression add that a simple correlation does not?",
       "choices": [
-        "It proves that the predictors cause the outcome",
-        "It estimates each predictor's effect while holding others constant",
-        "It removes the need for a representative sample",
-        "It turns a weak relationship into a strong one"
+        "It proves that the predictors in the model cause the outcome",
+        "It estimates each predictor's effect, holding the others constant",
+        "It removes the need for a representative sample of learners",
+        "It turns a weak relationship between variables into a strong one"
       ],
       "answer": 1,
       "why": "Regression lets several predictors compete, so you can see whether one still matters after accounting for the others. It cannot prove cause or fix a biased sample, and it reports only the strength the data show."
@@ -762,9 +762,9 @@
       "concept": "correlation-regression-models",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A correlation of r = −.60 shows a weaker relationship than r = +.30.",
-      "answer": false,
-      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero."
+      "prompt": "A correlation of r = −.60 shows a stronger relationship than r = +.30.",
+      "answer": true,
+      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero. The trap is reading the minus sign as weakness."
     },
     {
       "id": "correlation-regression-models--4",
@@ -774,9 +774,9 @@
       "scenario": true,
       "prompt": "In an eye-tracking study, 40 learners each read the same 60 sentences. The researcher averages each learner's reading times and runs an ordinary regression on the 40 averages. Why might a reviewer ask for a mixed-effects model instead?",
       "choices": [
-        "Averages cannot be computed for eye-tracking data",
-        "Mixed models always produce smaller p-values",
-        "Ordinary regression allows only one predictor",
+        "Averages cannot be computed for eye-tracking reading time data",
+        "Mixed models always produce smaller p-values than ordinary regression",
+        "Ordinary regression allows only one predictor at a time",
         "Mixed models treat learners and sentences as sources of variation"
       ],
       "answer": 3,
@@ -872,9 +872,9 @@
       "difficulty": 2,
       "prompt": "Which study is the clearest example of narrative inquiry?",
       "choices": [
-        "Counting how often teachers use recasts in recorded lessons",
-        "Analyzing the language learning autobiographies of ten heritage speakers",
-        "Surveying 400 students about their anxiety with a Likert scale",
+        "Counting how often teachers use recasts in recorded classroom lessons",
+        "Analyzing ten heritage speakers' language learning autobiographies",
+        "Surveying 400 students about their language anxiety with a Likert scale",
         "Measuring reading times on sentences with agreement errors"
       ],
       "answer": 1,

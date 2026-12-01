@@ -2253,7 +2253,7 @@
       "scenario": true,
       "prompt": "A school district teaches English through grammar rules and translation, and wants students to be able to speak. Which recommendation best reflects what the field believes now?",
       "choices": [
-        "Ban grammar explanation and the students' own language from every English lesson",
+        "Ban grammar explanation and the students' own language from every single English lesson",
         "Replace translation homework with memorized dialogues and spoken pattern drills",
         "Hold back speaking practice until students have mastered the written grammar",
         "Keep explanation and some translation, and add regular practice at real communication"
@@ -2305,9 +2305,9 @@
       "prompt": "A language app has users repeat recorded sentences and swap in new words on cue, with a buzzer for every slip. Users score highly in the app but cannot hold a simple chat. Which diagnosis fits best?",
       "choices": [
         "The app supplies too little listening input for any acquisition to get started",
-        "The practice is mechanical, so users produce forms without using them to mean anything",
+        "The practice is mechanical: users produce forms without using them to mean anything",
         "The app never explains the grammar rules that lie behind each practice sentence",
-        "The users lack the kind of motivation that a vivid ideal future self would give"
+        "The users lack the kind of motivation that a vivid, detailed ideal future self would give"
       ],
       "answer": 1,
       "why": "This is audiolingual drilling in digital form, with the same limit: learners can get the form right without ever choosing it to express something. Practice helps fluency most when it is tied to meaning. The other choices name real ideas that the story gives no evidence for."
@@ -2317,9 +2317,9 @@
       "concept": "audiolingual-method",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "An audiolingual lesson typically began with the teacher explaining a grammar rule in the students' own language.",
-      "answer": false,
-      "why": "That describes grammar-translation. Audiolingual teachers kept the students' own language out, rarely explained grammar, and started from a spoken dialogue and drills."
+      "prompt": "An audiolingual lesson typically began with a spoken dialogue and drills, with little grammar explanation and none of the students' own language.",
+      "answer": true,
+      "why": "Speech came before writing, grammar was rarely explained, and the students' own language was kept out. The trap is confusing it with grammar-translation, where lessons begin with a rule explained in the students' own language."
     },
     {
       "id": "audiolingual-method--4",
@@ -2522,7 +2522,7 @@
       "choices": [
         "It is not, because neither partner is telling the other anything they do not already know",
         "It is, because students spend most of the lesson speaking English with a partner",
-        "It is, because the dialogue shows the language being used in a realistic situation",
+        "It is, because the dialogue shows the language being used in a realistic everyday situation",
         "It is not, because the teacher did not correct the students' pronunciation errors"
       ],
       "answer": 0,
@@ -2559,9 +2559,9 @@
       "concept": "communicative-language-teaching",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Research on immersion classrooms suggested that plenty of meaningful communication, with no attention to form, is enough to make learners accurate.",
-      "answer": false,
-      "why": "Immersion learners became fluent and comprehended well but kept making persistent grammatical errors. That finding is one reason the field added focus on form to communicative teaching."
+      "prompt": "Research on immersion classrooms suggested that meaningful communication alone can leave learners fluent but inaccurate.",
+      "answer": true,
+      "why": "Immersion learners became fluent and understood well but kept making persistent grammatical errors. That finding is one reason the field added focus on form to communicative teaching. The myth is that communication alone makes learners accurate."
     },
     {
       "id": "ppp-lesson-model--1",
@@ -2584,9 +2584,9 @@
       "scenario": true,
       "prompt": "Students ace a gap-fill on the present perfect, but a week later they almost never use it in a free discussion. Which explanation fits second language acquisition research best?",
       "choices": [
-        "The presentation was too short, so the rule never reached memory",
+        "The presentation was too short, so the rule never reached long-term memory",
         "Learners acquire forms gradually on their own path, not on the syllabus schedule",
-        "The class had too little controlled practice to form good habits",
+        "The class got too little controlled practice to form strong habits of correct use",
         "The discussion lowered their motivation, which blocked the form"
       ],
       "answer": 1,
@@ -2614,6 +2614,25 @@
       "prompt": "Task-based teaching typically starts with meaningful use and deals with form as needs arise, roughly the reverse of the PPP order.",
       "answer": true,
       "why": "PPP puts the form first and free use last. Task-based teaching puts the task first and attends to form when learners need it. That contrast is at the center of the debate about how courses should be built."
+    },
+    {
+      "id": "ppp-lesson-model--5",
+      "concept": "ppp-lesson-model",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Pairs plan a weekend for a visiting friend, using whatever English they have, and report their plans to the class. Only then does the teacher point out the \"going to\" forms many of them reached for, and the class practices them. Which approach does this lesson follow?",
+      "choices": [
+        "Grammar-translation",
+        "Audiolingual drilling",
+        "Presentation, practice, production",
+        "Task-based teaching"
+      ],
+      "answer": 3,
+      "why": "Meaningful use comes first and form is dealt with as needs appear: the task-based order, roughly the reverse of PPP, which would present \"going to\", practice it under control and only then free it. Grammar-translation and drilling play no part here.",
+      "contrasts": [
+        "task-based-language-teaching"
+      ]
     },
     {
       "id": "task-based-language-teaching--1",
@@ -2664,9 +2683,9 @@
       "concept": "task-based-language-teaching",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A task-based course is organized as a sequence of grammar structures, with a task added to practice each one.",
-      "answer": false,
-      "why": "That is task-supported teaching. In TBLT the tasks themselves are the units of the course, chosen for what learners need to do, and grammar is addressed when doing a task shows a need for it."
+      "prompt": "In task-based language teaching, the tasks themselves are the units of the course, and grammar is addressed when a task shows a need for it.",
+      "answer": true,
+      "why": "A course built as a sequence of grammar structures, with a task added to practice each one, is task-supported teaching. The trap is assuming that any course with tasks in it is task-based."
     },
     {
       "id": "task-based-language-teaching--5",
@@ -2910,7 +2929,7 @@
       "choices": [
         "The test is fine, since grammar underlies presentation skills",
         "Objectives and assessment are misaligned, so one should be revised",
-        "The objectives should change, since tests define a curriculum",
+        "The objectives should change, since a program's tests define its curriculum",
         "Teachers should teach to the test so that scores go up"
       ],
       "answer": 1,
@@ -3045,9 +3064,9 @@
       "concept": "content-based-instruction-and-clil",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In sheltered instruction, English learners are taught easier content than their grade-level peers.",
-      "answer": false,
-      "why": "The content stays at grade level. What changes is the delivery: visuals, demonstrations, hands-on work and explicit language support make the same content comprehensible."
+      "prompt": "In sheltered instruction, English learners study the same grade-level content as their peers, made comprehensible through visuals and language support.",
+      "answer": true,
+      "why": "What changes is the delivery: visuals, demonstrations, hands-on work and explicit language support. The myth is that sheltered means easier content, which would widen the gap these courses exist to close."
     },
     {
       "id": "focus-on-form--1",
@@ -3105,9 +3124,9 @@
       "concept": "focus-on-form",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Research reviews have shown that focus on forms, teaching grammar points in a planned sequence, does not lead to learning.",
-      "answer": false,
-      "why": "Norris and Ortega found that both focus on form and focus on forms lead to learning. It is tempting to assume the newer idea simply won, but the real debate is about timing and integration."
+      "prompt": "Norris and Ortega's review found that both focus on form and focus on forms, teaching grammar points in a planned sequence, lead to learning.",
+      "answer": true,
+      "why": "It is tempting to assume the newer idea simply won and sequenced grammar teaching does not work. The review found that both help, so the real debate is about timing and integration."
     },
     {
       "id": "focus-on-form--5",
@@ -3119,6 +3138,22 @@
         "enhancement"
       ],
       "why": "Input enhancement makes a feature stand out without stopping the communicative activity, which makes it a typical focus on form technique."
+    },
+    {
+      "id": "focus-on-form--6",
+      "concept": "focus-on-form",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A course moves through one grammar point a week in the order the textbook sets: the passive in week three, relative clauses in week four. Each lesson presents the point, then practices it. Which of Long's options is this?",
+      "choices": [
+        "Focus on forms",
+        "Focus on meaning",
+        "Focus on form",
+        "Task-based teaching"
+      ],
+      "answer": 0,
+      "why": "Planned grammar points taught one at a time in a set sequence is what Long called focus on forms, with an s. Focus on form keeps the lesson about meaning and turns to language briefly when a problem comes up. Focus on meaning never makes language the topic, and a task-based course is built from tasks."
     },
     {
       "id": "explicit-grammar-instruction--1",
@@ -3156,8 +3191,8 @@
       "choices": [
         "Learners write ten passive sentences from a model and check them",
         "Learners hear the passive rule, then translate a set of examples",
-        "Learners hear passives and pick the matching picture, where first-noun guessing fails",
-        "Learners talk freely about animals while the teacher recasts errors"
+        "Learners match spoken passives to pictures, where first-noun guessing fails",
+        "Learners talk freely about animals while the teacher recasts each of their errors"
       ],
       "answer": 2,
       "why": "Processing instruction targets comprehension: structured input that can only be understood by processing the form, here the passive. Writing sentences is production practice, translation is Grammar-Translation, and recasting during free talk is implicit corrective feedback."
@@ -3241,9 +3276,9 @@
       "concept": "oral-corrective-feedback",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A learner who repeats the teacher's correction right away has shown that the form is now learned.",
-      "answer": false,
-      "why": "That immediate response is uptake. It shows the feedback was noticed, which is useful, but only later unaided use shows learning. This is one reason defenders of recasts say uptake counts are not the whole story."
+      "prompt": "A learner who repeats the teacher's correction right away has shown uptake, but not yet that the form is learned.",
+      "answer": true,
+      "why": "Uptake shows the feedback was noticed in the moment. Only later unaided use shows learning, which is one reason defenders of recasts say uptake counts are not the whole story. The myth is that repeating the form means knowing it."
     },
     {
       "id": "oral-corrective-feedback--5",
@@ -3256,6 +3291,22 @@
         "prompt"
       ],
       "why": "Prompts push the learner to self-repair. The other family, reformulations, hands over the correct form through a recast or an explicit correction."
+    },
+    {
+      "id": "oral-corrective-feedback--6",
+      "concept": "oral-corrective-feedback",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A learner says, \"Yesterday I go to the market.\" The teacher answers, \"Yesterday you... ?\" and waits for the learner to finish. Which kind of feedback is this?",
+      "choices": [
+        "An elicitation prompt",
+        "A recast",
+        "An explicit correction",
+        "Learner uptake"
+      ],
+      "answer": 0,
+      "why": "The teacher withholds the correct form and pauses so the learner supplies it: elicitation, one of the prompts. A recast would give the form (\"Yesterday you went to the market?\"), explicit correction would say plainly that it was wrong, and uptake is the learner's response, not the teacher's move."
     },
     {
       "id": "written-corrective-feedback--1",
@@ -3288,8 +3339,8 @@
       "prompt": "A writing-center tutor has thirty minutes with a student whose essay has dozens of errors of many kinds. What does research on written feedback suggest?",
       "choices": [
         "Correct every error so the student sees a full model of accuracy",
-        "Skip grammar entirely, since Truscott showed correction never helps",
-        "Rewrite the essay for the student so the final draft is error-free",
+        "Skip grammar entirely, since Truscott showed that correction never helps writers",
+        "Rewrite the essay for the student so that the final draft is completely error-free",
         "Target one or two recurring patterns and have the student use them in new writing"
       ],
       "answer": 3,
@@ -3362,9 +3413,9 @@
       "concept": "vocabulary-instruction",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Studying word cards is an outdated technique that research has shown to be ineffective.",
-      "answer": false,
-      "why": "Word cards fell out of fashion as \"rote\", but deliberate study with spaced retrieval is among the best supported techniques. It works best alongside plenty of reading and listening."
+      "prompt": "Deliberate study of word cards, with spaced retrieval, is among the best supported vocabulary techniques.",
+      "answer": true,
+      "why": "Word cards fell out of fashion as \"rote\", but the evidence for deliberate study is strong. It works best alongside plenty of reading and listening. The myth is that real word learning only happens in context."
     },
     {
       "id": "vocabulary-instruction--4",
@@ -3466,7 +3517,7 @@
         "Give students the transcript to read first so they understand the content",
         "Use longer, harder recordings so students are pushed beyond their level",
         "Add a stage where students discuss how they listened and plan the next attempt",
-        "Show the questions only afterward so students cannot predict the content"
+        "Show the questions only afterward so that students cannot predict the content at all"
       ],
       "answer": 2,
       "why": "Metacognitive instruction has learners plan, monitor and evaluate their listening, which teaches the process rather than just testing it. Reading the transcript first turns it into a reading task, harder recordings alone teach nothing new, and blocking prediction throws away useful top-down processing."
@@ -3523,7 +3574,7 @@
       "scenario": true,
       "prompt": "A teacher wants students to use more ambitious, varied language in a discussion task, instead of safe, simple sentences. Which change to the task is most likely to help?",
       "choices": [
-        "Cut the time allowed so that students have to respond quickly",
+        "Cut the time allowed so that students have to respond much more quickly",
         "Give students several minutes beforehand to plan what they will say",
         "Correct every error immediately while students are speaking",
         "Have students speak with no preparation to build spontaneity"
@@ -3655,10 +3706,10 @@
       "scenario": true,
       "prompt": "An academic writing teacher notices that students revise diligently but still miss what their professors expect in a literature review. Which addition best fits a genre approach?",
       "choices": [
-        "More drafting rounds with peer feedback on clarity",
+        "More rounds of drafting, with peer feedback focused on clarity",
         "A grammar unit on the tenses used in summaries",
-        "Analyzing published literature reviews to see how and why they are organized",
-        "Free writing to build confidence before formal assignments"
+        "Studying published literature reviews for how and why they are organized",
+        "Free writing to build confidence before students attempt formal assignments"
       ],
       "answer": 2,
       "why": "Genre teaching works from real examples of the target text and explains their organization and purpose. More drafting is a process move the students already do, and grammar work or free writing does not show them what readers expect."
@@ -3767,7 +3818,7 @@
         "Running whole conversation activities in English to save time",
         "Giving a quick English translation of an abstract word",
         "Explaining a complicated task procedure in English",
-        "Comparing a French structure with its English equivalent"
+        "Comparing a French structure with its closest English equivalent"
       ],
       "answer": 0,
       "why": "Principled own-language use supports target-language work; replacing the speaking practice itself removes what learners most need. The other three are standard examples of purposeful use."
@@ -3825,7 +3876,7 @@
         "Drop it and use only the textbook's scripted recordings",
         "Keep it but add support, such as a preview of key words and a simple task",
         "Play it repeatedly without support until students adjust to the speed",
-        "Replace it with its transcript, since reading is easier than listening"
+        "Replace it with its printed transcript, since reading is easier than listening"
       ],
       "answer": 1,
       "why": "The pragmatic view keeps the real text and adapts the task and support to the learners. Dropping it loses the real language, unsupported repetition risks discouragement, and a transcript turns a listening lesson into a reading one."

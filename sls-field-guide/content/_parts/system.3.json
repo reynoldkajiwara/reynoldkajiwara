@@ -610,7 +610,7 @@
         "Giving students a vocabulary list before each clip",
         "Short dictations of fast speech, comparing reduced and full forms",
         "Using longer recordings to build listening stamina",
-        "Asking students to predict the topic before they listen"
+        "Asking students to predict the topic of the clip before they listen"
       ],
       "answer": 1,
       "why": "The words are already known, so the gap is decoding connected speech. Vocabulary lists target unknown words, longer recordings target stamina, and topic prediction is a top-down strategy that does not help learners hear reduced forms."
@@ -779,8 +779,8 @@
       "prompt": "English speakers turn 'The boy who is crying is hungry' into 'Is the boy who is crying hungry?', never 'Is the boy who crying is hungry?' What does this best show?",
       "choices": [
         "Question rules apply to phrase structure, not to the first matching word",
-        "Speakers memorize every question they hear and repeat it",
-        "English questions always move the last verb in a sentence",
+        "Speakers memorize every question they hear and then repeat it",
+        "English questions always move the last verb in the sentence to the front",
         "Speakers avoid long subjects when they form questions"
       ],
       "answer": 0,

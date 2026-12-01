@@ -713,10 +713,29 @@
         "He supports the pedagogy but argues bilinguals have distinct, interacting grammars",
         "He rejects any use of home languages in class as harmful to learning English",
         "He argues translanguaging is simply the grammar-translation method renamed",
-        "He claims the idea fits only Welsh schools and cannot travel to other settings"
+        "He claims the idea fits only Welsh schools and cannot travel well to other settings"
       ],
       "answer": 0,
       "why": "MacSwan's disagreement is with the claim of a single undivided system, not with using students' languages in class. The trap is assuming that anyone who criticizes the theory must oppose multilingual teaching."
+    },
+    {
+      "id": "translanguaging--6",
+      "concept": "translanguaging",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records bilingual friends chatting and studies exactly where in their sentences they move from Spanish into English. She finds that the changes fall where the two languages' word orders line up. Which idea frames her study?",
+      "choices": [
+        "Diglossia",
+        "Translanguaging",
+        "Crosslinguistic influence",
+        "Code-switching"
+      ],
+      "answer": 3,
+      "why": "Treating the talk as movement between two language systems, and asking where the grammars allow a change, is the code-switching frame, as in Poplack's work. Translanguaging starts from the speaker's single repertoire instead of two codes. Diglossia is a stable split of functions in a society, and crosslinguistic influence is one language shaping the learning of another.",
+      "contrasts": [
+        "code-switching"
+      ]
     },
     {
       "id": "heritage-language-learners--1",
@@ -752,9 +771,9 @@
       "concept": "heritage-language-learners",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Heritage speakers typically have stronger reading and writing than listening and speaking in their home language.",
-      "answer": false,
-      "why": "It is the reverse. They learned the language by ear at home, usually with little schooling in it, so listening and everyday speech are strong while literacy and formal registers lag. Classroom learners tend to show the opposite pattern."
+      "prompt": "Heritage speakers typically understand and speak their home language better than they read and write it.",
+      "answer": true,
+      "why": "They learned the language by ear at home, usually with little schooling in it, so listening and everyday talk are strong while literacy and formal registers lag. The trap is assuming that growing up with a language means mastering every skill in it."
     },
     {
       "id": "heritage-language-learners--4",
@@ -869,9 +888,9 @@
       "concept": "language-endangerment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A language with 5,000 speakers is always safer than a language with 500 speakers.",
-      "answer": false,
-      "why": "Safety depends on transmission. If the 5,000 are all elderly and the 500 include every child in the community, the smaller language has the better future. Raw counts are the classic trap."
+      "prompt": "A language with 500 speakers can be safer than a language with 5,000 speakers.",
+      "answer": true,
+      "why": "Safety depends on transmission. If the 5,000 are all elderly and the 500 include every child in the community, the smaller language has the better future. Raw speaker counts are the classic trap."
     },
     {
       "id": "language-endangerment--4",

@@ -725,6 +725,22 @@
       "why": "A percentile compares a person with a group. A statement of what someone can do compares them with objectives. A cut score is a pass mark that can be attached to either kind of test, so it does not by itself make a test criterion-referenced."
     },
     {
+      "id": "norm-vs-criterion-referenced--6",
+      "concept": "norm-vs-criterion-referenced",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A program's final oral exam lists six tasks, such as ordering a meal and giving directions. Every student who can do at least five of them passes, however many classmates also pass. Which term best describes this exam?",
+      "choices": [
+        "Formative assessment",
+        "Norm-referenced",
+        "Diagnostic",
+        "Criterion-referenced"
+      ],
+      "answer": 3,
+      "why": "Scores are read against defined tasks, and everyone who meets the standard passes, as on a driving test: criterion-referenced. A norm-referenced exam would read each score against other test takers. The results are not used to guide teaching or to pinpoint gaps, so it is neither formative nor diagnostic."
+    },
+    {
       "id": "formative-vs-summative-assessment--1",
       "concept": "formative-vs-summative-assessment",
       "type": "recall",
@@ -758,9 +774,9 @@
       "concept": "formative-vs-summative-assessment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Whether an assessment is formative or summative depends mainly on its format, for example a quiz versus a final exam.",
-      "answer": false,
-      "why": "It depends on use. The same task can be formative when the results guide what happens next and summative when they are recorded as a grade. Format is the common but mistaken shortcut."
+      "prompt": "Whether an assessment is formative or summative depends mainly on how its results are used, not on its format.",
+      "answer": true,
+      "why": "The same task is formative when its results guide what happens next and summative when they are recorded as a grade. The common shortcut, that quizzes are formative and final exams are summative, mistakes format for use."
     },
     {
       "id": "formative-vs-summative-assessment--4",
@@ -772,6 +788,22 @@
         "summative"
       ],
       "why": "Summative assessment looks back and sums up. Formative assessment happens during learning and is used to shape what comes next."
+    },
+    {
+      "id": "formative-vs-summative-assessment--5",
+      "concept": "formative-vs-summative-assessment",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Halfway through the term, a teacher gives her class last year's final exam. She records no marks, goes through the answers to see which topics most students missed, and reteaches those topics the next week. How is she using the exam?",
+      "choices": [
+        "Summatively, since it is a final exam",
+        "Formatively, since the results shape her next lessons",
+        "As a norm-referenced test, since she compares her students",
+        "As dynamic assessment, since she helps students as they work"
+      ],
+      "answer": 1,
+      "why": "The label depends on use, not format. A final exam whose results guide what happens next is being used formatively. Calling it summative because it is a final exam is the classic shortcut. She does not rank students or help them during the test."
     },
     {
       "id": "construct-definition--1",
@@ -911,6 +943,25 @@
         "error"
       ],
       "why": "The standard error of measurement expresses unreliability in score points. It is what lets a tester report a score as a band instead of a single exact number."
+    },
+    {
+      "id": "reliability--6",
+      "concept": "reliability",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A reading test gives almost the same scores when students retake it a week later, and two raters agree closely. Its passages are all short pieces about sports, and a program uses it to place students into academic reading courses. Which quality is most in question?",
+      "choices": [
+        "Practicality",
+        "Validity",
+        "Reliability",
+        "Washback"
+      ],
+      "answer": 1,
+      "why": "Retest and rater agreement show the scores are consistent, so reliability is not the problem. The doubt is whether scores on short sports passages support the use the program makes of them, which is validity. A test can be highly consistent and still measure the wrong thing.",
+      "contrasts": [
+        "validity"
+      ]
     },
     {
       "id": "validity--1",

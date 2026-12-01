@@ -284,9 +284,9 @@
       "concept": "foreign-language-anxiety",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Foreign language anxiety is essentially the same thing as being a generally anxious person.",
-      "answer": false,
-      "why": "It is situation-specific, like stage fright. People who are calm and confident elsewhere can feel it sharply in a language class, which is why it needs its own measure."
+      "prompt": "A person who is calm and confident in most situations can still feel strong anxiety in a language class.",
+      "answer": true,
+      "why": "Foreign language anxiety is situation-specific, like stage fright, which is why it needs its own measure. The myth is that anxious language learners are simply anxious people in general."
     },
     {
       "id": "foreign-language-anxiety--4",
@@ -395,9 +395,9 @@
       "concept": "learning-styles-critique",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Research has shown that people do not really differ in how they prefer to receive information.",
-      "answer": false,
-      "why": "Preferences are real and easy to measure. The trap is overcorrecting. What the research fails to support is the second step, that teaching to the preference produces better learning."
+      "prompt": "People really do differ in how they prefer to receive information, even though research does not support teaching to those preferences.",
+      "answer": true,
+      "why": "Preferences are real and easy to measure. What the research fails to support is the second step, that teaching to the preference produces better learning. The trap is overcorrecting and calling the preferences themselves a myth."
     },
     {
       "id": "learning-styles-critique--4",
@@ -496,8 +496,8 @@
       "prompt": "A student finishing two years of Japanese is about to graduate and asks how to keep improving without classes. Which advice best reflects research on autonomy and self-regulation?",
       "choices": [
         "Buy the next textbook in the series and work through every chapter in order",
-        "Set a specific goal, pick activities that serve it, and review monthly what is working",
-        "Find out your learning style and choose only materials that match it closely",
+        "Set a specific goal, choose activities that serve it, and check monthly what works",
+        "Find out your learning style first and then choose only materials that match it closely",
         "Wait until you can move to Japan, since real progress requires living there"
       ],
       "answer": 1,
@@ -529,10 +529,10 @@
       "scenario": true,
       "prompt": "A nurse trained overseas enrolls in an evening English class, attends eagerly for three weeks, then stops coming. The lessons were about naming foods and colors. Which explanation fits the investment lens best?",
       "choices": [
-        "Her integrative motivation was too weak to carry her past the beginner stage",
+        "Her integrative motivation was too weak to carry her past the early beginner stage",
         "Her anxiety about speaking rose until it blocked the input she was receiving",
         "She had passed the age at which adults can still make rapid language gains",
-        "The class offered nothing toward the professional identity she is working to reclaim"
+        "The class offered nothing toward the professional identity she hopes to reclaim"
       ],
       "answer": 3,
       "why": "She came eagerly, so drive was not the problem. The class did not connect to the return she expected, a route back to nursing, and positioned her as a beginner with no expertise. The other choices explain her leaving through traits inside her (motivation, anxiety, age), which is the habit Norton questioned."

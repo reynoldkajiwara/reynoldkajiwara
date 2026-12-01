@@ -618,9 +618,9 @@
       "concept": "lexical-semantics-sense-relations",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Most of the frequent words in English have just one meaning each.",
-      "answer": false,
-      "why": "It is the reverse. The most frequent words tend to be the most polysemous, like run, take and get, which is one reason they are hard to master."
+      "prompt": "Most of the frequent words in English have several related senses rather than just one.",
+      "answer": true,
+      "why": "Frequent words are typically polysemous: run a race, run a company. That is one reason they are hard to master, and why a translation equivalent rarely covers the same range of senses. The myth is that each word has one meaning."
     },
     {
       "id": "construction-grammar--1",

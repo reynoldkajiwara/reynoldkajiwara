@@ -891,9 +891,9 @@
       "concept": "student-learning-outcomes-assessment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "An exit survey asking graduates how well they think they learned to write research papers is direct evidence of that outcome.",
-      "answer": false,
-      "why": "Surveys report perceptions of learning, which makes them indirect evidence. Direct evidence would be the research papers themselves, scored against criteria."
+      "prompt": "An exit survey asking graduates how well they think they learned to write research papers is indirect evidence of that outcome.",
+      "answer": true,
+      "why": "Surveys report perceptions of learning, which makes them indirect evidence. Direct evidence would be the research papers themselves, scored against criteria. The trap is treating graduates' confidence as proof of their ability."
     },
     {
       "id": "student-learning-outcomes-assessment--4",

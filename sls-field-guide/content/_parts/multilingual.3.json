@@ -630,8 +630,8 @@
       "scenario": true,
       "prompt": "After seven years of immersion, a student understands French lectures easily but makes frequent grammar errors when speaking. Which explanation and remedy best fit the immersion research?",
       "choices": [
-        "She started after the critical period for grammar, so accuracy is now out of reach",
-        "She rarely had to produce precise French, so planned output and feedback on form would help",
+        "She started after the critical period for grammar, so full accuracy is now out of her reach",
+        "She rarely needed precise French, so planned output and feedback on form would help",
         "Her English is interfering, so her family should stop speaking English at home",
         "She lacks motivation, so the program should reward fluency over accuracy"
       ],
@@ -669,8 +669,8 @@
       "prompt": "Why is Canadian French immersion usually described as additive bilingualism?",
       "choices": [
         "French was added gradually, one school subject at a time, over many years",
-        "Students studied French as an extra subject on top of their regular lessons",
-        "The children's English was secure and valued, so French was added without replacing it",
+        "Students studied French as an extra subject on top of all their regular lessons",
+        "Their English was secure and valued, so French was added without replacing it",
         "Students added English only after first building a strong foundation in French"
       ],
       "answer": 2,
@@ -697,10 +697,10 @@
       "scenario": true,
       "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which concern does this illustrate?",
       "choices": [
-        "The short early lag in English reading scores",
-        "The subtractive bilingualism of English-only programs",
-        "The limited output that Swain found in immersion",
-        "The risk Valdés raised, now called the gentrification of dual language"
+        "The short early lag in English reading scores in these programs",
+        "The subtractive bilingualism found in English-only programs",
+        "The limited output that Swain found in French immersion students",
+        "Valdés's concern, now called the gentrification of dual language"
       ],
       "answer": 3,
       "why": "Valdés cautioned that programs meant for minority children can be taken over by majority families seeking a career asset. The other choices are real ideas, but none is about who gets access to the program."
@@ -764,8 +764,8 @@
       "choices": [
         "Keep the lectures as they are, since exposure alone will close the gap",
         "Admit only students whose English is already close to native",
-        "Add planned language support, such as academic English courses and lecturer training",
-        "Replace the English lectures with Japanese lectures and English homework"
+        "Add planned language support, such as academic English and lecturer training",
+        "Replace the English lectures with Japanese lectures and set the homework in English"
       ],
       "answer": 2,
       "why": "EMI often lacks language aims, and exposure alone brings modest gains while content learning can suffer. Planned support addresses the gap. Waiting for exposure ignores the problem, and the other two options abandon the program's goals."
@@ -841,10 +841,10 @@
       "scenario": true,
       "prompt": "A district places newly arrived English learners in regular English-only classes with no ESL, no bilingual help and no adapted materials. Which principle does this most clearly violate?",
       "choices": [
-        "A federal rule that every district must offer bilingual education",
-        "The Lau requirement that English learners receive meaningful access to instruction",
+        "A federal rule that every school district must offer bilingual education",
+        "The Lau requirement that English learners get meaningful access to instruction",
         "The Seal of Biliteracy rule that students be tested in two languages",
-        "Proposition 227's requirement of a year of structured English immersion"
+        "Proposition 227's requirement of one year of structured English immersion first"
       ],
       "answer": 1,
       "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 was a California law that has since been largely repealed."
@@ -890,10 +890,10 @@
       "difficulty": 2,
       "prompt": "What usually ends a student's official English learner status?",
       "choices": [
-        "Completing six years of schooling in the United States",
+        "Completing six years of schooling in the United States, whatever their scores",
         "A parent request once the student reaches high school",
-        "Meeting the state's reclassification criteria, often including a proficiency test",
-        "Earning passing grades in all academic subjects for a year"
+        "Meeting the state's reclassification criteria, often with a proficiency test",
+        "Earning passing grades in all academic subjects for one full school year"
       ],
       "answer": 2,
       "why": "Students exit through reclassification, which follows state criteria. Six or more years is a common threshold for being called a long-term EL, not a way out of the category."

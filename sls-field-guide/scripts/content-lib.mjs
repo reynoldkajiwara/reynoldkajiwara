@@ -32,6 +32,25 @@ export const slug = (s) =>
 
 const words = (s) => (String(s).trim().match(/\S+/g) || []).length;
 
+/**
+ * A multiple-choice item whose right answer is longer than every other choice by more than 10%
+ * (in characters). One such item is fine; many in a strand teach "pick the longest".
+ */
+export function keyIsLongest(item) {
+  if (item?.type !== 'mcq' || !Array.isArray(item.choices) || !Number.isInteger(item.answer)) return false;
+  const lens = item.choices.map((ch) => String(ch).length);
+  const others = lens.filter((_, i) => i !== item.answer);
+  return others.length > 0 && lens[item.answer] > Math.max(...others) * 1.1;
+}
+/**
+ * Warn when more than this share of a strand's multiple-choice items have a right answer that is the
+ * longest choice by more than 10%. After the December 2026 rebalance no strand has any; before it the
+ * strands ran from 3% to 31%. 15% leaves room for a few honest long answers (about 5 in a strand of 32).
+ */
+export const LONG_KEY_SHARE = 0.15;
+/** A strand's share of true statements among its true/false items should sit in this range. */
+export const TF_TRUE_RANGE = [0.4, 0.6];
+
 function readJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));
 }
@@ -271,6 +290,21 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
     if (!ITEM_TYPES.includes(it.type)) { err(w, `unknown type "${it.type}"`); continue; }
     text(`${w}.prompt`, it.prompt, it.type === 'mcq' && it.scenario ? 90 : 60);
     (itemsByConcept.get(it.concept) || itemsByConcept.set(it.concept, []).get(it.concept)).push(it);
+    // A question that tells its concept apart from look-alikes: 1 to 3 other concepts it also practises.
+    if (it.contrasts != null) {
+      if (!Array.isArray(it.contrasts)) err(`${w}.contrasts`, 'expected a list of concept ids');
+      else {
+        list(`${w}.contrasts`, it.contrasts, 1, 3);
+        conceptRefs(`${w}.contrasts`, it.contrasts, { self: it.concept });
+        const own = c.concepts.find((x) => x.id === it.concept);
+        for (const id of it.contrasts) {
+          const other = c.concepts.find((x) => x.id === id);
+          if (own && other && !(own.related || []).includes(id) && !(other.related || []).includes(it.concept)) {
+            warn(`${w}.contrasts`, `"${it.concept}" and "${id}" do not list each other as related; a contrast should be between look-alikes`);
+          }
+        }
+      }
+    }
     if (it.type === 'mcq') {
       if (list(`${w}.choices`, it.choices, 4, 4)) {
         it.choices.forEach((ch, i) => text(`${w}.choices[${i}]`, ch, 30));
@@ -322,7 +356,7 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
     const nums = its.map((i) => Number(String(i.id).split('--')[1])).sort((a, b) => a - b);
     nums.forEach((n, i) => { if (n !== i + 1) err(w, 'item ids must be numbered --1, --2, --3 with no gaps'); });
   }
-  // answer-position balance for mcq, per file
+  // Giveaways a test-wise reader could use without knowing the concept, per file (one file per strand).
   for (const f of c.conceptFiles || []) {
     const mcq = (f.data.items || []).filter((i) => i.type === 'mcq');
     if (mcq.length >= 12) {
@@ -330,11 +364,18 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
       mcq.forEach((i) => counts[i.answer]++);
       const max = Math.max(...counts);
       if (max / mcq.length > 0.4) warn(f.file, `multiple-choice answers sit in one position ${Math.round((max / mcq.length) * 100)}% of the time; spread them`);
+      const long = mcq.filter(keyIsLongest);
+      if (long.length / mcq.length > LONG_KEY_SHARE) {
+        const ids = long.slice(0, 5).map((i) => i.id).join(', ') + (long.length > 5 ? ', ...' : '');
+        warn(f.file, `in ${long.length} of ${mcq.length} multiple-choice items (${Math.round((long.length / mcq.length) * 100)}%) the right answer is the longest choice by more than 10%, which gives it away; trim the answer or lengthen the others (${ids})`);
+      }
     }
     const tf = (f.data.items || []).filter((i) => i.type === 'tf');
     if (tf.length >= 8) {
-      const t = tf.filter((i) => i.answer).length / tf.length;
-      if (t > 0.7 || t < 0.3) warn(f.file, `true/false answers are ${Math.round(t * 100)}% true; balance them`);
+      const t = tf.filter((i) => i.answer === true).length / tf.length;
+      if (t > TF_TRUE_RANGE[1] || t < TF_TRUE_RANGE[0]) {
+        warn(f.file, `true/false answers are ${Math.round(t * 100)}% true; keep them between ${TF_TRUE_RANGE[0] * 100}% and ${TF_TRUE_RANGE[1] * 100}% by stating some nuanced positions as true`);
+      }
     }
   }
 

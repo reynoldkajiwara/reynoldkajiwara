@@ -462,7 +462,7 @@
       "choices": [
         "Diglossia, because two languages have separate high and low functions",
         "Linguicism, because institutional arrangements disadvantage people by language",
-        "Linguistic imperialism, because a global language spreads at local expense",
+        "Linguistic imperialism, because a global language spreads at the local language's expense",
         "Accent bias, because listeners judge speakers by how they sound"
       ],
       "answer": 1,
@@ -473,9 +473,9 @@
       "concept": "linguistic-human-rights",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Linguicism requires a deliberate intention to discriminate against speakers of a language.",
-      "answer": false,
-      "why": "Like institutional racism, linguicism can be built into how schools, courts or workplaces are organized. A system that works in only one language can disadvantage others even when nobody intends it."
+      "prompt": "Linguicism can exist without anyone intending to discriminate, for example in a school system that funds only one language.",
+      "answer": true,
+      "why": "Like institutional racism, linguicism can be built into how schools, courts or workplaces are organized. The myth is that it counts only when someone deliberately insults or excludes a speaker."
     },
     {
       "id": "linguistic-human-rights--4",
@@ -601,9 +601,9 @@
       "concept": "linguistic-landscape",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A street-name sign put up by a city government is an example of a bottom-up sign.",
-      "answer": false,
-      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups."
+      "prompt": "A street-name sign put up by a city government is an example of a top-down sign.",
+      "answer": true,
+      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups. Because street signs feel like part of everyday neighborhood life, it is easy to file them as bottom-up."
     },
     {
       "id": "linguistic-landscape--4",
@@ -690,7 +690,7 @@
       "difficulty": 2,
       "prompt": "What does Vertovec's term superdiversity emphasize beyond counting how many nationalities live in a city?",
       "choices": [
-        "The replacement of local languages by a single global language",
+        "The replacement of local languages in the city by a single global language",
         "A stable division between a high and a low language in society",
         "The speed at which adult migrants lose their first language",
         "Variation within groups in status, length of stay, language and networks"

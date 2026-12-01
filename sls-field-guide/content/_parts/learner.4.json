@@ -529,7 +529,7 @@
       "prompt": "In a class, the most outgoing student sounds the most fluent in a timed oral interview but makes many errors in written tests. What best explains this pattern?",
       "choices": [
         "Extraversion tends to help spontaneous speaking more than accuracy in writing",
-        "Outgoing learners have higher aptitude, which shows mainly in speaking",
+        "Outgoing learners have higher language aptitude, which shows mainly in speaking",
         "The student has a kinesthetic learning style that suits oral tasks",
         "High anxiety in writing tests blocks the student's knowledge"
       ],
@@ -594,10 +594,10 @@
       "scenario": true,
       "prompt": "A pre-nursing student is losing interest in her required Spanish course. What advising step best applies the idea of imagined communities?",
       "choices": [
-        "Suggest a Spanish course for health professions that connects to her goals",
+        "Suggest a Spanish for health professions course tied to her goals",
         "Tell her to study more hours each week to raise her grades",
         "Recommend a placement test to check her language aptitude",
-        "Advise her to switch to a language with easier grammar"
+        "Advise her to switch to a language with easier grammar and spelling"
       ],
       "answer": 0,
       "why": "Connecting the course to the community she hopes to join, healthcare workers serving Spanish speakers, addresses her investment. More hours, aptitude testing or switching languages ignore why she is learning."
@@ -620,9 +620,9 @@
       "concept": "learner-agency",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Learner agency is best understood as a stable personality trait that some students have and others lack.",
-      "answer": false,
-      "why": "Researchers such as van Lier and Mercer stress that agency depends on context and changes over time. That is why settings can be designed to support it."
+      "prompt": "Researchers such as van Lier and Mercer treat learner agency as something that depends on context and changes over time.",
+      "answer": true,
+      "why": "The same learner can act confidently in one setting and feel powerless in another, which is why settings can be designed to support agency. The myth is that agency is a stable personality trait some students have and others lack."
     },
     {
       "id": "learner-agency--3",
@@ -709,9 +709,9 @@
       "scenario": true,
       "prompt": "A fluent Asian American student keeps being answered in English when she speaks German in Berlin. Which explanation best fits the research in this area?",
       "choices": [
-        "Assumptions tied to race affect whether she is treated as a legitimate speaker",
-        "Her German accent is too strong for local listeners to understand",
-        "Her willingness to communicate is low, so locals switch for her",
+        "Assumptions about race shape whether she is heard as a legitimate speaker",
+        "Her German accent is still too strong for local listeners to understand",
+        "Her willingness to communicate is low, so locals switch to English for her",
         "Her pragmatics are off, so listeners switch to be polite"
       ],
       "answer": 0,
@@ -736,9 +736,9 @@
       "concept": "study-abroad-outcomes",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Simply living in a country where the language is spoken reliably produces large gains for every student.",
-      "answer": false,
-      "why": "Outcomes vary enormously. Students who spend their time with other English speakers can return with little improvement; interaction, not location, drives gains."
+      "prompt": "For study abroad gains, how much real interaction students have matters more than simply living in the country.",
+      "answer": true,
+      "why": "Outcomes vary enormously. Students who spend their time with other English speakers can return with little improvement. The myth is that living where the language is spoken reliably produces large gains for everyone."
     },
     {
       "id": "study-abroad-outcomes--3",
@@ -763,9 +763,9 @@
       "scenario": true,
       "prompt": "Two students in the same Tokyo program have similar grammar scores on return, but one speaks far more smoothly. What most likely explains the difference?",
       "choices": [
-        "The fluent student built local social networks and used Japanese daily",
-        "The fluent student was born with higher language aptitude",
-        "The fluent student studied more grammar rules before leaving",
+        "The fluent student made local friends and used Japanese daily",
+        "The fluent student was simply born with higher language aptitude",
+        "The fluent student studied many more grammar rules before leaving",
         "The fluent student took more hours of Japanese classes"
       ],
       "answer": 0,

@@ -393,9 +393,9 @@
       "prompt": "According to Ericsson and Simon, what makes a verbal report most trustworthy as data?",
       "choices": [
         "Participants explain the reasons behind each decision in full detail",
-        "Participants are first trained to use grammatical terms in their reports",
+        "Participants are first trained to use grammatical terms in their spoken reports",
         "Participants write their reports down after the session has ended",
-        "Participants voice what they are attending to without explaining or justifying it"
+        "Participants voice what they attend to without explaining or justifying it"
       ],
       "answer": 3,
       "why": "Ericsson and Simon held that reports are valid when people voice what is already in working memory. Asking for explanations or special vocabulary adds a second task that can distort thinking, and delayed written reports depend on memory."
@@ -419,9 +419,9 @@
       "concept": "introspective-methods",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In stimulated recall, learners report their thoughts while they are doing the task.",
-      "answer": false,
-      "why": "That describes a think-aloud. Stimulated recall comes after the task, using a recording or transcript as a cue to help learners remember what they were thinking."
+      "prompt": "In stimulated recall, learners report their thoughts after the task, using a recording or transcript as a cue.",
+      "answer": true,
+      "why": "Reporting thoughts while doing the task is a think-aloud. Stimulated recall comes afterward, so memory can fade or be reconstructed. The two methods are easy to swap."
     },
     {
       "id": "classroom-observation-research--1",
@@ -512,7 +512,7 @@
       "choices": [
         "The survey sample is too large for a mixed methods study",
         "Interviews and surveys cannot be combined in principle",
-        "The qualitative strand should always come first",
+        "The qualitative strand should always come first in a mixed design",
         "The strands are never integrated, so it is two separate studies"
       ],
       "answer": 3,

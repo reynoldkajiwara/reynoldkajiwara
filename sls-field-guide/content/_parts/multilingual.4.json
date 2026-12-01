@@ -573,9 +573,9 @@
       "concept": "language-attrition",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In adults, language attrition usually begins with the breakdown of core grammar.",
-      "answer": false,
-      "why": "It usually begins with vocabulary access: slower word finding and more borrowing. Core grammar tends to be stable in people who emigrated as adults."
+      "prompt": "In adults, language attrition usually shows first in slower word finding rather than in a breakdown of core grammar.",
+      "answer": true,
+      "why": "Adult attrition is mostly about access: slower word retrieval and more borrowing. Core grammar tends to be stable in people who emigrated as adults. The myth is that a language left unused gets erased, grammar and all."
     },
     {
       "id": "language-attrition--4",
@@ -611,8 +611,8 @@
       "prompt": "A community whose language is spoken by grandparents but not by parents gets a one-time grant. Which plan would Fishman most likely support?",
       "choices": [
         "Bilingual road signs and a language logo for official buildings",
-        "A university course on the language's grammar for linguistics majors",
-        "Programs that bring young parents and children together to use the language daily",
+        "A university course on the language's grammar, offered to linguistics majors",
+        "Programs where young parents and children use the language together daily",
         "A polished mobile app with recorded vocabulary from elders"
       ],
       "answer": 2,
@@ -736,8 +736,8 @@
       "prompt": "A tribal school board wants to teach science and math in its own language and asks what the Native American Languages Act of 1990 offers them. Which answer is most accurate?",
       "choices": [
         "It requires every state to fund Native-language immersion schools",
-        "It sets federal policy supporting Native languages, including their use in teaching",
-        "It makes English the only permitted language of instruction in public schools",
+        "It sets federal policy supporting Native languages, including in teaching",
+        "It makes English the only permitted language of instruction in all public schools",
         "It applies only to adult classes and not to children's schooling"
       ],
       "answer": 1,
@@ -796,8 +796,8 @@
       "prompt": "A graduate student plans a documentation project with a small speech community. Which plan best reflects current practice?",
       "choices": [
         "Record elders quickly and publish all files openly online for any researcher to use",
-        "Elicit word lists for a dictionary and skip recording longer stories or conversations",
-        "Agree with the community on goals and access, record varied speech, and archive it with metadata",
+        "Elicit word lists for a dictionary and skip recording any longer stories or conversations",
+        "Agree on goals and access with the community, record varied speech, archive with metadata",
         "Keep all recordings on a personal hard drive until the dissertation is finished"
       ],
       "answer": 2,

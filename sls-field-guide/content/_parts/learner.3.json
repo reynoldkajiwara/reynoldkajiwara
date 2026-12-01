@@ -512,10 +512,10 @@
       "scenario": true,
       "prompt": "Dutch learners of English readily accept \"He broke his leg\" as a direct translation from Dutch but doubt figurative uses of \"break\" that English actually allows. What best explains this?",
       "choices": [
-        "They had never encountered the figurative use in English input",
-        "They judged the literal sense core and the figurative sense language-specific",
+        "They had never encountered the figurative use of the verb in any English input",
+        "They saw the literal sense as core and the figurative sense as language-specific",
         "Dutch and English are too different for any transfer to occur",
-        "Their anxiety about errors blocked them from guessing"
+        "Their anxiety about making errors blocked them from guessing"
       ],
       "answer": 1,
       "why": "This is Kellerman's transferability: learners treat basic, literal meanings as safe to transfer and figurative ones as risky. Lack of input is plausible but does not explain the pattern, and Dutch and English are close, which makes the restraint striking."
@@ -572,10 +572,10 @@
       "scenario": true,
       "prompt": "A student asks whether a popular brain-training app that boosts working memory will help her pass Chinese. What is the most accurate answer?",
       "choices": [
-        "Yes, because working memory is a central component of aptitude",
+        "Yes, because working memory is a central component of language aptitude",
         "Yes, but only if she uses the app for listening practice",
         "Unlikely, because training gains rarely carry over to language learning",
-        "No, because working memory has no link to language learning"
+        "No, because working memory has no real link to language learning"
       ],
       "answer": 2,
       "why": "Working memory does relate to L2 learning, so the last choice is wrong, but training studies show gains mostly on the trained tasks. The first choice is the tempting trap: a real link does not mean training transfers."
@@ -673,8 +673,8 @@
       "scenario": true,
       "prompt": "A student with a dyslexia diagnosis has failed Spanish once and is very anxious. She asks the advisor whether to drop languages forever. What is the best first step?",
       "choices": [
-        "Recommend she seek a course substitution immediately",
-        "Connect her with disability services to arrange accommodations and support",
+        "Recommend that she seek a language course substitution immediately",
+        "Connect her with disability services to arrange accommodations",
         "Tell her that anxiety is the real cause and she should relax",
         "Suggest she retake the course in the same format with more effort"
       ],
@@ -749,7 +749,7 @@
       "scenario": true,
       "prompt": "A teacher adds daily surprise quizzes and public score rankings to raise effort. According to self-determination theory, what is the likely effect?",
       "choices": [
-        "Lasting motivation rises because competence is constantly measured",
+        "Lasting motivation rises because competence is being constantly measured",
         "Motivation becomes more intrinsic as students compete",
         "Short-term effort may rise but self-determined motivation tends to fall",
         "Motivation is unaffected because it is a stable trait"
@@ -762,9 +762,9 @@
       "concept": "self-determination-theory-l2",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In self-determination theory, all extrinsic motivation is equally harmful to learning.",
-      "answer": false,
-      "why": "Extrinsic motivation varies. Identified regulation, studying because you value the outcome, is self-determined and predicts persistence well."
+      "prompt": "In self-determination theory, some extrinsic motivation, such as studying because you value the outcome, counts as self-determined.",
+      "answer": true,
+      "why": "This is identified regulation: the reason lies outside the activity, but the learner values it, and it predicts persistence well. The myth is that all extrinsic motivation is equally harmful and only intrinsic motivation works."
     },
     {
       "id": "self-determination-theory-l2--5",
@@ -800,8 +800,8 @@
       "choices": [
         "A directed motivational current",
         "Integrative motivation",
-        "Foreign language anxiety",
-        "Amotivation"
+        "Foreign language classroom anxiety",
+        "Willingness to communicate"
       ],
       "answer": 0,
       "why": "A clear goal with a vivid end point, a steady routine, visible progress and a natural release once the goal is reached are the features of a directed motivational current. Integrative motivation is about identifying with a community, not a goal-driven surge."
@@ -864,10 +864,10 @@
       "scenario": true,
       "prompt": "A study finds that students who report more enjoyment also earn higher grades. A dean concludes that adding fun activities will raise grades. What is the main problem with this conclusion?",
       "choices": [
-        "Enjoyment has no relationship with achievement",
-        "Fun activities always increase anxiety",
-        "Grades are not a valid measure of learning",
-        "The finding is correlational, so success may also cause enjoyment"
+        "Enjoyment has no relationship with achievement in any study",
+        "Fun activities always raise anxiety in weaker students",
+        "Grades are not a valid measure of language learning",
+        "It is correlational, so success may also cause enjoyment"
       ],
       "answer": 3,
       "why": "Most enjoyment research is correlational. Doing well can make class more enjoyable, so the causal direction is unclear. The first choice contradicts the finding, and the others raise side issues."

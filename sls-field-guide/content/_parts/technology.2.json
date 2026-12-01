@@ -952,9 +952,9 @@
       "concept": "ai-detection-academic-integrity",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A detector that applies exactly the same rule to every essay cannot be biased against any group of writers.",
-      "answer": false,
-      "why": "The same rule can hit groups differently. A rule that flags predictable wording falls hardest on writers with a narrower range of words, and those are disproportionately second language writers."
+      "prompt": "A detector that applies exactly the same rule to every essay can still be biased against some groups of writers.",
+      "answer": true,
+      "why": "The same rule can hit groups differently. A rule that flags predictable wording falls hardest on writers with a narrower range of words, who are disproportionately second language writers. The myth is that identical treatment guarantees fairness."
     },
     {
       "id": "ai-detection-academic-integrity--4",

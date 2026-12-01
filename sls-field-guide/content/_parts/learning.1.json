@@ -362,9 +362,9 @@
       "scenario": true,
       "prompt": "A teacher notices that her Korean, Arabic and Portuguese speaking students all write \"She goed home\" at about the same stage. Why is this a problem for the strong Contrastive Analysis Hypothesis?",
       "choices": [
-        "It shows the students were not drilled enough on irregular verb forms",
+        "It shows the students were not drilled enough on the irregular past tense forms",
         "It proves the first language has no effect on learning a second language",
-        "The same error from three unrelated first languages cannot be put down to transfer",
+        "The same error from three unrelated first languages cannot come from transfer",
         "It shows negative transfer is stronger than positive transfer in grammar"
       ],
       "answer": 2,
@@ -452,7 +452,7 @@
       "scenario": true,
       "prompt": "A researcher scores learner essays only by counting every place the English differs from what a native speaker would write. Which criticism from interlanguage research applies most directly?",
       "choices": [
-        "It ignores the natural order in which grammatical morphemes are acquired",
+        "It ignores the natural order in which English grammatical morphemes are acquired",
         "It assumes that errors come mainly from the learner's first language",
         "It treats learner language as a failed copy and misses the learner's own rules",
         "It measures consciously learned rules instead of acquired knowledge"
@@ -570,7 +570,7 @@
         "It is sound, because input alone reliably produces accurate speech",
         "Massive input is essential, but accuracy usually also needs output and feedback",
         "It is mistaken, because adults must study rules before input can help",
-        "It is mistaken, because video raises the affective filter and blocks input"
+        "It is mistaken, because video raises the affective filter and so blocks the input"
       ],
       "answer": 1,
       "why": "The ad is Krashen's position at full strength. The field kept the first half (lots of understandable input) and dropped \"input is enough,\" since learners with years of input still show gaps. The third choice overcorrects, and nothing suggests video blocks input."
@@ -580,9 +580,9 @@
       "concept": "monitor-model",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Krashen held that grammar rules studied in class gradually turn into acquired knowledge with enough practice.",
-      "answer": false,
-      "why": "That is the position he rejected. In his model learning and acquisition never connect, and learned rules serve only as a monitor. The idea that practice turns stated rules into automatic skill belongs to other theories and is one of the main points on which researchers disagree with him."
+      "prompt": "Krashen held that grammar rules studied in class never turn into acquired knowledge and serve only as a monitor that edits output.",
+      "answer": true,
+      "why": "In his model learning and acquisition never connect. The idea that practice turns stated rules into automatic skill belongs to other theories, and it is one of the main points on which researchers disagree with him."
     },
     {
       "id": "monitor-model--5",
@@ -624,10 +624,10 @@
       "scenario": true,
       "prompt": "A teacher wants more negotiation for meaning during pair work. Which activity is most likely to produce it?",
       "choices": [
-        "Each partner holds half of a bus timetable, and together they must plan a trip",
+        "Each partner holds half a bus timetable, and they must plan a trip together",
         "Partners take turns reading a model dialogue aloud from the textbook",
         "Partners chat freely about whatever they did over the weekend",
-        "Partners each complete a grammar worksheet and then compare answers"
+        "Partners each complete a grammar worksheet on their own and then compare answers"
       ],
       "answer": 0,
       "why": "An information gap makes each learner depend on what the other knows, so they have to check and clarify. Free chat lets speakers skip anything hard. Reading aloud and worksheets involve no exchange of unknown meaning."

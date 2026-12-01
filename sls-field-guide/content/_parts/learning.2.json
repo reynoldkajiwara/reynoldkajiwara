@@ -344,6 +344,25 @@
       "why": "All three happen only when you produce language. Noticing is the private discovery of a gap, hypothesis testing is the experiment, and the metalinguistic function is reflection on the language itself."
     },
     {
+      "id": "output-hypothesis--5",
+      "concept": "output-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student understood a short story easily when she heard it. Writing it down from memory, alone, she stops at a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
+      "choices": [
+        "The Interaction Hypothesis",
+        "The Output Hypothesis",
+        "The Input Hypothesis",
+        "The Affective Filter Hypothesis"
+      ],
+      "answer": 1,
+      "why": "Producing the sentence showed her a gap that understanding it never did: Swain's point about output. The Interaction Hypothesis is about repairing breakdowns in conversation with a partner, and she is working alone. The Input Hypothesis credits understanding, and the affective filter is about anxiety blocking input.",
+      "contrasts": [
+        "interaction-hypothesis"
+      ]
+    },
+    {
       "id": "noticing-hypothesis--1",
       "concept": "noticing-hypothesis",
       "type": "recall",
@@ -360,9 +379,9 @@
       "scenario": true,
       "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
       "choices": [
-        "It makes a form more likely to be noticed while students stay focused on meaning",
+        "It makes the form more likely to be noticed while students focus on meaning",
         "It lowers anxiety so that more input gets through to the learner",
-        "It forces learners to produce the form, which tests their hypotheses",
+        "It forces learners to produce the form, which lets them test their hypotheses",
         "It delays the form until learners are developmentally ready for it"
       ],
       "answer": 0,
@@ -440,13 +459,29 @@
       "scenario": true,
       "prompt": "A program director wants to know whether a new course builds knowledge students can use in real conversation, not just knowledge of rules. Which measure fits that goal best?",
       "choices": [
-        "An untimed test where students mark sentences as correct or incorrect",
+        "An untimed test where students mark printed sentences as correct or incorrect",
         "A quiz that asks students to state the rule behind each correction",
         "A fill-in-the-blank exercise on the verb endings taught in the course",
         "A timed task where students repeat sentences they hear, focused on meaning"
       ],
       "answer": 3,
       "why": "Timed, meaning-focused tasks such as repeating sentences leave little chance to consult rules. Untimed judgments, rule statements and fill-in exercises let explicit knowledge do the work, so students can look good on them even when fluent use is weak."
+    },
+    {
+      "id": "implicit-explicit-knowledge--6",
+      "concept": "implicit-explicit-knowledge",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "On an untimed quiz, a student states the rule for third-person -s perfectly. In fast conversation she keeps saying \"she go\" and notices only afterward. What does her quiz answer show?",
+      "choices": [
+        "Explicit knowledge",
+        "Implicit knowledge",
+        "Procedural knowledge",
+        "Intake"
+      ],
+      "answer": 0,
+      "why": "Stating a rule when there is time is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Procedural knowledge is a rule turned into a skill through practice, which she does not yet have. Intake is input a learner has noticed."
     },
     {
       "id": "instructed-sla-effectiveness--1",
