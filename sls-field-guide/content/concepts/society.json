@@ -528,6 +528,12 @@
           "year": 1995,
           "kind": "article",
           "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x"
+        },
+        {
+          "cite": "U.S. Court of Appeals for the Ninth Circuit. (1989). Kahakua v. Friday, No. 88-1668, 876 F.2d 896 (unpublished memorandum affirming the district court).",
+          "year": 1989,
+          "kind": "web",
+          "url": "https://law.resource.org/pub/us/case/reporter/F2/876/876.F2d.896.36-3_8.html"
         }
       ],
       "prereqs": [
@@ -539,7 +545,7 @@
         "nnest-movement",
         "pidgin-in-hawaii-schools"
       ],
-      "hawaii": "A leading U.S. accent case began in Honolulu. Manuel Fragante, an immigrant from the Philippines, scored at the top of a written civil service exam and was turned down for a city clerk job after an interview that cited his accent. The federal appeals court sided with the city.",
+      "hawaii": "Two leading U.S. accent cases began in Honolulu. Manuel Fragante, a Philippine immigrant, was refused a city clerk job after an interview that cited his accent. In Kahakua v. Friday (1989), two National Weather Service employees said their Pidgin accents cost them broadcast jobs. Both lost in federal court.",
       "confidence": "high"
     },
     {
@@ -831,7 +837,8 @@
         "Charlene Sato",
         "Kent Sakoda",
         "Jeff Siegel",
-        "Derek Bickerton"
+        "Derek Bickerton",
+        "Lee A. Tonouchi"
       ],
       "sources": [
         {
@@ -849,6 +856,17 @@
           "cite": "Bickerton, D. (1981). Roots of language. Karoma.",
           "year": 1981,
           "kind": "book"
+        },
+        {
+          "cite": "Tonouchi, L. A. (2001). Da word. Bamboo Ridge Press.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Da Pidgin Coup. (2008). Pidgin and education: A position paper. Educational Perspectives, 41(1–2), 30–39. Adapted from the group's 1999 paper.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://eric.ed.gov/?id=EJ877775"
         }
       ],
       "prereqs": [
@@ -860,8 +878,9 @@
         "language-attitudes-prestige",
         "descriptive-vs-prescriptive-grammar"
       ],
-      "manoa": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
-      "confidence": "high"
+      "manoa": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and her expert testimony in the Kahakua accent case.",
+      "confidence": "high",
+      "hawaii": "Pidgin has its own literature, including Darrell H. Y. Lum's stories in Pass On, No Pass Back! (1990), Lois-Ann Yamanaka's poems in Saturday Night at the Pahala Theatre (1993) and Lee A. Tonouchi's Da Word (2001). Da Pidgin Coup, a UH Mānoa-based group, defended it in 'Pidgin and Education' (1999)."
     },
     {
       "id": "creole-continuum",
@@ -952,8 +971,8 @@
       "gist": "For a century Hawaiʻi's schools mostly treated Pidgin as a problem to remove, while linguists argue it is a real language, a resource for learning, and a matter of fairness.",
       "explain": [
         "Pidgin (Hawaiʻi Creole) grew up on the sugar plantations among the children of Hawaiian, Chinese, Portuguese, Japanese, Filipino and other families. Schools treated it as bad English from early on. From the 1920s until around 1960, Hawaiʻi ran English Standard schools that admitted children who passed an oral English test. In practice the test sorted children by home language, and so largely by class and ethnicity.",
-        "The pattern outlasted those schools. In 1987 a state Board of Education plan for a standard-English-only policy in classrooms met strong public opposition. Teachers, parents and employers have long linked Pidgin to low achievement, and many speakers grew up being told to drop it.",
-        "Linguists at the University of Hawaiʻi at Mānoa have argued the other side. Charlene Sato wrote about linguistic inequality in Hawaiʻi and appeared in court on language issues, and Christina Higgins directs the Second Language Studies department's Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies. Research reviewed by Jeff Siegel suggests that using students' home varieties in class, for example to compare forms, supports learning the standard rather than blocking it.",
+        "The pattern outlasted those schools. In 1987 a state Board of Education plan for a standard-English-only policy in classrooms met strong public opposition. That same year a federal court in Hawaiʻi ruled against National Weather Service employees who said their Pidgin accents had cost them broadcast jobs, in Kahakua v. Hallgren; the appeals court affirmed in 1989. Teachers, parents and employers have long linked Pidgin to low achievement, and many speakers grew up being told to drop it.",
+        "Linguists at the University of Hawaiʻi at Mānoa have argued the other side. Charlene Sato wrote about linguistic inequality in Hawaiʻi and testified in the Kahakua case, and Christina Higgins directs the Second Language Studies department's Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies. Research reviewed by Jeff Siegel suggests that using students' home varieties in class, for example to compare forms, supports learning the standard rather than blocking it.",
         "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong."
       ],
       "example": "A fourth grader writes, 'Da dog wen eat my lunch.' One teacher circles it and writes 'bad English.' Another says, 'In Pidgin, wen shows the past. How would you write this in standard English?' The student writes, 'The dog ate my lunch.' Both teachers want standard English. Only the second treats the child's language as something to build on.",
@@ -1000,6 +1019,12 @@
           "cite": "Siegel, J. (2010). Second dialect acquisition. Cambridge University Press.",
           "year": 2010,
           "kind": "book"
+        },
+        {
+          "cite": "Lippi-Green, R. (1994). Accent, standard language ideology, and discriminatory pretext in the courts. Language in Society, 23(2), 163–198.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/S0047404500017826"
         }
       ],
       "prereqs": [
@@ -1012,7 +1037,7 @@
         "linguistic-human-rights",
         "creole-continuum"
       ],
-      "manoa": "Charlene Sato taught at the University of Hawaiʻi at Mānoa for 14 years and influenced language policy and attitudes in Hawaiʻi through her publications and courtroom appearances. The Sato Center, directed by Christina Higgins, carries that work forward.",
+      "manoa": "Charlene Sato taught at the University of Hawaiʻi at Mānoa for 14 years. As an expert witness in the Kahakua case she testified that the men's speech was a Hawaiʻi variety of standard English; the judge discounted her testimony. The Sato Center, directed by Christina Higgins, carries her work forward.",
       "confidence": "high"
     },
     {
