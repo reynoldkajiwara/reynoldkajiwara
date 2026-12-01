@@ -30,3 +30,14 @@ Note on the end title: the content's `hawaii` field says the Office of Language 
 the end title keeps that wording.
 
 Illustrative only, not claims: the garden, the characters, the number of learners, notices, volunteers and hats.
+
+Revision (December 2026): the people the field serves now act as full characters. Two neighbours are drawn by the kit's
+character builder (two cast entries defined in this film's `film.js`; `kit/` unchanged): a woman with a dark bob in a blue
+sweater, and an older man with grey hair, glasses and an olive cardigan. She walks in at the gate and explains what she needs
+in her own marks while the student answers in the same marks (about 1.0 to 5.0 s); at the case desk she explains her case and
+each point is written into the folder and ticked (about 12.3 to 15.6 s); at the fence she finds and points to the notice in
+her marks, tells the coordinator, he answers in the same marks and she gets a check on "understand" (about 17.0 to 21.7 s).
+The man is the elder who speaks the community language first at the harvest table (about 26.4 to 28.3 s) and waves and talks
+with the student through the year (about 41.2 to 43.5 s). Simple figures stay behind them. Narration, captions, music and scene
+order are unchanged; no line was re-voiced. Picture re-rendered once; length 47.9 s as before; poster regenerated (its frame,
+19.5 s, is the fence scene).

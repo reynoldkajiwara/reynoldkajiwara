@@ -427,3 +427,21 @@ Stills every 0.25 s across 24.0 to 30.5 s (page renders) and 27.5 to 30.5 s (del
 `build.sh`; no line re-voiced (Kokoro af_heart clips untouched; speech check 0 mismatches on a copy of the clips, word timings
 identical). 45.97 s (was 46.0), 7.78 MB, -14.1 LUFS, `moov` before `mdat`; freezedetect `n=0.003:d=0.5`: only the end title's last
 moments, as before; `.srt`, `.vtt` and poster byte-identical. No changes to `kit/`, `engine/` or any other film.
+
+# Community members as full characters in three films (December 2026)
+
+A review found that in `immigrant-services-language-access`, `course-sls-130` and `course-sls-430` the communities described
+were only simple "bean" figures in the background while staff, teachers and students were the full characters. Each film now
+has community members drawn as full characters who act and speak. They are made with the kit's own `drawPerson`, through new
+entries added to its `CAST` table from inside each film's `film.js` (`import { CAST } from './kit/cast.js'; CAST.<id> = {...}`:
+skin, hair colour, one of the existing hair styles, glasses, top, cardigan or sweater). `kit/` and `engine/` are unchanged.
+Speech stays abstract marks; no Pidgin was added. Narration, captions, music and scene order unchanged; no clip re-voiced
+(every `vo/*.wav` byte-identical; speech check 0 mismatches on a copy of the clips). One full render each by `build.sh`.
+
+| Film | Who now acts | Length | Size | Notes |
+|---|---|---|---|---|
+| immigrant-services-language-access | a neighbour (dark bob, blue sweater) explains her needs at the gate (1.0-5.0 s), her case at the desk (12.3-15.6 s) and reads, points to and asks about her notice at the fence, answered by the coordinator in her marks (17.0-21.7 s); an elder (grey hair, glasses, olive cardigan) speaks the community language first at the harvest table (26.4-28.3 s) and talks with the student through the year (41.2-43.5 s) | 47.9 s (unchanged) | 7.81 MB | -14.1 LUFS; voice 17.4 dB over music; qa 0/0/0; freezedetect none; srt, vtt, cues byte-identical; poster regenerated (19.5 s is the fence) |
+| course-sls-130 | the grandmother on the porch speaks first (from 3.1 s); two plantation workers in straw hats walk in and talk, she speaks and he answers (8.5-10.7 s), two simple figures behind | 44.8 s (unchanged) | 7.81 MB | -14.1 LUFS; voice 14.7 dB over music; qa 0/0/0; freezedetect none; the cane-to-schoolyard change starts on "grew" (about 0.7 s later) to give the exchange room; srt, vtt, cues byte-identical; poster regenerated (7.0 s is the porch) |
+| course-sls-430 | the two neighbours at the library stop (grey-haired man, plum cardigan; woman with a brown bob, orange sweater) talk while the student records (19.7-21.5 s), and each of the four Pidgin data cards comes out of its speaker's own bubble on its way to the board (25.2-26.9 s) | 41.9 s (unchanged) | 7.83 MB | -14.1 LUFS; voice 14.2 dB over music; qa 0/0/0; freezedetect none; srt, vtt, cues and poster byte-identical |
+
+Copied to `sls-field-guide/media/films/`: the three mp4s and the 130 and immigrant-services posters. `content/films.json` unchanged.

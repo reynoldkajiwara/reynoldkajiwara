@@ -14,6 +14,17 @@ import { clamp, lerp, seg, eio, eo, h1, states, onTwos } from './kit/util.js';
 import { handheld, layer, makeCanvas } from './kit/camera.js';
 import { buildChunks, drawCaptionsClean } from './kit/captions.js';
 import * as P from './kit/paper.js';
+import { CAST } from './kit/cast.js';
+
+// Three community members drawn as full characters by the kit's own character builder (cast entries added here, in this film
+// only; kit/ is unchanged): a grandmother on the porch, and two plantation workers who speak and answer each other.
+CAST.grandma = { skin: '#8A5A3C', skinD: '#653E26', hair: '#CFC9D4', hairL: '#EEEAF2', style: 'bob', top: '#7E4E8C', topD: '#5C3468', inner: '#F6EFDF',
+  pants: '#3B3551', pantsD: '#26213A', shoe: '#6B3D2E', shoeD: '#45261C', h: .96, w: 1.02, glasses: true, seed: 47, cheek: '#C0705A' };
+CAST.workerA = { skin: '#A0663F', skinD: '#764628', hair: '#1C1310', hairL: '#3A2A22', style: 'short', top: '#6A7A8A', topD: '#4C5A68', trim: '#B9C4CE',
+  pants: '#5A4A36', pantsD: '#3C3024', shoe: '#3A2A22', shoeD: '#22160F', h: 1.02, w: 1.04, glasses: false, seed: 51, cheek: '#C0705A' };
+CAST.workerB = { skin: '#E7B48F', skinD: '#B98660', hair: '#2A1A14', hairL: '#4A3024', style: 'bob', top: '#9A6A5A', topD: '#764C3E', trim: '#D8B4A6',
+  pants: '#4A4A3A', pantsD: '#30301F', shoe: '#3A2A22', shoeD: '#22160F', h: .95, w: .97, glasses: false, seed: 57, cheek: '#E3806A' };
+const talking = (t, t0, t1, k = .55) => t > t0 && t < t1 ? (Math.sin(t * 18) * .5 + .5) * k : 0;
 
 const W = innerWidth, H = innerHeight, FY = 1540;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
@@ -34,7 +45,7 @@ const DUR = +(VEND(LAST) + 2.3).toFixed(2);
 const wt = (id, i) => VO[id] + Math.max(0, WORDS[id][Math.min(i, WORDS[id].length - 1)][1]);
 const TR = [
   { a: 'porch', b: 'cane', kind: 'peel', t0: VO.p2 - .5, d: .8 },
-  { a: 'cane', b: 'yard', kind: 'deal', t0: wt('p2', 6) - .4, d: .7 },
+  { a: 'cane', b: 'yard', kind: 'deal', t0: wt('p2', 7) - .3, d: .7 },
   { a: 'yard', b: 'library', kind: 'hinge', t0: VO.p3 - .5, d: .8 },
   { a: 'library', b: 'street', kind: 'strips', t0: VO.p4 - .5, d: .8 },
   { a: 'street', b: 'cross', kind: 'roll', t0: VO.p5 - .5, d: .75 },
@@ -92,6 +103,8 @@ function bubble(x, y, s, kind, col = C.white, ink = 'rgba(43,34,56,.6)', k = 0, 
 }
 function check(x, y, s, col = ACC.T) { if (s <= 0) return; g().save(); g().translate(x, y); g().scale(s, s); g().strokeStyle = col; g().lineWidth = 10; g().lineCap = 'round'; g().lineJoin = 'round'; g().beginPath(); g().moveTo(-22, 0); g().lineTo(-6, 16); g().lineTo(24, -18); g().stroke(); g().restore(); }
 function star(x, y, s, col = C.sun) { if (s <= 0) return; g().save(); g().translate(x, y); g().scale(s, s); const p = new Path2D(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 22 : 54; i ? p.lineTo(Math.cos(a) * r, Math.sin(a) * r) : p.moveTo(Math.cos(a) * r, Math.sin(a) * r); } p.closePath(); P.cutPath(p, col, .6, 0); g().restore(); }
+// the workers' straw hat (as on the simple figures) set on a full character's head; a: the anchors drawPerson returns
+function strawHat(a, k) { g().save(); g().translate(a.head[0], a.head[1] - 58 * k); g().scale(k, k); cut(-100, -6, 200, 22, 10, '#D9C08A', 0, .4, 0, 0); blob(0, -26, 62, 34, '#D9C08A', 0, .4, 0); cut(-58, -10, 116, 10, 4, '#A8895A', 0, 0, 0, 0); g().restore(); }
 function cloud(x, y, s, k) { g().save(); g().translate(x, y); g().scale(s, s); blob(0, 0, 120, 46, C.white, k, .3, .2); blob(-80, 14, 70, 34, C.white, k + 1, .3, 0); blob(90, 12, 80, 36, C.white, k + 2, .3, 0); g().restore(); }
 
 // ───────── 0. a porch at home in the afternoon: three generations talking, every bubble in the same kind of mark
@@ -111,13 +124,14 @@ function porchScene(t) {
   for (const x of [-620, 600]) cut(x - 18, -1180, 36, 1100, 8, C.woodD, 13 + x, .8);
   band(-4000, -80, 8000, 2400, C.wood, .4); for (let i = 0; i < 14; i++) cut(-1400 + i * 200, -80, 6, 300, 0, C.woodD, 0, 0, 0, 0);
   // the family: a grandparent seated, the student on the step, the colleague by the door
-  extra(-330, -40, .86, 5, C.plum, t, .5);
+  const gm = person('grandma', { x: -330, y: -40, s: .84, sit: 1, turn: .35, gaze: t < wt('p1', 9) ? [.8, -.2] : [.9, -.4], talk: talking(t, wt('p1', 3) - .1, wt('p1', 8)),
+    expr: states(t, [[0, 'pleased'], [wt('p1', 3), 'neutral'], [wt('p1', 9), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [wt('p1', 3), 'open'], [wt('p1', 9), 'rest']]), noShadow: true }, t);
   cut(-470, -70, 280, 40, 10, C.woodD, 20, .8);
   const b = person('student', { x: 40, y: 30, s: .86, turn: -.2, sit: .5, gaze: t < wt('p1', 9) ? [-.7, -.3] : [.6, -.4], expr: states(t, [[0, 'pleased'], [wt('p1', 12), 'curious'], [wt('p1', 15), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [wt('p1', 4), 'open'], [wt('p1', 10), 'rest']]), talk: t > wt('p1', 3) && t < wt('p1', 9) ? (Math.sin(t * 18) * .5 + .5) * .5 : 0, noShadow: true }, t);
   person('colleague', { x: 360, y: 30, s: .86, turn: -.35, gaze: [-.7, -.2], expr: states(t, [[0, 'neutral'], [wt('p1', 9), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [wt('p1', 11), 'open']]), talk: t > wt('p1', 9) && t < VEND('p1') ? (Math.sin(t * 16) * .5 + .5) * .5 : 0, noShadow: true }, t);
   // the same kind of mark in every bubble: one shared first language
   const s1 = SPR.card(t, wt('p1', 3) - .2), s2 = SPR.card(t, wt('p1', 9) - .2), s3 = SPR.card(t, wt('p1', 13) - .2);
-  bubble(-280, -760, Math.min(1, s1) * .9, 'wave', C.white, 'rgba(154,74,52,.7)', 30, 1);
+  bubble(gm.head[0] + 70, gm.head[1] - 170, Math.min(1, s1) * .9, 'wave', C.white, 'rgba(154,74,52,.7)', 30, 1);
   bubble(120, -880, Math.min(1, s2) * .85, 'wave', C.white, 'rgba(154,74,52,.7)', 31, -1);
   bubble(420, -760, Math.min(1, s3) * .9, 'wave', C.white, 'rgba(154,74,52,.7)', 32, -1);
   void b;
@@ -141,14 +155,23 @@ function caneScene(t) {
     const p = new Path2D(); p.moveTo(x - 10, -1100 + r * 120); p.lineTo(x + sw, -1100 + r * 120 - h); p.lineTo(x + 10, -1100 + r * 120); p.closePath(); P.cutPath(p, r ? C.cane : C.caneD, .3, 0);
     for (let k = 0; k < 3; k++) { const ly = -1100 + r * 120 - h * (.4 + k * .2), lp = new Path2D(); lp.moveTo(x, ly); lp.quadraticCurveTo(x + 70 * (k % 2 ? 1 : -1), ly - 40, x + 110 * (k % 2 ? 1 : -1) + sw, ly + 10); lp.lineTo(x, ly + 8); lp.closePath(); P.cutPath(lp, r ? C.caneD : C.cane, .2, 0); } }
   band(-4000, -520, 8000, 3000, '#C49A6A', .4);
-  // four workers come in from both sides; their bubbles hold four different kinds of mark
-  const xs = [-420, -150, 150, 420], from = [-900, -800, 800, 900];
-  for (let i = 0; i < 4; i++) {
+  // workers come in from both sides; their bubbles hold different kinds of mark. Two of them are full characters: she speaks
+  // first, he answers, and she nods along (the two outer workers stay simple figures behind them)
+  const xs = [-385, -170, 170, 385], from = [-900, -800, 800, 900];
+  for (const i of [0, 3]) {
     const u = eo(seg(t, TR[0].t0 + .6 + i * .25, TR[0].t0 + 1.6 + i * .25)), x = lerp(from[i], xs[i], u);
-    extra(x, -60 + (i % 2) * 30, .8, [1, 4, 6, 0][i], ['#8A7A5A', '#6A7A8A', '#9A6A5A', '#7A8A6A'][i], t, i < 2 ? .5 : -.5, '#D9C08A');
+    extra(x, -90, .74, [1, 4, 6, 0][i], ['#8A7A5A', '#6A7A8A', '#9A6A5A', '#7A8A6A'][i], t, i < 2 ? .5 : -.5, '#D9C08A');
     const bs = SPR.card(t, wt('p2', 3) + i * .18 - .2);
-    bubble(x + (i < 2 ? 60 : -60), -700 - (i % 2) * 120, Math.min(1, bs) * .7, KINDS[i][0], C.white, KINDS[i][1], 60 + i, i < 2 ? 1 : -1);
+    bubble(x + (i < 2 ? 30 : -30), -610, Math.min(1, bs) * .62, KINDS[i][0], C.white, KINDS[i][1], 60 + i, i < 2 ? 1 : -1);
   }
+  const sA = wt('p2', 1) - .1, sB = wt('p2', 5), wA = eo(seg(t, TR[0].t0 + .2, TR[0].t0 + 1.0)), wB = eo(seg(t, TR[0].t0 + .4, TR[0].t0 + 1.2));
+  const wb = person('workerB', { x: lerp(-520, xs[1], wA), y: 0, s: .86, turn: .4, gaze: t < sB ? [.8, -.2] : [.9, -.1], walk: { ph: t * 9, amt: wA > 0 && wA < 1 ? .7 : 0 },
+    talk: talking(t, sA, sB), expr: states(t, [[0, 'neutral'], [sA, 'curious'], [sB + .3, 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [sA, 'open'], [sB + .2, 'rest']]), noShadow: true }, t);
+  const wa = person('workerA', { x: lerp(520, xs[2], wB), y: 0, s: .86, turn: -.4, gaze: [-.8, -.2], walk: { ph: t * 9 + 1, amt: wB > 0 && wB < 1 ? .7 : 0 },
+    talk: talking(t, sB, sB + 1.1), expr: states(t, [[0, 'neutral'], [sA + .3, 'curious'], [sB, 'pleased']]), armL: states(t, [[0, 'rest'], [sB, 'open'], [sB + 1.2, 'rest']]), armR: 'rest', noShadow: true }, t);
+  for (const a of [wb, wa]) strawHat(a, .86);
+  bubble(wb.head[0] + 70, wb.head[1] - 190, Math.min(1, SPR.card(t, sA - .1)) * .8, KINDS[1][0], C.white, KINDS[1][1], 61, 1);
+  bubble(wa.head[0] - 70, wa.head[1] - 190, Math.min(1, SPR.card(t, sB)) * .8, KINDS[2][0], C.white, KINDS[2][1], 62, -1);
   layer(g(), cam, W, FY, 1.3);
   band(-4000, 160, 8000, 2400, C.soilD, .35); for (let i = 0; i < 8; i++) { const x = -700 + i * 190, sw = Math.sin(t * 2 + i) * 10; const p = new Path2D(); p.moveTo(x - 16, 240); p.lineTo(x + sw, -60 - h1(i) * 80); p.lineTo(x + 16, 240); p.closePath(); P.cutPath(p, C.caneD, .8, .2); }
   return cam;

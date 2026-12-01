@@ -11,6 +11,16 @@ import { clamp, lerp, seg, eio, eo, h1, states, onTwos } from './kit/util.js';
 import { handheld, layer, makeCanvas } from './kit/camera.js';
 import { buildChunks, drawCaptionsClean } from './kit/captions.js';
 import * as P from './kit/paper.js';
+import { CAST } from './kit/cast.js';
+
+// Two neighbours drawn as full characters by the kit's own character builder (two entries added to its cast table here, in
+// this film only; kit/ is unchanged): a woman with a dark bob in a blue sweater, and an older man with grey hair, glasses and
+// an olive cardigan. They act and speak: she explains her case and is understood at the gate, the case desk and the fence;
+// he speaks the community language with the student at the harvest table and greets her through the year.
+CAST.neighbour = { skin: '#644029', skinD: '#43291A', hair: '#1C1310', hairL: '#4A3A30', style: 'bob', top: '#4E6FA8', topD: '#344F82', trim: '#BFD3EE',
+  pants: '#6E4428', pantsD: '#4A2C18', shoe: '#2A2A33', shoeD: '#16161C', h: .97, w: 1.0, glasses: false, seed: 37, cheek: '#8E4E3C' };
+CAST.elder = { skin: '#C98E66', skinD: '#9A6440', hair: '#C9C3CF', hairL: '#E4E0E8', style: 'short', top: '#6E7A3E', topD: '#4E5A2A', inner: '#F6EFDF',
+  pants: '#3B3551', pantsD: '#26213A', shoe: '#6B3D2E', shoeD: '#45261C', h: 1.0, w: 1.04, glasses: true, seed: 41, cheek: '#E08A70' };
 
 const W = innerWidth, H = innerHeight, FY = 1540;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
@@ -88,6 +98,9 @@ function marks(kind, x, y, w, rows, col = 'rgba(43,34,56,.55)', gap = 30) {
   g().restore();
 }
 function bubble(x, y, s, kind, col = C.white, flip = 1, ink) { if (s <= 0) return; g().save(); g().translate(x, y); g().scale(s * flip, s); blob(0, 0, 90, 56, col, 7, .7); const tl = new Path2D(); tl.moveTo(-30, 40); tl.lineTo(-60, 86); tl.lineTo(6, 48); P.cutPath(tl, col, .3, 0); g().scale(flip, 1); marks(kind, -58, -12, 116, 2, ink); g().restore(); }
+// a speech bubble that comes from a speaker's head (a: the anchors drawPerson returns); side 1 puts it up and right, -1 up and left
+function says(a, s, kind, ink, side = 1) { bubble(a.head[0] + side * 92, a.head[1] - 150, s, kind, C.white, side, ink); }
+const talking = (t, t0, t1, k = .6) => t > t0 && t < t1 ? (Math.sin(t * 19) * .5 + .5) * k : 0;
 function card(x, y, s, col, k, draw, rot = 0) { if (s <= 0) return; g().save(); g().translate(x, y); g().rotate(rot); g().scale(s, s); cut(-90, -80, 180, 160, 12, col, k, .8); draw(); g().restore(); }
 function check(x, y, s, col = ACC.T) { if (s <= 0) return; g().save(); g().translate(x, y); g().scale(s, s); g().strokeStyle = col; g().lineWidth = 10; g().lineCap = 'round'; g().lineJoin = 'round'; g().beginPath(); g().moveTo(-22, 0); g().lineTo(-6, 16); g().lineTo(24, -18); g().stroke(); g().restore(); }
 const ICON = {
@@ -124,13 +137,16 @@ function gateScene(t) {
   [[-330, wt('m1', 10), ICON.book], [-80, wt('m1', 12), ICON.folder], [170, wt('m1', 15), ICON.headset]].forEach(([x, t0, ic], i) => card(x, -1020, SPR.card(t, t0 - .25) * .7, C.white, 70 + i, ic, (i - 1) * .05));
   sunflower(FLOWER.x, 0, 900, 1, 80, t); sunflower(520, 20, 700, .8, 90, t);
   // neighbours come in through the gate; the student greets them in their own marks
-  const inA = SPR.body(t, .4), inB = SPR.body(t, 1.0);
-  extra(lerp(-760, -400, clamp(inA)), 0, .82, 5, C.plum, t, .5, { glasses: true, nod: t > wt('m1', 6) && t < wt('m1', 9) ? 1 : 0 });
-  extra(lerp(-760, -200, clamp(inB)), 0, .86, 2, C.coral, t, .6, { hair: 'wrap', wrap: C.sun, talk: t > wt('m1', 1) && t < wt('m1', 4) });
-  P.child(lerp(-660, -60, clamp(inB)), 0, .9, SKIN[2], C.blue, 7, t, .6);
-  bubble(-140, -680, SPR.card(t, wt('m1', 1) - .2) * (1 - seg(t, wt('m1', 5), wt('m1', 5) + .3)) * .75, 'loop', C.white, 1, C.plum);
-  bubble(170, -700, SPR.card(t, wt('m1', 5) - .1) * (1 - seg(t, wt('m1', 9), wt('m1', 9) + .3)) * .75, 'loop', C.white, -1, C.teal);
-  person('student', { x: 220, y: 0, s: .94, turn: -.4, gaze: [-.8, -.2], talk: t > wt('m1', 5) && t < wt('m1', 8) ? (Math.sin(t * 19) * .5 + .5) * .6 : 0, expr: states(t, [[0, 'pleased'], [wt('m1', 6), 'neutral'], [wt('m1', 10), 'pleased']]), armL: states(t, [[0, 'wave'], [VO.m1 + .4, 'open'], [wt('m1', 9), 'rest']]), armR: 'rest', noShadow: true }, t);
+  // she walks in first and explains what she needs (her own marks); the student answers in the same marks and she smiles
+  const inA = SPR.body(t, .4), inB = SPR.body(t, 1.0), wIn = eio(seg(t, .2, 1.5));
+  extra(lerp(-760, -410, clamp(inA)), 0, .8, 5, C.plum, t, .5, { glasses: true, nod: t > wt('m1', 6) && t < wt('m1', 9) ? 1 : 0 });
+  const nb = person('neighbour', { x: lerp(-640, -200, wIn), y: 0, s: .88, turn: .4, gaze: t < wt('m1', 5) ? [.8, -.2] : [.9, -.1], walk: { ph: t * 9, amt: wIn > 0 && wIn < 1 ? .7 : 0 },
+    talk: talking(t, wt('m1', 1) - .1, wt('m1', 4) + .2), expr: states(t, [[0, 'neutral'], [wt('m1', 1), 'curious'], [wt('m1', 6), 'pleased']]),
+    armL: 'rest', armR: states(t, [[0, 'rest'], [wt('m1', 1), 'open'], [wt('m1', 4) + .2, 'present'], [wt('m1', 8), 'rest']]), noShadow: true }, t);
+  P.child(lerp(-660, -380, clamp(inB)), 0, .82, SKIN[2], C.blue, 7, t, .6);
+  says(nb, SPR.card(t, wt('m1', 1) - .2) * (1 - seg(t, wt('m1', 5), wt('m1', 5) + .3)) * .75, 'loop', C.plum, 1);
+  const gs = person('student', { x: 220, y: 0, s: .94, turn: -.4, gaze: [-.8, -.2], talk: t > wt('m1', 5) && t < wt('m1', 8) ? (Math.sin(t * 19) * .5 + .5) * .6 : 0, expr: states(t, [[0, 'pleased'], [wt('m1', 6), 'neutral'], [wt('m1', 10), 'pleased']]), armL: states(t, [[0, 'wave'], [VO.m1 + .4, 'open'], [wt('m1', 9), 'rest']]), armR: 'rest', noShadow: true }, t);
+  says(gs, SPR.card(t, wt('m1', 5) - .1) * (1 - seg(t, wt('m1', 9), wt('m1', 9) + .3)) * .75, 'loop', C.teal, -1);
   layer(g(), cam, W, FY, 1.3);
   band(-4000, 130, 8000, 2400, '#A8C487', .35); for (let i = 0; i < 9; i++) blob(-660 + i * 170, 170, 90, 50, i % 2 ? C.leafD : C.leaf, 100 + i, .5, .1); P.plant(-520, 180, 1, 110, C.coral, C.leaf, C.leafD); cut(380, 80, 200, 90, 20, C.blue, 111, 1);
   return cam;
@@ -177,7 +193,11 @@ function shedScene(t) {
   const ip = SPR.card(t, wt('m2', 12) - .2); if (ip > 0) { g().save(); g().translate(125 + 3 * 84, -1000 + 96); g().scale(ip * .55, ip * .55); blob(0, 0, 56, 56, C.white, 340, .4, 0); ICON.headset(); g().restore(); }
   // the case desk: the student and her client, one folder between them that fills and ticks
   person('student', { x: -330, y: -20, s: .88, sit: 1, turn: .4, gaze: t < wt('m2', 9) ? [.8, .1] : [.5, -.8], expr: states(t, [[0, 'neutral'], [wt('m2', 7), 'curious'], [wt('m2', 12), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'type'], [wt('m2', 9), 'point'], [VEND('m2'), 'rest']]), noShadow: true }, t);
-  extra(130, -20, .8, 0, C.sun, t, -.6, { hair: 'long', talk: t > wt('m2', 7) && t < wt('m2', 9), nod: t > wt('m2', 12) ? .7 : 0 });
+  // the client explains her case; each point she makes is written into the folder and ticked
+  const cl = person('neighbour', { x: 140, y: -20, s: .86, sit: 1, turn: -.4, gaze: t < wt('m2', 10) ? [-.8, -.1] : [-.5, -.7],
+    talk: talking(t, wt('m2', 6) - .2, wt('m2', 9)), expr: states(t, [[0, 'neutral'], [wt('m2', 6), 'curious'], [wt('m2', 9), 'neutral'], [wt('m2', 12), 'pleased']]),
+    armL: states(t, [[0, 'rest'], [wt('m2', 6) - .2, 'open'], [wt('m2', 9), 'rest']]), armR: 'rest', noShadow: true }, t);
+  says(cl, SPR.card(t, wt('m2', 6) - .3) * (1 - seg(t, wt('m2', 9), wt('m2', 9) + .3)) * .72, 'loop', C.plum, -1);
   cut(-460, -160, 780, 30, 10, C.woodD, 350, 1.1); cut(-440, -130, 740, 130, 6, C.wood, 351, .6);
   const f = seg(t, wt('m2', 6), wt('m2', 8) + .4); g().save(); g().translate(-110, -192); cut(-90, -26, 180, 52, 6, C.sun, 352, .5); g().fillStyle = 'rgba(43,34,56,.4)'; for (let i = 0; i < 3; i++) if (f * 3 > i) { g().fillRect(-70, -14 + i * 12, 90, 5); check(50, -10 + i * 12, .3); } g().restore();
   layer(g(), cam, W, FY, 1.3);
@@ -203,10 +223,17 @@ function fenceScene(t) {
     g().save(); g().translate(x, y); g().rotate(r); g().scale(s, s); cut(-90, -110, 180, 220, 8, C.white, 440 + i, .7); cut(-60, -86, 50, 40, 4, C.teal, 0, 0, 0, 0); const hp = new Path2D(); hp.moveTo(-66, -86); hp.lineTo(-35, -110); hp.lineTo(-4, -86); hp.closePath(); g().fillStyle = C.coralD; g().fill(hp);
     blob(42, -66, 26, 26, C.sun, 0, 0, 0); g().strokeStyle = C.ink; g().lineWidth = 4; g().beginPath(); g().moveTo(42, -66); g().lineTo(42, -82); g().moveTo(42, -66); g().lineTo(54, -60); g().stroke(); marks(k, -66, -10, 132, 4, 'rgba(43,34,56,.6)', 28); g().restore(); P.pin(x, y - 100, [ACC.R, C.teal, C.sun, C.plum, C.blue][i]); });
   // the neighbours each read their own copy and nod; checks on "understand"
-  const und = wt('m3', 13) - .2;
-  extra(-410, -20, .78, 1, C.blue, t, .2, { nod: t > und ? 1 : 0 }); extra(-200, -20, .78, 4, C.sun, t, -.2, { hair: 'wrap', wrap: C.plum, nod: t > und + .2 ? 1 : 0 }); extra(230, -20, .78, 6, C.rust, t, .2, { glasses: true, nod: t > und + .4 ? 1 : 0 });
-  for (const [x, d] of [[-410, 0], [-200, .2], [230, .4]]) check(x + 70, -480, SPR.card(t, und + d) * .8);
-  person('colleague', { x: 430, y: 10, s: .92, turn: -.35, gaze: t < wt('m3', 7) ? [-.6, -.7] : [-.7, -.1], expr: states(t, [[0, 'neutral'], [wt('m3', 13), 'pleased']]), armL: states(t, [[0, 'rest'], [VO.m3, 'raise'], [wt('m3', 7), 'rest']]), armR: 'hold', prop: { type: 'paper', hand: 'R' }, noShadow: true }, t);
+  // she finds her own copy (the loop marks), points to it and tells the coordinator; he answers in the same marks
+  const und = wt('m3', 13) - .2, ask = wt('m3', 6), rep = wt('m3', 8);
+  extra(-410, -20, .78, 1, C.blue, t, .2, { nod: t > und ? 1 : 0 }); extra(-200, -20, .78, 6, C.rust, t, .2, { glasses: true, nod: t > und + .2 ? 1 : 0 });
+  for (const [x, d] of [[-410, 0], [-200, .2]]) check(x + 70, -480, SPR.card(t, und + d) * .8);
+  const fn = person('neighbour', { x: 110, y: -10, s: .88, turn: t < ask ? 0 : .35, gaze: t < ask ? [.3, -1] : [.9, -.2],
+    talk: talking(t, ask, rep), expr: states(t, [[0, 'curious'], [ask, 'neutral'], [und, 'pleased']]),
+    armL: 'rest', armR: states(t, [[0, 'rest'], [wt('m3', 3), 'raise'], [ask, 'open'], [rep + .3, 'rest']]), noShadow: true }, t);
+  says(fn, SPR.card(t, ask - .1) * (1 - seg(t, rep - .1, rep + .2)) * .88, 'loop', C.plum, 1);
+  check(fn.head[0] - 100, fn.head[1] - 60, SPR.card(t, und + .4) * .8);
+  const co = person('colleague', { x: 370, y: 10, s: .92, turn: -.35, gaze: t < wt('m3', 7) ? [-.6, -.7] : [-.7, -.1], talk: talking(t, rep, und + .1, .5), expr: states(t, [[0, 'neutral'], [wt('m3', 13), 'pleased']]), armL: states(t, [[0, 'rest'], [VO.m3, 'raise'], [wt('m3', 7), 'rest'], [rep, 'open'], [und + .3, 'rest']]), armR: 'hold', prop: { type: 'paper', hand: 'R' }, noShadow: true }, t);
+  says(co, SPR.card(t, rep + .1) * (1 - seg(t, und + .3, und + .6)) * .88, 'loop', C.teal, -1);
   layer(g(), cam, W, FY, 1.3);
   band(-4000, 140, 8000, 2400, '#A8C487', .35); bed(-700, 230, 600, 450, t); bed(160, 230, 560, 460, t, 3, C.leafD); P.plant(560, 170, .9, 470, C.teal, C.leaf, C.leafD);
   return cam;
@@ -231,10 +258,12 @@ function harvestScene(t) {
   card(110, -760, SPR.card(t, wt('m4', 9) - .25) * .68, C.white, 522, () => { for (let i = 0; i < 3; i++) { blob(-40 + i * 40, -10, 18, 18, SKIN[i * 2], 0, 0, 0); blob(-40 + i * 40, 30, 22, 16, [C.coral, C.teal, C.sun][i], 0, 0, 0); } }, -.04);
   for (const [x, w] of [[-330, 4], [-110, 10], [110, 10]]) check(x + 50, -820, SPR.card(t, wt('m4', w) + .2) * .6);
   // the community language: she and an elder speak in the same marks; a ribbon of matching marks joins them
-  const sp = t > wt('m4', 13) - .2;
-  bubble(-170, -500, SPR.card(t, wt('m4', 13) - .25) * .7, 'tick', C.white, -1, C.coralD); bubble(250, -500, SPR.card(t, wt('m4', 15) - .1) * .7, 'tick', C.white, 1, C.coralD);
+  // the elder speaks first, in the community language; the student answers in the same marks
+  const e0 = wt('m4', 13) - .2, e1 = wt('m4', 15);
+  const el = person('elder', { x: -360, y: -10, s: .86, turn: .4, gaze: [.9, -.2], talk: talking(t, e0, e1 + .1, .55),
+    expr: states(t, [[0, 'neutral'], [e0, 'curious'], [wt('m4', 16), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [e0, 'open'], [wt('m4', 17), 'rest']]), noShadow: true }, t);
+  says(el, SPR.card(t, wt('m4', 13) - .25) * .85, 'tick', C.coralD, 1); bubble(250, -500, SPR.card(t, wt('m4', 15) - .1) * .7, 'tick', C.white, 1, C.coralD);
   const dc = SPR.card(t, wt('m4', 17) - .2); if (dc > 0) { g().save(); g().translate(40, -600); g().scale(dc, dc); blob(0, 0, 40, 40, C.white, 530, .5, 0); check(0, 0, .9, ACC.R); g().restore(); }
-  extra(-330, -20, .8, 5, C.teal, t, .6, { glasses: true, talk: sp && t < wt('m4', 15), nod: t > wt('m4', 16) ? .6 : 0 });
   person('student', { x: 350, y: 0, s: .92, turn: -.4, gaze: t < wt('m4', 12) ? [-.4, -.8] : [-.8, -.1], talk: t > wt('m4', 15) && t < VEND('m4') ? (Math.sin(t * 19) * .5 + .5) * .6 : 0, expr: states(t, [[0, 'curious'], [wt('m4', 5), 'neutral'], [wt('m4', 16), 'pleased']]), armL: states(t, [[0, 'rest'], [wt('m4', 15), 'open']]), armR: 'rest', noShadow: true }, t);
   person('mentor', { x: -20, y: -60, s: .82, turn: .1, gaze: [.3, -.6], expr: states(t, [[0, 'neutral'], [wt('m4', 3), 'pleased']]), armL: 'rest', armR: states(t, [[0, 'rest'], [wt('m4', 1), 'present'], [wt('m4', 6), 'rest']]), noShadow: true }, t);
   layer(g(), cam, W, FY, 1.3);
@@ -331,7 +360,12 @@ function yearScene(t) {
   // she arrives each week: a short walk in, a wave to the neighbours, a turn of the soil
   const wk = (yr * 52) % 1;
   person('student', { x: lerp(-380, -250, Math.sin(wk * Math.PI)), y: 0, s: .92, turn: .3, gaze: [.5, -.5], expr: states(t, [[0, 'pleased']]), walk: { ph: t * 9, amt: yr > 0 && yr < 1 ? .6 : 0 }, armL: states(t, [[0, 'rest'], [wt('m7', 2), 'wave'], [wt('m7', 11), 'rest'], [VEND(LAST) + .4, 'wave']]), armR: states(t, [[0, 'rest'], [wt('m7', 13), 'point'], [VEND(LAST), 'rest']]), noShadow: true }, t);
-  extra(420, -10, .8, 5, C.plum, t, -.5, { glasses: true, nod: yr > .2 && yr < .9 ? .5 : 0 }); P.child(240, -10, .9, SKIN[2], C.blue, 9, t, -.4);
+  // the elder waves back each week and has a word with her, in the marks they share
+  const y0 = wt('m7', 4), y1 = wt('m7', 9);
+  P.child(220, -10, .82, SKIN[2], C.blue, 9, t, -.4);
+  const ye = person('elder', { x: 400, y: -10, s: .86, turn: -.4, gaze: [-.9, -.2], talk: talking(t, y0, y1, .55), expr: states(t, [[0, 'pleased'], [y0, 'curious'], [y1, 'pleased']]),
+    armL: states(t, [[0, 'rest'], [wt('m7', 2), 'wave'], [y0, 'open'], [y1 + .3, 'rest']]), armR: 'rest', noShadow: true }, t);
+  says(ye, SPR.card(t, y0 - .15) * (1 - seg(t, y1, y1 + .3)) * .85 * endFade, 'tick', C.coralD, -1);
   layer(g(), cam, W, FY, 1.3);
   band(-4000, 140, 8000, 2400, '#B9C98E', .35); bed(-700, 240, 520, 850, t); bed(220, 240, 520, 860, t, 3, C.leafD); cut(-140, 160, 260, 70, 16, C.wood, 870, 1);
   return cam;

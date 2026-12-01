@@ -18,6 +18,15 @@ import { clamp, lerp, seg, eio, eo, h1, states, onTwos } from './kit/util.js';
 import { handheld, layer, makeCanvas, tornWipe } from './kit/camera.js';
 import { buildChunks, drawCaptionsClean } from './kit/captions.js';
 import * as P from './kit/paper.js';
+import { CAST } from './kit/cast.js';
+
+// The two neighbours at the library stop are full characters, drawn by the kit's own character builder (two cast entries added
+// here, in this film only; kit/ is unchanged): an older man with grey hair in a plum cardigan, and a woman with a brown bob in an
+// orange sweater. They talk with each other, and each data card on the board comes out of its speaker's own speech bubble.
+CAST.uncle = { skin: '#D8A47A', skinD: '#A8744E', hair: '#C9C3CF', hairL: '#E4E0E8', style: 'short', top: '#7A4E86', topD: '#583466', inner: '#F6EFDF',
+  pants: '#4A4A3A', pantsD: '#30301F', shoe: '#3A2A22', shoeD: '#22160F', h: 1.0, w: 1.04, glasses: false, seed: 61, cheek: '#E08A70' };
+CAST.auntie = { skin: '#A0663F', skinD: '#764628', hair: '#5A3A22', hairL: '#7A5A40', style: 'bob', top: '#E8893A', topD: '#B8642A', trim: '#F6C890',
+  pants: '#3B3551', pantsD: '#26213A', shoe: '#6B3D2E', shoeD: '#45261C', h: .96, w: .98, glasses: false, seed: 67, cheek: '#C0705A' };
 
 const W = innerWidth, H = innerHeight, FY = 1540;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
@@ -224,18 +233,32 @@ function benchScene(t) {
   else { marks('blocks', -380, -1060, 300, 4, 'rgba(43,34,56,.3)', 50); marks('blocks', 80, -1060, 300, 4, 'rgba(43,34,56,.3)', 50); }
   // s3: the neighbours talk, the student records, and rows of marks gather in her notebook
   const rec = seg(t, wt('s3', 1) - .3, VEND('s3') + .2);
-  const nb = [-300, -640];
-  for (let j = 0; j < 2; j++) { const on = SPR.card(t, span('bench')[0] + .5 + j * .5), fade = 1 - seg(t, wt('s4', 5) - .4, wt('s4', 5)); bubble(-430 + j * 200, -560 - j * 50, .75 * clamp(on) * fade, j ? 'wave' : 'dot', C.white, 'rgba(43,34,56,.6)', 250 + j, j ? 1 : -1); }
-  if (rec > 0 && rec < 1) for (let i = 0; i < 6; i++) { const u = (rec * 3 + i / 6) % 1, x = lerp(-340, 140, u), y = lerp(-540, -480, u) - Math.sin(u * Math.PI) * 60; blob(x, y, 7, 7, C.glow, 0, 0, 0); }
-  // the four recordings become cards and are pinned in their columns
-  const SL = [[-220, -1050], [220, -1050], [-220, -830], [220, -830]];
-  DATA.forEach((d, i) => { const t0 = wt('s4', 8) - .25 + i * .38, u = eio(seg(t, t0, t0 + .55)); if (u <= 0) return;
-    const x = lerp(150, SL[i][0], u), y = lerp(-520, SL[i][1], u) - Math.sin(u * Math.PI) * 80; card(x, y, lerp(.3, 1, u), i, 260 + i * 3); });
   // every variety has a real grammar: the board glows and gets a check
   const rg = seg(t, wt('s4', 16) - .2, wt('s4', 21) + .5);
   if (rg > 0) { g().save(); g().globalAlpha = .35 * Math.sin(Math.min(1, rg) * Math.PI); g().strokeStyle = C.glow; g().lineWidth = 26; g().beginPath(); g().roundRect(-470, -1180, 940, 480, 20); g().stroke(); g().restore(); }
   check(380, -1170, Math.min(1, SPR.card(t, wt('s4', 21) - .1)) * 1.4);
-  extra(-420, 30, .72, 3, C.plum, t, .5); extra(-250, 30, .7, 0, C.orange, t, -.5);
+  // s3: the two neighbours talk with each other; s4: each sentence card comes out of its speaker's bubble and is pinned in its
+  // column (cards 0 and 2 from him, 1 and 3 from her), and they smile as the board is checked
+  const CT = DATA.map((d, i) => wt('s4', 8) - .25 + i * .38), bIn = span('bench')[0] + .5;
+  const spk = (j, t0, t1) => t > t0 && t < t1, tk = j => [[wt('s3', 0) - .1, wt('s3', 3)], [wt('s3', 3), VEND('s3') + .3]][j];
+  const said = j => CT.some((c, i) => i % 2 === j && t > c - .4 && t < c + .2);
+  const NBR = [['uncle', -370, .4, 'dot', -620], ['auntie', -175, .3, 'wave', -540]].map(([id, x, turn, kind, by], j) => {
+    const a = person(id, { x, y: 30, s: .84, turn: t < CT[0] - .5 ? (j ? -turn : turn) : turn,
+      gaze: t < CT[0] - .5 ? [j ? -.9 : .9, -.2] : t < CT[3] + .6 ? [.4, -1] : [.8, -.3],
+      talk: spk(j, ...tk(j)) || said(j) ? (Math.sin(t * 18 + j) * .5 + .5) * .55 : 0,
+      expr: states(t, [[0, 'neutral'], [tk(j)[0], 'curious'], [tk(j)[1], 'pleased'], [CT[0], 'neutral'], [wt('s4', 20), 'pleased']]),
+      armL: j ? states(t, [[0, 'rest'], [tk(1)[0], 'open'], [tk(1)[1], 'rest']]) : 'rest',
+      armR: j ? 'rest' : states(t, [[0, 'rest'], [tk(0)[0], 'open'], [tk(0)[1], 'rest'], [CT[0] - .3, 'present'], [CT[2] + .4, 'rest']]), noShadow: true }, t);
+    const last = CT[j + 2], pulse = DATA.reduce((m, d, i) => i % 2 === j ? Math.max(m, Math.max(0, 1 - Math.abs(t - CT[i]) / .2)) : m, 0);
+    const bs = .8 * clamp(SPR.card(t, bIn + j * .5)) * (1 - seg(t, last + .2, last + .5)) * (1 + .12 * pulse);
+    const bx = a.head[0] + 80, byy = by;
+    bubble(bx, byy, bs, kind, C.white, 'rgba(43,34,56,.6)', 250 + j, 1);
+    return [bx, byy];
+  });
+  if (rec > 0 && rec < 1) for (let i = 0; i < 6; i++) { const u = (rec * 3 + i / 6) % 1, x = lerp(-200, 140, u), y = lerp(-520, -480, u) - Math.sin(u * Math.PI) * 60; blob(x, y, 7, 7, C.glow, 0, 0, 0); }
+  const SL = [[-220, -1050], [220, -1050], [-220, -830], [220, -830]];
+  DATA.forEach((d, i) => { const t0 = CT[i], u = eio(seg(t, t0, t0 + .55)); if (u <= 0) return; const [bx, byy] = NBR[i % 2];
+    const x = lerp(bx, SL[i][0], u), y = lerp(byy, SL[i][1], u) - Math.sin(u * Math.PI) * 80; card(x, y, lerp(.45, 1, u), i, 260 + i * 3); });
   person('student', { x: 130, y: 30, s: .86, turn: -.3, gaze: t < wt('s4', 5) ? [-.8, -.3] : [-.3, -.9], expr: states(t, [[0, 'curious'], [wt('s4', 8), 'neutral'], [wt('s4', 16), 'pleased']]), armL: states(t, [[0, 'rest'], [wt('s4', 8) - .3, 'present'], [wt('s4', 12), 'rest']]), armR: states(t, [[0, 'hold'], [wt('s4', 6), 'rest']]), prop: t < wt('s4', 6) ? { type: 'mic', hand: 'R' } : undefined }, t);
   const mIn = eio(seg(t, wt('s4', 0) - .6, wt('s4', 5)));
   person('mentor', { x: lerp(620, 380, mIn), y: 30, s: .86, turn: -.3, walk: mIn > 0 && mIn < 1 ? { ph: t * 9, amt: 1 } : undefined, gaze: [-.5, -.85], expr: states(t, [[0, 'neutral'], [wt('s4', 6), 'curious'], [wt('s4', 17), 'pleased']]), armL: states(t, [[0, 'rest'], [wt('s4', 6) - .3, 'point'], [wt('s4', 12), 'rest'], [wt('s4', 17) - .3, 'present'], [VEND('s4'), 'rest']]), armR: 'rest' }, t);
