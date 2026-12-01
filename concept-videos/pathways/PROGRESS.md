@@ -296,14 +296,14 @@ next. One render process at a time; one full render per film.
 
 | Film | State | Length | Size | Notes |
 |---|---|---|---|---|
-| course-sls-430 | done | 41.9 s | 7.84 MB | -14.1 LUFS; voice 14.0 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording ("pidgin" heard correctly); world: an island bus route through a day (roadside shelter, inside the bus, a library stop with a timetable board, a school stop); ideas: describing the rules speakers follow (`descriptive-vs-prescriptive-grammar`), the home language as something to build on (`pidgin-in-hawaii-schools`, `difference-not-deficit`); the only Pidgin on screen is that concept file's example, verbatim, as four data cards; fixed on stills: the bus moved in so it is not cut off and its sign enlarged, window bubbles, neighbours' bubbles and the school bubbles enlarged, the plank moved to sit between the two stacked bubbles, the background bus brought into frame; one full render |
+| course-sls-430 | done | 41.9 s | 7.83 MB | -14.1 LUFS; voice 14.2 dB over music after the sound-only re-mix with its own score (see "Re-mix: SLS 430 gets its own score" below; first mix 14.0 dB, 7.84 MB, on a copy of 408's score); qa 0/0/0; freezedetect: none; speech check 0 mismatches, no rewording ("pidgin" heard correctly); world: an island bus route through a day (roadside shelter, inside the bus, a library stop with a timetable board, a school stop); ideas: describing the rules speakers follow (`descriptive-vs-prescriptive-grammar`), the home language as something to build on (`pidgin-in-hawaii-schools`, `difference-not-deficit`); the only Pidgin on screen is that concept file's example, verbatim, as four data cards; fixed on stills: the bus moved in so it is not cut off and its sign enlarged, window bubbles, neighbours' bubbles and the school bubbles enlarged, the plank moved to sit between the two stacked bubbles, the background bus brought into frame; one full render |
 | course-sls-455 | done | 48.2 s | 7.73 MB | -14.0 LUFS; voice 15.4 dB over music (20.1 dB at first with `MUSIC_GAIN = 1.4`, so 2.4 and re-mixed with `SKIP_VIDEO=1`); qa 0/0/0; freezedetect: none; speech check: "under way" written as "underway" (text changed to match, same sound, not re-voiced); "technology-intensive" and "task-based" split by the check and joined in `vo/words.json`; world: a hot-air balloon meet on a plain (dawn launch field, five topic balloons, a tethered basket, an afternoon flight, the evening glow); ideas: task-based teaching, formative and summative assessment, online and blended courses built for talk; fixed on stills: the basket front lowered (it hid the crew up to their heads), the altimeter moved off the balloon's path, a stray flight trail removed, the tangled bubble enlarged; poster moved from 10.5 s (a glow behind the mentor) to 5.6 s without a re-render; one full render |
 | course-sls-460 | done | 40.4 s | 7.81 MB | -14.1 LUFS; voice 15.7 dB over music (12.5 dB at first with 1.6, so 1.1); qa 0/0/0; freezedetect: none; speech check 0 mismatches ("mix-ups" joined in `vo/words.json`); about 37 s with the usual gaps, so the gaps were lengthened (1.7 s before s1, 0.85 s between, 2.8 s end hold) as the batch 4 note says; world: a bell tower over a town square through a day (square, ringing room, a pair of hand bells, rope room, dusk square); ideas: phonemes (light/right), functional load (light · right, collect · correct, thigh · thy), stress, rhythm and pitch (REcord/reCORD), all words from the concept files and never voiced; fixed on stills: the colleague brought in from the frame edge, the rope-room beam lowered out of the caption band, blank filler cards removed, the tangled bubble moved off a word card, a purple sky band showing between the dusk houses replaced; one full render |
 
 Shared changes: none to `kit/` or `engine/`; no app code changes. Scene changes, in new orders: 430: horizontal slide, torn wipe
 (`kit/camera.js`), fold; 455: vertical slide up, iris (`kit/camera.js`) from a balloon, clock wipe round the altimeter, vertical
 blinds; 460: zoomThrough into the belfry, cube, barnDoor, roll. Instruments are all VCSL ones already listed in CREDITS.md (430:
-marimba, strumstick, harp, shaker, woodblock, recorder, glockenspiel, bowed vibraphone, as copied from 408's score; 455:
+at first a copy of 408's score; since the re-mix below, its own: vibraphone, harp, frame drum, mbira, bowed vibraphone, glockenspiel; 455:
 harpsichord, xylophone, marimba, triangle, glockenspiel, woodblock, frame drum, bowed and hard vibraphone, nepal bells; 460: tubular
 bells for the tower, harp, marimba, recorder, glockenspiel, bowed vibraphone, vibraphone; all with hand chimes and a harp run at the
 end).
@@ -333,7 +333,7 @@ Nothing committed, pushed or deployed.
 - The speech check may write a two-word phrase as one ("under way" as "underway"); if the sound is the same, change the line's
   text to match rather than re-voicing.
 - Short lines: SLS 460 came out at about 37 s; 1.7 s before s1, 0.85 s gaps and a 2.8 s end hold brought it to 40.4 s.
-- `MUSIC_GAIN` this batch: 1.2 (430, copied score), 2.4 (455), 1.1 (460, a busier score). Always read the mixer's "difference" line.
+- `MUSIC_GAIN` this batch: 1.2 (430, copied score; 0.8 with its own score after the re-mix), 2.4 (455), 1.1 (460, a busier score). Always read the mixer's "difference" line.
 - A soft glow drawn behind a character reads as a yellow blob on a poster; pick a poster time when no such glow is up.
 - Unknown sound-event types (460's `bell`) are ignored by `engine/mix.py`, so a film's `score.py` can use them to place notes.
 - Remaining courses, in courses.json order: SLS 475, 480, 485.
@@ -372,3 +372,23 @@ camp (303), a radio station on a hill (304), a weather station on a high meadow 
 (313), an undersea station and reef (318), a terraced orchard (408), an island bus route (430), a hot-air balloon meet (455), a bell
 tower over a town square (460), a building site where a schoolhouse goes up (475), a kite day on a beach (480), a photographer's
 studio and darkroom (485).
+
+# Re-mix: SLS 430 gets its own score (December 2026)
+
+`films/course-sls-430/score.py` was a copy of 408's (G major, 100 bpm, strumstick and harp tune over marimba bass, shaker). It now
+has its own: A-flat major at 76 bpm in 4/4, a slow eight-bar vibraphone tune over harp broken chords on a low harp bass (no
+marimba, strumstick, shaker, woodblock or recorder); the ride (from s2) adds a muted frame drum and an mbira figure, the library stop
+(from s3) drops the drum, holds the chords on bowed vibraphone and rests the tune every other bar, the school stop (from s5) brings
+the tune back doubled on mbira, and the end closes on a harp arpeggio, a vibraphone chord and hand chimes. Scene changes ring a
+two-note harp figure (408: tubular bells). All instruments were already listed in CREDITS.md. Sections are keyed to the same
+voice-line times, so nothing else changed.
+
+Sound only: `film.js`, `vo/`, `out/events.json` and `out/video.mp4` were not touched and the picture was not re-rendered. Steps:
+`engine/mix.py` (difference 8.2 dB at `MUSIC_GAIN = 1.6`, so 0.8: 14.2 dB), `core/render/mux.sh` on the existing `video.mp4` for a
+new `out/master.mp4` (-14.1 LUFS), then, instead of `build.sh`'s two-pass video encode, the delivery file's H.264 stream copied from
+the previous delivery file with the new master's audio encoded to AAC 112k and `-movflags +faststart`. The video stream is
+byte-identical (same packet data, sizes and timestamps). Result: 41.87 s, 7.83 MB, -14.1 LUFS, true peak -1.2 dB, `moov` before
+`mdat`; speech check 0 mismatches on the clips and on the voice cut from the final mix; `cues.json`, `.srt` and `.vtt` regenerate
+byte-identical; poster, sheet and stills unchanged (they are picture only). `content/films.json` did not change.
+To do the same for another film: `build.sh` with `SKIP_VIDEO=1` re-encodes the picture in its delivery pass; copying the old
+delivery file's video stream as above avoids that.
