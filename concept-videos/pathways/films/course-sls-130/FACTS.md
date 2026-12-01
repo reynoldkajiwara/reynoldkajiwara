@@ -37,3 +37,12 @@ about); Hawaiian revitalization history (concept `hawaiian-language-revitalizati
 
 Illustrative only, not claims: the porch, the cane field, the schoolyard, the library, the street, the crossroads and the
 study; the number of people, books and steps; the kinds of mark standing for languages.
+
+Revision (December 2026): the community now acts as full characters, drawn by the kit's character builder (three cast entries
+defined in this film's `film.js`; `kit/` unchanged). On the porch the grandmother is a full character who speaks first, in the
+family's shared marks (from about 3.1 s; her bubble stays as the others answer). At the edge of the cane fields two workers in straw hats walk in and talk: she
+speaks first in her kind of mark and he answers in his, and she smiles as he does (about 8.5 to 10.7 s); two more workers
+stay as simple figures behind them. To give that exchange room, the scene change into the schoolyard starts on "grew"
+instead of on "and" (about 0.7 s later); scene order and length are unchanged. No Pidgin was added: the only Pidgin on
+screen is still the concept file's "I neva eat" / "I didn't eat"; speech in bubbles is abstract marks. Narration, captions,
+music and scene order unchanged; no line re-voiced; one full render; poster regenerated (its frame, 7.0 s, is the porch).

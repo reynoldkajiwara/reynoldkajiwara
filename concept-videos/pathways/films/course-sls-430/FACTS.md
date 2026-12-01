@@ -40,3 +40,13 @@ error, left out so no Pidgin is shown marked wrong); every named scholar, centre
 Illustrative only, not claims: the bus route, shelter, sea and islands, library stop, timetable board, school stop; the bus's sign
 pictures, the route strip, bubbles and their marks, the cards' colours, the plank and the red pencil; the number of people and
 stops.
+
+Revision (December 2026): the two Pidgin-speaking neighbours at the library stop are now full characters, drawn by the kit's
+character builder (two cast entries defined in this film's `film.js`; `kit/` unchanged): an older man with grey hair in a plum
+cardigan and a woman with a brown bob in an orange sweater. On "Students work with actual language data" they talk with each
+other while the student records (about 19.7 to 21.5 s). On "describe the rules speakers actually follow" each of the four data
+cards comes out of its speaker's own speech bubble, as that speaker talks, and flies to its column on the timetable board
+(about 25.2 to 26.9 s: "She no like go" and "Nomo rice" from him, "I neva see um" and "He nat da boss" from her); they smile
+as the board is checked on "a real grammar". The cards' wording is unchanged (the concept file's sentences, verbatim); no
+Pidgin was added, voiced or marked wrong. Narration, captions, music and scene order unchanged; no line re-voiced; one full
+render; length 41.9 s as before; poster unchanged (its frame, 9.0 s, is the bus stop).
