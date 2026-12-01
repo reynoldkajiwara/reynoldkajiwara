@@ -49,6 +49,11 @@ describe('search', () => {
     for (let i = 1; i < scores.length; i++) expect(scores[i - 1].score).toBeGreaterThanOrEqual(scores[i].score);
   });
 
+  it('finds a concept by words in its Hawaiʻi or Mānoa note', () => {
+    expect(search(ix, 'junko').map((h) => h.href)).toContain('#c-hawaii-creole');
+    expect(search(ix, 'east-west').map((h) => h.href)).toContain('#c-world-englishes');
+  });
+
   it('finds people by any part of the name', () => {
     expect(search(ix, 'schmidt')[0]).toMatchObject({ kind: 'person', title: 'Richard Schmidt', href: '#person-richard-schmidt' });
     expect(titles('kach')[0]).toBe('Braj Kachru');

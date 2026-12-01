@@ -218,7 +218,7 @@ export function PersonPage() {
 
       {p.manoaNote ? (
         <div class="lens-manoa">
-          <Callout kind="hawaii" title={p.manoa ? 'At Mānoa' : 'Studied at Mānoa'}>
+          <Callout kind="manoa" title={p.manoa ? 'At Mānoa' : 'Studied at Mānoa'}>
             {p.manoaNote}
           </Callout>
         </div>

@@ -56,6 +56,12 @@
           "cite": "May, S. (2012). Language and minority rights: Ethnicity, nationalism and the politics of language (2nd ed.). Routledge.",
           "year": 2012,
           "kind": "book"
+        },
+        {
+          "cite": "Bamrungruan, A., Sentell, T. L., & Nakata, M. N. (2020). ‘O ka ‘Olelo Ke Ola (Language is life): Language access and the Office of Language Access (OLA). Hawai‘i Journal of Health & Social Welfare, 79(5), 168–170.",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7226315/"
         }
       ],
       "prereqs": [
@@ -67,6 +73,7 @@
         "indigenous-language-rights-policy",
         "additive-subtractive-bilingualism"
       ],
+      "hawaii": "Hawaiʻi's 2006 language access law, Chapter 321C of the Hawaiʻi Revised Statutes, requires state agencies and covered entities to provide free oral and written language services to people with limited English. Languages often needed include Ilocano, Chuukese and Marshallese. It was the first comprehensive state law of its kind.",
       "confidence": "high"
     },
     {
@@ -206,6 +213,12 @@
           "cite": "Shohamy, E., & Gorter, D. (Eds.). (2009). Linguistic landscape: Expanding the scenery. Routledge.",
           "year": 2009,
           "kind": "book"
+        },
+        {
+          "cite": "Townsend, C. K. M. (2014). Impacts of Hawaiian language loss and promotion via the linguistic landscape [Doctoral dissertation, University of Hawaiʻi at Mānoa]. ScholarSpace.",
+          "year": 2014,
+          "kind": "report",
+          "url": "https://scholarspace.manoa.hawaii.edu/items/97761cef-ffb0-4d2a-b438-bc8556694c59"
         }
       ],
       "prereqs": [
@@ -216,6 +229,7 @@
         "language-attitudes-prestige",
         "language-commodification"
       ],
+      "hawaii": "In a 2014 survey of 260 randomly chosen adult residents of Hawaiʻi, Claire Townsend found that residents, whatever their ethnicity, held positive attitudes toward Hawaiian and supported a bilingual linguistic landscape: signs in Hawaiian and English. Native Hawaiian focus groups believed such signs would raise Hawaiian's status.",
       "confidence": "high"
     },
     {

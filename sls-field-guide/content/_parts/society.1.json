@@ -71,7 +71,8 @@
         "difference-not-deficit",
         "genre-and-register"
       ],
-      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening. Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
+      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening.",
+      "manoa": "Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
       "confidence": "high"
     },
     {
@@ -146,7 +147,8 @@
         "language-socialization",
         "bics-calp"
       ],
-      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades. Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
+      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades.",
+      "manoa": "Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
       "confidence": "high"
     },
     {
@@ -210,6 +212,12 @@
           "year": 2001,
           "kind": "article",
           "url": "https://doi.org/10.1111/1467-9481.00163"
+        },
+        {
+          "cite": "Legislative Reference Bureau. (1948). Hawaii's English standard schools (Report No. 3). University of Hawaii.",
+          "year": 1948,
+          "kind": "report",
+          "url": "https://lrb.hawaii.gov/wp-content/uploads/1948_HawaiisEnglishStandardSchools.pdf"
         }
       ],
       "prereqs": [
@@ -221,6 +229,7 @@
         "accent-bias-linguistic-discrimination",
         "native-speakerism"
       ],
+      "hawaii": "From 1924 Hawaiʻi ran English Standard schools, open to children who passed an oral English test. A 1948 Legislative Reference Bureau report found the system fostered a type of segregation: children whose families spoke other languages, or English unlike mainland norms, had less chance to pass.",
       "confidence": "high"
     },
     {
@@ -453,6 +462,18 @@
           "year": 1992,
           "kind": "article",
           "url": "https://doi.org/10.1007/bf00973770"
+        },
+        {
+          "cite": "Talmy, S. (2010). Becoming \"local\" in ESL: Racism as resource in a Hawai‘i public high school. Journal of Language, Identity & Education, 9(1), 36–57.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/15348450903476840"
+        },
+        {
+          "cite": "U.S. Government Accountability Office. (2020). Compacts of Free Association: Populations in U.S. areas have grown, with varying reported effects (GAO-20-491).",
+          "year": 2020,
+          "kind": "report",
+          "url": "https://www.gao.gov/products/gao-20-491"
         }
       ],
       "prereqs": [
@@ -465,6 +486,7 @@
         "heritage-language-learners",
         "intersectionality-learner-identities"
       ],
+      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one Hawaiʻi high school, Steven Talmy found other ESL students casting Micronesian classmates as \"FOBs\" (fresh off the boat), a racialized out-group.",
       "confidence": "high"
     },
     {

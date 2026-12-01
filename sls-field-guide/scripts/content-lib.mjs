@@ -235,10 +235,12 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
       });
     }
     if (x.people != null && list(`${w}.people`, x.people, 0, 6)) x.people.forEach((p, i) => text(`${w}.people[${i}]`, p, 6));
-    sources(`${w}.sources`, x.sources);
+    // A fifth source is allowed only to back a Hawaiʻi or Mānoa note.
+    sources(`${w}.sources`, x.sources, 1, x.hawaii != null || x.manoa != null ? 5 : 4);
     conceptRefs(`${w}.prereqs`, x.prereqs, { self: x.id });
     conceptRefs(`${w}.related`, x.related, { self: x.id });
     if (x.hawaii != null) text(`${w}.hawaii`, x.hawaii, 50);
+    if (x.manoa != null) text(`${w}.manoa`, x.manoa, 50);
     pathwayRefs(`${w}.pathways`, x.pathways);
     if (!['high', 'medium'].includes(x.confidence)) err(w, 'confidence must be high or medium');
   }

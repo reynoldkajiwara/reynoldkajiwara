@@ -159,6 +159,7 @@ function Gallery() {
           <ExampleBlock>{c.example}</ExampleBlock>
           <SayIt text={c.sayIt} />
           <Callout kind="hawaii">{c.hawaii ?? 'A genuine Hawaiʻi or Pacific connection is set here when there is one.'}</Callout>
+          <Callout kind="manoa">{c.manoa ?? 'A link to the faculty, department or research at Mānoa is set here when there is one.'}</Callout>
           <Callout kind="myth">{c.misconceptions?.[0]?.myth ?? 'If you get enough exposure, the grammar takes care of itself.'}</Callout>
           <Callout kind="note">Prerequisites are suggestions. Any concept can be opened at any time.</Callout>
           <Callout kind="caution">Program facts come only from the department's public pages.</Callout>

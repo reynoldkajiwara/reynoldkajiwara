@@ -38,9 +38,13 @@ plain enough that the reader could repeat it to a student the same afternoon.
    knowledge. Never guess dates, institutions or quotations.
 3. **No invented statistics.** Give a number only when you can name where it comes from, and
    prefer "roughly" over false precision.
-4. **Hawaiʻi connections must be real.** Fill `hawaii` only when the link is genuine and
-   well documented (for example, work done at the University of Hawaiʻi at Mānoa, research on
-   Pidgin, Hawaiian language revitalization). Otherwise omit the field.
+4. **Hawaiʻi and Mānoa connections must be real, and go under the right heading.** Fill `hawaii`
+   ("In Hawaiʻi") only for a genuine, well documented link to Hawaiʻi's languages, communities,
+   schools, policy or history (for example Pidgin, Hawaiian language revitalization, Kaiapuni
+   schools, language access). Fill `manoa` ("At Mānoa") for a link to the University of Hawaiʻi at
+   Mānoa itself: its faculty and alumni, the department, its centers and their research. A note
+   about a professor's work is a `manoa` note even when the professor studied Hawaiʻi; split a mixed
+   note so each fact sits under its heading. A concept may have either, both or neither.
 5. Set `confidence` to `medium` whenever any claim in the entry rests on memory you would want
    to double-check. That flag sends the entry to a fact-checker; it is not a mark against you.
 
@@ -57,7 +61,8 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
 | `sayIt` | Words to say out loud to a student | 45 words |
 | `misconceptions` | Wrong beliefs this corrects (0 to 2) | myth 30, reality 55 |
 | `terms` | Key terms worth a glossary line (0 to 4) | def 40 |
-| `hawaii` | A genuine local connection, or omit | 50 words |
+| `hawaii` | A genuine link to Hawaiʻi's languages, communities, schools, policy or history, or omit | 50 words |
+| `manoa` | A link to Mānoa's faculty, alumni, department, centers or research, or omit | 50 words |
 
 ### Gold-standard example
 
@@ -94,7 +99,7 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
   ],
   "prereqs": ["monitor-model"],
   "related": ["focus-on-form", "interaction-hypothesis", "implicit-explicit-knowledge"],
-  "hawaii": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
+  "manoa": "Schmidt spent his career at the University of Hawaiʻi at Mānoa. His earlier case study of Wes, a Japanese artist living in Honolulu who became a confident communicator in English with little grammatical development, helped lead him to the hypothesis.",
   "confidence": "high"
 }
 ```
@@ -205,8 +210,8 @@ The two remaining item types look like this:
 Field reference for a concept (all required unless marked optional): `id`, `strand`, `title`, `aka` (optional list),
 `tier`, `order`, `gist`, `explain` (list of 2 to 4 paragraphs), `example`, `whyItMatters`, `sayIt`,
 `misconceptions` (optional), `terms` (optional), `people` (optional list of full names), `sources`
-(1 to 4 of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
-`prereqs` (optional), `related`, `hawaii` (optional), `confidence` (`"high"` or `"medium"`).
+(1 to 4, or 5 when the fifth backs the `hawaii` or `manoa` note, of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
+`prereqs` (optional), `related`, `hawaii` (optional), `manoa` (optional), `confidence` (`"high"` or `"medium"`).
 Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type.
 
 ## Checking your work

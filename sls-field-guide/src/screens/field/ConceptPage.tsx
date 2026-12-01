@@ -170,6 +170,7 @@ export function ConceptPage() {
         ) : null}
 
         {c.hawaii ? <Callout kind="hawaii">{c.hawaii}</Callout> : null}
+        {c.manoa ? <Callout kind="manoa">{c.manoa}</Callout> : null}
 
       </article>
 
