@@ -600,10 +600,10 @@
       "id": "linguistic-landscape--3",
       "concept": "linguistic-landscape",
       "type": "tf",
-      "difficulty": 1,
-      "prompt": "A street-name sign put up by a city government is an example of a top-down sign.",
+      "difficulty": 2,
+      "prompt": "Whether a sign counts as top-down or bottom-up depends on who put it up, not on which language is printed first or largest.",
       "answer": true,
-      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups. Because street signs feel like part of everyday neighborhood life, it is easy to file them as bottom-up."
+      "why": "Top-down signs are placed by governments and official bodies, bottom-up signs by businesses, residents and community groups. Which language comes first or largest is a separate feature that researchers code. The trap is reading 'top-down' as a description of the sign's layout."
     },
     {
       "id": "linguistic-landscape--4",

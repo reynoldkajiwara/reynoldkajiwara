@@ -1,7 +1,7 @@
 /** Small helpers shared by the Practice screens. */
 import type { ContentIndex } from '../../lib/contract';
 import { untilLabel } from '../../lib/dates';
-import type { UserState } from '../../lib/types';
+import type { Concept, Item, UserState } from '../../lib/types';
 
 /** "1 question", "12 questions" */
 export function plural(n: number, one: string, many: string = `${one}s`): string {
@@ -38,4 +38,27 @@ export function nextReviewLabel(next: { day: number; count: number }, today: num
 export function nameSome(names: string[], show: number = 2): string {
   if (names.length <= show) return names.join(names.length === 2 ? ' and ' : ', ');
   return `${names.slice(0, show).join(', ')} and ${names.length - show} more`;
+}
+
+/**
+ * The concepts to name once a question is answered: its own concept, then, for a "which concept is
+ * this?" question, each concept it tells apart (`contrasts`) that is in the content.
+ */
+export function revealConcepts(ix: ContentIndex, item: Item): Concept[] {
+  const ids = [item.concept, ...(item.contrasts ?? [])];
+  const seen = new Set<string>();
+  const out: Concept[] = [];
+  for (const id of ids) {
+    const c = ix.conceptById[id];
+    if (!c || seen.has(id)) continue;
+    seen.add(id);
+    out.push(c);
+  }
+  return out;
+}
+
+/** "A", "A and B", "A, B and C" */
+export function andList(names: string[]): string {
+  if (names.length <= 1) return names.join('');
+  return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
 }
