@@ -247,6 +247,8 @@ export interface Pathway {
   /** A genuine Hawaiʻi angle. Omit when there is none. */
   hawaii?: string;
   links: { label: string; url: string }[];
+  /** Year and month ("2026-12") the facts above were last re-checked against their sources. Omit when not re-checked. */
+  checked?: string;
 }
 
 export type AskerKind = 'prospective student' | 'current major' | 'parent' | 'colleague' | 'employer' | 'graduate applicant';
@@ -265,6 +267,10 @@ export interface DeskScenario {
   avoid: string;
   concepts: string[];
   pathways?: string[];
+  /** Official pages the answer tells the reader to check, in the same shape as a pathway's links. 1 to 3. */
+  links?: { label: string; url: string }[];
+  /** Year and month ("2026-12") the answer's facts were last re-checked against those pages. Omit when not re-checked. */
+  checked?: string;
 }
 
 export interface Course {

@@ -293,11 +293,14 @@ function classScene(t) {
 }
 
 // ───────── scene 4: what it takes to get in
+// The zoom to the certificate line stops at 1.3 so the lines below it stay above the captions; after it, the camera pulls back in one long move (no stop, so no frozen stretch) so the whole page, its "This year's rules" line and the CHECK stamp
+// sit above the caption band (y 1035 to 1300 on screen) while "Check this year's rules." is up. The page floats a little
+// higher (-820) so it clears the heads of the student and the officer below it.
 function entryCam(t) {
   const t0 = TR[2].t0;
-  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -640, 1.05], [wt('t6', 5), -40, -810, 1.55], [wt('t6', 10), 40, -780, 1.4], [VO.t7 - .5, 0, -600, 1.3]]);
+  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -700, 1.05], [wt('t6', 5), -40, -730, 1.3], [VO.t7 - .5, 10, -610, .92]]);
   const zt = TR[3].t0, v = eio(seg(t, zt - .1, zt + .5));
-  c = { ...c, x: lerp(c.x, 0, v), y: lerp(c.y, -560, v), z: c.z * Math.exp(Math.log(3.2) * v) };
+  c = { ...c, x: lerp(c.x, 0, v), y: lerp(c.y, -620, v), z: c.z * Math.exp(Math.log(3.2) * v) };
   return handheld(c, t, .9);
 }
 const WALK_END = VO.t5 + 1.3;
@@ -338,7 +341,7 @@ function entryScene(t) {
   // a generic eligibility page slides in, the camera zooms to the certificate line, and a CHECK stamp lands on this year's rules
   const ds = eo(seg(t, VO.t6 - .3, VO.t6 + .6));
   if (ds > 0) {
-    g.save(); g.translate(lerp(900, 0, ds), -760); g.rotate(lerp(.2, -.015, ds));
+    g.save(); g.translate(lerp(900, 0, ds), -820); g.rotate(lerp(.2, -.015, ds));
     rr(-330, -340, 660, 700, 36, 'rgba(2,10,20,.4)'); rr(-340, -360, 680, 700, 36, '#FDFBF5'); rr(-340, -360, 680, 110, [36, 36, 0, 0], '#2F86D6');
     g.fillStyle = '#fff'; g.font = '800 54px Jost'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('Eligibility', -290, -302);
     g.fillStyle = '#C9D3E6'; for (let i = 0; i < 3; i++) rr(-290, -210 + i * 46, 560 - i * 120, 22, 11, '#D5DCEB');

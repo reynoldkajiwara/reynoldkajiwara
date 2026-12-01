@@ -276,6 +276,7 @@ function fixPathway(r: Rec): Fixed {
   for (const k of ['titles', 'employers', 'firstSteps', 'concepts']) p.list(k, strList);
   p.list('draws', (v) => keepKnown(v, STRANDS));
   p.list('links', (v) => recList(v, pairOf('label', 'url')));
+  p.optText('checked');
   return p.out;
 }
 
@@ -288,6 +289,8 @@ function fixScenario(r: Rec): Fixed {
   p.list('points', strList);
   p.list('concepts', strList);
   p.list('pathways', strList, true);
+  p.list('links', (v) => recList(v, pairOf('label', 'url')), true);
+  p.optText('checked');
   return p.out;
 }
 

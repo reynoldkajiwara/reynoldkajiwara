@@ -402,3 +402,28 @@ re-rendered by `build.sh`. No changes to `kit/`, `engine/` or any other film.
 |---|---|---|---|---|
 | course-sls-302 | s4 now opens "And one theory you would explore holds that", so skill acquisition is voiced as a theory's claim (the concept's gist now attributes it too); every `wt('s4', i)` moved by six words and the s4 caption chunks were re-split | 43.4 s (was 41.2) | 7.77 MB | -14.1 LUFS; voice 11.4 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches; poster unchanged |
 | teach-abroad-programs | t6 ("EPIK's eligibility page names ... as exempt from its TEFL certificate rule") replaced by "Some programs waive a teaching certificate for majors like this one. Check this year's rules."; the card now reads "Eligibility" with no program named, and its stamp says CHECK; one camera key moved so the stamp shows clear of the caption | 46.0 s (was 48.1) | 7.79 MB | -14.1 LUFS; voice 13.6 dB over music; freezedetect: only the end title's last moments, as before; speech check 0 mismatches; `qa.mjs` cannot run on this film (it predates `window.QA`); poster unchanged |
+
+# Captions carry the course films' end-title note (December 2026)
+
+The 21 course films end on a card reading "To see when SLS <n> is offered, check the current catalog or ask the department.",
+but that sentence was in no caption. Each `films/course-sls-*/film.js` now pushes one more `cue` event after its spoken caption
+chunks: that sentence (in two lines), from when the card comes in (`TSTART()`), or from the end of the last spoken caption if that
+is later so two captions never overlap, to the end of the film (`DUR`). Cue events only feed `out/cues.json` (written by
+`engine/mix.py`), from which `build.sh` writes the `.srt` and `.vtt`; nothing on screen draws them, so a rebuild keeps the
+caption and the picture is unchanged. No video was re-rendered or re-encoded: for each film, `core/render/events.mjs` re-exported
+`out/events.json` (identical but for the one new cue), `out/cues.json` was written from it as `engine/mix.py` writes it (the
+spoken cues byte-identical to before), and `core/render/srt.py` and `engine/vtt.py` wrote `out/srt/` and `out/vtt/`, copied to
+`sls-field-guide/media/films/`. The app builds its in-page cues from those `.vtt` files. Every `.mp4` is byte-identical (checked by
+SHA-256). No changes to `kit/` or `engine/`.
+
+# teach-abroad-programs: the caption no longer covers the card (December 2026)
+
+From about 28.0 to 29.4 s the caption "Check this year's rules." sat on the eligibility card's own "This year's rules" line and
+its CHECK stamp. Picture only, in `film.js`: the card floats 60 units higher (y -820, clear of the student's and the officer's
+heads), the zoom to the certificate line stops at 1.3 instead of 1.55, and after it the camera pulls back in one long move to
+(10, -610, 0.92) at the scene change (no middle key, because a camera that eases to rest made a new freezedetect hit at 27.9 s);
+the scene-change zoom aims at y -620 to match. The whole card now sits above the caption band from 28.5 s until the scene change.
+Stills every 0.25 s across 24.0 to 30.5 s (page renders) and 27.5 to 30.5 s (delivery file) checked. One full render by
+`build.sh`; no line re-voiced (Kokoro af_heart clips untouched; speech check 0 mismatches on a copy of the clips, word timings
+identical). 45.97 s (was 46.0), 7.78 MB, -14.1 LUFS, `moov` before `mdat`; freezedetect `n=0.003:d=0.5`: only the end title's last
+moments, as before; `.srt`, `.vtt` and poster byte-identical. No changes to `kit/`, `engine/` or any other film.

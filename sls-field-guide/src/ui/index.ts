@@ -34,6 +34,9 @@ export type {
   SourceListProps, TermListProps, HighlightProps, ExampleBlockProps, SayItProps, CalloutProps, CalloutKind,
 } from './domain';
 
+export { AudienceNote } from './official';
+export type { AudienceNoteProps } from './official';
+
 export { searchOpen, openSearch, closeSearch } from './search-state';
 export { focusBar, useFocusBar } from './focus-state';
 export type { FocusBarState } from './focus-state';

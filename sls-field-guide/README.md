@@ -5,6 +5,10 @@ to learn and to teach. The app lays out the field as nine strands of concepts, t
 time in a short lesson, and brings each idea back for review on a spaced schedule. Around that sit
 debates, a timeline, people, career pathways, an advising desk for practice answers, and a notebook.
 
+It is an advisor's study tool, not a way to reach the department. The Welcome screen and the advising desk say so, send
+students with a question about their own plan to the department's advising page, and say that nothing typed here is sent
+to the department. Where the guide meets policy it links to the official pages (`src/lib/official.ts`) instead of stating it.
+
 It is built with Preact, signals, TypeScript and Vite. It runs as a plain static site and as a
 claude.ai artifact from the same build. Progress is kept in the browser, and in the Claude account
 when the app runs as an artifact.
@@ -126,7 +130,7 @@ the browser ever reports two viewport segments, that gap is laid over the fold.
 2. Add or edit JSON under `content/`. Concepts live in `content/concepts/`, one file per strand, with
    the practice questions for those concepts in the same file. Debates live in `content/debates/`, also one file
    per strand. Strands, people, pathways, desk questions, courses, readings and the timeline are single
-   JSON files. `tests/fixtures/content` is a small working example of every file, and the shapes are in
+   JSON files. Desk questions and pathways can carry official `links` and a `checked` date (see the content guide). `tests/fixtures/content` is a small working example of every file, and the shapes are in
    `src/lib/types.ts`.
 3. Run `npm run validate` and fix what it reports. It checks ids, links between entries, required
    fields, length limits and house style (no em dashes, correct Hawaiian spelling).

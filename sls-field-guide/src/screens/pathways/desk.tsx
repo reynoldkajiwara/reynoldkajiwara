@@ -10,10 +10,13 @@ import { href, route } from '../../lib/router';
 import { setDeskAnswer, state } from '../../lib/store';
 import type { DeskScenario } from '../../lib/types';
 import {
-  Button, Callout, Chip, Cluster, DictateButton, EmptyState, FeedbackCard, Highlight, Icon, Page, PageHeader,
+  AudienceNote, Button, Callout, Chip, Cluster, DictateButton, EmptyState, FeedbackCard, Highlight, Icon, Page, PageHeader,
   Section, Segmented, Stack, TextArea, toast, useAiAction,
 } from '../../ui';
-import { ASKERS, ConceptList, NotFound, OTHER_ASKER, PathwayRow, Row, UP, askerOf, conceptsOf, isPracticed, plural } from './shared';
+import {
+  ASKERS, CheckedNote, ConceptList, LinkRows, NotFound, OTHER_ASKER, OfficialSources, PathwayRow, Row, UP, askerOf, conceptsOf,
+  isPracticed, plural,
+} from './shared';
 
 const DESK = { href: href('desk'), label: 'The advising desk' };
 
@@ -71,6 +74,8 @@ export function Desk() {
           ) : undefined
         }
       />
+
+      <AudienceNote class="path-audience" />
 
       {all.length === 0 ? (
         <EmptyState
@@ -157,6 +162,10 @@ export function Desk() {
           )}
         </>
       )}
+
+      <Section title="Official pages">
+        <OfficialSources lead="The desk is practice in how to answer." />
+      </Section>
     </Page>
   );
 }
@@ -223,6 +232,7 @@ function Ask({ ix, q }: { ix: ContentIndex; q: DeskScenario }) {
   const nextQ = order[(order.findIndex((x) => x.id === q.id) + 1) % order.length];
   const concepts = conceptsOf(ix, q.concepts);
   const pathways = (q.pathways ?? []).map((id) => ix.pathwayById[id]).filter(Boolean);
+  const links = (q.links ?? []).filter((l) => l.url && l.label);
   const ticked = ticks.filter(Boolean).length;
 
   return (
@@ -235,6 +245,7 @@ function Ask({ ix, q }: { ix: ContentIndex; q: DeskScenario }) {
 
       <Section title="Your answer">
         <Stack gap={4}>
+          <AudienceNote />
           <details class="path-reveal">
             <summary class="path-reveal__summary">
               <Icon name="chevron-right" size={18} class="path-reveal__chev" />
@@ -324,6 +335,15 @@ function Ask({ ix, q }: { ix: ContentIndex; q: DeskScenario }) {
                 {fb.data ? <FeedbackCard feedback={fb.data} /> : null}
               </div>
             ) : null}
+          </Stack>
+        </Section>
+      ) : null}
+
+      {links.length ? (
+        <Section title="Where to check">
+          <Stack gap={3}>
+            <LinkRows links={links} />
+            <CheckedNote checked={q.checked} />
           </Stack>
         </Section>
       ) : null}
