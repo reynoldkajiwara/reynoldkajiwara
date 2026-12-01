@@ -68,7 +68,7 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
   "title": "The Noticing Hypothesis",
   "tier": "core",
   "order": 12,
-  "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
+  "gist": "Schmidt argued that learners learn the features of a language they consciously notice, and that the more they notice, the more they learn.",
   "explain": [
     "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
     "The idea pushed back against the view that adults pick up languages the way children seem to, entirely without awareness. It gave teachers a reason to draw attention to form inside meaningful communication, for example by highlighting endings in a text or reformulating what a student just said.",
@@ -133,8 +133,8 @@ They are how the reader actually learns, so they deserve as much care as the ent
     "type": "recall",
     "difficulty": 2,
     "prompt": "A student has lived in Tokyo for three years, chats easily, and still drops particles constantly. How would the Noticing Hypothesis explain that?",
-    "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and what is not noticed is not learned.",
-    "points": ["Input is not the same as intake", "Learning needs conscious attention to the form", "Low-salience forms are easy to never notice"]
+    "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and on Schmidt's account what is not noticed does not become intake.",
+    "points": ["Input is not the same as intake", "Attention to a form, in Schmidt's view, is what turns input into intake", "Low-salience forms are easy to never notice"]
   },
   {
     "id": "noticing-hypothesis--2",
@@ -159,7 +159,7 @@ They are how the reader actually learns, so they deserve as much care as the ent
     "difficulty": 1,
     "prompt": "According to the Noticing Hypothesis, adults acquire grammar mainly without being aware of it, as long as they get enough comprehensible input.",
     "answer": false,
-    "why": "That is the position Schmidt was arguing against. He held that learners must consciously register a form for it to become intake."
+    "why": "That is the position Schmidt was arguing against. He argued that consciously registering a form is what turns it into intake, and that more noticing leads to more learning."
   },
   {
     "id": "noticing-hypothesis--4",

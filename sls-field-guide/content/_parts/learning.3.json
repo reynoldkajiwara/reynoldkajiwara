@@ -165,7 +165,7 @@
       ],
       "tier": "extended",
       "order": 8,
-      "gist": "Adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
+      "gist": "The Fundamental Difference Hypothesis holds that adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
       "explain": [
         "Robert Bley-Vroman started from a contrast. Children acquiring their first language almost always succeed, follow similar paths and end up with the same grammar. Adult learners vary enormously, rarely become indistinguishable from native speakers, often stabilize short of the target, and are clearly helped by instruction and motivation. He argued that these differences are too large to be differences of degree.",
         "His Fundamental Difference Hypothesis says that the child's language-specific acquisition mechanism, which many linguists identify with Universal Grammar, is not available to adults in the same way. Adults work instead from their first language, which gives them a rough model of what a human language is like, plus general problem-solving abilities of the kind used to learn chess or chemistry.",
@@ -242,7 +242,7 @@
       ],
       "tier": "extended",
       "order": 14,
-      "gist": "A language can be learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
+      "gist": "Skill acquisition theory holds that a language is learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
       "explain": [
         "Skill acquisition theory comes from cognitive psychology, especially John R. Anderson's work on how people learn skills like solving geometry problems or programming. Learning starts with declarative knowledge, facts you can state (\"add -s after he, she, it\"). Practice turns it into procedural knowledge, the ability to do something without consulting the rule. With much more practice, performance becomes automatic: fast, accurate and needing little attention.",
         "Robert DeKeyser brought the model into second language research. In a study where learners practiced a small artificial language over many sessions, errors and response times fell steadily with practice, in the pattern seen for other skills. The gains were also specific: comprehension practice improved comprehension more than production, and production practice the reverse.",
@@ -395,7 +395,7 @@
       ],
       "tier": "extended",
       "order": 16,
-      "gist": "Learners can only produce the grammar their developing processing system can handle, so structures emerge in a fixed order and teaching works best on the next stage.",
+      "gist": "Pienemann proposed that learners produce only the grammar their processing system can handle, so structures emerge in a set order, and that teaching works best aimed at the next stage.",
       "explain": [
         "Manfred Pienemann's work grew out of research on learners of German, who acquired word-order rules in a fixed order, and his own classroom study found that teaching did not change it. His explanation is about speech production. To put a grammatical structure into a sentence, a speaker has to pass grammatical information between parts of that sentence, and learners build the procedures for doing so step by step.",
         "At first learners produce only words and memorized chunks. Next they can mark information on a single word (a plural ending), then share it within a phrase (agreement inside a noun phrase), then across a whole sentence (subject-verb agreement), and finally between clauses. Each level depends on the one below, so none can be skipped. Processability Theory uses this hierarchy to predict stages across many languages.",
@@ -878,9 +878,9 @@
       "concept": "processability-theory",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Processability Theory predicts that learners can skip a developmental stage if the structure is taught explicitly.",
+      "prompt": "According to Processability Theory, explicit teaching lets learners skip a developmental stage.",
       "answer": false,
-      "why": "Each stage depends on the processing procedures of the one below, so stages cannot be skipped. Teaching can speed movement to the next stage, not leap over it."
+      "why": "The theory holds that each stage depends on the processing procedures of the one below, so teaching can speed movement to the next stage but not leap over it. That is the theory's prediction; later classroom studies gave it mixed support."
     },
     {
       "id": "processability-theory--5",
