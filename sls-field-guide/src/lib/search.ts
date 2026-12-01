@@ -51,7 +51,7 @@ function build(ix: ContentIndex): Entry[] {
   for (const c of ix.concepts) {
     add({
       kind: 'concept', title: c.title, sub: c.gist, href: href('c', c.id), strand: c.strand, alt: c.aka ?? [],
-      body: `${c.gist} ${c.hawaii ?? ''}`,
+      body: `${c.gist} ${c.hawaii ?? ''} ${c.manoa ?? ''}`,
     });
     const taken = new Set([slug(c.title), ...(c.aka ?? []).map(slug)]);
     for (const t of c.terms ?? []) {

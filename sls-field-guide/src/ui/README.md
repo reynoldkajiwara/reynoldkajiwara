@@ -974,12 +974,12 @@ export interface SayItProps {
 ### Callout
 
 ```ts
-export type CalloutKind = 'note' | 'hawaii' | 'myth' | 'caution';
+export type CalloutKind = 'note' | 'hawaii' | 'manoa' | 'myth' | 'caution';
 
 export interface CalloutProps {
-  /** note: an aside. hawaii: a genuine local connection. myth: a wrong belief and its correction. caution: a limit or risk. */
+  /** note: an aside. hawaii: a genuine local connection. manoa: a link to the university's faculty, department or research. myth: a wrong belief and its correction. caution: a limit or risk. */
   kind: CalloutKind;
-  /** Default depends on kind: "Note", "In Hawaiʻi", "Common myth", "Take care". */
+  /** Default depends on kind: "Note", "In Hawaiʻi", "At Mānoa", "Common myth", "Take care". */
   title?: string;
   children: ComponentChildren;
 }
@@ -987,10 +987,11 @@ export interface CalloutProps {
 
 ```tsx
 {c.hawaii ? <Callout kind="hawaii">{c.hawaii}</Callout> : null}
+{c.manoa ? <Callout kind="manoa">{c.manoa}</Callout> : null}
 <Callout kind="myth"><p>{m.myth}</p><p><strong>In fact.</strong> {m.reality}</p></Callout>
 ```
 
-A string child becomes a paragraph. `hawaii` only when content has a real `hawaii` field.
+A string child becomes a paragraph. `hawaii` only when content has a real `hawaii` field, `manoa` only for a real `manoa` field (or the Mānoa note on a person's page). Both use the same colors; `manoa` has the book icon.
 
 ### AudienceNote
 

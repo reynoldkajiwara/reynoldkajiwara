@@ -564,12 +564,14 @@ a.ui-person:hover {
   margin-top: var(--sp-2);
 }
 
-.ui-callout--hawaii {
+.ui-callout--hawaii,
+.ui-callout--manoa {
   border-left-color: var(--hl-ink);
   background: var(--hl-wash);
 }
 
-.ui-callout--hawaii .ui-callout__title {
+.ui-callout--hawaii .ui-callout__title,
+.ui-callout--manoa .ui-callout__title {
   color: var(--hl-ink);
 }
 

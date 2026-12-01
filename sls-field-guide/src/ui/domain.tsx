@@ -463,19 +463,20 @@ export function SayIt({ text, label = 'Say it to a student', action }: SayItProp
 
 // ───────────────────────── Callout ─────────────────────────
 
-export type CalloutKind = 'note' | 'hawaii' | 'myth' | 'caution';
+export type CalloutKind = 'note' | 'hawaii' | 'manoa' | 'myth' | 'caution';
 
 const CALLOUT: Record<CalloutKind, { icon: IconName; title: string }> = {
   note: { icon: 'info', title: 'Note' },
   hawaii: { icon: 'place', title: 'In Hawaiʻi' },
+  manoa: { icon: 'book', title: 'At Mānoa' },
   myth: { icon: 'cross', title: 'Common myth' },
   caution: { icon: 'warning', title: 'Take care' },
 };
 
 export interface CalloutProps {
-  /** note: an aside. hawaii: a genuine local connection. myth: a wrong belief and its correction. caution: a limit or risk. */
+  /** note: an aside. hawaii: a genuine local connection. manoa: a link to the university's faculty, department or research. myth: a wrong belief and its correction. caution: a limit or risk. */
   kind: CalloutKind;
-  /** Default depends on kind: "Note", "In Hawaiʻi", "Common myth", "Take care". */
+  /** Default depends on kind: "Note", "In Hawaiʻi", "At Mānoa", "Common myth", "Take care". */
   title?: string;
   children: ComponentChildren;
 }

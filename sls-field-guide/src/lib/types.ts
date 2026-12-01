@@ -80,14 +80,16 @@ export interface Concept {
   terms?: { term: string; def: string }[];
   /** Full names of scholars strongly associated with the concept. */
   people?: string[];
-  /** 1 to 4 real, published, checkable sources. */
+  /** 1 to 4 real, published, checkable sources (a fifth only to back the hawaii or manoa note). */
   sources: Source[];
   /** Concept ids to learn first. */
   prereqs?: string[];
   /** Concept ids worth reading next or contrasting with. */
   related?: string[];
-  /** A genuine Hawaiʻi or Pacific connection, 50 words or fewer. Omit when there is none. */
+  /** A genuine Hawaiʻi or Pacific connection (the islands' languages, communities, schools, policy or history), 50 words or fewer. Omit when there is none. */
   hawaii?: string;
+  /** A link to the University of Hawaiʻi at Mānoa: its faculty, alumni, department, centers or research, 50 words or fewer. Omit when there is none. */
+  manoa?: string;
   /** Pathway ids where this idea is used on the job. */
   pathways?: string[];
   /** The author's own certainty that every factual claim here is right. */

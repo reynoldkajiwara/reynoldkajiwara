@@ -78,7 +78,7 @@
         "language-attitudes-prestige",
         "descriptive-vs-prescriptive-grammar"
       ],
-      "hawaii": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "manoa": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
       "confidence": "high"
     },
     {
@@ -389,6 +389,12 @@
           "year": 2003,
           "kind": "book",
           "url": "https://doi.org/10.21832/9781853596247"
+        },
+        {
+          "cite": "Wong, L. (1999). Authenticity and the revitalization of Hawaiian. Anthropology & Education Quarterly, 30(1), 94–115.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1525/aeq.1999.30.1.94"
         }
       ],
       "prereqs": [
@@ -401,7 +407,8 @@
         "raciolinguistics",
         "english-as-lingua-franca"
       ],
-      "hawaii": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
+      "hawaii": "Hawaiian revitalization recasts the native-speaker question. Laiana Wong wrote in 1999 that few expert speakers of Hawaiian remained, and that rival views on reviving it each claimed authenticity through a link to traditional forms. The question becomes who speaks with authority, not only who was born into the language.",
+      "manoa": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
       "confidence": "high"
     },
     {
@@ -558,7 +565,7 @@
         "raciolinguistics",
         "research-paradigms"
       ],
-      "hawaii": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "manoa": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
       "confidence": "high"
     }
   ],

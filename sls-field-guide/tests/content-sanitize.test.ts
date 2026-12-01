@@ -176,12 +176,14 @@ describe('sanitizeContent: repair rules', () => {
   it('optional fields of the wrong type are removed; body text of the wrong type becomes empty', () => {
     const c = fresh();
     c.concepts[0].hawaii = 42;
+    c.concepts[0].manoa = ['not', 'text'];
     c.concepts[0].gist = { not: 'text' };
     c.people[0].years = 1950;
     c.people[0].manoa = 'yes';
     c.pathways[0].growth = [];
     const r = run(c);
     expect('hawaii' in r.content.concepts[0]).toBe(false);
+    expect('manoa' in r.content.concepts[0]).toBe(false);
     expect(r.content.concepts[0].gist).toBe('');
     expect('years' in r.content.people[0]).toBe(false);
     expect('manoa' in r.content.people[0]).toBe(false);

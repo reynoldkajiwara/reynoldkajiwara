@@ -105,7 +105,7 @@ Set like a dictionary entry. Calls `markSeen`.
 - Primary action by state: not learned: "Start lesson" (`learn-<id>`); learned: "Practice" (`drill-<id>`) with the
   next review time; always: "Teach it back" (`teach-<id>`).
 - The explanation, the example block, "Say it to a student", "Why it matters".
-- Myths (callouts), key terms, the Hawaiʻi note (callout) when present.
+- Myths (callouts), key terms, the Hawaiʻi note ("In Hawaiʻi" callout) and the Mānoa note ("At Mānoa" callout), each when present.
 - People (chips linking to person pages). Builds on / Leads to / Related, as concept rows or links.
 - Debates that touch it, courses that include it, pathways where it is used.
 - Sources, set as a reference list.
@@ -194,7 +194,7 @@ its concepts. Decade headers stick while scrolling.
 ### People (`people`) and Person (`person-<id>`)
 
 - List: alphabetical by family name, filter box, and a "Mānoa" filter for people who were on the Mānoa faculty.
-- Page: name, years, what they are known for, the Mānoa note as a callout when present, and their concepts as rows.
+- Page: name, years, what they are known for, the Mānoa note as an "At Mānoa" callout when present, and their concepts as rows.
 
 ---
 

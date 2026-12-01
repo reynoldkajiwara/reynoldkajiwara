@@ -71,7 +71,8 @@
         "difference-not-deficit",
         "genre-and-register"
       ],
-      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening. Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
+      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening.",
+      "manoa": "Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
       "confidence": "high"
     },
     {
@@ -216,7 +217,8 @@
         "language-socialization",
         "bics-calp"
       ],
-      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades. Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
+      "hawaii": "The same argument has been made about Pidgin-speaking children in Hawaiʻi for decades.",
+      "manoa": "Charlene Sato, a scholar of Pidgin and Creole studies at the University of Hawaiʻi at Mānoa, worked to change attitudes toward Pidgin through her publications and courtroom appearances.",
       "confidence": "high"
     },
     {
@@ -292,7 +294,8 @@
         "hawaii-creole-pidgin",
         "identity-investment"
       ],
-      "hawaii": "Pidgin in Hawaiʻi is a textbook case of covert prestige. It is often judged as less correct at school and work, yet speakers value it as a sign of being local, and switching into it signals closeness. Charlene Sato at the University of Hawaiʻi at Mānoa wrote about these attitudes.",
+      "hawaii": "Pidgin in Hawaiʻi is a textbook case of covert prestige. It is often judged as less correct at school and work, yet speakers value it as a sign of being local, and switching into it signals closeness.",
+      "manoa": "Charlene Sato at the University of Hawaiʻi at Mānoa wrote about attitudes toward Pidgin.",
       "confidence": "high"
     },
     {
@@ -356,6 +359,12 @@
           "year": 2001,
           "kind": "article",
           "url": "https://doi.org/10.1111/1467-9481.00163"
+        },
+        {
+          "cite": "Legislative Reference Bureau. (1948). Hawaii's English standard schools (Report No. 3). University of Hawaii.",
+          "year": 1948,
+          "kind": "report",
+          "url": "https://lrb.hawaii.gov/wp-content/uploads/1948_HawaiisEnglishStandardSchools.pdf"
         }
       ],
       "prereqs": [
@@ -367,6 +376,7 @@
         "accent-bias-linguistic-discrimination",
         "native-speakerism"
       ],
+      "hawaii": "From 1924 Hawaiʻi ran English Standard schools, open to children who passed an oral English test. A 1948 Legislative Reference Bureau report found the system fostered a type of segregation: children whose families spoke other languages, or English unlike mainland norms, had less chance to pass.",
       "confidence": "high"
     },
     {
@@ -599,6 +609,18 @@
           "year": 1992,
           "kind": "article",
           "url": "https://doi.org/10.1007/bf00973770"
+        },
+        {
+          "cite": "Talmy, S. (2010). Becoming \"local\" in ESL: Racism as resource in a Hawai‘i public high school. Journal of Language, Identity & Education, 9(1), 36–57.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/15348450903476840"
+        },
+        {
+          "cite": "U.S. Government Accountability Office. (2020). Compacts of Free Association: Populations in U.S. areas have grown, with varying reported effects (GAO-20-491).",
+          "year": 2020,
+          "kind": "report",
+          "url": "https://www.gao.gov/products/gao-20-491"
         }
       ],
       "prereqs": [
@@ -611,6 +633,7 @@
         "heritage-language-learners",
         "intersectionality-learner-identities"
       ],
+      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one Hawaiʻi high school, Steven Talmy found other ESL students casting Micronesian classmates as \"FOBs\" (fresh off the boat), a racialized out-group.",
       "confidence": "high"
     },
     {
@@ -837,7 +860,7 @@
         "language-attitudes-prestige",
         "descriptive-vs-prescriptive-grammar"
       ],
-      "hawaii": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "manoa": "Charlene Sato was an associate professor at the University of Hawaiʻi at Mānoa for 14 years. Known for her work in Pidgin and creole studies, she influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
       "confidence": "high"
     },
     {
@@ -916,7 +939,8 @@
         "language-maintenance-shift",
         "language-attitudes-prestige"
       ],
-      "hawaii": "Hawaiʻi Creole (Pidgin) is often described as a continuum, from 'heavy' Pidgin to local standard English. Charlene Sato, who taught at the University of Hawaiʻi at Mānoa, studied Pidgin and Creole sociolinguistics, including whether Hawaiʻi Creole was decreolizing.",
+      "hawaii": "Hawaiʻi Creole (Pidgin) is often described as a continuum, from 'heavy' Pidgin to local standard English.",
+      "manoa": "Charlene Sato, who taught at the University of Hawaiʻi at Mānoa, studied Pidgin and Creole sociolinguistics, including whether Hawaiʻi Creole was decreolizing.",
       "confidence": "high"
     },
     {
@@ -988,7 +1012,7 @@
         "linguistic-human-rights",
         "creole-continuum"
       ],
-      "hawaii": "Charlene Sato taught at the University of Hawaiʻi at Mānoa for 14 years and influenced language policy and attitudes in Hawaiʻi through her publications and courtroom appearances. The Sato Center, directed by Christina Higgins, carries that work forward.",
+      "manoa": "Charlene Sato taught at the University of Hawaiʻi at Mānoa for 14 years and influenced language policy and attitudes in Hawaiʻi through her publications and courtroom appearances. The Sato Center, directed by Christina Higgins, carries that work forward.",
       "confidence": "high"
     },
     {
@@ -1299,6 +1323,12 @@
           "year": 2003,
           "kind": "book",
           "url": "https://doi.org/10.21832/9781853596247"
+        },
+        {
+          "cite": "Wong, L. (1999). Authenticity and the revitalization of Hawaiian. Anthropology & Education Quarterly, 30(1), 94–115.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1525/aeq.1999.30.1.94"
         }
       ],
       "prereqs": [
@@ -1311,7 +1341,8 @@
         "raciolinguistics",
         "english-as-lingua-franca"
       ],
-      "hawaii": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
+      "hawaii": "Hawaiian revitalization recasts the native-speaker question. Laiana Wong wrote in 1999 that few expert speakers of Hawaiian remained, and that rival views on reviving it each claimed authenticity through a link to traditional forms. The question becomes who speaks with authority, not only who was born into the language.",
+      "manoa": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
       "confidence": "high"
     },
     {
@@ -1588,6 +1619,12 @@
           "cite": "May, S. (2012). Language and minority rights: Ethnicity, nationalism and the politics of language (2nd ed.). Routledge.",
           "year": 2012,
           "kind": "book"
+        },
+        {
+          "cite": "Bamrungruan, A., Sentell, T. L., & Nakata, M. N. (2020). ‘O ka ‘Olelo Ke Ola (Language is life): Language access and the Office of Language Access (OLA). Hawai‘i Journal of Health & Social Welfare, 79(5), 168–170.",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7226315/"
         }
       ],
       "prereqs": [
@@ -1599,6 +1636,7 @@
         "indigenous-language-rights-policy",
         "additive-subtractive-bilingualism"
       ],
+      "hawaii": "Hawaiʻi's 2006 language access law, Chapter 321C of the Hawaiʻi Revised Statutes, requires state agencies and covered entities to provide free oral and written language services to people with limited English. Languages often needed include Ilocano, Chuukese and Marshallese. It was the first comprehensive state law of its kind.",
       "confidence": "high"
     },
     {
@@ -1672,7 +1710,7 @@
         "raciolinguistics",
         "research-paradigms"
       ],
-      "hawaii": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
+      "manoa": "Charlene Sato, an associate professor at the University of Hawaiʻi at Mānoa for 14 years, was a social activist as well as a scholar. She influenced language policy and language attitudes in Hawaiʻi through her publications and courtroom appearances.",
       "confidence": "high"
     },
     {
@@ -1812,6 +1850,12 @@
           "cite": "Shohamy, E., & Gorter, D. (Eds.). (2009). Linguistic landscape: Expanding the scenery. Routledge.",
           "year": 2009,
           "kind": "book"
+        },
+        {
+          "cite": "Townsend, C. K. M. (2014). Impacts of Hawaiian language loss and promotion via the linguistic landscape [Doctoral dissertation, University of Hawaiʻi at Mānoa]. ScholarSpace.",
+          "year": 2014,
+          "kind": "report",
+          "url": "https://scholarspace.manoa.hawaii.edu/items/97761cef-ffb0-4d2a-b438-bc8556694c59"
         }
       ],
       "prereqs": [
@@ -1822,6 +1866,7 @@
         "language-attitudes-prestige",
         "language-commodification"
       ],
+      "hawaii": "In a 2014 survey of 260 randomly chosen adult residents of Hawaiʻi, Claire Townsend found that residents, whatever their ethnicity, held positive attitudes toward Hawaiian and supported a bilingual linguistic landscape: signs in Hawaiian and English. Native Hawaiian focus groups believed such signs would raise Hawaiian's status.",
       "confidence": "high"
     },
     {
