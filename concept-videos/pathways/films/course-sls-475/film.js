@@ -56,7 +56,7 @@ const CAP = {
   s1: [[3, 2, 2, 2, 2, 2, 2], { 4: ACC.T, 6: ACC.T, 7: ACC.B, 13: ACC.P }],
   s2: [[3, 3, 3, 2, 3, 3, 3, 4], { 3: ACC.B, 5: ACC.R, 13: ACC.T }],
   s3: [[3, 2, 4, 3, 2, 2, 3, 3], { 6: ACC.B, 10: ACC.T, 12: ACC.R, 14: ACC.P, 19: ACC.R }],
-  s4: [[1, 3, 3, 2, 3, 3, 3, 4, 3], { 6: ACC.T, 7: ACC.T, 14: ACC.B, 20: ACC.R, 24: ACC.P }],
+  s4: [[1, 3, 3, 3, 3, 3, 3, 3, 3], { 9: ACC.T, 10: ACC.T, 16: ACC.B, 20: ACC.R, 24: ACC.P }],
   s5: [[3, 3, 3, 3, 3, 3, 3, 3, 3], { 3: ACC.R, 7: ACC.B, 20: ACC.T, 23: ACC.P, 25: ACC.T }],
 };
 const CHUNKS = buildChunks(LINES, WORDS, VO, CAP);
@@ -232,10 +232,11 @@ function archScene(t) {
   for (let i = 0; i < 2; i++) cloud(-600 + ((i * 900 + t * 30) % 1800), -1380 - i * 80, .6, 930 + i * 3);
   layer(g(), cam, W, FY, 1);
   band(-4000, -160, 8000, 2400, C.earth, .45);
-  const R = 260, CY = -620, alone = wt('s4', 9), help = wt('s4', 6), gap = wt('s4', 14), wd = wt('s4', 19), over = wt('s4', 22);
+  const R = 260, CY = -620, alone = wt('s4', 12), help = wt('s4', 9), gap = wt('s4', 16), wd = wt('s4', 19), over = wt('s4', 23);
   // piers: built alone, up to a dashed line
-  const pierN = Math.floor(clamp(seg(t, span('arch')[0] + .4, alone)) * 8 + .001);
-  for (let r = 0; r < 8; r++) if (r < pierN) for (const px of [-R - 40, R + 40]) brick(px, -190 - r * 54, 96, 46, 900 + r * 2 + (px > 0), 0, 1);
+  // each course drops into place, so the longer opening of s4 never holds still
+  const p0 = span('arch')[0] + .4;
+  for (let r = 0; r < 8; r++) { const tl = p0 + (alone - p0) * r / 8, u = seg(t, tl - .6, tl); if (t > tl - .6) for (const px of [-R - 40, R + 40]) brick(px, -190 - r * 54 - (1 - u * u) * 520, 96, 46, 900 + r * 2 + (px > 0), 0, 1); }
   const dl = seg(t, alone - .5, alone); if (dl > 0) { g().save(); g().globalAlpha = dl; g().strokeStyle = ACC.R; g().lineWidth = 5; g().setLineDash([14, 10]); g().beginPath(); g().moveTo(-R - 120, CY + 30); g().lineTo(R + 120, CY + 30); g().stroke(); g().setLineDash([]); g().restore(); }
   // the centering: a wooden half-round on props, set to fit the gap
   const cen = SPR.card(t, help - .3), outs = [0, 1, 2].map(i => seg(t, wd - .2 + i * .45, wd + .25 + i * .45));
@@ -243,7 +244,7 @@ function archScene(t) {
     if (outs[2] < 1) { g().save(); g().translate(outs[2] * 700, outs[2] * 120); const p = new Path2D(); p.moveTo(-R + 10, CY); p.arc(0, CY, R - 10, Math.PI, 0); p.closePath(); P.cutPath(p, C.woodL, .6, .2); g().strokeStyle = C.woodD; g().lineWidth = 5; for (let i = 1; i < 5; i++) { const a = Math.PI + i * Math.PI / 5; g().beginPath(); g().moveTo(0, CY); g().lineTo(Math.cos(a) * (R - 14), CY + Math.sin(a) * (R - 14)); g().stroke(); } g().restore(); }
     for (const [i, px] of [[0, -R + 40], [1, R - 40]]) if (outs[i] < 1) cut(px - 12 + (i ? 1 : -1) * outs[i] * 600, CY + outs[i] * 80, 24, -160 - CY, 4, C.woodD, 960 + i, .4);
     g().restore(); }
-  // tuned to that gap: a bracket across the opening
+  // fits that gap: a bracket across the opening
   const br = seg(t, gap - .3, gap + .1) * (1 - seg(t, wd - .6, wd - .2)); if (br > 0) { g().save(); g().globalAlpha = br; g().strokeStyle = ACC.B; g().lineWidth = 6; g().beginPath(); g().moveTo(-R, CY + 90); g().lineTo(-R, CY + 120); g().lineTo(R, CY + 120); g().lineTo(R, CY + 90); g().stroke(); g().restore(); }
   // the arch stones: laid from both sides with help, the last ones laid by the colleague once the centering is gone
   const nV = 9; for (let i = 0; i < nV; i++) { const side = i < 4 ? i : (i > 4 ? nV - 1 - i : 4), tl = i === 4 ? over : help + .4 + side * .45;
@@ -251,7 +252,7 @@ function archScene(t) {
   check(0, CY - R - 150, Math.min(1, SPR.card(t, over + .5)) * 1.2);
   // the helper (student) sets the centering, passes stones, then takes the centering away; the learner (colleague) builds
   person('colleague', { x: -420, y: 30, s: .86, turn: .3, gaze: t < wd ? [.6, -.6] : [.5, -.9], expr: states(t, [[0, 'neutral'], [alone, 'unsure'], [help + .6, 'curious'], [over + .2, 'pleased']]),
-    armL: states(t, [[0, 'rest'], [help + .3, 'raise'], [wt('s4', 13), 'rest'], [over - .4, 'raise'], [VEND('s4') + .2, 'rest']]), armR: 'rest' }, t);
+    armL: states(t, [[0, 'rest'], [help + .3, 'raise'], [wt('s4', 16), 'rest'], [over - .4, 'raise'], [VEND('s4') + .2, 'rest']]), armR: 'rest' }, t);
   person('student', { x: 425, y: 30, s: .86, turn: -.3, gaze: [-.6, -.6], expr: states(t, [[0, 'curious'], [help, 'pleased'], [wd, 'neutral'], [over + .3, 'pleased']]),
     armL: states(t, [[0, 'rest'], [help - .4, 'present'], [help + .7, 'rest'], [wd - .3, 'open'], [wd + 1.3, 'rest']]), armR: 'rest' }, t);
   layer(g(), cam, W, FY, 1.3);
@@ -370,8 +371,8 @@ EV.push({ t: wt('s2', 13) - .2, type: 'flap', pan: 0 }); for (let i = 0; i < 4; 
 EV.push({ t: TR[1].t0, type: 'flip', pan: 0 });
 EV.push({ t: wt('s3', 6) - .3, type: 'land', pan: .3 }); for (let i = 0; i < 14; i++) { const a = [[wt('s3', 10), wt('s3', 12) + .8, 7], [wt('s3', 13) - .1, wt('s3', 16) + .6, 4], [wt('s3', 18) - .1, wt('s3', 21) + .6, 3]]; let k = i; for (const [t0, t1, n] of a) { if (k < n) { EV.push({ t: t0 + (k + 1) / n * (t1 - t0), type: 'pencil', d: .12, pan: .3 }); break; } k -= n; } }
 EV.push({ t: TR[2].t0, type: 'split', pan: 0 });
-EV.push({ t: wt('s4', 6) - .3, type: 'drop', pan: 0 }); for (let i = 0; i < 8; i++) { const side = i < 4 ? i : 7 - i; EV.push({ t: wt('s4', 6) + .4 + side * .45 + (i >= 4 ? .02 : 0), type: 'tick', pan: i < 4 ? -.3 : .3 }); }
-for (let i = 0; i < 3; i++) EV.push({ t: wt('s4', 19) - .2 + i * .45, type: 'toss', pan: .4 }); EV.push({ t: wt('s4', 22), type: 'land', pan: 0 }, { t: wt('s4', 22) + .5, type: 'ding', pan: 0 });
+EV.push({ t: wt('s4', 9) - .3, type: 'drop', pan: 0 }); for (let i = 0; i < 8; i++) { const side = i < 4 ? i : 7 - i; EV.push({ t: wt('s4', 9) + .4 + side * .45 + (i >= 4 ? .02 : 0), type: 'tick', pan: i < 4 ? -.3 : .3 }); }
+for (let i = 0; i < 3; i++) EV.push({ t: wt('s4', 19) - .2 + i * .45, type: 'toss', pan: .4 }); EV.push({ t: wt('s4', 23), type: 'land', pan: 0 }, { t: wt('s4', 23) + .5, type: 'ding', pan: 0 });
 EV.push({ t: TR[3].t0, type: 'wipe', d: .8, pan: 0 });
 EV.push({ t: wt('s5', 12) - .2, type: 'toss', pan: -.3 }, { t: wt('s5', 14) + .2, type: 'land', pan: -.3 });
 for (let i = 0; i < 3; i++) EV.push({ t: wt('s5', 19) - .2 + i * .2, type: 'pop', pan: -.3 + i * .3 }); EV.push({ t: wt('s5', 20) - .1, type: 'pop', pan: 0 }, { t: wt('s5', 24) - .3, type: 'grow', d: .8, pan: 0 }, { t: wt('s5', 26) + .1, type: 'ding', pan: .2 });

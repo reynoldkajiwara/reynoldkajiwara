@@ -401,6 +401,7 @@ re-rendered by `build.sh`. No changes to `kit/`, `engine/` or any other film.
 | Film | Change | Length | Size | Notes |
 |---|---|---|---|---|
 | course-sls-302 | s4 now opens "And one theory you would explore holds that", so skill acquisition is voiced as a theory's claim (the concept's gist now attributes it too); every `wt('s4', i)` moved by six words and the s4 caption chunks were re-split | 43.4 s (was 41.2) | 7.77 MB | -14.1 LUFS; voice 11.4 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches; poster unchanged |
+| course-sls-302 (second fix) | s3 now reads "Another, the Interaction Hypothesis, proposes that conversation drives learning: when understanding breaks down, ...", so the interaction idea is voiced as a hypothesis's claim ("proposes that", so it does not repeat s4's "holds that"); only s3 re-voiced (af_bella, 1.08; 8.81 s to 11.60 s); every `wt('s3', i)` moved by five words, the s3 caption chunks re-split; the learner now skates up to the stand and the vendor waves while the hypothesis is named (the longer opening was a freezedetect hit) | 46.2 s (was 43.4) | 7.75 MB | -14.1 LUFS; voice 11.3 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches; s1, s2, s4 clips and poster byte-identical (`poster.json` moved to 28.54 s, the same moment); films.json `seconds` 43 to 46 |
 | teach-abroad-programs | t6 ("EPIK's eligibility page names ... as exempt from its TEFL certificate rule") replaced by "Some programs waive a teaching certificate for majors like this one. Check this year's rules."; the card now reads "Eligibility" with no program named, and its stamp says CHECK; one camera key moved so the stamp shows clear of the caption | 46.0 s (was 48.1) | 7.79 MB | -14.1 LUFS; voice 13.6 dB over music; freezedetect: only the end title's last moments, as before; speech check 0 mismatches; `qa.mjs` cannot run on this film (it predates `window.QA`); poster unchanged |
 
 # Captions carry the course films' end-title note (December 2026)
@@ -445,3 +446,33 @@ Speech stays abstract marks; no Pidgin was added. Narration, captions, music and
 | course-sls-430 | the two neighbours at the library stop (grey-haired man, plum cardigan; woman with a brown bob, orange sweater) talk while the student records (19.7-21.5 s), and each of the four Pidgin data cards comes out of its speaker's own bubble on its way to the board (25.2-26.9 s) | 41.9 s (unchanged) | 7.83 MB | -14.1 LUFS; voice 14.2 dB over music; qa 0/0/0; freezedetect none; srt, vtt, cues and poster byte-identical |
 
 Copied to `sls-field-guide/media/films/`: the three mp4s and the 130 and immigrant-services posters. `content/films.json` unchanged.
+
+# hawaiian-immersion: why and who, and a climb instead of a gate (December 2026)
+
+A sociolinguistics-focused review of this film found three problems; the three that need no outside people were fixed. Details and
+sources: `films/hawaiian-immersion/FACTS.md`, "Revision, December 2026". No changes to `kit/`, `engine/` or any other film.
+
+- New line h1b after the hook, in a new history scene: "An 1896 law banned teaching in Hawaiian. From 1984, Hawaiian families and
+  educators brought it back." (concept `hawaiian-language-revitalization`). An old schoolhouse's door shuts and gets a wordless
+  notice; the camera pans to a new school signed "Pūnana Leo", where an elder, a parent with a child and an educator (full
+  characters, three cast entries added from this film's `film.js`) open the door and talk comes out. The years are voiced from
+  hyphenated words ("eighteen-ninety-six") so the voiced and shown texts have the same word count; written as digits
+  ("1896") Kokoro said "one thousand eight hundred ninety-six".
+- Cut to stay under 50 s: the spoken title h2 and its title scene (the title stays on the end card and poster), and ", at UH Manoa
+  and UH Hilo" from h6 (the names stay on the program cards, so no Hawaiian place name is voiced any more).
+- The gate at "high proficiency in Hawaiian" is now a staircase of page-stacked steps up to a school; the student climbs, the next
+  steps rise as she needs them, a teacher reaches out from the top and a colleague at the foot talks her up; h5 unchanged. Its
+  school and license card carry no words.
+- "ʻŌlelo Hawaiʻi" (from the removed title scene) now heads the teacher's own materials in the materials scene.
+- Re-voicing by hand: `core/tts/tts.py` voices every line in the file it is given and rewrites `dur.json`, and `asr_check.py`
+  rewrites `words.json`, so the two lines were voiced in a scratch folder and only their clips and entries merged into `vo/`
+  (h1, h3, h4, h5, h7, h8 byte-identical; `h2.wav` deleted). `build.sh` then found every clip present and voiced nothing.
+- `qa.mjs`: 0 overlaps, 0 double captions; label echoes 268 before, 135 after, all from the film's original word tags (it predates
+  the echo rule); none from the new or changed labels.
+- Result: 49.53 s (was 47.6), 7.78 MB (was 7.76), -14.1 LUFS (unchanged), voice 11.6 dB over music (was 11.7; `MUSIC_GAIN`
+  unchanged), `moov` before `mdat`; freezedetect `n=0.003:d=0.5`: no still stretch; speech check 0 mismatches on a copy of all
+  eight clips (word timings identical to `vo/words.json`). One full render by `build.sh`. Poster moved from 30.8 s to 13.2 s (the
+  family opening the Pūnana Leo door, all below the title panel) and redone without a re-render; stills now 3.8, 13.2, 27.5 s.
+  Copied mp4, vtt, srt and jpg to `sls-field-guide/media/films/`; `content/films.json` "seconds" 48 -> 50 (nothing else there).
+
+- course-sls-475 (December 2026, accuracy fix): s4 was "Another: learners can do more with skilled help than alone, and good help is tuned to that gap, then gradually withdrawn as they take over" (unattributed); it is now "Another, from sociocultural theory: learners can do more with skilled help than alone, and good help fits that gap, then fades as they take over", following the `zpd-scaffolding` gist without naming scholars ("holds that" was cut: with it the film ran to about 50.1-50.4 s). Only s4 re-voiced (af_bella, speed 1.08; 8.9 s, was 7.7); s1, s2, s3, s5 byte-identical; speech check 0 mismatches. `film.js`: s4 word references and caption chunks moved to the new words, and the arch scene's pier courses now drop into place over 0.6 s (the first render held still for 1.3 s during the longer opening). Two full renders. 49.57 s (was 48.4), 7.79 MB, -14.0 LUFS, voice 15.1 dB over music, `moov` before `mdat`; qa 0/0/0; freezedetect none; srt/vtt regenerated (closing-line cue kept); poster byte-identical (9.3 s, before s4). `content/films.json` seconds 48 to 49; mp4, vtt, srt copied to `sls-field-guide/media/films/`.
