@@ -6,6 +6,8 @@
 // Scene changes: a worksheet grows to fill the frame, a scissor-cut iris, a slide up, a torn wipe, a whip, a dealt sheet, a page turn.
 // Revision (December 2026): a history beat (why Hawaiian left the schools in 1896, and who brought it back from 1984) replaces the
 // spoken title; the gate for "high proficiency" is now a staircase the student climbs with help; h6 no longer voices the place names.
+// Later in December 2026, h5 says "the real climb" instead of "the real gate", to match the stairs (same 16 words, so the word
+// indices below are unchanged; only h5's clip and timings are new).
 import { clamp, lerp, seg, eio, eo, h1, keys, states, onTwos } from './kit/util.js';
 import { camAt, handheld, layer, makeCanvas, whip, tornWipe, pageTurn, fillWith } from './kit/camera.js';
 import { buildChunks, drawCaptions } from './kit/captions.js';
@@ -61,7 +63,7 @@ const CAP = {
   h1b: [[4, 3, 3, 3, 3], { 1: ACC.R, 3: ACC.R, 6: ACC.T, 8: ACC.P, 10: ACC.T, 12: ACC.T, 15: ACC.P }],
   h3: [[4, 3, 3, 3], { 3: ACC.R, 7: ACC.T, 10: ACC.P, 12: ACC.P }],
   h4: [[3, 3, 3, 3], { 5: ACC.R, 7: ACC.T, 8: ACC.T, 10: ACC.P, 11: ACC.P }],
-  h5: [[4, 4, 4, 4], { 1: ACC.R, 3: ACC.T, 6: ACC.R, 7: ACC.R, 14: ACC.P, 15: ACC.P }],
+  h5: [[4, 4, 4, 4], { 1: ACC.R, 3: ACC.T, 6: ACC.R, 7: ACC.R, 14: ACC.P, 15: ACC.P }],   // "High proficiency in Hawaiian | is the real climb, | and public schools also | need a teaching license."
   h6: [[3, 4], { 1: ACC.P, 4: ACC.R, 5: ACC.T, 6: ACC.T }],
   h7: [[2, 3, 4, 4, 2, 3], { 1: ACC.R, 6: ACC.R, 13: ACC.T, 14: ACC.T }],
   h8: [[2, 4, 3, 3], { 3: ACC.T, 5: ACC.R, 7: ACC.R, 10: ACC.P }],
@@ -219,7 +221,8 @@ function dailyScene(t) {
 // ───────── 5. high proficiency in Hawaiian, drawn as a staircase the student is climbing (built step by step, with a teacher
 // above and a colleague below helping), up to a school; a public school post also needs a license (a wordless card)
 const STEP = k => ({ x0: -300 + 100 * k, top: -80 * (k + 1) });
-function climbCam(t) { return lift(handheld(camAt(t, [[TR[3].t0, -70, -300, .98], [VO.h5 + .8, -40, -290, .93], [TR[4].t0 + .2, -10, -300, .95]]), t, .7)); }
+// one long move (a middle key at VO.h5 + .8 let the camera rest, and with h5 re-voiced that made a 0.5 s still stretch)
+function climbCam(t) { return lift(handheld(camAt(t, [[TR[3].t0, -70, -300, .98], [TR[4].t0 + .2, -10, -295, .93]]), t, .7)); }
 function climbScene(t) {
   const cam = climbCam(t);
   P.ground(cam, '#DDE9EF', .7); layer(g(), cam, W, FY, 1); wall('#DDE9EF', '#BCA98A');
