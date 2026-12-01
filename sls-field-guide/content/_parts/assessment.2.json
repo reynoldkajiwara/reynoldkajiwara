@@ -580,15 +580,15 @@
       "type": "mcq",
       "difficulty": 3,
       "scenario": true,
-      "prompt": "A national university entrance exam adds a speaking section. Within a year, tutoring companies sell speaking courses, publishers print new preparation books, and families spend more on test preparation. Which term best names these effects beyond the classroom?",
+      "prompt": "Two years after a national English exam is launched, large employers start using its scores to decide whom to hire, and the immigration office starts accepting it for visa applications. Which term names these effects of the test?",
       "choices": [
-        "Reliability",
         "Washback",
+        "Teaching to the test",
         "Impact",
         "Practicality"
       ],
       "answer": 2,
-      "why": "Washback is a test's effect on teaching and learning. Impact is the wider term for its effects beyond the classroom: on publishers, tutoring and what families spend. The two are easy to blur because impact includes washback, but these effects reach well past any lesson."
+      "why": "Nothing in the case touches teaching or learning, so it is not washback, and teaching to the test is one form of negative washback. Effects on institutions and society beyond the classroom, such as hiring and immigration, are what impact names. Practicality is about the resources a test needs, not its effects."
     },
     {
       "id": "test-fairness-and-bias--1",

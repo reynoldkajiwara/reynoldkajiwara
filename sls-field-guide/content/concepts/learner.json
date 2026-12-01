@@ -3514,7 +3514,7 @@
       "scenario": true,
       "prompt": "A fluent Asian American student keeps being answered in English when she speaks German in Berlin. Which explanation best fits the research in this area?",
       "choices": [
-        "Assumptions about race shape whether she is heard as a legitimate speaker",
+        "Assumptions about race shape whether she is seen as a legitimate speaker",
         "Her German accent is still too strong for local listeners to understand",
         "Her willingness to communicate is low, so locals switch to English for her",
         "Her pragmatics are off, so listeners switch to be polite"
@@ -3568,10 +3568,10 @@
       "scenario": true,
       "prompt": "Two students in the same Tokyo program have similar grammar scores on return, but one speaks far more smoothly. What most likely explains the difference?",
       "choices": [
-        "The fluent student made local friends and used Japanese daily",
-        "The fluent student was simply born with higher language aptitude",
+        "The fluent student built a local social network and used Japanese daily",
+        "The fluent student was simply born with much higher language aptitude",
         "The fluent student studied many more grammar rules before leaving",
-        "The fluent student took more hours of Japanese classes"
+        "The fluent student took many more hours of Japanese classes"
       ],
       "answer": 0,
       "why": "Same program, similar grammar: the difference points to interaction outside class, which drives fluency gains abroad. Aptitude, extra grammar study before leaving and more class hours are tempting, but none of them explains a gap that shows up only in fluency."

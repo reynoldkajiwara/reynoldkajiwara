@@ -2907,7 +2907,7 @@
       "type": "mcq",
       "difficulty": 3,
       "scenario": true,
-      "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which concern does this illustrate?",
+      "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which issue does this illustrate?",
       "choices": [
         "The short early lag in English reading scores in these programs",
         "The subtractive bilingualism found in English-only programs",
@@ -3056,10 +3056,10 @@
         "A federal rule that every school district must offer bilingual education",
         "The Lau requirement that English learners get meaningful access to instruction",
         "The Seal of Biliteracy rule that students be tested in two languages",
-        "Proposition 227's requirement of one year of structured English immersion first"
+        "Proposition 227's requirement that English learners be taught in their home language"
       ],
       "answer": 1,
-      "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 was a California law that has since been largely repealed."
+      "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 did the opposite, largely replacing bilingual programs with structured English immersion."
     },
     {
       "id": "us-bilingual-education-policy--4",
@@ -3876,7 +3876,7 @@
       "prompt": "A tribal school board wants to teach science and math in its own language and asks what the Native American Languages Act of 1990 offers them. Which answer is most accurate?",
       "choices": [
         "It requires every state to fund Native-language immersion schools",
-        "It sets federal policy supporting Native languages, including in teaching",
+        "It sets federal policy supporting Native languages, including as a medium of instruction",
         "It makes English the only permitted language of instruction in all public schools",
         "It applies only to adult classes and not to children's schooling"
       ],

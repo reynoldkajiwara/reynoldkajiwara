@@ -349,7 +349,7 @@
       "type": "mcq",
       "difficulty": 3,
       "scenario": true,
-      "prompt": "A student understood a short story easily when she heard it. Writing it down from memory, alone, she stops at a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
+      "prompt": "A student hears a short story and understands every line. That evening she writes it out from memory on her own: no one reads it, answers her or corrects her. Mid-sentence she finds she does not know a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
       "choices": [
         "The Interaction Hypothesis",
         "The Output Hypothesis",
@@ -357,7 +357,7 @@
         "The Affective Filter Hypothesis"
       ],
       "answer": 1,
-      "why": "Producing the sentence showed her a gap that understanding it never did: Swain's point about output. The Interaction Hypothesis is about repairing breakdowns in conversation with a partner, and she is working alone. The Input Hypothesis credits understanding, and the affective filter is about anxiety blocking input.",
+      "why": "Producing the sentence showed her a gap that understanding never did: Swain's point about output. The Interaction Hypothesis credits repairing breakdowns in conversation, with feedback from a partner; here there is no conversation and no feedback. The Input Hypothesis credits understanding, which she already had, and the affective filter is about anxiety blocking input.",
       "contrasts": [
         "interaction-hypothesis"
       ]
@@ -477,11 +477,11 @@
       "choices": [
         "Explicit knowledge",
         "Implicit knowledge",
-        "Procedural knowledge",
+        "Automatized knowledge",
         "Intake"
       ],
       "answer": 0,
-      "why": "Stating a rule when there is time is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Procedural knowledge is a rule turned into a skill through practice, which she does not yet have. Intake is input a learner has noticed."
+      "why": "Stating a rule when there is time to think is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Automatized knowledge has been sped up through practice until it works with little effort, which her slips in conversation show she lacks. Intake is the part of input a learner registers."
     },
     {
       "id": "instructed-sla-effectiveness--1",

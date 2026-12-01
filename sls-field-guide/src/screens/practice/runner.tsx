@@ -7,7 +7,7 @@ import { answer, current, drop, end, pruneMissing, session, skip } from '../../l
 import { state } from '../../lib/store';
 import { Button, Chip, ItemPlayer, Page, PageHeader, StrandMark, toast, useFocusBar } from '../../ui';
 import type { ItemResult } from '../../ui';
-import { plural } from './shared';
+import { andList, plural, revealConcepts } from './shared';
 import { summarize, SummaryView } from './summary';
 import type { Summary } from './summary';
 
@@ -94,12 +94,15 @@ export function SessionRunner() {
     );
   }
 
-  const concept = ix.conceptById[item.concept];
+  // A "which concept is this?" question names every concept it tells apart, not only its home one.
+  const shown = revealConcepts(ix, item);
+  const concept = shown[0];
+  const ids = shown.map((c) => c.id);
   const position = Math.min(s.done.length + 1, s.total);
-  const saved = concept ? later.includes(concept.id) : false;
+  const saved = ids.length > 0 && ids.every((id) => later.includes(id));
   const toggleLater = () => {
-    if (!concept) return;
-    setLater(saved ? later.filter((id) => id !== concept.id) : [...later, concept.id]);
+    if (!ids.length) return;
+    setLater(saved ? later.filter((id) => !ids.includes(id)) : [...later, ...ids.filter((id) => !later.includes(id))]);
   };
 
   return (
@@ -115,12 +118,12 @@ export function SessionRunner() {
         {phase === 'reveal' && concept ? (
           <div class="sess-from">
             <p class="sess-from__name">
-              <span class="sess-from__label u-mono">From</span>
+              <span class="sess-from__label u-mono">{shown.length > 1 ? 'Compare' : 'From'}</span>
               <StrandMark strand={concept.strand} size="sm" decorative />
-              <span class="sess-from__title">{concept.title}</span>
+              <span class="sess-from__title">{andList(shown.map((c) => c.title))}</span>
             </p>
             <Chip icon={saved ? 'check' : 'book'} selected={saved} onClick={toggleLater}>
-              {saved ? 'Set aside to read after' : 'Read it after the session'}
+              {saved ? 'Set aside to read after' : shown.length > 1 ? 'Read them after the session' : 'Read it after the session'}
             </Chip>
           </div>
         ) : phase === 'answer' && s.queue.length > 1 ? (

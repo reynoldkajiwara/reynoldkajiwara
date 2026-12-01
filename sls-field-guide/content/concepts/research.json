@@ -3044,10 +3044,10 @@
       "id": "correlation-regression-models--3",
       "concept": "correlation-regression-models",
       "type": "tf",
-      "difficulty": 1,
-      "prompt": "A correlation of r = −.60 shows a stronger relationship than r = +.30.",
+      "difficulty": 2,
+      "prompt": "Adding predictors to a regression can control for measured variables, but not for a confounding variable that nobody measured.",
       "answer": true,
-      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero. The trap is reading the minus sign as weakness."
+      "why": "Regression estimates each predictor's effect while holding the other measured predictors constant. A factor that was never measured cannot be held constant, so it can still drive both variables. The myth is that regression settles questions of cause on its own; causal claims need experiments or strong designs."
     },
     {
       "id": "correlation-regression-models--4",

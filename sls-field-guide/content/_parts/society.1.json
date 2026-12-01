@@ -492,7 +492,7 @@
         "heritage-language-learners",
         "intersectionality-learner-identities"
       ],
-      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one Hawaiʻi high school, Steven Talmy found other ESL students casting Micronesian classmates as \"FOBs\" (fresh off the boat), a racialized out-group.",
+      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one high school there, Steven Talmy found other English learners using a demeaning label to cast Micronesian classmates as a racialized out-group.",
       "confidence": "high"
     },
     {
@@ -769,9 +769,9 @@
       "concept": "standard-language-ideology",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Linguists hold that non-standard dialects are as systematic and rule-governed as the standard variety.",
+      "prompt": "Linguists hold that non-standard dialects are not careless or illogical copies of the standard: they follow consistent rules of their own.",
       "answer": true,
-      "why": "The standard differs in having been written down and backed by institutions, which makes its rules more visible, not more regular. The myth is that the standard is the pure, logical form and other dialects are corruptions of it."
+      "why": "Standards win through history and power, not linguistic merit, and close study of dialects dismissed as careless, such as African American English and Pidgin, has found consistent grammar. The myth is that the standard is the pure, logical form and other dialects are corruptions of it."
     },
     {
       "id": "standard-language-ideology--5",

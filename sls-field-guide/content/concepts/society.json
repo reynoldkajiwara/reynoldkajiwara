@@ -639,7 +639,7 @@
         "heritage-language-learners",
         "intersectionality-learner-identities"
       ],
-      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one Hawaiʻi high school, Steven Talmy found other ESL students casting Micronesian classmates as \"FOBs\" (fresh off the boat), a racialized out-group.",
+      "hawaii": "Under the Compacts of Free Association, many people from the Marshall Islands and the Federated States of Micronesia live in Hawaiʻi, speaking Chuukese, Marshallese and other languages. At one high school there, Steven Talmy found other English learners using a demeaning label to cast Micronesian classmates as a racialized out-group.",
       "confidence": "high"
     },
     {
@@ -2343,7 +2343,7 @@
       "difficulty": 1,
       "prompt": "In Lambert's Montreal study, French-speaking listeners rated the English guises more favorably than the French guises on many traits.",
       "answer": true,
-      "why": "It is tempting to assume people always favor their own group. The finding showed how the wider society's status hierarchy shapes everyone's attitudes, including those of the group it ranks lower."
+      "why": "Lambert found that French-speaking listeners, like English-speaking ones, rated the same speaker more favorably on many traits when they heard the English guise. The trap is assuming people always favor their own group's variety."
     },
     {
       "id": "language-attitudes-prestige--5",
@@ -2420,9 +2420,9 @@
       "concept": "standard-language-ideology",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Linguists hold that non-standard dialects are as systematic and rule-governed as the standard variety.",
+      "prompt": "Linguists hold that non-standard dialects are not careless or illogical copies of the standard: they follow consistent rules of their own.",
       "answer": true,
-      "why": "The standard differs in having been written down and backed by institutions, which makes its rules more visible, not more regular. The myth is that the standard is the pure, logical form and other dialects are corruptions of it."
+      "why": "Standards win through history and power, not linguistic merit, and close study of dialects dismissed as careless, such as African American English and Pidgin, has found consistent grammar. The myth is that the standard is the pure, logical form and other dialects are corruptions of it."
     },
     {
       "id": "standard-language-ideology--5",
@@ -3630,10 +3630,10 @@
       "id": "linguistic-landscape--3",
       "concept": "linguistic-landscape",
       "type": "tf",
-      "difficulty": 1,
-      "prompt": "A street-name sign put up by a city government is an example of a top-down sign.",
+      "difficulty": 2,
+      "prompt": "Whether a sign counts as top-down or bottom-up depends on who put it up, not on which language is printed first or largest.",
       "answer": true,
-      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups. Because street signs feel like part of everyday neighborhood life, it is easy to file them as bottom-up."
+      "why": "Top-down signs are placed by governments and official bodies, bottom-up signs by businesses, residents and community groups. Which language comes first or largest is a separate feature that researchers code. The trap is reading 'top-down' as a description of the sign's layout."
     },
     {
       "id": "linguistic-landscape--4",

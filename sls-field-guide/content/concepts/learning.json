@@ -1092,7 +1092,7 @@
       ],
       "tier": "extended",
       "order": 15,
-      "gist": "Learners take shortcuts to get meaning from input and skip grammar along the way; processing instruction redesigns input so the grammar has to be processed.",
+      "gist": "VanPatten's model holds that learners take shortcuts to get meaning from input and skip grammar along the way; processing instruction redesigns input so the grammar has to be processed.",
       "explain": [
         "Bill VanPatten asked what learners actually do with input in real time. Working memory is limited, so learners, especially early on, process input for meaning first and grammar later, if at all. His model states this as principles. By the Primacy of Content Words principle, learners grab nouns and verbs before endings. By the Lexical Preference principle, if a word already carries a meaning, they skip the grammar that repeats it.",
         "Another default is the First Noun Principle: learners tend to treat the first noun or pronoun in a sentence as the doer. In the Spanish \"La sigue el chico\" (the boy follows her), a learner may decide that she is following the boy. Each shortcut means some grammar never becomes intake, the part of input that learning can work on.",
@@ -1574,7 +1574,7 @@
       ],
       "tier": "extended",
       "order": 21,
-      "gist": "Learners can do more with skilled help than alone, and good help is tuned to that gap, then gradually withdrawn as they take over.",
+      "gist": "Vygotsky held that learners can do more with skilled help than alone; in Wood, Bruner and Ross's scaffolding, good help fits that gap, then fades as they take over.",
       "explain": [
         "Lev Vygotsky described the zone of proximal development (ZPD) as the distance between what a learner can do independently and what they can do with guidance from someone more capable. The zone shows abilities that are ripening rather than finished. For Vygotsky, teaching does the most good when it works inside that zone, a little ahead of where the learner already is.",
         "Scaffolding, a term from David Wood, Jerome Bruner and Gail Ross, names the help itself: a tutor keeps the learner interested, simplifies the task, marks what matters and keeps frustration in check. In second language research, Ali Aljaafreh and James Lantolf showed that useful feedback is graduated and contingent. The tutor starts with the most implicit hint, offers more explicit help only when the learner needs it, and then pulls back.",
@@ -1804,7 +1804,7 @@
       "title": "Language Socialization",
       "tier": "extended",
       "order": 24,
-      "gist": "Newcomers are socialized through language and into using language, so learning a language and becoming a competent member of a community happen together.",
+      "gist": "Ochs and Schieffelin argued that newcomers are socialized through language and into using language, so learning a language and becoming a competent member of a community happen together.",
       "explain": [
         "Language socialization began in linguistic anthropology with Elinor Ochs and Bambi Schieffelin. They studied how caregivers in different societies talk to and around children. Their claim has two parts. People are socialized through language, because talk is how values and roles are passed on. And they are socialized to use language, learning what to say, to whom, and when.",
         "Their comparisons showed that the familiar middle-class Western style, with simplified baby talk and adults treating babbles as conversation, is one cultural pattern among many. Communities differ in who speaks to children, how much they simplify and what counts as a competent speaker. In this view, learning grammar and learning to be a proper member of the group are a single process.",
@@ -2818,7 +2818,7 @@
       "type": "mcq",
       "difficulty": 3,
       "scenario": true,
-      "prompt": "A student understood a short story easily when she heard it. Writing it down from memory, alone, she stops at a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
+      "prompt": "A student hears a short story and understands every line. That evening she writes it out from memory on her own: no one reads it, answers her or corrects her. Mid-sentence she finds she does not know a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
       "choices": [
         "The Interaction Hypothesis",
         "The Output Hypothesis",
@@ -2826,7 +2826,7 @@
         "The Affective Filter Hypothesis"
       ],
       "answer": 1,
-      "why": "Producing the sentence showed her a gap that understanding it never did: Swain's point about output. The Interaction Hypothesis is about repairing breakdowns in conversation with a partner, and she is working alone. The Input Hypothesis credits understanding, and the affective filter is about anxiety blocking input.",
+      "why": "Producing the sentence showed her a gap that understanding never did: Swain's point about output. The Interaction Hypothesis credits repairing breakdowns in conversation, with feedback from a partner; here there is no conversation and no feedback. The Input Hypothesis credits understanding, which she already had, and the affective filter is about anxiety blocking input.",
       "contrasts": [
         "interaction-hypothesis"
       ]
@@ -2966,11 +2966,11 @@
       "choices": [
         "Explicit knowledge",
         "Implicit knowledge",
-        "Procedural knowledge",
+        "Automatized knowledge",
         "Intake"
       ],
       "answer": 0,
-      "why": "Stating a rule when there is time is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Procedural knowledge is a rule turned into a skill through practice, which she does not yet have. Intake is input a learner has noticed."
+      "why": "Stating a rule when there is time to think is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Automatized knowledge has been sped up through practice until it works with little effort, which her slips in conversation show she lacks. Intake is the part of input a learner registers."
     },
     {
       "id": "skill-acquisition-theory--1",
