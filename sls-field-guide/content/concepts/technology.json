@@ -2078,9 +2078,9 @@
       "concept": "call-history-phases",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In the three-phase account of CALL, drill-and-practice software disappeared once communicative CALL arrived.",
-      "answer": false,
-      "why": "The phases overlap. Drills never went away, and many vocabulary apps today are their descendants. The word 'phases' tempts people to imagine clean replacement."
+      "prompt": "In the three-phase account of CALL, the phases overlap, and drill-and-practice software never disappeared.",
+      "answer": true,
+      "why": "Drills never went away, and many vocabulary apps today are their descendants. The word 'phases' tempts people to imagine each phase cleanly replacing the one before."
     },
     {
       "id": "call-history-phases--5",
@@ -2119,7 +2119,7 @@
         "A tutor, because students are learning Spanish while they use it",
         "A tutor, because the teacher's comments appear inside the software",
         "A tool, because it supports the writing while a person judges the language",
-        "Neither, because only programs with built-in exercises count as CALL"
+        "Neither, because only programs with built-in exercises can count as CALL at all"
       ],
       "answer": 2,
       "why": "The teacher, not the software, judges the Spanish. That makes the software a tool. Learning while using a program does not make it a tutor, and comments typed by a person inside software are still human feedback."
@@ -2397,9 +2397,9 @@
       "concept": "cmc-modes",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Early studies comparing face-to-face class discussion with written online discussion found that the teacher and a few confident students dominated even more online.",
-      "answer": false,
-      "why": "They found the reverse: participation was more evenly spread online and teachers took a smaller share of the floor. It is easy to assume that technology amplifies the loudest voices, as it can on social media."
+      "prompt": "Early studies comparing face-to-face class discussion with written online discussion found participation more evenly spread online.",
+      "answer": true,
+      "why": "Quiet students wrote far more than they spoke, and teachers took a smaller share of the floor. It is easy to assume that technology amplifies the loudest voices, as it can on social media. Later work added that those studies were small."
     },
     {
       "id": "cmc-modes--5",
@@ -2485,9 +2485,9 @@
       "scenario": true,
       "prompt": "A department wants to add virtual reality headsets to its German course because students find them exciting. What advice best fits technology-mediated task-based teaching?",
       "choices": [
-        "Find out what learners will need to do in German, then judge whether VR serves those tasks",
+        "Find out what learners need to do in German, then judge whether VR serves those tasks",
         "Adopt the headsets, since motivation from new technology drives language learning",
-        "Avoid the headsets, since task-based teaching works only in face-to-face classrooms",
+        "Avoid the headsets, since task-based teaching can only work in face-to-face classrooms",
         "Adopt the headsets for grammar drills, since tutor-style practice suits new devices"
       ],
       "answer": 0,
@@ -2552,9 +2552,9 @@
       "concept": "online-blended-language-teaching",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In a flipped language class, practice moves to homework and class time is used mainly for lectures.",
-      "answer": false,
-      "why": "It is the reverse. Learners meet new material at home, through videos or readings, so class time can go to practice and interaction."
+      "prompt": "In a flipped language class, learners meet new material at home so that class time can go to practice and interaction.",
+      "answer": true,
+      "why": "Videos or readings carry the new input outside class, which frees class time for speaking, listening and negotiating meaning. The common mix-up is the reverse: lectures in class and practice as homework."
     },
     {
       "id": "online-blended-language-teaching--4",
@@ -2642,9 +2642,9 @@
       "concept": "corpus-basics",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If a word combination never appears in a large corpus, that proves the combination is ungrammatical.",
-      "answer": false,
-      "why": "A corpus shows what has occurred, not what is impossible. A perfectly good phrase may simply not have turned up, especially if it is rare or belongs to a register the corpus does not sample."
+      "prompt": "If a word combination never appears in a large corpus, that alone does not prove the combination is ungrammatical.",
+      "answer": true,
+      "why": "A corpus shows what has occurred, not what is impossible. A perfectly good phrase may simply not have turned up, especially if it is rare or belongs to a register the corpus does not sample. The trap is reading absence as proof."
     },
     {
       "id": "corpus-basics--5",
@@ -2735,7 +2735,7 @@
       "prompt": "A researcher notices that Japanese-speaking learners of English rarely use phrasal verbs and wonders whether this comes from their first language. Which design would test that best?",
       "choices": [
         "Count phrasal verbs in a large corpus of published English novels",
-        "Ask the Japanese-speaking learners to rate how hard phrasal verbs feel",
+        "Ask the Japanese-speaking learners to rate how difficult phrasal verbs feel to them",
         "Compare learners from several first languages writing the same kind of essay",
         "Collect more essays from Japanese-speaking learners at the same level"
       ],
@@ -2885,8 +2885,8 @@
       "prompt": "A student has reviewed 2,000 Korean words in a flashcard app for months and gets most cards right, but freezes when trying to use them in conversation. What is the best explanation?",
       "choices": [
         "The app's intervals are too long, so the words were never really learned",
-        "Cards build form-meaning links, but fluent use needs practice in real communication",
-        "Spaced repetition works only for languages that use the Roman alphabet",
+        "Cards build form-meaning links, but fluent use needs practice communicating",
+        "Spaced repetition works well only for languages that use the Roman alphabet",
         "Two thousand words is too few to hold any conversation in Korean"
       ],
       "answer": 1,
@@ -2923,7 +2923,7 @@
       "prompt": "You fail a card in a spaced repetition app that you had been reviewing about once a month. What does a typical system do next?",
       "choices": [
         "Deletes the card, since it has proven too hard to learn",
-        "Keeps the monthly interval, since one miss is just noise",
+        "Keeps the monthly interval, since one miss is probably just noise",
         "Brings the card back soon and rebuilds the interval from there",
         "Doubles the interval so you have more time to absorb it"
       ],
@@ -3562,9 +3562,9 @@
       "concept": "ai-detection-academic-integrity",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A detector that applies exactly the same rule to every essay cannot be biased against any group of writers.",
-      "answer": false,
-      "why": "The same rule can hit groups differently. A rule that flags predictable wording falls hardest on writers with a narrower range of words, and those are disproportionately second language writers."
+      "prompt": "A detector that applies exactly the same rule to every essay can still be biased against some groups of writers.",
+      "answer": true,
+      "why": "The same rule can hit groups differently. A rule that flags predictable wording falls hardest on writers with a narrower range of words, who are disproportionately second language writers. The myth is that identical treatment guarantees fairness."
     },
     {
       "id": "ai-detection-academic-integrity--4",
@@ -3677,9 +3677,9 @@
       "scenario": true,
       "prompt": "A tech company offers a tribal nation a free app that will put all its elders' recordings online for anyone to use. Based on revitalization scholarship, what should the community weigh first?",
       "choices": [
-        "Who owns and controls the recordings, and whether some knowledge should stay restricted",
+        "Who owns and controls the recordings, and whether some knowledge stays restricted",
         "Whether the app uses enough game features to keep young learners motivated",
-        "Whether the recordings can be machine-translated into English for wider reach",
+        "Whether the recordings can be machine-translated into English to reach more people",
         "Whether elders' speech meets a standard pronunciation for the language"
       ],
       "answer": 0,

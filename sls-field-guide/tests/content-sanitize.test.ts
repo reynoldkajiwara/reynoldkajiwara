@@ -245,6 +245,25 @@ describe('sanitizeContent: references', () => {
     expect(r.timeline[0].concepts).toEqual([]);
     expect(() => indexContent(run(c).content)).not.toThrow();
   });
+
+  it('keeps an item\'s contrasts to known concepts and drops the rest', () => {
+    const c = fresh();
+    const i = c.items.findIndex((x: any) => x.concept === c.concepts[1].id);
+    const j = c.items.findIndex((x: any) => x.concept === c.concepts[2].id);
+    const k = c.items.findIndex((x: any) => x.concept === c.concepts[3].id);
+    c.items[i].contrasts = [c.concepts[2].id, 'no-such', c.concepts[1].id, 7];
+    c.items[j].contrasts = ['no-such'];
+    c.items[k].contrasts = [c.concepts[0].id];
+    const r = run(c);
+    expect(r.dropped).toEqual([]);
+    const byId = (id: string) => r.content.items.find((x) => x.id === id)!;
+    // Unknown ids, its own concept and non-text entries go; known ones stay.
+    expect(byId(c.items[i].id).contrasts).toEqual([c.concepts[2].id]);
+    // Nothing left: the item becomes an ordinary one.
+    expect('contrasts' in byId(c.items[j].id)).toBe(false);
+    // A valid list is passed through untouched.
+    expect(byId(c.items[k].id)).toBe(c.items[k]);
+  });
 });
 
 describe('sanitizeContent: hostile input', () => {

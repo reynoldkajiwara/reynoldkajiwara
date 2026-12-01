@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { SESSION_KEY } from '../src/lib/brand';
-import { setContent } from '../src/lib/content';
+import { indexContent, setContent } from '../src/lib/content';
+import { dueItems } from '../src/lib/plan';
 import { dayNumber, isoDay } from '../src/lib/dates';
 import * as sess from '../src/lib/session';
 import * as store from '../src/lib/store';
-import type { UserState } from '../src/lib/types';
+import type { Content, Item, UserState } from '../src/lib/types';
 import { memoryStorage } from '../src/lib/util';
 import { DAY_MS, NOW, card, fixtureBundle, fixtureIndex, stateWith, withCards } from './helpers/fixture';
 
@@ -19,6 +20,11 @@ function load(s: UserState) {
 const conceptOf = (id: string) => ix.itemById[id].concept;
 const strandOf = (id: string) => ix.conceptById[conceptOf(id)].strand;
 const adjacent = (ids: string[], key: (id: string) => string) => ids.filter((id, i) => i > 0 && key(id) === key(ids[i - 1])).length;
+/** Neighbours from one strand that are not a look-alike pair placed together on purpose. */
+const unpairedStrandRepeats = (ids: string[], index = ix) =>
+  ids.filter((id, i) => i > 0 && strandOf(id) === strandOf(ids[i - 1]) && !sess.lookAlike(index, index.itemById[id], index.itemById[ids[i - 1]])).length;
+/** Three in a row from one strand: pairs must not chain. */
+const strandRuns = (ids: string[]) => ids.filter((id, i) => i > 1 && strandOf(id) === strandOf(ids[i - 1]) && strandOf(id) === strandOf(ids[i - 2])).length;
 const allDue = () => withCards(ix, stateWith(ix.concepts.map((c) => c.id)), ix.concepts.map((c) => c.id), { due: T - 2, last: T - 5 });
 
 beforeEach(() => {
@@ -43,7 +49,9 @@ describe('arrange', () => {
     const out = sess.arrange(ix, ids);
     expect([...out].sort()).toEqual([...ids].sort());
     expect(adjacent(out, conceptOf)).toBe(0);
-    expect(adjacent(out, strandOf)).toBe(0);
+    // A strand repeats only where two look-alike concepts are paired on purpose, and never three in a row.
+    expect(unpairedStrandRepeats(out)).toBe(0);
+    expect(strandRuns(out)).toBe(0);
   });
 
   it('separates a concept that makes up half the queue', () => {
@@ -66,6 +74,77 @@ describe('arrange', () => {
   it('drops unknown and repeated ids', () => {
     expect(sess.arrange(ix, ['validity--1', 'nope--1', 'validity--1'])).toEqual(['validity--1']);
     expect(sess.arrange(ix, [])).toEqual([]);
+  });
+});
+
+describe('arrange: look-alike concepts', () => {
+  // validity and reliability are related to each other; the other three concepts are related to neither, nor to each other.
+  const ids = [
+    'validity--1', 'input-hypothesis--1', 'hawaii-creole--1', 'task-based-language-teaching--1',
+    'input-hypothesis--2', 'hawaii-creole--2', 'task-based-language-teaching--2', 'reliability--1',
+  ];
+  const gap = (q: string[], a: string, b: string) => Math.abs(q.indexOf(a) - q.indexOf(b));
+  const bundle = (over: (b: Content) => Content) => indexContent(over(fixtureBundle()));
+  const noRelations = (b: Content): Content => ({ ...b, concepts: b.concepts.map((c) => ({ ...c, related: [] })) });
+
+  it('places items from two related concepts back to back', () => {
+    expect(sess.lookAlike(ix, ix.itemById['validity--1'], ix.itemById['reliability--1'])).toBe(true);
+    const out = sess.arrange(ix, ids);
+    expect(gap(out, 'validity--1', 'reliability--1')).toBe(1);
+    expect(adjacent(out, conceptOf)).toBe(0);
+  });
+
+  it('is what brings them together: without the relation they sit apart', () => {
+    const plain = bundle(noRelations);
+    expect(sess.lookAlike(plain, plain.itemById['validity--1'], plain.itemById['reliability--1'])).toBe(false);
+    expect(gap(sess.arrange(plain, ids), 'validity--1', 'reliability--1')).toBeGreaterThan(2);
+  });
+
+  it('changes only the order: the same items, the same length, the same result every time', () => {
+    const all = ix.items.map((i) => i.id);
+    const out = sess.arrange(ix, all);
+    expect(out).toHaveLength(all.length);
+    expect([...out].sort()).toEqual([...all].sort());
+    expect(sess.arrange(ix, all)).toEqual(out);
+    expect(adjacent(out, conceptOf)).toBe(0);
+    expect(strandRuns(out)).toBe(0);
+  });
+
+  it('pairs a contrast item with the concept it names, even with no relation between the concepts', () => {
+    const contrast: Item = {
+      id: 'input-hypothesis--9', concept: 'input-hypothesis', type: 'mcq', difficulty: 2, scenario: true,
+      prompt: 'Which concept is this?', choices: ['a', 'b', 'c', 'd'], answer: 0, why: 'Because.', contrasts: ['hawaii-creole'],
+    };
+    const withContrast = bundle((b) => ({ ...noRelations(b), items: [...b.items, contrast] }));
+    const q = ['input-hypothesis--9', 'validity--1', 'task-based-language-teaching--1', 'validity--2', 'task-based-language-teaching--2', 'hawaii-creole--1'];
+    const out = sess.arrange(withContrast, q);
+    expect(gap(out, 'input-hypothesis--9', 'hawaii-creole--1')).toBe(1);
+    expect([...out].sort()).toEqual([...q].sort());
+    // Without the contrast the same queue keeps them apart.
+    const plain = bundle((b) => ({ ...noRelations(b), items: [...b.items, { ...contrast, contrasts: undefined }] }));
+    expect(gap(sess.arrange(plain, q), 'input-hypothesis--9', 'hawaii-creole--1')).toBeGreaterThan(2);
+  });
+});
+
+describe('contrast items wait for both concepts', () => {
+  const contrast: Item = {
+    id: 'validity--9', concept: 'validity', type: 'mcq', difficulty: 3, scenario: true,
+    prompt: 'Which concept is this?', choices: ['Validity', 'Reliability', 'Washback', 'Practicality'], answer: 0, why: 'Because.', contrasts: ['reliability'],
+  };
+  const cix = indexContent({ ...fixtureBundle(), items: [...fixtureBundle().items, contrast] });
+
+  it('joins the review queue only once every concept it names was learned on an earlier day', () => {
+    expect(dueItems(cix, stateWith(['validity']), T)).not.toContain('validity--9');
+    expect(dueItems(cix, stateWith(['validity']), T)).toContain('validity--1');
+    const today = stateWith(['validity']);
+    today.concepts.reliability = { seen: NOW.getTime(), learned: NOW.getTime(), at: NOW.getTime() };
+    expect(dueItems(cix, today, T)).not.toContain('validity--9');
+    expect(dueItems(cix, stateWith(['validity', 'reliability']), T)).toContain('validity--9');
+  });
+
+  it('leaves the due set of every other item as it was', () => {
+    const s = stateWith(['validity', 'reliability']);
+    expect(dueItems(cix, s, T).filter((id) => id !== 'validity--9')).toEqual(dueItems(ix, s, T));
   });
 });
 
@@ -109,7 +188,19 @@ describe('the daily session', () => {
     expect(new Set(q).size).toBe(q.length);
     expect(adjacent(q, conceptOf)).toBe(0);
     expect(new Set(q.map(strandOf)).size).toBe(4);
-    expect(adjacent(q, strandOf)).toBeLessThan(q.length / 4);
+    expect(unpairedStrandRepeats(q)).toBeLessThan(q.length / 4);
+  });
+
+  it('asks exactly the due items it took, in a new order only', () => {
+    const s = allDue();
+    load(s);
+    store.setPrefs({ minutes: 20 });
+    const st = store.state.peek();
+    const due = dueItems(ix, st, T);
+    const size = Math.min(due.length, Math.max(1, st.prefs.minutes * 2));
+    const q = sess.startDaily()!.queue;
+    expect(q).toHaveLength(size);
+    expect([...q].sort()).toEqual(due.slice(0, size).sort());
   });
 });
 

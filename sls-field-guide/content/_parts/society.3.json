@@ -605,9 +605,9 @@
       "concept": "language-attitudes-prestige",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In Lambert's Montreal study, French-speaking listeners rated the French guises more favorably than the English guises on most traits.",
-      "answer": false,
-      "why": "It is tempting to assume people favor their own group, but French-speaking listeners rated the English guises more favorably on many traits. The finding showed how the wider society's status hierarchy shapes everyone's attitudes, including those of the lower-status group."
+      "prompt": "In Lambert's Montreal study, French-speaking listeners rated the English guises more favorably than the French guises on many traits.",
+      "answer": true,
+      "why": "It is tempting to assume people always favor their own group. The finding showed how the wider society's status hierarchy shapes everyone's attitudes, including those of the group it ranks lower."
     },
     {
       "id": "language-attitudes-prestige--5",
@@ -736,9 +736,9 @@
       "prompt": "A linguist finds that young people in a creole community use fewer basilectal forms than their grandparents, but still use them with close friends. What is the most careful conclusion?",
       "choices": [
         "The creole has fully decreolized and will soon match the standard",
-        "The young people have fossilized at the mesolect and cannot go further",
+        "The young people have fossilized at the mesolect and cannot move any further",
         "The community has become diglossic, with fixed High and Low roles",
-        "Some shift toward the standard is real, but basilectal forms keep a social role"
+        "Some shift to the standard is real, but basilectal forms keep a social role"
       ],
       "answer": 3,
       "why": "The data show partial change plus continued use for identity and closeness, which is why creolists treat decreolization as possible but not inevitable. Full decreolization overreads the evidence, fossilization is about individual learners, and diglossia is a stable split of functions, not gradual change."

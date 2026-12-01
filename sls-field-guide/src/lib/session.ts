@@ -2,7 +2,9 @@
  * A practice session: a queue of items, answered one at a time.
  *
  * Queues are interleaved across strands, and two items from the same concept never sit next to
- * each other when that can be avoided. A missed item comes back once, a few places later.
+ * each other when that can be avoided. Items from look-alike concepts (related, or contrasted by an
+ * item) that are in the same queue are placed back to back, so the learner tells them apart while
+ * both are fresh. A missed item comes back once, a few places later.
  * The session in progress is mirrored to sessionStorage so a reload picks it up where it stopped.
  */
 import { effect, signal } from '@preact/signals';
@@ -59,19 +61,35 @@ function groupBy<T>(xs: T[], key: (x: T) => string): T[][] {
 }
 
 /**
+ * True when two items practise look-alike concepts: different concepts that either lists as
+ * `related`, or an item that names the other's concept in `contrasts`.
+ */
+export function lookAlike(ix: ContentIndex, a: Item, b: Item): boolean {
+  if (a.concept === b.concept) return false;
+  const lists = (x: Item, y: Item) =>
+    (ix.conceptById[x.concept]?.related ?? []).includes(y.concept) || (x.contrasts ?? []).includes(y.concept);
+  return lists(a, b) || lists(b, a);
+}
+
+/**
  * Order items so strands alternate and no concept repeats back to back when that is avoidable.
+ * One exception to the strand rule: when an item has a look-alike waiting (see lookAlike), the
+ * look-alike comes straight after it, so the two ideas are told apart side by side. Pairs do not
+ * chain: after a pair, ordinary interleaving resumes. Only the order changes, never the items.
  * Earlier items in `ids` are preferred when everything else is equal.
  */
 export function arrange(ix: ContentIndex, ids: string[]): string[] {
   const left = ids
     .filter((id, i) => ix.itemById[id] && ids.indexOf(id) === i)
     .map((id) => {
-      const concept = ix.itemById[id].concept;
-      return { id, concept, strand: ix.conceptById[concept]?.strand ?? '' };
+      const item = ix.itemById[id];
+      return { id, item, concept: item.concept, strand: ix.conceptById[item.concept]?.strand ?? '' };
     });
   const out: string[] = [];
   let lastConcept = '';
   let lastStrand = '';
+  /** The item just placed, when it may still take a look-alike partner (it did not arrive as one). */
+  let pairFrom: Item | null = null;
   while (left.length > 0) {
     const perConcept = new Map<string, number>();
     const perStrand = new Map<string, number>();
@@ -89,8 +107,10 @@ export function arrange(ix: ContentIndex, ids: string[]): string[] {
     for (let i = 0; i < left.length; i++) {
       const x = left[i];
       if (mustTake && x.concept !== mustTake) continue;
+      const partner = pairFrom !== null && lookAlike(ix, pairFrom, x.item);
       const score =
         (x.concept !== lastConcept ? 10_000 : 0) +
+        (partner ? 5_000 : 0) +
         (x.strand !== lastStrand ? 1_000 : 0) +
         Math.min(999, perStrand.get(x.strand) ?? 0);
       if (score > bestScore) {
@@ -99,6 +119,7 @@ export function arrange(ix: ContentIndex, ids: string[]): string[] {
       }
     }
     const [taken] = left.splice(best, 1);
+    pairFrom = pairFrom !== null && lookAlike(ix, pairFrom, taken.item) ? null : taken.item;
     out.push(taken.id);
     lastConcept = taken.concept;
     lastStrand = taken.strand;
@@ -244,9 +265,12 @@ export function answer(result: Omit<SessionResult, 'item' | 'grade'> & { grade?:
   const secs = Number.isFinite(result.secs) && result.secs > 0 ? result.secs : 0;
   // Review cards belong to concepts the learner has learned (or already has cards for).
   // A quiz that previews unlearned concepts is logged but does not fill the review queue.
-  const conceptId = content.peek()?.itemById[item]?.concept;
+  // A question that contrasts two concepts needs both learned.
+  const it = content.peek()?.itemById[item];
+  const ix = content.peek();
   const st = state.peek();
-  const schedule = !conceptId || Boolean(st.concepts[conceptId]?.learned) || Boolean(st.cards[item]);
+  const concepts = it ? [it.concept, ...(it.contrasts ?? []).filter((id) => ix?.conceptById[id])] : [];
+  const schedule = !it || concepts.every((id) => Boolean(st.concepts[id]?.learned)) || Boolean(st.cards[item]);
   recordAnswer(item, { grade, correct: result.correct, sure: result.sure, secs }, { schedule });
 
   const entry: SessionResult = { item, correct: result.correct, grade, secs };

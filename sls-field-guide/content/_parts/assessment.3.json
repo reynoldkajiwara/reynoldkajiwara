@@ -534,7 +534,7 @@
         "Scoring, because the machine may be marking responses inaccurately",
         "Generalization, because another form might give a different score",
         "Extrapolation, because scores may not reflect real academic language use",
-        "Decision, because the cut score for admission was set much too low"
+        "Decision, because the cut score for admission was simply set much too low"
       ],
       "answer": 2,
       "why": "The scores are consistent, so scoring and generalization look fine. The problem is that high scorers struggle, which questions whether scores tell us about academic listening outside the test. A low cut score would explain low scorers being admitted, not high scorers struggling."
@@ -608,8 +608,8 @@
       "scenario": true,
       "prompt": "A teacher replaces a read-aloud speaking test with a task in which pairs plan a trip together, drawing on their background knowledge, strategies and opinions. Which quality has she most clearly increased?",
       "choices": [
-        "Practicality, because the task is quicker to give and to score",
-        "Interactiveness, because the task engages more of the learners' abilities",
+        "Practicality, because the task is quicker for the teacher to give and to score",
+        "Interactiveness, because it engages more of the learners' abilities",
         "Reliability, because open tasks produce more consistent scores",
         "Impact, because pair tasks always lower students' test anxiety"
       ],
@@ -671,7 +671,7 @@
       "prompt": "A placement test has 80 multiple-choice grammar and vocabulary items. Students who place high still struggle to write from sources in first-year composition. What is the most likely explanation?",
       "choices": [
         "The test samples isolated elements and never asks students to integrate skills",
-        "The test is too unreliable to separate stronger students from weaker ones",
+        "The test is too unreliable to separate the stronger students from the weaker ones",
         "The test is criterion-referenced when it should be norm-referenced",
         "The test has too few items for its scores to be meaningful at all"
       ],

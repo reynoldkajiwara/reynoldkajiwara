@@ -2375,9 +2375,9 @@
       "concept": "sampling-generalizability",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Recruiting more participants removes sampling bias.",
-      "answer": false,
-      "why": "More people reduce random error, but if they are all drawn from the same narrow group the bias stays. How participants were selected matters as much as how many there were."
+      "prompt": "Recruiting more participants reduces random error but does not remove sampling bias.",
+      "answer": true,
+      "why": "If everyone is drawn from the same narrow group, adding more of them leaves the bias in place. How participants were selected matters as much as how many there were. The myth is that a large sample is automatically a representative one."
     },
     {
       "id": "sampling-generalizability--4",
@@ -2439,9 +2439,9 @@
       "concept": "experimental-quasi-experimental-design",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A quasi-experiment differs from a true experiment mainly because it has no control group.",
-      "answer": false,
-      "why": "Both can have a control or comparison group. The difference is random assignment. A quasi-experiment uses groups that already exist, such as intact classes, so the groups may not have been equal at the start."
+      "prompt": "The key difference between a true experiment and a quasi-experiment is random assignment, not whether there is a control group.",
+      "answer": true,
+      "why": "Both can have a control or comparison group. A quasi-experiment uses groups that already exist, such as intact classes, so they may not have been equal at the start. The tempting mistake is to think a quasi-experiment simply lacks a control group."
     },
     {
       "id": "experimental-quasi-experimental-design--5",
@@ -2537,6 +2537,22 @@
       ],
       "answer": 1,
       "why": "If the groups were unequal from the start, the treatment may not be what caused the difference. That is a selection threat. The other three limit how far the result reaches, which is external validity."
+    },
+    {
+      "id": "internal-external-validity--6",
+      "concept": "internal-external-validity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that a class taught with a new app outscored a comparison class. Critics point out that the app class had the school's most experienced teacher and the comparison class had a first-year teacher. Which quality of the study do they doubt?",
+      "choices": [
+        "Internal validity",
+        "External validity",
+        "Ecological validity",
+        "Reliability of the scores"
+      ],
+      "answer": 0,
+      "why": "The question is whether the app caused the gain or something else did, here the teacher: a rival explanation inside the study, so internal validity. External validity asks whether a result holds for other people and settings, ecological validity how lifelike the conditions are, and reliability whether scores are consistent."
     },
     {
       "id": "cross-sectional-longitudinal-designs--1",
@@ -2638,7 +2654,7 @@
       "prompt": "A researcher translates an English motivation questionnaire into Vietnamese and plans to send it to 500 students next week. What is the most important missing step?",
       "choices": [
         "Piloting the translated version with a small group and revising it",
-        "Adding more items so that the alpha value is likely to rise",
+        "Adding more items so that the alpha value for each scale is likely to rise",
         "Switching from a five-point to a seven-point rating scale",
         "Offering a prize to every student who completes the survey"
       ],
@@ -2836,9 +2852,9 @@
       "concept": "descriptive-statistics",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If two classes have the same mean score on a test, the two classes performed alike.",
-      "answer": false,
-      "why": "The mean says nothing about spread. One class may cluster tightly around the average while the other splits into very high and very low scorers. You need the standard deviation or a graph to see it."
+      "prompt": "Two classes with the same mean score on a test may still have performed quite differently.",
+      "answer": true,
+      "why": "The mean says nothing about spread. One class may cluster tightly around the average while the other splits into very high and very low scorers. The standard deviation or a graph shows it. The trap is treating equal means as equal performance."
     },
     {
       "id": "null-hypothesis-significance-testing--1",
@@ -3016,10 +3032,10 @@
       "difficulty": 2,
       "prompt": "What does regression add that a simple correlation does not?",
       "choices": [
-        "It proves that the predictors cause the outcome",
-        "It estimates each predictor's effect while holding others constant",
-        "It removes the need for a representative sample",
-        "It turns a weak relationship into a strong one"
+        "It proves that the predictors in the model cause the outcome",
+        "It estimates each predictor's effect, holding the others constant",
+        "It removes the need for a representative sample of learners",
+        "It turns a weak relationship between variables into a strong one"
       ],
       "answer": 1,
       "why": "Regression lets several predictors compete, so you can see whether one still matters after accounting for the others. It cannot prove cause or fix a biased sample, and it reports only the strength the data show."
@@ -3029,9 +3045,9 @@
       "concept": "correlation-regression-models",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A correlation of r = −.60 shows a weaker relationship than r = +.30.",
-      "answer": false,
-      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero."
+      "prompt": "A correlation of r = −.60 shows a stronger relationship than r = +.30.",
+      "answer": true,
+      "why": "The sign shows direction, not strength. A value of −.60 means that as one variable rises the other falls, and the relationship is stronger than +.30 because it is further from zero. The trap is reading the minus sign as weakness."
     },
     {
       "id": "correlation-regression-models--4",
@@ -3041,9 +3057,9 @@
       "scenario": true,
       "prompt": "In an eye-tracking study, 40 learners each read the same 60 sentences. The researcher averages each learner's reading times and runs an ordinary regression on the 40 averages. Why might a reviewer ask for a mixed-effects model instead?",
       "choices": [
-        "Averages cannot be computed for eye-tracking data",
-        "Mixed models always produce smaller p-values",
-        "Ordinary regression allows only one predictor",
+        "Averages cannot be computed for eye-tracking reading time data",
+        "Mixed models always produce smaller p-values than ordinary regression",
+        "Ordinary regression allows only one predictor at a time",
         "Mixed models treat learners and sentences as sources of variation"
       ],
       "answer": 3,
@@ -3188,9 +3204,9 @@
       "difficulty": 2,
       "prompt": "Which study is the clearest example of narrative inquiry?",
       "choices": [
-        "Counting how often teachers use recasts in recorded lessons",
-        "Analyzing the language learning autobiographies of ten heritage speakers",
-        "Surveying 400 students about their anxiety with a Likert scale",
+        "Counting how often teachers use recasts in recorded classroom lessons",
+        "Analyzing ten heritage speakers' language learning autobiographies",
+        "Surveying 400 students about their language anxiety with a Likert scale",
         "Measuring reading times on sentences with agreement errors"
       ],
       "answer": 1,
@@ -3368,9 +3384,9 @@
       "prompt": "According to Ericsson and Simon, what makes a verbal report most trustworthy as data?",
       "choices": [
         "Participants explain the reasons behind each decision in full detail",
-        "Participants are first trained to use grammatical terms in their reports",
+        "Participants are first trained to use grammatical terms in their spoken reports",
         "Participants write their reports down after the session has ended",
-        "Participants voice what they are attending to without explaining or justifying it"
+        "Participants voice what they attend to without explaining or justifying it"
       ],
       "answer": 3,
       "why": "Ericsson and Simon held that reports are valid when people voice what is already in working memory. Asking for explanations or special vocabulary adds a second task that can distort thinking, and delayed written reports depend on memory."
@@ -3406,9 +3422,9 @@
       "concept": "introspective-methods",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In stimulated recall, learners report their thoughts while they are doing the task.",
-      "answer": false,
-      "why": "That describes a think-aloud. Stimulated recall comes after the task, using a recording or transcript as a cue to help learners remember what they were thinking."
+      "prompt": "In stimulated recall, learners report their thoughts after the task, using a recording or transcript as a cue.",
+      "answer": true,
+      "why": "Reporting thoughts while doing the task is a think-aloud. Stimulated recall comes afterward, so memory can fade or be reconstructed. The two methods are easy to swap."
     },
     {
       "id": "classroom-observation-research--1",
@@ -3598,7 +3614,7 @@
       "choices": [
         "The survey sample is too large for a mixed methods study",
         "Interviews and surveys cannot be combined in principle",
-        "The qualitative strand should always come first",
+        "The qualitative strand should always come first in a mixed design",
         "The strands are never integrated, so it is two separate studies"
       ],
       "answer": 3,
@@ -3650,8 +3666,8 @@
       "prompt": "A high school teacher finds that her English learners are scheduled into classes that shut them out of college-preparatory courses. With colleagues and students she documents the pattern and presents it to the school board. Which kind of inquiry does this best fit?",
       "choices": [
         "Exploratory Practice, since the aim is to understand and not to change",
-        "Practical action research, since she is refining a classroom technique",
-        "Critical action research, since it targets unjust conditions beyond the lesson",
+        "Practical action research, since she is refining a technique in her classroom",
+        "Critical action research, since it targets unjust conditions in the school",
         "Quasi-experimental research, since two groups of students are compared"
       ],
       "answer": 2,

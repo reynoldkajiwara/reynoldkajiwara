@@ -383,9 +383,9 @@
       "concept": "content-based-instruction-and-clil",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In sheltered instruction, English learners are taught easier content than their grade-level peers.",
-      "answer": false,
-      "why": "The content stays at grade level. What changes is the delivery: visuals, demonstrations, hands-on work and explicit language support make the same content comprehensible."
+      "prompt": "In sheltered instruction, English learners study the same grade-level content as their peers, made comprehensible through visuals and language support.",
+      "answer": true,
+      "why": "What changes is the delivery: visuals, demonstrations, hands-on work and explicit language support. The myth is that sheltered means easier content, which would widen the gap these courses exist to close."
     },
     {
       "id": "focus-on-form--1",
@@ -430,9 +430,9 @@
       "concept": "focus-on-form",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Research reviews have shown that focus on forms, teaching grammar points in a planned sequence, does not lead to learning.",
-      "answer": false,
-      "why": "Norris and Ortega found that both focus on form and focus on forms lead to learning. It is tempting to assume the newer idea simply won, but the real debate is about timing and integration."
+      "prompt": "Norris and Ortega's review found that both focus on form and focus on forms, teaching grammar points in a planned sequence, lead to learning.",
+      "answer": true,
+      "why": "It is tempting to assume the newer idea simply won and sequenced grammar teaching does not work. The review found that both help, so the real debate is about timing and integration."
     },
     {
       "id": "focus-on-form--5",
@@ -442,6 +442,22 @@
       "prompt": "Printing every plural ending in a reading text in bold, so that learners are more likely to notice the endings while reading for meaning, is a technique called input ___.",
       "answers": ["enhancement"],
       "why": "Input enhancement makes a feature stand out without stopping the communicative activity, which makes it a typical focus on form technique."
+    },
+    {
+      "id": "focus-on-form--6",
+      "concept": "focus-on-form",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A course moves through one grammar point a week in the order the textbook sets: the passive in week three, relative clauses in week four. Each lesson presents the point, then practices it. Which of Long's options is this?",
+      "choices": [
+        "Focus on forms",
+        "Focus on meaning",
+        "Focus on form",
+        "Task-based teaching"
+      ],
+      "answer": 0,
+      "why": "Planned grammar points taught one at a time in a set sequence is what Long called focus on forms, with an s. Focus on form keeps the lesson about meaning and turns to language briefly when a problem comes up. Focus on meaning never makes language the topic, and a task-based course is built from tasks."
     },
     {
       "id": "oral-corrective-feedback--1",
@@ -486,9 +502,9 @@
       "concept": "oral-corrective-feedback",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A learner who repeats the teacher's correction right away has shown that the form is now learned.",
-      "answer": false,
-      "why": "That immediate response is uptake. It shows the feedback was noticed, which is useful, but only later unaided use shows learning. This is one reason defenders of recasts say uptake counts are not the whole story."
+      "prompt": "A learner who repeats the teacher's correction right away has shown uptake, but not yet that the form is learned.",
+      "answer": true,
+      "why": "Uptake shows the feedback was noticed in the moment. Only later unaided use shows learning, which is one reason defenders of recasts say uptake counts are not the whole story. The myth is that repeating the form means knowing it."
     },
     {
       "id": "oral-corrective-feedback--5",
@@ -498,6 +514,22 @@
       "prompt": "Clarification requests, elicitation and metalinguistic clues all withhold the correct form so the learner has to repair the error. As a family they are called ___.",
       "answers": ["prompts", "prompt"],
       "why": "Prompts push the learner to self-repair. The other family, reformulations, hands over the correct form through a recast or an explicit correction."
+    },
+    {
+      "id": "oral-corrective-feedback--6",
+      "concept": "oral-corrective-feedback",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A learner says, \"Yesterday I go to the market.\" The teacher answers, \"Yesterday you... ?\" and waits for the learner to finish. Which kind of feedback is this?",
+      "choices": [
+        "An elicitation prompt",
+        "A recast",
+        "An explicit correction",
+        "Learner uptake"
+      ],
+      "answer": 0,
+      "why": "The teacher withholds the correct form and pauses so the learner supplies it: elicitation, one of the prompts. A recast would give the form (\"Yesterday you went to the market?\"), explicit correction would say plainly that it was wrong, and uptake is the learner's response, not the teacher's move."
     },
     {
       "id": "vocabulary-instruction--1",
@@ -529,9 +561,9 @@
       "concept": "vocabulary-instruction",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Studying word cards is an outdated technique that research has shown to be ineffective.",
-      "answer": false,
-      "why": "Word cards fell out of fashion as \"rote\", but deliberate study with spaced retrieval is among the best supported techniques. It works best alongside plenty of reading and listening."
+      "prompt": "Deliberate study of word cards, with spaced retrieval, is among the best supported vocabulary techniques.",
+      "answer": true,
+      "why": "Word cards fell out of fashion as \"rote\", but the evidence for deliberate study is strong. It works best alongside plenty of reading and listening. The myth is that real word learning only happens in context."
     },
     {
       "id": "vocabulary-instruction--4",

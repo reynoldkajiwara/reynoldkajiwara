@@ -2148,10 +2148,10 @@
       "scenario": true,
       "prompt": "A researcher records the same ten nurses twice: chatting in the break room, then presenting at a staff meeting. Every nurse says 'workin' more often in the break room and 'working' more often in the meeting. What does this pattern best illustrate?",
       "choices": [
-        "Dialect difference: the nurses come from two regional groups",
+        "Dialect difference: the nurses come from two different regional groups",
         "Register: nursing has its own technical vocabulary",
-        "Style shifting: the same speakers vary with the formality of the setting",
-        "Random error: people's speech gets sloppy when they relax"
+        "Style shifting: the same speakers vary with the setting's formality",
+        "Random error: people's speech gets sloppy whenever they relax at work"
       ],
       "answer": 2,
       "why": "The speakers stay the same and only the situation changes, so this is style. It is not random, because every nurse shifts in the same direction, which is exactly the kind of orderly variation Labov found in the department stores."
@@ -2243,7 +2243,7 @@
       "difficulty": 1,
       "prompt": "Which statement expresses the deficit view that Labov argued against?",
       "choices": [
-        "Non-standard varieties follow consistent rules of their own",
+        "Non-standard varieties follow consistent grammatical rules of their own",
         "Non-standard speech is a thin, illogical version of real language",
         "Schools reward one community's ways of using language",
         "Children talk differently to strangers than to friends"
@@ -2259,7 +2259,7 @@
       "scenario": true,
       "prompt": "A district screens five-year-olds with a vocabulary test built around picture books and labels half the children from one neighborhood 'language delayed.' Which response best applies the difference view?",
       "choices": [
-        "Enroll the children in extra drills so they catch up on basic language",
+        "Enroll the children in extra drills so they can catch up on basic language skills",
         "Advise parents to stop using the home variety with their children",
         "Ask whether the test measures language or familiarity with one kind of home talk",
         "Drop instruction in school language, since every variety is equal"
@@ -2341,9 +2341,9 @@
       "concept": "language-attitudes-prestige",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In Lambert's Montreal study, French-speaking listeners rated the French guises more favorably than the English guises on most traits.",
-      "answer": false,
-      "why": "It is tempting to assume people favor their own group, but French-speaking listeners rated the English guises more favorably on many traits. The finding showed how the wider society's status hierarchy shapes everyone's attitudes, including those of the lower-status group."
+      "prompt": "In Lambert's Montreal study, French-speaking listeners rated the English guises more favorably than the French guises on many traits.",
+      "answer": true,
+      "why": "It is tempting to assume people always favor their own group. The finding showed how the wider society's status hierarchy shapes everyone's attitudes, including those of the group it ranks lower."
     },
     {
       "id": "language-attitudes-prestige--5",
@@ -2409,8 +2409,8 @@
       "choices": [
         "Covert prestige: hidden pride in a stigmatized local variety",
         "Codification: fixing a variety's forms in grammars and dictionaries",
-        "Language subordination: accepting an institution's low ranking of one's own speech",
-        "Fossilization: errors that have become permanent in a learner's speech"
+        "Language subordination: accepting an institution's low ranking of her speech",
+        "Fossilization: errors that have become permanent in a second language learner's speech"
       ],
       "answer": 2,
       "why": "Callers understand her, so the 'errors' are differences from a preferred variety. Her acceptance of the verdict is the outcome of the process Lippi-Green described. Covert prestige would show up as pride, not resignation."
@@ -2420,9 +2420,9 @@
       "concept": "standard-language-ideology",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Linguists hold that the standard variety of a language is more systematic than its non-standard dialects.",
-      "answer": false,
-      "why": "All varieties are equally rule-governed. The standard differs in having been written down and backed by institutions, which makes its rules more visible, not more regular."
+      "prompt": "Linguists hold that non-standard dialects are as systematic and rule-governed as the standard variety.",
+      "answer": true,
+      "why": "The standard differs in having been written down and backed by institutions, which makes its rules more visible, not more regular. The myth is that the standard is the pure, logical form and other dialects are corruptions of it."
     },
     {
       "id": "standard-language-ideology--5",
@@ -2536,9 +2536,9 @@
       "concept": "accent-bias-linguistic-discrimination",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Researchers treat how strong an accent sounds and how well the speaker is understood as the same thing.",
-      "answer": false,
-      "why": "They are measured separately. Listeners often understand heavily accented speech fully. Treating 'has an accent' as 'is hard to understand' is the confusion that lets accent bias pass as a communication concern."
+      "prompt": "Researchers measure how strong an accent sounds separately from how well the speaker is understood.",
+      "answer": true,
+      "why": "Listeners often understand heavily accented speech fully. Treating 'has an accent' as 'is hard to understand' is the confusion that lets accent bias pass as a communication concern."
     },
     {
       "id": "accent-bias-linguistic-discrimination--4",
@@ -2587,7 +2587,7 @@
       "scenario": true,
       "prompt": "A bilingual Latina student born in California is placed in remedial English after a teacher writes that she 'lacks a strong language.' Her essays show the same sentence patterns as those of a white classmate who was placed in honors. What would Flores and Rosa say is happening?",
       "choices": [
-        "She has conversational fluency but not yet academic language",
+        "She has conversational fluency but has not yet developed academic language",
         "Subtractive schooling has weakened both of her languages",
         "She is being heard through ideas about who she is, not what she wrote",
         "Her Spanish is interfering with the structure of her English"
@@ -2622,7 +2622,7 @@
       "choices": [
         "It gives home varieties too much time in the school day",
         "It confuses students by mixing two grammars in one lesson",
-        "It assumes that home varieties have no grammar of their own",
+        "It assumes that the students' home varieties have no grammar of their own",
         "It still treats their speech as the thing to fix and overpromises"
       ],
       "answer": 3,
@@ -2780,6 +2780,22 @@
       "why": "It has been the first language of people born in the islands for generations, which makes it a creole. Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too; \"Hawaiʻi Creole\" is the technical classification."
     },
     {
+      "id": "pidgins-and-creoles--6",
+      "concept": "pidgins-and-creoles",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A contact language takes most of its words from English. Children in the community have grown up speaking it as their first language for generations, and they use it for everything. Which term fits it?",
+      "choices": [
+        "A creole, since it is a community's first language",
+        "A pidgin, since it grew out of contact between groups",
+        "A dialect of English, since most of its words are English",
+        "A substrate, since other languages shaped its grammar"
+      ],
+      "answer": 0,
+      "why": "A pidgin is nobody's mother tongue. Once a contact variety is a community's native language it is a creole, a complete language, whatever its history. English supplying most of the words makes it the lexifier, not the parent of a dialect. This is why linguists classify Pidgin in Hawaiʻi as a creole."
+    },
+    {
       "id": "hawaii-creole-pidgin--1",
       "concept": "hawaii-creole-pidgin",
       "type": "recall",
@@ -2850,7 +2866,7 @@
       "difficulty": 2,
       "prompt": "Where does the field now stand on Bickerton's language bioprogram hypothesis?",
       "choices": [
-        "It is accepted as the standard account of how every creole was formed",
+        "It is accepted as the standard account of how every single creole was formed",
         "Its strong form is doubted, given slower emergence and substrate influence",
         "It was dropped once Pidgin was shown to be a dialect of English",
         "It was only ever applied to Caribbean creoles and never to Hawaiʻi"
@@ -2894,9 +2910,9 @@
       "prompt": "A linguist finds that young people in a creole community use fewer basilectal forms than their grandparents, but still use them with close friends. What is the most careful conclusion?",
       "choices": [
         "The creole has fully decreolized and will soon match the standard",
-        "The young people have fossilized at the mesolect and cannot go further",
+        "The young people have fossilized at the mesolect and cannot move any further",
         "The community has become diglossic, with fixed High and Low roles",
-        "Some shift toward the standard is real, but basilectal forms keep a social role"
+        "Some shift to the standard is real, but basilectal forms keep a social role"
       ],
       "answer": 3,
       "why": "The data show partial change plus continued use for identity and closeness, which is why creolists treat decreolization as possible but not inevitable. Full decreolization overreads the evidence, fossilization is about individual learners, and diglossia is a stable split of functions, not gradual change."
@@ -3015,7 +3031,7 @@
       "prompt": "A Danish software engineer writes, meets and socializes in English every working day, though Denmark has no colonial tie to English. Why is she a hard case for the Three Circles model?",
       "choices": [
         "The model counts only speech, and most of her English is written",
-        "The model places Denmark in the Outer Circle, with official English",
+        "The model places Denmark in the Outer Circle, where English is an official language",
         "The model expects Expanding Circle users to develop their own norms",
         "The model sorts by nation and history, not by how individuals use English"
       ],
@@ -3423,7 +3439,7 @@
       "choices": [
         "Diglossia, because two languages have separate high and low functions",
         "Linguicism, because institutional arrangements disadvantage people by language",
-        "Linguistic imperialism, because a global language spreads at local expense",
+        "Linguistic imperialism, because a global language spreads at the local language's expense",
         "Accent bias, because listeners judge speakers by how they sound"
       ],
       "answer": 1,
@@ -3434,9 +3450,9 @@
       "concept": "linguistic-human-rights",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Linguicism requires a deliberate intention to discriminate against speakers of a language.",
-      "answer": false,
-      "why": "Like institutional racism, linguicism can be built into how schools, courts or workplaces are organized. A system that works in only one language can disadvantage others even when nobody intends it."
+      "prompt": "Linguicism can exist without anyone intending to discriminate, for example in a school system that funds only one language.",
+      "answer": true,
+      "why": "Like institutional racism, linguicism can be built into how schools, courts or workplaces are organized. The myth is that it counts only when someone deliberately insults or excludes a speaker."
     },
     {
       "id": "linguistic-human-rights--4",
@@ -3615,9 +3631,9 @@
       "concept": "linguistic-landscape",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A street-name sign put up by a city government is an example of a bottom-up sign.",
-      "answer": false,
-      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups."
+      "prompt": "A street-name sign put up by a city government is an example of a top-down sign.",
+      "answer": true,
+      "why": "Signs from governments and official bodies are top-down. Bottom-up signs come from businesses, residents and community groups. Because street signs feel like part of everyday neighborhood life, it is easy to file them as bottom-up."
     },
     {
       "id": "linguistic-landscape--4",
@@ -3704,7 +3720,7 @@
       "difficulty": 2,
       "prompt": "What does Vertovec's term superdiversity emphasize beyond counting how many nationalities live in a city?",
       "choices": [
-        "The replacement of local languages by a single global language",
+        "The replacement of local languages in the city by a single global language",
         "A stable division between a high and a low language in society",
         "The speed at which adult migrants lose their first language",
         "Variation within groups in status, length of stay, language and networks"

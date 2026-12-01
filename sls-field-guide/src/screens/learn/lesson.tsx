@@ -34,9 +34,13 @@ interface CheckResult {
 
 const autoMarked = (i: Item) => i.type !== 'recall';
 
-/** The easiest auto-marked question is the first guess; one more auto-marked and one recall are the check. */
+/**
+ * The easiest auto-marked question is the first guess; one more auto-marked and one recall are the check.
+ * Items that tell this concept apart from another (`contrasts`) are kept for review, once both are learned.
+ */
 export function lessonItems(items: Item[]): { first: Item | null; check: Item[] } {
-  const byEase = [...items].sort((a, b) => a.difficulty - b.difficulty);
+  const own = items.filter((i) => !i.contrasts?.length);
+  const byEase = [...(own.length ? own : items)].sort((a, b) => a.difficulty - b.difficulty);
   const first = byEase.find(autoMarked) ?? byEase[0] ?? null;
   const rest = byEase.filter((i) => i !== first);
   const check: Item[] = [];
@@ -325,7 +329,9 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
     const today = dayNumber();
     const dues = results.map((r) => s.cards[r.id]?.due).filter((d): d is number => typeof d === 'number');
     const firstDue = dues.length ? Math.min(...dues) : null;
-    const others = items.length - new Set(results.map((r) => r.id)).size;
+    // Questions that contrast this concept with another wait for that one too, so they are not counted here.
+    const answered = new Set(results.map((r) => r.id));
+    const others = items.filter((i) => !i.contrasts?.length && !answered.has(i.id)).length;
     const plan = todayPlan(ix, s);
     const next = plan.next.find((c) => c.id !== concept.id) ?? null;
     const room = Math.round(s.prefs.newPerDay) - plan.learnedToday > 0;

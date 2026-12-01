@@ -2233,9 +2233,9 @@
       "concept": "defining-bilingualism",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Under Grosjean's definition, a person must have native-like command of both languages to be called bilingual.",
-      "answer": false,
-      "why": "That is the older definition Grosjean set aside. He defines bilinguals by regular use of two or more languages, whatever their level in each."
+      "prompt": "Under Grosjean's definition, a person who uses two languages in everyday life counts as bilingual, whatever their level in each.",
+      "answer": true,
+      "why": "Grosjean defines bilinguals by regular use of two or more languages. The older definition he set aside, native-like control of both, is the common belief, and by that test almost nobody qualifies."
     },
     {
       "id": "defining-bilingualism--4",
@@ -2408,9 +2408,9 @@
       "concept": "code-switching",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Studies of bilingual communities find that switching languages inside a sentence is most common among speakers with weak command of both languages.",
-      "answer": false,
-      "why": "Poplack found the reverse. Switching inside a sentence means fitting two grammars together on the fly, and the most balanced bilinguals did it most."
+      "prompt": "Poplack found that switching languages inside a sentence was most common among the bilinguals strongest in both languages.",
+      "answer": true,
+      "why": "Switching inside a sentence means fitting two grammars together on the fly, so it takes skill. The myth is that people switch because they do not know either language well enough to finish a sentence."
     },
     {
       "id": "code-switching--4",
@@ -2612,6 +2612,22 @@
         "subtractive"
       ],
       "why": "Subtractive bilingualism replaces the first language. Additive bilingualism keeps it growing alongside the new one."
+    },
+    {
+      "id": "additive-subtractive-bilingualism--5",
+      "concept": "additive-subtractive-bilingualism",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "A girl who speaks her family's language at home enters a school that teaches only in English and never uses her home language. By sixth grade her English is strong, she answers her parents in English, and she struggles to talk with her grandparents. Which term fits?",
+      "choices": [
+        "Subtractive bilingualism",
+        "Additive bilingualism",
+        "Simultaneous bilingualism",
+        "Language maintenance"
+      ],
+      "answer": 0,
+      "why": "English has come at the cost of her first language, because school gave the home language no support: Lambert's subtractive bilingualism. Additive would mean English joined a first language that stayed strong. She learned English after her home language, and that language is being lost, not maintained."
     },
     {
       "id": "bics-calp--1",
@@ -2826,8 +2842,8 @@
       "scenario": true,
       "prompt": "After seven years of immersion, a student understands French lectures easily but makes frequent grammar errors when speaking. Which explanation and remedy best fit the immersion research?",
       "choices": [
-        "She started after the critical period for grammar, so accuracy is now out of reach",
-        "She rarely had to produce precise French, so planned output and feedback on form would help",
+        "She started after the critical period for grammar, so full accuracy is now out of her reach",
+        "She rarely needed precise French, so planned output and feedback on form would help",
         "Her English is interfering, so her family should stop speaking English at home",
         "She lacks motivation, so the program should reward fluency over accuracy"
       ],
@@ -2865,8 +2881,8 @@
       "prompt": "Why is Canadian French immersion usually described as additive bilingualism?",
       "choices": [
         "French was added gradually, one school subject at a time, over many years",
-        "Students studied French as an extra subject on top of their regular lessons",
-        "The children's English was secure and valued, so French was added without replacing it",
+        "Students studied French as an extra subject on top of all their regular lessons",
+        "Their English was secure and valued, so French was added without replacing it",
         "Students added English only after first building a strong foundation in French"
       ],
       "answer": 2,
@@ -2893,10 +2909,10 @@
       "scenario": true,
       "prompt": "A district's popular dual language school now has a long waitlist, mostly of English-speaking families, and has cut seats for Spanish-speaking newcomers. Which concern does this illustrate?",
       "choices": [
-        "The short early lag in English reading scores",
-        "The subtractive bilingualism of English-only programs",
-        "The limited output that Swain found in immersion",
-        "The risk Valdés raised, now called the gentrification of dual language"
+        "The short early lag in English reading scores in these programs",
+        "The subtractive bilingualism found in English-only programs",
+        "The limited output that Swain found in French immersion students",
+        "Valdés's concern, now called the gentrification of dual language"
       ],
       "answer": 3,
       "why": "Valdés cautioned that programs meant for minority children can be taken over by majority families seeking a career asset. The other choices are real ideas, but none is about who gets access to the program."
@@ -2960,8 +2976,8 @@
       "choices": [
         "Keep the lectures as they are, since exposure alone will close the gap",
         "Admit only students whose English is already close to native",
-        "Add planned language support, such as academic English courses and lecturer training",
-        "Replace the English lectures with Japanese lectures and English homework"
+        "Add planned language support, such as academic English and lecturer training",
+        "Replace the English lectures with Japanese lectures and set the homework in English"
       ],
       "answer": 2,
       "why": "EMI often lacks language aims, and exposure alone brings modest gains while content learning can suffer. Planned support addresses the gap. Waiting for exposure ignores the problem, and the other two options abandon the program's goals."
@@ -3037,10 +3053,10 @@
       "scenario": true,
       "prompt": "A district places newly arrived English learners in regular English-only classes with no ESL, no bilingual help and no adapted materials. Which principle does this most clearly violate?",
       "choices": [
-        "A federal rule that every district must offer bilingual education",
-        "The Lau requirement that English learners receive meaningful access to instruction",
+        "A federal rule that every school district must offer bilingual education",
+        "The Lau requirement that English learners get meaningful access to instruction",
         "The Seal of Biliteracy rule that students be tested in two languages",
-        "Proposition 227's requirement of a year of structured English immersion"
+        "Proposition 227's requirement of one year of structured English immersion first"
       ],
       "answer": 1,
       "why": "Lau forbids sink-or-swim treatment but leaves the method open. There is no federal rule requiring bilingual education, the Seal is an optional award, and Proposition 227 was a California law that has since been largely repealed."
@@ -3086,10 +3102,10 @@
       "difficulty": 2,
       "prompt": "What usually ends a student's official English learner status?",
       "choices": [
-        "Completing six years of schooling in the United States",
+        "Completing six years of schooling in the United States, whatever their scores",
         "A parent request once the student reaches high school",
-        "Meeting the state's reclassification criteria, often including a proficiency test",
-        "Earning passing grades in all academic subjects for a year"
+        "Meeting the state's reclassification criteria, often with a proficiency test",
+        "Earning passing grades in all academic subjects for one full school year"
       ],
       "answer": 2,
       "why": "Students exit through reclassification, which follows state criteria. Six or more years is a common threshold for being called a long-term EL, not a way out of the category."
@@ -3254,10 +3270,29 @@
         "He supports the pedagogy but argues bilinguals have distinct, interacting grammars",
         "He rejects any use of home languages in class as harmful to learning English",
         "He argues translanguaging is simply the grammar-translation method renamed",
-        "He claims the idea fits only Welsh schools and cannot travel to other settings"
+        "He claims the idea fits only Welsh schools and cannot travel well to other settings"
       ],
       "answer": 0,
       "why": "MacSwan's disagreement is with the claim of a single undivided system, not with using students' languages in class. The trap is assuming that anyone who criticizes the theory must oppose multilingual teaching."
+    },
+    {
+      "id": "translanguaging--6",
+      "concept": "translanguaging",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher records bilingual friends chatting and studies exactly where in their sentences they move from Spanish into English. She finds that the changes fall where the two languages' word orders line up. Which idea frames her study?",
+      "choices": [
+        "Diglossia",
+        "Translanguaging",
+        "Crosslinguistic influence",
+        "Code-switching"
+      ],
+      "answer": 3,
+      "why": "Treating the talk as movement between two language systems, and asking where the grammars allow a change, is the code-switching frame, as in Poplack's work. Translanguaging starts from the speaker's single repertoire instead of two codes. Diglossia is a stable split of functions in a society, and crosslinguistic influence is one language shaping the learning of another.",
+      "contrasts": [
+        "code-switching"
+      ]
     },
     {
       "id": "third-language-acquisition--1",
@@ -3366,9 +3401,9 @@
       "concept": "heritage-language-learners",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Heritage speakers typically have stronger reading and writing than listening and speaking in their home language.",
-      "answer": false,
-      "why": "It is the reverse. They learned the language by ear at home, usually with little schooling in it, so listening and everyday speech are strong while literacy and formal registers lag. Classroom learners tend to show the opposite pattern."
+      "prompt": "Heritage speakers typically understand and speak their home language better than they read and write it.",
+      "answer": true,
+      "why": "They learned the language by ear at home, usually with little schooling in it, so listening and everyday talk are strong while literacy and formal registers lag. The trap is assuming that growing up with a language means mastering every skill in it."
     },
     {
       "id": "heritage-language-learners--4",
@@ -3432,9 +3467,9 @@
       "concept": "language-attrition",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In adults, language attrition usually begins with the breakdown of core grammar.",
-      "answer": false,
-      "why": "It usually begins with vocabulary access: slower word finding and more borrowing. Core grammar tends to be stable in people who emigrated as adults."
+      "prompt": "In adults, language attrition usually shows first in slower word finding rather than in a breakdown of core grammar.",
+      "answer": true,
+      "why": "Adult attrition is mostly about access: slower word retrieval and more borrowing. Core grammar tends to be stable in people who emigrated as adults. The myth is that a language left unused gets erased, grammar and all."
     },
     {
       "id": "language-attrition--4",
@@ -3534,9 +3569,9 @@
       "concept": "language-endangerment",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "A language with 5,000 speakers is always safer than a language with 500 speakers.",
-      "answer": false,
-      "why": "Safety depends on transmission. If the 5,000 are all elderly and the 500 include every child in the community, the smaller language has the better future. Raw counts are the classic trap."
+      "prompt": "A language with 500 speakers can be safer than a language with 5,000 speakers.",
+      "answer": true,
+      "why": "Safety depends on transmission. If the 5,000 are all elderly and the 500 include every child in the community, the smaller language has the better future. Raw speaker counts are the classic trap."
     },
     {
       "id": "language-endangerment--4",
@@ -3571,8 +3606,8 @@
       "prompt": "A community whose language is spoken by grandparents but not by parents gets a one-time grant. Which plan would Fishman most likely support?",
       "choices": [
         "Bilingual road signs and a language logo for official buildings",
-        "A university course on the language's grammar for linguistics majors",
-        "Programs that bring young parents and children together to use the language daily",
+        "A university course on the language's grammar, offered to linguistics majors",
+        "Programs where young parents and children use the language together daily",
         "A polished mobile app with recorded vocabulary from elders"
       ],
       "answer": 2,
@@ -3841,8 +3876,8 @@
       "prompt": "A tribal school board wants to teach science and math in its own language and asks what the Native American Languages Act of 1990 offers them. Which answer is most accurate?",
       "choices": [
         "It requires every state to fund Native-language immersion schools",
-        "It sets federal policy supporting Native languages, including their use in teaching",
-        "It makes English the only permitted language of instruction in public schools",
+        "It sets federal policy supporting Native languages, including in teaching",
+        "It makes English the only permitted language of instruction in all public schools",
         "It applies only to adult classes and not to children's schooling"
       ],
       "answer": 1,
@@ -3901,8 +3936,8 @@
       "prompt": "A graduate student plans a documentation project with a small speech community. Which plan best reflects current practice?",
       "choices": [
         "Record elders quickly and publish all files openly online for any researcher to use",
-        "Elicit word lists for a dictionary and skip recording longer stories or conversations",
-        "Agree with the community on goals and access, record varied speech, and archive it with metadata",
+        "Elicit word lists for a dictionary and skip recording any longer stories or conversations",
+        "Agree on goals and access with the community, record varied speech, archive with metadata",
         "Keep all recordings on a personal hard drive until the dissertation is finished"
       ],
       "answer": 2,

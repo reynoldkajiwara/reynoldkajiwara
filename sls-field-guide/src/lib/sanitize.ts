@@ -469,6 +469,12 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
     p.list('pathways', (v) => keepKnown(v, P), true);
   });
   prune(tally, courses.list, conceptRefs('concepts'));
+  // A contrast with a concept that is gone is dropped; with none left the item is an ordinary one.
+  prune(tally, items.list, (p) => {
+    if (p.get('contrasts') === undefined) return;
+    p.list('contrasts', (v) => keepKnown(v, C, p.get('concept') as string));
+    if ((p.get('contrasts') as string[]).length === 0) p.set('contrasts', undefined);
+  });
 
   const content = {
     version: isStr(c.version) ? c.version : '',

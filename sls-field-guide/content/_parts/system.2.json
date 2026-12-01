@@ -489,9 +489,9 @@
       "concept": "speech-acts",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In everyday use, \"Can you tell me where the library is?\" functions mainly as a question about the listener's ability.",
-      "answer": false,
-      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act."
+      "prompt": "In everyday use, \"Can you tell me where the library is?\" works mainly as a request, even though its form is a question about ability.",
+      "answer": true,
+      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act. The myth is that meaning is what the words literally say."
     },
     {
       "id": "l2-pragmatics-and-pragmatic-failure--1",

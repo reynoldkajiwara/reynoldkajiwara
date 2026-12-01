@@ -2259,9 +2259,9 @@
       "concept": "phonemes-and-allophones",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "If two sounds are physically different, they must be different phonemes.",
-      "answer": false,
-      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. Phonemes are about meaning contrasts, not acoustics."
+      "prompt": "Two sounds that are physically different can still belong to the same phoneme.",
+      "answer": true,
+      "why": "The p sounds in \"pin\" and \"spin\" are physically different (one has a puff of air) but are allophones of one English phoneme, because the difference never distinguishes words. The trap is thinking phonemes are about acoustics rather than meaning contrasts."
     },
     {
       "id": "phonemes-and-allophones--5",
@@ -2441,7 +2441,7 @@
         "Giving students a vocabulary list before each clip",
         "Short dictations of fast speech, comparing reduced and full forms",
         "Using longer recordings to build listening stamina",
-        "Asking students to predict the topic before they listen"
+        "Asking students to predict the topic of the clip before they listen"
       ],
       "answer": 1,
       "why": "The words are already known, so the gap is decoding connected speech. Vocabulary lists target unknown words, longer recordings target stamina, and topic prediction is a top-down strategy that does not help learners hear reduced forms."
@@ -2673,9 +2673,9 @@
       "concept": "word-classes",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Because function words like \"the\" and \"of\" are the most frequent words in English, learners master them earlier than content words.",
-      "answer": false,
-      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so accurate use of articles and prepositions comes late, even though learners meet them constantly."
+      "prompt": "Although function words like \"the\" and \"of\" are the most frequent words in English, learners often master them late.",
+      "answer": true,
+      "why": "Frequency is not enough. Function words are hard to hear, low in meaning and different across languages, so article and preposition errors persist even at advanced levels. The tempting assumption is that what learners meet most, they learn first."
     },
     {
       "id": "word-classes--4",
@@ -2726,8 +2726,8 @@
       "prompt": "English speakers turn 'The boy who is crying is hungry' into 'Is the boy who is crying hungry?', never 'Is the boy who crying is hungry?' What does this best show?",
       "choices": [
         "Question rules apply to phrase structure, not to the first matching word",
-        "Speakers memorize every question they hear and repeat it",
-        "English questions always move the last verb in a sentence",
+        "Speakers memorize every question they hear and then repeat it",
+        "English questions always move the last verb in the sentence to the front",
         "Speakers avoid long subjects when they form questions"
       ],
       "answer": 0,
@@ -2802,9 +2802,9 @@
       "concept": "tense-aspect-and-modality",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses obligation.",
-      "answer": false,
-      "why": "Here \"must\" marks an inference: the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". One modal verb, two kinds of modality."
+      "prompt": "In \"You must be exhausted after that flight\", the word \"must\" expresses an inference, not an obligation.",
+      "answer": true,
+      "why": "Here \"must\" means the speaker is nearly certain. The obligation meaning appears in sentences like \"You must be home by ten\". The trap is assuming one modal verb carries one kind of meaning."
     },
     {
       "id": "tense-aspect-and-modality--5",
@@ -3280,9 +3280,9 @@
       "concept": "lexical-semantics-sense-relations",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Most of the frequent words in English have just one meaning each.",
-      "answer": false,
-      "why": "It is the reverse. The most frequent words tend to be the most polysemous, like run, take and get, which is one reason they are hard to master."
+      "prompt": "Most of the frequent words in English have several related senses rather than just one.",
+      "answer": true,
+      "why": "Frequent words are typically polysemous: run a race, run a company. That is one reason they are hard to master, and why a translation equivalent rarely covers the same range of senses. The myth is that each word has one meaning."
     },
     {
       "id": "construction-grammar--1",
@@ -3399,9 +3399,9 @@
       "concept": "speech-acts",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In everyday use, \"Can you tell me where the library is?\" functions mainly as a question about the listener's ability.",
-      "answer": false,
-      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act."
+      "prompt": "In everyday use, \"Can you tell me where the library is?\" works mainly as a request, even though its form is a question about ability.",
+      "answer": true,
+      "why": "It has the form of a question about ability and the force of a request for directions. Answering \"Yes, I can\" and walking away responds to the literal form and misses the act. The myth is that meaning is what the words literally say."
     },
     {
       "id": "implicature-and-the-cooperative-principle--1",

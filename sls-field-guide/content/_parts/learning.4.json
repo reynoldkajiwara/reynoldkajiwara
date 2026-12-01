@@ -489,9 +489,9 @@
       "concept": "zpd-scaffolding",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In graduated feedback, a tutor begins with explicit correction and moves to subtle hints later.",
-      "answer": false,
-      "why": "It runs the other way. The tutor starts with the most implicit help and becomes more explicit only if the learner needs it, so the learner does as much of the work as possible."
+      "prompt": "In graduated feedback, a tutor begins with the most implicit hint and becomes more explicit only if the learner needs it.",
+      "answer": true,
+      "why": "Starting with the least help lets the learner do as much of the work as possible, and the help then fades. The tempting reverse, opening with explicit correction, takes the thinking away from the learner."
     },
     {
       "id": "zpd-scaffolding--4",
@@ -564,7 +564,7 @@
       "choices": [
         "Rapid acquisition, since living abroad supplies plenty of input",
         "Normal acquisition, since adults learn mainly by studying rules",
-        "Early fossilization, since she began after the critical period",
+        "Early fossilization, since she began learning Spanish after the critical period",
         "Limited acquisition, since her social and psychological distance is high"
       ],
       "answer": 3,
@@ -603,8 +603,8 @@
       "choices": [
         "Record dinner-table talk over months and follow how students' choices change",
         "Give a grammar test of polite verb forms before and after the stay",
-        "Run a lab experiment timing how fast students recognize polite forms",
-        "Survey students once about their attitudes toward Japanese culture"
+        "Run a lab experiment timing how fast students recognize polite verb forms",
+        "Survey students once about their attitudes toward Japanese culture and politeness"
       ],
       "answer": 0,
       "why": "Language socialization research relies on long-term recordings of everyday interaction in the community. A grammar test or reaction-time study captures knowledge of forms, not how use is learned in context, and a one-time survey captures attitudes rather than socialization."
@@ -707,7 +707,7 @@
       "prompt": "A researcher averages the scores of 40 learners at four time points, finds steady improvement, and concludes that each learner improves steadily. What is the CDST objection?",
       "choices": [
         "The sample is too small to detect any improvement at all",
-        "Steady gains prove that acquisition follows a fixed order",
+        "Steady gains prove that acquisition follows a fixed developmental order",
         "Linear gains show that input frequency is the only cause",
         "Averages can smooth over individual paths full of dips and jumps"
       ],

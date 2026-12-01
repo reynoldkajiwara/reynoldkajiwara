@@ -2195,9 +2195,9 @@
       "scenario": true,
       "prompt": "A teacher notices that her Korean, Arabic and Portuguese speaking students all write \"She goed home\" at about the same stage. Why is this a problem for the strong Contrastive Analysis Hypothesis?",
       "choices": [
-        "It shows the students were not drilled enough on irregular verb forms",
+        "It shows the students were not drilled enough on the irregular past tense forms",
         "It proves the first language has no effect on learning a second language",
-        "The same error from three unrelated first languages cannot be put down to transfer",
+        "The same error from three unrelated first languages cannot come from transfer",
         "It shows negative transfer is stronger than positive transfer in grammar"
       ],
       "answer": 2,
@@ -2304,9 +2304,9 @@
       "scenario": true,
       "prompt": "A researcher collects writing from learners of English whose first languages are Spanish and Japanese. Both groups often write \"childs\" and \"mouses.\" What is the best explanation?",
       "choices": [
-        "Transfer of plural patterns from both first languages",
+        "Transfer of plural patterns from both of the learners' first languages",
         "Random slips caused by writing under time pressure",
-        "Overgeneralization of the regular plural rule as learners build a system",
+        "Overgeneralizing the regular plural rule while building a system",
         "Avoidance of irregular nouns that the learners find difficult"
       ],
       "answer": 2,
@@ -2344,6 +2344,22 @@
       "why": "Errors recur and reveal a rule; mistakes are slips the speaker can repair. Avoidance is the trap Schachter pointed out: a structure the learner steers around never shows up as an error, so error counts alone can mislead."
     },
     {
+      "id": "error-analysis--5",
+      "concept": "error-analysis",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "In a rushed text message a learner writes \"I see her yesterday\", rereads it and changes \"see\" to \"saw\" without help. In her essays she uses the past tense correctly. In Corder's terms, what was the first version?",
+      "choices": [
+        "An error",
+        "A mistake",
+        "Fossilization",
+        "Transfer"
+      ],
+      "answer": 1,
+      "why": "She fixes it herself and gets the form right elsewhere, so it is a performance slip: a mistake. An error is systematic; it recurs and the learner cannot yet correct it alone. Nothing suggests the form is stuck for good or comes from her first language."
+    },
+    {
       "id": "interlanguage--1",
       "concept": "interlanguage",
       "type": "recall",
@@ -2364,7 +2380,7 @@
       "scenario": true,
       "prompt": "A researcher scores learner essays only by counting every place the English differs from what a native speaker would write. Which criticism from interlanguage research applies most directly?",
       "choices": [
-        "It ignores the natural order in which grammatical morphemes are acquired",
+        "It ignores the natural order in which English grammatical morphemes are acquired",
         "It assumes that errors come mainly from the learner's first language",
         "It treats learner language as a failed copy and misses the learner's own rules",
         "It measures consciously learned rules instead of acquired knowledge"
@@ -2502,9 +2518,9 @@
       "concept": "fossilization",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Fossilization usually affects a learner's whole language at once rather than particular features.",
-      "answer": false,
-      "why": "It is usually selective. A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck."
+      "prompt": "Fossilization usually affects particular features of a learner's language rather than the whole language at once.",
+      "answer": true,
+      "why": "A speaker can be highly advanced overall while one or two features, such as articles or plural endings, stay stuck. The tempting picture of a whole language frozen in place is what makes fossilization sound like a verdict on adult learners."
     },
     {
       "id": "fossilization--4",
@@ -2630,7 +2646,7 @@
         "It is sound, because input alone reliably produces accurate speech",
         "Massive input is essential, but accuracy usually also needs output and feedback",
         "It is mistaken, because adults must study rules before input can help",
-        "It is mistaken, because video raises the affective filter and blocks input"
+        "It is mistaken, because video raises the affective filter and so blocks the input"
       ],
       "answer": 1,
       "why": "The ad is Krashen's position at full strength. The field kept the first half (lots of understandable input) and dropped \"input is enough,\" since learners with years of input still show gaps. The third choice overcorrects, and nothing suggests video blocks input."
@@ -2640,9 +2656,9 @@
       "concept": "monitor-model",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Krashen held that grammar rules studied in class gradually turn into acquired knowledge with enough practice.",
-      "answer": false,
-      "why": "That is the position he rejected. In his model learning and acquisition never connect, and learned rules serve only as a monitor. The idea that practice turns stated rules into automatic skill belongs to other theories and is one of the main points on which researchers disagree with him."
+      "prompt": "Krashen held that grammar rules studied in class never turn into acquired knowledge and serve only as a monitor that edits output.",
+      "answer": true,
+      "why": "In his model learning and acquisition never connect. The idea that practice turns stated rules into automatic skill belongs to other theories, and it is one of the main points on which researchers disagree with him."
     },
     {
       "id": "monitor-model--5",
@@ -2703,10 +2719,10 @@
       "scenario": true,
       "prompt": "A teacher wants more negotiation for meaning during pair work. Which activity is most likely to produce it?",
       "choices": [
-        "Each partner holds half of a bus timetable, and together they must plan a trip",
+        "Each partner holds half a bus timetable, and they must plan a trip together",
         "Partners take turns reading a model dialogue aloud from the textbook",
         "Partners chat freely about whatever they did over the weekend",
-        "Partners each complete a grammar worksheet and then compare answers"
+        "Partners each complete a grammar worksheet on their own and then compare answers"
       ],
       "answer": 0,
       "why": "An information gap makes each learner depend on what the other knows, so they have to check and clarify. Free chat lets speakers skip anything hard. Reading aloud and worksheets involve no exchange of unknown meaning."
@@ -2797,6 +2813,25 @@
       "why": "All three happen only when you produce language. Noticing is the private discovery of a gap, hypothesis testing is the experiment, and the metalinguistic function is reflection on the language itself."
     },
     {
+      "id": "output-hypothesis--5",
+      "concept": "output-hypothesis",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A student understood a short story easily when she heard it. Writing it down from memory, alone, she stops at a verb form she never had to think about while listening, tries two versions and works out the right one. Which idea does this best illustrate?",
+      "choices": [
+        "The Interaction Hypothesis",
+        "The Output Hypothesis",
+        "The Input Hypothesis",
+        "The Affective Filter Hypothesis"
+      ],
+      "answer": 1,
+      "why": "Producing the sentence showed her a gap that understanding it never did: Swain's point about output. The Interaction Hypothesis is about repairing breakdowns in conversation with a partner, and she is working alone. The Input Hypothesis credits understanding, and the affective filter is about anxiety blocking input.",
+      "contrasts": [
+        "interaction-hypothesis"
+      ]
+    },
+    {
       "id": "noticing-hypothesis--1",
       "concept": "noticing-hypothesis",
       "type": "recall",
@@ -2817,9 +2852,9 @@
       "scenario": true,
       "prompt": "A teacher gives students a short article with every past-tense ending printed in bold, then has them discuss the story. Which idea best justifies the bolding?",
       "choices": [
-        "It makes a form more likely to be noticed while students stay focused on meaning",
+        "It makes the form more likely to be noticed while students focus on meaning",
         "It lowers anxiety so that more input gets through to the learner",
-        "It forces learners to produce the form, which tests their hypotheses",
+        "It forces learners to produce the form, which lets them test their hypotheses",
         "It delays the form until learners are developmentally ready for it"
       ],
       "answer": 0,
@@ -2913,13 +2948,29 @@
       "scenario": true,
       "prompt": "A program director wants to know whether a new course builds knowledge students can use in real conversation, not just knowledge of rules. Which measure fits that goal best?",
       "choices": [
-        "An untimed test where students mark sentences as correct or incorrect",
+        "An untimed test where students mark printed sentences as correct or incorrect",
         "A quiz that asks students to state the rule behind each correction",
         "A fill-in-the-blank exercise on the verb endings taught in the course",
         "A timed task where students repeat sentences they hear, focused on meaning"
       ],
       "answer": 3,
       "why": "Timed, meaning-focused tasks such as repeating sentences leave little chance to consult rules. Untimed judgments, rule statements and fill-in exercises let explicit knowledge do the work, so students can look good on them even when fluent use is weak."
+    },
+    {
+      "id": "implicit-explicit-knowledge--6",
+      "concept": "implicit-explicit-knowledge",
+      "type": "mcq",
+      "difficulty": 2,
+      "scenario": true,
+      "prompt": "On an untimed quiz, a student states the rule for third-person -s perfectly. In fast conversation she keeps saying \"she go\" and notices only afterward. What does her quiz answer show?",
+      "choices": [
+        "Explicit knowledge",
+        "Implicit knowledge",
+        "Procedural knowledge",
+        "Intake"
+      ],
+      "answer": 0,
+      "why": "Stating a rule when there is time is explicit knowledge. Implicit knowledge is what shows in fast, unplanned speech, and there she gets the form wrong. Procedural knowledge is a rule turned into a skill through practice, which she does not yet have. Intake is input a learner has noticed."
     },
     {
       "id": "skill-acquisition-theory--1",
@@ -3404,9 +3455,9 @@
       "concept": "zpd-scaffolding",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In graduated feedback, a tutor begins with explicit correction and moves to subtle hints later.",
-      "answer": false,
-      "why": "It runs the other way. The tutor starts with the most implicit help and becomes more explicit only if the learner needs it, so the learner does as much of the work as possible."
+      "prompt": "In graduated feedback, a tutor begins with the most implicit hint and becomes more explicit only if the learner needs it.",
+      "answer": true,
+      "why": "Starting with the least help lets the learner do as much of the work as possible, and the help then fades. The tempting reverse, opening with explicit correction, takes the thinking away from the learner."
     },
     {
       "id": "zpd-scaffolding--4",
@@ -3479,7 +3530,7 @@
       "choices": [
         "Rapid acquisition, since living abroad supplies plenty of input",
         "Normal acquisition, since adults learn mainly by studying rules",
-        "Early fossilization, since she began after the critical period",
+        "Early fossilization, since she began learning Spanish after the critical period",
         "Limited acquisition, since her social and psychological distance is high"
       ],
       "answer": 3,
@@ -3566,8 +3617,8 @@
       "choices": [
         "Record dinner-table talk over months and follow how students' choices change",
         "Give a grammar test of polite verb forms before and after the stay",
-        "Run a lab experiment timing how fast students recognize polite forms",
-        "Survey students once about their attitudes toward Japanese culture"
+        "Run a lab experiment timing how fast students recognize polite verb forms",
+        "Survey students once about their attitudes toward Japanese culture and politeness"
       ],
       "answer": 0,
       "why": "Language socialization research relies on long-term recordings of everyday interaction in the community. A grammar test or reaction-time study captures knowledge of forms, not how use is learned in context, and a one-time survey captures attitudes rather than socialization."
@@ -3670,7 +3721,7 @@
       "prompt": "A researcher averages the scores of 40 learners at four time points, finds steady improvement, and concludes that each learner improves steadily. What is the CDST objection?",
       "choices": [
         "The sample is too small to detect any improvement at all",
-        "Steady gains prove that acquisition follows a fixed order",
+        "Steady gains prove that acquisition follows a fixed developmental order",
         "Linear gains show that input frequency is the only cause",
         "Averages can smooth over individual paths full of dips and jumps"
       ],

@@ -483,7 +483,7 @@
         "A tutor, because students are learning Spanish while they use it",
         "A tutor, because the teacher's comments appear inside the software",
         "A tool, because it supports the writing while a person judges the language",
-        "Neither, because only programs with built-in exercises count as CALL"
+        "Neither, because only programs with built-in exercises can count as CALL at all"
       ],
       "answer": 2,
       "why": "The teacher, not the software, judges the Spanish. That makes the software a tool. Learning while using a program does not make it a tutor, and comments typed by a person inside software are still human feedback."
@@ -657,9 +657,9 @@
       "scenario": true,
       "prompt": "A department wants to add virtual reality headsets to its German course because students find them exciting. What advice best fits technology-mediated task-based teaching?",
       "choices": [
-        "Find out what learners will need to do in German, then judge whether VR serves those tasks",
+        "Find out what learners need to do in German, then judge whether VR serves those tasks",
         "Adopt the headsets, since motivation from new technology drives language learning",
-        "Avoid the headsets, since task-based teaching works only in face-to-face classrooms",
+        "Avoid the headsets, since task-based teaching can only work in face-to-face classrooms",
         "Adopt the headsets for grammar drills, since tutor-style practice suits new devices"
       ],
       "answer": 0,
@@ -724,9 +724,9 @@
       "concept": "online-blended-language-teaching",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "In a flipped language class, practice moves to homework and class time is used mainly for lectures.",
-      "answer": false,
-      "why": "It is the reverse. Learners meet new material at home, through videos or readings, so class time can go to practice and interaction."
+      "prompt": "In a flipped language class, learners meet new material at home so that class time can go to practice and interaction.",
+      "answer": true,
+      "why": "Videos or readings carry the new input outside class, which frees class time for speaking, listening and negotiating meaning. The common mix-up is the reverse: lectures in class and practice as homework."
     },
     {
       "id": "online-blended-language-teaching--4",
@@ -777,7 +777,7 @@
       "prompt": "A researcher notices that Japanese-speaking learners of English rarely use phrasal verbs and wonders whether this comes from their first language. Which design would test that best?",
       "choices": [
         "Count phrasal verbs in a large corpus of published English novels",
-        "Ask the Japanese-speaking learners to rate how hard phrasal verbs feel",
+        "Ask the Japanese-speaking learners to rate how difficult phrasal verbs feel to them",
         "Compare learners from several first languages writing the same kind of essay",
         "Collect more essays from Japanese-speaking learners at the same level"
       ],
@@ -826,8 +826,8 @@
       "prompt": "A student has reviewed 2,000 Korean words in a flashcard app for months and gets most cards right, but freezes when trying to use them in conversation. What is the best explanation?",
       "choices": [
         "The app's intervals are too long, so the words were never really learned",
-        "Cards build form-meaning links, but fluent use needs practice in real communication",
-        "Spaced repetition works only for languages that use the Roman alphabet",
+        "Cards build form-meaning links, but fluent use needs practice communicating",
+        "Spaced repetition works well only for languages that use the Roman alphabet",
         "Two thousand words is too few to hold any conversation in Korean"
       ],
       "answer": 1,
@@ -864,7 +864,7 @@
       "prompt": "You fail a card in a spaced repetition app that you had been reviewing about once a month. What does a typical system do next?",
       "choices": [
         "Deletes the card, since it has proven too hard to learn",
-        "Keeps the monthly interval, since one miss is just noise",
+        "Keeps the monthly interval, since one miss is probably just noise",
         "Brings the card back soon and rebuilds the interval from there",
         "Doubles the interval so you have more time to absorb it"
       ],

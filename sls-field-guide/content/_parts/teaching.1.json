@@ -363,7 +363,7 @@
       "scenario": true,
       "prompt": "A school district teaches English through grammar rules and translation, and wants students to be able to speak. Which recommendation best reflects what the field believes now?",
       "choices": [
-        "Ban grammar explanation and the students' own language from every English lesson",
+        "Ban grammar explanation and the students' own language from every single English lesson",
         "Replace translation homework with memorized dialogues and spoken pattern drills",
         "Hold back speaking practice until students have mastered the written grammar",
         "Keep explanation and some translation, and add regular practice at real communication"
@@ -407,9 +407,9 @@
       "prompt": "A language app has users repeat recorded sentences and swap in new words on cue, with a buzzer for every slip. Users score highly in the app but cannot hold a simple chat. Which diagnosis fits best?",
       "choices": [
         "The app supplies too little listening input for any acquisition to get started",
-        "The practice is mechanical, so users produce forms without using them to mean anything",
+        "The practice is mechanical: users produce forms without using them to mean anything",
         "The app never explains the grammar rules that lie behind each practice sentence",
-        "The users lack the kind of motivation that a vivid ideal future self would give"
+        "The users lack the kind of motivation that a vivid, detailed ideal future self would give"
       ],
       "answer": 1,
       "why": "This is audiolingual drilling in digital form, with the same limit: learners can get the form right without ever choosing it to express something. Practice helps fluency most when it is tied to meaning. The other choices name real ideas that the story gives no evidence for."
@@ -419,9 +419,9 @@
       "concept": "audiolingual-method",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "An audiolingual lesson typically began with the teacher explaining a grammar rule in the students' own language.",
-      "answer": false,
-      "why": "That describes grammar-translation. Audiolingual teachers kept the students' own language out, rarely explained grammar, and started from a spoken dialogue and drills."
+      "prompt": "An audiolingual lesson typically began with a spoken dialogue and drills, with little grammar explanation and none of the students' own language.",
+      "answer": true,
+      "why": "Speech came before writing, grammar was rarely explained, and the students' own language was kept out. The trap is confusing it with grammar-translation, where lessons begin with a rule explained in the students' own language."
     },
     {
       "id": "audiolingual-method--4",
@@ -512,7 +512,7 @@
       "choices": [
         "It is not, because neither partner is telling the other anything they do not already know",
         "It is, because students spend most of the lesson speaking English with a partner",
-        "It is, because the dialogue shows the language being used in a realistic situation",
+        "It is, because the dialogue shows the language being used in a realistic everyday situation",
         "It is not, because the teacher did not correct the students' pronunciation errors"
       ],
       "answer": 0,
@@ -537,9 +537,9 @@
       "concept": "communicative-language-teaching",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "Research on immersion classrooms suggested that plenty of meaningful communication, with no attention to form, is enough to make learners accurate.",
-      "answer": false,
-      "why": "Immersion learners became fluent and comprehended well but kept making persistent grammatical errors. That finding is one reason the field added focus on form to communicative teaching."
+      "prompt": "Research on immersion classrooms suggested that meaningful communication alone can leave learners fluent but inaccurate.",
+      "answer": true,
+      "why": "Immersion learners became fluent and understood well but kept making persistent grammatical errors. That finding is one reason the field added focus on form to communicative teaching. The myth is that communication alone makes learners accurate."
     },
     {
       "id": "task-based-language-teaching--1",
@@ -585,9 +585,9 @@
       "concept": "task-based-language-teaching",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "A task-based course is organized as a sequence of grammar structures, with a task added to practice each one.",
-      "answer": false,
-      "why": "That is task-supported teaching. In TBLT the tasks themselves are the units of the course, chosen for what learners need to do, and grammar is addressed when doing a task shows a need for it."
+      "prompt": "In task-based language teaching, the tasks themselves are the units of the course, and grammar is addressed when a task shows a need for it.",
+      "answer": true,
+      "why": "A course built as a sequence of grammar structures, with a task added to practice each one, is task-supported teaching. The trap is assuming that any course with tasks in it is task-based."
     },
     {
       "id": "task-based-language-teaching--5",

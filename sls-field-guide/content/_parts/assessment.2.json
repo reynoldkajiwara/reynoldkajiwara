@@ -484,9 +484,9 @@
       "concept": "standardized-proficiency-tests",
       "type": "tf",
       "difficulty": 2,
-      "prompt": "An applicant who scores just above a university's minimum has clearly demonstrated stronger English than one who scores just below it.",
-      "answer": false,
-      "why": "Every score carries measurement error, so a small gap around a cutoff is not a meaningful difference in ability. The cutoff is a policy line the institution has drawn."
+      "prompt": "An applicant who scores just above a university's minimum has not necessarily shown stronger English than one who scores just below it.",
+      "answer": true,
+      "why": "Every score carries measurement error, so a small gap around a cutoff is not a meaningful difference in ability. The tempting mistake is to read the cutoff, a policy line the institution has drawn, as a line in ability."
     },
     {
       "id": "standardized-proficiency-tests--4",
@@ -511,7 +511,7 @@
         "Its human examiners were giving inconsistent speaking scores",
         "It was offered only at test centers, which limited access",
         "Its short tasks covered little of the extended language use study requires",
-        "Its scores were reported on a scale that universities could not read"
+        "Its scores were reported on a scale that universities could not easily read"
       ],
       "answer": 2,
       "why": "The worry was about coverage of the construct: short, machine-scored tasks may not sample the long listening, speaking and writing that university work demands. The first two choices describe the opposite of the test's design, which is at home and machine-scored."
@@ -546,9 +546,9 @@
       "concept": "washback",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Washback is, by definition, a harmful effect of testing on teaching.",
-      "answer": false,
-      "why": "Washback is any effect of a test on teaching and learning. It is positive when the best preparation is practicing the real skill, and negative when it narrows learning to test formats."
+      "prompt": "Washback, the effect of a test on teaching and learning, can be positive as well as harmful.",
+      "answer": true,
+      "why": "Washback is positive when the best preparation is practicing the real skill, and negative when it narrows learning to test formats. The myth is that washback always means harmful teaching to the test."
     },
     {
       "id": "washback--4",
@@ -573,6 +573,22 @@
       ],
       "answer": 3,
       "why": "This is Hughes's advice: test directly the abilities you want students to develop. An indirect test of speaking invites students to study the indirect format instead of speaking."
+    },
+    {
+      "id": "washback--6",
+      "concept": "washback",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A national university entrance exam adds a speaking section. Within a year, tutoring companies sell speaking courses, publishers print new preparation books, and families spend more on test preparation. Which term best names these effects beyond the classroom?",
+      "choices": [
+        "Reliability",
+        "Washback",
+        "Impact",
+        "Practicality"
+      ],
+      "answer": 2,
+      "why": "Washback is a test's effect on teaching and learning. Impact is the wider term for its effects beyond the classroom: on publishers, tutoring and what families spend. The two are easy to blur because impact includes washback, but these effects reach well past any lesson."
     },
     {
       "id": "test-fairness-and-bias--1",
