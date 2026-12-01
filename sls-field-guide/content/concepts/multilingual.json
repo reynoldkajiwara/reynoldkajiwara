@@ -1920,7 +1920,8 @@
         "Larry Kimura",
         "William H. Wilson",
         "Kauanoe Kamanā",
-        "Sam L. Noʻeau Warner"
+        "Sam L. Noʻeau Warner",
+        "Noenoe K. Silva"
       ],
       "sources": [
         {
@@ -1946,6 +1947,12 @@
           "year": 1993,
           "kind": "web",
           "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf"
+        },
+        {
+          "cite": "Silva, N. K. (2004). Aloha betrayed: Native Hawaiian resistance to American colonialism. Duke University Press.",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://doi.org/10.1215/9780822386223"
         }
       ],
       "prereqs": [
@@ -1958,7 +1965,8 @@
         "pidgin-in-hawaii-schools"
       ],
       "hawaii": "This is Hawaiʻi's own story. The first Pūnana Leo opened in Kekaha, Kauaʻi, in 1984, and the first public Kaiapuni classes began in 1987 at Keaukaha Elementary in Hilo and Waiau Elementary in Pearl City.",
-      "confidence": "high"
+      "confidence": "high",
+      "manoa": "Noenoe K. Silva, a political scientist at UH Mānoa, read nineteenth- and early twentieth-century Hawaiian-language newspapers to refute the idea that Hawaiians passively accepted colonialism. Her book recounts the 1897 petition drive against annexation, which most Native Hawaiians signed."
     },
     {
       "id": "new-speakers",
@@ -1999,7 +2007,8 @@
         "Bernadette O'Rourke",
         "Joan Pujolar",
         "Fernando Ramallo",
-        "Richard Keao NeSmith"
+        "Richard Keao NeSmith",
+        "Laiana Wong"
       ],
       "sources": [
         {
@@ -2018,6 +2027,12 @@
           "year": 2018,
           "kind": "book",
           "url": "https://doi.org/10.1057/978-1-137-57558-6"
+        },
+        {
+          "cite": "Wong, L. (1999). Authenticity and the revitalization of Hawaiian. Anthropology & Education Quarterly, 30(1), 94–115.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1525/aeq.1999.30.1.94"
         }
       ],
       "prereqs": [
@@ -2029,7 +2044,7 @@
         "language-ideologies",
         "standard-language-ideology"
       ],
-      "hawaii": "Hawaiian is a central case. Many fluent speakers today learned through Hawaiian-medium schooling or university study, and community discussion of neo-Hawaiian versus the Hawaiian of mānaleo (native speakers) mirrors the international new-speaker debate.",
+      "hawaii": "Hawaiian is a central case. Many fluent speakers today learned through Hawaiian-medium schooling or university study. Laiana Wong argued that what counts as authentic Hawaiian is negotiated, with competing groups each claiming the link to traditional speech, echoing the international new-speaker debate.",
       "confidence": "high"
     },
     {
