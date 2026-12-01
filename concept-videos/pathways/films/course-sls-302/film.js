@@ -48,7 +48,7 @@ const ACC = { R: '#C0392B', T: '#1E7A72', P: '#7A3E8E', B: '#2F55A0' };
 const CAP = {
   s1: [[3, 3, 4, 3, 4], { 6: ACC.T, 14: ACC.P, 16: ACC.R }],
   s2: [[3, 2, 5, 3, 5, 4, 4, 4], { 10: ACC.T, 17: ACC.B, 21: ACC.R, 22: ACC.P, 25: ACC.T }],
-  s3: [[2, 2, 4, 5, 4, 3, 3], { 1: ACC.T, 6: ACC.R, 7: ACC.R, 11: ACC.B, 16: ACC.P, 19: ACC.T }],
+  s3: [[4, 5, 4, 5, 4, 3, 3], { 2: ACC.P, 3: ACC.P, 6: ACC.T, 11: ACC.R, 12: ACC.R, 16: ACC.B, 21: ACC.P, 24: ACC.T }],
   s4: [[3, 3, 2, 4, 4, 5, 3, 3, 2, 3], { 20: ACC.B, 22: ACC.T, 27: ACC.R, 28: ACC.P, 30: ACC.T }],
 };
 const CHUNKS = buildChunks(LINES, WORDS, VO, CAP);
@@ -199,23 +199,25 @@ function standScene(t) {
   for (let i = 0; i < 7; i++) cut(10 + i * 86, -1000, 86, 100, 6, i % 2 ? C.white : C.red, 343 + i, .6);
   cut(410, -680, 150, 120, 8, C.cream, 350, .4); cup(450, -580, .4, t, C.red); cup(520, -580, .4, t + 1, C.navy);
   cut(30, -110, 560, 120, 4, C.woodD, 359, .4);
-  person('colleague', { x: 300, y: -100, s: .86, turn: -.4, gaze: [-.8, -.2], expr: states(t, [[0, 'neutral'], [wt('s3', 5), 'unsure'], [wt('s3', 12), 'curious'], [wt('s3', 16), 'pleased']]),
-    armL: states(t, [[0, 'rest'], [wt('s3', 16) - .2, 'present'], [wt('s3', 22), 'rest']]), armR: 'rest' }, t);
+  person('colleague', { x: 300, y: -100, s: .86, turn: -.4, gaze: [-.8, -.2], expr: states(t, [[0, 'neutral'], [wt('s3', 10), 'unsure'], [wt('s3', 17), 'curious'], [wt('s3', 21), 'pleased']]),
+    armL: states(t, [[0, 'rest'], [VO.s3 + .4, 'wave'], [wt('s3', 5), 'rest'], [wt('s3', 21) - .2, 'present'], [wt('s3', 27), 'rest']]), armR: 'rest' }, t);
   cut(10, -200, 600, 210, 10, C.wood, 360, 1); cut(0, -220, 620, 30, 8, C.woodD, 361, .8); for (let i = 0; i < 3; i++) cut(40 + i * 190, -150, 150, 6, 2, C.woodD, 0, 0, 0, 0);
   // the cup slides across to the edge of the counter once the order is understood
-  const cx = lerp(380, 90, eio(seg(t, wt('s3', 20), wt('s3', 22) + .2))); cup(cx, -222, .7, t, C.red);
+  const cx = lerp(380, 90, eio(seg(t, wt('s3', 25), wt('s3', 27) + .2))); cup(cx, -222, .7, t, C.red);
   // the order: a bubble of marks; it cracks on "breaks down"; mended (taped) on "repair"; answered with the recast and a check
-  const o1 = SPR.card(t, wt('s3', 1) - .3), gap = 26 * eo(seg(t, wt('s3', 6) - .1, wt('s3', 6) + .3)) * (1 - eio(seg(t, wt('s3', 11) - .2, wt('s3', 11) + .4))), tp = eo(seg(t, wt('s3', 11) + .1, wt('s3', 11) + .5));
+  const o1 = SPR.card(t, wt('s3', 6) - .3), gap = 26 * eo(seg(t, wt('s3', 11) - .1, wt('s3', 11) + .3)) * (1 - eio(seg(t, wt('s3', 16) - .2, wt('s3', 16) + .4))), tp = eo(seg(t, wt('s3', 16) + .1, wt('s3', 16) + .5));
   crackedBubble(-230, -780, 330, 150, gap, tp, Math.min(1, o1), t);
-  const q = SPR.card(t, wt('s3', 7)) * (1 - seg(t, wt('s3', 11), wt('s3', 11) + .3));
+  const q = SPR.card(t, wt('s3', 12)) * (1 - seg(t, wt('s3', 16), wt('s3', 16) + .3));
   if (q > 0) { bub(320, -900, 170, 140, '#FCE7C8', Math.min(1, q), 'dot', 370, 1, 0); g().save(); g().translate(320, -900); g().scale(Math.min(1, q), Math.min(1, q)); g().strokeStyle = C.redD; g().lineWidth = 12; g().lineCap = 'round'; g().beginPath(); g().arc(0, -18, 24, Math.PI * 1.05, Math.PI * 2.4); g().lineTo(0, 14); g().stroke(); g().fillStyle = C.redD; g().beginPath(); g().arc(0, 40, 7, 0, 6.3); g().fill(); g().restore(); }
-  const fb = SPR.card(t, wt('s3', 15) - .2);
+  const fb = SPR.card(t, wt('s3', 20) - .2);
   if (fb > 0) { const s = Math.min(1, fb); bub(300, -920, 300, 140, '#DDEFE9', s, 'block', 380, 1, 2); g().save(); g().translate(300, -920); g().scale(s, s); g().fillStyle = ACC.T; g().fillRect(-30, -30, 44, 18); g().restore(); check(410, -990, s * 1.1); }
-  const sp = seg(t, wt('s3', 19) - .1, wt('s3', 19) + .7);
+  const sp = seg(t, wt('s3', 24) - .1, wt('s3', 24) + .7);
   if (sp > 0 && sp < 1) { g().save(); g().translate(300, -920); g().strokeStyle = `rgba(226,169,59,${1 - sp})`; g().lineWidth = 8; g().lineCap = 'round'; for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283; g().beginPath(); g().moveTo(Math.cos(a) * (170 + sp * 40), Math.sin(a) * (100 + sp * 30)); g().lineTo(Math.cos(a) * (200 + sp * 70), Math.sin(a) * (120 + sp * 50)); g().stroke(); } g().restore(); }
-  person('student', { x: -280, y: 30, s: .86, turn: .4, gaze: t < wt('s3', 15) ? [.7, -.5] : [.8, -.7], expr: states(t, [[0, 'neutral'], [wt('s3', 6), 'unsure'], [wt('s3', 11), 'curious'], [wt('s3', 16), 'pleased']]),
-    armL: 'rest', armR: states(t, [[0, 'rest'], [wt('s3', 1) - .2, 'present'], [wt('s3', 6), 'think'], [wt('s3', 10), 'open'], [wt('s3', 14), 'rest'], [wt('s3', 22), 'present']]) }, t);
-  blades(-280, 30, .86 * .94);
+  // she skates up to the stand while the hypothesis is named, and the vendor waves her over
+  const arrive = eio(seg(t, VO.s3 - .3, wt('s3', 5))), sx3 = lerp(-560, -280, arrive);
+  person('student', { x: sx3, y: 30, s: .86, turn: .4, walk: arrive > 0 && arrive < 1 ? { ph: t * 6, amt: .3 } : null, gaze: t < wt('s3', 20) ? [.7, -.5] : [.8, -.7], expr: states(t, [[0, 'neutral'], [wt('s3', 11), 'unsure'], [wt('s3', 16), 'curious'], [wt('s3', 21), 'pleased']]),
+    armL: 'rest', armR: states(t, [[0, 'rest'], [wt('s3', 6) - .2, 'present'], [wt('s3', 11), 'think'], [wt('s3', 15), 'open'], [wt('s3', 19), 'rest'], [wt('s3', 27), 'present']]) }, t);
+  blades(sx3, 30, .86 * .94);
   layer(g(), cam, W, FY, 1.3);
   blob(-640, 290, 380, 120, C.snow, 390, .8); blob(560, 300, 420, 120, C.snow, 391, .8);
   cut(-520, 170, 300, 50, 12, C.red, 392, 1); cut(-500, 210, 16, 60, 4, C.woodD, 393, .5); cut(-260, 210, 16, 60, 4, C.woodD, 394, .5); blob(-380, 160, 120, 34, C.mustard, 395, .6);
@@ -337,8 +339,8 @@ BUBS.forEach((b, i) => EV.push({ t: lerp(VO.s2 + .3, wt('s2', 10), i / (BUBS.len
 EV.push({ t: TR[1].t0, type: 'flip', pan: 0 });
 for (const [w] of ROWS) EV.push({ t: wt('s2', w) - .25, type: 'pop', pan: -.3 }, { t: wt('s2', w), type: 'grow', d: .6, pan: .1 });
 EV.push({ t: TR[2].t0, type: 'flip', pan: 0 });
-EV.push({ t: wt('s3', 1) - .3, type: 'bubble', n: 3, pan: -.3 }, { t: wt('s3', 6) - .1, type: 'tear', d: .4, pan: -.3 }, { t: wt('s3', 7), type: 'pop', pan: .3 });
-EV.push({ t: wt('s3', 11) + .1, type: 'paper', pan: -.3 }, { t: wt('s3', 15) - .2, type: 'bubble', n: 2, pan: .3 }, { t: wt('s3', 19) - .1, type: 'ding', pan: .3 }, { t: wt('s3', 20), type: 'toss', pan: 0 });
+EV.push({ t: wt('s3', 6) - .3, type: 'bubble', n: 3, pan: -.3 }, { t: wt('s3', 11) - .1, type: 'tear', d: .4, pan: -.3 }, { t: wt('s3', 12), type: 'pop', pan: .3 });
+EV.push({ t: wt('s3', 16) + .1, type: 'paper', pan: -.3 }, { t: wt('s3', 20) - .2, type: 'bubble', n: 2, pan: .3 }, { t: wt('s3', 24) - .1, type: 'ding', pan: .3 }, { t: wt('s3', 25), type: 'toss', pan: 0 });
 EV.push({ t: TR[3].t0, type: 'zoom', pan: 0 });
 EV.push({ t: wt('s4', 19) - .4, type: 'lift', pan: 0 }, { t: L0 + .9, type: 'wobble', d: 2.4, pan: 0 }, { t: wt('s4', 27) - .2, type: 'whip', d: .4, pan: 0 }, { t: wt('s4', 28), type: 'arc', d: .8, pan: .2 });
 EV.push({ t: TSTART(), type: 'title' });
