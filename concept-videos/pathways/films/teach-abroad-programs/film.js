@@ -29,7 +29,7 @@ const CAP = {
   t3: [[3, 3, 5], { 4: CORAL, 5: CORAL, 9: CORAL, 10: CORAL }],
   t4: [[3, 5, 3, 3], { 1: GOLD, 2: GOLD, 5: GOLD, 6: GOLD, 8: MINT, 9: MINT, 10: MINT, 12: SKY }],
   t5: [[3, 3, 4, 4], { 1: GOLD, 2: GOLD, 6: SKY, 7: SKY }],
-  t6: [[3, 4, 4, 4, 4], { 0: GOLD, 3: SKY, 4: SKY, 5: SKY, 9: SKY, 10: SKY, 12: GOLD, 13: GOLD }],
+  t6: [[3, 3, 5, 4], { 2: GOLD, 4: SKY, 5: SKY, 11: GOLD, 12: GOLD, 13: GOLD, 14: GOLD }],
   t7: [[2, 3, 3, 3, 4, 4], { 3: CORAL, 7: CORAL, 12: CORAL, 13: CORAL, 15: MINT, 16: MINT, 17: MINT }],
   t8: [[2, 3, 3, 4], { 0: GOLD, 3: GOLD, 4: GOLD, 9: SKY, 10: SKY, 11: SKY }],
 };
@@ -295,7 +295,7 @@ function classScene(t) {
 // ───────── scene 4: what it takes to get in
 function entryCam(t) {
   const t0 = TR[2].t0;
-  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -640, 1.05], [wt('t6', 5), -40, -810, 1.55], [wt('t6', 13), 40, -780, 1.4], [VO.t7 - .5, 0, -600, 1.3]]);
+  let c = camAt(t, [[t0, -220, -220, 1.2], [VO.t5 + 1.4, -60, -220, 1.15], [wt('t5', 6), 40, -260, 1.05], [VO.t6 - .1, 0, -380, 1.0], [wt('t6', 2), 0, -640, 1.05], [wt('t6', 5), -40, -810, 1.55], [wt('t6', 10), 40, -780, 1.4], [VO.t7 - .5, 0, -600, 1.3]]);
   const zt = TR[3].t0, v = eio(seg(t, zt - .1, zt + .5));
   c = { ...c, x: lerp(c.x, 0, v), y: lerp(c.y, -560, v), z: c.z * Math.exp(Math.log(3.2) * v) };
   return handheld(c, t, .9);
@@ -335,19 +335,19 @@ function entryScene(t) {
     expr: states(t, [[0, 'curious'], [wt('t5', 2), 'pleased'], [wt('t5', 6), 'unsure'], [stamp + .3, 'pleased']]),
     armR: states(t, [[0, 'hold'], [wt('t5', 1), 'raise'], [wt('t5', 4), 'hold'], [VO.t6 + .3, 'point']]), armL: 'rest',
     prop: t < VO.t6 + .3 ? { type: 'diploma', hand: 'R' } : null }, t);
-  // the eligibility page slides in and the camera zooms to the line that names the program
+  // a generic eligibility page slides in, the camera zooms to the certificate line, and a CHECK stamp lands on this year's rules
   const ds = eo(seg(t, VO.t6 - .3, VO.t6 + .6));
   if (ds > 0) {
     g.save(); g.translate(lerp(900, 0, ds), -760); g.rotate(lerp(.2, -.015, ds));
     rr(-330, -340, 660, 700, 36, 'rgba(2,10,20,.4)'); rr(-340, -360, 680, 700, 36, '#FDFBF5'); rr(-340, -360, 680, 110, [36, 36, 0, 0], '#2F86D6');
-    g.fillStyle = '#fff'; g.font = '800 54px Jost'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('EPIK eligibility', -290, -302);
+    g.fillStyle = '#fff'; g.font = '800 54px Jost'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('Eligibility', -290, -302);
     g.fillStyle = '#C9D3E6'; for (let i = 0; i < 3; i++) rr(-290, -210 + i * 46, 560 - i * 120, 22, 11, '#D5DCEB');
     const hl = eo(seg(t, wt('t6', 4), wt('t6', 5) + .3));
     rr(-300, -66, 600 * hl + 1, 150, 22, 'rgba(255,201,77,.55)');
-    g.fillStyle = '#1F2A55'; g.font = '700 44px Jost'; g.fillText('Second Language Studies', -280, -28); g.fillText('University of Hawaiʻi', -280, 34);
-    rr(-290, 130, 300, 22, 11, '#D5DCEB'); g.fillStyle = '#1F2A55'; g.font = '700 42px Jost'; g.fillText('TEFL certificate', -280, 210);
-    const ss = pop(t, wt('t6', 15), .45);
-    if (ss > 0) { g.save(); g.translate(170, 210); g.rotate(-.14); g.scale(ss, ss); g.strokeStyle = '#2FAF7E'; g.lineWidth = 8; g.beginPath(); g.roundRect(-112, -42, 224, 84, 16); g.stroke(); g.fillStyle = '#2FAF7E'; g.font = '800 46px Jost'; g.textAlign = 'center'; g.fillText('EXEMPT', 0, 4); g.restore(); }
+    g.fillStyle = '#1F2A55'; g.font = '700 44px Jost'; g.fillText('Teaching certificate', -280, -28); g.fillText('Waived for some majors', -280, 34);
+    rr(-290, 130, 300, 22, 11, '#D5DCEB'); g.fillStyle = '#1F2A55'; g.font = '700 42px Jost'; g.fillText("This year's rules", -280, 210);
+    const ss = pop(t, wt('t6', 11), .45);
+    if (ss > 0) { g.save(); g.translate(170, 210); g.rotate(-.14); g.scale(ss, ss); g.strokeStyle = '#2FAF7E'; g.lineWidth = 8; g.beginPath(); g.roundRect(-112, -42, 224, 84, 16); g.stroke(); g.fillStyle = '#2FAF7E'; g.font = '800 46px Jost'; g.textAlign = 'center'; g.fillText('CHECK', 0, 4); g.restore(); }
     g.fillStyle = '#D5DCEB'; rr(-290, 280, 420, 22, 11, '#D5DCEB');
     g.restore();
   }
@@ -478,7 +478,7 @@ EV.push({ t: wt('t4', 4), type: 'chalk', d: .8 }, { t: wt('t4', 8), type: 'grow'
 EV.push({ t: TR[2].t0, type: 'whip', d: .42 });
 for (let k = 0; k < 6; k++) EV.push({ t: TR[2].t0 + .1 + k * .2, type: 'step', pan: -.5 + k * .08 });
 EV.push({ t: wt('t5', 2), type: 'ding', pan: 0 }, { t: wt('t5', 10), type: 'stamp', pan: .4 }, { t: wt('t5', 11), type: 'ding', pan: 0 });
-EV.push({ t: VO.t6 - .3, type: 'paper', pan: .5 }, { t: wt('t6', 4), type: 'grow', d: .6 }, { t: wt('t6', 15), type: 'stamp', pan: .2 });
+EV.push({ t: VO.t6 - .3, type: 'paper', pan: .5 }, { t: wt('t6', 4), type: 'grow', d: .6 }, { t: wt('t6', 11), type: 'stamp', pan: .2 });
 EV.push({ t: TR[3].t0, type: 'pull', d: .9 });
 EV.push({ t: wt('t7', 3) - .1, type: 'pop', pan: -.4 }, { t: wt('t7', 6) - .05, type: 'pop', pan: 0 }, { t: wt('t7', 10) - .1, type: 'wobble', d: 1.5, pan: .4 }, { t: wt('t7', 15) - .1, type: 'pop', pan: .4 }, { t: wt('t7', 15) + .25, type: 'pop', pan: .5 });
 EV.push({ t: TR[4].t0, type: 'pull', d: .8 }, { t: TR[4].t0 + .35, type: 'ring' });

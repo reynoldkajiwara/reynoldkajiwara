@@ -28,7 +28,7 @@
         },
         {
           "myth": "Since it is called Pidgin, linguists classify it as a pidgin.",
-          "reality": "The name stuck from the plantation era. A pidgin has no native speakers. Hawaiʻi's Pidgin has been children's first language for generations, which makes it a creole. Linguists call it Hawaiʻi Creole."
+          "reality": "Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too. \"Hawaiʻi Creole\" is the technical classification: a pidgin has no native speakers, and Pidgin has been children's first language for generations."
         }
       ],
       "terms": [
@@ -599,7 +599,7 @@
       "difficulty": 1,
       "prompt": "Linguists classify the language that people in Hawaiʻi call Pidgin as a pidgin, because it has no native speakers.",
       "answer": false,
-      "why": "The everyday name is misleading. A pidgin has no native speakers, but Hawaiʻi's Pidgin has been a first language for generations, which makes it a creole. Linguists call it Hawaiʻi Creole."
+      "why": "Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too. \"Hawaiʻi Creole\" is the technical classification: a pidgin has no native speakers, but Pidgin has been a first language for generations, which makes it a creole."
     },
     {
       "id": "hawaii-creole-pidgin--4",

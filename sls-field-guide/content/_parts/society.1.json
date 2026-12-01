@@ -490,7 +490,7 @@
         },
         {
           "myth": "The Pidgin spoken in Hawaiʻi is a pidgin.",
-          "reality": "Linguists classify it as a creole, Hawaiʻi Creole, because it has been the first language of people born in the islands for generations. The everyday name stuck from its plantation origins."
+          "reality": "Linguists classify it as a creole, Hawaiʻi Creole, because it has been the first language of people born in the islands for generations. Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too."
         }
       ],
       "terms": [
@@ -1033,7 +1033,7 @@
       "difficulty": 1,
       "prompt": "Linguists classify the language that people in Hawaiʻi call Pidgin as a creole.",
       "answer": true,
-      "why": "It has been the first language of people born in the islands for generations, which makes it a creole. The everyday name comes from its origins as a plantation pidgin."
+      "why": "It has been the first language of people born in the islands for generations, which makes it a creole. Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too; \"Hawaiʻi Creole\" is the technical classification."
     }
   ]
 }

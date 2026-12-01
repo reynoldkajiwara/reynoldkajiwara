@@ -557,7 +557,7 @@
       ],
       "tier": "extended",
       "order": 8,
-      "gist": "Adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
+      "gist": "The Fundamental Difference Hypothesis holds that adults learning a new language use different means from young children: their first-language knowledge and general problem solving, rather than a dedicated language-learning faculty.",
       "explain": [
         "Robert Bley-Vroman started from a contrast. Children acquiring their first language almost always succeed, follow similar paths and end up with the same grammar. Adult learners vary enormously, rarely become indistinguishable from native speakers, often stabilize short of the target, and are clearly helped by instruction and motivation. He argued that these differences are too large to be differences of degree.",
         "His Fundamental Difference Hypothesis says that the child's language-specific acquisition mechanism, which many linguists identify with Universal Grammar, is not available to adults in the same way. Adults work instead from their first language, which gives them a rough model of what a human language is like, plus general problem-solving abilities of the kind used to learn chess or chemistry.",
@@ -712,7 +712,7 @@
       ],
       "tier": "core",
       "order": 10,
-      "gist": "Conversation drives learning because, when understanding breaks down, speakers work to repair it, which makes input comprehensible and delivers feedback at the moment it is useful.",
+      "gist": "The Interaction Hypothesis holds that conversation drives learning because, when understanding breaks down, speakers work to repair it, which makes input comprehensible and delivers feedback when it is useful.",
       "explain": [
         "Michael Long accepted Krashen's point that learners need comprehensible input and asked how input becomes comprehensible. His answer, in the early 1980s, was interaction. Comparing conversations between native speakers with conversations between native speakers and learners, he found that the grammar of the speech differed little. What changed was the structure of the conversation: far more checking, repeating and rephrasing.",
         "This work to fix or prevent misunderstanding is negotiation for meaning. Its typical moves are clarification requests (\"Sorry, what?\"), confirmation checks (\"The red one?\") and comprehension checks (\"Do you follow?\"). Teresa Pica and colleagues showed that learners understood directions better when they could negotiate them than when the directions were simplified in advance.",
@@ -797,7 +797,7 @@
       ],
       "tier": "core",
       "order": 11,
-      "gist": "Understanding a language is not enough: having to speak or write it pushes learners to notice what they cannot yet say and to work out the grammar.",
+      "gist": "The Output Hypothesis holds that having to speak or write, not just understand, pushes learners to notice what they cannot yet say and to work out the grammar.",
       "explain": [
         "Merrill Swain studied children in Canadian French immersion, who had been taught largely in French for years. They came to understand it almost as well as native-speaking peers, yet their speaking and writing stayed noticeably inaccurate. Swain concluded that comprehensible input, the centerpiece of Krashen's Monitor Model, could not be the whole story. What these students lacked was pushed output: being required to say exactly what they meant, clearly and correctly.",
         "Her reasoning is that you can understand a sentence by leaning on vocabulary and context and skipping the grammar. You cannot produce one that way. Swain named three jobs that output does. It makes learners notice a gap between what they want to say and what they can say. It lets them test a hypothesis and see how listeners react. And it invites reflection, talking about the language itself to solve a problem.",
@@ -867,7 +867,7 @@
       "title": "The Noticing Hypothesis",
       "tier": "core",
       "order": 12,
-      "gist": "Learners only take in the features of a language that they consciously notice in what they hear and read.",
+      "gist": "Schmidt argued that learners learn the features of a language they consciously notice, and that the more they notice, the more they learn.",
       "explain": [
         "Richard Schmidt argued that exposure alone is not enough. For a feature of the language to become part of what a learner knows, the learner has to register it consciously, even briefly. What is merely heard is input; what is noticed becomes intake, the raw material learning can work on.",
         "The idea pushed back against the view that adults pick up languages the way children seem to, entirely without awareness. It gave teachers a reason to draw attention to form inside meaningful communication, for example by highlighting endings in a text or reformulating what a student just said.",
@@ -933,7 +933,7 @@
       "explain": [
         "Explicit knowledge is what you can state: 'add -s in the third person.' You are aware of it and can call it up when you have time. Implicit knowledge is what you just use, quickly and without awareness, the way native speakers know a sentence sounds wrong without being able to say why. Fluent conversation runs mostly on the second kind, because there is no time to consult rules.",
         "Researchers also separate two kinds of learning. In Jan Hulstijn's widely used definitions, explicit learning is deliberate: you set out to find the regularity and work out the rule. Implicit learning happens without intention or awareness, as the mind tallies patterns in what it hears. Children rely heavily on the implicit route. Adults can still learn implicitly, but it is slow and tends to miss small, redundant features such as word endings.",
-        "The live debate is the interface: can explicit knowledge become implicit? Stephen Krashen said no. Robert DeKeyser argues that practice turns stated rules into fast, automatic skill. Nick Ellis and Rod Ellis hold a middle view: explicit knowledge does not transform, but it helps learners notice forms so that implicit learning can do its work. Most researchers now accept some version of an interface.",
+        "The live debate is the interface: can explicit knowledge become implicit? Stephen Krashen said no. Robert DeKeyser argues that practice turns stated rules into fast, automatic skill. Both Ellises hold weak-interface views: Nick Ellis argues explicit knowledge does not become implicit but directs attention so implicit learning can work; Rod Ellis allows it to convert when the learner is developmentally ready, and to aid noticing. Most researchers now accept some version of an interface.",
         "Measuring the difference is hard. Rod Ellis showed that timed tasks with attention on meaning, such as repeating sentences aloud, pattern differently from untimed tests of rules. Critics reply that fast tests may tap automatized explicit knowledge, which behaves much like implicit knowledge in use. For a learner, the practical difference may be small."
       ],
       "example": "Mai aced every grammar quiz in her English classes in Hanoi. She can explain the present perfect better than her American roommate can. In conversation, though, she says 'I live here since August' and only catches it afterward. Her roommate cannot explain the rule at all and never gets it wrong. Mai has explicit knowledge of the form. Her roommate has implicit knowledge of it.",
@@ -1011,7 +1011,7 @@
       ],
       "tier": "extended",
       "order": 14,
-      "gist": "A language can be learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
+      "gist": "Skill acquisition theory holds that a language is learned like other complex skills: you start by knowing rules, and practice turns that knowledge into fast, fluent, eventually automatic use.",
       "explain": [
         "Skill acquisition theory comes from cognitive psychology, especially John R. Anderson's work on how people learn skills like solving geometry problems or programming. Learning starts with declarative knowledge, facts you can state (\"add -s after he, she, it\"). Practice turns it into procedural knowledge, the ability to do something without consulting the rule. With much more practice, performance becomes automatic: fast, accurate and needing little attention.",
         "Robert DeKeyser brought the model into second language research. In a study where learners practiced a small artificial language over many sessions, errors and response times fell steadily with practice, in the pattern seen for other skills. The gains were also specific: comprehension practice improved comprehension more than production, and production practice the reverse.",
@@ -1164,7 +1164,7 @@
       ],
       "tier": "extended",
       "order": 16,
-      "gist": "Learners can only produce the grammar their developing processing system can handle, so structures emerge in a fixed order and teaching works best on the next stage.",
+      "gist": "Pienemann proposed that learners produce only the grammar their processing system can handle, so structures emerge in a set order, and that teaching works best aimed at the next stage.",
       "explain": [
         "Manfred Pienemann's work grew out of research on learners of German, who acquired word-order rules in a fixed order, and his own classroom study found that teaching did not change it. His explanation is about speech production. To put a grammatical structure into a sentence, a speaker has to pass grammatical information between parts of that sentence, and learners build the procedures for doing so step by step.",
         "At first learners produce only words and memorized chunks. Next they can mark information on a single word (a plural ending), then share it within a phrase (agreement inside a noun phrase), then across a whole sentence (subject-verb agreement), and finally between clauses. Each level depends on the one below, so none can be skipped. Processability Theory uses this hierarchy to predict stages across many languages.",
@@ -1409,7 +1409,7 @@
       ],
       "tier": "core",
       "order": 19,
-      "gist": "We learn a language from the language we actually experience: the mind tracks how often words and patterns occur and builds grammar out of them.",
+      "gist": "Usage-based approaches hold that we learn a language from the language we actually experience: the mind tracks how often words and patterns occur and builds grammar out of them.",
       "explain": [
         "Usage-based approaches hold that grammar is not a set of abstract rules waiting in the mind. It grows out of experience. Each time you hear or use a phrase, your memory of it strengthens, and across thousands of examples the mind finds patterns. Following Adele Goldberg, the basic unit is the construction, a pairing of form and meaning that can be as small as a word ending or as large as a frame like 'the more you X, the more you Y.'",
         "Frequency does much of the work. Nick Ellis reviewed a large body of evidence that people are sensitive to how often sounds, words and sequences occur. Joan Bybee showed that very frequent forms are stored whole, which is why 'went' stays irregular. Michael Tomasello traced how children begin with specific memorized chunks and slowly generalize. This challenges the innatist view that input is too thin to learn from without a built-in Universal Grammar. General abilities, such as finding patterns and reading intentions, are said to be enough.",
@@ -1494,7 +1494,7 @@
       ],
       "tier": "core",
       "order": 20,
-      "gist": "Learning starts between people before it lives inside one person: we learn through interaction, using language and other cultural tools to think.",
+      "gist": "Sociocultural theory holds that learning starts between people before it lives inside one person: we learn through interaction, using language and other cultural tools to think.",
       "explain": [
         "Sociocultural Theory comes from the Russian psychologist Lev Vygotsky, who wrote in the 1920s and 1930s. His central claim is that higher mental abilities begin in social interaction and only later become individual. A child first solves a problem with a parent, talking it through, and later can do it alone. The talk does not just carry the thinking. It becomes the thinking.",
         "The key idea is mediation. Humans rarely act on the world directly. We use tools, and the most powerful tool is language. Learners move from being regulated by other people toward regulating themselves. You can hear the process in private speech, the muttering people do when a task gets hard, which eventually goes silent as inner speech. Internalization is the name for making what was shared your own.",
@@ -1963,7 +1963,7 @@
       ],
       "tier": "extended",
       "order": 26,
-      "gist": "Language develops from many interacting factors over time, so progress is nonlinear and variable, and individual learning paths rarely look like the group average.",
+      "gist": "Complex Dynamic Systems Theory holds that language develops from many interacting factors over time, so progress is nonlinear and variable, and individual learning paths rarely look like the group average.",
       "explain": [
         "Complex Dynamic Systems Theory (CDST) borrows ideas from the study of weather, ecosystems and other complex systems. Diane Larsen-Freeman brought it into SLA in 1997, and Kees de Bot, Wander Lowie and Marjolijn Verspoor developed it further. A learner's language is treated as a system of many parts, such as vocabulary, grammar, motivation, input and social setting, all affecting one another and changing over time.",
         "Because the parts interact, change is nonlinear: small causes can have large effects, and progress comes in plateaus, setbacks and sudden jumps. Variability, the ups and downs from one day to the next, is treated as information rather than measurement noise. A burst of variability can come just before a learner moves to a new stage. Systems can also settle into attractor states, stable patterns that are hard to shift.",
@@ -2802,10 +2802,10 @@
       "type": "recall",
       "difficulty": 2,
       "prompt": "A student has lived in Tokyo for three years, chats easily, and still drops particles constantly. How would the Noticing Hypothesis explain that?",
-      "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and what is not noticed is not learned.",
+      "answer": "Exposure alone does not turn input into intake. The particles carry little meaning in fast conversation, so the student has never had to consciously register them, and on Schmidt's account what is not noticed does not become intake.",
       "points": [
         "Input is not the same as intake",
-        "Learning needs conscious attention to the form",
+        "Attention to a form, in Schmidt's view, is what turns input into intake",
         "Low-salience forms are easy to never notice"
       ]
     },
@@ -2832,7 +2832,7 @@
       "difficulty": 1,
       "prompt": "According to the Noticing Hypothesis, adults acquire grammar mainly without being aware of it, as long as they get enough comprehensible input.",
       "answer": false,
-      "why": "That is the position Schmidt was arguing against. He held that learners must consciously register a form for it to become intake."
+      "why": "That is the position Schmidt was arguing against. He argued that consciously registering a form is what turns it into intake, and that more noticing leads to more learning."
     },
     {
       "id": "noticing-hypothesis--4",
@@ -3096,9 +3096,9 @@
       "concept": "processability-theory",
       "type": "tf",
       "difficulty": 1,
-      "prompt": "Processability Theory predicts that learners can skip a developmental stage if the structure is taught explicitly.",
+      "prompt": "According to Processability Theory, explicit teaching lets learners skip a developmental stage.",
       "answer": false,
-      "why": "Each stage depends on the processing procedures of the one below, so stages cannot be skipped. Teaching can speed movement to the next stage, not leap over it."
+      "why": "The theory holds that each stage depends on the processing procedures of the one below, so teaching can speed movement to the next stage but not leap over it. That is the theory's prediction; later classroom studies gave it mixed support."
     },
     {
       "id": "processability-theory--5",

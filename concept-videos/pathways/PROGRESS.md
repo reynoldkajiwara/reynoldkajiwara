@@ -392,3 +392,13 @@ byte-identical (same packet data, sizes and timestamps). Result: 41.87 s, 7.83 M
 byte-identical; poster, sheet and stills unchanged (they are picture only). `content/films.json` did not change.
 To do the same for another film: `build.sh` with `SKIP_VIDEO=1` re-encodes the picture in its delivery pass; copying the old
 delivery file's video stream as above avoids that.
+
+# Accuracy fixes to two films (December 2026)
+
+Two films changed one narration line each, with only that line re-voiced (the other clips are byte-identical) and the picture
+re-rendered by `build.sh`. No changes to `kit/`, `engine/` or any other film.
+
+| Film | Change | Length | Size | Notes |
+|---|---|---|---|---|
+| course-sls-302 | s4 now opens "And one theory you would explore holds that", so skill acquisition is voiced as a theory's claim (the concept's gist now attributes it too); every `wt('s4', i)` moved by six words and the s4 caption chunks were re-split | 43.4 s (was 41.2) | 7.77 MB | -14.1 LUFS; voice 11.4 dB over music; qa 0/0/0; freezedetect: none; speech check 0 mismatches; poster unchanged |
+| teach-abroad-programs | t6 ("EPIK's eligibility page names ... as exempt from its TEFL certificate rule") replaced by "Some programs waive a teaching certificate for majors like this one. Check this year's rules."; the card now reads "Eligibility" with no program named, and its stamp says CHECK; one camera key moved so the stamp shows clear of the caption | 46.0 s (was 48.1) | 7.79 MB | -14.1 LUFS; voice 13.6 dB over music; freezedetect: only the end title's last moments, as before; speech check 0 mismatches; `qa.mjs` cannot run on this film (it predates `window.QA`); poster unchanged |

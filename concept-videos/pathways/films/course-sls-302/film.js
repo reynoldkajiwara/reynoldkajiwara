@@ -49,7 +49,7 @@ const CAP = {
   s1: [[3, 3, 4, 3, 4], { 6: ACC.T, 14: ACC.P, 16: ACC.R }],
   s2: [[3, 2, 5, 3, 5, 4, 4, 4], { 10: ACC.T, 17: ACC.B, 21: ACC.R, 22: ACC.P, 25: ACC.T }],
   s3: [[2, 2, 4, 5, 4, 3, 3], { 1: ACC.T, 6: ACC.R, 7: ACC.R, 11: ACC.B, 16: ACC.P, 19: ACC.T }],
-  s4: [[5, 5, 5, 3, 3, 2, 3], { 14: ACC.B, 16: ACC.T, 21: ACC.R, 22: ACC.P, 24: ACC.T }],
+  s4: [[3, 3, 2, 4, 4, 5, 3, 3, 2, 3], { 20: ACC.B, 22: ACC.T, 27: ACC.R, 28: ACC.P, 30: ACC.T }],
 };
 const CHUNKS = buildChunks(LINES, WORDS, VO, CAP);
 const person = (id, p, t) => P.person(id, p, onTwos(t));
@@ -225,7 +225,7 @@ function standScene(t) {
 
 // ───────── 4. the long evening track: she sets off with a rule card, wobbling; practice laps; fast, fluent, automatic
 const L0 = TR[3].t0, TEND = () => VEND(LAST) + .2;
-const vel = t => { if (t < L0) return 0; let v = lerp(110, 280, eio(seg(t, wt('s4', 16) - .3, wt('s4', 16) + .9))); v = lerp(v, 560, eio(seg(t, wt('s4', 21) - .4, wt('s4', 21) + .6))); return v * (1 - eio(seg(t, TEND(), TEND() + 1.8))); };
+const vel = t => { if (t < L0) return 0; let v = lerp(110, 280, eio(seg(t, wt('s4', 22) - .3, wt('s4', 22) + .9))); v = lerp(v, 560, eio(seg(t, wt('s4', 27) - .4, wt('s4', 27) + .6))); return v * (1 - eio(seg(t, TEND(), TEND() + 1.8))); };
 const XS = []; { let x = 0; for (let i = 0; i <= 3000; i++) { XS.push(x); x += vel(L0 + i / 120) / 120; } }
 const XAT = t => { const f = clamp((t - L0) * 120, 0, 3000), i = Math.floor(f); return lerp(XS[i], XS[Math.min(3000, i + 1)], f - i); };
 function lapsScene(t) {
@@ -240,23 +240,23 @@ function lapsScene(t) {
   { const i0 = Math.floor((cam.x - 900) / 620); for (let i = i0; i < i0 + 5; i++) { const x = i * 620 + 300; if (x < -200) continue; cut(x - 9, -760, 18, 700, 4, C.navyD, 520 + (i & 31), .5); blob(x, -780, 34, 34, C.lamp, 0, .5, 0);
     const lit = X > x; cut(x + 10, -720, 70, 46, 6, lit ? C.red : '#B9B2C4', 540 + (i & 31), .5); } }
   // her trail on the ice: wobbly at first, smooth by "fluent"
-  const steady = seg(t, wt('s4', 16), wt('s4', 22) + .3);
-  g().save(); g().strokeStyle = 'rgba(255,255,255,.85)'; g().lineWidth = 5; g().beginPath(); for (let k = 0; k <= 40; k++) { const tk = t - k * .05; if (tk < L0) break; const xk = XAT(tk), st = seg(tk, wt('s4', 16), wt('s4', 22) + .3); const yy = 34 + Math.sin(tk * 9) * 18 * (1 - st); k ? g().lineTo(xk, yy) : g().moveTo(xk, yy); } g().stroke(); g().restore();
+  const steady = seg(t, wt('s4', 22), wt('s4', 28) + .3);
+  g().save(); g().strokeStyle = 'rgba(255,255,255,.85)'; g().lineWidth = 5; g().beginPath(); for (let k = 0; k <= 40; k++) { const tk = t - k * .05; if (tk < L0) break; const xk = XAT(tk), st = seg(tk, wt('s4', 22), wt('s4', 28) + .3); const yy = 34 + Math.sin(tk * 9) * 18 * (1 - st); k ? g().lineTo(xk, yy) : g().moveTo(xk, yy); } g().stroke(); g().restore();
   const wob = Math.sin(t * 7) * .15 * (1 - steady), spd = vel(t) / 560;
   // the coach skates alongside, steady
-  const mx = X + 360; person('mentor', { x: mx, y: 30, s: .86, turn: -.3, lean: .06 * spd, walk: { ph: t * 5, amt: .25 * clamp(spd * 2) }, gaze: [-.8, -.3], expr: states(t, [[0, 'neutral'], [wt('s4', 16), 'pleased']]), armL: states(t, [[0, 'rest'], [wt('s4', 24), 'raise']]), armR: 'rest' }, t);
+  const mx = X + 360; person('mentor', { x: mx, y: 30, s: .86, turn: -.3, lean: .06 * spd, walk: { ph: t * 5, amt: .25 * clamp(spd * 2) }, gaze: [-.8, -.3], expr: states(t, [[0, 'neutral'], [wt('s4', 22), 'pleased']]), armL: states(t, [[0, 'rest'], [wt('s4', 30), 'raise']]), armR: 'rest' }, t);
   blades(mx, 30, .86);
-  const card = SPR.card(t, wt('s4', 13) - .4) * (1 - eio(seg(t, wt('s4', 21) - .2, wt('s4', 21) + .3)));
+  const card = SPR.card(t, wt('s4', 19) - .4) * (1 - eio(seg(t, wt('s4', 27) - .2, wt('s4', 27) + .3)));
   const a = person('student', { x: X, y: 30, s: .86, turn: .35, lean: wob + .08 * spd, walk: { ph: t * 5, amt: .25 + .1 * spd }, gaze: steady < 1 ? [.2, .2] : [.8, -.4],
-    expr: states(t, [[0, 'curious'], [L0 + .6, 'unsure'], [wt('s4', 17), 'neutral'], [wt('s4', 22), 'pleased']]),
-    armL: states(t, [[0, 'open'], [wt('s4', 22), 'rest'], [wt('s4', 24), 'wave'], [TEND() + 1.2, 'rest']]), armR: states(t, [[0, 'present'], [wt('s4', 21) + .2, 'open'], [wt('s4', 22) + .2, 'rest']]) }, t);
+    expr: states(t, [[0, 'curious'], [L0 + .6, 'unsure'], [wt('s4', 23), 'neutral'], [wt('s4', 28), 'pleased']]),
+    armL: states(t, [[0, 'open'], [wt('s4', 28), 'rest'], [wt('s4', 30), 'wave'], [TEND() + 1.2, 'rest']]), armR: states(t, [[0, 'present'], [wt('s4', 27) + .2, 'open'], [wt('s4', 28) + .2, 'rest']]) }, t);
   blades(X, 30, .86 * .94);
   // the rule card in her hand: a diagram of strokes (two arrows), put away once the skating is fast
   if (card > .01) { const [hx, hy] = a.handR, s = Math.min(1, card); g().save(); g().translate(hx + 10, hy - 70); g().rotate(-.08); g().scale(s, s); cut(-70, -55, 140, 110, 10, C.white, 560, .6);
     for (const d of [-1, 1]) { g().save(); g().translate(d * 22, 8); g().rotate(d * .45); cut(-9, -34, 18, 62, 8, C.navy, 561, .2, 0, 0); g().fillStyle = '#5B6274'; g().fillRect(-14, 30, 28, 5); g().restore(); }
     g().strokeStyle = C.red; g().lineWidth = 5; g().setLineDash([7, 7]); g().beginPath(); g().arc(0, 20, 52, Math.PI * 1.15, Math.PI * 1.85); g().stroke(); g().setLineDash([]); g().restore(); }
   // speed lines once she is fast
-  const fl = seg(t, wt('s4', 21), wt('s4', 21) + .4) * (1 - seg(t, TEND(), TEND() + 1.2));
+  const fl = seg(t, wt('s4', 27), wt('s4', 27) + .4) * (1 - seg(t, TEND(), TEND() + 1.2));
   if (fl > 0) { g().save(); g().strokeStyle = `rgba(255,255,255,${.7 * fl})`; g().lineWidth = 6; g().lineCap = 'round'; for (let i = 0; i < 4; i++) { const y = -340 + i * 70; g().beginPath(); g().moveTo(X - 230 - 30 * i, y); g().lineTo(X - 390 - 50 * i, y); g().stroke(); } g().restore(); }
   layer(g(), cam, W, FY, 1.3);
   { const i0 = Math.floor((cam.x * 1.3 - 1200) / 520); for (let i = i0; i < i0 + 6; i++) blob(i * 520 + 120 * h1(i), 280 + 30 * h1(i * 5), 300, 100, i % 2 ? C.snow : C.snowD, 580 + (i & 31), .8); }
@@ -337,7 +337,7 @@ EV.push({ t: TR[2].t0, type: 'flip', pan: 0 });
 EV.push({ t: wt('s3', 1) - .3, type: 'bubble', n: 3, pan: -.3 }, { t: wt('s3', 6) - .1, type: 'tear', d: .4, pan: -.3 }, { t: wt('s3', 7), type: 'pop', pan: .3 });
 EV.push({ t: wt('s3', 11) + .1, type: 'paper', pan: -.3 }, { t: wt('s3', 15) - .2, type: 'bubble', n: 2, pan: .3 }, { t: wt('s3', 19) - .1, type: 'ding', pan: .3 }, { t: wt('s3', 20), type: 'toss', pan: 0 });
 EV.push({ t: TR[3].t0, type: 'zoom', pan: 0 });
-EV.push({ t: wt('s4', 13) - .4, type: 'lift', pan: 0 }, { t: L0 + .9, type: 'wobble', d: 2.4, pan: 0 }, { t: wt('s4', 21) - .2, type: 'whip', d: .4, pan: 0 }, { t: wt('s4', 22), type: 'arc', d: .8, pan: .2 });
+EV.push({ t: wt('s4', 19) - .4, type: 'lift', pan: 0 }, { t: L0 + .9, type: 'wobble', d: 2.4, pan: 0 }, { t: wt('s4', 27) - .2, type: 'whip', d: .4, pan: 0 }, { t: wt('s4', 28), type: 'arc', d: .8, pan: .2 });
 EV.push({ t: TSTART(), type: 'title' });
 for (const e of EV) if (e.type !== 'vo' && e.type !== 'cue') e.t = +(e.t + 1 / 30).toFixed(3);
 EV.sort((a, b) => a.t - b.t);
