@@ -18,6 +18,43 @@ const SOURCE_KINDS = ['book', 'article', 'chapter', 'report', 'web'];
 const PATHWAY_FAMILIES = ['teach', 'build', 'serve', 'study'];
 const ASKERS = ['prospective student', 'current major', 'parent', 'colleague', 'employer', 'graduate applicant'];
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** General Education designations a course can carry (see src/lib/types.ts DESIGNATIONS). */
+export const DESIGNATIONS = ['WI', 'O', 'E', 'HAP', 'FGC', 'FQ', 'DS'];
+
+/**
+ * Course pages never say who teaches a course. The names of the people who have taught SLS courses (from the
+ * syllabi and the study app the course content was drawn from) are kept here only as salted SHA-256 hashes, so this
+ * public file does not list them either. A word in any course field except a reading citation whose hash is in the
+ * set is an error. A faculty member may still appear as the author of a published work in `readings`.
+ * To add a name: node -e 'console.log(require("crypto").createHash("sha256").update("sls-instructor:" + "<name in lower case, no diacritics>").digest("hex").slice(0, 16))'
+ */
+export const INSTRUCTOR_NAME_HASHES = new Set([
+  '08e89533a1460354', '1ffe29a4623f9384', 'f7fe5cb02de86f26', '3bd53b00ee1454e8', '5a8beb67b22714bb',
+  'df760bff0045e333', 'f7b176609ec5c2c6', '437dfcb6d87319c7', '777a06fe709f65b8', 'f6eac4af15b45aaa',
+  '87b913ef3e8b8531', 'dbba634843ec6cbd', '211843610b25d1d8', 'e4b28a3178dc8086', 'adb150a505f173b5',
+  '65b9e764d395eadd', '860f9b167ee89c4f', 'd85457a513d2b6c5', 'ec00c577a264307b', 'a23a92ab9d7ee3c3',
+  'c983eee617e8cffa', '23d17cd3f1b3981c', '79cd3eb1bf767a8e', 'f87927f08b5dd0f2', '11e32bb862984779',
+  '742212545cb5deae', '576d318a292cf61d', '16f650f28b3f40b0', 'ae972f19c61e19ba', 'f1340a6057ff58d1',
+]);
+
+/** A word as the name check compares it: lower case, diacritics and ʻokina removed. */
+const nameKey = (w) =>
+  String(w)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[ʻ'’‘`]/g, '')
+    .toLowerCase();
+
+/** The hash the name check compares against. */
+export const nameHash = (w) => createHash('sha256').update(`sls-instructor:${nameKey(w)}`).digest('hex').slice(0, 16);
+
+/** The words in `text` whose hash is in `hashes`: instructor names, as best a word list can tell. */
+export function instructorNameHits(text, hashes = INSTRUCTOR_NAME_HASHES) {
+  if (typeof text !== 'string') return [];
+  const words = text.match(/\p{L}+/gu) || [];
+  return [...new Set(words.filter((w) => hashes.has(nameHash(w))))];
+}
+
 /** A `checked` date: year and month. */
 const CHECKED_RE = /^\d{4}-(?:0[1-9]|1[0-2])$/;
 
@@ -91,7 +128,7 @@ export function loadContent(dir = CONTENT_DIR) {
  * strict = cross-file references must resolve (use for the full set).
  * In non-strict mode unresolved references to other files are warnings, so a single file can be checked alone.
  */
-export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
+export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes = INSTRUCTOR_NAME_HASHES } = {}) {
   const errors = [];
   const warnings = [];
   const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -111,7 +148,7 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
       if (/\bHawaii\b/.test(noUrl)) err(where, 'write Hawaiʻi with an ʻokina (U+02BB)');
       if (/Hawai['’‘`]i/.test(noUrl)) err(where, 'use the ʻokina character U+02BB in Hawaiʻi, not an apostrophe');
       if (/\bManoa\b/.test(noUrl)) err(where, 'write Mānoa with a kahakō');
-      if (/\b(Olelo|olelo)\b/.test(noUrl)) err(where, 'write ʻŌlelo with ʻokina and kahakō');
+      if (/(?<![^\P{L}ʻ])(?<![^\P{L}ʻ][ʻ'’])(Olelo|olelo)\b/u.test(noUrl)) err(where, 'write ʻŌlelo with ʻokina and kahakō');
     }
     if (/\b(TODO|TBD|lorem ipsum|UNVERIFIED)\b/i.test(s)) err(where, 'contains placeholder text');
   };
@@ -476,13 +513,76 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR } = {}) {
 
   // ── courses ──
   unique('courses', c.courses, (x) => x.code);
+  // A course's own text, apart from reading citations: no instructor names, and Lamakū, never Laulima.
+  const courseText = (where, s, max, { cite = false } = {}) => {
+    text(where, s, max, { cite });
+    if (typeof s !== 'string') return;
+    if (/laulima/i.test(s)) err(where, 'says Laulima; the learning management system is Lamakū');
+    if (!cite) {
+      for (const n of instructorNameHits(s, nameHashes)) {
+        err(where, `contains "${n}", the name of someone who teaches SLS courses; course pages never say who teaches a course (a name may appear only in a reading citation)`);
+      }
+    }
+  };
+  const courseList = (where, v, { min = 1, max, words, cite = false } = {}) => {
+    if (v == null) return;
+    if (!list(where, v, min, max)) return;
+    unique(where, v);
+    v.forEach((s, i) => courseText(`${where}[${i}]`, s, words, { cite }));
+  };
+  // The syllabus fields a course, an offering and a version share. All optional.
+  const courseDetail = (w, d) => {
+    if (d.designations != null && list(`${w}.designations`, d.designations, 1, DESIGNATIONS.length)) {
+      unique(`${w}.designations`, d.designations);
+      for (const x of d.designations) if (!DESIGNATIONS.includes(x)) err(`${w}.designations`, `"${x}" is not one of ${DESIGNATIONS.join(', ')}`);
+    }
+    courseList(`${w}.topics`, d.topics, { max: 14, words: 25 });
+    if (d.theories != null && list(`${w}.theories`, d.theories, 1, 10)) {
+      unique(`${w}.theories`, d.theories, (t) => t?.name);
+      d.theories.forEach((t, i) => {
+        courseText(`${w}.theories[${i}].name`, t?.name, 8);
+        courseText(`${w}.theories[${i}].gist`, t?.gist, 45);
+      });
+    }
+    courseList(`${w}.readings`, d.readings, { max: 14, words: 60, cite: true });
+    courseList(`${w}.resources`, d.resources, { max: 8, words: 40 });
+    if (d.assessment != null && list(`${w}.assessment`, d.assessment, 1, 10)) {
+      d.assessment.forEach((a, i) => {
+        courseText(`${w}.assessment[${i}].task`, a?.task, 25);
+        if (!Number.isInteger(a?.weight) || a.weight < 1 || a.weight > 100) err(`${w}.assessment[${i}]`, 'weight must be a whole percentage from 1 to 100');
+      });
+      const total = d.assessment.reduce((n, a) => n + (Number.isInteger(a?.weight) ? a.weight : 0), 0);
+      if (total !== 100) err(`${w}.assessment`, `weights add up to ${total}, not 100`);
+    }
+  };
   for (const x of c.courses) {
     const w = `course ${x.code}`;
     if (!/^[A-Z]{2,5} \d{3}[A-Z]?$/.test(x.code || '')) err(w, 'code must look like "SLS 302"');
-    text(`${w}.title`, x.title, 16);
-    text(`${w}.about`, x.about, 60);
+    courseText(`${w}.title`, x.title, 16);
+    courseText(`${w}.about`, x.about, 60);
     conceptRefs(`${w}.concepts`, x.concepts);
     if (!/^https:\/\/\S+$/.test(x.sourceUrl || '')) err(w, 'sourceUrl must start with https://');
+    if (x.prereq != null) courseText(`${w}.prereq`, x.prereq, 20);
+    courseDetail(w, x);
+    if (x.faq != null && list(`${w}.faq`, x.faq, 1, 6)) {
+      unique(`${w}.faq`, x.faq, (f) => f?.q);
+      x.faq.forEach((f, i) => {
+        courseText(`${w}.faq[${i}].q`, f?.q, 30);
+        courseText(`${w}.faq[${i}].a`, f?.a, 75);
+      });
+    }
+    for (const kind of ['offerings', 'versions']) {
+      const v = x[kind];
+      if (v == null || !list(`${w}.${kind}`, v, 2, 4)) continue;
+      unique(`${w}.${kind}`, v, (o) => o?.label);
+      v.forEach((o, i) => {
+        const wo = `${w}.${kind}[${i}]`;
+        courseText(`${wo}.label`, o?.label, 12);
+        if (o?.title != null) courseText(`${wo}.title`, o.title, 20);
+        if (o?.summary != null) courseText(`${wo}.summary`, o.summary, 70);
+        courseDetail(wo, o ?? {});
+      });
+    }
   }
 
   // ── readings ──

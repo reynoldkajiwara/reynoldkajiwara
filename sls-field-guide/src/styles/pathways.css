@@ -661,3 +661,169 @@
     text-align: left;
   }
 }
+
+/* ── Course page: what the syllabi add ── */
+
+/* Prerequisite and designations, under the header: the pathway's labelled rows, without a second rule under the header's. */
+.path-facts--course {
+  margin-bottom: var(--sp-6);
+}
+
+.ui-page-header + .path-facts--course {
+  border-top: 0;
+}
+
+.path-facts--course .path-facts__row:first-child {
+  padding-top: 0;
+}
+
+.path-desig {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path-desig__item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-width: 0;
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-ui);
+}
+
+.path-desig__item > .ui-tag {
+  flex: none;
+}
+
+.path-desig__note {
+  max-width: var(--w-measure);
+  margin-top: var(--sp-2);
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+/* Topics, resources: a ruled list without numbers. */
+.path-topics {
+  max-width: var(--w-measure);
+  margin: 0;
+  padding: 0;
+  border-top: var(--rule) solid var(--line);
+  list-style: none;
+}
+
+.path-topics > li {
+  padding: var(--sp-2) 0;
+  border-bottom: var(--rule) solid var(--line);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+/* The closed sections: theories, readings, resources, grade weights, questions. */
+.path-reveals {
+  max-width: var(--w-measure);
+}
+
+.path-reveals > .path-reveal + .path-reveal {
+  border-top: 0;
+}
+
+.path-reveal__count {
+  margin-left: auto;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-regular);
+}
+
+.path-reveal--course .path-reveal__summary {
+  padding: var(--sp-2) 0;
+  line-height: var(--leading-snug);
+}
+
+.path-reveal__body {
+  padding: 0 0 var(--sp-4) calc(18px + var(--sp-2));
+  min-width: 0;
+}
+
+.path-reveal__body .path-topics {
+  border-top: 0;
+}
+
+.path-reveal__answer {
+  max-width: var(--w-measure);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+/* Grade weights: the task, then its share. */
+.path-weights {
+  display: grid;
+  margin: 0;
+}
+
+.path-weights__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: var(--rule) solid var(--line);
+  color: var(--ink-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+}
+
+.path-weights__row > dd {
+  margin: 0;
+  color: var(--ink-strong);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+/* Offerings of a topics course, versions of a course. */
+.path-variant {
+  display: grid;
+  gap: var(--sp-3);
+  min-width: 0;
+  max-width: var(--w-measure);
+  padding-top: var(--sp-4);
+  border-top: var(--rule-strong) solid var(--line);
+}
+
+.path-variant__title {
+  color: var(--ink-strong);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+.path-variant__sub {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+.path-variant__summary,
+.path-variant__lede {
+  max-width: var(--w-measure);
+  color: var(--ink-body);
+  font-family: var(--font-read);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+/* Inside a closed section the dictionary entries and lists use the interface size, like the readings. */
+.path-reveal__body .ui-terms__entry {
+  font-size: var(--text-base);
+}

@@ -234,14 +234,31 @@ that moves to the **Sources to check** section and puts focus on its heading (a 
 ### Courses (`courses`) and Course (`course-<slug>`)
 
 - List: code, title, a line about it; "Film, 45 seconds" when the course has a film (`content/films.json`, kind
-  `course`, `ref` the course slug such as `sls-302`).
-- Page: about; when the course has a film, the film (`FilmPlayer`) with the lead-in "A 45-second look at this
+  `course`, `ref` the course slug such as `sls-302`). The find box also matches syllabus topics and the titles of a
+  topics course's offerings.
+- Page: about; under the header, when the course has them, a ruled block with **Prerequisite** (the department's
+  current rule) and **Designations** (each code as a tag with its full name, then "Designations this course has
+  carried. Focus designations are approved for each section and term, so check the Class Availability listing for the
+  term you plan to take it.", or, when none of them is a Focus area, "Designations this course has carried. Check the
+  Class Availability listing for the term you plan to take it."); when the course has a film, the film (`FilmPlayer`) with the lead-in "A 45-second look at this
   course", placed as on a pathway page (first and centered on a phone, beside the ideas from 37.5rem), and under it the
   film's own closing line with real links: "To see when SLS 302 is offered, check the current catalog or ask the
-  department."; "Ideas a student is likely to meet" as concept rows with mastery; **Source and official pages**: the
-  course in the public catalog, the department's BA page, the current catalog and SLS advising, then the standing note:
-  "Drawn from the public catalog. This guide does not state requirements. For requirements and current offerings, check
-  the official pages above." The course list ends with the same official pages and note.
+  department."; "Ideas a student is likely to meet" as concept rows with mastery; **What the course covers** (from
+  course syllabi): the topics as a ruled list, then closed sections that open on a tap, each with its count: "Key
+  theories and ideas" (name and one line, as dictionary entries), "Readings", "Resources and projects" and, where a
+  syllabus gives them, "How the grade was weighted"; **Topics taught as SLS 250** (or SLS 480) for a topics course: a
+  short note that the theme changes with the title in the class schedule, then one block per offering (its label as an
+  h3, its own title, a summary, the designations it has carried, its topics and the same closed sections);
+  **Versions of the course** for a course taught from different syllabi (SLS 303): one block per version, labeled by
+  term ("Earlier version", "Fall 2026 version"), never by instructor; **Questions students ask**: each question closed,
+  the answer under it; **Source and official pages**: the course in the public catalog, the department's BA page, the
+  current catalog and SLS advising, then the standing note. On a course with a prerequisite or syllabus detail it reads:
+  "Drawn from the public catalog. The prerequisite follows the department's current rule. Topics, readings and
+  assignments come from course syllabi and change from term to term and section to section. For current offerings,
+  check the catalog or ask SLS advising." On a course with neither (SLS 455) it stays "Drawn from the public catalog.
+  This guide does not state requirements. For requirements and current offerings, check the official pages above."
+  Every part draws nothing when its field is absent. The course list ends with the same official pages and the usual
+  standing note.
 
 ---
 

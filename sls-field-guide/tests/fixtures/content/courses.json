@@ -3,6 +3,37 @@
     "code": "SLS 302",
     "title": "Second Language Learning",
     "about": "Theoretical foundations for the learning and teaching of second and foreign languages.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "WI"
+    ],
+    "topics": [
+      "Child first language acquisition",
+      "Interaction and corrective feedback",
+      "Age effects and individual differences"
+    ],
+    "theories": [
+      {
+        "name": "Interaction Hypothesis",
+        "gist": "Negotiating meaning in conversation helps learners notice what they need to learn."
+      },
+      {
+        "name": "Sociocultural theory",
+        "gist": "Learning as social activity supported by others, for example through scaffolding."
+      }
+    ],
+    "readings": [
+      "Lightbown, P. M., & Spada, N. (2013). How languages are learned (4th ed.). Oxford University Press."
+    ],
+    "resources": [
+      "Reading guides for most readings"
+    ],
+    "faq": [
+      {
+        "q": "Which course covers how second languages are learned?",
+        "a": "SLS 302 surveys the main theories of second language acquisition. It is open to students with sophomore standing or higher."
+      }
+    ],
     "concepts": [
       "input-hypothesis",
       "interaction-hypothesis",
@@ -15,6 +46,55 @@
     "code": "SLS 303",
     "title": "Second Language Teaching",
     "about": "A survey of language teaching methodology, with basic concepts and practices.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "O"
+    ],
+    "versions": [
+      {
+        "label": "Earlier version",
+        "summary": "Moves from the history of methods to the four skills, with three rounds of microteaching.",
+        "topics": [
+          "History of language teaching methods",
+          "Critical pedagogy"
+        ],
+        "readings": [
+          "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press."
+        ]
+      },
+      {
+        "label": "Fall 2026 version",
+        "summary": "Takes the methods one at a time, then the four skills, and ends with microteaching.",
+        "topics": [
+          "Total Physical Response",
+          "Global Englishes for language teaching"
+        ],
+        "assessment": [
+          {
+            "task": "Attendance and participation",
+            "weight": 20
+          },
+          {
+            "task": "Classroom observations",
+            "weight": 20
+          },
+          {
+            "task": "Microteaching and self-reflection",
+            "weight": 40
+          },
+          {
+            "task": "Philosophy of teaching statement",
+            "weight": 20
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is SLS 302 required before SLS 303?",
+        "a": "No. SLS 303 needs only sophomore standing or higher."
+      }
+    ],
     "concepts": [
       "communicative-language-teaching",
       "task-based-language-teaching",

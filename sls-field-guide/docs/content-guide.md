@@ -261,7 +261,8 @@ Each needs enough items to judge (12 multiple-choice or 8 true/false in the file
 ## Advising desk questions
 
 The desk (`content/scenarios.json`, edited directly; currently 48 questions) holds questions people bring to an advisor,
-each with what a strong answer covers. The guide never states policy, and that matters most here: a desk answer says what
+each with what a strong answer covers. The guide never states policy (course pages, which give the department's
+prerequisite rule, are the one exception; see Courses below), and that matters most here: a desk answer says what
 a good advisor does and where to look (the student's STAR degree check, the catalog, the department's pages, the office
 that decides), never a requirement, prerequisite, credit count, deadline or rule. Every question has an `avoid` note: the
 tempting answer and why it fails, usually a promise or a rule recited from memory.
@@ -280,6 +281,53 @@ tempting answer and why it fails, usually a promise or a rule recited from memor
 
 Link only to public pages you have opened and confirmed, and set `checked` only when you re-checked the facts against them.
 Pathways take the same optional `checked` field, under the same rule.
+
+## Courses
+
+`content/courses.json` holds one record per course in the public catalog: `code`, `title`, `about` (a paraphrase of
+the catalog description), `concepts` and `sourceUrl`. Those five are required and are enough for a page. The rest is
+optional and comes from the course syllabi (and the Focus proposals and renewals filed with them); a course without it
+renders as a catalog page.
+
+| Field | Job | Limit |
+| --- | --- | --- |
+| `prereq` | The prerequisite under the department's current rule (below) | 20 words |
+| `designations` | Codes the course has carried: `WI`, `O`, `E`, `HAP` (Focus), `FGC`, `FQ` (Foundations), `DS` (Diversification) | once each |
+| `topics` | What the syllabus covers, as short phrases | up to 14, 25 words each |
+| `theories` | `{ "name", "gist" }`: a theory or key idea and one line on what it is | up to 10; name 8, gist 45 |
+| `readings` | Citations as the syllabus gives them | up to 14, 60 words each |
+| `resources` | Films, tools, projects, placements the syllabus names | up to 8, 40 words each |
+| `assessment` | `{ "task", "weight" }`: grade weights in whole percent, adding up to 100 | up to 10 |
+| `faq` | `{ "q", "a" }`: questions students ask, with plain answers | up to 6; q 30, a 75 |
+| `offerings` | The topics of a topics course (SLS 250, SLS 480), each `{ "label", "title"?, "summary"? }` plus any of the fields above from `designations` to `assessment` | 2 to 4 |
+| `versions` | Versions of one course from different syllabi (SLS 303), in the same shape, labeled by term | 2 to 4 |
+
+Rules for course content, all checked by `npm run validate` where a script can check them:
+
+- **Never name who teaches a course.** Not in a topic, a theory, a label, a summary or an answer, and not as "X's
+  readings" or "X's section". Label a version by term ("Fall 2026 version", "Earlier version") and an offering by its
+  topic. A faculty member may still appear as the author of a published work in `readings`, because that is a
+  citation. The validator holds the names of people who have taught SLS courses as salted hashes
+  (`INSTRUCTOR_NAME_HASHES` in `scripts/content-lib.mjs`, with a one-line command for adding a name) and fails any
+  course field other than `readings` that contains one. It matches whole words, so it is a backstop, not a guarantee:
+  read what you write.
+- **Prerequisites follow the department's current rule, which overrides any syllabus.** Courses below 300 have none.
+  Every SLS course numbered 300 or above needs only sophomore standing or higher. The one exception is SLS 485, which
+  needs senior standing, SLS 302 and SLS 303. Older syllabi list other prerequisites (SLS 302 for SLS 303, 313, 408
+  and 475, for example); do not copy them.
+- **Designations are ones the course has carried.** Focus designations are approved per section and term (and, for a
+  topics course, per topic), so the page says the course has carried them and sends the reader to the term's Class
+  Availability listing. Never say that every section carries them. Confirm each code in the syllabus or the Focus
+  document before adding it.
+- **The learning management system is Lamakū.** Never write Laulima, even where a syllabus does; the validator fails
+  it anywhere in a course, citations included.
+- **Readings keep the syllabus year** where the publisher's date differs, and keep a published title's own spelling.
+- **Questions students ask** may state the prerequisite rule and the designations. They must not promise when a
+  course is offered, a placement, a job or an admission. Point to the catalog, the Class Availability listing or SLS
+  advising for current offerings.
+- Public information only: no student names (syllabi often list discussion leaders), no instructor contact details,
+  office hours, room numbers, meeting times or private links.
+- A study-app or syllabus claim that was confirmed only in part is carried over as it is, never stronger.
 
 ## Adding a film
 

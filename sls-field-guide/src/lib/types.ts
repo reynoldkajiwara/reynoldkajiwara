@@ -281,7 +281,56 @@ export interface DeskScenario {
   checked?: string;
 }
 
-export interface Course {
+/**
+ * General Education designations a course page can show: the Focus areas (WI, O, E, HAP), Foundations (FGC, FQ)
+ * and Diversification (DS). Labels are in src/lib/courses.ts.
+ */
+export const DESIGNATIONS = ['WI', 'O', 'E', 'HAP', 'FGC', 'FQ', 'DS'] as const;
+export type Designation = (typeof DESIGNATIONS)[number];
+
+/** A theory or key idea a course teaches, with one line saying what it is. */
+export interface CourseTheory {
+  name: string;
+  gist: string;
+}
+
+/** A question students bring about a course, and a plain answer. Never a promise about offerings or outcomes. */
+export interface CourseQuestion {
+  q: string;
+  a: string;
+}
+
+/** One graded part of a course and its share of the grade, in percent, as one syllabus gives it. */
+export interface CourseWeight {
+  task: string;
+  weight: number;
+}
+
+/** What a syllabus says a course (or one offering or version of it) covers. Every field is optional. */
+export interface CourseDetail {
+  /** Designations the course has carried. Focus designations are approved per section and term. */
+  designations?: Designation[];
+  topics?: string[];
+  theories?: CourseTheory[];
+  /** Reading citations as the syllabus gives them, in the syllabus year. */
+  readings?: string[];
+  /** Films, tools, projects and other resources the syllabus names. */
+  resources?: string[];
+  /** Grade weights, in percent, adding up to 100. */
+  assessment?: CourseWeight[];
+}
+
+/** One topic of a topics course (SLS 250, SLS 480) or one version of a course (SLS 303), labeled by topic or term. */
+export interface CourseVariant extends CourseDetail {
+  /** "Earlier version", "Fall 2026 version", "SLS 480E: Language Learning with Apps". Never an instructor's name. */
+  label: string;
+  /** The topic's own title, when it differs from the label. */
+  title?: string;
+  /** Two or three sentences on what sets this offering or version apart. */
+  summary?: string;
+}
+
+export interface Course extends CourseDetail {
   /** e.g. "SLS 302" */
   code: string;
   title: string;
@@ -291,6 +340,14 @@ export interface Course {
   concepts: string[];
   /** Public page the facts came from. */
   sourceUrl: string;
+  /** The prerequisite under the department's current rule, e.g. "Sophomore standing or higher". */
+  prereq?: string;
+  /** Questions students ask about the course, answered without promising offerings, placements or outcomes. */
+  faq?: CourseQuestion[];
+  /** The topics a topics course has been offered under, each shown on the course's one page. */
+  offerings?: CourseVariant[];
+  /** Versions of the same course from different syllabi, labeled by term. */
+  versions?: CourseVariant[];
 }
 
 export interface Reading {

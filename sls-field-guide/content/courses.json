@@ -3,6 +3,89 @@
     "code": "SLS 130",
     "title": "Introduction to Pidgin in Hawaiʻi",
     "about": "Introduces contemporary Pidgin in Hawaiʻi in relation to the role of Hawaiian and the languages of the Asia-Pacific region. Covers language rights and the sociolinguistics of Pidgin and Hawaiian in institutional, educational and interpersonal settings.",
+    "prereq": "None",
+    "designations": [
+      "HAP"
+    ],
+    "topics": [
+      "Language rights as a civil right and a human right",
+      "Is Pidgin a language? Language and dialect",
+      "Pidgin history and social context",
+      "Pidgin and Hawaiian in the linguistic landscape",
+      "English creoles of the Pacific, such as Tok Pisin and Bislama",
+      "Language discrimination and negative stereotypes",
+      "Language rights in education",
+      "Pidgin literature, storytelling and comedy",
+      "Legitimacy and authenticity of Pidgin in advertising, film and social media"
+    ],
+    "theories": [
+      {
+        "name": "Language rights",
+        "gist": "Language treated as a civil right in the United States and a human right in international law, in schools, media and everyday life. It is the organizing idea of the course."
+      },
+      {
+        "name": "Pidgins and creoles",
+        "gist": "A pidgin is a simplified contact language; a creole, such as Pidgin in Hawaiʻi, is a full language that grew from one and has native speakers."
+      },
+      {
+        "name": "Language and dialect",
+        "gist": "Whether a variety is called a language or a dialect usually reflects power and history; its structure does not settle the question."
+      },
+      {
+        "name": "Linguistic racism",
+        "gist": "Treating people unfairly because of how they speak, as in the stigma attached to Pidgin (Davies and Dubinsky 2018; Ro 2021)."
+      },
+      {
+        "name": "Language attitudes, ideologies and identity",
+        "gist": "The beliefs people hold about Pidgin and Hawaiian, and how those beliefs shape speakers' identities and standing."
+      },
+      {
+        "name": "Linguistic landscape",
+        "gist": "The study of written language in public space, such as signs and ads. The main project reads Pidgin and Hawaiian on signs as evidence about language rights."
+      },
+      {
+        "name": "Citizen science",
+        "gist": "Members of the public helping to collect and discuss data. Students post sign photos on social media and analyze the responses."
+      },
+      {
+        "name": "Decreolization and the creole continuum",
+        "gist": "How a creole can shift toward the standard language under social pressure, leaving a range of varieties between the two."
+      }
+    ],
+    "readings": [
+      "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press. (Chapter 1)",
+      "Lippi-Green, R. (2012). Defying paradise: Hawaiʻi. Chapter 12 of English with an accent (2nd ed.).",
+      "Higgins, C. (2015). Earning capital in Hawaiʻi's linguistic landscape. In R. Tupas (Ed.), Unequal Englishes.",
+      "Romaine, S. (1995). Birds of a different feather: Tok Pisin and Hawaiʻi Creole English as literary languages.",
+      "Wong, A. (2015). De-stigmatizing Hawaii's creole language. The Atlantic.",
+      "Da Pidgin Coup (1999). Pidgin and education: A position paper.",
+      "Conference on College Composition and Communication (1974). Students' right to their own language.",
+      "Tonouchi, L. A. (2002). Da death of Pidgin. In Living Pidgin.",
+      "Crowley, T. (2007). The consequences of vernacular (il)literacy in the Pacific.",
+      "Hiramoto, M. (2011). Consuming the consumers: Semiotics of Hawaiʻi Creole in advertisements. Journal of Pidgin and Creole Languages, 26.",
+      "Furukawa, T. (2015). Localizing humor through parodying White voice in Hawaiʻi stand-up comedy. Text & Talk, 35(6)."
+    ],
+    "resources": [
+      "Film: Pidgin: The Voice of Hawaiʻi (Booth, 2009)",
+      "Film: Ha kam wi tawk Pidgin yet? (Searider Productions, 2009)",
+      "HI-signs.net, a linguistic landscape database where students post and caption their sign photos",
+      "The department's online Pidgin Quiz and the Sato Center's Talking Story about Pidgin website",
+      "Community engagement options in past terms: a Kumu Kahua Theatre play or a tour of the Hawaiʻi Plantation Museum in Waipahu"
+    ],
+    "faq": [
+      {
+        "q": "I want to learn about Pidgin and language rights. Where do I start?",
+        "a": "SLS 130 is the introduction. It has no prerequisite and treats Pidgin, the creole language of Hawaiʻi, through the idea of language rights, with comparisons to Hawaiian and other Pacific creoles."
+      },
+      {
+        "q": "Can SLS 130 count toward a Hawaiian, Asian and Pacific Issues (HAP) Focus?",
+        "a": "SLS 130 has carried the HAP Focus. Check the Class Availability listing for the term you plan to register, since Focus designations are shown section by section."
+      },
+      {
+        "q": "Do I need to speak Pidgin to take it?",
+        "a": "The syllabus does not ask for it. The course is built for Pidgin speakers, other local students and newcomers to Hawaiʻi, and it draws on all of their perspectives."
+      }
+    ],
     "concepts": [
       "hawaii-creole-pidgin",
       "pidgins-and-creoles",
@@ -23,6 +106,82 @@
     "code": "SLS 150",
     "title": "Learning Languages and Communicating Interculturally in a Global Multilingual World",
     "about": "Takes a historical and global view of being and becoming multilingual and multicultural. Works through cases of second language learning, teaching, use, growth, change and loss around the world, from ancient times to the present, to support people's motivations and abilities with second languages and cultures.",
+    "prereq": "None. The syllabus recommends some experience learning or using a second language.",
+    "designations": [
+      "FGC"
+    ],
+    "topics": [
+      "What multilingualism is, and plurilingualism",
+      "Linguistic imperialism, globalization and migration",
+      "Multilingual societies in history: Sumer and Egypt, Africa, Oceania at the time of contact, the Americas",
+      "Heritage languages, and multilingualism in China and India",
+      "Language teaching through history, from Sumerian scribes to modern methods",
+      "Learner strategies and identity",
+      "Intercultural communication and critical views of culture",
+      "Language decline and revitalization, including Hawaiian in Hawaiʻi"
+    ],
+    "theories": [
+      {
+        "name": "Multilingualism across history",
+        "gist": "Living with several languages is an old and ordinary human condition, traced in the course from Sumer and Akkad through later empires to today."
+      },
+      {
+        "name": "Linguistic imperialism",
+        "gist": "Powerful languages spread with empires, from Aramaic and Latin to English, and can push other languages aside (Phillipson)."
+      },
+      {
+        "name": "Plurilingual and pluricultural competence",
+        "gist": "The Council of Europe view of one person's uneven but connected repertoire across languages and cultures (Coste, Moore and Zarate)."
+      },
+      {
+        "name": "Language learning strategies",
+        "gist": "The deliberate things learners do to learn and keep a language, and how they connect to identity (Griffiths; Norton and Toohey)."
+      },
+      {
+        "name": "Language learning stories as evidence",
+        "gist": "First-person accounts, historical and recent, used as primary sources about multilingual lives."
+      },
+      {
+        "name": "Critical intercultural communication",
+        "gist": "A move away from treating cultures as uniform blocks toward seeing culture and identity as varied and contested (Piller)."
+      },
+      {
+        "name": "Language maintenance, shift and revitalization",
+        "gist": "How languages are kept, lost or brought back, with the decline and revival of Hawaiian as a central case."
+      }
+    ],
+    "readings": [
+      "Ostler, N. (2010). Empires of the word: A language history of the world. HarperCollins. (Selected pages)",
+      "Canagarajah, A. S., & Wurr, A. J. (2011). Multilingual communication and language acquisition: New research directions. The Reading Matrix, 11(1).",
+      "Coste, D., Moore, D., & Zarate, G. (1997/2009). Plurilingual and pluricultural competence. Council of Europe.",
+      "Phillipson, R., on linguistic imperialism (chapter 5)",
+      "Griffiths, C. (2013). The strategy factor in successful language learning.",
+      "Norton, B., & Toohey, K. (2001). Changing perspectives on good language learners. TESOL Quarterly, 35(2).",
+      "Papaconstantinou, A. (Ed.). (2010). The multilingual experience in Egypt, from the Ptolemies to the Abbasids. Ashgate.",
+      "Jiménez, R. T., & Smith, P. H. (2008). Mesoamerican literacies: Indigenous writing systems and contemporary possibilities. Reading Research Quarterly, 43(1).",
+      "Schütz, A. J. (1994). The voices of Eden: A history of Hawaiian language studies. University of Hawaiʻi Press.",
+      "Piller, I. (2011). Intercultural communication: A critical introduction. Edinburgh University Press."
+    ],
+    "resources": [
+      "Digitized primary sources, such as the Rosetta Stone, a pre-Columbian codex and early voyage journals (many on archive.org)",
+      "Slide lectures with audio commentary to review before class",
+      "An annotated bibliography on the course site in Lamakū",
+      "A short report on trying a language learning app as part of a personal learning project"
+    ],
+    "faq": [
+      {
+        "q": "I need a Foundations Global (FGC) course. Is there one about languages?",
+        "a": "SLS 150 is the department's Global and Multicultural Perspectives (FGC) course. It has no prerequisite. Check the Class Availability listing for the term to confirm how the section you choose is designated."
+      },
+      {
+        "q": "What is SLS 150 about, in a sentence?",
+        "a": "How people have learned and lived with more than one language across world regions, from ancient times to now, with attention to students' own language histories."
+      },
+      {
+        "q": "Do I need to have learned another language first?",
+        "a": "No prerequisite is listed. The syllabus recommends some experience learning or using a second language, because students reflect on their own."
+      }
+    ],
     "concepts": [
       "defining-bilingualism",
       "monolingual-bias-multicompetence",
@@ -43,6 +202,84 @@
     "code": "SLS 170",
     "title": "Language by the Numbers",
     "about": "Builds the ability to understand quantitative information and analyses about language, language learning and multilingualism. Topics include describing and visualizing data, basic statistics, and evaluating quantitative analyses.",
+    "prereq": "None",
+    "designations": [
+      "FQ"
+    ],
+    "topics": [
+      "A quantitative view of language, research designs and variables",
+      "Levels of measurement",
+      "Distributions and descriptive statistics, including z-scores",
+      "Correlation: Pearson's r and Spearman's rho",
+      "Populations, samples and estimation",
+      "Hypothesis testing and p-values",
+      "t-tests and effect sizes",
+      "Proportions and chi-square",
+      "One-way and two-way ANOVA, and linear regression",
+      "Evaluating analyses: assumptions, reliability and validity",
+      "Communicating numbers, and hedging uncertainty in words"
+    ],
+    "theories": [
+      {
+        "name": "Levels of measurement",
+        "gist": "Nominal, ordinal, interval and ratio data, and why the level decides which analysis fits."
+      },
+      {
+        "name": "Descriptive statistics",
+        "gist": "Summing up data with central tendency (mean, median, mode) and spread (range, variance, standard deviation)."
+      },
+      {
+        "name": "Correlation",
+        "gist": "Pearson's r and Spearman's rho give the strength and direction of a relationship, such as starting age and proficiency."
+      },
+      {
+        "name": "Estimation and confidence intervals",
+        "gist": "Reasoning from a sample to a population, with a range that shows how uncertain the estimate is."
+      },
+      {
+        "name": "Hypothesis testing and p-values",
+        "gist": "The logic of asking how likely a result would be if there were no real difference or relationship."
+      },
+      {
+        "name": "t-tests",
+        "gist": "Independent, paired and one-sample t-tests for comparing two groups or conditions."
+      },
+      {
+        "name": "Effect sizes",
+        "gist": "How large a difference or relationship is, which a p-value alone does not tell you."
+      },
+      {
+        "name": "ANOVA and linear regression",
+        "gist": "Comparing more than two groups (ANOVA), and predicting an outcome from one or more predictors (regression)."
+      },
+      {
+        "name": "Reliability and validity",
+        "gist": "Whether a measure is consistent (reliability) and whether it measures what it claims to (validity)."
+      }
+    ],
+    "readings": [
+      "Oh, D. M., & Pyrczak, F. (2023). Making sense of statistics: A conceptual overview (8th ed.). Routledge. (Course textbook)",
+      "Hakuta et al. (2003), used in the unit on reliability and validity"
+    ],
+    "resources": [
+      "Google Sheets or Excel in every weekly lab; a laptop is needed, and a Chromebook is enough",
+      "Language data sets in the labs: a language experience questionnaire (LEAP-Q), child vocabulary, language test scores, speech rate in first and second languages, and word difficulty for second language learners",
+      "A data analysis project: pose a question about language, describe the data, run an analysis and report it, alone or in a group of two or three"
+    ],
+    "faq": [
+      {
+        "q": "I need a Foundations Quantitative Reasoning (FQ) course. Is there one connected to language?",
+        "a": "SLS 170 is the department's FQ course, and it uses language data throughout. It has no prerequisite. Confirm the designation for your section in the term's Class Availability listing."
+      },
+      {
+        "q": "I am interested in research or language testing. Is SLS 170 useful?",
+        "a": "The syllabus says the course prepares students for quantitative research on language and for fields that use numbers, such as language assessment, materials and technology development, and program evaluation."
+      },
+      {
+        "q": "What software will I use?",
+        "a": "Spreadsheets: Google Sheets or Excel, in weekly labs. The syllabus says tablets and phones are not suitable, and a budget laptop or Chromebook is fine."
+      }
+    ],
     "concepts": [
       "descriptive-statistics",
       "null-hypothesis-significance-testing",
@@ -59,6 +296,78 @@
     "code": "SLS 218",
     "title": "Introduction to Second Language Learning and Technology",
     "about": "Introduces the use of technology in second language learning. Weighs the pros and cons of specific new applications and of established technologies. The course is project-based and aims to develop multilingual and multicultural understanding through technology.",
+    "prereq": "None",
+    "designations": [
+      "WI",
+      "DS"
+    ],
+    "topics": [
+      "Problem-based learning and the weekly Technology Treasure Hunt",
+      "The entrepreneurial learner",
+      "Immersive language experiences through video games and social media",
+      "Action-based and place-based learning with mobile technology",
+      "Reading in a second language with technology, and reading for enjoyment",
+      "Pragmatics and identity on social networks",
+      "Multimodality and multiliteracies through music and film",
+      "Generative AI for translanguaging",
+      "Mobile-assisted language learning and extended reality",
+      "Building a language learning YouTube channel"
+    ],
+    "theories": [
+      {
+        "name": "Problem-based learning",
+        "gist": "Learning organized around realistic problems that students work through together (Bereiter and Scardamalia 2000). Each week a student leader runs a hands-on problem scenario."
+      },
+      {
+        "name": "Project-based language learning",
+        "gist": "A sustained project with a real audience. Here it is a YouTube channel with a written prospectus, a channel philosophy and three videos."
+      },
+      {
+        "name": "The entrepreneurial learner",
+        "gist": "John Seely Brown's picture of a learner who is always looking for new ways to learn new things."
+      },
+      {
+        "name": "Ecological and sociocultural views of learning",
+        "gist": "Learning as situated in an environment and shaped by the relationships and tools it offers (van Lier)."
+      },
+      {
+        "name": "Multimodality and multiliteracies",
+        "gist": "Making meaning across images, sound, text and movement, studied here through a picture book and its film version (Barton and Unsworth 2014)."
+      },
+      {
+        "name": "Mobile-assisted language learning",
+        "gist": "Learning a language with phones and location-based apps, in and beyond the classroom."
+      }
+    ],
+    "readings": [
+      "Bereiter, C., & Scardamalia, M. (2000). Commentary on Part I: Process and product in problem-based learning (PBL) research. In D. H. Evensen & C. E. Hmelo (Eds.), Problem-based learning.",
+      "Brown, J. S. (2012). Cultivating the entrepreneurial learner. Keynote, Digital Media and Learning conference.",
+      "van Lier, L. (2004). The ecology and semiotics of language learning: A sociocultural perspective. Kluwer.",
+      "Thoms, J. J., & Poole, F. (2017). Investigating linguistic, literary, and social affordances of L2 collaborative reading. Language Learning & Technology, 21(2).",
+      "Blattner, G., & Fiori, M. (2011). Virtual social network communities: An investigation of language learners' development of sociopragmatic awareness and multiliteracy skills. CALICO Journal, 29(1).",
+      "Barton, G., & Unsworth, L. (2014). Music, multiliteracies and multimodality: Exploring the book and movie versions of Shaun Tan's The Lost Thing. The Australian Journal of Language and Literacy, 37(1).",
+      "Tuan, Y.-F. (1977). Space and place (selected chapters)."
+    ],
+    "resources": [
+      "YouTube, for the channel project (students may keep the channel private)",
+      "Social networks such as Reddit, and location-based games such as Pokémon GO",
+      "Graded readers, Google Maps and QR codes for the four skills",
+      "Generative AI tools, and extended reality"
+    ],
+    "faq": [
+      {
+        "q": "I am new to the major. Is there a beginner-friendly course on technology and language learning?",
+        "a": "SLS 218 is the introductory technology course and has no prerequisite. The syllabus welcomes anyone learning a language, in a class or on their own, from any major."
+      },
+      {
+        "q": "Does SLS 218 carry Writing Intensive or Diversification credit?",
+        "a": "SLS 218 has carried the Writing Intensive (WI) Focus and the Social Sciences Diversification (DS) designation. Check the term's Class Availability listing, since Focus designations are shown section by section."
+      },
+      {
+        "q": "Are there exams?",
+        "a": "The syllabus has no written exams. Most of the grade comes from the YouTube channel project, and the final presentation serves as an oral check of what students learned."
+      }
+    ],
     "concepts": [
       "call-history-phases",
       "tutor-tool-framework",
@@ -78,6 +387,131 @@
     "code": "SLS 250",
     "title": "Topics in Learning and Using Second Languages",
     "about": "Reviews the practices of learning, using and maintaining second languages. Each offering is an introductory exploration and analysis of selected topics under one theme, which is named in the course title for that offering.",
+    "prereq": "None",
+    "designations": [
+      "DS"
+    ],
+    "faq": [
+      {
+        "q": "SLS 250 is listed with different titles. Is it the same course?",
+        "a": "SLS 250 is a topics course: the theme changes with the title shown in the class schedule. Two topics are described here, Multilingualism and Creativity and Languaging and Cross-Cultural Wellbeing. The catalog says it can be repeated once for a different topic, up to six credits, with consent."
+      },
+      {
+        "q": "Does SLS 250 carry a Focus designation?",
+        "a": "Focus designations for a topics course are approved by topic and section. Both topics described here have been taught as Writing Intensive (WI). The catalog lists SLS 250 with the Social Sciences Diversification (DS) designation. Check the Class Availability listing for the section you want in a given term."
+      },
+      {
+        "q": "Do I need any background for SLS 250?",
+        "a": "No. Courses numbered below 300 have no prerequisite. Both topics draw on students' own experience with languages and cultures."
+      }
+    ],
+    "offerings": [
+      {
+        "label": "Multilingualism and creativity",
+        "title": "Creativity and languages: Boost your creativity with multiple language practices and multimodal literacy",
+        "designations": [
+          "WI",
+          "DS"
+        ],
+        "summary": "Looks at what creativity is, the research linking multilingual experience to creative thinking, and creative work in writing and multimodal literacy. Writing assignments make up 80 percent of the grade in the syllabus read.",
+        "topics": [
+          "Definitions and domains of creativity, and how creativity is measured",
+          "Plurilingualism and multilingualism",
+          "Second language learning strategies, especially ones that use writing",
+          "Benefits of multilingualism, including the foreign language effect",
+          "Research on multilingualism and creativity",
+          "Multilingual and multimodal poetry, drama and digital literacy",
+          "Writing with and against genre",
+          "AI and creativity"
+        ],
+        "theories": [
+          {
+            "name": "Multilingualism and creativity",
+            "gist": "Research finding that multilingual and multicultural experience predicts higher scores on creativity measures (Kharkhurin 2012; Fürst and Grin 2021)."
+          },
+          {
+            "name": "The foreign language effect",
+            "gist": "Findings that bilinguals using their second language can decide more deliberately, for example resisting framing effects, and handle ambiguity better."
+          },
+          {
+            "name": "Plurilingual competence",
+            "gist": "One person's connected repertoire across languages and cultures, as opposed to separate, complete languages (Coste, Moore and Zarate)."
+          },
+          {
+            "name": "Genre innovation",
+            "gist": "Genres set expectations, and writers show creativity by working with and against them (Tardy 2016)."
+          }
+        ],
+        "readings": [
+          "Kharkhurin, A. V. (2012). Multilingualism and creativity. Multilingual Matters.",
+          "Fürst, G., & Grin, F. (2021). Multicultural experience and multilingualism as predictors of creativity. International Journal of Bilingualism, 25(5).",
+          "Tardy, C. (2016). Beyond convention: Genre innovation in academic writing. University of Michigan Press.",
+          "Kaufman, J. C., & Sternberg, R. J. (Eds.). (2019). The Cambridge handbook of creativity (2nd ed.).",
+          "Baer, J., & Kaufman, J. C. (2012). Being creative inside and outside the classroom.",
+          "Beardsmore, H. B. (2008). Multilingualism, cognition and creativity. International CLIL Research Journal, 1(1).",
+          "Coste, D., Moore, D., & Zarate, G. (2009). Plurilingual and pluricultural competence. Council of Europe."
+        ],
+        "resources": [
+          "Four drafted and revised writing assignments: a reflective essay, a popular article or blog post, a piece written with and against a genre, and a website",
+          "Website builders such as Google Slides or Weebly for the final multimodal project"
+        ]
+      },
+      {
+        "label": "Languaging and cross-cultural wellbeing",
+        "title": "Languaging and Cross-Cultural Wellbeing",
+        "designations": [
+          "WI"
+        ],
+        "summary": "Treats language as something people do together in real time (languaging) and connects it to wellbeing across cultures, with reflective writing, embodied practices and a group community engagement project in Honolulu or with a partner university in Japan.",
+        "topics": [
+          "Languaging, and the dimensions of wellbeing",
+          "Benefits of being bilingual and bicultural",
+          "Multiliteracies, identity, belonging and community",
+          "Social and emotional wellbeing in multilingual settings",
+          "Language, culture and health care",
+          "Spiritual, cognitive and material wellbeing across cultures",
+          "Intercultural communication and second language motivation",
+          "Interview methods and a community engagement project"
+        ],
+        "theories": [
+          {
+            "name": "Languaging",
+            "gist": "Language seen as a living, embodied process of making meaning together in the moment (Cowley 2024; Swain and Watanabe 2013)."
+          },
+          {
+            "name": "Enlanguaged cognition",
+            "gist": "The idea that language shapes how people perceive and experience the world, practiced in class through movement and breathing exercises with spoken wordings (Cowley 2024)."
+          },
+          {
+            "name": "Dimensions of wellbeing",
+            "gist": "Material, physical, emotional, cognitive, psychological and spiritual wellbeing, compared across cultures."
+          },
+          {
+            "name": "The GEAR model",
+            "gist": "Chen and Padilla's (2019) model of how bilingualism and biculturalism can work as assets in positive psychology."
+          },
+          {
+            "name": "Willingness to communicate",
+            "gist": "A learner's readiness to speak up in a second language when given the chance (Yashima 2002)."
+          }
+        ],
+        "readings": [
+          "Cowley, S. J. (2024). Ecolinguistics in practice. In W. Li, H. Zhu, & J. Simpson (Eds.), The Routledge handbook of applied linguistics. Routledge.",
+          "Swain, M., & Watanabe, Y. (2013). Languaging: Collaborative dialogue as a source of second language learning. (Recommended)",
+          "Chen, X., & Padilla, A. M. (2019). Role of bilingualism and biculturalism as assets in positive psychology.",
+          "Diener, E. (1996). Subjective well-being in cross-cultural perspective.",
+          "Le and Shim (2014). Mindfulness and the aloha response.",
+          "Misra-Hebert, A. D. (2003). Physician cultural competence: Cross-cultural communication improves care.",
+          "Yashima, T. (2002). Willingness to communicate in a second language: The Japanese EFL context. The Modern Language Journal, 86(1)."
+        ],
+        "resources": [
+          "Weekly reflective journals on a wellbeing practice of the student's choice",
+          "In-class embodied practices such as taiji, qigong breathing exercises and meditation",
+          "An online exchange with students at Ehime University in Japan, in the term of the syllabus read",
+          "A group community engagement project: proposal, interviews with community members, analysis and a deliverable for the community"
+        ]
+      }
+    ],
     "concepts": [
       "second-foreign-language-contexts",
       "individual-differences",
@@ -93,6 +527,78 @@
     "code": "SLS 280",
     "title": "Bilingualism: Cognition and Culture",
     "about": "Introduces bilingualism and multilingualism both as a feature of whole societies and as a characteristic of individual speakers. Compares recent media reports and popular myths about bilingualism with what research-based evidence shows.",
+    "prereq": "None",
+    "designations": [
+      "WI"
+    ],
+    "topics": [
+      "Who counts as bilingual?",
+      "Bilingualism in communities and in individuals",
+      "Bilingual children: one language system or two? Cross-linguistic influence and dominance",
+      "Heritage language learners and language maintenance",
+      "Does bilingualism make you smarter? Executive control, inhibition and attention",
+      "Bilingualism and dementia",
+      "Mixing languages: code-switching and translanguaging",
+      "Do societies do better with one language? Official English debates and bilingual nation policies",
+      "How to read a scientific research article"
+    ],
+    "theories": [
+      {
+        "name": "Individual and societal bilingualism",
+        "gist": "The difference between a bilingual person and a bilingual community or society."
+      },
+      {
+        "name": "The bilingual advantage debate",
+        "gist": "Claims that using two languages strengthens attention and inhibition (Bialystok), and the published dispute over whether the effect is real."
+      },
+      {
+        "name": "Cross-linguistic influence and language dominance",
+        "gist": "How a bilingual's two languages affect each other, and how one can be stronger than the other."
+      },
+      {
+        "name": "Bilingualism and dementia",
+        "gist": "Studies linking lifelong bilingualism to later onset of dementia symptoms (Bialystok, Craik and Freedman 2007; Gollan and colleagues 2011), read alongside their limits."
+      },
+      {
+        "name": "Code-switching and translanguaging",
+        "gist": "Mixing languages follows patterns and serves purposes; translanguaging treats a bilingual's languages as one connected repertoire (Li Wei; García)."
+      },
+      {
+        "name": "Heritage language development",
+        "gist": "Learning and keeping a family language, viewed through bilingualism and social justice (Ortega 2020)."
+      }
+    ],
+    "readings": [
+      "Paradis, J., Genesee, F., & Crago, M. (2021). Dual language development and disorders (3rd ed.). Paul H. Brookes. (Course textbook)",
+      "Bialystok, E. (2015). Bilingualism and the development of executive function: The role of attention. Child Development Perspectives, 9(2).",
+      "Bialystok, E., & Martin, M. M. (2004). Attention and inhibition in bilingual children. Developmental Science, 7.",
+      "Bialystok, E., Craik, F. I. M., & Freedman, M. (2007). Bilingualism as a protection against the onset of symptoms of dementia. Neuropsychologia, 45.",
+      "Kovács, Á. M., & Mehler, J. (2009). Cognitive gains in 7-month-old bilingual infants. PNAS, 106.",
+      "Ortega, L. (2020). The study of heritage language development from a bilingualism and social justice perspective. Language Learning, 70(S1).",
+      "Shin, S.-Y. (2010). The functions of code-switching in a Korean Sunday school. Heritage Language Journal, 7.",
+      "Konnikova, M. (2015). Is bilingualism really an advantage? The New Yorker.",
+      "Yong, E. (2016). The bitter fight over the benefits of bilingualism. The Atlantic."
+    ],
+    "resources": [
+      "Documentary: Speaking in Tongues",
+      "Policy sites and documents: U.S. English, ProEnglish, the American Academy of Arts and Sciences reports on America's languages (2017), and in one term Taiwan's Bilingual Nation 2030 blueprint",
+      "Blogs: Psychology Today's Life as a Bilingual, Language on the Move and Bilingualism Matters",
+      "Assignments in recent terms: a bilingual profile, interviews about a bilingualism myth, and a group brochure, 3 Things Everyone Should Know About Bilingualism"
+    ],
+    "faq": [
+      {
+        "q": "I want to know what science actually says about bilingualism and the brain. Which course fits?",
+        "a": "SLS 280 takes popular beliefs about bilingualism, such as 'bilingualism makes you smarter' or 'mixing languages is bad', and checks them against the research. It has no prerequisite."
+      },
+      {
+        "q": "Will SLS 280 help me read research articles?",
+        "a": "Yes. The syllabus sets learning to read and understand basic scientific papers on bilingualism as one of its three outcomes, with a session on how to read a research article."
+      },
+      {
+        "q": "Is SLS 280 Writing Intensive?",
+        "a": "SLS 280 has carried the Writing Intensive (WI) Focus in recent terms, including Spring 2026. Check the Class Availability listing for the term you plan to take it."
+      }
+    ],
     "concepts": [
       "defining-bilingualism",
       "simultaneous-sequential-bilingualism",
@@ -113,6 +619,70 @@
     "code": "SLS 301",
     "title": "Basic Language Concepts for Second Language Learning, Teaching, and Use",
     "about": "Introduces how language is structured and how it functions in four domains: sound, words, sentences and discourse. The specific focus is on describing, analyzing and researching learner language.",
+    "prereq": "Sophomore standing or higher",
+    "topics": [
+      "Descriptive and prescriptive approaches to grammar",
+      "Speech sounds, consonants, vowels and the International Phonetic Alphabet",
+      "Syllable structure and phonology",
+      "Analyzing second language pronunciation errors",
+      "Morphology: morphemes, roots and affixes, derivation and inflection",
+      "Syntax: phrases, grammatical functions, thematic roles and passives",
+      "Tense and aspect, questions, and relative clauses",
+      "Pragmatics and politeness"
+    ],
+    "theories": [
+      {
+        "name": "Descriptive and prescriptive grammar",
+        "gist": "Describing how people actually use a language, rather than ruling on how they should."
+      },
+      {
+        "name": "Phonetics and the IPA",
+        "gist": "Describing consonants by place and manner of articulation, and vowels by tongue position, and writing them in the International Phonetic Alphabet."
+      },
+      {
+        "name": "Phonemes and allophones",
+        "gist": "The sounds that change meaning in a language, and the variants of each sound that do not."
+      },
+      {
+        "name": "Morphology",
+        "gist": "How words are built from morphemes, and the difference between derivational and inflectional endings."
+      },
+      {
+        "name": "Syntax",
+        "gist": "How words group into phrases and clauses, with grammatical functions such as subject and object and thematic roles such as agent."
+      },
+      {
+        "name": "Pragmatics and politeness",
+        "gist": "How context and social relationships shape what a sentence means and how it is said."
+      },
+      {
+        "name": "Crosslinguistic influence",
+        "gist": "How a learner's first language shows in their second language sounds and sentences. The final project looks for it in a real learner's speech."
+      }
+    ],
+    "readings": [
+      "Culicover, P. W., & Hume, E. V. (2017). Basics of language for language learners (2nd ed.). Ohio State University Press. (Course textbook)",
+      "The Ling Space, a YouTube channel of short videos on linguistics topics",
+      "Language Files (Ohio State University), selected files on morphology and pragmatics"
+    ],
+    "resources": [
+      "The International Phonetic Alphabet, used to transcribe a learner's speech",
+      "A three-step final project: transcribe 200 or more words of an English learner's speech, present how the learner's first language differs from English, then write a short report"
+    ],
+    "faq": [
+      {
+        "q": "I need the basic linguistics vocabulary to read SLS research. Where do I get it?",
+        "a": "SLS 301 builds that toolkit: sounds, words, sentences and discourse, with a focus on learner language. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Do I need a linguistics background before SLS 301?",
+        "a": "No. The course starts from the basics. Like every SLS course numbered 300 or above except SLS 485, it needs only sophomore standing or higher."
+      },
+      {
+        "q": "Is there a project with real learner data?",
+        "a": "Yes. Students record or find a speech sample from an English learner, transcribe it, and analyze where the learner's first language shows in their English."
+      }
+    ],
     "concepts": [
       "descriptive-vs-prescriptive-grammar",
       "articulatory-phonetics-and-ipa",
@@ -135,6 +705,83 @@
     "code": "SLS 302",
     "title": "Second Language Learning",
     "about": "Lays out the theoretical foundations for how second and foreign languages are learned and taught.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "WI"
+    ],
+    "topics": [
+      "What language and language learning are, and common myths about second language acquisition",
+      "Child first language acquisition, and how it compares with second language acquisition",
+      "Learner language: contrastive analysis, error analysis and Krashen",
+      "Universal Grammar, bilingualism and heritage language learners",
+      "Learning contexts and cross-linguistic influence",
+      "Cognitive theories, interaction and corrective feedback",
+      "Sociocultural theory and usage-based approaches",
+      "Age effects, and individual differences such as anxiety and motivation",
+      "Instructed second language acquisition and task-based language teaching",
+      "Technology and language learning"
+    ],
+    "theories": [
+      {
+        "name": "Contrastive Analysis Hypothesis",
+        "gist": "The early view that differences between the first and second language predict what will be hard to learn."
+      },
+      {
+        "name": "Error analysis and interlanguage",
+        "gist": "Reading learners' systematic errors as evidence of a developing grammar of their own."
+      },
+      {
+        "name": "Krashen's Monitor Model",
+        "gist": "Claims about comprehensible input and the difference between acquiring a language and learning about it."
+      },
+      {
+        "name": "Universal Grammar in second language acquisition",
+        "gist": "The question of whether built-in linguistic knowledge is available to people learning a second language."
+      },
+      {
+        "name": "Interaction and corrective feedback",
+        "gist": "How negotiating meaning in conversation, and feedback on errors, help learners develop."
+      },
+      {
+        "name": "Sociocultural theory",
+        "gist": "Learning as social activity supported by others, for example through scaffolding (Vygotsky)."
+      },
+      {
+        "name": "Age effects",
+        "gist": "Whether, and why, the age at which someone starts limits how far they get."
+      },
+      {
+        "name": "Individual differences",
+        "gist": "Aptitude, memory, motivation, anxiety and learning styles as factors in how well people learn."
+      }
+    ],
+    "readings": [
+      "Ortega, L. (2009). Understanding second language acquisition. (Chapter 1)",
+      "Lightbown, P. M., & Spada, N. (2013). How languages are learned (4th ed.).",
+      "Hummel, K. M. (2014). Introducing second language acquisition: Perspectives and practices.",
+      "Ellis, R. (2005). Principles of instructed language learning.",
+      "Ellis, R. (2018), on task-based language teaching"
+    ],
+    "resources": [
+      "Reading guides for most readings, and small-group discussions led by students",
+      "Videos: Patricia Kuhl's TED talk on infant language learning, and Steven Pinker on linguistics as a window to the brain",
+      "Five reflective writing posts of at least 500 words each",
+      "A final project chosen from a language learning autobiography, a learner case study, a digital media project or a research paper"
+    ],
+    "faq": [
+      {
+        "q": "Which course covers the core theory of how second languages are learned?",
+        "a": "SLS 302 is the department's survey of second language acquisition: first and second language learning, the major theories, instructed learning and individual differences. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Do I need SLS 302 before other SLS courses?",
+        "a": "Under the department's current rule, SLS courses numbered 300 and above need only sophomore standing or higher. The one exception is the SLS 485 capstone, which needs senior standing, SLS 302 and SLS 303."
+      },
+      {
+        "q": "Is SLS 302 Writing Intensive?",
+        "a": "SLS 302 has carried the Writing Intensive (WI) Focus. Check the Class Availability listing for your term, since Focus designations are shown section by section."
+      }
+    ],
     "concepts": [
       "second-foreign-language-contexts",
       "behaviorism-contrastive-analysis",
@@ -157,6 +804,183 @@
     "code": "SLS 303",
     "title": "Second Language Teaching",
     "about": "A survey of language teaching methodology that introduces basic concepts and practices. The emphasis is on teaching second languages through oral instruction.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "O"
+    ],
+    "faq": [
+      {
+        "q": "I want to learn how to teach a second or foreign language. Where do I start?",
+        "a": "SLS 303 is the department's survey of language teaching methods and practice, with microteaching. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Some SLS 303 syllabi say SLS 302 is a prerequisite. Is it?",
+        "a": "Under the department's current rule, SLS 303 needs only sophomore standing or higher, so SLS 302 is not required first. Both courses are required for the SLS 485 capstone."
+      },
+      {
+        "q": "Does SLS 303 carry an Oral Communication (O) Focus?",
+        "a": "SLS 303 has carried the O Focus, earned mainly through microteaching. Check the Class Availability listing for the term you plan to register."
+      },
+      {
+        "q": "Why are there two versions here?",
+        "a": "Sections differ in emphasis. The earlier version gives more time to teaching philosophy, ethics and critical pedagogy. The Fall 2026 version takes the methods one at a time, then the four skills, and ends with microteaching, classroom observations and a teaching philosophy statement."
+      }
+    ],
+    "versions": [
+      {
+        "label": "Earlier version",
+        "summary": "From the master syllabus filed with the department's Oral Communication Focus renewal. It moves from the history of methods to communicative and task-based teaching, the ethics and philosophy of teaching, the four skills, and critical pedagogy, with three rounds of microteaching.",
+        "topics": [
+          "History of language teaching: Grammar-Translation and the Audio-Lingual Method",
+          "Communicative language teaching, focus on form and task-based language teaching",
+          "Language teaching and technology",
+          "Philosophy and ethics of teaching, effective teaching and reflective teaching",
+          "Professional development, lesson planning and classroom management",
+          "Teaching listening, reading, speaking, writing, grammar and pronunciation",
+          "English for specific and academic purposes, and classroom testing",
+          "Native-speakerism and the teacher who speaks the language as a second language",
+          "Critical pedagogy",
+          "Microteaching: two practice rounds and a final graded round"
+        ],
+        "theories": [
+          {
+            "name": "Communicative language teaching",
+            "gist": "Teaching organized around meaningful communication and communicative competence."
+          },
+          {
+            "name": "Task-based language teaching",
+            "gist": "Building lessons around tasks with a real-world purpose, with attention to grammar as the task needs it."
+          },
+          {
+            "name": "Focus on form",
+            "gist": "Drawing learners' attention to language forms during activities that are mainly about meaning."
+          },
+          {
+            "name": "Reflective teaching",
+            "gist": "Observing and thinking systematically about one's own teaching in order to improve it (Bailey 2012)."
+          },
+          {
+            "name": "Native-speakerism",
+            "gist": "A critique of favoring teachers for being native speakers over qualified teachers who are not (Holliday 2006; Selvi 2011)."
+          },
+          {
+            "name": "Critical pedagogy",
+            "gist": "Teaching that raises social awareness and aims at change, brought into English language classrooms (Akbari 2008)."
+          }
+        ],
+        "readings": [
+          "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.",
+          "Larsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching. Oxford University Press.",
+          "Crookes, G. (2003). A practicum in TESOL. Cambridge University Press. (pp. 45 to 51, on philosophy of teaching)",
+          "Bailey, K. M. (2012). Reflective pedagogy. In A. Burns & J. C. Richards (Eds.), The Cambridge guide to pedagogy and practice in second language teaching.",
+          "Day, R. R. (2020). Teaching reading (2nd ed.). TESOL.",
+          "Nation, I. S. P., & Newton, J. (2009). Teaching ESL/EFL listening and speaking. Routledge.",
+          "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4).",
+          "Selvi, A. F. (2011). The non-native speaker teacher. ELT Journal, 65(2).",
+          "Akbari, R. (2008). Transforming lives: Introducing critical pedagogy into ELT classrooms. ELT Journal, 62(3)."
+        ],
+        "resources": [
+          "A shared folder of readings, with no required textbook",
+          "One week observing a second or foreign language class to inform the microteaching lesson",
+          "An analytic oral communication rubric for microteaching: lesson implementation, interaction with students, and language use"
+        ],
+        "assessment": [
+          {
+            "task": "Attendance, reading, homework and participation",
+            "weight": 10
+          },
+          {
+            "task": "Oral presentation leading a discussion of a reading",
+            "weight": 5
+          },
+          {
+            "task": "Five topic critiques",
+            "weight": 10
+          },
+          {
+            "task": "Three take-home examinations",
+            "weight": 30
+          },
+          {
+            "task": "Observation, lesson plan and graded microteaching",
+            "weight": 40
+          },
+          {
+            "task": "Philosophy of teaching statement",
+            "weight": 5
+          }
+        ]
+      },
+      {
+        "label": "Fall 2026 version",
+        "summary": "Surveys the methods one at a time, then lesson planning, classroom management and the four skills, and ends with about six weeks of microteaching, three classroom observations and a teaching philosophy statement.",
+        "topics": [
+          "Grammar-Translation, Gouin's Series and the Direct Method, and the Audiolingual Method",
+          "The Silent Way, Suggestopedia, Community Language Learning and Total Physical Response",
+          "Teaching philosophy and classroom observation",
+          "Lesson planning and communicative language teaching",
+          "Content-based and project-based instruction, and classroom management",
+          "Task-based language teaching",
+          "Global Englishes for language teaching",
+          "Teaching reading, writing, listening and speaking",
+          "Microteaching"
+        ],
+        "theories": [
+          {
+            "name": "Methods of the 1960s and 1970s",
+            "gist": "The Silent Way, Suggestopedia, Community Language Learning and Total Physical Response, each given a class session from Larsen-Freeman and Anderson."
+          },
+          {
+            "name": "Content-based and project-based instruction",
+            "gist": "Learning a language through subject matter, or through an extended project, instead of through a grammar syllabus."
+          },
+          {
+            "name": "Task-based language teaching",
+            "gist": "Lessons built around tasks learners carry out with the language (Faez and colleagues 2018)."
+          },
+          {
+            "name": "Global Englishes for language teaching",
+            "gist": "Teaching toward the many Englishes students will actually meet, with no single native-speaker model as the target (Rose and Galloway 2019)."
+          },
+          {
+            "name": "Teaching philosophy",
+            "gist": "A written statement of what a teacher believes about learning and how that shows in practice, often requested by employers."
+          }
+        ],
+        "readings": [
+          "Larsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching. (Main text)",
+          "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching. (Optional chapters)",
+          "Crookes, G. (2003). A practicum in TESOL. (Chapter 3, on teaching philosophy)",
+          "Brown, H. D., & Lee, H. (2015). Teaching by principles. (Chapters on lesson planning, classroom management, reading, listening and speaking)",
+          "Faez, F., and colleagues (2018), chapters 1 and 2, on task-based language teaching",
+          "Rose, H., & Galloway, N. (2019). Global Englishes for language teaching. (Chapter 1)",
+          "Sokolik, M. (2003). Writing. In D. Nunan (Ed.), Practical English language teaching.",
+          "Optional: Beckett and Slater (2005) on project-based learning; Loewen (2020), chapter 2"
+        ],
+        "resources": [
+          "Readings in a shared Google Drive folder, and the course site on Lamakū",
+          "The Teaching Portfolio and Preparation Series (TIPPS) pages from the National Foreign Language Resource Center, for the teaching philosophy statement"
+        ],
+        "assessment": [
+          {
+            "task": "Attendance and participation",
+            "weight": 20
+          },
+          {
+            "task": "Three observations of a second or foreign language class, with a report",
+            "weight": 20
+          },
+          {
+            "task": "A 20 to 25 minute microteaching lesson with a detailed plan, and a written self-reflection",
+            "weight": 40
+          },
+          {
+            "task": "Philosophy of teaching statement",
+            "weight": 20
+          }
+        ]
+      }
+    ],
     "concepts": [
       "teaching-contexts-esl-efl",
       "grammar-translation-method",
@@ -179,6 +1003,83 @@
     "code": "SLS 304",
     "title": "Sociolinguistics of Multilingualism",
     "about": "Explores sociolinguistic themes that matter in second language and multilingual settings: language ideology, language variation, language and culture, and language and identity. Looks at how second language users and multilingual people grapple with these issues.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "WI"
+    ],
+    "topics": [
+      "Language diversity and language ideologies",
+      "Standardization, language change and the standard language myth",
+      "Language subordination, and resistance to it",
+      "Variation across Englishes and other global languages, and in the media",
+      "English as a lingua franca and its communication strategies",
+      "Identity and second languages: ethnicity, age, nationality and gender",
+      "Language, culture and intercultural communication",
+      "Multilingualism in schools, families, the workplace and social media",
+      "Heritage speakers and heritage language learning",
+      "Linguistic landscapes, including a walking tour of the Mānoa campus"
+    ],
+    "theories": [
+      {
+        "name": "Language ideology",
+        "gist": "Shared beliefs about languages and their speakers that shape attitudes, discrimination and policy, such as the standard language myth (Lippi-Green 2012)."
+      },
+      {
+        "name": "Language subordination",
+        "gist": "Lippi-Green's account of the steps by which a variety and its speakers are devalued."
+      },
+      {
+        "name": "Global Englishes",
+        "gist": "The many varieties of English in the world, from inner-circle to postcolonial Englishes (Jenkins 2014)."
+      },
+      {
+        "name": "English as a lingua franca",
+        "gist": "English used between people with different first languages, with communication strategies of its own (Matsumoto 2011)."
+      },
+      {
+        "name": "Identity and second languages",
+        "gist": "How ethnicity, age, nationality and gender intersect with learning and using a second language."
+      },
+      {
+        "name": "Language socialization",
+        "gist": "How people learn the cultural ways of using a language through taking part in a community (Duff 2010)."
+      },
+      {
+        "name": "Linguistic landscapes",
+        "gist": "Reading the languages on public signs for their practical, symbolic and expressive meanings (Leeman and Modan 2009)."
+      }
+    ],
+    "readings": [
+      "Lippi-Green, R. (2012). English with an accent: Language, ideology, and discrimination in the United States (2nd ed.). Routledge.",
+      "Jenkins, J. (2014). Global Englishes: A resource book for students. Routledge.",
+      "Zhu Hua. (2014). Exploring intercultural communication: Language in action. Routledge.",
+      "Matsumoto, Y. (2011). Successful ELF communications.",
+      "Higgins, C. (2015). Intersecting scapes and new millennium identities in language learning.",
+      "Duff, P. (2010). Language socialization.",
+      "Showstack, R. (2017). Stancetaking and language ideologies in heritage language learner classroom discourse.",
+      "Leeman, J., & Modan, G. (2009). Commodified language in Chinatown: A contextualized approach to linguistic landscape.",
+      "Curdt-Christiansen, X. L., & Iwaniec, J. (2023), on multilingual communication in families"
+    ],
+    "resources": [
+      "Films: Speaking in Tongues and Do You Speak American?",
+      "HI-signs.net, online dialect quizzes, and a campus huakaʻi (walking tour) looking for written multilingualism",
+      "Multiʻōlelo, a site for sharing research summaries in many languages (an extra credit option)",
+      "A final project chosen from a critical literature review, a set of teaching materials or a small research study"
+    ],
+    "faq": [
+      {
+        "q": "I want to understand how society, power and identity shape the way people use languages. Which course?",
+        "a": "SLS 304 covers the sociolinguistics of multilingualism: ideology, variation, identity and culture, then how they play out in schools, families, workplaces and online. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Is SLS 304 Writing Intensive?",
+        "a": "SLS 304 has carried the Writing Intensive (WI) Focus. Check the Class Availability listing for the term you plan to take it."
+      },
+      {
+        "q": "Does SLS 304 connect to Hawaiʻi?",
+        "a": "Yes. Students relate the course concepts to Hawaiʻi's communities, for example Pidgin and Hawaiian on public signs and a walking tour of written languages on the Mānoa campus."
+      }
+    ],
     "concepts": [
       "language-ideologies",
       "standard-language-ideology",
@@ -201,6 +1102,65 @@
     "code": "SLS 311",
     "title": "Second Language Testing",
     "about": "Covers how achievement and proficiency in second language learning are measured and evaluated.",
+    "prereq": "Sophomore standing or higher",
+    "topics": [
+      "Types and uses of language tests",
+      "Validity, fairness and justice in language testing",
+      "Designing tests, designing tasks and writing items",
+      "Item analysis for norm-referenced and criterion-referenced tests",
+      "Describing and interpreting test scores",
+      "Correlation, reliability and dependability",
+      "Validating the interpretations and uses of test scores",
+      "Testing grammar and vocabulary, listening and reading, speaking and writing",
+      "Alternatives in assessment, and current at-home proficiency tests"
+    ],
+    "theories": [
+      {
+        "name": "Norm-referenced and criterion-referenced testing",
+        "gist": "A norm-referenced test compares test takers with each other; a criterion-referenced test measures each one against a fixed standard."
+      },
+      {
+        "name": "Validity and validation",
+        "gist": "Building and checking an argument that test scores mean what they are used to mean (Xi and Sawaki 2017)."
+      },
+      {
+        "name": "Item analysis",
+        "gist": "Statistics for each item, such as how hard it is (item facility) and how well it separates stronger from weaker test takers (discrimination)."
+      },
+      {
+        "name": "Reliability and dependability",
+        "gist": "How consistent scores are: reliability for norm-referenced tests, dependability for criterion-referenced tests."
+      },
+      {
+        "name": "Construct definition",
+        "gist": "Stating exactly what ability a test is meant to measure before designing its tasks."
+      }
+    ],
+    "readings": [
+      "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment. McGraw-Hill. (Course textbook)",
+      "Brown, H. D., & Abeywickrama, P. (2019). Language assessment: Principles and classroom practices (3rd ed.). Pearson.",
+      "Ockey, G. (2025). Introducing second language assessment. Cambridge.",
+      "Xi, X., & Sawaki, Y. (2017). Methods of test validation. In E. Shohamy and colleagues (Eds.), Language testing and assessment. Springer."
+    ],
+    "resources": [
+      "Google Sheets or Excel for item and score analysis; bring a laptop to spreadsheet sessions",
+      "A review of an existing language test, based on publisher materials and research",
+      "A group project to design, produce and pilot a second language test, with a report and a presentation"
+    ],
+    "faq": [
+      {
+        "q": "I want to learn how language tests are built and checked. Which course?",
+        "a": "SLS 311 covers test design, item writing and the statistics used to evaluate tests. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Do I need a statistics background for SLS 311?",
+        "a": "No. The syllabus says no previous knowledge of statistics or higher mathematics is required; students learn the procedures they need with spreadsheets in class."
+      },
+      {
+        "q": "Will I make a real test?",
+        "a": "Yes. In groups, students design a second language test, try it out with a small number of learners, analyze the results and report on them."
+      }
+    ],
     "concepts": [
       "assessment-testing-evaluation",
       "test-purposes",
@@ -223,6 +1183,75 @@
     "code": "SLS 312",
     "title": "Techniques in Second Language Teaching: Reading and Writing",
     "about": "Covers methods and materials for teaching reading and writing in a second language, and the issues that come up in teaching them. Students survey the materials that are available and practice adapting them.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "O"
+    ],
+    "topics": [
+      "How reading is processed, and reading in a second language at different levels",
+      "Student learning outcomes and Bloom's taxonomy",
+      "Giving clear instructions, and lesson planning for reading and writing",
+      "Intensive and extensive reading, and reading faster",
+      "Assessing reading",
+      "The writing process, beginning to write, and writing and revising",
+      "Responding to student writing, and assessing writing",
+      "Project-based teaching and new technologies for writing",
+      "Swap Shops and video-recorded microteaching"
+    ],
+    "theories": [
+      {
+        "name": "Intensive and extensive reading",
+        "gist": "Balancing close study of challenging texts with reading large amounts of easy, enjoyable text to build fluency (Nation and Macalister)."
+      },
+      {
+        "name": "The writing process",
+        "gist": "Teaching writing as a process of planning, drafting, revising and responding to feedback (Harmer 2004)."
+      },
+      {
+        "name": "Student learning outcomes and Bloom's taxonomy",
+        "gist": "Writing lesson objectives that can be observed and that reach different levels of thinking."
+      },
+      {
+        "name": "Responding to student writing",
+        "gist": "How teacher feedback on drafts can help writers improve (Hyland 2019)."
+      },
+      {
+        "name": "Holistic and analytic scoring",
+        "gist": "Two ways to grade writing: one overall judgment, or separate scores for parts such as content and organization (He 2018)."
+      },
+      {
+        "name": "Microteaching and reflection",
+        "gist": "Co-teaching a short lesson, watching the video, and writing a reflection on what worked."
+      }
+    ],
+    "readings": [
+      "Nation, I. S. P., & Macalister, J. (2021). Teaching ESL/EFL reading and writing. Routledge. (Course textbook)",
+      "Brown, H. D., & Lee, H. (2015). Teaching by principles (4th ed.). Pearson. (Chapter 10, lesson planning)",
+      "Harmer, J. (2004). How to teach writing. Pearson Education.",
+      "Hyland, K. (2019), chapter 7, Responding to student writing",
+      "He, L. (2018). Direct assessment of second language writing: Holistic and analytic scoring. Westcliff International Journal of Applied Research, 2(1).",
+      "Alvin, L. P. (2018). Project-based teaching. In The TESOL encyclopedia of English language teaching. Wiley."
+    ],
+    "resources": [
+      "A class project with an after-school program for multilingual students at a local elementary school, with visits to the school",
+      "Two Swap Shops: a 10-minute reading or writing activity taught to classmates, followed by a reflection",
+      "A reading lesson plan and a writing lesson plan, each 50 minutes with materials",
+      "Video-recorded microteaching in pairs, with written reflections"
+    ],
+    "faq": [
+      {
+        "q": "I want to teach reading and writing in a second language. Which course?",
+        "a": "SLS 312 is the department's methods course for teaching second language reading and writing. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Does SLS 312 carry an Oral Communication (O) Focus?",
+        "a": "SLS 312 has carried the O Focus, through Swap Shops, microteaching and leading discussion. Check the Class Availability listing for the term you plan to register."
+      },
+      {
+        "q": "Will I work with real learners?",
+        "a": "In the syllabus read, yes: the class worked with an after-school program for multilingual students at a local elementary school. Projects can change from term to term."
+      }
+    ],
     "concepts": [
       "intensive-and-extensive-reading",
       "teaching-writing-approaches",
@@ -241,6 +1270,69 @@
     "code": "SLS 313",
     "title": "Techniques in Second Language Teaching: Listening and Speaking",
     "about": "Covers methods and materials for teaching listening and speaking in a second language, and the issues that come up in teaching them. Students survey the materials that are available and practice adapting them.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "O"
+    ],
+    "topics": [
+      "Key constructs, and teaching listening and speaking through the ages",
+      "Communicative, task-based and project-based language teaching",
+      "Lesson plan templates",
+      "Language proficiency and communicative competence",
+      "Second language acquisition, age, and listening and speaking",
+      "Principles, strategies and activities for teaching listening, and assessing it",
+      "Principles, strategies and activities for teaching speaking, and assessing it",
+      "Teaching pronunciation: intelligibility and nativelikeness",
+      "Speaking and listening as interaction, and assessing interaction",
+      "Pragmatics and speech acts"
+    ],
+    "theories": [
+      {
+        "name": "Communicative competence",
+        "gist": "The knowledge and skill needed to use a language appropriately in real communication, beyond knowing its grammar."
+      },
+      {
+        "name": "Intelligibility and nativelikeness",
+        "gist": "The shift toward being understood, rather than sounding like a native speaker, as the goal of pronunciation teaching (Levis 2005)."
+      },
+      {
+        "name": "Listening and speaking strategies",
+        "gist": "Deliberate moves learners can use to understand and produce spoken language, which can be taught."
+      },
+      {
+        "name": "Interactional competence",
+        "gist": "Speaking and listening treated as one joint activity between people in real time."
+      },
+      {
+        "name": "Speech acts and pragmatics",
+        "gist": "Teaching learners to make and understand requests, apologies and other actions in ways that fit the situation."
+      }
+    ],
+    "readings": [
+      "Bailey, K. M. (2020). Teaching listening and speaking in second and foreign language contexts. Bloomsbury. (Course textbook)",
+      "Levis, J. M. (2005). Changing contexts and shifting paradigms in pronunciation teaching. TESOL Quarterly, 39(3).",
+      "Purgason, K. B. (2014). Lesson planning in second/foreign language teaching. In M. Celce-Murcia, D. M. Brinton, & M. A. Snow (Eds.), Teaching English as a second or foreign language (4th ed.).",
+      "Brown, H. D., & Lee, H. (2015). Teaching by principles (4th ed.). Pearson. (Chapter 6, on age)"
+    ],
+    "resources": [
+      "A listening lesson plan and a speaking lesson plan, each with a draft, peer feedback before teaching, a microteaching demonstration and a final revision",
+      "A student-led chapter discussion and a short paired debate on a teaching technique",
+      "A take-home final exam that critiques a lesson plan"
+    ],
+    "faq": [
+      {
+        "q": "I want to teach listening, speaking and pronunciation. Which course?",
+        "a": "SLS 313 is the department's methods course for teaching second language listening and speaking, including pronunciation. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "The catalog entry I saw lists SLS 302 as a prerequisite for SLS 313. Is that still true?",
+        "a": "No. Under the department's current rule, SLS 313 needs only sophomore standing or higher."
+      },
+      {
+        "q": "Does SLS 313 carry an Oral Communication (O) Focus?",
+        "a": "SLS 313 has carried the O Focus, earned through microteaching, discussion leading and a debate. Check the Class Availability listing for your term."
+      }
+    ],
     "concepts": [
       "teaching-listening",
       "teaching-speaking-caf",
@@ -259,6 +1351,78 @@
     "code": "SLS 318",
     "title": "Digital Literacies, Media and Language Learning",
     "about": "Explores learning technologies and media in relation to digital literacies, language learning and identity development. Students examine agency through curricular and app design and through multilingual identities, with a focus on writing and oral communication.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "WI",
+      "O"
+    ],
+    "topics": [
+      "Languaging and learning in the wild",
+      "Fan fiction, online communities and digital literacies",
+      "Cultural sensitivity in AI translation, and AI in second language writing",
+      "Music, reading and multimodality",
+      "Virtual reality for language learning",
+      "Multimodal voicing: youth-made documentary films",
+      "Social media, and games for language learning",
+      "Project-based learning: prospectus, prototype activity, design philosophy",
+      "A mini curriculum or app design, with beta testing"
+    ],
+    "theories": [
+      {
+        "name": "Affordances",
+        "gist": "The possibilities for action, interaction and meaning-making that a technology offers, and the ones it closes off."
+      },
+      {
+        "name": "Distributed language and learning in the wild",
+        "gist": "Language and learning as meaning-making spread across people, places and tools outside the classroom (Hellermann and Thorne 2020)."
+      },
+      {
+        "name": "Digital literacies and affinity spaces",
+        "gist": "How fan communities and online groups such as Reddit become places to use and learn a language (Black 2009; Banov 2022)."
+      },
+      {
+        "name": "Multimodal voicing",
+        "gist": "Making and scaling meaning across image, sound and text, as in a youth-produced documentary on immigration (Lam and colleagues 2021)."
+      },
+      {
+        "name": "Learner agency and design",
+        "gist": "How choices in curriculum and app design open or limit learners' participation and the voicing of multilingual identities."
+      },
+      {
+        "name": "Cultural sensitivity in AI",
+        "gist": "The limits of AI with culturally rich texts and in second language writing (Cîndea and Wang 2025; Luo, Xia and Lu 2025)."
+      }
+    ],
+    "readings": [
+      "Hellermann, J., & Thorne, S. L. (2020). Distributed language for learning in the wild. In Cambridge introduction to applied linguistics.",
+      "Black, R. (2009). English-language learners, fan communities, and 21st-century skills. Journal of Adolescent & Adult Literacy, 52(8).",
+      "Banov, I. K. (2022). Agentic development in online affinity spaces: Reddit as a place for second language learning. Doctoral dissertation, University of Hawaiʻi at Mānoa.",
+      "Lam, W. S. E., and colleagues (2021). Multimodal voicing and scale-making in a youth-produced video documentary on immigration. Research in the Teaching of English, 55(4).",
+      "Cîndea, I. E., & Wang, J. (2025). Cultural sensitivity in AI translation of Chinese language.",
+      "Luo, Y., Xia, Y., & Lu, X. (2025). A systematic review of the role of artificial intelligence in second language writing education. Digital Studies in Language and Literature, 2(2).",
+      "Bereiter, C., & Scardamalia, M. (2000). Commentary on Part I: Process and product in problem-based learning research.",
+      "Buck Institute for Education (2015). Gold standard PBL: Essential project design elements."
+    ],
+    "resources": [
+      "Treasure Hunt Technology demonstrations: each student leads a 40-minute hands-on session on a technology tied to the week's readings",
+      "Platforms explored include social media, YouTube, Reddit, fan fiction sites, AI translation tools, virtual reality and games",
+      "Workshops on giving presentations and on project-based learning",
+      "Weekly reading reflections and peer responses on Lamakū"
+    ],
+    "faq": [
+      {
+        "q": "I am interested in digital media, identity and language learning. Is there an advanced course?",
+        "a": "SLS 318 looks at how social media, games, AI and virtual reality shape digital literacies, language learning and identity. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Does SLS 318 carry Focus designations?",
+        "a": "SLS 318 has carried both the Writing Intensive (WI) and the Oral Communication (O) Focus. Check the Class Availability listing for the term you plan to register."
+      },
+      {
+        "q": "What is the final project?",
+        "a": "A technology-enhanced mini unit of three activities, or an app design proposal, built up across the term from a prospectus, a prototype activity and a design philosophy, then tested and presented."
+      }
+    ],
     "concepts": [
       "multiliteracies-digital-literacies",
       "digital-wilds-extramural-learning",
@@ -279,6 +1443,78 @@
     "code": "SLS 408",
     "title": "Multilingual Education",
     "about": "Surveys and analyzes current thinking and practice in multilingual and multicultural education, including bilingual education. Gives special emphasis to English as a second or foreign language (ESL/EFL).",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "WI"
+    ],
+    "topics": [
+      "Bilingualism: definitions and distinctions",
+      "Benefits of bilingualism and bilingual education",
+      "Frameworks and types of bilingual education",
+      "Identity texts and multiliteracies pedagogy",
+      "BICS and CALP, and cognitive theories of bilingual education",
+      "Translanguaging: origins, and translanguaging to learn and to teach",
+      "Education in Hawaiʻi and Hawaiian language revitalization",
+      "Endangered languages, revitalization and language policy, including California's Propositions 227 and 58",
+      "Indigenous education and culturally sustaining pedagogy",
+      "Designing activities for multilingual classrooms"
+    ],
+    "theories": [
+      {
+        "name": "Types of bilingual education",
+        "gist": "Programs that replace a home language with a new one (subtractive) and programs that add to it (additive), such as transitional, maintenance and dual-language models (Baker and Wright; García)."
+      },
+      {
+        "name": "BICS and CALP",
+        "gist": "Cummins's distinction between everyday conversational fluency and the academic language that takes longer to develop."
+      },
+      {
+        "name": "Identity texts",
+        "gist": "Multimodal, multilingual work in which students show who they are, from Cummins's multiliteracies pedagogy."
+      },
+      {
+        "name": "Translanguaging",
+        "gist": "Treating a bilingual's languages as one repertoire to learn and teach with (García and Li Wei 2014; Lewis, Jones and Baker 2012)."
+      },
+      {
+        "name": "Language revitalization",
+        "gist": "Planning to bring an endangered language back into daily use, with Hawaiian as a central case (Wilson and Kamanā 2014)."
+      },
+      {
+        "name": "Culturally sustaining pedagogy",
+        "gist": "Paris's (2012) call for schooling that sustains students' cultural and linguistic practices instead of replacing them."
+      }
+    ],
+    "readings": [
+      "Baker, C., & Wright, W. E. (2017). Foundations of bilingual education and bilingualism. Multilingual Matters.",
+      "García, O. (2009). Bilingual education in the 21st century: A global perspective. Wiley-Blackwell.",
+      "Cummins, J. (2006). Identity texts: The imaginative construction of self through multiliteracy pedagogy. In Imagining multilingual schools.",
+      "Cummins, J. (2008). BICS and CALP: Empirical and theoretical status of the distinction. In Encyclopedia of language and education.",
+      "García, O., & Li, W. (2014). Translanguaging: Language, bilingualism and education. Palgrave Macmillan.",
+      "Lewis, G., Jones, B., & Baker, C. (2012). Translanguaging: Origins and development from school to street and beyond. Educational Research and Evaluation, 18(7).",
+      "Wilson, W. H., & Kamanā, K. (2014). A Hawaiian revitalization perspective on Indigenous youth and bilingualism.",
+      "Paris, D. (2012). Culturally sustaining pedagogy: A needed change in stance, terminology, and practice. Educational Researcher, 41(3)."
+    ],
+    "resources": [
+      "A multimodal identity text about the student's own language background, with a reflection",
+      "Films: Speaking in Tongues and Language Matters; the CUNY-NYSIEB translanguaging guide for educators (optional)",
+      "Policy documents: the UNESCO Bangkok Statement on Language and Inclusion (2019), and articles on California's Propositions 227 and 58",
+      "A semester research paper built in stages: proposal, literature review, first draft with peer review, final paper and presentation"
+    ],
+    "faq": [
+      {
+        "q": "I want to study bilingual and dual-language education. Which course?",
+        "a": "SLS 408 surveys the theories, policies and classroom practices of bilingual and multilingual education, in the United States and elsewhere, including Hawaiʻi. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Some SLS 408 syllabi list SLS 302 as a prerequisite. Do I need it?",
+        "a": "Under the department's current rule, SLS 408 needs only sophomore standing or higher."
+      },
+      {
+        "q": "Is SLS 408 Writing Intensive?",
+        "a": "SLS 408 has carried the Writing Intensive (WI) Focus. Students write a research paper in stages with feedback. Check the Class Availability listing for your term."
+      }
+    ],
     "concepts": [
       "bilingual-education-models",
       "immersion-education",
@@ -300,6 +1536,81 @@
     "code": "SLS 430",
     "title": "Pidgin and Creole English in Hawaiʻi",
     "about": "Covers the major historical, descriptive and pedagogical aspects of Pidgin and Creole English in Hawaiʻi. Topics include pidgin and creole languages, linguistic change and language variation, with an emphasis on Hawaiian, Asian and Pacific issues. Students work with actual language data.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "HAP"
+    ],
+    "topics": [
+      "Pidgin and creole studies: definitions and an overview",
+      "Pidginization, creolization and decreolization",
+      "The Odo orthography, a writing system for Pidgin",
+      "Sociohistorical background: Hawaiʻi's plantations and the rise of Pidgin",
+      "Language attitudes, identity and social inequality",
+      "Pidgin phonology, vocabulary, morphology and sentence structure",
+      "Discourse and talk story",
+      "Language in education: Standard English as a second dialect?",
+      "Pidgin in literature and the performing arts",
+      "Sociolinguistic fieldwork with Pidgin speakers"
+    ],
+    "theories": [
+      {
+        "name": "Pidginization, creolization and decreolization",
+        "gist": "How a pidgin forms in contact, becomes a native creole, and may later shift toward the language it drew most of its words from."
+      },
+      {
+        "name": "The Odo orthography",
+        "gist": "A phonemic writing system for Pidgin created by Carol Odo and used in the course textbook, so that speech can be transcribed as it sounds."
+      },
+      {
+        "name": "The creole continuum",
+        "gist": "Variation from the most creole-like speech to speech close to the standard, and the social consequences Sato called the post-creole dilemma (Sato 1985)."
+      },
+      {
+        "name": "Standard English as a second dialect",
+        "gist": "Approaching Standard English as an addition to a student's home variety rather than a replacement for it (Sato 1989)."
+      },
+      {
+        "name": "Talk story",
+        "gist": "Interactional routines and verbal play in the speech of Hawaiian children (Watson-Gegeo and Boggs 1977)."
+      },
+      {
+        "name": "Hawaiian ways of knowing and moʻolelo",
+        "gist": "Native Hawaiian perspectives and storytelling treated as knowledge and method (Holmes 2012; Lipe 2016)."
+      }
+    ],
+    "readings": [
+      "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press. (Course textbook)",
+      "Tonouchi, L. A. (2002). Living Pidgin: Contemplations on Pidgin culture. Tinfish Press. (Course textbook)",
+      "Holm, J. (1988). Pidgin and creole languages, Vol. I: Theory and structure. Cambridge University Press.",
+      "Reinecke, J. (1969). Language and dialect in Hawaii. University of Hawaii Press. (Chapter 3)",
+      "Sato, C. (1985). Linguistic inequality in Hawaii: The post-creole dilemma. In N. Wolfson & J. Manes (Eds.), Language of inequality.",
+      "Sato, C. (1989). A nonstandard approach to Standard English. TESOL Quarterly, 23(2).",
+      "Watson-Gegeo, K., & Boggs, S. (1977). From verbal play to talk story: The role of routines in speech events among Hawaiian children.",
+      "Da Pidgin Coup (1999). Pidgin and education: A position paper.",
+      "Wilson, W. H., & Kamanā, K. (2009). Indigenous youth bilingualism from a Hawaiian activist perspective. Journal of Language, Identity, and Education, 8.",
+      "Lipe, K. (2016). Moʻolelo for transformative leadership: Lessons from engaged practice. In Kanaka ʻŌiwi methodologies: Moʻolelo and metaphor. University of Hawaiʻi Press."
+    ],
+    "resources": [
+      "Films: Happy Birthday, Tutu Ruth; American Tongues; Pidgin: The Voice of Hawaiʻi",
+      "An observational journal of Pidgin in signs, conversations and community events",
+      "Transcribing real Pidgin speech in the Odo orthography",
+      "A group fieldwork project interviewing Pidgin speakers, presented as the final",
+      "Literature and performance in Pidgin, such as Lisa Linn Kanae's Sista Tongue and Lee Cataluna's stories"
+    ],
+    "faq": [
+      {
+        "q": "I took SLS 130 and want to go deeper into Pidgin. What next?",
+        "a": "SLS 430 is the advanced course on Pidgin and creole English in Hawaiʻi: its history, its grammar and sound system, attitudes toward it, its place in schools and the arts, with fieldwork. SLS 130 is a good lead-in but is not required. SLS 430 needs sophomore standing or higher."
+      },
+      {
+        "q": "Can SLS 430 count toward a HAP Focus?",
+        "a": "SLS 430 has carried the Hawaiian, Asian and Pacific Issues (HAP) Focus. Check the Class Availability listing for the term you plan to take it."
+      },
+      {
+        "q": "Older syllabi list SLS 130, SLS 302 or a linguistics course as prerequisites. Do I need one?",
+        "a": "Under the department's current rule, SLS 430 needs only sophomore standing or higher."
+      }
+    ],
     "concepts": [
       "pidgins-and-creoles",
       "hawaii-creole-pidgin",
@@ -340,6 +1651,79 @@
     "code": "SLS 460",
     "title": "English Phonology",
     "about": "Introduces the phonetics and phonology of English. Students present key phonological concepts orally and gain experience tutoring English pronunciation.",
+    "prereq": "Sophomore standing or higher",
+    "designations": [
+      "O",
+      "DS"
+    ],
+    "topics": [
+      "Research on pronunciation teaching",
+      "English consonants: inventory, IPA, place and manner of articulation, and teaching them",
+      "English vowels: inventory, vowel quality, and teaching them",
+      "Acoustic analysis of vowels, consonants and intonation with Praat",
+      "Nativeness and intelligibility",
+      "Connected speech, word stress and speech rhythm",
+      "Prominence and intonation, and teaching intonation",
+      "First and second language phonological acquisition",
+      "Global Englishes and pronunciation",
+      "Tutoring an English learner in pronunciation"
+    ],
+    "theories": [
+      {
+        "name": "Articulatory phonetics and the IPA",
+        "gist": "Describing consonants by place and manner of articulation and vowels by quality, and transcribing them in the International Phonetic Alphabet."
+      },
+      {
+        "name": "Connected speech and prosody",
+        "gist": "How sounds change in running speech, and how word stress, rhythm, prominence and intonation carry meaning."
+      },
+      {
+        "name": "Acoustic analysis",
+        "gist": "Measuring vowels, consonants and pitch from recordings with the free program Praat."
+      },
+      {
+        "name": "Second language phonological acquisition",
+        "gist": "How the first language, universals, developmental processes, age and instruction shape a learner's pronunciation."
+      },
+      {
+        "name": "Intelligibility and nativeness",
+        "gist": "The case for making intelligibility, being understood, the main goal of pronunciation teaching (Levis 2005; Munro and Derwing)."
+      },
+      {
+        "name": "Functional load",
+        "gist": "Prioritizing the sound contrasts that matter most for being understood (Munro and Derwing 2006)."
+      }
+    ],
+    "readings": [
+      "Celce-Murcia, M., Brinton, D. M., & Goodwin, J. M., with Griner, B. (2010). Teaching pronunciation: A course book and reference guide (2nd ed.). Cambridge University Press. (Course textbook)",
+      "Yavaş, M. (2016). Applied English phonology (3rd ed.). Wiley.",
+      "Levis, J. M. (2005). Changing contexts and shifting paradigms in pronunciation teaching. TESOL Quarterly, 39(3).",
+      "Munro, M. J., & Derwing, T. M. (2006). The functional load principle in ESL pronunciation instruction: An exploratory study. System, 34(4).",
+      "Munro, M. J., & Derwing, T. M. (2008). Segmental acquisition in adult ESL learners: A longitudinal study of vowel production. Language Learning, 58(3).",
+      "Pennington, M. C. (2021). Teaching pronunciation: The state of the art 2021. RELC Journal, 52(1).",
+      "Thomson, R. I. (2018). Measurement of accentedness, intelligibility, and comprehensibility.",
+      "Galloway, N., & Rose, H. (2018). Incorporating Global Englishes into the ELT classroom. ELT Journal, 72(1)."
+    ],
+    "resources": [
+      "Praat, free software for acoustic analysis, and English Accent Coach for practice",
+      "At least five hours of pronunciation tutoring with an English learner, in pairs, with a diagnostic report, a tutoring log and an oral report",
+      "Research article discussions led by students",
+      "An end-of-semester poster exhibit open to the department"
+    ],
+    "faq": [
+      {
+        "q": "I want to learn the English sound system and how to teach pronunciation. Which course?",
+        "a": "SLS 460 covers English phonetics and phonology, how second language pronunciation develops, and how to teach it, with real tutoring practice. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "Does SLS 460 carry Focus or Diversification credit?",
+        "a": "SLS 460 has carried the Oral Communication (O) Focus, and the syllabus says it serves as a Social Sciences Diversification (DS) course. Check the Class Availability listing for the term you plan to take it."
+      },
+      {
+        "q": "Will I work with an actual learner?",
+        "a": "Yes. Students tutor an English learner in pairs for at least five hours, diagnose their pronunciation, and report on their progress."
+      }
+    ],
     "concepts": [
       "articulatory-phonetics-and-ipa",
       "phonemes-and-allophones",
@@ -358,6 +1742,57 @@
     "code": "SLS 475",
     "title": "Practicum for Future Language Professionals",
     "about": "Students observe and assist mentor teachers at cooperating schools in multilingual settings. They examine where theory and practice meet in language learning and teaching, and apply what they have learned in other Second Language Studies courses.",
+    "prereq": "Sophomore standing or higher",
+    "topics": [
+      "Comparing second language theory with real classrooms and their constraints",
+      "Choosing teacher skills to apply and to strengthen",
+      "Professionalism, and communicating with colleagues and students",
+      "Structured classroom observation tasks",
+      "Reflective journaling",
+      "Building a collection of teacher tools for planning, teaching and reflection",
+      "Professional identity and goals"
+    ],
+    "theories": [
+      {
+        "name": "Reflective practice",
+        "gist": "Observing, teaching and reflecting in a regular cycle in order to improve (Richards and Farrell 2011)."
+      },
+      {
+        "name": "Theory and practice",
+        "gist": "Testing the ideal conditions assumed by language learning and teaching theory against what a real classroom allows."
+      },
+      {
+        "name": "Teacher identity and professional development",
+        "gist": "Working out and putting into words one's identity as a language professional and a plan for continued growth."
+      },
+      {
+        "name": "Structured observation",
+        "gist": "Using focused observation tasks as a way of learning to teach."
+      }
+    ],
+    "readings": [
+      "Richards, J. C., & Farrell, T. S. C. (2011). Practice teaching: A reflective approach. Cambridge University Press. (Course textbook)",
+      "Course handouts: practicum guidelines, observation guidelines and tasks, the course journal, course projects and the final reflection"
+    ],
+    "resources": [
+      "A placement with a mentor teacher in a multilingual teaching setting, observing and assisting for a set number of hours (30 to 40 in the syllabus read)",
+      "A weekly seminar run as a teacher development group",
+      "A confidentiality policy: no identifying information about students, teachers or schools in course work"
+    ],
+    "faq": [
+      {
+        "q": "I want real classroom experience before I graduate. Is there a practicum?",
+        "a": "SLS 475 places students with a mentor teacher in a multilingual teaching setting, with a weekly seminar. It is open to students with sophomore standing or higher."
+      },
+      {
+        "q": "The syllabus I saw lists SLS 302 and SLS 303 as prerequisites. Do I need them?",
+        "a": "Under the department's current rule, SLS 475 needs only sophomore standing or higher. The course is built to apply what students learned in SLS 302 and SLS 303, so many students take it after them."
+      },
+      {
+        "q": "Will SLS 475 help me build a teaching portfolio?",
+        "a": "It has students assemble a collection of teacher tools and reflect on their growing identity as language professionals. For placements and current offerings, check with SLS advising."
+      }
+    ],
     "concepts": [
       "teaching-contexts-esl-efl",
       "classroom-interaction-irf",
@@ -376,6 +1811,136 @@
     "code": "SLS 480",
     "title": "(Alpha) Topics in Second Language Studies",
     "about": "A variable-topic course in special areas of Second Language Studies. It runs under five letters, one for each area: E for second language learning, N for second language analysis, P for second language pedagogy, R for second language research, and U for second language use.",
+    "prereq": "Sophomore standing or higher",
+    "faq": [
+      {
+        "q": "SLS 480 shows up with different letters and titles. What is it?",
+        "a": "SLS 480 is a topics course: each topic has its own letter, such as SLS 480E (Language Learning with Apps) and SLS 480P (Ethical Issues in Multilingual Schools). The topics offered change by term, so check the catalog and the Class Availability listing, or ask SLS advising."
+      },
+      {
+        "q": "Which SLS 480 topic carries which Focus?",
+        "a": "Focus designations for topics courses go with the topic and section. SLS 480E has carried the Oral Communication (O) Focus, and SLS 480P the Contemporary Ethical Issues (E) Focus. Confirm in the Class Availability listing for your term."
+      },
+      {
+        "q": "Do I need a background in technology or ethics?",
+        "a": "No. SLS 480 needs only sophomore standing or higher. The SLS 480E syllabus recommends some experience learning a second language."
+      }
+    ],
+    "offerings": [
+      {
+        "label": "SLS 480E: Language Learning with Apps",
+        "title": "Language Learning with Apps",
+        "designations": [
+          "O"
+        ],
+        "summary": "A hands-on course on evaluating and designing language learning apps, drawing on computer- and mobile-assisted language learning, instructed second language acquisition and learning engineering. Students take an app idea from customer interviews to a tested prototype and a pitch.",
+        "topics": [
+          "A hundred years of technology for language learning",
+          "Instructed second language acquisition",
+          "Learning engineering and tools from the learning sciences",
+          "Principles for mobile-assisted language learning",
+          "Surveying existing apps and a competitive analysis",
+          "Designing an app: tasks, dialogue systems and gamification",
+          "UX methods: customer discovery interviews, personas, user flows, wireframes, prototypes, user testing and journey maps",
+          "No-code builders and AI tools, and a hackathon",
+          "Social media and AR and VR for language learning",
+          "Pitch deck, product demo and a case study of the app"
+        ],
+        "theories": [
+          {
+            "name": "CALL and MALL",
+            "gist": "Computer-assisted and mobile-assisted language learning: principles for learning with computers and phones (Stockwell and Hubbard 2013)."
+          },
+          {
+            "name": "Instructed second language acquisition",
+            "gist": "Principles for how teaching can help language learning, and the conditions that support it (Ellis 2005; Doughty and Long 2003)."
+          },
+          {
+            "name": "Learning engineering",
+            "gist": "Applying findings and tools from the learning sciences to design learning that works (Goodell, Kolodner and Kessler 2023)."
+          },
+          {
+            "name": "Gamification",
+            "gist": "Using game elements to keep learners engaged, and the research on what that does and does not do (Cornillie 2022)."
+          },
+          {
+            "name": "User experience design",
+            "gist": "Product methods such as customer discovery interviews, personas, wireframes, prototyping and usability testing, applied to learning apps."
+          }
+        ],
+        "readings": [
+          "Otto, S. E. K. (2017). From past to present: A hundred years of technology for L2 learning. In The handbook of technology and second language teaching and learning.",
+          "Ellis, R. (2005). Principles of instructed language learning. System, 33.",
+          "Stockwell, G., & Hubbard, P. (2013). Some emerging principles for mobile-assisted language learning. TIRF.",
+          "Goodell, J., Kolodner, J., & Kessler, A. (2023). Tools from the learning sciences. In Learning engineering toolkit. Routledge.",
+          "Doughty, C. J., & Long, M. H. (2003). Optimal psycholinguistic environments for distance foreign language learning. Language Learning & Technology, 7(3).",
+          "Cornillie, F. (2022). Digital games and technology-mediated gameful environments for L2 learning and instruction.",
+          "Lee, Y.-J. (2023). Language learning affordances of Instagram and TikTok. Innovation in Language Learning and Teaching, 17(2)."
+        ],
+        "resources": [
+          "Apps surveyed include Duolingo, Anki, Memrise, LingoDeer, Quizlet and Mango Languages",
+          "Figma for user flows, wireframes and prototypes; no-code builders such as Bubble and Webflow; AI tools for ideas, images and code",
+          "A talk by Duolingo's founder on making learning engaging"
+        ]
+      },
+      {
+        "label": "SLS 480P: Ethical Issues in Multilingual Schools",
+        "title": "Ethical Issues in Multilingual Schools",
+        "designations": [
+          "E"
+        ],
+        "summary": "Applies the Markkula Center's six-lens framework to ethical questions in using and teaching additional languages in Hawaiʻi and beyond: language policy, civil rights, the history of Hawaiian, discrimination, teachers' treatment and classroom practice. The syllabus read titles it The ethics of using and teaching additional languages and being multilingual in Hawaiʻi and beyond.",
+        "topics": [
+          "Major ethical perspectives: the Markkula framework",
+          "Professional values, professional ethics and codes of ethics for language teachers",
+          "National language policies and minority languages, and language policies in classrooms",
+          "Linguistic imperialism in the history of English teaching",
+          "The history of languages in Hawaiʻi: the suppression of Hawaiian in schools and its renaissance",
+          "Civil rights: bilingual education (Lau v. Nichols), workplace language discrimination and accent discrimination",
+          "Pay and treatment of trained non-native and untrained native English teachers abroad",
+          "Classroom practice: power, cultural difference, and teaching for social engagement",
+          "Plagiarism across cultures, academic freedom, and the ethics of teacher research"
+        ],
+        "theories": [
+          {
+            "name": "The Markkula framework",
+            "gist": "Six lenses for analyzing an ethical question, among them rights, justice, utilitarian, common good, virtue and care, applied here to language cases."
+          },
+          {
+            "name": "Linguistic imperialism",
+            "gist": "The ethics of teaching imperial languages in colonial and post-colonial settings (Phillipson 1992)."
+          },
+          {
+            "name": "Language as a civil right",
+            "gist": "Bilingual education and language access as civil rights (Lau v. Nichols), and the law on workplace and accent discrimination (Matsuda 1991)."
+          },
+          {
+            "name": "Hawaiian values as ethical principles",
+            "gist": "Drawing on a Native Hawaiian worldview, and on the suppression and revival of Hawaiian, as an ethical case (Warner 2001; Gould and colleagues 2019)."
+          },
+          {
+            "name": "Native and non-native teacher inequities",
+            "gist": "Gaps in pay and treatment between trained non-native English teachers and untrained native speakers."
+          }
+        ],
+        "readings": [
+          "Hafernik, J. J., Messerschmitt, D. S., & Vandrick, S. (2002). Ethical issues for ESL faculty: Social justice in practice. Lawrence Erlbaum. (Core text)",
+          "Messerschmitt, D. S., & Hafernik, J. J. (2009). Dilemmas in teaching English to speakers of other languages. University of Michigan Press.",
+          "Peled, Y., & Weinstock, D. M. (2020). Language ethics. McGill-Queen's University Press.",
+          "Crookes, G. V. (2009). Values, philosophies, and beliefs in TESOL: Making a statement. Cambridge University Press. (Chapter 7, Ethics and morals)",
+          "von Busekist, A. (2018). The ethics of language policies. In The Routledge handbook of ethics and public policy.",
+          "Phillipson, R. (1992). Linguistic imperialism. Oxford University Press.",
+          "Warner, S. L. N. (2001). The movement to revitalize Hawaiian language and culture. In The green book of language revitalization in practice.",
+          "Matsuda, M. J. (1991). Voices of America: Accent, antidiscrimination law, and a jurisprudence for the last reconstruction. Yale Law Journal.",
+          "Pennycook, A. (1996). Borrowing others' words: Text, ownership, memory, and plagiarism. TESOL Quarterly, 30(2)."
+        ],
+        "resources": [
+          "The Markkula Center for Applied Ethics website, used for weekly short case analyses",
+          "An interview with an experienced professional about ethical problems they have faced",
+          "A reflective paper revisited midway through the term, and a final analysis of a case using all six lenses"
+        ]
+      }
+    ],
     "concepts": [
       "interlanguage",
       "instructed-sla-effectiveness",
@@ -392,6 +1957,63 @@
     "code": "SLS 485",
     "title": "Professionalism in SLS",
     "about": "The capstone for Second Language Studies majors. Students reflect on their experiences in the major, put their professional values into words, explore different approaches to professionalism in the field, and formally compile a professional portfolio.",
+    "prereq": "Senior standing, SLS 302 and SLS 303",
+    "topics": [
+      "Concepts of and approaches to professionalism in Second Language Studies",
+      "Reflecting on learning across the degree",
+      "A statement of professional philosophy, often a teaching philosophy",
+      "Building a public professional e-portfolio",
+      "Searching for jobs or graduate programs",
+      "A CV and a cover letter tailored to a real job or program, with annotations",
+      "A practice job interview",
+      "Giving and using peer and instructor feedback",
+      "Presenting the portfolio in class and at a department open house"
+    ],
+    "theories": [
+      {
+        "name": "Reflective professional practice",
+        "gist": "Using structured reflection to describe and show one's development as a professional."
+      },
+      {
+        "name": "The professional philosophy statement",
+        "gist": "A short statement of one's values, beliefs and approach, backed by evidence, written as a genre employers and graduate programs expect."
+      },
+      {
+        "name": "The professional e-portfolio",
+        "gist": "A public website that presents a person's qualifications, work samples and philosophy, with each item linked to the SLS program learning objectives."
+      },
+      {
+        "name": "Job search genres",
+        "gist": "The general CV, the CV tailored to one job, and the cover letter, each written for a specific reader."
+      }
+    ],
+    "readings": [
+      "Readings on professionalism, portfolios, philosophy statements and job search materials, posted on Lamakū",
+      "Richards, J. C., & Lockhart, C. (1994). Reflective teaching in second language classrooms. Cambridge University Press. (Additional source)",
+      "Johnson, K. (2005). Expertise in second language learning and teaching. Palgrave Macmillan. (Additional source)",
+      "Tsui, A. (2003). Understanding expertise in teaching: Case studies of second language teachers. Cambridge University Press. (Additional source)",
+      "Vick, J., Furlong, J., & Lurie, R. (2017). The academic job search handbook (5th ed.). University of Pennsylvania Press. (Additional source)"
+    ],
+    "resources": [
+      "A website builder for the e-portfolio, and a file of sample items for teacher portfolios",
+      "Previous students' portfolios as models",
+      "The Mānoa Career Center",
+      "An Open House where students present their portfolios to the Department of Second Language Studies"
+    ],
+    "faq": [
+      {
+        "q": "What is the capstone for the SLS major?",
+        "a": "SLS 485 is the capstone of the BA in Second Language Studies. Students reflect on their degree and build a professional e-portfolio, a philosophy statement and job search materials."
+      },
+      {
+        "q": "What do I need before I can take SLS 485?",
+        "a": "SLS 485 requires senior standing, SLS 302 and SLS 303. It is the one SLS course numbered 300 or above with requirements beyond sophomore standing."
+      },
+      {
+        "q": "Will SLS 485 help me apply for jobs or graduate school?",
+        "a": "It has students prepare a CV and cover letter for a real job or program, do a practice interview and build a portfolio. No course can promise a job or an admission; the Mānoa Career Center and SLS advising can help with next steps."
+      }
+    ],
     "concepts": [
       "alternative-assessment",
       "student-learning-outcomes-assessment",

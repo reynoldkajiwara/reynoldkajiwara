@@ -173,6 +173,8 @@ async function measure(page) {
       if (b.width < 2 || b.height < 2) continue;
       const cs = getComputedStyle(el);
       if (cs.visibility === 'hidden' || cs.position === 'fixed' || el.closest('.u-visually-hidden')) continue;
+      // The content of a closed <details> is not shown; Chromium can still report a box for it.
+      if (el.closest('details:not([open]) > :not(summary)')) continue;
       if (b.bottom > maxBottom) { maxBottom = b.bottom; last = `${el.tagName}.${String(el.className).slice(0, 30)}: ${(el.textContent || '').trim().slice(0, 30)}`; }
     }
     window.scrollTo(0, 0);

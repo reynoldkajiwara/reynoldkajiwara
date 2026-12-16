@@ -69,7 +69,12 @@ function build(ix: ContentIndex): Entry[] {
     add({ kind: 'pathway', title: p.title, sub: p.summary, href: href('path', p.id), alt: p.titles ?? [] });
   }
   for (const k of ix.courses) {
-    add({ kind: 'course', title: `${k.code} ${k.title}`, sub: k.about, href: href('course', slug(k.code)), alt: [k.title] });
+    // Topic titles of a topics course count as other names; syllabus topics and theory names as supporting text.
+    const offerings = k.offerings ?? [];
+    const alt = [k.title, ...offerings.map((o) => o.title ?? o.label)];
+    const parts = [k, ...offerings, ...(k.versions ?? [])];
+    const body = [k.about, ...parts.flatMap((d) => [...(d.topics ?? []), ...(d.theories ?? []).map((t) => t.name)])].join(' ');
+    add({ kind: 'course', title: `${k.code} ${k.title}`, sub: k.about, href: href('course', slug(k.code)), alt, body });
   }
   for (const r of ix.readings) {
     add({ kind: 'reading', title: r.cite, sub: r.why, href: href('library'), strand: r.strand });

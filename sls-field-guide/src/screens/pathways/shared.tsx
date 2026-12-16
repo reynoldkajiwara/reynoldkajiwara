@@ -180,12 +180,23 @@ export function CheckedNote({ checked }: { checked?: string }) {
 /** The standing note wherever the guide meets policy: it never states requirements, these pages do. */
 export const STANDING = 'This guide does not state requirements. For requirements and current offerings, check the official pages above.';
 
-/** The department's BA page, the current catalog and SLS advising (after any `first` links), with the standing note under them. */
-export function OfficialSources({ lead, first = [] }: { lead?: string; first?: readonly OfficialLink[] }) {
+/**
+ * The department's BA page, the current catalog and SLS advising (after any `first` links), with the standing note
+ * under them. `standing` replaces the usual note where a page does state something, such as a course's prerequisite.
+ */
+export function OfficialSources({
+  lead,
+  first = [],
+  standing = STANDING,
+}: {
+  lead?: string;
+  first?: readonly OfficialLink[];
+  standing?: string;
+}) {
   return (
     <div class="path-official">
       <LinkRows links={[...first, ...OFFICIAL_SOURCES]} />
-      <p class="path-standing">{lead ? `${lead} ${STANDING}` : STANDING}</p>
+      <p class="path-standing">{lead ? `${lead} ${standing}` : standing}</p>
     </div>
   );
 }

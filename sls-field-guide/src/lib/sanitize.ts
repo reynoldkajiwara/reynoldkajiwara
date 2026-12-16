@@ -12,7 +12,7 @@
  * It never throws. Valid records are passed through as they are (not copied), so it stays cheap
  * on a full bundle; a record is copied only when something in it has to change.
  */
-import { STRAND_IDS } from './types';
+import { DESIGNATIONS, STRAND_IDS } from './types';
 import type { Content, Item } from './types';
 
 type Rec = Record<string, unknown>;
@@ -31,6 +31,7 @@ const isStr = (x: unknown): x is string => typeof x === 'string';
 const hasText = (x: unknown): x is string => typeof x === 'string' && x.trim() !== '';
 
 const STRANDS: ReadonlySet<string> = new Set(STRAND_IDS);
+const DESIGNATION_CODES: ReadonlySet<string> = new Set(DESIGNATIONS);
 const ITEM_TYPES: ReadonlySet<string> = new Set(['mcq', 'tf', 'cloze', 'recall', 'match', 'order']);
 const BLANK = /___+/;
 /**
@@ -295,12 +296,54 @@ function fixScenario(r: Rec): Fixed {
   return p.out;
 }
 
+/** Known designation codes only, each once. The same array when nothing goes. */
+function designationList(v: unknown): string[] {
+  const xs = strList(v);
+  const seen = new Set<string>();
+  for (const x of xs) {
+    if (!DESIGNATION_CODES.has(x) || seen.has(x)) return [...new Set(xs.filter((y) => DESIGNATION_CODES.has(y)))];
+    seen.add(x);
+  }
+  return xs;
+}
+
+/** A grade weight: a task and a finite percentage. */
+const weightOf = (r: Rec): Rec | null => (isStr(r.task) && typeof r.weight === 'number' && Number.isFinite(r.weight) ? r : null);
+
+/**
+ * The optional syllabus fields a course, an offering and a version share. Each list stays absent when absent;
+ * a list of the wrong shape is cleaned, and an entry of the wrong shape is removed, so the page can draw what is left.
+ */
+function fixCourseDetail(p: Patch): void {
+  p.list('designations', designationList, true);
+  p.list('topics', strList, true);
+  p.list('theories', (v) => recList(v, pairOf('name', 'gist')), true);
+  p.list('readings', strList, true);
+  p.list('resources', strList, true);
+  p.list('assessment', (v) => recList(v, weightOf), true);
+}
+
+/** An offering of a topics course, or a version of a course: kept only with a label to head it. */
+function fixVariant(r: Rec): Rec | null {
+  if (!hasText(r.label)) return null;
+  const p = new Patch(r);
+  p.optText('title');
+  p.optText('summary');
+  fixCourseDetail(p);
+  return p.out;
+}
+
 function fixCourse(r: Rec): Fixed {
   if (!hasText(r.title)) return 'no title';
   const p = new Patch(r);
   p.text('about');
   p.text('sourceUrl');
   p.list('concepts', strList);
+  p.optText('prereq');
+  fixCourseDetail(p);
+  p.list('faq', (v) => recList(v, pairOf('q', 'a')), true);
+  p.list('offerings', (v) => recList(v, fixVariant), true);
+  p.list('versions', (v) => recList(v, fixVariant), true);
   return p.out;
 }
 
