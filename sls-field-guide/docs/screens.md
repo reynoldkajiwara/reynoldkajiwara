@@ -105,7 +105,8 @@ Set like a dictionary entry. Calls `markSeen`.
 - Primary action by state: not learned: "Start lesson" (`learn-<id>`); learned: "Practice" (`drill-<id>`) with the
   next review time; always: "Teach it back" (`teach-<id>`).
 - The explanation, the example block, "Say it to a student", "Why it matters".
-- Myths (callouts), key terms, the Hawaiʻi note ("In Hawaiʻi" callout) and the Mānoa note ("At Mānoa" callout), each when present.
+- Myths (callouts), then "In the classroom" (`inClass`: what the idea looks like in a class, a tutoring session or
+  an advising conversation, set like "Why it matters"), key terms, the Hawaiʻi note ("In Hawaiʻi" callout) and the Mānoa note ("At Mānoa" callout), each when present.
 - People (chips linking to person pages). Builds on / Leads to / Related, as concept rows or links.
 - Debates that touch it, courses that include it, pathways where it is used.
 - Sources, set as a reference list.

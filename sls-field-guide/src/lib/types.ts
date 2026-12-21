@@ -76,6 +76,11 @@ export interface Concept {
   sayIt: string;
   /** Common wrong beliefs this concept corrects. 0 to 2. */
   misconceptions?: { myth: string; reality: string }[];
+  /**
+   * "In the classroom": what the idea looks like in a classroom, a tutoring session or an advising conversation,
+   * one short paragraph of 60 words or fewer. Optional. Never names who teaches a course.
+   */
+  inClass?: string;
   /** Key terms defined inside this concept. 0 to 4. Feed the glossary. */
   terms?: { term: string; def: string }[];
   /** Full names of scholars strongly associated with the concept. */

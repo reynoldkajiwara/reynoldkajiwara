@@ -223,6 +223,7 @@
       "explain": [
         "Much learner research describes people by traits: aptitude scores, anxiety levels, motivation types. Agency shifts the focus to what learners do. Leo van Lier adopted the anthropologist Laura Ahearn's definition of agency as the socioculturally mediated capacity to act: learners choose, take initiative, ask questions, resist and sometimes refuse. Agency is not a fixed quantity a person has but something achieved, or blocked, in particular settings.",
         "That social side is the key. A student may be bold in a supportive seminar and silent in a class where the teacher mocks errors. Patricia Duff links agency closely to identity and to the power relations around a learner. Sarah Mercer, drawing on complexity thinking associated with Diane Larsen-Freeman, describes it as a dynamic system involving beliefs, emotions, abilities and context together.",
+        "Van Lier tied agency to an ecological view of learning. In \"From input to affordance\" (2000) he objected to the computer metaphor in second language research, in which input goes in, is processed and comes out as output. He proposed that learners are active perceivers in an environment full of potential meanings, and used James Gibson's word affordance for the opportunities they pick up.",
         "Critics say the term is used so widely that it can become vague. Researchers respond by studying specific acts in specific settings, such as a learner seeking out conversation partners or resisting an assigned role."
       ],
       "example": "An international student in an English academic writing class is told to avoid her first language entirely. She quietly keeps drafting ideas in Mandarin, then translates, and her essays improve. Later she asks the instructor whether she can explain this approach in a reflection paper. She is exercising agency: making her own choices about how to learn, and negotiating space for them within the course's rules.",
@@ -234,6 +235,7 @@
           "reality": "Agency depends heavily on context. The same learner can act confidently in one setting and feel powerless in another, so settings can be changed to support it."
         }
       ],
+      "inClass": "Build in real choices: the topic, the audience, the tool or the form of the final product. Then look at who decides things in your lesson plan. If every decision is the teacher's, students have nothing to exercise agency on. In advising, lay out real options and let the student choose among them.",
       "terms": [
         {
           "term": "agency",
@@ -266,6 +268,11 @@
         {
           "cite": "Duff, P. A. (2012). Identity, agency, and second language acquisition. In S. M. Gass & A. Mackey (Eds.), The Routledge handbook of second language acquisition. Routledge.",
           "year": 2012,
+          "kind": "chapter"
+        },
+        {
+          "cite": "van Lier, L. (2000). From input to affordance: Social-interactive learning from an ecological perspective. In J. P. Lantolf (Ed.), Sociocultural theory and second language learning. Oxford University Press.",
+          "year": 2000,
           "kind": "chapter"
         }
       ],

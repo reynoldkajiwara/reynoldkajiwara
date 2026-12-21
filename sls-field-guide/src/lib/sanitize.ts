@@ -169,6 +169,7 @@ function fixConcept(r: Rec, strands: ReadonlySet<string>): Fixed {
   p.list('pathways', strList, true);
   p.list('misconceptions', (v) => recList(v, pairOf('myth', 'reality')), true);
   p.list('terms', (v) => recList(v, pairOf('term', 'def')), true);
+  p.optText('inClass');
   p.optText('hawaii');
   p.optText('manoa');
   p.oneOf('confidence', ['high', 'medium'], 'medium');

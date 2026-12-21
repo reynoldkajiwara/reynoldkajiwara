@@ -162,6 +162,13 @@ export function ConceptPage() {
           </Callout>
         ))}
 
+        {c.inClass ? (
+          <div class="field-entry__part">
+            <h2 class="field-entry__label">In the classroom</h2>
+            <p class="field-entry__text">{c.inClass}</p>
+          </div>
+        ) : null}
+
         {c.terms?.length ? (
           <div class="field-entry__part">
             <h2 class="field-entry__label">Key terms</h2>

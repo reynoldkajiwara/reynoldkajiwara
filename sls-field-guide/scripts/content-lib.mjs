@@ -284,6 +284,17 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes =
         text(`${w}.misconceptions[${i}].reality`, m.reality, 55);
       });
     }
+    // "In the classroom": one short paragraph. It often draws on course readings, so it gets the course pages'
+    // checks too: Lamakū, never Laulima, and never the name of someone who teaches an SLS course.
+    if (x.inClass != null) {
+      text(`${w}.inClass`, x.inClass, 60);
+      if (typeof x.inClass === 'string') {
+        if (/laulima/i.test(x.inClass)) err(`${w}.inClass`, 'says Laulima; the learning management system is Lamakū');
+        for (const n of instructorNameHits(x.inClass, nameHashes)) {
+          err(`${w}.inClass`, `contains "${n}", the name of someone who teaches SLS courses; never say who teaches a course`);
+        }
+      }
+    }
     if (x.terms != null && list(`${w}.terms`, x.terms, 0, 4)) {
       x.terms.forEach((t, i) => {
         text(`${w}.terms[${i}].term`, t.term, 6);

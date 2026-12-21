@@ -82,7 +82,8 @@
       "explain": [
         "Behaviorism, the dominant psychology of the mid-twentieth century, treated learning as habit formation: a response that is rewarded gets repeated until it is automatic. B. F. Skinner gave the best-known behaviorist account of language. On that view a first language is a set of deeply practiced habits, and learning a second one means building new habits while the old ones get in the way.",
         "Charles Fries and, after him, Robert Lado built a teaching program on this view. Compare the learner's first language with the target language (the one being learned), point by point. Where the two match, learning should be easy (positive transfer). Where they differ, the old habit should intrude and cause errors (negative transfer, or interference). Materials should then drill the differences. This is the Contrastive Analysis Hypothesis, and it underpinned the Audiolingual Method.",
-        "The prediction was only partly right. Many predicted errors never showed up, and many real errors looked like those of children learning the language, whatever the learner's first language. Some differences turned out to be easy, and subtle similarities hard. Meanwhile Chomsky's critique of Skinner undercut the habit account itself. What survives is the solid finding that the first language matters, now studied as crosslinguistic influence: real, but selective, and not a simple matter of difference equals difficulty."
+        "The prediction was only partly right. Many predicted errors never showed up, and many real errors looked like those of children learning the language, whatever the learner's first language. Some differences turned out to be easy, and subtle similarities hard. Meanwhile Chomsky's critique of Skinner undercut the habit account itself. What survives is the solid finding that the first language matters, now studied as crosslinguistic influence: real, but selective, and not a simple matter of difference equals difficulty.",
+        "Ronald Wardhaugh (1970) separated two versions of the hypothesis. The strong version claims you can predict errors in advance from a comparison of the two languages. The weak version only uses the comparison afterward to explain errors that have already appeared. It is the strong version that failed. When Heidi Dulay and Marina Burt (1974) sorted the English errors of Spanish-speaking children, they attributed only a small minority to Spanish."
       ],
       "example": "Spanish puts most adjectives after the noun (la casa blanca), so contrastive analysis predicts a Spanish speaker will say \"the house white\" in English. That does happen. But the theory also predicts that English speakers learning French will misplace object pronouns (\"Je vois les\" for \"Je les vois\") and that French speakers learning English will do the mirror image (\"I them see\"). The first error is common. The second is rare. Same difference, unequal difficulty.",
       "whyItMatters": "Students, and plenty of teachers, still assume every mistake is \"your first language interfering.\" Knowing the history lets you give a truer account: the first language is one influence among several. It also explains where drill-heavy teaching came from and why the field moved on.",
@@ -97,6 +98,7 @@
           "reality": "The strong predictive claim failed, not the idea of transfer. First language influence is well documented in pronunciation, vocabulary, grammar and pragmatics. It is studied today as crosslinguistic influence."
         }
       ],
+      "inClass": "Treat a comparison of the two languages as a guess to check, not a forecast. Knowing that Korean has no /f/ tells a tutor what to listen for in a first session. It does not say what this learner will actually find hard, so listen to their speech and read their writing before planning lessons around the differences.",
       "terms": [
         {
           "term": "behaviorism",
@@ -118,7 +120,9 @@
       "people": [
         "Robert Lado",
         "Charles Fries",
-        "B. F. Skinner"
+        "B. F. Skinner",
+        "Heidi Dulay",
+        "Marina Burt"
       ],
       "sources": [
         {
@@ -136,6 +140,12 @@
           "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
           "year": 2021,
           "kind": "book"
+        },
+        {
+          "cite": "Dulay, H. C., & Burt, M. K. (1974). Errors and strategies in child second language acquisition. TESOL Quarterly, 8(2).",
+          "year": 1974,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3585536"
         }
       ],
       "prereqs": [
@@ -179,6 +189,7 @@
           "reality": "UG is a theory of what speakers know, not of teaching. Chomsky himself told language teachers he was skeptical that linguistics and psychology had much to offer them. The effect on teaching was indirect, mainly by discrediting the habit-formation view behind drills."
         }
       ],
+      "inClass": "The classroom lesson is indirect. Learners come to know things about a language that nobody taught them and no correction ever covered, so a teacher does not have to explain every rule for it to be learned. A student who says a sentence just sounds wrong, without a rule to point to, may be drawing on real knowledge.",
       "terms": [
         {
           "term": "Universal Grammar",
@@ -246,7 +257,8 @@
       "explain": [
         "In 1967 S. Pit Corder argued that errors are among the most revealing things a learner produces. Under behaviorism, an error was a bad habit to be stamped out. Corder saw it as evidence that the learner was testing hypotheses about the new language, working with a system of their own that he called transitional competence.",
         "He drew a key line between errors and mistakes. A mistake is a slip of performance, like a typo, that the speaker can fix once it is pointed out. An error is systematic: it reflects what the learner currently believes the rule to be, so it recurs and the learner cannot self-correct it. Forms like \"goed\" show learners building rules rather than copying what they hear.",
-        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacqueline Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
+        "Jack Richards (1971) added a second distinction. Interlingual errors trace back to the first language. Intralingual errors come from the target language itself, as when a learner overgeneralizes a pattern and writes 'she can sings'. The second kind looks the same across learners with unrelated first languages, which is why it was such strong evidence against Contrastive Analysis.",
+        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacquelyn Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
       ],
       "example": "An English learner writes \"Yesterday I goed to the beach and buyed a hat,\" and the same pattern shows up in every essay. That is an error: it shows she has worked out a past-tense rule and is applying it too widely. If she types \"I go home\" in a rushed chat message but changes it to \"went\" when she rereads it, that one is a mistake, a slip she can already fix herself.",
       "whyItMatters": "It reframes errors for anxious students and for anyone reading placement essays: a systematic error is a sign of learning in progress, not of carelessness. It also explains why good teachers focus feedback on recurring patterns rather than on every slip.",
@@ -261,6 +273,7 @@
           "reality": "Some do, but many, like \"goed\" or \"childs,\" are developmental. Learners from very different first-language backgrounds make them, which points to shared learning processes rather than transfer alone."
         }
       ],
+      "inClass": "When marking a paper, sort before correcting. A form the student gets wrong every time points to a rule worth a short lesson. A form they get right in four places and wrong in one is a slip, and circling it teaches little. Notice too what the student never attempts, since an avoided structure leaves no errors to mark.",
       "terms": [
         {
           "term": "error",
@@ -299,6 +312,12 @@
           "cite": "Ellis, R., & Barkhuizen, G. (2005). Analysing learner language. Oxford University Press.",
           "year": 2005,
           "kind": "book"
+        },
+        {
+          "cite": "Richards, J. C. (1971). A non-contrastive approach to error analysis. ELT Journal, 25(3), 204–219.",
+          "year": 1971,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/xxv.3.204"
         }
       ],
       "prereqs": [
@@ -340,6 +359,7 @@
           "reality": "Transfer is only one ingredient. Much of an interlanguage comes from rules the learner constructs from the target language itself, such as stretching -ed to produce \"goed.\""
         }
       ],
+      "inClass": "Read a student's writing against where they are in a sequence, not only against the target. 'He doesn't likes it' from someone who wrote 'He no like it' last term is progress: the auxiliary has arrived and agreement has not settled yet. Say so in your feedback, so the student can see their system moving.",
       "terms": [
         {
           "term": "interlanguage",
@@ -653,6 +673,7 @@
           "reality": "No serious theory doubts that learners need large amounts of input they can understand. The disputes are over whether input is enough and whether conscious learning can feed acquisition."
         }
       ],
+      "inClass": "Keep the part of the model that has held up. Every level needs a steady supply of reading and listening the class can mostly understand, such as graded readers and leveled audio. Put speaking practice, feedback and some attention to form beside it, since input alone leaves gaps.",
       "terms": [
         {
           "term": "comprehensible input",
@@ -732,6 +753,7 @@
           "reality": "Studies of learner-to-learner tasks find plenty of useful negotiation and little adoption of partners' errors. Peers give less accurate feedback than teachers do, but far more chances to speak and repair."
         }
       ],
+      "inClass": "Design tasks in which each partner holds information the other needs, such as two versions of a map or a schedule with different gaps. Learners then have to ask, check and rephrase. Listen for clarification requests and confirmation checks: on this view, those exchanges are where the learning happens.",
       "terms": [
         {
           "term": "negotiation for meaning",
@@ -816,6 +838,7 @@
           "reality": "Swain never denied the role of input. Her claim is that input alone leaves grammar underdeveloped, and that learners also need chances to produce language under some pressure to be precise."
         }
       ],
+      "inClass": "Give pairs something they must agree on. 'Discuss the reading' tends to produce two parallel speeches. 'Write one sentence together that sums up the reading, and be ready to defend every word' makes partners argue over how to say it, which is where Swain's view says output does its work.",
       "terms": [
         {
           "term": "pushed output",
@@ -1337,6 +1360,7 @@
           "reality": "Instructed learners generally progress faster and reach higher accuracy than learners with exposure alone. Instruction does not override the natural order of development, but it speeds learners through it."
         }
       ],
+      "inClass": "Use the research as a checklist for any course or app. Does it give plenty of input learners can understand? Does it ask them to produce meaningful language? Is there interaction with another person? Does it draw attention to form while learners are busy with meaning?",
       "terms": [
         {
           "term": "instructed SLA",
@@ -1429,6 +1453,7 @@
           "reality": "Not always. Third person '-s' is extremely frequent and often learned late, because it is hard to hear, carries little meaning, and competes with cues the learner's first language has taught them to prefer."
         }
       ],
+      "inClass": "Teach useful chunks as wholes before explaining their parts: 'Do you mind if I...', 'I'd like to...'. Then vary one slot at a time ('I'd like to try', 'I'd like to ask'). Learners use the chunk correctly first and work out the pattern inside it later.",
       "terms": [
         {
           "term": "construction",
@@ -1514,6 +1539,7 @@
           "reality": "Private speech, often in the first language, is a sign of a learner managing a hard task. It tends to fade as the task gets easier, without anyone banning it."
         }
       ],
+      "inClass": "In tutoring, let students talk a hard problem through aloud, in whatever language they think in, and listen to what the talk shows. Then notice how much help they needed to finish. A student who needed only a nudge is close to doing it alone; one who needed the answer is further away.",
       "terms": [
         {
           "term": "mediation",
@@ -1589,6 +1615,7 @@
           "reality": "Scaffolding is calibrated and temporary. Help beyond what the learner needs, or help that never fades, takes the thinking away from them and slows the move to independent performance."
         }
       ],
+      "inClass": "Give the least help that works. Ask the student to find the error first. If that fails, point to the line, then name the kind of error, and supply the form only as a last step. Note how far down that ladder you had to go: needing less help next time is the progress to look for.",
       "terms": [
         {
           "term": "zone of proximal development",
@@ -1817,8 +1844,13 @@
         {
           "myth": "Every culture talks to babies in simplified baby talk, so that is simply how language learning works.",
           "reality": "Ochs and Schieffelin showed that caregiver talk varies widely. In some communities adults rarely simplify for young children or treat them as conversation partners, and the children still become fully competent speakers."
+        },
+        {
+          "myth": "Children who talk over one another are not listening.",
+          "reality": "In talk story, overlapping is how speakers cooperate. One child begins a story and others add details, finish sentences and respond, so the telling belongs to the group. Joining in is the sign of attention."
         }
       ],
+      "inClass": "Leave room for answers built by several students. Put a question to a small group and accept a response that three people assemble between them. Students who say little when called on alone often have a lot to say this way, because answering one at a time is itself a classroom routine, and not every student was raised on it.",
       "terms": [
         {
           "term": "language socialization",
@@ -1895,6 +1927,7 @@
           "reality": "A speaker can be accurate yet awkward at taking the floor, disagreeing politely or fixing a misunderstanding. Interactional competence concerns managing talk with others, and it can develop separately from grammar."
         }
       ],
+      "inClass": "Teach the listener's side too: ways to show you are following ('mm-hm', 'right'), to take a turn, and to check understanding. Then have students compare a transcript of real talk with a textbook dialogue and list what the textbook left out, such as overlaps, short responses and repairs.",
       "terms": [
         {
           "term": "interactional competence",

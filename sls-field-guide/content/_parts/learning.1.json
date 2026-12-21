@@ -51,7 +51,8 @@
       "explain": [
         "Behaviorism, the dominant psychology of the mid-twentieth century, treated learning as habit formation: a response that is rewarded gets repeated until it is automatic. B. F. Skinner gave the best-known behaviorist account of language. On that view a first language is a set of deeply practiced habits, and learning a second one means building new habits while the old ones get in the way.",
         "Charles Fries and, after him, Robert Lado built a teaching program on this view. Compare the learner's first language with the target language (the one being learned), point by point. Where the two match, learning should be easy (positive transfer). Where they differ, the old habit should intrude and cause errors (negative transfer, or interference). Materials should then drill the differences. This is the Contrastive Analysis Hypothesis, and it underpinned the Audiolingual Method.",
-        "The prediction was only partly right. Many predicted errors never showed up, and many real errors looked like those of children learning the language, whatever the learner's first language. Some differences turned out to be easy, and subtle similarities hard. Meanwhile Chomsky's critique of Skinner undercut the habit account itself. What survives is the solid finding that the first language matters, now studied as crosslinguistic influence: real, but selective, and not a simple matter of difference equals difficulty."
+        "The prediction was only partly right. Many predicted errors never showed up, and many real errors looked like those of children learning the language, whatever the learner's first language. Some differences turned out to be easy, and subtle similarities hard. Meanwhile Chomsky's critique of Skinner undercut the habit account itself. What survives is the solid finding that the first language matters, now studied as crosslinguistic influence: real, but selective, and not a simple matter of difference equals difficulty.",
+        "Ronald Wardhaugh (1970) separated two versions of the hypothesis. The strong version claims you can predict errors in advance from a comparison of the two languages. The weak version only uses the comparison afterward to explain errors that have already appeared. It is the strong version that failed. When Heidi Dulay and Marina Burt (1974) sorted the English errors of Spanish-speaking children, they attributed only a small minority to Spanish."
       ],
       "example": "Spanish puts most adjectives after the noun (la casa blanca), so contrastive analysis predicts a Spanish speaker will say \"the house white\" in English. That does happen. But the theory also predicts that English speakers learning French will misplace object pronouns (\"Je vois les\" for \"Je les vois\") and that French speakers learning English will do the mirror image (\"I them see\"). The first error is common. The second is rare. Same difference, unequal difficulty.",
       "whyItMatters": "Students, and plenty of teachers, still assume every mistake is \"your first language interfering.\" Knowing the history lets you give a truer account: the first language is one influence among several. It also explains where drill-heavy teaching came from and why the field moved on.",
@@ -66,17 +67,19 @@
           "reality": "The strong predictive claim failed, not the idea of transfer. First language influence is well documented in pronunciation, vocabulary, grammar and pragmatics. It is studied today as crosslinguistic influence."
         }
       ],
+      "inClass": "Treat a comparison of the two languages as a guess to check, not a forecast. Knowing that Korean has no /f/ tells a tutor what to listen for in a first session. It does not say what this learner will actually find hard, so listen to their speech and read their writing before planning lessons around the differences.",
       "terms": [
         { "term": "behaviorism", "def": "A school of psychology that explains learning as habits formed through stimulus, response and reinforcement." },
         { "term": "contrastive analysis", "def": "A systematic comparison of two languages to find their similarities and differences." },
         { "term": "negative transfer", "def": "A first language pattern carried into the second language where it does not fit, causing an error. Also called interference." },
         { "term": "positive transfer", "def": "A first language pattern that happens to work in the second language, making that feature easier." }
       ],
-      "people": ["Robert Lado", "Charles Fries", "B. F. Skinner"],
+      "people": ["Robert Lado", "Charles Fries", "B. F. Skinner", "Heidi Dulay", "Marina Burt"],
       "sources": [
         { "cite": "Lado, R. (1957). Linguistics across cultures: Applied linguistics for language teachers. University of Michigan Press.", "year": 1957, "kind": "book" },
         { "cite": "Wardhaugh, R. (1970). The contrastive analysis hypothesis. TESOL Quarterly, 4(2), 123–130.", "year": 1970, "kind": "article", "url": "https://doi.org/10.2307/3586182" },
-        { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" }
+        { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" },
+        { "cite": "Dulay, H. C., & Burt, M. K. (1974). Errors and strategies in child second language acquisition. TESOL Quarterly, 8(2).", "year": 1974, "kind": "article", "url": "https://doi.org/10.2307/3585536" }
       ],
       "prereqs": ["second-foreign-language-contexts"],
       "related": ["audiolingual-method", "crosslinguistic-influence", "error-analysis", "innatism-universal-grammar"],
@@ -108,6 +111,7 @@
           "reality": "UG is a theory of what speakers know, not of teaching. Chomsky himself told language teachers he was skeptical that linguistics and psychology had much to offer them. The effect on teaching was indirect, mainly by discrediting the habit-formation view behind drills."
         }
       ],
+      "inClass": "The classroom lesson is indirect. Learners come to know things about a language that nobody taught them and no correction ever covered, so a teacher does not have to explain every rule for it to be learned. A student who says a sentence just sounds wrong, without a rule to point to, may be drawing on real knowledge.",
       "terms": [
         { "term": "Universal Grammar", "def": "The proposed innate knowledge of language that all humans share and that limits what a human grammar can look like." },
         { "term": "poverty of the stimulus", "def": "The argument that speakers know more about their language than the input they received could have taught them." },
@@ -151,6 +155,7 @@
           "reality": "Transfer is only one ingredient. Much of an interlanguage comes from rules the learner constructs from the target language itself, such as stretching -ed to produce \"goed.\""
         }
       ],
+      "inClass": "Read a student's writing against where they are in a sequence, not only against the target. 'He doesn't likes it' from someone who wrote 'He no like it' last term is progress: the auxiliary has arrived and agreement has not settled yet. Say so in your feedback, so the student can see their system moving.",
       "terms": [
         { "term": "interlanguage", "def": "The systematic, evolving language system a learner constructs while acquiring a new language." },
         { "term": "overgeneralization", "def": "Applying a target language rule too widely, as in \"goed\" or \"two childs.\"" },
@@ -235,6 +240,7 @@
           "reality": "No serious theory doubts that learners need large amounts of input they can understand. The disputes are over whether input is enough and whether conscious learning can feed acquisition."
         }
       ],
+      "inClass": "Keep the part of the model that has held up. Every level needs a steady supply of reading and listening the class can mostly understand, such as graded readers and leveled audio. Put speaking practice, feedback and some attention to form beside it, since input alone leaves gaps.",
       "terms": [
         { "term": "comprehensible input", "def": "Language a learner can understand, even if it contains some words and structures not yet mastered." },
         { "term": "i+1", "def": "Krashen's shorthand for input one step beyond the learner's current level (i)." },
@@ -278,6 +284,7 @@
           "reality": "Studies of learner-to-learner tasks find plenty of useful negotiation and little adoption of partners' errors. Peers give less accurate feedback than teachers do, but far more chances to speak and repair."
         }
       ],
+      "inClass": "Design tasks in which each partner holds information the other needs, such as two versions of a map or a schedule with different gaps. Learners then have to ask, check and rephrase. Listen for clarification requests and confirmation checks: on this view, those exchanges are where the learning happens.",
       "terms": [
         { "term": "negotiation for meaning", "def": "The back-and-forth work speakers do to repair or prevent a breakdown in understanding." },
         { "term": "clarification request", "def": "A move that asks the speaker to say something again or more clearly, such as \"Sorry?\"" },

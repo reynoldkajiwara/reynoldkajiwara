@@ -1,0 +1,1416 @@
+[
+  {
+    "studyKey": "fla",
+    "studyTerm": "First Language Acquisition",
+    "status": "none",
+    "appIds": [],
+    "note": "No first language acquisition concept in the app. Nearest: developmental-sequences (morpheme orders) and simultaneous-sequential-bilingualism."
+  },
+  {
+    "studyKey": "cah",
+    "studyTerm": "Contrastive Analysis Hypothesis (CAH)",
+    "status": "same",
+    "appIds": [
+      "behaviorism-contrastive-analysis"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "error-analysis",
+    "studyTerm": "Error Analysis",
+    "status": "same",
+    "appIds": [
+      "error-analysis"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "interlanguage",
+    "studyTerm": "Interlanguage",
+    "status": "same",
+    "appIds": [
+      "interlanguage"
+    ],
+    "note": "Fossilization, which the study app names as the contrast, is its own app concept (fossilization)."
+  },
+  {
+    "studyKey": "krashen",
+    "studyTerm": "Krashen's Monitor Model (Acquisition vs. Learning)",
+    "status": "same",
+    "appIds": [
+      "monitor-model"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "ug-sla",
+    "studyTerm": "Universal Grammar in SLA",
+    "status": "same",
+    "appIds": [
+      "innatism-universal-grammar"
+    ],
+    "note": "Its depth text also covers the Fundamental Difference Hypothesis (fundamental-difference-hypothesis)."
+  },
+  {
+    "studyKey": "interaction-hypothesis",
+    "studyTerm": "Interaction Hypothesis & Corrective Feedback",
+    "status": "same",
+    "appIds": [
+      "interaction-hypothesis",
+      "oral-corrective-feedback"
+    ],
+    "note": "Combines the hypothesis with corrective feedback, which the app teaches separately."
+  },
+  {
+    "studyKey": "sociocultural",
+    "studyTerm": "Sociocultural Theory (Vygotsky): ZPD & Scaffolding",
+    "status": "same",
+    "appIds": [
+      "sociocultural-theory",
+      "zpd-scaffolding"
+    ],
+    "note": "The app splits the theory and the ZPD/scaffolding into two concepts."
+  },
+  {
+    "studyKey": "usage-based",
+    "studyTerm": "Usage-Based / Emergentist SLA",
+    "status": "same",
+    "appIds": [
+      "usage-based-approaches"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "critical-period",
+    "studyTerm": "Critical Period Hypothesis (Age Effects)",
+    "status": "same",
+    "appIds": [
+      "critical-period-hypothesis",
+      "age-rate-vs-attainment"
+    ],
+    "note": "Its myth and practice (rate versus final attainment, hours of exposure) belong to age-rate-vs-attainment."
+  },
+  {
+    "studyKey": "individual-differences",
+    "studyTerm": "Individual Differences (Aptitude, Motivation, Anxiety)",
+    "status": "same",
+    "appIds": [
+      "individual-differences"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "cross-linguistic-influence",
+    "studyTerm": "Cross-Linguistic Influence (Transfer)",
+    "status": "same",
+    "appIds": [
+      "crosslinguistic-influence",
+      "psychotypology-transferability"
+    ],
+    "note": "Its depth text on Kellerman and psychotypology matches psychotypology-transferability."
+  },
+  {
+    "studyKey": "bilingualism-types",
+    "studyTerm": "Types of Bilingualism",
+    "status": "part",
+    "appIds": [
+      "simultaneous-sequential-bilingualism",
+      "defining-bilingualism",
+      "additive-subtractive-bilingualism"
+    ],
+    "note": "A survey of distinctions the app spreads over three concepts."
+  },
+  {
+    "studyKey": "bilingual-advantage",
+    "studyTerm": "The Bilingual Advantage (and the Debate)",
+    "status": "same",
+    "appIds": [
+      "bilingual-advantage-debate"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "code-switching",
+    "studyTerm": "Code-Switching",
+    "status": "same",
+    "appIds": [
+      "code-switching"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "translanguaging",
+    "studyTerm": "Translanguaging",
+    "status": "same",
+    "appIds": [
+      "translanguaging"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "bics-calp",
+    "studyTerm": "BICS and CALP",
+    "status": "same",
+    "appIds": [
+      "bics-calp"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "heritage-language",
+    "studyTerm": "Heritage Language Learners",
+    "status": "same",
+    "appIds": [
+      "heritage-language-learners"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "grammar-translation",
+    "studyTerm": "Grammar-Translation Method",
+    "status": "same",
+    "appIds": [
+      "grammar-translation-method"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "audiolingual",
+    "studyTerm": "The Audio-Lingual Method",
+    "status": "same",
+    "appIds": [
+      "audiolingual-method"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "clt",
+    "studyTerm": "Communicative Language Teaching & Communicative Competence",
+    "status": "same",
+    "appIds": [
+      "communicative-language-teaching",
+      "communicative-competence"
+    ],
+    "note": "The app teaches the method and the competence model separately."
+  },
+  {
+    "studyKey": "focus-on-form",
+    "studyTerm": "Focus on Form vs. Focus on FormS",
+    "status": "same",
+    "appIds": [
+      "focus-on-form"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "tblt",
+    "studyTerm": "Task-Based Language Teaching (TBLT)",
+    "status": "same",
+    "appIds": [
+      "task-based-language-teaching"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "intelligibility",
+    "studyTerm": "Intelligibility vs. Nativeness Principle",
+    "status": "same",
+    "appIds": [
+      "pronunciation-intelligibility-principle"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "functional-load",
+    "studyTerm": "Functional Load",
+    "status": "same",
+    "appIds": [
+      "functional-load"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "extensive-reading",
+    "studyTerm": "Extensive vs. Intensive Reading",
+    "status": "same",
+    "appIds": [
+      "intensive-and-extensive-reading"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "process-writing",
+    "studyTerm": "Process Approach to Writing",
+    "status": "part",
+    "appIds": [
+      "teaching-writing-approaches"
+    ],
+    "note": "The process approach is one of the three approaches in the app concept."
+  },
+  {
+    "studyKey": "reflective-teaching",
+    "studyTerm": "Reflective Teaching",
+    "status": "part",
+    "appIds": [
+      "action-research"
+    ],
+    "note": "The app has no reflective teaching concept; action research is its systematic form."
+  },
+  {
+    "studyKey": "microteaching",
+    "studyTerm": "Microteaching",
+    "status": "none",
+    "appIds": [],
+    "note": "Teacher-education practice not in the app."
+  },
+  {
+    "studyKey": "language-ideology",
+    "studyTerm": "Language Ideology & the Standard-Language Myth",
+    "status": "same",
+    "appIds": [
+      "standard-language-ideology",
+      "language-ideologies"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-variation",
+    "studyTerm": "Language Variation & Change",
+    "status": "same",
+    "appIds": [
+      "language-variation"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-subordination",
+    "studyTerm": "The Language Subordination Process",
+    "status": "part",
+    "appIds": [
+      "standard-language-ideology",
+      "accent-bias-linguistic-discrimination"
+    ],
+    "note": "Lippi-Green's model is mentioned inside these concepts, not taught as its own."
+  },
+  {
+    "studyKey": "global-englishes",
+    "studyTerm": "Global Englishes / World Englishes & ELF",
+    "status": "same",
+    "appIds": [
+      "world-englishes-three-circles",
+      "english-as-lingua-franca"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "linguistic-landscape",
+    "studyTerm": "Linguistic Landscape",
+    "status": "same",
+    "appIds": [
+      "linguistic-landscape"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "pidginization",
+    "studyTerm": "Pidginization",
+    "status": "part",
+    "appIds": [
+      "pidgins-and-creoles"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "creolization",
+    "studyTerm": "Creolization",
+    "status": "part",
+    "appIds": [
+      "pidgins-and-creoles",
+      "hawaii-creole-pidgin"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "decreolization",
+    "studyTerm": "Decreolization",
+    "status": "same",
+    "appIds": [
+      "creole-continuum"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-rights",
+    "studyTerm": "Language Rights",
+    "status": "part",
+    "appIds": [
+      "linguistic-human-rights",
+      "indigenous-language-rights-policy",
+      "orientations-language-planning"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "linguistic-imperialism",
+    "studyTerm": "Linguistic Imperialism",
+    "status": "same",
+    "appIds": [
+      "linguistic-imperialism"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "markkula",
+    "studyTerm": "The Markkula Ethical Framework",
+    "status": "none",
+    "appIds": [],
+    "note": "An ethics framework not in the app."
+  },
+  {
+    "studyKey": "validity",
+    "studyTerm": "Validity (Argument-Based)",
+    "status": "same",
+    "appIds": [
+      "validity",
+      "argument-based-validation"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "reliability",
+    "studyTerm": "Reliability",
+    "status": "same",
+    "appIds": [
+      "reliability"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "nrt-crt",
+    "studyTerm": "Norm-Referenced vs. Criterion-Referenced Testing",
+    "status": "same",
+    "appIds": [
+      "norm-vs-criterion-referenced"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "item-analysis",
+    "studyTerm": "Item Analysis (Facility & Discrimination)",
+    "status": "same",
+    "appIds": [
+      "item-analysis"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "washback",
+    "studyTerm": "Washback",
+    "status": "same",
+    "appIds": [
+      "washback"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "affordances",
+    "studyTerm": "Affordances",
+    "status": "same",
+    "appIds": [
+      "affordances"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "call-mall",
+    "studyTerm": "CALL & MALL",
+    "status": "part",
+    "appIds": [
+      "call-history-phases",
+      "mobile-assisted-language-learning"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "problem-based-learning",
+    "studyTerm": "Problem-Based Learning (PBL)",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app (task-based teaching is related but different)."
+  },
+  {
+    "studyKey": "project-based-learning",
+    "studyTerm": "Project-Based Learning (PBLL)",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "multiliteracies",
+    "studyTerm": "Multiliteracies & Multimodality",
+    "status": "same",
+    "appIds": [
+      "multiliteracies-digital-literacies"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "gamification",
+    "studyTerm": "Gamification",
+    "status": "part",
+    "appIds": [
+      "language-learning-apps"
+    ],
+    "note": "Gamification is one topic inside the apps concept."
+  },
+  {
+    "studyKey": "learner-agency",
+    "studyTerm": "Learner Agency",
+    "status": "same",
+    "appIds": [
+      "learner-agency"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "languaging",
+    "studyTerm": "Languaging",
+    "status": "none",
+    "appIds": [],
+    "note": "The distributed, activity view of languaging is not in the app; Swain's sense of the word appears in output-hypothesis."
+  },
+  {
+    "studyKey": "intercultural-communication",
+    "studyTerm": "Intercultural Communication & Critical Interculturality",
+    "status": "none",
+    "appIds": [],
+    "note": "No intercultural communication concept in the app."
+  },
+  {
+    "studyKey": "identity-investment",
+    "studyTerm": "Identity & Investment in L2 Learning",
+    "status": "same",
+    "appIds": [
+      "identity-investment"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "culturally-sustaining",
+    "studyTerm": "Culturally Sustaining Pedagogy",
+    "status": "part",
+    "appIds": [
+      "culturally-sustaining-pedagogy-talk-story"
+    ],
+    "note": "The app concept pairs it with talk story."
+  },
+  {
+    "studyKey": "identity-texts",
+    "studyTerm": "Identity Texts",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "multilingualism-history",
+    "studyTerm": "Multilingualism as the Historical Norm",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "plurilingualism",
+    "studyTerm": "Plurilingual & Pluricultural Competence",
+    "status": "none",
+    "appIds": [],
+    "note": "The Council of Europe notion is not in the app; nearest is monolingual-bias-multicompetence."
+  },
+  {
+    "studyKey": "language-maintenance-shift",
+    "studyTerm": "Language Maintenance, Shift & Revitalization",
+    "status": "same",
+    "appIds": [
+      "language-maintenance-shift",
+      "language-revitalization-approaches"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "levels-of-measurement",
+    "studyTerm": "Levels of Measurement",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "descriptive-stats",
+    "studyTerm": "Descriptive Statistics: Central Tendency & Dispersion",
+    "status": "same",
+    "appIds": [
+      "descriptive-statistics"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "correlation-stats",
+    "studyTerm": "Correlation (Pearson's r & Spearman's rho)",
+    "status": "part",
+    "appIds": [
+      "correlation-regression-models"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "sampling-estimation",
+    "studyTerm": "Populations, Samples & Estimation",
+    "status": "part",
+    "appIds": [
+      "sampling-generalizability",
+      "effect-size-confidence-intervals"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "hypothesis-testing",
+    "studyTerm": "Hypothesis Testing & p-values",
+    "status": "same",
+    "appIds": [
+      "null-hypothesis-significance-testing"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "t-tests",
+    "studyTerm": "t-tests (Comparing Two Means)",
+    "status": "none",
+    "appIds": [],
+    "note": "No concept on specific tests in the app."
+  },
+  {
+    "studyKey": "effect-sizes",
+    "studyTerm": "Effect Sizes",
+    "status": "same",
+    "appIds": [
+      "effect-size-confidence-intervals"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "chi-square",
+    "studyTerm": "Chi-square (Comparing Counts)",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "anova-regression",
+    "studyTerm": "ANOVA & Linear Regression",
+    "status": "part",
+    "appIds": [
+      "correlation-regression-models"
+    ],
+    "note": "Regression is covered; ANOVA is not."
+  },
+  {
+    "studyKey": "descriptive-prescriptive",
+    "studyTerm": "Descriptive vs. Prescriptive Grammar",
+    "status": "same",
+    "appIds": [
+      "descriptive-vs-prescriptive-grammar"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "phonetics-ipa",
+    "studyTerm": "Phonetics & the IPA",
+    "status": "same",
+    "appIds": [
+      "articulatory-phonetics-and-ipa"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "phonology-phoneme",
+    "studyTerm": "Phonology: Phonemes & Allophones",
+    "status": "same",
+    "appIds": [
+      "phonemes-and-allophones"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "morphology",
+    "studyTerm": "Morphology: Morphemes, Roots & Affixes",
+    "status": "same",
+    "appIds": [
+      "morphemes-inflection-and-derivation"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "syntax-basics",
+    "studyTerm": "Syntax: Phrases, Functions & Word Order",
+    "status": "part",
+    "appIds": [
+      "constituency-and-phrase-structure",
+      "word-classes",
+      "tense-aspect-and-modality",
+      "linguistic-typology"
+    ],
+    "note": "A survey the app spreads over four concepts."
+  },
+  {
+    "studyKey": "pragmatics-politeness",
+    "studyTerm": "Pragmatics & Politeness",
+    "status": "part",
+    "appIds": [
+      "politeness-and-face",
+      "speech-acts",
+      "implicature-and-the-cooperative-principle"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "odo-orthography",
+    "studyTerm": "The Odo Orthography",
+    "status": "part",
+    "appIds": [
+      "hawaii-creole-pidgin",
+      "writing-systems-and-orthographic-depth"
+    ],
+    "note": "The app mentions Pidgin spelling but has no concept on the Odo orthography."
+  },
+  {
+    "studyKey": "post-creole-continuum",
+    "studyTerm": "The Post-Creole Continuum",
+    "status": "same",
+    "appIds": [
+      "creole-continuum"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "sesd",
+    "studyTerm": "Standard English as a Second Dialect (SESD)",
+    "status": "part",
+    "appIds": [
+      "pidgin-in-hawaii-schools"
+    ],
+    "note": "Standard English as a second dialect appears inside the schools concept."
+  },
+  {
+    "studyKey": "talk-story",
+    "studyTerm": "Talk Story",
+    "status": "part",
+    "appIds": [
+      "culturally-sustaining-pedagogy-talk-story",
+      "language-socialization"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "indigenous-methodologies",
+    "studyTerm": "Indigenous Methodologies & Moʻolelo",
+    "status": "part",
+    "appIds": [
+      "decolonizing-community-based-research"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "multilingualism-creativity",
+    "studyTerm": "Multilingualism & Creativity",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "foreign-language-effect",
+    "studyTerm": "The Foreign-Language Effect",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "genre-innovation",
+    "studyTerm": "Genre & Writing Against Genre",
+    "status": "part",
+    "appIds": [
+      "genre-and-register"
+    ],
+    "note": "Writing against genre extends the genre concept."
+  },
+  {
+    "studyKey": "enlanguaged-cognition",
+    "studyTerm": "Enlanguaged Cognition",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "wellbeing-dimensions",
+    "studyTerm": "Dimensions of Wellbeing",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "bilingual-wellbeing-gear",
+    "studyTerm": "Bilingualism/Biculturalism as Assets (GEAR)",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "entrepreneurial-learner",
+    "studyTerm": "The Entrepreneurial Learner",
+    "status": "part",
+    "appIds": [
+      "learner-autonomy-self-regulation",
+      "digital-wilds-extramural-learning"
+    ],
+    "note": "A self-directed disposition close to autonomy and to learning outside class."
+  },
+  {
+    "studyKey": "ecological-language-learning",
+    "studyTerm": "Ecological & Semiotic Language Learning",
+    "status": "part",
+    "appIds": [
+      "affordances",
+      "learner-agency"
+    ],
+    "note": "Van Lier, whose ecological work underlies both app concepts."
+  },
+  {
+    "studyKey": "interactional-competence",
+    "studyTerm": "Interactional Competence",
+    "status": "same",
+    "appIds": [
+      "ca-sla-interactional-competence"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "speech-acts-pragmatics",
+    "studyTerm": "Speech Acts",
+    "status": "same",
+    "appIds": [
+      "speech-acts",
+      "l2-pragmatics-and-pragmatic-failure"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "listening-speaking-strategies",
+    "studyTerm": "Listening & Speaking Strategies",
+    "status": "part",
+    "appIds": [
+      "language-learning-strategies",
+      "teaching-listening"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "theory-practice-integration",
+    "studyTerm": "Theory–Practice Integration",
+    "status": "none",
+    "appIds": [],
+    "note": "Practicum topic not in the app."
+  },
+  {
+    "studyKey": "teacher-identity-development",
+    "studyTerm": "Teacher Identity & Professional Development",
+    "status": "none",
+    "appIds": [],
+    "note": "Not in the app."
+  },
+  {
+    "studyKey": "structured-observation",
+    "studyTerm": "Structured Classroom Observation",
+    "status": "part",
+    "appIds": [
+      "classroom-observation-research"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "professional-eportfolio",
+    "studyTerm": "The Professional e-Portfolio",
+    "status": "none",
+    "appIds": [],
+    "note": "Professional portfolio, not the assessment portfolio in alternative-assessment."
+  },
+  {
+    "studyKey": "teaching-philosophy-statement",
+    "studyTerm": "Statement of Professional Philosophy",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "job-search-genres",
+    "studyTerm": "Job-Search Genres (CV, Cover Letter, Interview)",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "professional-identity",
+    "studyTerm": "Professional Identity & Development",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "language-vs-dialect",
+    "studyTerm": "Language vs. Dialect",
+    "status": "part",
+    "appIds": [
+      "language-variation"
+    ],
+    "note": "The app mentions the distinction inside language-variation."
+  },
+  {
+    "studyKey": "linguistic-racism",
+    "studyTerm": "Linguistic Racism",
+    "status": "part",
+    "appIds": [
+      "raciolinguistics",
+      "accent-bias-linguistic-discrimination"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-attitudes",
+    "studyTerm": "Language Attitudes & Identity",
+    "status": "same",
+    "appIds": [
+      "language-attitudes-prestige"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-dominance",
+    "studyTerm": "Language Dominance & Attrition",
+    "status": "part",
+    "appIds": [
+      "language-attrition",
+      "defining-bilingualism"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "bilingualism-dementia",
+    "studyTerm": "Bilingualism & Cognitive Aging",
+    "status": "part",
+    "appIds": [
+      "bilingual-advantage-debate"
+    ],
+    "note": "Cognitive aging is one strand of the debate concept."
+  },
+  {
+    "studyKey": "blooms-taxonomy",
+    "studyTerm": "Bloom's Taxonomy for Learning Objectives",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "holistic-analytic-scoring",
+    "studyTerm": "Holistic vs. Analytic Scoring",
+    "status": "same",
+    "appIds": [
+      "rubrics-holistic-vs-analytic"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "l2-reading-process",
+    "studyTerm": "How L2 Reading Works",
+    "status": "none",
+    "appIds": [],
+    "note": "No concept on second language reading processes; nearest are intensive-and-extensive-reading and word-frequency-and-lexical-coverage."
+  },
+  {
+    "studyKey": "distributed-language",
+    "studyTerm": "Distributed Language / Learning in the Wild",
+    "status": "part",
+    "appIds": [
+      "digital-wilds-extramural-learning",
+      "ca-sla-interactional-competence"
+    ],
+    "note": "Learning in the wild; Hellermann is already cited in the conversation analysis concept."
+  },
+  {
+    "studyKey": "affinity-spaces",
+    "studyTerm": "Digital Literacies & Affinity Spaces",
+    "status": "part",
+    "appIds": [
+      "multiliteracies-digital-literacies",
+      "digital-wilds-extramural-learning"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "ai-culture-limits",
+    "studyTerm": "Cultural Limits of AI in Language Learning",
+    "status": "part",
+    "appIds": [
+      "generative-ai-language-learning",
+      "machine-translation-language-learning"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "bilingual-education-types",
+    "studyTerm": "Types of Bilingual Education",
+    "status": "same",
+    "appIds": [
+      "bilingual-education-models"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-revitalization",
+    "studyTerm": "Language Revitalization",
+    "status": "same",
+    "appIds": [
+      "language-revitalization-approaches"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "prosody-connected-speech",
+    "studyTerm": "Prosody & Connected Speech",
+    "status": "same",
+    "appIds": [
+      "stress-rhythm-and-intonation",
+      "connected-speech-processes"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "acoustic-praat",
+    "studyTerm": "Acoustic Analysis (Praat)",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "l2-phonological-transfer",
+    "studyTerm": "L2 Phonological Acquisition & Transfer",
+    "status": "part",
+    "appIds": [
+      "crosslinguistic-influence",
+      "psychotypology-transferability"
+    ],
+    "note": "Pronunciation side of transfer; Eckman markedness is in psychotypology-transferability."
+  },
+  {
+    "studyKey": "isla",
+    "studyTerm": "Instructed SLA (ISLA)",
+    "status": "same",
+    "appIds": [
+      "instructed-sla-effectiveness"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "learning-engineering",
+    "studyTerm": "Learning Engineering",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "ux-design",
+    "studyTerm": "UX & Product-Design Methods",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "language-policy",
+    "studyTerm": "Language Policy & Minority Languages",
+    "status": "same",
+    "appIds": [
+      "language-policy-planning"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "lau-v-nichols",
+    "studyTerm": "Language as a Civil Right (Lau v. Nichols)",
+    "status": "part",
+    "appIds": [
+      "us-bilingual-education-policy"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "nest-nnest",
+    "studyTerm": "NEST/NNEST Inequities & Native-Speakerism",
+    "status": "same",
+    "appIds": [
+      "native-speakerism",
+      "nnest-movement"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "test-types-uses",
+    "studyTerm": "Types & Uses of Language Tests",
+    "status": "same",
+    "appIds": [
+      "test-purposes"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "construct-definition",
+    "studyTerm": "Construct Definition",
+    "status": "same",
+    "appIds": [
+      "construct-definition"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "dependability",
+    "studyTerm": "Dependability (Criterion-Referenced Consistency)",
+    "status": "part",
+    "appIds": [
+      "norm-vs-criterion-referenced",
+      "reliability"
+    ],
+    "note": "Criterion-referenced consistency; not named in the app."
+  },
+  {
+    "studyKey": "test-fairness-justice",
+    "studyTerm": "Fairness & Test Justice",
+    "status": "same",
+    "appIds": [
+      "test-fairness-and-bias",
+      "critical-language-testing"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "lesson-planning",
+    "studyTerm": "Lesson Planning & Clear Instructions",
+    "status": "part",
+    "appIds": [
+      "ppp-lesson-model"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "reading-fluency",
+    "studyTerm": "Reading Fluency & Reading Faster",
+    "status": "part",
+    "appIds": [
+      "intensive-and-extensive-reading"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "responding-to-writing",
+    "studyTerm": "Responding to Student Writing",
+    "status": "part",
+    "appIds": [
+      "written-corrective-feedback"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "genre-approach-writing",
+    "studyTerm": "The Genre Approach to Writing",
+    "status": "part",
+    "appIds": [
+      "teaching-writing-approaches",
+      "genre-and-register"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-proficiency",
+    "studyTerm": "Defining Language Proficiency",
+    "status": "part",
+    "appIds": [
+      "proficiency-frameworks-actfl-cefr",
+      "communicative-competence"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "bottom-up-top-down-listening",
+    "studyTerm": "Bottom-Up & Top-Down Listening",
+    "status": "same",
+    "appIds": [
+      "teaching-listening"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "assessing-interaction",
+    "studyTerm": "Assessing Interaction",
+    "status": "part",
+    "appIds": [
+      "ca-sla-interactional-competence",
+      "performance-assessment"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "place-manner-articulation",
+    "studyTerm": "Place & Manner of Articulation",
+    "status": "part",
+    "appIds": [
+      "articulatory-phonetics-and-ipa"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "vowel-space",
+    "studyTerm": "The Vowel Space: Height, Backness & Rounding",
+    "status": "part",
+    "appIds": [
+      "articulatory-phonetics-and-ipa"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "intonation-prominence",
+    "studyTerm": "Intonation & Prominence",
+    "status": "part",
+    "appIds": [
+      "stress-rhythm-and-intonation"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "pronunciation-diagnostic",
+    "studyTerm": "The Pronunciation Diagnostic",
+    "status": "part",
+    "appIds": [
+      "pronunciation-intelligibility-principle"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "call-history",
+    "studyTerm": "A Century of Technology for Language Learning",
+    "status": "same",
+    "appIds": [
+      "call-history-phases"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "app-evaluation",
+    "studyTerm": "Evaluating Language-Learning Apps",
+    "status": "part",
+    "appIds": [
+      "language-learning-apps",
+      "call-evaluation-criteria"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "user-testing",
+    "studyTerm": "User Testing",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "rapid-prototyping",
+    "studyTerm": "Rapid Prototyping",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "mentor-teacher",
+    "studyTerm": "The Mentor Teacher Relationship",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "practicum-journal",
+    "studyTerm": "The Reflective Journal",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "practicum-professionalism",
+    "studyTerm": "Professionalism in Practice",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "explaining-to-non-experts",
+    "studyTerm": "Explaining Language Issues to Non-Experts",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "teaching-expertise",
+    "studyTerm": "Expertise in Language Teaching",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "tailoring-application-materials",
+    "studyTerm": "Tailoring Application Materials",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "artifact-rationale",
+    "studyTerm": "The Reflective Rationale for an Artifact",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "peer-feedback-cycles",
+    "studyTerm": "Peer Feedback Cycles",
+    "status": "part",
+    "appIds": [
+      "alternative-assessment"
+    ],
+    "note": "Peer feedback on drafts; the app covers peer assessment."
+  },
+  {
+    "studyKey": "ongoing-professional-development",
+    "studyTerm": "Ongoing Professional Development",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "language-intermediary",
+    "studyTerm": "The Language Intermediary",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "language-learning-autobiography",
+    "studyTerm": "The Language-Learning Autobiography",
+    "status": "part",
+    "appIds": [
+      "interviews-narrative-inquiry"
+    ],
+    "note": "Language-learning histories are a kind of narrative inquiry."
+  },
+  {
+    "studyKey": "safe-talk",
+    "studyTerm": "Safe-Talk",
+    "status": "part",
+    "appIds": [
+      "classroom-interaction-irf"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "language-teaching-through-ages",
+    "studyTerm": "Language Teaching Through the Ages",
+    "status": "none",
+    "appIds": [],
+    "note": "No history-of-teaching concept; the methods concepts cover parts of it."
+  },
+  {
+    "studyKey": "defining-creativity",
+    "studyTerm": "Defining Creativity",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "measuring-creativity",
+    "studyTerm": "Measuring Creativity",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "language-learner-strategies",
+    "studyTerm": "Language Learner Strategies",
+    "status": "same",
+    "appIds": [
+      "language-learning-strategies"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "willingness-to-communicate",
+    "studyTerm": "Willingness to Communicate",
+    "status": "same",
+    "appIds": [
+      "willingness-to-communicate"
+    ],
+    "note": ""
+  },
+  {
+    "studyKey": "creativity-social-good",
+    "studyTerm": "Creativity as a Social Good",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "ai-and-creativity",
+    "studyTerm": "AI & Creativity",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "collaborative-dialogue",
+    "studyTerm": "Collaborative Dialogue",
+    "status": "part",
+    "appIds": [
+      "output-hypothesis",
+      "zpd-scaffolding"
+    ],
+    "note": "Swain's collaborative dialogue appears inside both app concepts."
+  },
+  {
+    "studyKey": "limited-english-proficiency-health",
+    "studyTerm": "Language Barriers & Health",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "social-emotional-learning",
+    "studyTerm": "Social-Emotional Learning for Multilingual Learners",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "cross-cultural-wellbeing-philosophies",
+    "studyTerm": "Cross-Cultural Philosophies of Wellbeing",
+    "status": "none",
+    "appIds": [],
+    "note": ""
+  },
+  {
+    "studyKey": "community-engaged-project",
+    "studyTerm": "Community-Engaged Projects",
+    "status": "part",
+    "appIds": [
+      "decolonizing-community-based-research"
+    ],
+    "note": ""
+  }
+]

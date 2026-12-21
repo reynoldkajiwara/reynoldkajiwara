@@ -68,6 +68,7 @@
           "reality": "Personality plays a part, but in a second language willingness shifts with the partner, the topic and the setting. The same person can be silent in class and chatty in the hallway."
         }
       ],
+      "inClass": "In advising, a student avoiding a conversation-heavy course is often avoiding a specific risk, such as speaking in front of a large class. Name it, then point to lower-stakes settings where confidence can grow first, such as a conversation partner, a smaller section or a tutoring role, where the program has them.",
       "terms": [
         { "term": "L2 self-confidence", "def": "A learner's overall belief that they can communicate in the second language (L2), combining low anxiety with a sense of being able." },
         { "term": "perceived competence", "def": "How capable learners believe they are in the language, which can differ from their measured ability." },
@@ -137,7 +138,8 @@
       "explain": [
         "In 1975 Joan Rubin asked a simple question: what do successful language learners do that others do not? Drawing on classroom observation and talks with learners and teachers, she described people who guess willingly, push to communicate, are not afraid of looking foolish, pay attention to form as well as meaning, seek out practice, and monitor their own speech. The hope was that these habits could be taught to everyone else.",
         "Researchers then built catalogs. J. Michael O'Malley and Anna Uhl Chamot sorted strategies into cognitive (working on the language itself, such as grouping words or guessing from context), metacognitive (planning, monitoring and evaluating your learning) and social and affective (asking for help, managing nerves). Rebecca Oxford's questionnaire, the Strategy Inventory for Language Learning, became the most widely used measure, and Andrew Cohen separated strategies for learning a language from strategies for using it.",
-        "Then came the doubts. Critics, Zoltán Dörnyei among them, pointed out that \"strategy\" had no agreed definition and that counting how often someone uses strategies says little about using them well. Studies of unsuccessful learners found them busy with strategies that did not suit the task. The field has not dropped the idea but has reframed it. The skill underneath is self-regulation, and meta-analyses find that teaching strategies helps modestly, with results varying a good deal by setting and method."
+        "Then came the doubts. Critics, Zoltán Dörnyei among them, pointed out that \"strategy\" had no agreed definition and that counting how often someone uses strategies says little about using them well. Studies of unsuccessful learners found them busy with strategies that did not suit the task. The field has not dropped the idea but has reframed it. The skill underneath is self-regulation, and meta-analyses find that teaching strategies helps modestly, with results varying a good deal by setting and method.",
+        "Larry Vandergrift built a listening lesson around metacognitive strategies. Students predict, listen and check their predictions, compare notes with a partner, listen again to settle disagreements, and then reflect on what helped. Vandergrift and Tafaghodtari (2010) tested the cycle with university learners of French over a semester. The group taught this way outperformed a comparison group, and weaker listeners gained most."
       ],
       "example": "Two students get the same reading with twenty unknown words. One looks up every word and writes each definition in a notebook she never opens again. The other skims first, guesses what she can from context, looks up only the words that block her, and quizzes herself two days later. Both are using strategies, and the first is working harder. The second is choosing strategies that fit the goal and checking whether they work.",
       "whyItMatters": "Students often ask how to study a language, not just which class to take. This research gives you concrete, defensible advice, and a caution: handing over a list of tips is not enough. Students need to try a strategy on real coursework and judge whether it helped.",
@@ -152,6 +154,7 @@
           "reality": "Successful learners turn out to be varied. What works depends on the person, the task, the level and the setting, which is why later research moved from lists of habits to flexible self-management."
         }
       ],
+      "inClass": "When a student says a language 'just isn't clicking', ask what they actually do in a study hour. The answer is often rereading notes and rewatching lectures, which feel like work but ask them to recall very little. Suggest trading one session for self-quizzing or retelling, then check a week later whether it helped.",
       "terms": [
         { "term": "cognitive strategy", "def": "An action that works directly on the language, such as repeating, grouping words, taking notes or guessing meaning from context." },
         { "term": "metacognitive strategy", "def": "Thinking about your own learning: planning what to do, monitoring how it is going and evaluating the result." },
@@ -162,7 +165,8 @@
       "sources": [
         { "cite": "Rubin, J. (1975). What the \"good language learner\" can teach us. TESOL Quarterly, 9(1), 41–51.", "year": 1975, "kind": "article", "url": "https://doi.org/10.2307/3586011" },
         { "cite": "O'Malley, J. M., & Chamot, A. U. (1990). Learning strategies in second language acquisition. Cambridge University Press.", "year": 1990, "kind": "book" },
-        { "cite": "Plonsky, L. (2011). The effectiveness of second language strategy instruction: A meta-analysis. Language Learning, 61(4), 993–1038.", "year": 2011, "kind": "article", "url": "https://doi.org/10.1111/j.1467-9922.2011.00663.x" }
+        { "cite": "Plonsky, L. (2011). The effectiveness of second language strategy instruction: A meta-analysis. Language Learning, 61(4), 993–1038.", "year": 2011, "kind": "article", "url": "https://doi.org/10.1111/j.1467-9922.2011.00663.x" },
+        { "cite": "Vandergrift, L., & Tafaghodtari, M. H. (2010). Teaching L2 learners how to listen does make a difference: An empirical study. Language Learning, 60(2), 470–497.", "year": 2010, "kind": "article", "url": "https://doi.org/10.1111/j.1467-9922.2009.00559.x" }
       ],
       "prereqs": ["individual-differences"],
       "related": ["learner-autonomy-self-regulation", "teaching-listening", "spaced-repetition-systems", "survey-questionnaire-research"],
@@ -194,6 +198,7 @@
           "reality": "Self-regulation is a set of learnable skills. Goal-setting, self-monitoring and reflection improve with modeling and practice, which is why programs teach them instead of waiting for them to appear."
         }
       ],
+      "inClass": "Set a task in which students must find their own resources for learning something new, such as a tool, an online community or a set of videos, then report on what worked and what they would change. In advising, ask what the student already does on their own, and build the plan from that.",
       "terms": [
         { "term": "learner autonomy", "def": "The capacity to take charge of one's own learning, from setting goals to judging results." },
         { "term": "self-regulation", "def": "Managing your own thoughts, feelings and actions to reach a learning goal, including planning, self-monitoring and adjusting." },
@@ -236,6 +241,7 @@
           "reality": "Instrumental motivation describes a learner's own desire for a practical payoff. Investment describes a relationship between a changing identity and a social world, and it asks who is allowed to speak, not only who wants to."
         }
       ],
+      "inClass": "Find out what a learner wants the language for and who they hope to be in it. Then design at least some tasks in which they are the expert, on their work, their home country or their field, so that they speak from a position of knowledge. A quiet student may have plenty to say from there.",
       "terms": [
         { "term": "investment", "def": "A learner's commitment to a language and its practices, based on the expectation that it will bring valued material and symbolic resources." },
         { "term": "identity", "def": "How a person understands their relationship to the world and their possibilities for the future. It is multiple and changes over time." },

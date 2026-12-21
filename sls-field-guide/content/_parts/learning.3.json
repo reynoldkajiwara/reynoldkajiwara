@@ -13,7 +13,8 @@
       "explain": [
         "In 1967 S. Pit Corder argued that errors are among the most revealing things a learner produces. Under behaviorism, an error was a bad habit to be stamped out. Corder saw it as evidence that the learner was testing hypotheses about the new language, working with a system of their own that he called transitional competence.",
         "He drew a key line between errors and mistakes. A mistake is a slip of performance, like a typo, that the speaker can fix once it is pointed out. An error is systematic: it reflects what the learner currently believes the rule to be, so it recurs and the learner cannot self-correct it. Forms like \"goed\" show learners building rules rather than copying what they hear.",
-        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacqueline Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
+        "Jack Richards (1971) added a second distinction. Interlingual errors trace back to the first language. Intralingual errors come from the target language itself, as when a learner overgeneralizes a pattern and writes 'she can sings'. The second kind looks the same across learners with unrelated first languages, which is why it was such strong evidence against Contrastive Analysis.",
+        "Error analysis as a method (collect errors, classify them, explain their sources) faded by the 1980s. Jacquelyn Schachter showed that it misses what learners avoid saying, and it looks only at what goes wrong rather than at the whole system. Its central insight lives on in interlanguage research and in learner corpora that tag errors across thousands of texts."
       ],
       "example": "An English learner writes \"Yesterday I goed to the beach and buyed a hat,\" and the same pattern shows up in every essay. That is an error: it shows she has worked out a past-tense rule and is applying it too widely. If she types \"I go home\" in a rushed chat message but changes it to \"went\" when she rereads it, that one is a mistake, a slip she can already fix herself.",
       "whyItMatters": "It reframes errors for anxious students and for anyone reading placement essays: a systematic error is a sign of learning in progress, not of carelessness. It also explains why good teachers focus feedback on recurring patterns rather than on every slip.",
@@ -28,6 +29,7 @@
           "reality": "Some do, but many, like \"goed\" or \"childs,\" are developmental. Learners from very different first-language backgrounds make them, which points to shared learning processes rather than transfer alone."
         }
       ],
+      "inClass": "When marking a paper, sort before correcting. A form the student gets wrong every time points to a rule worth a short lesson. A form they get right in four places and wrong in one is a slip, and circling it teaches little. Notice too what the student never attempts, since an avoided structure leaves no errors to mark.",
       "terms": [
         {
           "term": "error",
@@ -66,6 +68,12 @@
           "cite": "Ellis, R., & Barkhuizen, G. (2005). Analysing learner language. Oxford University Press.",
           "year": 2005,
           "kind": "book"
+        },
+        {
+          "cite": "Richards, J. C. (1971). A non-contrastive approach to error analysis. ELT Journal, 25(3), 204–219.",
+          "year": 1971,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/xxv.3.204"
         }
       ],
       "prereqs": [

@@ -60,9 +60,15 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
 | `whyItMatters` | Why an advisor or coordinator should care | 60 words |
 | `sayIt` | Words to say out loud to a student | 45 words |
 | `misconceptions` | Wrong beliefs this corrects (0 to 2) | myth 30, reality 55 |
+| `inClass` | "In the classroom": what the idea looks like in a class, a tutoring session or an advising conversation, or omit | 60 words |
 | `terms` | Key terms worth a glossary line (0 to 4) | def 40 |
 | `hawaii` | A genuine link to Hawaiʻi's languages, communities, schools, policy or history, or omit | 50 words |
 | `manoa` | A link to Mānoa's faculty, alumni, department, centers or research, or omit | 50 words |
+
+`inClass` shows on the concept page as **In the classroom**, after the myths. Write one concrete move a teacher, tutor or
+advisor can make tomorrow, and what to watch for. It is practice advice, so it should not carry a study's finding of its
+own: put a finding in `explain` with its source. The validator gives it the course pages' checks as well: it must
+never name who teaches a course, and the learning management system is Lamakū, never Laulima.
 
 ### Gold-standard example
 
@@ -225,7 +231,7 @@ The two remaining item types look like this:
 
 Field reference for a concept (all required unless marked optional): `id`, `strand`, `title`, `aka` (optional list),
 `tier`, `order`, `gist`, `explain` (list of 2 to 4 paragraphs), `example`, `whyItMatters`, `sayIt`,
-`misconceptions` (optional), `terms` (optional), `people` (optional list of full names), `sources`
+`misconceptions` (optional), `inClass` (optional), `terms` (optional), `people` (optional list of full names), `sources`
 (1 to 4, or 5 when the fifth backs the `hawaii` or `manoa` note, of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
 `prereqs` (optional), `related`, `hawaii` (optional), `manoa` (optional), `confidence` (`"high"` or `"medium"`).
 Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type,

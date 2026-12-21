@@ -30,6 +30,7 @@
           "reality": "Current research treats many of them as dynamic. Motivation, anxiety and willingness to speak change with the task, the people in the room and the learner's history."
         }
       ],
+      "inClass": "When a student says 'I'm bad at languages', ask what specifically goes wrong. Someone who cannot hold new sounds in memory may be helped by seeing words written down. Someone who freezes when called on needs lower-stakes speaking, which is a different fix. The label hides which problem it is.",
       "terms": [
         {
           "term": "individual differences",
@@ -104,6 +105,7 @@
           "reality": "Age effects on final attainment are well documented. Their cause is not settled. Biology, the amount and kind of input, schooling and identity all change with age, and studies struggle to separate them."
         }
       ],
+      "inClass": "For an adult learner, the fair forecast is that some accent will probably stay and that grammar and vocabulary remain learnable to a high level. Say both halves. A student who hears only the first may give up on a language they could learn well, and one who hears only the second may blame themselves for a normal accent.",
       "terms": [
         {
           "term": "critical period",
@@ -178,7 +180,7 @@
       "gist": "Older learners usually progress faster at first, but in immersion those who start young tend to end up further ahead, and early classroom starts add little.",
       "explain": [
         "The saying \"younger is better\" mixes up two questions. Rate is how quickly someone progresses. Ultimate attainment is how far they eventually get after many years. In 1979 Stephen Krashen, Michael Long and Robin Scarcella reviewed the studies and found the two come apart: adults and older children move faster through the early stages, while those who begin in childhood usually reach higher final levels.",
-        "The speed advantage makes sense. Older learners can read, take notes, use what they already know about how languages work, and ask for clearer input. Children's long-run advantage shows up mainly in naturalistic settings, where they are surrounded by the language for years at school and with friends. Older is faster. Younger is better in the long run, given enough exposure.",
+        "The speed advantage makes sense. Older learners can read, take notes, use what they already know about how languages work, and ask for clearer input. Children's long-run advantage shows up mainly in naturalistic settings, where they are surrounded by the language for years at school and with friends. Joshua Hartshorne and colleagues' 2018 analysis of about 670,000 people who took an online grammar quiz suggested that reaching a native-like level requires starting by about ten to twelve. Older is faster. Younger is better in the long run, given enough exposure.",
         "The last three words are the catch. Carmen Muñoz led the Barcelona Age Factor project, which compared Catalan-Spanish schoolchildren who began English classes at different ages. With the same number of class hours, the later starters did as well or better, and the early starters did not pull ahead in the years studied. A few hours a week is too little exposure for a young start to pay off.",
         "So the useful question is less \"how early?\" and more \"how much, and how good?\". An early start can still be defended on other grounds, such as positive attitudes and comfort with the sounds of the language. Research does not support the promise that starting in kindergarten, by itself, produces better speakers by high school."
       ],
@@ -195,6 +197,7 @@
           "reality": "With only a few class hours a week, early starters have not been shown to end up ahead of later starters who get the same total hours. Amount and quality of exposure matter more."
         }
       ],
+      "inClass": "When a parent or a school asks about an early start, talk about hours. A start in kindergarten with one or two lessons a week does not bring the benefit that years of immersion do. Ask how much contact with the language a program actually gives, and how good it is, before asking how early it begins.",
       "terms": [
         {
           "term": "rate of acquisition",
@@ -234,6 +237,12 @@
           "year": 2006,
           "kind": "book",
           "url": "https://doi.org/10.21832/9781853598937"
+        },
+        {
+          "cite": "Hartshorne, J. K., Tenenbaum, J. B., & Pinker, S. (2018). A critical period for second language acquisition: Evidence from 2/3 million English speakers. Cognition, 177, 263–277.",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.cognition.2018.04.007"
         }
       ],
       "prereqs": [
@@ -262,7 +271,7 @@
       "explain": [
         "Nobody starts a second language from zero. A Spanish speaker learning Italian gets a great many similar words and a familiar grammar almost for free. A Japanese speaker learning English has to work out articles like \"a\" and \"the\", which Japanese does not have. Crosslinguistic influence is the term for all the ways a person's existing languages affect learning and using another one. The older name is transfer.",
         "In the 1950s transfer was seen as habits from the first language (L1) interfering with the second (L2), and researchers hoped to predict errors by comparing the two languages. That did not work well. Many predicted errors never appeared, and many real errors looked the same across learners from different language backgrounds. For a while some researchers played transfer down almost entirely.",
-        "It came back in a richer form. Terence Odlin's 1989 survey showed transfer in sounds, words, grammar and discourse. Jacquelyn Schachter showed it can surface as avoidance, where learners steer around a hard structure, so counting errors misses it. Eric Kellerman showed that learners make their own judgments about what will carry over. Influence can also be positive, and it can appear as overuse of a familiar pattern.",
+        "It came back in a richer form. Terence Odlin's 1989 survey showed transfer in sounds, words, grammar and discourse. Jacquelyn Schachter showed it can surface as avoidance, where learners steer around a hard structure, so counting errors misses it. Eric Kellerman showed that learners make their own judgments about what will carry over. Influence can also be positive, and it can appear as overuse of a familiar pattern. On the positive side, Håkan Ringbom found that Swedish-speaking Finns learned English more easily than Finnish-speaking Finns in the same schools.",
         "Scott Jarvis and Aneta Pavlenko widened the picture in 2008. Influence runs in every direction: from a second language to a third, and from later languages back onto the first, as when long-term residents abroad start phrasing things oddly at home. It also reaches concepts, such as how speakers habitually describe motion or time. Transfer is now seen as a normal part of being multilingual."
       ],
       "example": "Schachter compared English compositions by speakers of Persian, Arabic, Chinese and Japanese. The Chinese and Japanese writers made far fewer errors with relative clauses, such as \"the book that I bought\". That looked like success until she counted how many relative clauses each group attempted. The Chinese and Japanese writers, whose languages build these clauses very differently from English, used far fewer. They were avoiding the structure, and the low error count hid the difficulty.",
@@ -278,6 +287,7 @@
           "reality": "Any language a person knows can influence any other. Second languages shape third ones, and a later language can change how someone uses their first."
         }
       ],
+      "inClass": "Use what transfers. Point out cognates and shared structures on purpose, because learners do not always trust them. Then flag the few false friends and mismatched patterns that reliably cause trouble for that pair of languages. When a student makes few errors with a hard structure, check how often they used it.",
       "terms": [
         {
           "term": "positive transfer",
@@ -301,7 +311,8 @@
         "Scott Jarvis",
         "Aneta Pavlenko",
         "Eric Kellerman",
-        "Jacquelyn Schachter"
+        "Jacquelyn Schachter",
+        "Håkan Ringbom"
       ],
       "sources": [
         {
@@ -321,6 +332,11 @@
           "year": 2008,
           "kind": "book",
           "url": "https://doi.org/10.4324/9780203935927"
+        },
+        {
+          "cite": "Ringbom, H. (1987). The role of the first language in foreign language learning. Multilingual Matters.",
+          "year": 1987,
+          "kind": "book"
         }
       ],
       "prereqs": [
