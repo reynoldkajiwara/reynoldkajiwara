@@ -250,18 +250,21 @@
   {
     "studyKey": "reflective-teaching",
     "studyTerm": "Reflective Teaching",
-    "status": "part",
+    "status": "same",
     "appIds": [
+      "reflective-teaching",
       "action-research"
     ],
-    "note": "The app has no reflective teaching concept; action research is its systematic form."
+    "note": "reflective-teaching added in step 3, batch A; action research is its systematic form."
   },
   {
     "studyKey": "microteaching",
     "studyTerm": "Microteaching",
-    "status": "none",
-    "appIds": [],
-    "note": "Teacher-education practice not in the app."
+    "status": "same",
+    "appIds": [
+      "microteaching"
+    ],
+    "note": "New app concept (step 3, batch A)."
   },
   {
     "studyKey": "language-ideology",
@@ -813,16 +816,22 @@
   {
     "studyKey": "theory-practice-integration",
     "studyTerm": "Theory–Practice Integration",
-    "status": "none",
-    "appIds": [],
-    "note": "Practicum topic not in the app."
+    "status": "part",
+    "appIds": [
+      "reflective-teaching",
+      "apprenticeship-of-observation"
+    ],
+    "note": "Folded in (step 3, batch A): Wallace's received and experiential knowledge in reflective-teaching; Lortie and the wash-out question in apprenticeship-of-observation."
   },
   {
     "studyKey": "teacher-identity-development",
     "studyTerm": "Teacher Identity & Professional Development",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "part",
+    "appIds": [
+      "language-teacher-identity",
+      "stages-of-teacher-concern"
+    ],
+    "note": "Split (step 3, batch A): identity in language-teacher-identity; Fuller's concerns in stages-of-teacher-concern; the development plan in teacher-professional-development."
   },
   {
     "studyKey": "structured-observation",
@@ -836,30 +845,39 @@
   {
     "studyKey": "professional-eportfolio",
     "studyTerm": "The Professional e-Portfolio",
-    "status": "none",
-    "appIds": [],
-    "note": "Professional portfolio, not the assessment portfolio in alternative-assessment."
+    "status": "same",
+    "appIds": [
+      "teaching-portfolio"
+    ],
+    "note": "New app concept (step 3, batch A). The assessment portfolio stays in alternative-assessment."
   },
   {
     "studyKey": "teaching-philosophy-statement",
     "studyTerm": "Statement of Professional Philosophy",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "teaching-philosophy-statement"
+    ],
+    "note": "New app concept (step 3, batch A)."
   },
   {
     "studyKey": "job-search-genres",
     "studyTerm": "Job-Search Genres (CV, Cover Letter, Interview)",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "job-application-genres"
+    ],
+    "note": "New app concept (step 3, batch A), merged with tailoring-application-materials."
   },
   {
     "studyKey": "professional-identity",
     "studyTerm": "Professional Identity & Development",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "language-teacher-identity",
+      "teacher-professional-development"
+    ],
+    "note": "Folded in (step 3, batch A): Lave and Wenger in language-teacher-identity; Leung's independent professionalism in teacher-professional-development."
   },
   {
     "studyKey": "language-vs-dialect",
@@ -1233,51 +1251,61 @@
   {
     "studyKey": "mentor-teacher",
     "studyTerm": "The Mentor Teacher Relationship",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "language-teacher-identity"
+    ],
+    "note": "Folded in (step 3, batch A): the mentor's classroom and the student teacher's role, in language-teacher-identity explain and inClass. No sourced idea of its own."
   },
   {
     "studyKey": "practicum-journal",
     "studyTerm": "The Reflective Journal",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "reflective-teaching"
+    ],
+    "note": "Folded in (step 3, batch A): the journal as the reflective model's main tool, in reflective-teaching explain, example and inClass."
   },
   {
     "studyKey": "practicum-professionalism",
     "studyTerm": "Professionalism in Practice",
     "status": "none",
     "appIds": [],
-    "note": ""
+    "note": "Left out (step 3, batch A): practical advice with no sourced idea behind it. Confidentiality is mentioned in reflective-teaching inClass."
   },
   {
     "studyKey": "explaining-to-non-experts",
     "studyTerm": "Explaining Language Issues to Non-Experts",
     "status": "none",
     "appIds": [],
-    "note": ""
+    "note": "Left out (step 3, batch A): an SLS 475 outcome and practical advice with no checked source behind it."
   },
   {
     "studyKey": "teaching-expertise",
     "studyTerm": "Expertise in Language Teaching",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "teaching-expertise"
+    ],
+    "note": "New app concept (step 3, batch A)."
   },
   {
     "studyKey": "tailoring-application-materials",
     "studyTerm": "Tailoring Application Materials",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "job-application-genres"
+    ],
+    "note": "Folded into job-application-genres (step 3, batch A)."
   },
   {
     "studyKey": "artifact-rationale",
     "studyTerm": "The Reflective Rationale for an Artifact",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "teaching-portfolio"
+    ],
+    "note": "Folded into teaching-portfolio (step 3, batch A): the rationale for each item, with the SLS 485 requirement."
   },
   {
     "studyKey": "peer-feedback-cycles",
@@ -1291,9 +1319,11 @@
   {
     "studyKey": "ongoing-professional-development",
     "studyTerm": "Ongoing Professional Development",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "teacher-professional-development"
+    ],
+    "note": "New app concept (step 3, batch A), built on Freeman's training and development distinction."
   },
   {
     "studyKey": "language-intermediary",

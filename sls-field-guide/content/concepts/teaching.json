@@ -530,7 +530,8 @@
         "task-based-language-teaching",
         "developmental-sequences",
         "skill-acquisition-theory",
-        "focus-on-form"
+        "focus-on-form",
+        "microteaching"
       ],
       "confidence": "high",
       "people": [
@@ -762,7 +763,8 @@
         "humanistic-and-comprehension-methods",
         "critical-language-pedagogy",
         "decolonial-southern-perspectives",
-        "action-research"
+        "action-research",
+        "reflective-teaching"
       ],
       "confidence": "high"
     },
@@ -1901,7 +1903,8 @@
         "genre-and-register",
         "english-for-specific-purposes",
         "written-corrective-feedback",
-        "systemic-functional-linguistics"
+        "systemic-functional-linguistics",
+        "job-application-genres"
       ],
       "confidence": "high"
     },
@@ -1979,7 +1982,8 @@
         "interaction-hypothesis",
         "classroom-observation-research",
         "conversation-discourse-analysis-methods",
-        "task-based-language-teaching"
+        "task-based-language-teaching",
+        "microteaching"
       ],
       "manoa": "Michael Long spent over 20 years at the University of Hawaiʻi, and Charlene Sato was an associate professor there for 14 years. Craig Chaudron, a department member from 1983, wrote Second Language Classrooms (1988), a prize-winning survey of classroom research.",
       "confidence": "high"
@@ -2208,6 +2212,753 @@
         "culturally-sustaining-pedagogy-talk-story"
       ],
       "manoa": "Graham Crookes is on the faculty of the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, and his department profile names critical language pedagogy as a main research and teaching interest. His book Critical ELT in Action introduces the approach to English teachers.",
+      "confidence": "high"
+    },
+    {
+      "id": "apprenticeship-of-observation",
+      "strand": "teaching",
+      "title": "The apprenticeship of observation",
+      "aka": [
+        "teacher cognition",
+        "prior learning experience"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Before any training, new teachers have spent thousands of hours watching teachers from a student's desk, and the beliefs formed there shape how they teach unless they examine them.",
+      "explain": [
+        "The sociologist Dan Lortie (1975) called it the apprenticeship of observation. A new nurse or engineer meets the job for the first time in training. A new teacher has already watched the job up close for years, from a desk. That long view gives a strong sense of what teaching is, but it is a student's view: it sees the performance and misses the planning, the judgment and the reasons behind each move.",
+        "Simon Borg's (2003) review of research on language teacher cognition, meaning what teachers think, know and believe and how that relates to what they do, is organized around three themes. The first is prior language learning experience; the others are teacher education and classroom practice. Beliefs formed as a learner shape what a trainee notices in a methods course and what they fall back on when a lesson goes off course.",
+        "Kenneth Zeichner and B. Robert Tabachnick (1981) asked whether what student teachers learn at university is 'washed out' once they work in schools. Part of the answer lies in what trainees bring with them. Writing those beliefs down early turns background assumptions into ideas that can be tested against coursework and classroom evidence. Prior experience is also a resource: a teacher who learned the language as an adult remembers what confused them and what helped."
+      ],
+      "example": "A student in a methods course learned Spanish through daily translation drills and did well. In her first practice lesson she runs a translation drill, though the course has spent weeks on communicative tasks. Asked why, she says it simply felt like what a language class is. Her lesson came from her years at a student desk, and the course reading had not yet displaced that picture.",
+      "whyItMatters": "A student who says they already know how to teach because they have sat in classrooms all their life is describing the apprenticeship of observation. It explains why SLS 303 asks for classroom observations and a philosophy of teaching statement, and why reflection runs through the department's teaching courses.",
+      "sayIt": "You've watched teachers for thousands of hours, so you already carry a theory of teaching. Part of the coursework is getting that theory onto paper so you can decide which parts to keep.",
+      "misconceptions": [
+        {
+          "myth": "Theory is what you learn at university, and practice is what actually works in a classroom.",
+          "reality": "Every classroom decision rests on some belief about learning. The real choice is between a theory a teacher has examined and one absorbed, unexamined, from years as a student."
+        }
+      ],
+      "inClass": "In an advising conversation, ask a student to describe the best language teacher they ever had and what that teacher did. Then ask which of those moves would work with forty beginners. Watch for answers that copy a teacher's personality instead of a technique; that is the apprenticeship of observation talking.",
+      "terms": [
+        {
+          "term": "apprenticeship of observation",
+          "def": "Lortie's name for the years future teachers spend watching teachers as students, which give them a strong but partial picture of the job."
+        },
+        {
+          "term": "teacher cognition",
+          "def": "What teachers think, know and believe, and how it relates to what they do in the classroom."
+        }
+      ],
+      "people": [
+        "Dan Lortie",
+        "Simon Borg",
+        "Kenneth Zeichner"
+      ],
+      "sources": [
+        {
+          "cite": "Lortie, D. C. (1975). Schoolteacher: A sociological study. University of Chicago Press.",
+          "year": 1975,
+          "kind": "book"
+        },
+        {
+          "cite": "Borg, S. (2003). Teacher cognition in language teaching: A review of research on what language teachers think, know, believe, and do. Language Teaching, 36(2), 81–109.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1017/S0261444803001903"
+        },
+        {
+          "cite": "Zeichner, K. M., & Tabachnick, B. R. (1981). Are the effects of university teacher education 'washed out' by school experience? Journal of Teacher Education, 32(3), 7–11.",
+          "year": 1981,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/002248718103200302"
+        }
+      ],
+      "prereqs": [
+        "postmethod-condition"
+      ],
+      "related": [
+        "reflective-teaching",
+        "learner-beliefs-mindsets",
+        "stages-of-teacher-concern",
+        "teaching-philosophy-statement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reflective-teaching",
+      "strand": "teaching",
+      "title": "Reflective teaching and the reflective model",
+      "aka": [
+        "reflective practice",
+        "reflective model of teacher education"
+      ],
+      "tier": "extended",
+      "order": 30,
+      "gist": "Reflective teaching treats a teacher's own experience, examined in light of research and theory, as a source of professional knowledge, built up in a cycle of practice and reflection.",
+      "explain": [
+        "Michael Wallace (1991) described three models of professional education. In the craft model, a trainee learns by imitating an experienced practitioner and following their advice. In the applied science model, research produces findings and trainees learn to apply them; Donald Schön (1983) called this view technical rationality. Following Schön's critique, Wallace argued that neither model is enough on its own, and proposed a reflective model.",
+        "The reflective model joins two kinds of knowledge. Received knowledge is what a trainee studies: research findings, theories and the vocabulary of the field. Experiential knowledge comes from teaching and from reflecting on it, which Wallace drew from Schön's account of knowing-in-action. A trainee teaches, reflects on what happened in light of both kinds of knowledge, and teaches again, in a cycle that builds professional competence.",
+        "The SLS 475 practicum builds the model into its requirements. Students observe, keep a graded journal and write a final reflection, and the course asks them to compare the ideal contexts assumed by second language theory with the real opportunities and constraints of their placement. Action research, a separate concept, is reflection made systematic, with a planned change and collected evidence."
+      ],
+      "example": "A student teacher's journal entry reads: 'The course says a task needs a clear outcome. I set a pair discussion with no product. Half the pairs switched to their first language by minute three. Next time each pair writes two questions for the class.' Six weeks of entries like this show her which course ideas held up in a class of thirty-five and which needed adapting.",
+      "whyItMatters": "Reflection runs through the department's teaching courses: SLS 303 lists reflective teaching practice among its outcomes, SLS 475 grades a journal and a final reflection, and SLS 485 asks for a reflective introduction to each portfolio item. Knowing the model behind it lets you explain why all that writing is part of the training.",
+      "sayIt": "Teaching experience turns into skill when you look back at it on purpose and connect it to what you've read. The journals and reflections in the teaching courses are how you learn from your own classroom.",
+      "misconceptions": [
+        {
+          "myth": "Reflection means writing about how a lesson felt.",
+          "reality": "Feelings are a starting point. A reflective entry describes what happened, offers an explanation checked against what the course has taught, and names one specific change to try next time."
+        },
+        {
+          "myth": "Experience alone makes a teacher better over time.",
+          "reality": "In Wallace's model, experience becomes professional knowledge when it is reflected on and connected to received knowledge. Without that, a teacher can repeat the same habits for years."
+        }
+      ],
+      "inClass": "Give a student teacher three headings for each journal entry: what happened, why I think it happened (with one idea from the course), and what I will try next. Write within a day, before memory smooths the details, and use no real names: practicum journals are confidential. In week six, reread every entry for a pattern no single day showed.",
+      "terms": [
+        {
+          "term": "craft model",
+          "def": "Learning a profession by imitating an experienced practitioner and following their instructions and advice."
+        },
+        {
+          "term": "applied science model",
+          "def": "Learning a profession by studying research findings and applying them in practice; Schön called it technical rationality."
+        },
+        {
+          "term": "received knowledge",
+          "def": "Wallace's term for the research, theory and vocabulary of a field that a trainee studies."
+        },
+        {
+          "term": "experiential knowledge",
+          "def": "Wallace's term for knowledge that comes from practicing the profession and reflecting on that practice."
+        }
+      ],
+      "people": [
+        "Michael Wallace",
+        "Donald Schön"
+      ],
+      "sources": [
+        {
+          "cite": "Wallace, M. J. (1991). Training foreign language teachers: A reflective approach. Cambridge University Press.",
+          "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Schön, D. A. (1983). The reflective practitioner: How professionals think in action. Basic Books.",
+          "year": 1983,
+          "kind": "book"
+        },
+        {
+          "cite": "Richards, J. C., & Farrell, T. S. C. (2011). Practice teaching: A reflective approach. Cambridge University Press.",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9781139151535"
+        }
+      ],
+      "prereqs": [
+        "apprenticeship-of-observation"
+      ],
+      "related": [
+        "action-research",
+        "apprenticeship-of-observation",
+        "microteaching",
+        "classroom-observation-research",
+        "postmethod-condition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "microteaching",
+      "strand": "teaching",
+      "title": "Microteaching",
+      "tier": "extended",
+      "order": 31,
+      "gist": "Microteaching is a scaled-down practice lesson: a few minutes, a few peers as students and one skill in focus, followed by review and often a second try.",
+      "explain": [
+        "Microteaching began at Stanford University in 1963, and Dwight Allen and Kevin Ryan described it in their book Microteaching (1969). The idea is to shrink teaching until a beginner can manage it: a short lesson, a handful of peers playing students, and one teaching skill to work on, such as asking questions or giving instructions. The original cycle was teach, review the recording, and teach again.",
+        "Allen and Ryan built it on a component-skills approach, which breaks teaching into separate skills and practices each one. Language teacher education kept the format and shifted its purpose. Michael Wallace (1991) gives microteaching a chapter of his reflective approach, where the short lesson becomes material for reflection and the discussion afterward matters as much as the performance.",
+        "It has limits. Classmates playing students understand too quickly and behave too well, so real confusion and classroom management are mostly missing. Allen and Ryan themselves cautioned against treating microteaching as the final answer to teacher training. It is a rehearsal for the practicum and for real classes, and it works best when each round has one clear focus."
+      ],
+      "example": "In SLS 303 a student teaches classmates a lesson of about twenty minutes on asking for directions in Japanese. On the recording she sees that she answered her own questions after one second of silence. In the next practice round she counts to five after each question, and more of her classmates answer.",
+      "whyItMatters": "Microteaching carries a large share of the SLS 303 grade in both recent versions of the course, and for many students it is the first time they teach anyone. Knowing what it is for helps a nervous student treat it as a rehearsal with feedback, where one improvement per round is the goal.",
+      "sayIt": "Microteaching is a rehearsal. You teach a short lesson to classmates, see how it went, and change one thing. Nobody expects it to look like a real class, and that's what makes it useful.",
+      "misconceptions": [
+        {
+          "myth": "Microteaching is so artificial that it shows little about real teaching.",
+          "reality": "The artificiality is the design. Shrinking the class, the time and the aim leaves one skill to work on, and the learning comes from reviewing the lesson and trying again."
+        }
+      ],
+      "inClass": "Before a microteaching session, pick one focus, such as giving instructions or waiting after a question. Watch the recording twice: once to get past how you look and sound, once with the rubric. Write down the single change you would make, and make it in the next round.",
+      "terms": [
+        {
+          "term": "microteaching cycle",
+          "def": "Teach a short lesson with one focus, review it with feedback or a recording, then teach it again with one change."
+        },
+        {
+          "term": "component skills",
+          "def": "Separate teaching behaviors, such as questioning or explaining, that the original microteaching model trained one at a time."
+        }
+      ],
+      "people": [
+        "Dwight Allen",
+        "Michael Wallace"
+      ],
+      "sources": [
+        {
+          "cite": "Allen, D. W., & Ryan, K. (1969). Microteaching. Addison-Wesley.",
+          "year": 1969,
+          "kind": "book",
+          "url": "https://eric.ed.gov/?id=ED030647"
+        },
+        {
+          "cite": "Wallace, M. J. (1991). Training foreign language teachers: A reflective approach. Cambridge University Press.",
+          "year": 1991,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "reflective-teaching"
+      ],
+      "related": [
+        "reflective-teaching",
+        "classroom-interaction-irf",
+        "ppp-lesson-model",
+        "stages-of-teacher-concern"
+      ],
+      "manoa": "SLS 303 has carried an Oral Communication Focus designation, and microteaching is its main oral communication assignment. The course scores it with a rubric covering lesson implementation, interaction with students (questions, wait time, comprehension checks) and language use.",
+      "confidence": "high"
+    },
+    {
+      "id": "stages-of-teacher-concern",
+      "strand": "teaching",
+      "title": "Teacher concerns: from self to students",
+      "aka": [
+        "Fuller's concerns model",
+        "self, task, impact"
+      ],
+      "tier": "extended",
+      "order": 32,
+      "gist": "Frances Fuller found that beginning teachers worry mostly about themselves, and that concern for whether pupils are learning tends to grow with experience.",
+      "explain": [
+        "Frances Fuller (1969) studied what student teachers talked about in counseling sessions, interviews and surveys. They mentioned their own concerns most often: whether they could control the class, whether they knew the content, how supervisors judged them, and whether pupils liked them. Concerns about pupils' needs and learning came up far less. She proposed that teachers' concerns move from self toward pupils as they gain experience.",
+        "Fuller and her colleagues later tested the model with 1,359 written statements of teachers' concerns and found the simple two-stage picture no longer adequate. Preservice teachers' concerns ran between their own adequacy and their teaching performance. Experienced teachers needed a further dimension, self against benefit to pupils. That gives three kinds of concern: about oneself, about the teaching task, and about the impact on pupils.",
+        "The same study found that concerns did not simply mature with experience: of its four groups, only male inservice teachers' concerns shifted with training and experience. So the stages describe a common tendency with no fixed timetable. Fuller's practical point holds up: teacher education may answer very well questions trainees are not yet asking, so it helps to meet their concerns where they are."
+      ],
+      "example": "In week two of a practicum, a student teacher's journal is all about herself: will the class take her seriously, will she run out of material, does her mentor think she is any good. By week nine her entries ask why one pair never finishes the task and whether her instructions were the problem. Her attention has moved from her own performance toward the task and the learners.",
+      "whyItMatters": "Students in a first practicum often read their self-focused worries as a sign they are not suited to teaching. Fuller's research shows those worries are what beginners mention most. It gives an advisor a calm, sourced answer for a student who comes in shaken after the first week.",
+      "sayIt": "Almost every new teacher starts out worried about themselves: will they like me, will I run out of things to say. That's normal. Attention to whether students are learning usually grows as you find your footing.",
+      "misconceptions": [
+        {
+          "myth": "Worrying about whether students like you means you are not cut out for teaching.",
+          "reality": "Concerns about one's own adequacy, control and being liked were what Fuller's student teachers mentioned most. They are a common starting point, and concern for pupils' learning tends to grow with experience."
+        }
+      ],
+      "inClass": "Self-focused worry crowds out attention to learners. During a practicum observation, give the student teacher one learner to watch for a whole lesson: what did this student understand, and where did they get stuck? The task turns attention from how am I doing to what is happening for them.",
+      "terms": [
+        {
+          "term": "self concerns",
+          "def": "Worries about one's own adequacy as a teacher: controlling the class, knowing the content, being evaluated and being liked."
+        },
+        {
+          "term": "pupil-benefit concerns",
+          "def": "Concerns about whether pupils are learning what they need, which Fuller's research linked more with experienced teachers."
+        }
+      ],
+      "people": [
+        "Frances Fuller"
+      ],
+      "sources": [
+        {
+          "cite": "Fuller, F. F. (1969). Concerns of teachers: A developmental conceptualization. American Educational Research Journal, 6(2), 207–226.",
+          "year": 1969,
+          "kind": "article",
+          "url": "https://doi.org/10.3102/00028312006002207"
+        },
+        {
+          "cite": "Fuller, F. F., Parsons, J. S., & Watkins, J. E. (1974). Concerns of teachers: Research and reconceptualization. Paper presented at the annual meeting of the American Educational Research Association, Chicago (ERIC ED091439).",
+          "year": 1974,
+          "kind": "report",
+          "url": "https://files.eric.ed.gov/fulltext/ED091439.pdf"
+        }
+      ],
+      "prereqs": [
+        "apprenticeship-of-observation"
+      ],
+      "related": [
+        "language-teacher-identity",
+        "microteaching",
+        "teaching-expertise",
+        "apprenticeship-of-observation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-teacher-identity",
+      "strand": "teaching",
+      "title": "Language teacher identity",
+      "aka": [
+        "teacher identity",
+        "professional identity"
+      ],
+      "tier": "extended",
+      "order": 33,
+      "gist": "Teacher identity is how a person sees themselves as a teacher, built by taking part in teaching and being recognized by others; a degree alone does not confer it.",
+      "explain": [
+        "Manka Varghese, Brian Morgan, Bill Johnston and Kimberly Johnson (2005) compared three studies of language teacher identity to work toward a theory of it. In this view identity is not a fixed trait. It is formed and re-formed through teaching, through relationships with students and colleagues, and through the wider status of the language and of the teacher.",
+        "One frame comes from Jean Lave and Etienne Wenger's Situated Learning (1991). Newcomers join a community of practice through legitimate peripheral participation: small, real tasks at the edge of the community's work, moving toward the center as skill and recognition grow. In a practicum the student teacher works in a mentor's classroom, is often cast as a helper or visitor, and earns a teacher's role through what they do.",
+        "Yasuko Kanno and Christian Stuart (2011) followed two novice teachers in an MA program through a year of classroom teaching. Both began as students who happened to be teaching and came to see themselves as teachers only gradually, through the act of teaching itself. Identity also carries questions of legitimacy: Adrian Holliday (2006) named native-speakerism, the belief that native speakers are the model teachers, which teachers who learned the language may have to push against."
+      ],
+      "example": "A student teacher in an adult ESL class spends her first weeks handing out worksheets, and the learners call her 'the helper.' In week four she offers to run the warm-up, plans it carefully and does it well. By week eight the mentor hands her a whole lesson, and learners start bringing her their questions. Her identity as their teacher grew from what she was given to do and how others responded.",
+      "whyItMatters": "Students often ask when they will feel like a real teacher. Identity research gives an honest answer: gradually, through doing the work and being recognized for it. It also explains why SLS 475 asks students to say how their developing identities as language professionals fit the goals for their life's work.",
+      "sayIt": "Nobody hands you a teacher identity with your diploma. You grow into it by teaching, taking on real tasks, and having students and colleagues treat you as a teacher. Feeling like an impostor at first is part of the process.",
+      "misconceptions": [
+        {
+          "myth": "You become a teacher when you finish the degree.",
+          "reality": "Kanno and Stuart followed two novice teachers through a year of teaching. Both came to see themselves as teachers only gradually, through the act of teaching itself."
+        }
+      ],
+      "inClass": "In a placement, vague offers get vague answers. 'Let me know if I can help' produces nothing; 'Could I run the vocabulary review on Thursday?' gives the mentor something to say yes to. Small, real tasks done reliably are how a student teacher moves from visitor to teacher in someone else's classroom.",
+      "terms": [
+        {
+          "term": "community of practice",
+          "def": "A group of people who share a practice, such as teaching, and learn it together; newcomers become members by taking part in its work."
+        },
+        {
+          "term": "legitimate peripheral participation",
+          "def": "Lave and Wenger's term for how newcomers join a community: small but real tasks at the edge, moving toward full participation."
+        }
+      ],
+      "people": [
+        "Manka Varghese",
+        "Jean Lave",
+        "Etienne Wenger",
+        "Yasuko Kanno",
+        "Adrian Holliday"
+      ],
+      "sources": [
+        {
+          "cite": "Varghese, M., Morgan, B., Johnston, B., & Johnson, K. A. (2005). Theorizing language teacher identity: Three perspectives and beyond. Journal of Language, Identity, and Education, 4(1), 21–44.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15327701jlie0401_2"
+        },
+        {
+          "cite": "Lave, J., & Wenger, E. (1991). Situated learning: Legitimate peripheral participation. Cambridge University Press.",
+          "year": 1991,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9780511815355"
+        },
+        {
+          "cite": "Kanno, Y., & Stuart, C. (2011). Learning to become a second language teacher: Identities-in-practice. The Modern Language Journal, 95(2), 236–252.",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2011.01178.x"
+        },
+        {
+          "cite": "Holliday, A. (2006). Native-speakerism. ELT Journal, 60(4), 385–387.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/elt/ccl030"
+        }
+      ],
+      "prereqs": [
+        "identity-investment"
+      ],
+      "related": [
+        "identity-investment",
+        "native-speakerism",
+        "nnest-movement",
+        "stages-of-teacher-concern",
+        "teacher-professional-development"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "teaching-expertise",
+      "strand": "teaching",
+      "title": "Expertise in language teaching",
+      "tier": "extended",
+      "order": 34,
+      "gist": "Expert teachers differ from novices in what they perceive and how they decide, and years of experience alone do not produce that difference.",
+      "explain": [
+        "Research on expertise in other fields set the pattern. Michelene Chi, Paul Feltovich and Robert Glaser (1981) found that physics experts sorted problems by the principle needed to solve them, while novices sorted them by surface features, such as the objects in the problem. Experts see meaningful patterns where beginners see separate details. David Berliner (2001) reviewed research of this kind on expert teachers.",
+        "Amy Tsui's (2003) case studies of ESL teachers add a finding about teaching in particular. Experts problematize what seem to be routine practices and address them, whereas experienced non-experts simply carry out practiced routines. On this account expertise is a way of working with one's own teaching, and a teacher can have many years in the classroom without it.",
+        "That makes experience and expertise different things. Routines free a teacher's attention, which is why experienced teachers can handle more at once, but the same routines can harden into habits that are never questioned. What keeps them open is something that prompts reflection: a mentor, a journal, peers who observe, or a group of colleagues working on the same problem."
+      ],
+      "example": "A novice and an experienced teacher watch the same pair work. The novice sees two students chatting off task. The expert notices that the instructions were ambiguous, that this pair always drifts after a few minutes, and that the task ran two minutes long. Both saw the same scene; the expert saw causes and a pattern where the novice saw one incident.",
+      "whyItMatters": "Students ask whether they need years in the classroom before they are any good. Expertise research gives a better answer: what matters is what a teacher learns to notice and keeps questioning. SLS 485 lists Tsui's book among its sources on professionalism in second language teaching.",
+      "sayIt": "Experience is time in the classroom. Expertise is what some teachers build from that time by noticing more and questioning their own routines. You can start building it in your first practicum.",
+      "misconceptions": [
+        {
+          "myth": "Expert teachers have a bigger repertoire of techniques.",
+          "reality": "Expertise research points to perception and decision-making: experts read a situation faster and see patterns novices miss. Tsui's experts also kept reopening routines that could have become automatic."
+        },
+        {
+          "myth": "Twenty years in the classroom makes a teacher an expert.",
+          "reality": "Tsui separated experts from experienced non-experts. The non-experts carried out practiced routines; the experts kept treating routine practice as a problem worth re-examining."
+        }
+      ],
+      "inClass": "For a philosophy statement or an interview, turn 'I have taught for two years' into what you have learned to notice: 'I can now tell when instructions have failed before anyone asks.' Then name one thing you still cannot read in a room. That pairing shows the habit expertise research describes.",
+      "terms": [
+        {
+          "term": "problematizing",
+          "def": "Treating a routine practice as a problem worth re-examining instead of repeating it automatically; Tsui found it marked expert teachers."
+        },
+        {
+          "term": "experienced non-expert",
+          "def": "A teacher with many years in the classroom who carries out practiced routines without re-examining them."
+        }
+      ],
+      "people": [
+        "Michelene Chi",
+        "David Berliner",
+        "Amy Tsui"
+      ],
+      "sources": [
+        {
+          "cite": "Chi, M. T. H., Feltovich, P. J., & Glaser, R. (1981). Categorization and representation of physics problems by experts and novices. Cognitive Science, 5(2), 121–152.",
+          "year": 1981,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15516709cog0502_2"
+        },
+        {
+          "cite": "Berliner, D. C. (2001). Learning about and learning from expert teachers. International Journal of Educational Research, 35(5), 463–482.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/S0883-0355(02)00004-6"
+        },
+        {
+          "cite": "Tsui, A. B. M. (2003). Understanding expertise in teaching: Case studies of second language teachers. Cambridge University Press.",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9781139524698"
+        }
+      ],
+      "prereqs": [
+        "reflective-teaching"
+      ],
+      "related": [
+        "reflective-teaching",
+        "skill-acquisition-theory",
+        "stages-of-teacher-concern",
+        "teacher-professional-development"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "teacher-professional-development",
+      "strand": "teaching",
+      "title": "Teacher training and professional development",
+      "aka": [
+        "teacher development",
+        "continuing professional development"
+      ],
+      "tier": "extended",
+      "order": 35,
+      "gist": "Training builds discrete knowledge and skills; development, in Donald Freeman's sense, changes a teacher's awareness and attitudes, and it continues for a whole career.",
+      "explain": [
+        "Donald Freeman (1989) described teaching as made up of knowledge, skills, attitude and awareness, and set out two strategies for helping teachers change. Training is direct intervention on discrete, trainable parts of teaching, such as presenting material, with outcomes that can be checked within a set time. Development works indirectly, through the teacher's own awareness, on complex and individual aspects, such as how a teacher's impatience affects student participation.",
+        "Jack C. Richards and Thomas Farrell's Professional Development for Language Teachers (2005) describes eleven activities teachers use to keep developing: workshops, self-monitoring, teacher support groups, teaching journals, peer observation, teaching portfolios, analysis of critical incidents, case analysis, peer coaching, team teaching and action research. Many need only one or two colleagues and some time.",
+        "Constant Leung (2009) separates sponsored professionalism, the standards an institution certifies, from independent professionalism, a practitioner's own continued and critical examination of their work. A degree delivers the first. The second has no completion date, which is the sense in which development lasts a career. Freeman adds a caution: because development changes awareness first, its effects may not show in practice right away."
+      ],
+      "example": "A new ESL teacher joins a professional association, sits in on a colleague's class once a semester, and meets two other teachers monthly to work on one problem, such as students who go quiet in group work. None of it is required by her employer. She chose each piece to fit what she wanted to understand about her own teaching.",
+      "whyItMatters": "SLS 485 names an understanding of the value of ongoing professional development as one of its outcomes, and both recent SLS 303 syllabi ask students to identify actions for professional development. An advisor can point to concrete first steps, such as a professional association or a conference, while students are still in school.",
+      "sayIt": "Your degree is a starting point. Training teaches you specific skills; development is the ongoing work of noticing and changing your own teaching. Start one habit now, like joining Hawaiʻi TESOL or observing a class each semester.",
+      "misconceptions": [
+        {
+          "myth": "Professional development means the workshops an employer requires.",
+          "reality": "Required training usually serves an employer's goals. Freeman's development works through a teacher's own awareness, and Leung's independent professionalism is a teacher's own continued examination of their work."
+        },
+        {
+          "myth": "Development is for teachers who are struggling.",
+          "reality": "Freeman's development strategy works on aspects every teacher has, such as how attitudes shape students' responses. Leung's independent professionalism has no completion date for anyone."
+        }
+      ],
+      "inClass": "Help a graduating student draft a one-page plan for the two years after graduation: one professional association, one conference or workshop, one skill to build and one person to ask for mentoring. Suggest revisiting it every six months. Standing arrangements, such as a membership or a regular peer-observation date, survive busy terms better than intentions.",
+      "terms": [
+        {
+          "term": "teacher training",
+          "def": "In Freeman's model, direct intervention on discrete, trainable knowledge or skills, with outcomes that can be checked in a set time."
+        },
+        {
+          "term": "teacher development",
+          "def": "In Freeman's model, indirect influence that changes a teacher's awareness and attitudes; its results cannot be scheduled."
+        },
+        {
+          "term": "independent professionalism",
+          "def": "Leung's term for a practitioner's own continued and critical examination of their work, as opposed to standards an institution certifies."
+        }
+      ],
+      "people": [
+        "Donald Freeman",
+        "Jack C. Richards",
+        "Thomas S. C. Farrell",
+        "Constant Leung"
+      ],
+      "sources": [
+        {
+          "cite": "Freeman, D. (1989). Teacher training, development, and decision making: A model of teaching and related strategies for language teacher education. TESOL Quarterly, 23(1).",
+          "year": 1989,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587506"
+        },
+        {
+          "cite": "Richards, J. C., & Farrell, T. S. C. (2005). Professional development for language teachers: Strategies for teacher learning. Cambridge University Press.",
+          "year": 2005,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9780511667237"
+        },
+        {
+          "cite": "Leung, C. (2009). Second language teacher professionalism. In A. Burns & J. C. Richards (Eds.), The Cambridge guide to second language teacher education (pp. 49–58). Cambridge University Press.",
+          "year": 2009,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Hawaiʻi TESOL. (n.d.). Welcome. Hawaiʻi Teachers of English to Speakers of Other Languages.",
+          "kind": "web",
+          "url": "https://hawaiitesol.org/"
+        }
+      ],
+      "prereqs": [
+        "reflective-teaching"
+      ],
+      "related": [
+        "action-research",
+        "reflective-teaching",
+        "teaching-expertise",
+        "language-teacher-identity",
+        "teaching-portfolio"
+      ],
+      "hawaii": "Hawaiʻi TESOL, a local organization for ESL professionals active since 1973 and one of the first state or local affiliates of TESOL International, offers professional development and networking, including an annual conference and workshops.",
+      "manoa": "The SLS 485 capstone lists attending an SLS-related conference or workshop, such as those of Hawaiʻi TESOL, among its options for extra credit.",
+      "confidence": "high"
+    },
+    {
+      "id": "teaching-philosophy-statement",
+      "strand": "teaching",
+      "title": "The teaching philosophy statement",
+      "aka": [
+        "statement of professional philosophy",
+        "philosophy of teaching statement"
+      ],
+      "tier": "extended",
+      "order": 36,
+      "gist": "A teaching philosophy statement is a short, first-person account of how you think learning happens, how you teach as a result, and the examples that show it.",
+      "explain": [
+        "Nancy Van Note Chism's 1998 essay set out the usual parts. How do you think learning happens? What does that mean for how you teach? What are your goals for students? How do you put all this into practice? For some purposes a fifth part describes how you have grown as a teacher and plan to keep growing. Most statements are one or two pages, written in the first person, with the reader in mind.",
+        "Chism called the implementation section the most revealing and memorable part for most readers, because it shows beliefs turning into action: how the teacher runs a class, gives feedback or grades. Deborah Meizlish and Matthew Kaplan (2008) surveyed several hundred search committee chairs across disciplines, and what the chairs valued was evidence of practice: specific examples of what a candidate does in a classroom and why.",
+        "In SLS 303 students draft and revise a philosophy of teaching statement. SLS 485 asks for a statement of professional philosophy, since some graduates work in fields other than teaching, and its syllabus does not allow AI to draft that text, because it has to be in the student's own voice. For a language teacher the statement is a natural place to link coursework to practice."
+      ],
+      "example": "One draft opens, 'I believe all students can learn.' A stronger draft opens, 'I teach for intelligibility, not perfection,' and then shows what that means: pronunciation feedback targets the sounds that block understanding, and speaking tests score whether a listener could follow. Each belief is tied to something the writer actually does.",
+      "whyItMatters": "Employers hiring teachers often ask for this statement, and it is a graded assignment in SLS 303 and SLS 485. Knowing its standard parts, and that readers look for practice behind the beliefs, lets an advisor give useful feedback on a draft in a few minutes.",
+      "sayIt": "Say how you think people learn languages, then show, with real examples from your teaching or tutoring, what you do because of it. Readers remember the examples.",
+      "misconceptions": [
+        {
+          "myth": "A good philosophy statement is a list of admirable beliefs about education.",
+          "reality": "Chism called the implementation section the most revealing part for readers, and the search committee chairs Meizlish and Kaplan surveyed valued evidence of practice: specific examples of what the candidate does and why."
+        }
+      ],
+      "inClass": "For every belief in a draft, ask the student for one concrete example from their teaching, tutoring or own language learning. Then cut any sentence a thousand other applicants could have written. A belief with no example behind it is the first thing to revise.",
+      "terms": [
+        {
+          "term": "implementation section",
+          "def": "The part of a philosophy statement that shows how beliefs about learning become classroom actions; Chism called it the most revealing part for readers."
+        }
+      ],
+      "people": [
+        "Nancy Van Note Chism"
+      ],
+      "sources": [
+        {
+          "cite": "Chism, N. V. N. (1998). Developing a philosophy of teaching statement. Essays on Teaching Excellence: Toward the Best in the Academy, 9(3). Professional and Organizational Development Network in Higher Education.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://digitalcommons.unl.edu/podarchives/191/"
+        },
+        {
+          "cite": "Meizlish, D., & Kaplan, M. (2008). Valuing and evaluating teaching in academic hiring: A multidisciplinary, cross-institutional study. The Journal of Higher Education, 79(5), 489–512.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/00221546.2008.11772114"
+        },
+        {
+          "cite": "National Foreign Language Resource Center. (n.d.). Teacher Portfolio & Preparation Series (TiPPS). University of Hawaiʻi at Mānoa.",
+          "kind": "web",
+          "url": "https://nflrc.hawaii.edu/tipps/"
+        }
+      ],
+      "prereqs": [
+        "reflective-teaching"
+      ],
+      "related": [
+        "teaching-portfolio",
+        "reflective-teaching",
+        "apprenticeship-of-observation",
+        "job-application-genres"
+      ],
+      "manoa": "Mānoa's National Foreign Language Resource Center runs the Teacher Portfolio & Preparation Series (TiPPS), a free self-study online course whose lessons include writing a statement of teaching philosophy and documenting teaching. Both recent SLS 303 syllabi point students to it.",
+      "confidence": "high"
+    },
+    {
+      "id": "teaching-portfolio",
+      "strand": "teaching",
+      "title": "The teaching portfolio and e-portfolio",
+      "aka": [
+        "professional portfolio",
+        "e-portfolio"
+      ],
+      "tier": "extended",
+      "order": 37,
+      "gist": "A professional portfolio is a selected set of a person's work, each piece introduced by a short rationale, that together makes the case for what they can do.",
+      "explain": [
+        "Kenneth Zeichner and Susan Wray (2001) noted that teaching portfolios had become commonplace in the United States: in teacher education programs, in initial teaching licenses, in recertification and in National Board certification. Richards and Farrell (2005) count the teaching portfolio among the core activities of a language teacher's professional development. A portfolio can show real lesson plans, materials and the teacher's own commentary on them.",
+        "It helps to separate a working portfolio, a private store of drafts and evidence, from a showcase portfolio, a public selection made for a particular reader such as an employer or a graduate program. What turns a collection into a showcase is selection plus a short rationale for each item: what it is, why it is there, and what it shows about the author.",
+        "The SLS 485 capstone builds a public e-portfolio with a professional CV, a statement of professional philosophy, teaching materials or other professional work, and academic work from other courses. Each item gets a brief reflective introduction saying what it is, what it represents about the student as a professional and, where relevant, which program learning outcome it illustrates."
+      ],
+      "example": "A reading lesson plan in an e-portfolio is introduced in four sentences: 'I built this for a mixed-level community class. The jigsaw was a compromise: I wanted extensive reading but had one shared text, so I split the load. It shows how I adapt a principle to the materials I have. With more time I would level the questions.' The plan alone is a document; with the rationale it is evidence of judgment.",
+      "whyItMatters": "The e-portfolio is the centerpiece of the SLS 485 capstone, and graduates can send it to employers or graduate programs as a single link. An advisor who knows that each item needs a rationale can steer a student away from uploading everything and toward a few well-explained pieces.",
+      "sayIt": "Your portfolio isn't a folder of everything you did. Pick a few pieces, and for each one write two or three sentences on what it is and what it shows you can do. That explanation is what a reader remembers.",
+      "misconceptions": [
+        {
+          "myth": "A portfolio is a place to put everything you have done.",
+          "reality": "Selection and reflection make a portfolio. A few items, each with a short rationale tied to what it shows, read as judgment; a large unexplained collection reads as an inventory."
+        },
+        {
+          "myth": "Strong work speaks for itself.",
+          "reality": "Readers skim a document and move on. The rationale is where the professional thinking becomes visible, and saying what you would change now shows the reflection a portfolio is meant to demonstrate."
+        }
+      ],
+      "inClass": "For each item a student wants to include, ask three questions: What is this? What does it show you can do? Which program outcome does it illustrate? If they cannot answer, leave it out. Because the site is public, get permission for any student work or faces, remove names, and open every link while logged out.",
+      "terms": [
+        {
+          "term": "showcase portfolio",
+          "def": "A public selection of work, chosen and explained for a particular reader such as an employer or a graduate program."
+        },
+        {
+          "term": "working portfolio",
+          "def": "A private, growing store of drafts and evidence from which showcase items are later chosen."
+        },
+        {
+          "term": "artifact rationale",
+          "def": "A short introduction to a portfolio item saying what it is, why it is included and what it shows about the author."
+        }
+      ],
+      "people": [
+        "Kenneth Zeichner",
+        "Jack C. Richards",
+        "Thomas S. C. Farrell"
+      ],
+      "sources": [
+        {
+          "cite": "Zeichner, K., & Wray, S. (2001). The teaching portfolio in US teacher education programs: What we know and what we need to know. Teaching and Teacher Education, 17(5), 613–621.",
+          "year": 2001,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/S0742-051X(01)00017-8"
+        },
+        {
+          "cite": "Richards, J. C., & Farrell, T. S. C. (2005). Professional development for language teachers: Strategies for teacher learning. Cambridge University Press.",
+          "year": 2005,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9780511667237"
+        }
+      ],
+      "prereqs": [
+        "teaching-philosophy-statement"
+      ],
+      "related": [
+        "alternative-assessment",
+        "teaching-philosophy-statement",
+        "student-learning-outcomes-assessment",
+        "job-application-genres",
+        "teacher-professional-development"
+      ],
+      "manoa": "In the SLS 485 capstone, each student's e-portfolio is presented in class and at an Open House for the Department of Second Language Studies and other interested members of the university community.",
+      "confidence": "high"
+    },
+    {
+      "id": "job-application-genres",
+      "strand": "teaching",
+      "title": "Job application genres: CV, cover letter, interview",
+      "aka": [
+        "job search genres",
+        "tailoring application materials"
+      ],
+      "tier": "extended",
+      "order": 38,
+      "gist": "A CV, a cover letter and an interview are genres with their own conventions, and each works best when tailored to show one reader the match with one position.",
+      "explain": [
+        "Genre analysis studies the texts a community uses for recurring purposes. John Swales (1990) described academic genres as sequences of moves, each doing one job. Vijay Bhatia's Analysing Genre (1993) extended the approach to professional settings and described the job application letter as a promotional genre with seven moves: establish credentials, introduce the candidature, offer incentives, enclose documents, use pressure tactics, solicit a response, and end politely.",
+        "The pressure move comes from sales letters and is rare in applications. The center of the letter is the match between what the employer needs and what the writer offers. That is also the logic of tailoring: a general CV is the complete record, and a tailored one reorders, reweights and rewords the same true facts so a reader sees the match without having to construct it. Tailoring is selection and framing, never invention.",
+        "Interviews have their own research. Frank Schmidt and John Hunter's 1998 review of 85 years of studies found that structured interviews, in which every candidate answers the same job-related questions, predict later job performance better than unstructured conversation. That rewards preparing short, specific accounts of what you did and what happened."
+      ],
+      "example": "For a community college ESL position, a graduate moves her developmental writing tutoring to the top of her CV and shortens her research assistantship. For a research coordinator position, the two swap places. Nothing is invented, but each reader sees the match with their own posting. In SLS 485 she annotates each change, explaining how it differs from her general CV and why.",
+      "whyItMatters": "SLS 485 has students tailor and annotate a CV and cover letter for a real posting and do a practice interview. These are general professional skills and promise no particular outcome. An advisor can explain the genre logic and send students to the Mānoa Career Center for individual help.",
+      "sayIt": "Read the job ad like a checklist and make sure your CV and letter answer each item with evidence. Same true facts, different order for each job. And practice telling two or three short stories about things you actually did.",
+      "misconceptions": [
+        {
+          "myth": "One well-written CV and letter will work for every application.",
+          "reality": "Readers screen for fit with their own posting. SLS 485 separates a general professional CV for the portfolio from a CV and cover letter tailored, and annotated, for one specific opening."
+        },
+        {
+          "myth": "Tailoring means adding keywords from the job ad.",
+          "reality": "Keywords are the floor. Tailoring changes what is emphasized, in what order, and which examples are told at length, using only facts that are true and defensible in an interview."
+        }
+      ],
+      "inClass": "Have a student mark every requirement in a posting, then check that each is answered in the top half of the CV and that the letter covers what the CV cannot show, usually fit and judgment. For the interview, prepare three short stories, each with a situation, a task, an action and a result, and say them aloud.",
+      "terms": [
+        {
+          "term": "move",
+          "def": "In genre analysis, a stretch of text that does one communicative job, such as establishing credentials in an application letter."
+        },
+        {
+          "term": "structured interview",
+          "def": "An interview in which every candidate is asked the same job-related questions, usually scored against the same criteria."
+        }
+      ],
+      "people": [
+        "John Swales",
+        "Vijay Bhatia",
+        "Frank Schmidt"
+      ],
+      "sources": [
+        {
+          "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.",
+          "year": 1990,
+          "kind": "book"
+        },
+        {
+          "cite": "Bhatia, V. K. (1993). Analysing genre: Language use in professional settings. Longman.",
+          "year": 1993,
+          "kind": "book"
+        },
+        {
+          "cite": "Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. Psychological Bulletin, 124(2), 262–274.",
+          "year": 1998,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0033-2909.124.2.262"
+        },
+        {
+          "cite": "Mānoa Career Center. (n.d.). Mānoa Career Center. University of Hawaiʻi at Mānoa.",
+          "kind": "web",
+          "url": "https://manoa.hawaii.edu/careercenter/"
+        },
+        {
+          "cite": "National Foreign Language Resource Center. (n.d.). Teacher Portfolio & Preparation Series (TiPPS). University of Hawaiʻi at Mānoa.",
+          "kind": "web",
+          "url": "https://nflrc.hawaii.edu/tipps/"
+        }
+      ],
+      "prereqs": [
+        "teaching-portfolio",
+        "genre-and-register"
+      ],
+      "related": [
+        "genre-and-register",
+        "teaching-writing-approaches",
+        "teaching-portfolio",
+        "teaching-philosophy-statement"
+      ],
+      "manoa": "The Mānoa Career Center helps UH Mānoa students and recent graduates prepare for a job search or graduate school. The National Foreign Language Resource Center's free TiPPS lessons cover job searches, tailoring a CV, cover letters and interviews for future language educators.",
       "confidence": "high"
     }
   ],
@@ -4006,6 +4757,678 @@
         "banking"
       ],
       "why": "In the banking model the teacher makes deposits and students store them. Freire's alternative, problem-posing, makes learners active investigators of their own situation."
+    },
+    {
+      "id": "apprenticeship-of-observation--1",
+      "concept": "apprenticeship-of-observation",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A sophomore says she doesn't need a teaching methods course because she has sat in language classes since middle school. How would Lortie's idea help you answer her?",
+      "answer": "Those years were an apprenticeship of observation. She watched teaching from a student's seat, so she saw the performance but not the planning or the reasons behind it. Her experience is real, but it left untested beliefs about teaching, and the course helps her examine and extend them.",
+      "points": [
+        "Years as a student are an apprenticeship of observation",
+        "A student sees the performance, not the planning and reasons",
+        "Those beliefs are strong and mostly unexamined",
+        "Coursework makes them explicit so they can be tested"
+      ]
+    },
+    {
+      "id": "apprenticeship-of-observation--2",
+      "concept": "apprenticeship-of-observation",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In her first practice lesson, a trainee runs the vocabulary drill her own high school teacher used, though her methods course argued against it. Asked why, she says it is just how language classes go. What best explains her choice?",
+      "choices": [
+        "Beliefs absorbed as a student shaped her lesson more than the course did",
+        "She has reached the stage where concern for pupils' learning comes first",
+        "She is applying the postmethod principle of fitting teaching to context",
+        "She is showing an expert's habit of reopening her own settled routines"
+      ],
+      "answer": 0,
+      "why": "Her reason, that this is simply what a language class is, points to the apprenticeship of observation. She is not reasoning about her context or questioning a routine, and nothing in her answer is about what her students learn."
+    },
+    {
+      "id": "apprenticeship-of-observation--3",
+      "concept": "apprenticeship-of-observation",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Because new teachers have spent years in classrooms only as students, they start teacher education with few beliefs about teaching.",
+      "answer": false,
+      "why": "The opposite. Lortie's point is that years as a student leave strong beliefs about what teaching is. They are a student's-eye view and need examining, but they are far from empty."
+    },
+    {
+      "id": "apprenticeship-of-observation--4",
+      "concept": "apprenticeship-of-observation",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Dan Lortie called the years future teachers spend watching teachers from a student's desk the apprenticeship of ___.",
+      "answers": [
+        "observation"
+      ],
+      "why": "It is an apprenticeship because it teaches a model of the job, and it is observation because the learner sees only what is visible from the desk: the performance, not the planning or the reasons."
+    },
+    {
+      "id": "apprenticeship-of-observation--5",
+      "concept": "apprenticeship-of-observation",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Simon Borg's review of language teacher cognition treats teachers' own experience as language learners as one of its main themes.",
+      "answer": true,
+      "why": "Borg organized the research around three themes: prior language learning experience, teacher education and classroom practice. The myth this corrects is that teachers' beliefs come only from their training."
+    },
+    {
+      "id": "reflective-teaching--1",
+      "concept": "reflective-teaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A practicum student says her journal is 'just writing down what happened each day.' What would Wallace's reflective model add?",
+      "answer": "It would connect each experience to received knowledge from the course and go past description: an explanation of why something happened, checked against what she has read, and a decision about what to try next. The next lesson then tests that decision, so practice and reflection form a cycle.",
+      "points": [
+        "Description alone is not reflection",
+        "Link experience to received knowledge from coursework",
+        "Give an explanation and a next step",
+        "Practice and reflection repeat as a cycle"
+      ]
+    },
+    {
+      "id": "reflective-teaching--2",
+      "concept": "reflective-teaching",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each model of professional education, as Wallace described them, to how a trainee learns.",
+      "pairs": [
+        [
+          "Craft model",
+          "By imitating an experienced practitioner and following their advice"
+        ],
+        [
+          "Applied science model",
+          "By learning research findings and then applying them"
+        ],
+        [
+          "Reflective model",
+          "By reflecting on practice in light of received knowledge, in a cycle"
+        ]
+      ],
+      "why": "The craft model passes on an expert's habits, the applied science model treats teaching as applying research, and the reflective model joins received and experiential knowledge through a cycle of practice and reflection."
+    },
+    {
+      "id": "reflective-teaching--3",
+      "concept": "reflective-teaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A program trains new tutors by having them shadow a veteran tutor for a month and copy her routines, with no readings and no discussion of why the routines work. Which of Wallace's models does it follow?",
+      "choices": [
+        "The applied science model, since it rests on expert knowledge",
+        "The craft model, since trainees imitate an experienced practitioner",
+        "The reflective model, since trainees watch real sessions closely",
+        "Action research, since the tutors observe a real setting in depth"
+      ],
+      "answer": 1,
+      "why": "Learning by watching and copying an expert is the craft model. Nothing is drawn from research, so it is not applied science, and with no reflection on why the routines work it is not the reflective model. Watching is not action research, which needs a planned change and evidence."
+    },
+    {
+      "id": "reflective-teaching--4",
+      "concept": "reflective-teaching",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Wallace's reflective model, a trainee's own teaching experience counts as a source of professional knowledge alongside research and theory.",
+      "answer": true,
+      "why": "Wallace called these experiential and received knowledge and argued teacher education needs both. The myth it corrects is that professional knowledge comes only from research handed down to teachers, which is the applied science model."
+    },
+    {
+      "id": "reflective-teaching--5",
+      "concept": "reflective-teaching",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A journal entry that records how a lesson felt, and stops there, is a good example of reflective teaching.",
+      "answer": false,
+      "why": "Feelings are useful data, but reflection adds an explanation, ideally checked against course readings, and a decision about what to try next. Without those steps the entry records a mood and teaches little."
+    },
+    {
+      "id": "microteaching--1",
+      "concept": "microteaching",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student dreads microteaching because 'twelve classmates pretending to be beginners isn't real teaching.' How would you explain what it is for?",
+      "answer": "The scaled-down setting is deliberate. With a short lesson, a few peers and one skill in focus, a beginner can attend to that skill, get feedback or watch a recording, and teach again with one change. It rehearses specific skills; the practicum and real classes come later.",
+      "points": [
+        "The lesson is shrunk on purpose",
+        "One skill is the focus",
+        "Review and reteaching are where the learning happens",
+        "It prepares for real classrooms and does not replace them"
+      ]
+    },
+    {
+      "id": "microteaching--2",
+      "concept": "microteaching",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the steps of the original microteaching cycle in order, from first to last.",
+      "sequence": [
+        "Teach a short lesson with one focus skill",
+        "Review it with a recording and feedback",
+        "Teach the lesson again with one change"
+      ],
+      "why": "The Stanford cycle was teach, review, reteach. The second teaching is where the change is tried and checked, which is why skipping it loses much of the value."
+    },
+    {
+      "id": "microteaching--3",
+      "concept": "microteaching",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "After her microteaching, a trainee spends the whole review discussing her voice and clothes on the recording and writes nothing about her questions, which were the session's focus. What advice best fits how microteaching is meant to work?",
+      "choices": [
+        "Rewatch it with the rubric and name one change for the next round",
+        "Skip the recording, since watching yourself mainly causes anxiety",
+        "Switch the focus skill each time so every area gets some practice",
+        "Wait for the practicum, since peers cannot show any real problems"
+      ],
+      "answer": 0,
+      "why": "The cycle depends on reviewing one focus skill and teaching again with a change. Attention to looks and voice is common on a first viewing, which is why a second viewing helps. Dropping the recording or the focus removes what makes microteaching work."
+    },
+    {
+      "id": "microteaching--4",
+      "concept": "microteaching",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The designers of microteaching cautioned against treating it as a complete answer to training teachers.",
+      "answer": true,
+      "why": "Allen and Ryan wrote their book partly to caution those who saw microteaching as the final answer. The myth is that a polished microteaching performance shows someone is ready for any classroom; peers are not real learners."
+    },
+    {
+      "id": "microteaching--5",
+      "concept": "microteaching",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "The original microteaching model trained one teaching ___ at a time, such as questioning or explaining.",
+      "answers": [
+        "skill",
+        "component skill",
+        "teaching skill"
+      ],
+      "why": "Allen and Ryan built on a component-skills approach: teaching broken into separate skills, each practiced in a short lesson. Language teacher education later used the same format mainly as material for reflection."
+    },
+    {
+      "id": "stages-of-teacher-concern--1",
+      "concept": "stages-of-teacher-concern",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "After her first practicum week, a student says she spent every lesson worrying whether the class respected her, and thinks this means she should not teach. What does Fuller's research suggest you tell her?",
+      "answer": "Concerns about one's own adequacy, control and being liked were what Fuller's student teachers mentioned most, so they are a common starting point. Concern for the teaching task and for pupils' learning tends to grow with experience, though not on a fixed timetable.",
+      "points": [
+        "Self-concerns are the most common for beginners",
+        "They are not a sign of being unsuited",
+        "Task and pupil concerns tend to grow later",
+        "It is a tendency, not a schedule"
+      ]
+    },
+    {
+      "id": "stages-of-teacher-concern--2",
+      "concept": "stages-of-teacher-concern",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Three teachers name their biggest worry. Ana: 'Will my supervisor think I'm any good?' Ben: 'I never get through my lesson plan on time.' Kai: 'Are my quieter students actually learning anything?' Which order matches concerns about self, task and impact on pupils?",
+      "choices": [
+        "Ben, Ana, Kai",
+        "Ana, Ben, Kai",
+        "Ana, Kai, Ben",
+        "Kai, Ben, Ana"
+      ],
+      "answer": 1,
+      "why": "Ana worries about being judged (self), Ben about managing the teaching itself (task), and Kai about whether pupils benefit (impact). Fuller's later study found these three kinds of concern, with beginners leaning toward the first."
+    },
+    {
+      "id": "stages-of-teacher-concern--3",
+      "concept": "stages-of-teacher-concern",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Fuller's later research confirmed a simple two-stage model in which every teacher moves from self-concerns to pupil concerns with experience.",
+      "answer": false,
+      "why": "The 1974 study found the two-stage model no longer adequate. It needed a task dimension, and in its four groups only male inservice teachers' concerns shifted with experience. The stages describe a tendency, not a fixed path."
+    },
+    {
+      "id": "stages-of-teacher-concern--4",
+      "concept": "stages-of-teacher-concern",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each worry to the kind of concern it shows.",
+      "pairs": [
+        [
+          "'Can I keep this class under control?'",
+          "Self"
+        ],
+        [
+          "'How do I fit this activity into fifty minutes?'",
+          "Task"
+        ],
+        [
+          "'Are my students learning what they need?'",
+          "Impact on pupils"
+        ]
+      ],
+      "why": "Control and being liked are concerns about oneself, timing and materials concern the teaching task, and whether pupils learn what they need concerns the benefit to them."
+    },
+    {
+      "id": "stages-of-teacher-concern--5",
+      "concept": "stages-of-teacher-concern",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Fuller and her colleagues argued that teacher education may answer questions trainees are not yet asking.",
+      "answer": true,
+      "why": "Beginners focused on their own adequacy may not be ready for topics like evaluating student progress. The myth this corrects is that the best order for teacher education is simply the logical order of the subject."
+    },
+    {
+      "id": "language-teacher-identity--1",
+      "concept": "language-teacher-identity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student in SLS 475 says she doesn't feel like a 'real teacher' yet and worries something is wrong. Using identity research, how would you respond?",
+      "answer": "Teacher identity is built gradually, by taking part in teaching and being recognized as a teacher by students and colleagues. The novice teachers Kanno and Stuart followed for a year came to see themselves as teachers only through teaching itself. Taking on small, real tasks in her placement is how it grows.",
+      "points": [
+        "Identity is built over time, not granted",
+        "It grows through doing the work",
+        "Recognition by students and colleagues matters",
+        "Small, real tasks are the way in"
+      ]
+    },
+    {
+      "id": "language-teacher-identity--2",
+      "concept": "language-teacher-identity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A new volunteer at a community literacy program starts by sorting books and greeting learners, then co-leads a reading circle, and a year later trains new volunteers. Which idea best describes this path?",
+      "choices": [
+        "Legitimate peripheral participation in a community of practice",
+        "The craft model, in which a trainee simply imitates one master",
+        "Fossilization, in which progress stops at a stable plateau",
+        "Native-speakerism, in which one kind of speaker is the model"
+      ],
+      "answer": 0,
+      "why": "She moves from small, real tasks at the edge of the program toward its center as skill and recognition grow, which is Lave and Wenger's legitimate peripheral participation. She is not copying one expert, and her growth has not stalled."
+    },
+    {
+      "id": "language-teacher-identity--3",
+      "concept": "language-teacher-identity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In current research, language teacher identity is a fixed trait that a person brings to teaching.",
+      "answer": false,
+      "why": "Varghese and colleagues treat identity as formed and re-formed through teaching, relationships, and the status of the language and the teacher. It changes over a career, which is why programs ask students to articulate it."
+    },
+    {
+      "id": "language-teacher-identity--4",
+      "concept": "language-teacher-identity",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Lave and Wenger called a group that shares a practice, and that newcomers join by taking part in its work, a community of ___.",
+      "answers": [
+        "practice"
+      ],
+      "why": "In a community of practice, learning is joining: newcomers start with small, real tasks and move toward full membership as skill and recognition grow."
+    },
+    {
+      "id": "language-teacher-identity--5",
+      "concept": "language-teacher-identity",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "A student teacher's identity in a placement depends partly on the role the mentor and the learners give them.",
+      "answer": true,
+      "why": "Identity is negotiated with other people. A student teacher cast as helper or visitor earns a teacher's role through what they do. The myth is that teacher identity is purely a private matter of how one feels."
+    },
+    {
+      "id": "teaching-expertise--1",
+      "concept": "teaching-expertise",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student asks, 'Do I need ten years of teaching before I'm any good?' Using expertise research, what would you say?",
+      "answer": "Years alone do not make an expert. Experts differ in what they perceive and how they decide, and Tsui's experts kept re-examining routines that experienced non-experts simply repeated. Expertise grows from reflected-on experience, so it can start in a first practicum.",
+      "points": [
+        "Experience and expertise are different",
+        "Experts see patterns and causes novices miss",
+        "Experts keep problematizing routines",
+        "Reflection turns experience into expertise"
+      ]
+    },
+    {
+      "id": "teaching-expertise--2",
+      "concept": "teaching-expertise",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two teachers have each taught for fifteen years. One still uses the lesson sequence she built in her second year. The other rewrote her feedback routine last term after noticing students ignored her comments. On Tsui's account, what separates them?",
+      "choices": [
+        "Their years of experience, which differ more than they seem to",
+        "The second keeps problematizing routines the first repeats",
+        "The first has more techniques, so she has less need to change",
+        "The second has simply reached a later stage of career concerns"
+      ],
+      "answer": 1,
+      "why": "Their years are the same. Tsui found that experts problematize routine practices and address them, while experienced non-experts carry out practiced routines. A bigger repertoire is not the difference, and stages of concern describe beginners' attention, not expertise."
+    },
+    {
+      "id": "teaching-expertise--3",
+      "concept": "teaching-expertise",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Expertise research finds that a teacher with more years in the classroom is, as a rule, the more expert teacher.",
+      "answer": false,
+      "why": "Tsui's case studies separated experts from experienced non-experts. Time gives the chance to build expertise; reflecting on practice and re-examining routines are what turn it into expertise."
+    },
+    {
+      "id": "teaching-expertise--4",
+      "concept": "teaching-expertise",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "In Chi, Feltovich and Glaser's study, how did physics novices sort problems differently from experts?",
+      "choices": [
+        "By surface features, such as the objects shown in each problem",
+        "By difficulty, starting with the problems they found easiest",
+        "By the formulas they had practiced most recently in class",
+        "By length, grouping the short problems apart from long ones"
+      ],
+      "answer": 0,
+      "why": "Novices grouped problems by what they looked like, while experts grouped them by the principle needed to solve them. It is the classic case of experts seeing deep structure where novices see surface detail."
+    },
+    {
+      "id": "teaching-expertise--5",
+      "concept": "teaching-expertise",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "The routines that free an experienced teacher's attention can also keep that teacher from improving.",
+      "answer": true,
+      "why": "Automatic routines leave attention for the unexpected, which helps. A routine that is never re-examined can also freeze practice, which is the difference Tsui found between experts and experienced non-experts. The myth is that automatic means expert."
+    },
+    {
+      "id": "teacher-professional-development--1",
+      "concept": "teacher-professional-development",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A new teacher says, 'I did all my training in my degree, so I'm done.' Using Freeman's distinction, what is she missing?",
+      "answer": "Her degree trained discrete knowledge and skills. Development, in Freeman's sense, works through her own awareness on complex, individual parts of her teaching, such as how her attitudes affect students, and it continues for a career. Leung calls this independent professionalism: her own ongoing examination of her work.",
+      "points": [
+        "Training targets discrete knowledge and skills",
+        "Development works through awareness and attitude",
+        "Development has no completion date",
+        "Independent professionalism is self-directed"
+      ]
+    },
+    {
+      "id": "teacher-professional-development--2",
+      "concept": "teacher-professional-development",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each activity to its name in Richards and Farrell's list of professional development activities.",
+      "pairs": [
+        [
+          "Two colleagues take turns watching each other's classes",
+          "Peer observation"
+        ],
+        [
+          "A teacher records and reviews her own lessons",
+          "Self-monitoring"
+        ],
+        [
+          "A teacher writes up one surprising event and what it revealed",
+          "Analyzing critical incidents"
+        ],
+        [
+          "Two teachers plan and teach one class together",
+          "Team teaching"
+        ]
+      ],
+      "why": "These are four of the eleven activities Richards and Farrell describe. Peer observation needs a colleague watching, self-monitoring is a teacher reviewing her own teaching, critical incidents center on one revealing event, and team teaching shares a class."
+    },
+    {
+      "id": "teacher-professional-development--3",
+      "concept": "teacher-professional-development",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school gives every teacher a one-day workshop on new attendance software, with a checklist to show each teacher can use it. Which of Freeman's strategies is this?",
+      "choices": [
+        "Development, since it changes how teachers think about their work",
+        "Training, since it targets a discrete skill with checkable outcomes",
+        "Independent professionalism, since teachers attend it in person",
+        "Action research, since teachers try a change and gather evidence"
+      ],
+      "answer": 1,
+      "why": "A discrete, trainable skill with outcomes checked in a set time is training. Development works indirectly, through awareness, on complex aspects of teaching. A required workshop is the employer's choice, so it is not independent professionalism."
+    },
+    {
+      "id": "teacher-professional-development--4",
+      "concept": "teacher-professional-development",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Professional development is mainly for teachers who are struggling.",
+      "answer": false,
+      "why": "Freeman's development works on aspects every teacher has, such as attitudes and awareness, and Leung's independent professionalism is career-long for everyone. Treating it as a remedy means waiting until an employer requires it."
+    },
+    {
+      "id": "teacher-professional-development--5",
+      "concept": "teacher-professional-development",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Freeman's model, the results of development may not show in a teacher's practice right away.",
+      "answer": true,
+      "why": "Freeman argued that development changes awareness, so its effects cannot be scheduled, and measuring them like training outcomes can wrongly suggest nothing changed. The myth is that if practice has not changed yet, no development happened."
+    },
+    {
+      "id": "teaching-philosophy-statement--1",
+      "concept": "teaching-philosophy-statement",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student's draft philosophy statement is six sentences of beliefs, such as 'I believe in a student-centered classroom.' Drawing on Chism, what feedback would you give?",
+      "answer": "Add the missing parts: how she thinks learning happens, her goals for students, and above all how she puts her beliefs into practice, with specific examples. Chism called that implementation section the most revealing part for readers, and a belief with no example could have been written by anyone.",
+      "points": [
+        "Say how learning happens",
+        "Name goals for students",
+        "Show implementation with specific examples",
+        "Cut generic sentences"
+      ]
+    },
+    {
+      "id": "teaching-philosophy-statement--2",
+      "concept": "teaching-philosophy-statement",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each sentence from a draft to the part of the statement it belongs in, following Chism.",
+      "pairs": [
+        [
+          "'Learners acquire a language by using it for real purposes.'",
+          "How learning happens"
+        ],
+        [
+          "'Students should leave able to handle an interview in English.'",
+          "Goals for students"
+        ],
+        [
+          "'Every Friday, pairs plan and record a two-minute podcast.'",
+          "Implementation"
+        ],
+        [
+          "'Next year I want to learn more about assessing speaking.'",
+          "Personal growth plan"
+        ]
+      ],
+      "why": "A belief about how learning happens leads to goals and then to actions. The podcast sentence is implementation, the part Chism said readers find most revealing, and the growth plan looks ahead."
+    },
+    {
+      "id": "teaching-philosophy-statement--3",
+      "concept": "teaching-philosophy-statement",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two applicants for an ESL position send philosophy statements. Statement A lists six beliefs about student-centered learning. Statement B states two beliefs and describes a weekly task and how she gives feedback on it. Based on the survey of search committee chairs, which is likely to read as stronger?",
+      "choices": [
+        "A, since covering more beliefs shows a broader philosophy",
+        "B, since it gives evidence of what she does in class and why",
+        "A, since committees mainly screen for current terminology",
+        "B, since readers always prefer the shorter of two statements"
+      ],
+      "answer": 1,
+      "why": "The chairs Meizlish and Kaplan surveyed valued evidence of practice: specific examples of what a candidate does and why. Breadth of belief and fashionable terms do not substitute, and B is stronger because of its examples; its length is beside the point."
+    },
+    {
+      "id": "teaching-philosophy-statement--4",
+      "concept": "teaching-philosophy-statement",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most teaching philosophy statements are one or two pages long and written in the first person.",
+      "answer": true,
+      "why": "Chism describes them as brief, usually one or two pages, first person, reflective and personal. The myth this corrects is that a long, formal essay looks more serious; readers want a clear line from belief to action."
+    },
+    {
+      "id": "teaching-philosophy-statement--5",
+      "concept": "teaching-philosophy-statement",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Chism called the section that shows how beliefs become classroom actions the ___ section, the most revealing part for most readers.",
+      "answers": [
+        "implementation"
+      ],
+      "why": "Implementation is where the reader sees what the teacher actually does. It turns a list of beliefs into evidence, which is why readers remember it."
+    },
+    {
+      "id": "teaching-portfolio--1",
+      "concept": "teaching-portfolio",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student shows you an e-portfolio with forty uploaded files and no explanations. What would you suggest, and why?",
+      "answer": "Cut to a few strong items and give each a short rationale: what it is, what it shows she can do, and which program outcome it illustrates. Selection and explanation are what make a portfolio evidence; unexplained files leave the reader to do the work, and most readers will not.",
+      "points": [
+        "Select fewer items",
+        "Add a rationale to each one",
+        "Tie each item to what it shows and to an outcome",
+        "Readers will not reconstruct the reasoning themselves"
+      ]
+    },
+    {
+      "id": "teaching-portfolio--2",
+      "concept": "teaching-portfolio",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "alternative-assessment"
+      ],
+      "prompt": "A writing teacher has students collect drafts all term and choose three, with a reflection, to count toward their grade. A graduating major builds a public website of her own lesson plans and papers for job applications. Which pair of terms fits these two collections?",
+      "choices": [
+        "An assessment portfolio, then a professional showcase portfolio",
+        "A showcase portfolio, then a working portfolio of drafts",
+        "A working portfolio, then an assessment portfolio for a course",
+        "Two professional portfolios, since both include reflection"
+      ],
+      "answer": 0,
+      "why": "The first gathers learners' work to assess their learning, the portfolio of alternative assessment. The second is a professional showcase: a public selection, with rationales, made for employers. Reflection appears in both, so it does not tell them apart; purpose and reader do."
+    },
+    {
+      "id": "teaching-portfolio--3",
+      "concept": "teaching-portfolio",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In a professional portfolio, strong work speaks for itself, so short explanations of each item are optional.",
+      "answer": false,
+      "why": "A lesson plan alone is a document; with a short rationale explaining the decisions behind it, it becomes evidence of professional judgment. SLS 485 asks for a reflective introduction to every item for this reason."
+    },
+    {
+      "id": "teaching-portfolio--4",
+      "concept": "teaching-portfolio",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "A private, growing store of drafts and evidence, from which public items are later chosen, is called a ___ portfolio.",
+      "answers": [
+        "working"
+      ],
+      "why": "The working portfolio is the archive; the showcase portfolio is the selection made for a particular reader. Keeping both means there is always material to draw on and the raw archive never gets sent."
+    },
+    {
+      "id": "teaching-portfolio--5",
+      "concept": "teaching-portfolio",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Saying in a portfolio item's rationale what you would change now can make the item stronger.",
+      "answer": true,
+      "why": "Naming a limitation shows the reflective capacity a portfolio is meant to demonstrate. The myth is that a portfolio must present only flawless work; a reader learns more from a candidate who can judge her own work."
+    },
+    {
+      "id": "job-application-genres--1",
+      "concept": "job-application-genres",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A senior plans to send the same CV and cover letter to forty schools in Japan and Hawaiʻi. What would you advise, and why?",
+      "answer": "Tailor each one. Readers screen for fit with their own posting, so she should reorder and reweight the same true facts to show the match, and use the letter for what the CV cannot show. She should keep a complete general CV as the source and never invent anything.",
+      "points": [
+        "Readers look for fit with their own posting",
+        "Reorder and reweight; never invent",
+        "The letter shows fit and judgment",
+        "Keep a general CV as the master record"
+      ]
+    },
+    {
+      "id": "job-application-genres--2",
+      "concept": "job-application-genres",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A cover letter says: 'I have another offer, so I would need your decision this week.' In Bhatia's account of the application letter, which move is this?",
+      "choices": [
+        "Establishing credentials",
+        "Using pressure tactics",
+        "Offering incentives",
+        "Enclosing documents"
+      ],
+      "answer": 1,
+      "why": "Pushing for a quick decision is a pressure tactic, a move borrowed from sales letters and rare in applications. Credentials and incentives describe what the writer offers, and enclosing documents points the reader to the CV."
+    },
+    {
+      "id": "job-application-genres--3",
+      "concept": "job-application-genres",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Schmidt and Hunter's review, structured interviews predicted job performance better than unstructured conversation.",
+      "answer": true,
+      "why": "Their 1998 review of 85 years of studies reported this. The myth is that an interview is a chat where personality wins; structured questions ask every candidate for the same job-related evidence, so prepared examples pay off."
+    },
+    {
+      "id": "job-application-genres--4",
+      "concept": "job-application-genres",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Tailoring a CV mainly means adding the job ad's keywords to a general CV.",
+      "answer": false,
+      "why": "Keywords are the floor. Tailoring reorders and reweights the same true facts and chooses which examples to tell at length, so the reader sees the match. It is selection and framing, never invention."
+    },
+    {
+      "id": "job-application-genres--5",
+      "concept": "job-application-genres",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each part of a job application to its main job.",
+      "pairs": [
+        [
+          "General professional CV",
+          "The complete record, kept up to date and aimed at no one reader"
+        ],
+        [
+          "Tailored CV",
+          "The same facts reordered to show the match with one posting"
+        ],
+        [
+          "Cover letter",
+          "Shows the fit and judgment that a CV cannot show"
+        ],
+        [
+          "Structured interview",
+          "The same job-related questions put to every candidate"
+        ]
+      ],
+      "why": "The general CV is the archive, the tailored CV is an argument for one job, the letter covers fit and understanding of the employer, and a structured interview asks every candidate the same questions."
     }
   ]
 }

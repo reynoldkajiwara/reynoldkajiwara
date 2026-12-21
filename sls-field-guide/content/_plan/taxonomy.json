@@ -4146,6 +4146,174 @@
     "call-history-phases",
     "language-revitalization-approaches"
    ]
+  },
+  {
+   "id": "apprenticeship-of-observation",
+   "strand": "teaching",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "The apprenticeship of observation",
+   "gist": "Before any training, new teachers have spent thousands of hours watching teachers from a student's desk, and the beliefs formed there shape how they teach unless they examine them.",
+   "people": [
+    "Dan Lortie",
+    "Simon Borg",
+    "Kenneth Zeichner"
+   ],
+   "prereqs": [
+    "postmethod-condition"
+   ]
+  },
+  {
+   "id": "reflective-teaching",
+   "strand": "teaching",
+   "order": 30,
+   "part": 5,
+   "tier": "extended",
+   "title": "Reflective teaching and the reflective model",
+   "gist": "Reflective teaching treats a teacher's own experience, examined in light of research and theory, as a source of professional knowledge, built up in a cycle of practice and reflection.",
+   "people": [
+    "Michael Wallace",
+    "Donald Schön"
+   ],
+   "prereqs": [
+    "apprenticeship-of-observation"
+   ]
+  },
+  {
+   "id": "microteaching",
+   "strand": "teaching",
+   "order": 31,
+   "part": 5,
+   "tier": "extended",
+   "title": "Microteaching",
+   "gist": "Microteaching is a scaled-down practice lesson: a few minutes, a few peers as students and one skill in focus, followed by review and often a second try.",
+   "people": [
+    "Dwight Allen",
+    "Michael Wallace"
+   ],
+   "prereqs": [
+    "reflective-teaching"
+   ]
+  },
+  {
+   "id": "stages-of-teacher-concern",
+   "strand": "teaching",
+   "order": 32,
+   "part": 5,
+   "tier": "extended",
+   "title": "Teacher concerns: from self to students",
+   "gist": "Frances Fuller found that beginning teachers worry mostly about themselves, and that concern for whether pupils are learning tends to grow with experience.",
+   "people": [
+    "Frances Fuller"
+   ],
+   "prereqs": [
+    "apprenticeship-of-observation"
+   ]
+  },
+  {
+   "id": "language-teacher-identity",
+   "strand": "teaching",
+   "order": 33,
+   "part": 5,
+   "tier": "extended",
+   "title": "Language teacher identity",
+   "gist": "Teacher identity is how a person sees themselves as a teacher, built by taking part in teaching and being recognized by others; a degree alone does not confer it.",
+   "people": [
+    "Manka Varghese",
+    "Jean Lave",
+    "Etienne Wenger",
+    "Yasuko Kanno",
+    "Adrian Holliday"
+   ],
+   "prereqs": [
+    "identity-investment"
+   ]
+  },
+  {
+   "id": "teaching-expertise",
+   "strand": "teaching",
+   "order": 34,
+   "part": 5,
+   "tier": "extended",
+   "title": "Expertise in language teaching",
+   "gist": "Expert teachers differ from novices in what they perceive and how they decide, and years of experience alone do not produce that difference.",
+   "people": [
+    "Michelene Chi",
+    "David Berliner",
+    "Amy Tsui"
+   ],
+   "prereqs": [
+    "reflective-teaching"
+   ]
+  },
+  {
+   "id": "teacher-professional-development",
+   "strand": "teaching",
+   "order": 35,
+   "part": 5,
+   "tier": "extended",
+   "title": "Teacher training and professional development",
+   "gist": "Training builds discrete knowledge and skills; development, in Donald Freeman's sense, changes a teacher's awareness and attitudes, and it continues for a whole career.",
+   "people": [
+    "Donald Freeman",
+    "Jack C. Richards",
+    "Thomas S. C. Farrell",
+    "Constant Leung"
+   ],
+   "prereqs": [
+    "reflective-teaching"
+   ]
+  },
+  {
+   "id": "teaching-philosophy-statement",
+   "strand": "teaching",
+   "order": 36,
+   "part": 5,
+   "tier": "extended",
+   "title": "The teaching philosophy statement",
+   "gist": "A teaching philosophy statement is a short, first-person account of how you think learning happens, how you teach as a result, and the examples that show it.",
+   "people": [
+    "Nancy Van Note Chism"
+   ],
+   "prereqs": [
+    "reflective-teaching"
+   ]
+  },
+  {
+   "id": "teaching-portfolio",
+   "strand": "teaching",
+   "order": 37,
+   "part": 5,
+   "tier": "extended",
+   "title": "The teaching portfolio and e-portfolio",
+   "gist": "A professional portfolio is a selected set of a person's work, each piece introduced by a short rationale, that together makes the case for what they can do.",
+   "people": [
+    "Kenneth Zeichner",
+    "Jack C. Richards",
+    "Thomas S. C. Farrell"
+   ],
+   "prereqs": [
+    "teaching-philosophy-statement"
+   ]
+  },
+  {
+   "id": "job-application-genres",
+   "strand": "teaching",
+   "order": 38,
+   "part": 5,
+   "tier": "extended",
+   "title": "Job application genres: CV, cover letter, interview",
+   "gist": "A CV, a cover letter and an interview are genres with their own conventions, and each works best when tailored to show one reader the match with one position.",
+   "people": [
+    "John Swales",
+    "Vijay Bhatia",
+    "Frank Schmidt"
+   ],
+   "prereqs": [
+    "teaching-portfolio",
+    "genre-and-register"
+   ]
   }
  ],
  "debates": [
