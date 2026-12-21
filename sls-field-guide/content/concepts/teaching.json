@@ -87,7 +87,7 @@
       "gist": "Grammar-translation teaches a language through rules explained in the students' own language and translation of written sentences, building knowledge about the language more than ability to use it.",
       "explain": [
         "A grammar-translation lesson is taught in the students' own language. The teacher explains a rule, students memorize a list of vocabulary with translations, and then they translate sentences or passages in both directions. Reading and writing come first, accuracy is prized, and little time goes to speaking or listening. The approach grew out of the way Latin and Greek were taught and spread to modern languages in nineteenth-century European schools.",
-        "It was never built on a theory of how languages are learned, and reformers at the end of the nineteenth century were already attacking it for producing students who could analyze a sentence but not hold a conversation. It has survived anyway. It is easy to run with large classes, it does not require a teacher who speaks the language fluently, and it matches exams that test reading and grammar.",
+        "It was never built on a theory of how languages are learned, and reformers at the end of the nineteenth century, among them Henry Sweet in England, Wilhelm Viëtor in Germany and Paul Passy in France, were already attacking it for producing students who could analyze a sentence but not hold a conversation. It has survived anyway. It is easy to run with large classes, it does not require a teacher who speaks the language fluently, and it matches exams that test reading and grammar.",
         "The field's present view is more careful than simple rejection. Explaining grammar and using the students' own language are both supported by research when they serve communication, and translation has been reargued as a useful skill and a useful learning activity. The weakness of grammar-translation lies in what it leaves out: listening, speaking, and practice at using the language for a purpose."
       ],
       "example": "Picture a high school English class in many parts of the world. The teacher writes the rule for the past perfect on the board in the students' language. Students copy twenty words with their equivalents. Homework is ten sentences to translate, such as \"The farmer had sold the horse before his brother arrived.\" After several years, students can read a text with a dictionary and score well on a grammar test, yet struggle to order lunch.",
@@ -103,6 +103,7 @@
           "reality": "Neither is harmful in itself. Research supports explicit grammar teaching and principled use of the learners' own language. The trouble comes when they are the whole diet and learners never use the language to communicate."
         }
       ],
+      "inClass": "Use translation on purpose. Have pairs translate a short passage, then compare their version with another pair's. The disagreements show exactly where the two languages differ, and students remember the points they argued about. Keep it to one activity in a lesson that also gives students time to listen and speak.",
       "terms": [
         {
           "term": "deductive teaching",
@@ -161,7 +162,7 @@
       "explain": [
         "The Audiolingual Method took shape in the United States in the 1940s and 1950s, drawing on intensive wartime language programs for military personnel. It joined two ideas of its day. Structural linguistics described a language as a system of sentence patterns. Behaviorist psychology described learning as habit formation: a stimulus, a response, and reinforcement. Put together, learning a language meant overlearning its patterns until they came out automatically.",
         "In class, speech came before writing. Students memorized a dialogue, then worked through drills: repeating a sentence (repetition), swapping in a new word on cue (substitution), or turning a statement into a question (transformation). The students' own language was kept out, grammar was rarely explained, and errors were corrected immediately so that bad habits would not form. Charles Fries and Robert Lado argued that comparing the two languages would show which patterns needed the most drilling.",
-        "The method lost its footing from the 1960s. Noam Chomsky argued that speakers create sentences they have never heard, which habit cannot explain. Research on learner errors showed that many are a normal part of development, not bad habits. And teachers saw that students who drilled perfectly could not always use the patterns in real conversation.",
+        "The method lost its footing from the 1960s. Noam Chomsky argued that speakers create sentences they have never heard, which habit cannot explain. Research on learner errors showed that many are a normal part of development, not bad habits. And teachers saw that students who drilled perfectly could not always use the patterns in real conversation. Scherer and Wertheimer (1964) compared audiolingual and traditional German classes at the University of Colorado and found that each group did better at what it had practiced, with no overall winner.",
         "What survives is the insight that fluency takes a great deal of practice. Present-day theories agree, with one condition: practice works best when learners are expressing meaning, not repeating forms they do not need to understand."
       ],
       "example": "Teacher: \"I'm going to the bank.\" Class: \"I'm going to the bank.\" Teacher: \"Post office.\" Class: \"I'm going to the post office.\" Teacher: \"She.\" Class: \"She's going to the post office.\" The chorus is fast and nearly perfect. Then the bell rings, a visitor asks one student where she is headed, and she freezes. She has practiced the pattern many times without ever choosing it to say something she meant.",
@@ -177,6 +178,7 @@
           "reality": "Practice is essential for fluency. What fell out of favor is mechanical drilling, where a learner can produce the right form without attending to what it means."
         }
       ],
+      "inClass": "Keep the useful piece of the method. A minute of choral repetition helps with the pronunciation and rhythm of a new phrase. Then move straight to an exchange where students choose what to say, such as asking a partner about the weekend, so the phrase gets attached to something they mean.",
       "terms": [
         {
           "term": "pattern drill",
@@ -211,6 +213,11 @@
           "year": 2014,
           "kind": "book",
           "url": "https://doi.org/10.1017/9781009024532"
+        },
+        {
+          "cite": "Scherer, G. A. C., & Wertheimer, M. (1964). A psycholinguistic experiment in foreign-language teaching. McGraw-Hill.",
+          "year": 1964,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -326,6 +333,7 @@
           "reality": "Norms for requests, refusals or silence differ across communities, and learners are rarely corrected on them. Slips here tend to be read as rudeness, not as language problems, so they are worth teaching."
         }
       ],
+      "inClass": "When a student says 'my Japanese is intermediate', ask: for what? Reading manga, handling a job interview and writing a research summary draw on different parts of competence. Ask which part lets them down: the grammar, knowing what fits the situation, linking ideas, or recovering when talk breaks down. The answer points to what to practice.",
       "terms": [
         {
           "term": "grammatical competence",
@@ -408,6 +416,7 @@
           "reality": "Amount of talk is not the test. Reciting a dialogue is talk without communication. The test is whether learners are exchanging meanings that the other person does not already know."
         }
       ],
+      "inClass": "Test an activity by asking whether anyone needs to find something out. If both partners can already see the answer, the students are practicing sentences. Hide half of the information from each partner, as in the car schedule example, and the same activity gives them a reason to talk.",
       "terms": [
         {
           "term": "information gap",
@@ -485,6 +494,7 @@
           "reality": "Controlled practice shows they can produce the form when it is the focus. Using it spontaneously, later, under real communicative pressure is a separate and much harder test."
         }
       ],
+      "inClass": "Write the instructions for each stage word for word before class, in short chunks, one step at a time. Model the activity as well as describing it, and check understanding by asking a student to say the instructions back. Decide in advance which stage you will cut if time runs short.",
       "terms": [
         {
           "term": "controlled practice",
@@ -542,7 +552,7 @@
       "gist": "Task-based teaching builds a course around things people need to do with the language, and deals with grammar and vocabulary as the need arises in doing them.",
       "explain": [
         "A task is an activity where meaning comes first, there is a gap to close or a problem to solve, learners use whatever language they have, and success is judged by the outcome, not by whether a target structure was used. Booking a clinic appointment is a task. Filling blanks with the past tense is an exercise. In TBLT (Task-Based Language Teaching), tasks are the units a course is built from.",
-        "The idea has several sources. In south India, N. S. Prabhu ran a school project in which children learned English by solving problems, with no grammar syllabus. Michael Long argued from acquisition research that learners do not master structures in the order a textbook presents them. A course should start from what learners need to do and draw attention to language as problems arise, which he called focus on form. Peter Skehan and Rod Ellis built up the research, and Jane Willis gave teachers a workable lesson framework.",
+        "The idea has several sources. In south India, N. S. Prabhu's Bangalore Project (1979 to 1984) taught children English through problem solving, with no grammar syllabus. Michael Long argued from acquisition research that learners do not master structures in the order a textbook presents them. A course should start from what learners need to do and draw attention to language as problems arise, which he called focus on form. Peter Skehan and Rod Ellis built up the research, and Jane Willis gave teachers a workable lesson framework.",
         "A common lesson shape has three phases. Before the task, the teacher sets up the topic and useful language. During the task, learners work in pairs or groups and then report to the class. Afterward, attention turns to language: what was needed, what went wrong, what to practice.",
         "TBLT is debated. Critics argue that beginners and learners with a few hours a week need language presented and practiced first, and that many claims rest on theory more than on classroom trials. Supporters point to a growing set of program evaluations with positive results. Many teachers settle on task-supported teaching, where tasks are added to a conventional syllabus as the place language gets used."
       ],
@@ -559,6 +569,7 @@
           "reality": "A task needs a focus on meaning, some gap or problem, freedom to choose one's own language, and an outcome beyond showing off a form. A crossword on irregular verbs is an exercise."
         }
       ],
+      "inClass": "Plan from the world outside the classroom. Ask what students will need to do in the language, such as booking an appointment by phone, and build the lesson around doing it with support. Choose the grammar to work on after watching them try. A grammar point is the wrong starting place.",
       "terms": [
         {
           "term": "task",
@@ -598,6 +609,11 @@
         {
           "cite": "Long, M. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.",
           "year": 2015,
+          "kind": "book"
+        },
+        {
+          "cite": "Prabhu, N. S. (1987). Second language pedagogy. Oxford University Press.",
+          "year": 1987,
           "kind": "book"
         }
       ],
@@ -1114,6 +1130,7 @@
           "reality": "Most hold that accuracy matters and that some attention to language is necessary. The disagreement is about timing and method, not about whether grammar counts."
         }
       ],
+      "inClass": "During a task, listen for an error that several students are making. Stop for two minutes, put two of their sentences on the board beside accurate versions, let them see the difference, and send them back to the task. Note what you stopped for, so a later lesson can check whether the form is now in use.",
       "terms": [
         {
           "term": "focus on forms",
@@ -1277,6 +1294,7 @@
           "reality": "Uptake only shows the feedback was noticed in the moment. Whether the form sticks has to be checked later, in new sentences the learner produces unaided."
         }
       ],
+      "inClass": "Design tasks in which each partner holds information the other needs, such as two versions of a map. Learners have to ask, check and rephrase, which creates natural moments for feedback. When you step in, choose on purpose: a recast keeps the talk moving, and a prompt such as 'Yesterday you...?' makes the learner do the repair.",
       "terms": [
         {
           "term": "recast",
@@ -1355,6 +1373,7 @@
           "reality": "Truscott made a strong case that started the debate. Later studies found benefits for some kinds of feedback, so most scholars now ask which feedback works, for whom and when, rather than whether to give any."
         }
       ],
+      "inClass": "Separate the kinds of feedback. On a first draft, respond to ideas and organization and leave sentence-level errors for a later draft. A student who gets grammar corrections on a paragraph that needs to be cut learns to polish what should have been deleted. On the later draft, mark one or two error patterns.",
       "terms": [
         {
           "term": "direct feedback",
@@ -1498,7 +1517,8 @@
       "explain": [
         "John Levis described two competing principles. The nativeness principle says learners should aim to sound like native speakers. The intelligibility principle says they should aim to be understood. The first held sway for decades, but it sets a goal that very few adult learners reach, however hard they work, and it treats an accent as a defect. Research has moved firmly to the second, though the first still shapes many classrooms.",
         "The key evidence comes from Murray Munro and Tracey Derwing, who separated three things. Intelligibility is how much a listener actually understands. Comprehensibility is how much effort understanding takes. Accentedness is how different the speech sounds from the listener's own variety. These are related but partly independent: speech judged heavily accented is often understood perfectly. So reducing accent and improving understanding are different projects, and the second is the one that serves learners.",
-        "This changes what gets taught. Priority goes to features that cause real breakdowns: word and sentence stress, and sound contrasts that distinguish many words. The English \"th\" sounds, by contrast, mark an accent but rarely cause misunderstanding. Jennifer Jenkins proposed a core of features that matter when non-native speakers talk to each other, though her list is debated. Listeners matter too. Understanding is shared work, and a listener's attitudes and familiarity with an accent affect what gets understood."
+        "This changes what gets taught. Priority goes to features that cause real breakdowns: word and sentence stress, and sound contrasts that distinguish many words. The English \"th\" sounds, by contrast, mark an accent but rarely cause misunderstanding. Jennifer Jenkins proposed a core of features that matter when non-native speakers talk to each other, though her list is debated. Listeners matter too. Understanding is shared work, and a listener's attitudes and familiarity with an accent affect what gets understood.",
+        "Understanding also depends on the listener. Rubin (1992) played American undergraduates the same recorded lecture, spoken by a native speaker of English, with a photograph of either a white or an Asian woman. Students who saw the Asian face reported more accent and understood less of the lecture."
       ],
       "example": "Munro and Derwing recorded Mandarin speakers of English and asked native English listeners to write down exactly what each speaker said, and to rate how strong the accent was and how hard the speech was to understand. Many utterances that listeners rated as heavily accented were transcribed without a single error. The listeners heard the accent clearly and understood every word anyway. Accent strength turned out to be a poor guide to whether communication succeeded.",
       "whyItMatters": "Students worry about their accents, and employers sometimes ask for \"accent reduction\". You can reframe both: the realistic, research-backed goal is clear, comfortable communication. It also bears on fair hiring, since a noticeable accent says little about how well someone can be understood.",
@@ -1513,6 +1533,7 @@
           "reality": "Very few adult learners end up indistinguishable from native speakers, and effort alone does not change that. Pronunciation does improve with instruction, so teaching time is best spent on what affects understanding."
         }
       ],
+      "inClass": "Agree on the goal with the learner at the start: being understood by the people they actually talk to. Then choose targets by whether they cause misunderstanding. A feature that marks someone as a second language speaker and confuses nobody can wait, and saying so openly saves the learner effort and worry.",
       "terms": [
         {
           "term": "intelligibility",
@@ -1555,6 +1576,11 @@
           "year": 2015,
           "kind": "book",
           "url": "https://doi.org/10.1075/lllt.42"
+        },
+        {
+          "cite": "Rubin, D. L. (1992). Nonlanguage factors affecting undergraduates' judgments of nonnative English-speaking teaching assistants. Research in Higher Education, 33(4), 511–531.",
+          "year": 1992,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1578,7 +1604,8 @@
       "explain": [
         "Listening runs in two directions at once. Bottom-up processing means building meaning from the sound stream: hearing sounds, finding where words begin and end, and grouping them into phrases. Top-down processing means using context, background knowledge and expectations to predict and interpret what is said. Skilled listeners blend the two, leaning on context when the signal is unclear and on the signal when context could mislead.",
         "For decades the standard lesson was what John Field calls the comprehension approach: play a recording, ask questions, check answers. That tests listening without teaching it. Field argued for teaching the process itself, for example by practicing how connected speech blurs words together. Larry Vandergrift and Christine Goh developed a metacognitive approach in which learners plan, monitor and evaluate their own listening, then talk about what worked.",
-        "For many second language (L2) listeners the biggest problem is bottom-up: they know the words on paper but cannot recognize them in fast speech. Too much emphasis on top-down guessing can leave that gap untouched. Most specialists now recommend working on both, plus reflection on strategies. Evidence that metacognitive instruction improves listening is promising, though it comes from a fairly small number of studies."
+        "For many second language (L2) listeners the biggest problem is bottom-up: they know the words on paper but cannot recognize them in fast speech. Too much emphasis on top-down guessing can leave that gap untouched. Most specialists now recommend working on both, plus reflection on strategies. Evidence that metacognitive instruction improves listening is promising, though it comes from a fairly small number of studies.",
+        "Vandergrift and Tafaghodtari (2010) tested a metacognitive teaching cycle with university learners of French over a semester. The group taught this way outperformed a comparison group, and weaker listeners gained most."
       ],
       "example": "A class is about to hear a radio interview about a new rail line. Before listening, students predict what topics will come up and which words they might hear. They listen once and compare with a partner what they understood and how. On the second listen they check their predictions. Then the teacher replays three short phrases, slowed down, so students can hear how 'want to' becomes 'wanna' and 'did you' becomes 'didja'.",
       "whyItMatters": "Listening is often the skill students feel worst at and get least help with. Knowing that it can be taught, not just tested, helps you recommend courses and self-study habits, and reassures a student that missing fast speech is a common, fixable problem.",
@@ -1589,6 +1616,7 @@
           "reality": "Answering questions after a recording mostly measures listening. Learners improve faster when they also practice decoding fast speech and reflect on how they listen, not only on whether they got the answers right."
         }
       ],
+      "inClass": "Diagnose before you prescribe. Play a short clip, ask learners to write it down word for word, and compare that with their answer to a gist question. Missed words with good gist point to bottom-up work on decoding. Caught words with poor gist point to background knowledge and how the talk is organized.",
       "terms": [
         {
           "term": "bottom-up processing",
@@ -1625,6 +1653,11 @@
           "year": 2007,
           "kind": "article",
           "url": "https://doi.org/10.1017/s0261444807004338"
+        },
+        {
+          "cite": "Vandergrift, L., & Tafaghodtari, M. H. (2010). Teaching L2 learners how to listen does make a difference: An empirical study. Language Learning, 60(2), 470–497.",
+          "year": 2010,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1728,7 +1761,8 @@
       "explain": [
         "Intensive reading is the familiar classroom kind: a short, difficult text read slowly, with attention to vocabulary, grammar and exact meaning, often followed by questions. Extensive reading is the opposite. Learners read large amounts of easy material they choose themselves, mostly for enjoyment and general understanding, with few or no exercises. The goal is to read a lot, quickly and smoothly.",
         "Richard Day and Julian Bamford set out the principles of extensive reading in a widely used list of ten. Among them: the material is easy, there is a wide variety, learners choose what to read, reading is its own reward, reading is usually faster rather than slower, and the teacher models being a reader. Graded readers, books written with a controlled vocabulary for each level, make this possible even for beginners.",
-        "The case rests on volume. You cannot become a fluent reader, or meet words often enough to learn them, from a few pages a week. Research reviews report benefits for reading speed, vocabulary and motivation, though many studies are small or short. Intensive reading keeps its place for teaching specific skills and language. The common view is that the two do different jobs."
+        "The case rests on volume. You cannot become a fluent reader, or meet words often enough to learn them, from a few pages a week. Research reviews report benefits for reading speed, vocabulary and motivation, though many studies are small or short. Intensive reading keeps its place for teaching specific skills and language. The common view is that the two do different jobs.",
+        "The classic evidence is the Fiji 'book flood'. Elley and Mangubhai (1983) gave rural primary classes about 250 high-interest English storybooks each. After eight months those pupils had progressed in reading and listening at about twice the usual rate, and after twenty months the gains had spread to writing and grammar."
       ],
       "example": "Picture a first-year English class in Japan that adds a library of graded readers. Each week students take home a book they like, at a level where they know nearly every word, and keep a simple log of titles and pages. Nobody takes a quiz. A separate lesson works line by line through a one-page news article. By the end of the year, students have read dozens of short books on top of their class texts.",
       "whyItMatters": "It gives you concrete, low-cost advice for a student who wants to improve outside class: read a lot of easy material you enjoy. It also explains why a reading course can look 'too easy' and still be doing serious work.",
@@ -1739,6 +1773,7 @@
           "reality": "Hard texts teach specific language, but reading fluency and much vocabulary growth come from reading a great deal of easy text, where you can read fast and meet familiar words again and again."
         }
       ],
+      "inClass": "Set up a class library of graded readers and a target such as a book a week. Teach students to put a book back if a page has more than two or three unknown words. Keep accountability light, such as a reading log, because a test after every book turns pleasure reading into homework.",
       "terms": [
         {
           "term": "graded reader",
@@ -1770,6 +1805,11 @@
           "year": 2009,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9781139150484"
+        },
+        {
+          "cite": "Elley, W. B., & Mangubhai, F. (1983). The impact of reading on second language learning. Reading Research Quarterly, 19(1), 53–67.",
+          "year": 1983,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1803,8 +1843,13 @@
         {
           "myth": "Genre teaching just means giving students a template to copy.",
           "reality": "Copying a fixed model is closer to the product approach. Genre teaching explains why texts are organized as they are, so writers can adapt to their purpose and audience instead of filling in a form."
+        },
+        {
+          "myth": "The writing process is a fixed series of steps: plan, draft, revise, edit, in that order.",
+          "reality": "Writers loop back constantly. They plan in the middle of a sentence, revise before they have finished drafting and discover their argument while writing it. The steps name activities, and the order is not fixed, though editing usually waits until the end."
         }
       ],
+      "inClass": "Run the genre teaching cycle in order: read real examples, name what they do, write one together as a class, then have students write one alone. Skipping straight to independent writing is the usual mistake. Students can then draft and revise their own version, which joins the genre and process approaches.",
       "terms": [
         {
           "term": "genre",
@@ -1882,6 +1927,7 @@
           "reality": "Research on learner-to-learner talk suggests this happens much less than feared, and the extra speaking time and negotiation for meaning bring real benefits. Good task design and teacher follow-up handle most of the risk."
         }
       ],
+      "inClass": "Judge engagement by who speaks, for how long and in what form. A class that looks lively can be one where nobody has produced an independent sentence all period, because students answered in chorus or completed the teacher's sentences. Count the turns in ten minutes of your own lesson, then ask more questions whose answers you do not know.",
       "terms": [
         {
           "term": "IRF",

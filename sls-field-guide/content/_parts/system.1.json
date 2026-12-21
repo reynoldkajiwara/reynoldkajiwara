@@ -13,7 +13,8 @@
       "explain": [
         "A prescriptive rule tells people how they ought to speak or write: do not end a sentence with a preposition, never say \"ain't\". A descriptive rule states what speakers of a variety actually do. English speakers say \"the big red ball\" and never \"the red big ball\". Nobody taught them that. It is grammar in the linguist's sense: the unconscious system that lets people build and understand sentences.",
         "Looked at this way, no variety is broken. William Labov showed in the 1960s that African American English, widely dismissed as careless, follows rules as strict as those of classroom English. The same has been shown for Hawaiʻi Creole (Pidgin) and for every dialect that has been studied closely. A speaker can make a mistake in Pidgin, which is only possible because Pidgin has rules.",
-        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one."
+        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one.",
+        "Some familiar rules can be traced to particular books. Robert Lowth's grammar of 1762 allowed a preposition at the end of a sentence in conversation but judged it more graceful before the relative pronoun, as in 'the man of whom I spoke'. It also declared that two negatives in English cancel each other and make an affirmative, a judgment drawn from logic."
       ],
       "example": "Pidgin has four words for negation, and speakers do not swap them freely. \"No\" goes before a plain verb (\"She no like go\"). \"Neva\" negates the past (\"I neva see um\"). \"Nomo\" means there is none (\"Nomo rice\"). \"Nat\" negates a description (\"He nat da boss\"). Say \"I nomo see um\" and a Pidgin speaker hears an error. Kent Sakoda and Jeff Siegel set these rules out in their grammar of Pidgin.",
       "whyItMatters": "Students often arrive ashamed of how their family talks, or sure that linguistics is about correcting people. This distinction is among the first things a Second Language Studies course teaches, and it shapes how the field talks about Pidgin, accents and \"good English\". It lets you reassure a student without pretending the standard does not matter.",
@@ -28,6 +29,7 @@
           "reality": "Describing is not the same as approving everything. Linguists recognize that standard forms open doors at school and work. They object only to the claim that other varieties are illogical or lazy."
         }
       ],
+      "inClass": "Teach both views side by side. First describe what speakers really say, so students can follow real speech, including forms textbooks leave out. Then say which forms are expected in formal writing and what impression each choice makes. If a student asks whether a form is wrong, ask where it would be used and who would hear it.",
       "terms": [
         {
           "term": "prescriptive rule",
@@ -63,6 +65,11 @@
           "cite": "Pinker, S. (1994). The language instinct: How the mind creates language. William Morrow.",
           "year": 1994,
           "kind": "book"
+        },
+        {
+          "cite": "Lowth, R. (1762). A short introduction to English grammar: With critical notes. A. Millar and R. and J. Dodsley.",
+          "year": 1762,
+          "kind": "book"
         }
       ],
       "related": [
@@ -84,7 +91,7 @@
       "explain": [
         "Articulatory phonetics describes sounds by what the speaker's body does. A consonant gets three labels. Voicing: are the vocal folds vibrating? Place: where is the airflow blocked or narrowed, at the lips, the ridge behind the teeth, or the back of the mouth? Manner: how is it blocked, completely (a stop like [t]), partly with a hiss (a fricative like [s]), or with air sent through the nose (a nasal like [n])? So [b] is a voiced bilabial stop.",
         "Vowels have no blockage, so they are described by the shape of the mouth: how high the tongue is, how far forward or back it sits, and whether the lips are rounded. The vowel in \"see\" is high and front with spread lips. The vowel in \"sue\" is high and back with rounded lips. Many languages, French and German among them, also have front rounded vowels, which English lacks.",
-        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), first devised by language teachers in the 1880s, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
+        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), devised by an association that language teachers led by Paul Passy founded in 1886, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
       ],
       "example": "Say \"sss\" and then \"zzz\" with your fingers on your throat. The tongue and lips do not move, but a buzz switches on for [z]. That buzz is voicing, and it is the only difference between the two sounds. A Spanish-speaking learner who says \"sue\" for \"zoo\" does not need to hear the word again louder. She needs to know that everything about her [s] is already right except the voicing.",
       "whyItMatters": "Pronunciation courses, speech technology and teacher training all use this vocabulary. If you can read a consonant chart, you can follow what a phonetics course covers, explain why it is hands-on and not memorization, and understand a student who says their trouble is with \"voicing\" or \"front vowels\".",
@@ -99,6 +106,7 @@
           "reality": "It is language-neutral. The same symbol stands for the same sound whether the word is English, Hawaiian or Zulu, which is what makes it useful to teachers and researchers."
         }
       ],
+      "inClass": "When a learner's pronunciation puzzles you, write what they said in IPA next to the target. The comparison often turns a vague complaint about accent into one specific difference, such as a short vowel where a long one belongs, or a voiceless sound where a voiced one belongs. Then teach that single adjustment in terms of place, manner or voicing.",
       "terms": [
         {
           "term": "voicing",
@@ -152,7 +160,8 @@
       "explain": [
         "Languages sort the endless variety of speech sounds into a small set of categories that matter for meaning. Each category is a phoneme, written between slashes. English treats /l/ and /r/ as different phonemes because swapping them changes the word: \"light\" and \"right\". A pair of words like that, differing in one sound, is a minimal pair, and finding one is the standard proof that two sounds are separate phonemes.",
         "A phoneme is not one exact sound. The /p/ in \"pin\" comes with a puff of air, and the /p/ in \"spin\" does not. English speakers hear both as the same sound because the difference never distinguishes words. These predictable variants are allophones. What counts as an allophone depends on the language: in Thai, Hindi and Korean, that puff of air does distinguish words.",
-        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice."
+        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice.",
+        "The concept of the phoneme goes back to Jan Baudouin de Courtenay and his student Mikołaj Kruszewski, from the 1870s. Nikolai Trubetzkoy of the Prague School systematized it in Principles of Phonology (1939)."
       ],
       "example": "In Hawaiian, the ʻokina (a glottal stop) and vowel length are both phonemic. \"Kou\" means \"your\" and \"koʻu\" means \"my\". \"Pau\" is \"finished\", \"paʻu\" is \"soot\" and \"pāʻū\" is a woman's skirt. To an English speaker these can sound alike, because English uses neither feature to tell words apart. Leaving out the ʻokina or the kahakō (the macron that marks a long vowel) is a spelling error that can produce a different word.",
       "whyItMatters": "It explains what an accent is and why a student's pronunciation trouble is often predictable from their first language. It is also the technical reason that writing Hawaiʻi and Mānoa correctly is not decoration: the ʻokina and kahakō mark real sound contrasts.",
@@ -167,6 +176,7 @@
           "reality": "It is a consonant letter standing for a glottal stop, as much a part of the word as k or p. Words with and without it are different words."
         }
       ],
+      "inClass": "When a learner cannot hear a contrast, explain that it comes from the categories of their first language and that their ears are working normally. Then practice with minimal pairs, words that differ only in that sound, such as 'ship' and 'sheep': first hearing which word was said, then saying each one so that a partner can tell them apart.",
       "terms": [
         {
           "term": "phoneme",
@@ -201,6 +211,11 @@
         {
           "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
           "year": 2020,
+          "kind": "book"
+        },
+        {
+          "cite": "Trubetzkoy, N. S. (1939). Grundzüge der Phonologie [Principles of phonology]. Travaux du Cercle Linguistique de Prague, 7.",
+          "year": 1939,
           "kind": "book"
         }
       ],
@@ -246,6 +261,7 @@
           "reality": "Tone is ordinary phonology. Children acquire it as readily as consonants, and what matters is relative pitch within a speaker's own range, not musical talent."
         }
       ],
+      "inClass": "For speaking, teach one habit before the others: make one word in each phrase stand out, the word that carries the new information. Practice it in short dialogues, where the previous turn decides which word that is, as in 'I asked for TEA' after someone has brought coffee. Leave the finer points of intonation for later.",
       "terms": [
         {
           "term": "prosody",
@@ -332,6 +348,7 @@
           "reality": "Learners can often state the rule and still omit the ending in real-time speech. Using inflection reliably is a late development, and the pattern is similar across many learners."
         }
       ],
+      "inClass": "Teach common word parts directly: prefixes such as un- and re-, suffixes such as -tion and -able, and frequent roots. Have students take apart a long word from their reading and build other words from the same root. A learner who knows the parts can work out many new words and learns vocabulary in families.",
       "terms": [
         {
           "term": "morpheme",
@@ -414,6 +431,7 @@
           "reality": "They reflect how hard these words are to perceive and how differently languages handle them. Speakers of languages without articles may need years to use them consistently."
         }
       ],
+      "inClass": "Find out early whether a learner's first language has articles and how it handles prepositions, since that predicts many errors with 'a', 'the', 'in' and 'on'. In reading lessons, have students circle the function words in a short passage. They see how much of the sentence's structure those small, unstressed words carry.",
       "terms": [
         {
           "term": "content word",
@@ -484,6 +502,7 @@
           "reality": "They express it with time words, context and aspect markers. Every language can say when something happened. Languages differ in what the grammar forces speakers to state."
         }
       ],
+      "inClass": "Find out how a learner's first language marks time: with verb endings, with particles, or with time words and context. That predicts which English distinctions they will skip. Then teach from meaning. Put 'I lived here for three years' beside 'I have lived here for three years' and ask which speaker still lives here.",
       "terms": [
         {
           "term": "tense",

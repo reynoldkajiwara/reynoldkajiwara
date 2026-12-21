@@ -10,7 +10,8 @@
       "explain": [
         "Listening runs in two directions at once. Bottom-up processing means building meaning from the sound stream: hearing sounds, finding where words begin and end, and grouping them into phrases. Top-down processing means using context, background knowledge and expectations to predict and interpret what is said. Skilled listeners blend the two, leaning on context when the signal is unclear and on the signal when context could mislead.",
         "For decades the standard lesson was what John Field calls the comprehension approach: play a recording, ask questions, check answers. That tests listening without teaching it. Field argued for teaching the process itself, for example by practicing how connected speech blurs words together. Larry Vandergrift and Christine Goh developed a metacognitive approach in which learners plan, monitor and evaluate their own listening, then talk about what worked.",
-        "For many second language (L2) listeners the biggest problem is bottom-up: they know the words on paper but cannot recognize them in fast speech. Too much emphasis on top-down guessing can leave that gap untouched. Most specialists now recommend working on both, plus reflection on strategies. Evidence that metacognitive instruction improves listening is promising, though it comes from a fairly small number of studies."
+        "For many second language (L2) listeners the biggest problem is bottom-up: they know the words on paper but cannot recognize them in fast speech. Too much emphasis on top-down guessing can leave that gap untouched. Most specialists now recommend working on both, plus reflection on strategies. Evidence that metacognitive instruction improves listening is promising, though it comes from a fairly small number of studies.",
+        "Vandergrift and Tafaghodtari (2010) tested a metacognitive teaching cycle with university learners of French over a semester. The group taught this way outperformed a comparison group, and weaker listeners gained most."
       ],
       "example": "A class is about to hear a radio interview about a new rail line. Before listening, students predict what topics will come up and which words they might hear. They listen once and compare with a partner what they understood and how. On the second listen they check their predictions. Then the teacher replays three short phrases, slowed down, so students can hear how 'want to' becomes 'wanna' and 'did you' becomes 'didja'.",
       "whyItMatters": "Listening is often the skill students feel worst at and get least help with. Knowing that it can be taught, not just tested, helps you recommend courses and self-study habits, and reassures a student that missing fast speech is a common, fixable problem.",
@@ -21,6 +22,7 @@
           "reality": "Answering questions after a recording mostly measures listening. Learners improve faster when they also practice decoding fast speech and reflect on how they listen, not only on whether they got the answers right."
         }
       ],
+      "inClass": "Diagnose before you prescribe. Play a short clip, ask learners to write it down word for word, and compare that with their answer to a gist question. Missed words with good gist point to bottom-up work on decoding. Caught words with poor gist point to background knowledge and how the talk is organized.",
       "terms": [
         {
           "term": "bottom-up processing",
@@ -57,6 +59,11 @@
           "year": 2007,
           "kind": "article",
           "url": "https://doi.org/10.1017/s0261444807004338"
+        },
+        {
+          "cite": "Vandergrift, L., & Tafaghodtari, M. H. (2010). Teaching L2 learners how to listen does make a difference: An empirical study. Language Learning, 60(2), 470–497.",
+          "year": 2010,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -160,7 +167,8 @@
       "explain": [
         "Intensive reading is the familiar classroom kind: a short, difficult text read slowly, with attention to vocabulary, grammar and exact meaning, often followed by questions. Extensive reading is the opposite. Learners read large amounts of easy material they choose themselves, mostly for enjoyment and general understanding, with few or no exercises. The goal is to read a lot, quickly and smoothly.",
         "Richard Day and Julian Bamford set out the principles of extensive reading in a widely used list of ten. Among them: the material is easy, there is a wide variety, learners choose what to read, reading is its own reward, reading is usually faster rather than slower, and the teacher models being a reader. Graded readers, books written with a controlled vocabulary for each level, make this possible even for beginners.",
-        "The case rests on volume. You cannot become a fluent reader, or meet words often enough to learn them, from a few pages a week. Research reviews report benefits for reading speed, vocabulary and motivation, though many studies are small or short. Intensive reading keeps its place for teaching specific skills and language. The common view is that the two do different jobs."
+        "The case rests on volume. You cannot become a fluent reader, or meet words often enough to learn them, from a few pages a week. Research reviews report benefits for reading speed, vocabulary and motivation, though many studies are small or short. Intensive reading keeps its place for teaching specific skills and language. The common view is that the two do different jobs.",
+        "The classic evidence is the Fiji 'book flood'. Elley and Mangubhai (1983) gave rural primary classes about 250 high-interest English storybooks each. After eight months those pupils had progressed in reading and listening at about twice the usual rate, and after twenty months the gains had spread to writing and grammar."
       ],
       "example": "Picture a first-year English class in Japan that adds a library of graded readers. Each week students take home a book they like, at a level where they know nearly every word, and keep a simple log of titles and pages. Nobody takes a quiz. A separate lesson works line by line through a one-page news article. By the end of the year, students have read dozens of short books on top of their class texts.",
       "whyItMatters": "It gives you concrete, low-cost advice for a student who wants to improve outside class: read a lot of easy material you enjoy. It also explains why a reading course can look 'too easy' and still be doing serious work.",
@@ -171,6 +179,7 @@
           "reality": "Hard texts teach specific language, but reading fluency and much vocabulary growth come from reading a great deal of easy text, where you can read fast and meet familiar words again and again."
         }
       ],
+      "inClass": "Set up a class library of graded readers and a target such as a book a week. Teach students to put a book back if a page has more than two or three unknown words. Keep accountability light, such as a reading log, because a test after every book turns pleasure reading into homework.",
       "terms": [
         {
           "term": "graded reader",
@@ -202,6 +211,11 @@
           "year": 2009,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9781139150484"
+        },
+        {
+          "cite": "Elley, W. B., & Mangubhai, F. (1983). The impact of reading on second language learning. Reading Research Quarterly, 19(1), 53–67.",
+          "year": 1983,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -235,8 +249,13 @@
         {
           "myth": "Genre teaching just means giving students a template to copy.",
           "reality": "Copying a fixed model is closer to the product approach. Genre teaching explains why texts are organized as they are, so writers can adapt to their purpose and audience instead of filling in a form."
+        },
+        {
+          "myth": "The writing process is a fixed series of steps: plan, draft, revise, edit, in that order.",
+          "reality": "Writers loop back constantly. They plan in the middle of a sentence, revise before they have finished drafting and discover their argument while writing it. The steps name activities, and the order is not fixed, though editing usually waits until the end."
         }
       ],
+      "inClass": "Run the genre teaching cycle in order: read real examples, name what they do, write one together as a class, then have students write one alone. Skipping straight to independent writing is the usual mistake. Students can then draft and revise their own version, which joins the genre and process approaches.",
       "terms": [
         {
           "term": "genre",
@@ -314,6 +333,7 @@
           "reality": "Research on learner-to-learner talk suggests this happens much less than feared, and the extra speaking time and negotiation for meaning bring real benefits. Good task design and teacher follow-up handle most of the risk."
         }
       ],
+      "inClass": "Judge engagement by who speaks, for how long and in what form. A class that looks lively can be one where nobody has produced an independent sentence all period, because students answered in chorus or completed the teacher's sentences. Count the turns in ten minutes of your own lesson, then ask more questions whose answers you do not know.",
       "terms": [
         {
           "term": "IRF",

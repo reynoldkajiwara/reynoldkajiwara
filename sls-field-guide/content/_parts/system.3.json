@@ -88,8 +88,13 @@
         {
           "myth": "Reduced forms like gonna and wanna are lazy or incorrect English.",
           "reality": "They are a normal, rule-governed part of fluent speech, used by educated speakers everywhere. Writing them is informal, but saying them is simply how English sounds at natural speed."
+        },
+        {
+          "myth": "Speaking clearly means pronouncing every word fully and separately.",
+          "reality": "Fluent speakers of English reduce and link words in every register, including careful ones. A learner who gives each function word a full vowel sounds as if they are stressing it, and listeners lose track of which words matter."
         }
       ],
+      "inClass": "Teach connected speech first as a listening skill. Dictate short stretches of natural speech and let students discover that 'want to' and 'going to' do not sound the way they are written. Then write the full and reduced forms side by side. Invite students to bring in a clip they could not follow and work through one line together.",
       "terms": [
         {
           "term": "reduction",
@@ -164,6 +169,7 @@
           "reality": "Many accent features barely affect understanding. Research on intelligibility and functional load suggests focusing first on contrasts that keep many common words apart, because errors there are the ones that cause misunderstandings."
         }
       ],
+      "inClass": "With only a few hours of tutoring, choose two or three targets. List the learner's errors, rank them by functional load, and start at the top. Tell the learner why a noticeable feature such as the th sound is not on the list: it rarely changes which word a listener hears.",
       "terms": [
         {
           "term": "functional load",
@@ -225,7 +231,8 @@
       "explain": [
         "Writing systems link marks to different levels of language. Alphabets, like those of English, Spanish and Korean (whose letters are grouped into syllable blocks), map letters to individual sounds. Syllabaries, like Japanese hiragana and katakana, give one symbol to each syllable. Chinese characters, and the Japanese kanji borrowed from them, mainly represent morphemes (units of meaning), with sound only partly signaled. Many systems mix levels: written Japanese uses all three kinds at once.",
         "Within alphabets, orthographic depth describes how consistent the spelling-to-sound mapping is. Finnish, Spanish and Italian are shallow: spelling tells you pronunciation almost every time. English and French are deep: compare though, through and tough. The orthographic depth hypothesis of Leonard Katz and Ram Frost holds that readers of shallow systems lean more on sounding words out, while readers of deep systems rely more on recognizing whole words and morphemes. A large European study found that children learning shallow orthographies reach accurate decoding sooner than children learning English.",
-        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support."
+        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support.",
+        "A spelling system can also be designed for a language. In the 1970s the linguist Carol Odo devised a phonemic spelling for Pidgin, the Odo orthography, in which each symbol stands for one sound: Pidgin itself is spelled pijin. Kent Sakoda and Jeff Siegel's Pidgin Grammar (2003) uses it."
       ],
       "example": "Two students start a first-year Japanese course: a Mandarin speaker and an English speaker. Both learn hiragana within weeks, because a syllabary is small and regular. Kanji are another story. The Mandarin speaker already knows the meaning of many characters, though not their Japanese pronunciations, while the English speaker must learn each one from scratch. Same course, same textbook, very different reading loads.",
       "whyItMatters": "It explains why the same language course is harder for some students than others, and why reading in Japanese, Chinese or Korean may need more time than reading in Spanish. It also lets an advisor answer the question 'Why is English spelling so hard?' with an actual reason.",
@@ -236,6 +243,7 @@
           "reality": "A few began as pictures, but most characters combine a part that signals meaning with a part that hints at pronunciation. They mainly represent morphemes, and readers still activate sound when they read."
         }
       ],
+      "inClass": "To show what a shallow spelling system demands, have students transcribe one minute of recorded Pidgin in the Odo orthography. Because each symbol stands for one sound, they have to write what was said and cannot fall back on the English word they expected to hear. Then compare the result with the same words in English spelling.",
       "terms": [
         {
           "term": "orthographic depth",
@@ -273,6 +281,11 @@
           "year": 2005,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9781139524841"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -297,7 +310,8 @@
       "explain": [
         "A sentence is not just a string of words. Words group into phrases, called constituents, that behave as single units. In The student from Korea passed the exam, the student from Korea is one unit: you can replace it with she, or use it alone to answer Who passed? The exam is a unit too, sitting inside a larger verb phrase, passed the exam. These groupings nest inside one another, which linguists draw as tree diagrams.",
         "Hierarchy explains things a flat string cannot. I saw the man with the telescope is ambiguous because with the telescope can attach to saw (I used it) or to the man (he had it). Grammatical rules also refer to structure, not word position. To question The man who is tall is happy, English fronts the is of the main clause, not the first is: Is the man who is tall happy? Noam Chomsky used examples like this to argue that grammar is structure-dependent.",
-        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses."
+        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses.",
+        "Chomsky's sentence 'Colorless green ideas sleep furiously' (1957) makes a related point. English speakers recognize it as well formed even though it means nothing, and they reject the same words in reverse order. Their judgment rests on structure, apart from meaning."
       ],
       "example": "A Spanish-speaking learner of English writes: My teacher gave me a book very interesting. Every word is correct English, and the sentence's big pieces are in the right order. The problem is inside one phrase. A book very interesting puts the adjective phrase after the noun, the Spanish order (un libro muy interesante). The fix is to rebuild that noun phrase as a very interesting book, not to change any words.",
       "whyItMatters": "Many grammar corrections are really about phrase structure: where an adjective sits in a noun phrase, or what attaches to what. Seeing that sentences have layers helps a coordinator follow the syntax courses in the curriculum and understand why linguistics students spend weeks drawing trees.",
@@ -308,6 +322,7 @@
           "reality": "Order matters, but grammatical rules operate on groupings of words. Questions, ambiguity and pronoun use all depend on which words form a phrase, not just on where each word sits."
         }
       ],
+      "inClass": "In reading lessons, have students mark phrase boundaries in long sentences with slashes or brackets before they answer questions. Understanding a long sentence depends on grouping it correctly, and a learner who groups 'the student from Korea' as one unit has done half the work. Pairs compare their markings and talk through any differences.",
       "terms": [
         {
           "term": "constituent",
@@ -375,6 +390,7 @@
           "reality": "Typology classifies; it does not rank. Isolating languages express the same meanings through word order, particles and context. Every language is complex somewhere. Each simply puts its complexity in different places."
         }
       ],
+      "inClass": "Find out the basic word order of a learner's first language early. It predicts many errors in questions and relative clauses. Japanese, for instance, puts the verb last and the relative clause before the noun. Share the prediction with the learner, so that a stubborn error becomes a known difference to work on.",
       "terms": [
         {
           "term": "basic word order",

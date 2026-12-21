@@ -151,6 +151,7 @@
           "reality": "Conventional indirectness is often the normal, polite way to perform an act. \"Could you send me the form?\" is perfectly clear to anyone who knows the convention."
         }
       ],
+      "inClass": "Take one act, such as turning down an invitation, and compare how it is done in the students' languages and in English. Students describe their own conventions first, then look at English examples. The comparison shows that one act can take very different forms, and that a form which sounds polite in one language may sound odd in another.",
       "terms": [
         { "term": "performative", "def": "An utterance that performs an action by being said, such as \"I promise\" or \"I resign.\"" },
         { "term": "illocutionary force", "def": "What a speaker is doing in saying something: requesting, warning, promising, apologizing and so on." },
@@ -178,7 +179,8 @@
       "explain": [
         "Pragmatics is the study of how people use language in context to get things done and manage relationships. Second language pragmatics asks how learners come to do this in a new language. Jenny Thomas, building on Geoffrey Leech, drew a distinction that still organizes the field. Pragmalinguistic knowledge is the linguistic toolkit: the phrases and grammar available for requesting, refusing or apologizing. Sociopragmatic knowledge is the social judgment: how much directness, deference or apology a given situation and relationship call for.",
         "Pragmatic failure happens when a listener takes a meaning the speaker did not intend. Thomas observed that it is treated differently from a grammar mistake. A wrong verb ending marks someone as a learner. A request that is too direct, or thanks that seem too thin, marks them as rude, pushy or cold, and listeners rarely realize language is the cause. Such missteps can come from carrying over first-language norms, and they occur even among very advanced learners.",
-        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot."
+        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot.",
+        "Advanced grammar does not bring this awareness with it. Bardovi-Harlig and Dörnyei (1998) found that learners studying English as a school subject in Hungary rated grammar errors as more serious than pragmatic ones, while learners living in the United States rated them the other way round."
       ],
       "example": "A new international graduate student emails a professor she has never met: \"Professor, I want to join your seminar. Send me the syllabus.\" Her grammar is flawless. The professor reads the message as demanding. The student already had \"Could you\" and \"I was wondering if\" in her toolkit. What she lacked was the sociopragmatic sense that a first request to a professor in this setting calls for them. Nobody had told her, and nothing in a grammar book would.",
       "whyItMatters": "This concept can change how you read an email or an office visit. A student who seems abrupt may be translating politeness norms, not showing disrespect. It also matters for the job search: cover letters, interviews and follow-up emails are pragmatic performances, and they can be taught.",
@@ -193,6 +195,7 @@
           "reality": "Learners need to know the local conventions and how they will be heard. Whether to follow them is their choice, and many settings have no single native norm to copy."
         }
       ],
+      "inClass": "Give learners the usual English shape of an act. A refusal of an invitation, for example, often runs: thanks, regret, a reason, an alternative. Let them practice it in short role plays and talk about how each version will be heard. Leave the choice of how far to adopt it to them.",
       "terms": [
         { "term": "pragmalinguistic knowledge", "def": "Knowing the language forms available for performing an act, such as the ways to phrase and soften a request." },
         { "term": "sociopragmatic knowledge", "def": "Knowing what a situation and relationship call for: how direct, formal or apologetic to be, and with whom." },
@@ -203,7 +206,8 @@
       "sources": [
         { "cite": "Thomas, J. (1983). Cross-cultural pragmatic failure. Applied Linguistics, 4(2), 91–112.", "year": 1983, "kind": "article", "url": "https://doi.org/10.1093/applin/4.2.91" },
         { "cite": "Kasper, G., & Rose, K. R. (2002). Pragmatic development in a second language. Blackwell.", "year": 2002, "kind": "book" },
-        { "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.", "year": 2017, "kind": "book" }
+        { "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.", "year": 2017, "kind": "book" },
+        { "cite": "Bardovi-Harlig, K., & Dörnyei, Z. (1998). Do language learners recognize pragmatic violations? Pragmatic versus grammatical awareness in instructed L2 learning. TESOL Quarterly, 32(2), 233–259.", "year": 1998, "kind": "article" }
       ],
       "prereqs": ["speech-acts"],
       "related": ["politeness-and-face", "communicative-competence", "crosslinguistic-influence", "study-abroad-outcomes"],
@@ -260,7 +264,8 @@
       "explain": [
         "People recognize a recipe, a eulogy or a cover letter within seconds. A genre is a type of text, spoken or written, that a community uses again and again for the same purpose and that has settled into conventional stages. John Swales showed this for research article introductions, which typically make three moves: establish the territory, point to a gap (the niche), and occupy it with the present study. J. R. Martin, working on school writing in Australia, defined genre as a staged, goal-oriented social process.",
         "Register is about the language itself. It is the set of features typical of a situation: who is communicating, about what, and through what channel. Douglas Biber's corpus studies count features across many texts and show, for instance, that conversation is full of pronouns and short clauses while academic prose packs information into long noun phrases. Scholars use the two terms in somewhat different ways. A common shorthand is that genre describes the whole text and its structure, and register describes the wording that runs through it.",
-        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge."
+        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge.",
+        "Christine Tardy (2016) studied how writers depart from genre conventions. She defines innovation as a departure from convention that the intended audience judges effective, and she points out that the freedom to innovate is unevenly distributed. An established scholar who opens an article with a personal story is read as confident. A student or a second language writer who does the same is more often read as not knowing the rules."
       ],
       "example": "A senior drafts her first cover letter. It opens \"Hey, I saw your ad and I think this job would be awesome for me,\" then tells her life story in order. A career advisor shows her three real letters. Together they find the stages: name the position, match your experience to its needs, ask for an interview. They also notice the register: full sentences, no slang, confident but not chatty. Her second draft follows the genre, and she can explain why.",
       "whyItMatters": "Advising and job-search work is genre teaching: personal statements, résumés, cover letters, interviews, emails to professors. Seeing these as genres with stages and a register makes them teachable. It also reframes a weak first draft as unfamiliarity with a convention, not as poor writing ability.",
@@ -275,6 +280,7 @@
           "reality": "Registers fit situations. A text message written like a legal contract is as much a mismatch as a contract written like a text message. Competent speakers command several registers."
         }
       ],
+      "inClass": "Have students collect three examples of a genre they need, such as a scholarship essay, and list what the examples share: the sections, the tone, how they open and close. Then have them break one convention on purpose and explain what they expected the change to do for the reader.",
       "terms": [
         { "term": "genre", "def": "A recognizable type of spoken or written text with a shared purpose and conventional stages, such as a cover letter or a job interview." },
         { "term": "register", "def": "The kind of language typical of a situation, shaped by the topic, the relationship between participants, and the channel." },
@@ -285,7 +291,8 @@
       "sources": [
         { "cite": "Swales, J. M. (1990). Genre analysis: English in academic and research settings. Cambridge University Press.", "year": 1990, "kind": "book" },
         { "cite": "Biber, D., & Conrad, S. (2009). Register, genre, and style. Cambridge University Press.", "year": 2009, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511814358" },
-        { "cite": "Hyland, K. (2004). Genre and second language writing. University of Michigan Press.", "year": 2004, "kind": "book", "url": "https://doi.org/10.3998/mpub.23927" }
+        { "cite": "Hyland, K. (2004). Genre and second language writing. University of Michigan Press.", "year": 2004, "kind": "book", "url": "https://doi.org/10.3998/mpub.23927" },
+        { "cite": "Tardy, C. M. (2016). Beyond convention: Genre innovation in academic writing. University of Michigan Press.", "year": 2016, "kind": "book" }
       ],
       "prereqs": ["cohesion-and-coherence"],
       "related": ["systemic-functional-linguistics", "english-for-specific-purposes", "teaching-writing-approaches", "language-variation"],

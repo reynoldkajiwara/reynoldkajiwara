@@ -111,6 +111,7 @@
           "reality": "Most hold that accuracy matters and that some attention to language is necessary. The disagreement is about timing and method, not about whether grammar counts."
         }
       ],
+      "inClass": "During a task, listen for an error that several students are making. Stop for two minutes, put two of their sentences on the board beside accurate versions, let them see the difference, and send them back to the task. Note what you stopped for, so a later lesson can check whether the form is now in use.",
       "terms": [
         { "term": "focus on forms", "def": "Teaching language features one by one in a planned sequence, separate from communication." },
         { "term": "focus on meaning", "def": "Teaching through communication alone, with no deliberate attention to language features." },
@@ -154,6 +155,7 @@
           "reality": "Uptake only shows the feedback was noticed in the moment. Whether the form sticks has to be checked later, in new sentences the learner produces unaided."
         }
       ],
+      "inClass": "Design tasks in which each partner holds information the other needs, such as two versions of a map. Learners have to ask, check and rephrase, which creates natural moments for feedback. When you step in, choose on purpose: a recast keeps the talk moving, and a prompt such as 'Yesterday you...?' makes the learner do the repair.",
       "terms": [
         { "term": "recast", "def": "A reformulation of the learner's utterance that keeps the meaning and fixes the error, without saying an error was made." },
         { "term": "prompt", "def": "Any feedback move that withholds the correct form and pushes the learner to self-repair." },
@@ -221,7 +223,8 @@
       "explain": [
         "John Levis described two competing principles. The nativeness principle says learners should aim to sound like native speakers. The intelligibility principle says they should aim to be understood. The first held sway for decades, but it sets a goal that very few adult learners reach, however hard they work, and it treats an accent as a defect. Research has moved firmly to the second, though the first still shapes many classrooms.",
         "The key evidence comes from Murray Munro and Tracey Derwing, who separated three things. Intelligibility is how much a listener actually understands. Comprehensibility is how much effort understanding takes. Accentedness is how different the speech sounds from the listener's own variety. These are related but partly independent: speech judged heavily accented is often understood perfectly. So reducing accent and improving understanding are different projects, and the second is the one that serves learners.",
-        "This changes what gets taught. Priority goes to features that cause real breakdowns: word and sentence stress, and sound contrasts that distinguish many words. The English \"th\" sounds, by contrast, mark an accent but rarely cause misunderstanding. Jennifer Jenkins proposed a core of features that matter when non-native speakers talk to each other, though her list is debated. Listeners matter too. Understanding is shared work, and a listener's attitudes and familiarity with an accent affect what gets understood."
+        "This changes what gets taught. Priority goes to features that cause real breakdowns: word and sentence stress, and sound contrasts that distinguish many words. The English \"th\" sounds, by contrast, mark an accent but rarely cause misunderstanding. Jennifer Jenkins proposed a core of features that matter when non-native speakers talk to each other, though her list is debated. Listeners matter too. Understanding is shared work, and a listener's attitudes and familiarity with an accent affect what gets understood.",
+        "Understanding also depends on the listener. Rubin (1992) played American undergraduates the same recorded lecture, spoken by a native speaker of English, with a photograph of either a white or an Asian woman. Students who saw the Asian face reported more accent and understood less of the lecture."
       ],
       "example": "Munro and Derwing recorded Mandarin speakers of English and asked native English listeners to write down exactly what each speaker said, and to rate how strong the accent was and how hard the speech was to understand. Many utterances that listeners rated as heavily accented were transcribed without a single error. The listeners heard the accent clearly and understood every word anyway. Accent strength turned out to be a poor guide to whether communication succeeded.",
       "whyItMatters": "Students worry about their accents, and employers sometimes ask for \"accent reduction\". You can reframe both: the realistic, research-backed goal is clear, comfortable communication. It also bears on fair hiring, since a noticeable accent says little about how well someone can be understood.",
@@ -236,6 +239,7 @@
           "reality": "Very few adult learners end up indistinguishable from native speakers, and effort alone does not change that. Pronunciation does improve with instruction, so teaching time is best spent on what affects understanding."
         }
       ],
+      "inClass": "Agree on the goal with the learner at the start: being understood by the people they actually talk to. Then choose targets by whether they cause misunderstanding. A feature that marks someone as a second language speaker and confuses nobody can wait, and saying so openly saves the learner effort and worry.",
       "terms": [
         { "term": "intelligibility", "def": "The extent to which a listener actually understands what a speaker said." },
         { "term": "comprehensibility", "def": "A listener's sense of how easy or hard the speech is to understand." },
@@ -246,7 +250,8 @@
       "sources": [
         { "cite": "Levis, J. M. (2005). Changing contexts and shifting paradigms in pronunciation teaching. TESOL Quarterly, 39(3).", "year": 2005, "kind": "article", "url": "https://doi.org/10.2307/3588485" },
         { "cite": "Munro, M. J., & Derwing, T. M. (1995). Foreign accent, comprehensibility, and intelligibility in the speech of second language learners. Language Learning, 45(1), 73–97.", "year": 1995, "kind": "article", "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x" },
-        { "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.", "year": 2015, "kind": "book", "url": "https://doi.org/10.1075/lllt.42" }
+        { "cite": "Derwing, T. M., & Munro, M. J. (2015). Pronunciation fundamentals: Evidence-based perspectives for L2 teaching and research. John Benjamins.", "year": 2015, "kind": "book", "url": "https://doi.org/10.1075/lllt.42" },
+        { "cite": "Rubin, D. L. (1992). Nonlanguage factors affecting undergraduates' judgments of nonnative English-speaking teaching assistants. Research in Higher Education, 33(4), 511–531.", "year": 1992, "kind": "article" }
       ],
       "prereqs": ["phonemes-and-allophones"],
       "related": ["functional-load", "stress-rhythm-and-intonation", "accent-bias-linguistic-discrimination", "english-as-lingua-franca"],

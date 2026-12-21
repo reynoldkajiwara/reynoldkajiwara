@@ -231,8 +231,13 @@
         {
           "myth": "If a learner understands every word and the grammar of a sentence, they understand what the speaker meant.",
           "reality": "Meaning also depends on inferences about why the speaker said it. Learners with strong grammar can still miss hints, irony and indirect refusals."
+        },
+        {
+          "myth": "The more indirect a request is, the more polite it sounds.",
+          "reality": "Shoshana Blum-Kulka (1987) had speakers of English and Hebrew rate request forms. Hints, the most indirect type, were rated less polite than conventional forms such as 'Could you...'. A hint makes the listener work out what is wanted."
         }
       ],
+      "inClass": "Give learners short exchanges that end in an indirect reply, such as 'Is the library open?' answered with 'It's Sunday.' Ask what the reply means and which clue told them. Then have them write their own hints for a partner to decode. Comparing their readings makes the inference visible.",
       "terms": [
         {
           "term": "implicature",
@@ -261,6 +266,11 @@
           "year": 1983,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9780511813313"
+        },
+        {
+          "cite": "Blum-Kulka, S. (1987). Indirectness and politeness in requests: Same or different? Journal of Pragmatics, 11(2), 131–146.",
+          "year": 1987,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -298,6 +308,7 @@
           "reality": "That universality is the most debated part of the theory. Research on East Asian languages, among others, shows politeness grounded in social roles and expected forms, not only in protecting individual freedom."
         }
       ],
+      "inClass": "Give learners one request, such as asking for an extension, and have them write it for a close friend, a classmate and a professor. Comparing the three versions shows the choices proficient speakers make without thinking: how much to apologize, hedge and explain, depending on power, distance and the size of the favor.",
       "terms": [
         {
           "term": "face",

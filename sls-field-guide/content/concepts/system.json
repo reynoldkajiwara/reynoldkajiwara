@@ -13,7 +13,8 @@
       "explain": [
         "A prescriptive rule tells people how they ought to speak or write: do not end a sentence with a preposition, never say \"ain't\". A descriptive rule states what speakers of a variety actually do. English speakers say \"the big red ball\" and never \"the red big ball\". Nobody taught them that. It is grammar in the linguist's sense: the unconscious system that lets people build and understand sentences.",
         "Looked at this way, no variety is broken. William Labov showed in the 1960s that African American English, widely dismissed as careless, follows rules as strict as those of classroom English. The same has been shown for Hawaiʻi Creole (Pidgin) and for every dialect that has been studied closely. A speaker can make a mistake in Pidgin, which is only possible because Pidgin has rules.",
-        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one."
+        "This does not make prescriptive rules useless. Standard written English is a real convention with real gatekeeping power, and students deserve access to it. The linguist's point is narrower: the standard is one variety among many, raised up by history and power, not by better logic. Teaching it works best as adding a variety, not as repairing a faulty one.",
+        "Some familiar rules can be traced to particular books. Robert Lowth's grammar of 1762 allowed a preposition at the end of a sentence in conversation but judged it more graceful before the relative pronoun, as in 'the man of whom I spoke'. It also declared that two negatives in English cancel each other and make an affirmative, a judgment drawn from logic."
       ],
       "example": "Pidgin has four words for negation, and speakers do not swap them freely. \"No\" goes before a plain verb (\"She no like go\"). \"Neva\" negates the past (\"I neva see um\"). \"Nomo\" means there is none (\"Nomo rice\"). \"Nat\" negates a description (\"He nat da boss\"). Say \"I nomo see um\" and a Pidgin speaker hears an error. Kent Sakoda and Jeff Siegel set these rules out in their grammar of Pidgin.",
       "whyItMatters": "Students often arrive ashamed of how their family talks, or sure that linguistics is about correcting people. This distinction is among the first things a Second Language Studies course teaches, and it shapes how the field talks about Pidgin, accents and \"good English\". It lets you reassure a student without pretending the standard does not matter.",
@@ -28,6 +29,7 @@
           "reality": "Describing is not the same as approving everything. Linguists recognize that standard forms open doors at school and work. They object only to the claim that other varieties are illogical or lazy."
         }
       ],
+      "inClass": "Teach both views side by side. First describe what speakers really say, so students can follow real speech, including forms textbooks leave out. Then say which forms are expected in formal writing and what impression each choice makes. If a student asks whether a form is wrong, ask where it would be used and who would hear it.",
       "terms": [
         {
           "term": "prescriptive rule",
@@ -63,6 +65,11 @@
           "cite": "Pinker, S. (1994). The language instinct: How the mind creates language. William Morrow.",
           "year": 1994,
           "kind": "book"
+        },
+        {
+          "cite": "Lowth, R. (1762). A short introduction to English grammar: With critical notes. A. Millar and R. and J. Dodsley.",
+          "year": 1762,
+          "kind": "book"
         }
       ],
       "related": [
@@ -84,7 +91,7 @@
       "explain": [
         "Articulatory phonetics describes sounds by what the speaker's body does. A consonant gets three labels. Voicing: are the vocal folds vibrating? Place: where is the airflow blocked or narrowed, at the lips, the ridge behind the teeth, or the back of the mouth? Manner: how is it blocked, completely (a stop like [t]), partly with a hiss (a fricative like [s]), or with air sent through the nose (a nasal like [n])? So [b] is a voiced bilabial stop.",
         "Vowels have no blockage, so they are described by the shape of the mouth: how high the tongue is, how far forward or back it sits, and whether the lips are rounded. The vowel in \"see\" is high and front with spread lips. The vowel in \"sue\" is high and back with rounded lips. Many languages, French and German among them, also have front rounded vowels, which English lacks.",
-        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), first devised by language teachers in the 1880s, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
+        "Spelling is a poor guide to any of this. English writes one vowel sound many ways (\"see\", \"sea\", \"ski\", \"key\") and uses one letter for many sounds. The International Phonetic Alphabet (IPA), devised by an association that language teachers led by Paul Passy founded in 1886, solves that with one symbol per sound, written in square brackets. Dictionaries, pronunciation textbooks and speech researchers rely on it. The symbols only describe sounds. Which sound differences matter in a particular language is a separate question, taken up by phonology."
       ],
       "example": "Say \"sss\" and then \"zzz\" with your fingers on your throat. The tongue and lips do not move, but a buzz switches on for [z]. That buzz is voicing, and it is the only difference between the two sounds. A Spanish-speaking learner who says \"sue\" for \"zoo\" does not need to hear the word again louder. She needs to know that everything about her [s] is already right except the voicing.",
       "whyItMatters": "Pronunciation courses, speech technology and teacher training all use this vocabulary. If you can read a consonant chart, you can follow what a phonetics course covers, explain why it is hands-on and not memorization, and understand a student who says their trouble is with \"voicing\" or \"front vowels\".",
@@ -99,6 +106,7 @@
           "reality": "It is language-neutral. The same symbol stands for the same sound whether the word is English, Hawaiian or Zulu, which is what makes it useful to teachers and researchers."
         }
       ],
+      "inClass": "When a learner's pronunciation puzzles you, write what they said in IPA next to the target. The comparison often turns a vague complaint about accent into one specific difference, such as a short vowel where a long one belongs, or a voiceless sound where a voiced one belongs. Then teach that single adjustment in terms of place, manner or voicing.",
       "terms": [
         {
           "term": "voicing",
@@ -152,7 +160,8 @@
       "explain": [
         "Languages sort the endless variety of speech sounds into a small set of categories that matter for meaning. Each category is a phoneme, written between slashes. English treats /l/ and /r/ as different phonemes because swapping them changes the word: \"light\" and \"right\". A pair of words like that, differing in one sound, is a minimal pair, and finding one is the standard proof that two sounds are separate phonemes.",
         "A phoneme is not one exact sound. The /p/ in \"pin\" comes with a puff of air, and the /p/ in \"spin\" does not. English speakers hear both as the same sound because the difference never distinguishes words. These predictable variants are allophones. What counts as an allophone depends on the language: in Thai, Hindi and Korean, that puff of air does distinguish words.",
-        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice."
+        "This is why an accent is not a matter of lazy ears or tongues. From infancy, listeners tune in to the contrasts of their own language and learn to ignore the rest. An adult learner then hears two new sounds as one familiar category and has trouble both hearing and producing the difference. Training helps, and adults do improve, but new contrasts take time and focused listening practice.",
+        "The concept of the phoneme goes back to Jan Baudouin de Courtenay and his student Mikołaj Kruszewski, from the 1870s. Nikolai Trubetzkoy of the Prague School systematized it in Principles of Phonology (1939)."
       ],
       "example": "In Hawaiian, the ʻokina (a glottal stop) and vowel length are both phonemic. \"Kou\" means \"your\" and \"koʻu\" means \"my\". \"Pau\" is \"finished\", \"paʻu\" is \"soot\" and \"pāʻū\" is a woman's skirt. To an English speaker these can sound alike, because English uses neither feature to tell words apart. Leaving out the ʻokina or the kahakō (the macron that marks a long vowel) is a spelling error that can produce a different word.",
       "whyItMatters": "It explains what an accent is and why a student's pronunciation trouble is often predictable from their first language. It is also the technical reason that writing Hawaiʻi and Mānoa correctly is not decoration: the ʻokina and kahakō mark real sound contrasts.",
@@ -167,6 +176,7 @@
           "reality": "It is a consonant letter standing for a glottal stop, as much a part of the word as k or p. Words with and without it are different words."
         }
       ],
+      "inClass": "When a learner cannot hear a contrast, explain that it comes from the categories of their first language and that their ears are working normally. Then practice with minimal pairs, words that differ only in that sound, such as 'ship' and 'sheep': first hearing which word was said, then saying each one so that a partner can tell them apart.",
       "terms": [
         {
           "term": "phoneme",
@@ -201,6 +211,11 @@
         {
           "cite": "Yule, G. (2020). The study of language (7th ed.). Cambridge University Press.",
           "year": 2020,
+          "kind": "book"
+        },
+        {
+          "cite": "Trubetzkoy, N. S. (1939). Grundzüge der Phonologie [Principles of phonology]. Travaux du Cercle Linguistique de Prague, 7.",
+          "year": 1939,
           "kind": "book"
         }
       ],
@@ -315,6 +330,7 @@
           "reality": "Tone is ordinary phonology. Children acquire it as readily as consonants, and what matters is relative pitch within a speaker's own range, not musical talent."
         }
       ],
+      "inClass": "For speaking, teach one habit before the others: make one word in each phrase stand out, the word that carries the new information. Practice it in short dialogues, where the previous turn decides which word that is, as in 'I asked for TEA' after someone has brought coffee. Leave the finer points of intonation for later.",
       "terms": [
         {
           "term": "prosody",
@@ -392,8 +408,13 @@
         {
           "myth": "Reduced forms like gonna and wanna are lazy or incorrect English.",
           "reality": "They are a normal, rule-governed part of fluent speech, used by educated speakers everywhere. Writing them is informal, but saying them is simply how English sounds at natural speed."
+        },
+        {
+          "myth": "Speaking clearly means pronouncing every word fully and separately.",
+          "reality": "Fluent speakers of English reduce and link words in every register, including careful ones. A learner who gives each function word a full vowel sounds as if they are stressing it, and listeners lose track of which words matter."
         }
       ],
+      "inClass": "Teach connected speech first as a listening skill. Dictate short stretches of natural speech and let students discover that 'want to' and 'going to' do not sound the way they are written. Then write the full and reduced forms side by side. Invite students to bring in a clip they could not follow and work through one line together.",
       "terms": [
         {
           "term": "reduction",
@@ -468,6 +489,7 @@
           "reality": "Many accent features barely affect understanding. Research on intelligibility and functional load suggests focusing first on contrasts that keep many common words apart, because errors there are the ones that cause misunderstandings."
         }
       ],
+      "inClass": "With only a few hours of tutoring, choose two or three targets. List the learner's errors, rank them by functional load, and start at the top. Tell the learner why a noticeable feature such as the th sound is not on the list: it rarely changes which word a listener hears.",
       "terms": [
         {
           "term": "functional load",
@@ -529,7 +551,8 @@
       "explain": [
         "Writing systems link marks to different levels of language. Alphabets, like those of English, Spanish and Korean (whose letters are grouped into syllable blocks), map letters to individual sounds. Syllabaries, like Japanese hiragana and katakana, give one symbol to each syllable. Chinese characters, and the Japanese kanji borrowed from them, mainly represent morphemes (units of meaning), with sound only partly signaled. Many systems mix levels: written Japanese uses all three kinds at once.",
         "Within alphabets, orthographic depth describes how consistent the spelling-to-sound mapping is. Finnish, Spanish and Italian are shallow: spelling tells you pronunciation almost every time. English and French are deep: compare though, through and tough. The orthographic depth hypothesis of Leonard Katz and Ram Frost holds that readers of shallow systems lean more on sounding words out, while readers of deep systems rely more on recognizing whole words and morphemes. A large European study found that children learning shallow orthographies reach accurate decoding sooner than children learning English.",
-        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support."
+        "For second language readers, Keiko Koda and others have shown that reading skills carry over from the first writing system, and that the distance between the two systems matters. A Spanish reader brings sound-by-sound decoding habits to English, which help and sometimes mislead. A Chinese reader may bring strong visual and morphological strategies but find English letter-sound decoding new. Neither profile is a deficit. Each needs different support.",
+        "A spelling system can also be designed for a language. In the 1970s the linguist Carol Odo devised a phonemic spelling for Pidgin, the Odo orthography, in which each symbol stands for one sound: Pidgin itself is spelled pijin. Kent Sakoda and Jeff Siegel's Pidgin Grammar (2003) uses it."
       ],
       "example": "Two students start a first-year Japanese course: a Mandarin speaker and an English speaker. Both learn hiragana within weeks, because a syllabary is small and regular. Kanji are another story. The Mandarin speaker already knows the meaning of many characters, though not their Japanese pronunciations, while the English speaker must learn each one from scratch. Same course, same textbook, very different reading loads.",
       "whyItMatters": "It explains why the same language course is harder for some students than others, and why reading in Japanese, Chinese or Korean may need more time than reading in Spanish. It also lets an advisor answer the question 'Why is English spelling so hard?' with an actual reason.",
@@ -540,6 +563,7 @@
           "reality": "A few began as pictures, but most characters combine a part that signals meaning with a part that hints at pronunciation. They mainly represent morphemes, and readers still activate sound when they read."
         }
       ],
+      "inClass": "To show what a shallow spelling system demands, have students transcribe one minute of recorded Pidgin in the Odo orthography. Because each symbol stands for one sound, they have to write what was said and cannot fall back on the English word they expected to hear. Then compare the result with the same words in English spelling.",
       "terms": [
         {
           "term": "orthographic depth",
@@ -577,6 +601,11 @@
           "year": 2005,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9781139524841"
+        },
+        {
+          "cite": "Sakoda, K., & Siegel, J. (2003). Pidgin grammar: An introduction to the creole language of Hawaiʻi. Bess Press.",
+          "year": 2003,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -619,6 +648,7 @@
           "reality": "Learners can often state the rule and still omit the ending in real-time speech. Using inflection reliably is a late development, and the pattern is similar across many learners."
         }
       ],
+      "inClass": "Teach common word parts directly: prefixes such as un- and re-, suffixes such as -tion and -able, and frequent roots. Have students take apart a long word from their reading and build other words from the same root. A learner who knows the parts can work out many new words and learns vocabulary in families.",
       "terms": [
         {
           "term": "morpheme",
@@ -701,6 +731,7 @@
           "reality": "They reflect how hard these words are to perceive and how differently languages handle them. Speakers of languages without articles may need years to use them consistently."
         }
       ],
+      "inClass": "Find out early whether a learner's first language has articles and how it handles prepositions, since that predicts many errors with 'a', 'the', 'in' and 'on'. In reading lessons, have students circle the function words in a short passage. They see how much of the sentence's structure those small, unstressed words carry.",
       "terms": [
         {
           "term": "content word",
@@ -755,7 +786,8 @@
       "explain": [
         "A sentence is not just a string of words. Words group into phrases, called constituents, that behave as single units. In The student from Korea passed the exam, the student from Korea is one unit: you can replace it with she, or use it alone to answer Who passed? The exam is a unit too, sitting inside a larger verb phrase, passed the exam. These groupings nest inside one another, which linguists draw as tree diagrams.",
         "Hierarchy explains things a flat string cannot. I saw the man with the telescope is ambiguous because with the telescope can attach to saw (I used it) or to the man (he had it). Grammatical rules also refer to structure, not word position. To question The man who is tall is happy, English fronts the is of the main clause, not the first is: Is the man who is tall happy? Noam Chomsky used examples like this to argue that grammar is structure-dependent.",
-        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses."
+        "Linguists still disagree about what this structure is. Generative linguists treat it as a system of abstract rules, possibly shaped by an innate capacity. Usage-based and construction grammar researchers see phrases as patterns learned from experience. Both camps agree that constituents are real, and learner data fit that: second language learners build up structure in stages, from strings of words to phrases to embedded clauses.",
+        "Chomsky's sentence 'Colorless green ideas sleep furiously' (1957) makes a related point. English speakers recognize it as well formed even though it means nothing, and they reject the same words in reverse order. Their judgment rests on structure, apart from meaning."
       ],
       "example": "A Spanish-speaking learner of English writes: My teacher gave me a book very interesting. Every word is correct English, and the sentence's big pieces are in the right order. The problem is inside one phrase. A book very interesting puts the adjective phrase after the noun, the Spanish order (un libro muy interesante). The fix is to rebuild that noun phrase as a very interesting book, not to change any words.",
       "whyItMatters": "Many grammar corrections are really about phrase structure: where an adjective sits in a noun phrase, or what attaches to what. Seeing that sentences have layers helps a coordinator follow the syntax courses in the curriculum and understand why linguistics students spend weeks drawing trees.",
@@ -766,6 +798,7 @@
           "reality": "Order matters, but grammatical rules operate on groupings of words. Questions, ambiguity and pronoun use all depend on which words form a phrase, not just on where each word sits."
         }
       ],
+      "inClass": "In reading lessons, have students mark phrase boundaries in long sentences with slashes or brackets before they answer questions. Understanding a long sentence depends on grouping it correctly, and a learner who groups 'the student from Korea' as one unit has done half the work. Pairs compare their markings and talk through any differences.",
       "terms": [
         {
           "term": "constituent",
@@ -838,6 +871,7 @@
           "reality": "They express it with time words, context and aspect markers. Every language can say when something happened. Languages differ in what the grammar forces speakers to state."
         }
       ],
+      "inClass": "Find out how a learner's first language marks time: with verb endings, with particles, or with time words and context. That predicts which English distinctions they will skip. Then teach from meaning. Put 'I lived here for three years' beside 'I have lived here for three years' and ask which speaker still lives here.",
       "terms": [
         {
           "term": "tense",
@@ -917,6 +951,7 @@
           "reality": "Typology classifies; it does not rank. Isolating languages express the same meanings through word order, particles and context. Every language is complex somewhere. Each simply puts its complexity in different places."
         }
       ],
+      "inClass": "Find out the basic word order of a learner's first language early. It predicts many errors in questions and relative clauses. Japanese, for instance, puts the verb last and the relative clause before the noun. Share the prediction with the learner, so that a stubborn error becomes a known difference to work on.",
       "terms": [
         {
           "term": "basic word order",
@@ -1529,6 +1564,7 @@
           "reality": "Conventional indirectness is often the normal, polite way to perform an act. \"Could you send me the form?\" is perfectly clear to anyone who knows the convention."
         }
       ],
+      "inClass": "Take one act, such as turning down an invitation, and compare how it is done in the students' languages and in English. Students describe their own conventions first, then look at English examples. The comparison shows that one act can take very different forms, and that a form which sounds polite in one language may sound odd in another.",
       "terms": [
         {
           "term": "performative",
@@ -1601,8 +1637,13 @@
         {
           "myth": "If a learner understands every word and the grammar of a sentence, they understand what the speaker meant.",
           "reality": "Meaning also depends on inferences about why the speaker said it. Learners with strong grammar can still miss hints, irony and indirect refusals."
+        },
+        {
+          "myth": "The more indirect a request is, the more polite it sounds.",
+          "reality": "Shoshana Blum-Kulka (1987) had speakers of English and Hebrew rate request forms. Hints, the most indirect type, were rated less polite than conventional forms such as 'Could you...'. A hint makes the listener work out what is wanted."
         }
       ],
+      "inClass": "Give learners short exchanges that end in an indirect reply, such as 'Is the library open?' answered with 'It's Sunday.' Ask what the reply means and which clue told them. Then have them write their own hints for a partner to decode. Comparing their readings makes the inference visible.",
       "terms": [
         {
           "term": "implicature",
@@ -1631,6 +1672,11 @@
           "year": 1983,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9780511813313"
+        },
+        {
+          "cite": "Blum-Kulka, S. (1987). Indirectness and politeness in requests: Same or different? Journal of Pragmatics, 11(2), 131–146.",
+          "year": 1987,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1668,6 +1714,7 @@
           "reality": "That universality is the most debated part of the theory. Research on East Asian languages, among others, shows politeness grounded in social roles and expected forms, not only in protecting individual freedom."
         }
       ],
+      "inClass": "Give learners one request, such as asking for an extension, and have them write it for a close friend, a classmate and a professor. Comparing the three versions shows the choices proficient speakers make without thinking: how much to apologize, hedge and explain, depending on power, distance and the size of the favor.",
       "terms": [
         {
           "term": "face",
@@ -1730,7 +1777,8 @@
       "explain": [
         "Pragmatics is the study of how people use language in context to get things done and manage relationships. Second language pragmatics asks how learners come to do this in a new language. Jenny Thomas, building on Geoffrey Leech, drew a distinction that still organizes the field. Pragmalinguistic knowledge is the linguistic toolkit: the phrases and grammar available for requesting, refusing or apologizing. Sociopragmatic knowledge is the social judgment: how much directness, deference or apology a given situation and relationship call for.",
         "Pragmatic failure happens when a listener takes a meaning the speaker did not intend. Thomas observed that it is treated differently from a grammar mistake. A wrong verb ending marks someone as a learner. A request that is too direct, or thanks that seem too thin, marks them as rude, pushy or cold, and listeners rarely realize language is the cause. Such missteps can come from carrying over first-language norms, and they occur even among very advanced learners.",
-        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot."
+        "Shoshana Blum-Kulka, Gabriele Kasper and colleagues compared requests and apologies across languages, and Kasper and Kenneth Rose traced how learners develop. Reviews by Rose, Naoko Taguchi and others conclude that pragmatics can be taught, and that explicit explanation with practice tends to help. The field has also rethought its yardstick. Learners are not obliged to copy native speakers. Some knowingly keep their own ways of being polite, and where English is a lingua franca, norms are negotiated on the spot.",
+        "Advanced grammar does not bring this awareness with it. Bardovi-Harlig and Dörnyei (1998) found that learners studying English as a school subject in Hungary rated grammar errors as more serious than pragmatic ones, while learners living in the United States rated them the other way round."
       ],
       "example": "A new international graduate student emails a professor she has never met: \"Professor, I want to join your seminar. Send me the syllabus.\" Her grammar is flawless. The professor reads the message as demanding. The student already had \"Could you\" and \"I was wondering if\" in her toolkit. What she lacked was the sociopragmatic sense that a first request to a professor in this setting calls for them. Nobody had told her, and nothing in a grammar book would.",
       "whyItMatters": "This concept can change how you read an email or an office visit. A student who seems abrupt may be translating politeness norms, not showing disrespect. It also matters for the job search: cover letters, interviews and follow-up emails are pragmatic performances, and they can be taught.",
@@ -1745,6 +1793,7 @@
           "reality": "Learners need to know the local conventions and how they will be heard. Whether to follow them is their choice, and many settings have no single native norm to copy."
         }
       ],
+      "inClass": "Give learners the usual English shape of an act. A refusal of an invitation, for example, often runs: thanks, regret, a reason, an alternative. Let them practice it in short role plays and talk about how each version will be heard. Leave the choice of how far to adopt it to them.",
       "terms": [
         {
           "term": "pragmalinguistic knowledge",
@@ -1787,6 +1836,11 @@
           "cite": "Taguchi, N., & Roever, C. (2017). Second language pragmatics. Oxford University Press.",
           "year": 2017,
           "kind": "book"
+        },
+        {
+          "cite": "Bardovi-Harlig, K., & Dörnyei, Z. (1998). Do language learners recognize pragmatic violations? Pragmatic versus grammatical awareness in instructed L2 learning. TESOL Quarterly, 32(2), 233–259.",
+          "year": 1998,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1952,7 +2006,8 @@
       "explain": [
         "People recognize a recipe, a eulogy or a cover letter within seconds. A genre is a type of text, spoken or written, that a community uses again and again for the same purpose and that has settled into conventional stages. John Swales showed this for research article introductions, which typically make three moves: establish the territory, point to a gap (the niche), and occupy it with the present study. J. R. Martin, working on school writing in Australia, defined genre as a staged, goal-oriented social process.",
         "Register is about the language itself. It is the set of features typical of a situation: who is communicating, about what, and through what channel. Douglas Biber's corpus studies count features across many texts and show, for instance, that conversation is full of pronouns and short clauses while academic prose packs information into long noun phrases. Scholars use the two terms in somewhat different ways. A common shorthand is that genre describes the whole text and its structure, and register describes the wording that runs through it.",
-        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge."
+        "Both can be analyzed and taught explicitly, and genre-based teaching is now central to English for academic purposes, as in the work of Ken Hyland. The argument for it is fairness: conventions that insiders absorb over years can be shown to newcomers directly. The worry is that genres get taught as rigid templates, or that students learn to reproduce powerful forms without questioning them. Good genre teaching treats conventions as patterns with reasons behind them, which writers can follow, bend or challenge.",
+        "Christine Tardy (2016) studied how writers depart from genre conventions. She defines innovation as a departure from convention that the intended audience judges effective, and she points out that the freedom to innovate is unevenly distributed. An established scholar who opens an article with a personal story is read as confident. A student or a second language writer who does the same is more often read as not knowing the rules."
       ],
       "example": "A senior drafts her first cover letter. It opens \"Hey, I saw your ad and I think this job would be awesome for me,\" then tells her life story in order. A career advisor shows her three real letters. Together they find the stages: name the position, match your experience to its needs, ask for an interview. They also notice the register: full sentences, no slang, confident but not chatty. Her second draft follows the genre, and she can explain why.",
       "whyItMatters": "Advising and job-search work is genre teaching: personal statements, résumés, cover letters, interviews, emails to professors. Seeing these as genres with stages and a register makes them teachable. It also reframes a weak first draft as unfamiliarity with a convention, not as poor writing ability.",
@@ -1967,6 +2022,7 @@
           "reality": "Registers fit situations. A text message written like a legal contract is as much a mismatch as a contract written like a text message. Competent speakers command several registers."
         }
       ],
+      "inClass": "Have students collect three examples of a genre they need, such as a scholarship essay, and list what the examples share: the sections, the tone, how they open and close. Then have them break one convention on purpose and explain what they expected the change to do for the reader.",
       "terms": [
         {
           "term": "genre",
@@ -2008,6 +2064,11 @@
           "year": 2004,
           "kind": "book",
           "url": "https://doi.org/10.3998/mpub.23927"
+        },
+        {
+          "cite": "Tardy, C. M. (2016). Beyond convention: Genre innovation in academic writing. University of Michigan Press.",
+          "year": 2016,
+          "kind": "book"
         }
       ],
       "prereqs": [

@@ -51,7 +51,7 @@
       "gist": "Grammar-translation teaches a language through rules explained in the students' own language and translation of written sentences, building knowledge about the language more than ability to use it.",
       "explain": [
         "A grammar-translation lesson is taught in the students' own language. The teacher explains a rule, students memorize a list of vocabulary with translations, and then they translate sentences or passages in both directions. Reading and writing come first, accuracy is prized, and little time goes to speaking or listening. The approach grew out of the way Latin and Greek were taught and spread to modern languages in nineteenth-century European schools.",
-        "It was never built on a theory of how languages are learned, and reformers at the end of the nineteenth century were already attacking it for producing students who could analyze a sentence but not hold a conversation. It has survived anyway. It is easy to run with large classes, it does not require a teacher who speaks the language fluently, and it matches exams that test reading and grammar.",
+        "It was never built on a theory of how languages are learned, and reformers at the end of the nineteenth century, among them Henry Sweet in England, Wilhelm Viëtor in Germany and Paul Passy in France, were already attacking it for producing students who could analyze a sentence but not hold a conversation. It has survived anyway. It is easy to run with large classes, it does not require a teacher who speaks the language fluently, and it matches exams that test reading and grammar.",
         "The field's present view is more careful than simple rejection. Explaining grammar and using the students' own language are both supported by research when they serve communication, and translation has been reargued as a useful skill and a useful learning activity. The weakness of grammar-translation lies in what it leaves out: listening, speaking, and practice at using the language for a purpose."
       ],
       "example": "Picture a high school English class in many parts of the world. The teacher writes the rule for the past perfect on the board in the students' language. Students copy twenty words with their equivalents. Homework is ten sentences to translate, such as \"The farmer had sold the horse before his brother arrived.\" After several years, students can read a text with a dictionary and score well on a grammar test, yet struggle to order lunch.",
@@ -67,6 +67,7 @@
           "reality": "Neither is harmful in itself. Research supports explicit grammar teaching and principled use of the learners' own language. The trouble comes when they are the whole diet and learners never use the language to communicate."
         }
       ],
+      "inClass": "Use translation on purpose. Have pairs translate a short passage, then compare their version with another pair's. The disagreements show exactly where the two languages differ, and students remember the points they argued about. Keep it to one activity in a lesson that also gives students time to listen and speak.",
       "terms": [
         { "term": "deductive teaching", "def": "Giving the rule first and then having learners apply it to examples." },
         { "term": "Reform Movement", "def": "A late nineteenth-century push by teachers and phoneticians to put speech and connected texts, not isolated translated sentences, at the center of language teaching." },
@@ -92,7 +93,7 @@
       "explain": [
         "The Audiolingual Method took shape in the United States in the 1940s and 1950s, drawing on intensive wartime language programs for military personnel. It joined two ideas of its day. Structural linguistics described a language as a system of sentence patterns. Behaviorist psychology described learning as habit formation: a stimulus, a response, and reinforcement. Put together, learning a language meant overlearning its patterns until they came out automatically.",
         "In class, speech came before writing. Students memorized a dialogue, then worked through drills: repeating a sentence (repetition), swapping in a new word on cue (substitution), or turning a statement into a question (transformation). The students' own language was kept out, grammar was rarely explained, and errors were corrected immediately so that bad habits would not form. Charles Fries and Robert Lado argued that comparing the two languages would show which patterns needed the most drilling.",
-        "The method lost its footing from the 1960s. Noam Chomsky argued that speakers create sentences they have never heard, which habit cannot explain. Research on learner errors showed that many are a normal part of development, not bad habits. And teachers saw that students who drilled perfectly could not always use the patterns in real conversation.",
+        "The method lost its footing from the 1960s. Noam Chomsky argued that speakers create sentences they have never heard, which habit cannot explain. Research on learner errors showed that many are a normal part of development, not bad habits. And teachers saw that students who drilled perfectly could not always use the patterns in real conversation. Scherer and Wertheimer (1964) compared audiolingual and traditional German classes at the University of Colorado and found that each group did better at what it had practiced, with no overall winner.",
         "What survives is the insight that fluency takes a great deal of practice. Present-day theories agree, with one condition: practice works best when learners are expressing meaning, not repeating forms they do not need to understand."
       ],
       "example": "Teacher: \"I'm going to the bank.\" Class: \"I'm going to the bank.\" Teacher: \"Post office.\" Class: \"I'm going to the post office.\" Teacher: \"She.\" Class: \"She's going to the post office.\" The chorus is fast and nearly perfect. Then the bell rings, a visitor asks one student where she is headed, and she freezes. She has practiced the pattern many times without ever choosing it to say something she meant.",
@@ -108,6 +109,7 @@
           "reality": "Practice is essential for fluency. What fell out of favor is mechanical drilling, where a learner can produce the right form without attending to what it means."
         }
       ],
+      "inClass": "Keep the useful piece of the method. A minute of choral repetition helps with the pronunciation and rhythm of a new phrase. Then move straight to an exchange where students choose what to say, such as asking a partner about the weekend, so the phrase gets attached to something they mean.",
       "terms": [
         { "term": "pattern drill", "def": "An exercise in which learners say a sentence frame aloud again and again, changing one element on cue." },
         { "term": "habit formation", "def": "The behaviorist account of learning as responses strengthened by repetition and reinforcement." },
@@ -117,7 +119,8 @@
       "sources": [
         { "cite": "Fries, C. C. (1945). Teaching and learning English as a foreign language. University of Michigan Press.", "year": 1945, "kind": "book" },
         { "cite": "Lado, R. (1957). Linguistics across cultures: Applied linguistics for language teachers. University of Michigan Press.", "year": 1957, "kind": "book" },
-        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" }
+        { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" },
+        { "cite": "Scherer, G. A. C., & Wertheimer, M. (1964). A psycholinguistic experiment in foreign-language teaching. McGraw-Hill.", "year": 1964, "kind": "book" }
       ],
       "prereqs": ["grammar-translation-method"],
       "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model"],
@@ -148,6 +151,7 @@
           "reality": "Norms for requests, refusals or silence differ across communities, and learners are rarely corrected on them. Slips here tend to be read as rudeness, not as language problems, so they are worth teaching."
         }
       ],
+      "inClass": "When a student says 'my Japanese is intermediate', ask: for what? Reading manga, handling a job interview and writing a research summary draw on different parts of competence. Ask which part lets them down: the grammar, knowing what fits the situation, linking ideas, or recovering when talk breaks down. The answer points to what to practice.",
       "terms": [
         { "term": "grammatical competence", "def": "Command of the vocabulary, pronunciation, word forms and sentence rules of a language." },
         { "term": "sociolinguistic competence", "def": "Knowing what is appropriate to say, and how, given the setting, the topic and the relationship between speakers." },
@@ -192,6 +196,7 @@
           "reality": "Amount of talk is not the test. Reciting a dialogue is talk without communication. The test is whether learners are exchanging meanings that the other person does not already know."
         }
       ],
+      "inClass": "Test an activity by asking whether anyone needs to find something out. If both partners can already see the answer, the students are practicing sentences. Hide half of the information from each partner, as in the car schedule example, and the same activity gives them a reason to talk.",
       "terms": [
         { "term": "information gap", "def": "A situation in which each participant holds information the other lacks, so they must communicate to complete the activity." },
         { "term": "notional-functional syllabus", "def": "A course plan organized by meanings (such as time or quantity) and functions (such as requesting or apologizing) in place of grammar points." },
@@ -218,7 +223,7 @@
       "gist": "Task-based teaching builds a course around things people need to do with the language, and deals with grammar and vocabulary as the need arises in doing them.",
       "explain": [
         "A task is an activity where meaning comes first, there is a gap to close or a problem to solve, learners use whatever language they have, and success is judged by the outcome, not by whether a target structure was used. Booking a clinic appointment is a task. Filling blanks with the past tense is an exercise. In TBLT (Task-Based Language Teaching), tasks are the units a course is built from.",
-        "The idea has several sources. In south India, N. S. Prabhu ran a school project in which children learned English by solving problems, with no grammar syllabus. Michael Long argued from acquisition research that learners do not master structures in the order a textbook presents them. A course should start from what learners need to do and draw attention to language as problems arise, which he called focus on form. Peter Skehan and Rod Ellis built up the research, and Jane Willis gave teachers a workable lesson framework.",
+        "The idea has several sources. In south India, N. S. Prabhu's Bangalore Project (1979 to 1984) taught children English through problem solving, with no grammar syllabus. Michael Long argued from acquisition research that learners do not master structures in the order a textbook presents them. A course should start from what learners need to do and draw attention to language as problems arise, which he called focus on form. Peter Skehan and Rod Ellis built up the research, and Jane Willis gave teachers a workable lesson framework.",
         "A common lesson shape has three phases. Before the task, the teacher sets up the topic and useful language. During the task, learners work in pairs or groups and then report to the class. Afterward, attention turns to language: what was needed, what went wrong, what to practice.",
         "TBLT is debated. Critics argue that beginners and learners with a few hours a week need language presented and practiced first, and that many claims rest on theory more than on classroom trials. Supporters point to a growing set of program evaluations with positive results. Many teachers settle on task-supported teaching, where tasks are added to a conventional syllabus as the place language gets used."
       ],
@@ -235,6 +240,7 @@
           "reality": "A task needs a focus on meaning, some gap or problem, freedom to choose one's own language, and an outcome beyond showing off a form. A crossword on irregular verbs is an exercise."
         }
       ],
+      "inClass": "Plan from the world outside the classroom. Ask what students will need to do in the language, such as booking an appointment by phone, and build the lesson around doing it with support. Choose the grammar to work on after watching them try. A grammar point is the wrong starting place.",
       "terms": [
         { "term": "task", "def": "An activity in which learners use the language to reach an outcome, with meaning first and no prescribed forms." },
         { "term": "target task", "def": "A real-world thing learners will need to do with the language, identified through needs analysis." },
@@ -245,7 +251,8 @@
       "sources": [
         { "cite": "Long, M. H. (1985). A role for instruction in second language acquisition: Task-based language teaching. In K. Hyltenstam & M. Pienemann (Eds.), Modelling and assessing second language acquisition. Multilingual Matters.", "year": 1985, "kind": "chapter" },
         { "cite": "Ellis, R. (2003). Task-based language learning and teaching. Oxford University Press.", "year": 2003, "kind": "book" },
-        { "cite": "Long, M. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.", "year": 2015, "kind": "book" }
+        { "cite": "Long, M. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.", "year": 2015, "kind": "book" },
+        { "cite": "Prabhu, N. S. (1987). Second language pedagogy. Oxford University Press.", "year": 1987, "kind": "book" }
       ],
       "prereqs": ["communicative-language-teaching"],
       "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt"],
