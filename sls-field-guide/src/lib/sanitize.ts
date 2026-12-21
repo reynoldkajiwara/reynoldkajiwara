@@ -12,7 +12,7 @@
  * It never throws. Valid records are passed through as they are (not copied), so it stays cheap
  * on a full bundle; a record is copied only when something in it has to change.
  */
-import { DESIGNATIONS, STRAND_IDS } from './types';
+import { DESIGNATIONS, STRAND_IDS, WATCH_HOSTS } from './types';
 import type { Content, Item } from './types';
 
 type Rec = Record<string, unknown>;
@@ -135,6 +135,35 @@ function fixSource(r: Rec): Rec | null {
 }
 const sources = (v: unknown) => recList(v, fixSource);
 
+/** Whether `url` is an https address on one of the Watch hosts (or a subdomain of one, such as www.youtube.com). */
+export function isWatchUrl(url: unknown): boolean {
+  if (!isStr(url) || !/^https:\/\/\S+$/.test(url)) return false;
+  let host: string;
+  try {
+    const u = new URL(url);
+    if (u.protocol !== 'https:' || u.username || u.password || u.port) return false;
+    host = u.hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  return WATCH_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+}
+
+/** A Watch link: kept with a title, a maker and an allowed https address; a bad running time is removed. */
+function fixWatch(r: Rec): Rec | null {
+  if (!hasText(r.title) || !hasText(r.by) || !isWatchUrl(r.url)) return null;
+  const m = r.minutes;
+  if (m === undefined || (Number.isInteger(m) && (m as number) > 0 && (m as number) <= 600)) return r;
+  const p = new Patch(r);
+  p.set('minutes', undefined);
+  return p.out;
+}
+/** At most three Watch links, each one fixed or dropped. */
+const watchList = (v: unknown) => {
+  const xs = recList(v, fixWatch);
+  return xs.length > 3 ? xs.slice(0, 3) : xs;
+};
+
 const pairOf = (a: string, b: string) => (r: Rec): Rec | null => (isStr(r[a]) && isStr(r[b]) ? r : null);
 
 // ───────────────────────── one record of each kind ─────────────────────────
@@ -170,6 +199,8 @@ function fixConcept(r: Rec, strands: ReadonlySet<string>): Fixed {
   p.list('misconceptions', (v) => recList(v, pairOf('myth', 'reality')), true);
   p.list('terms', (v) => recList(v, pairOf('term', 'def')), true);
   p.optText('inClass');
+  p.list('watch', watchList, true);
+  if (Array.isArray(p.get('watch')) && !(p.get('watch') as unknown[]).length) p.set('watch', undefined);
   p.optText('hawaii');
   p.optText('manoa');
   p.oneOf('confidence', ['high', 'medium'], 'medium');

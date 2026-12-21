@@ -77,6 +77,10 @@
           "url": "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
         }
       ],
+      "watch": [
+        { "title": "Sociolinguistics: Crash Course Linguistics #7", "url": "https://www.youtube.com/watch?v=of4XzrbkknM", "by": "CrashCourse" },
+        { "title": "What makes a language... a language?", "url": "https://www.ted.com/talks/martin_hilpert_what_makes_a_language_a_language", "by": "Martin Hilpert" }
+      ],
       "prereqs": [],
       "related": [
         "descriptive-vs-prescriptive-grammar",
@@ -406,6 +410,9 @@
           "url": "https://law.resource.org/pub/us/case/reporter/F2/876/876.F2d.896.36-3_8.html"
         }
       ],
+      "watch": [
+        { "title": "The Significance of Linguistic Profiling", "url": "https://www.ted.com/talks/john_baugh_the_significance_of_linguistic_profiling", "by": "John Baugh" }
+      ],
       "prereqs": [
         "standard-language-ideology"
       ],
@@ -500,6 +507,9 @@
           "kind": "report",
           "url": "https://www.gao.gov/products/gao-20-491"
         }
+      ],
+      "watch": [
+        { "title": "The Significance of Linguistic Profiling", "url": "https://www.ted.com/talks/john_baugh_the_significance_of_linguistic_profiling", "by": "John Baugh" }
       ],
       "prereqs": [
         "language-ideologies",

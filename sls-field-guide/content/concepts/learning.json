@@ -233,6 +233,13 @@
           "url": "https://doi.org/10.4324/9781315617046"
         }
       ],
+      "watch": [
+        {
+          "title": "Language Acquisition and Universal Grammar",
+          "url": "https://www.youtube.com/watch?v=MLNFGWJOXjA",
+          "by": "The Ling Space"
+        }
+      ],
       "prereqs": [
         "behaviorism-contrastive-analysis"
       ],
@@ -713,6 +720,13 @@
           "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.",
           "year": 2021,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Stephen Krashen on Language Acquisition and Comprehensible Input",
+          "url": "https://www.youtube.com/watch?v=oxefwHMYTQ0",
+          "by": "Flalingo"
         }
       ],
       "prereqs": [
@@ -2294,6 +2308,18 @@
           "year": 1984,
           "kind": "article",
           "url": "https://doi.org/10.1016/s0163-6383(84)80022-3"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Language Acquisition: Crash Course Linguistics #12",
+          "url": "https://www.youtube.com/watch?v=Ccsf0yX7ECg",
+          "by": "CrashCourse"
+        },
+        {
+          "title": "The linguistic genius of babies",
+          "url": "https://www.ted.com/talks/patricia_kuhl_the_linguistic_genius_of_babies",
+          "by": "Patricia Kuhl"
         }
       ],
       "prereqs": [

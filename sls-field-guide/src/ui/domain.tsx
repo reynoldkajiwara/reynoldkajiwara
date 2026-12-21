@@ -2,7 +2,7 @@ import type { ComponentChildren } from 'preact';
 import { useEffect, useRef } from 'preact/hooks';
 import { content, slug } from '../lib/content';
 import { href } from '../lib/router';
-import { STRAND_IDS, type Concept, type Mastery, type Person, type Source, type StrandId } from '../lib/types';
+import { STRAND_IDS, type Concept, type Mastery, type Person, type Source, type StrandId, type WatchLink } from '../lib/types';
 import { Icon, type IconName } from './Icon';
 
 function cx(...parts: (string | false | null | undefined)[]): string {
@@ -378,6 +378,54 @@ export function SourceList({ sources }: SourceListProps) {
         </li>
       ))}
     </ol>
+  );
+}
+
+// ───────────────────────── WatchList ─────────────────────────
+
+export interface WatchListProps {
+  videos: WatchLink[];
+}
+
+/** The site a Watch link opens on, as a reader would name it. */
+export function watchSite(url: string): string {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (host === 'ted.com' || host.endsWith('.ted.com')) return 'TED';
+    if (host === 'youtu.be' || host === 'youtube.com' || host.endsWith('.youtube.com')) return 'YouTube';
+    return host.replace(/^www\./, '');
+  } catch {
+    return 'another site';
+  }
+}
+
+/**
+ * Outside videos as plain links: title, who made it, the site. Nothing is embedded and no thumbnail is fetched,
+ * so the page loads nothing from the other site until the reader follows a link (in a new tab).
+ */
+export function WatchList({ videos }: WatchListProps) {
+  return (
+    <div class="ui-watch">
+      <ul class="ui-watch__list">
+        {videos.map((v) => {
+          const site = watchSite(v.url);
+          return (
+            <li key={v.url} class="ui-watch__item">
+              <a class="ui-watch__link" href={v.url} target="_blank" rel="noopener noreferrer">
+                <span class="ui-watch__title">{v.title}</span>
+                <span class="u-visually-hidden">{`, by ${v.by}, on ${site} (opens in a new tab)`}</span>
+                <Icon name="link-out" size={14} />
+              </a>
+              <span class="ui-watch__meta" aria-hidden="true">
+                {v.by} · {site}
+                {v.minutes ? ` · ${v.minutes} min` : ''}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+      <p class="ui-watch__note">Outside videos, chosen for this topic. They open on another site.</p>
+    </div>
   );
 }
 

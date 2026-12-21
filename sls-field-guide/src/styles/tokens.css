@@ -29,13 +29,13 @@
   --line: #CCD4DE;              /* hairline rules, decorative */
   --line-strong: #738095;       /* field borders, marks that must be seen (3:1) */
 
-  /* ── Accent: ink blue ── */
-  --accent: #1E3FAE;            /* fills: primary button, selected marks */
-  --accent-hover: #17318A;
-  --accent-ink: #1E3FAE;        /* accent used as text or icon on a surface */
-  --accent-wash: #DCE4F8;       /* tint behind selected things */
+  /* ── Accent: Mānoa green (#008751) ── */
+  --accent: #008751;            /* fills: primary button, selected marks. White on it is 4.58:1 */
+  --accent-hover: #006B40;      /* same hue, darker */
+  --accent-ink: #006B40;        /* accent used as text or icon on a surface (5.36:1 or more on every surface) */
+  --accent-wash: #DDF4EA;       /* tint behind selected things */
   --on-accent: #FFFFFF;         /* text on an accent fill */
-  --focus: #1E3FAE;             /* focus ring */
+  --focus: #008751;             /* focus ring */
 
   /* ── Highlighter: ʻilima gold. One per screen. ── */
   --hl: #FFD75E;                /* the stroke behind a phrase */
@@ -83,10 +83,10 @@
   --strand-technology-ink: #2E5664;
   --strand-technology-wash: #E2EBEF;
 
-  /* ── Mastery: pencil, highlighter, ink blue, blue-black ── */
+  /* ── Mastery: pencil, highlighter, Mānoa green, blue-black ── */
   --mastery-new: #7A879A;
   --mastery-learning: #8F6200;
-  --mastery-familiar: #1E3FAE;
+  --mastery-familiar: #008751;
   --mastery-solid: #0E1828;
 
   /* ── Shadows (carry color, so they are themed) ── */
@@ -190,12 +190,12 @@
     --ink-faint: #8D9AAD;
     --line: #2B3748;
     --line-strong: #66758B;
-    --accent: #A3BBFF;
-    --accent-hover: #BCCDFF;
-    --accent-ink: #A9C0FF;
-    --accent-wash: #1F2D50;
+    --accent: #5CD6A5;
+    --accent-hover: #7CDEB7;
+    --accent-ink: #70DBB0;
+    --accent-wash: #18392C;
     --on-accent: #0B1424;
-    --focus: #A9C0FF;
+    --focus: #70DBB0;
     --hl: #7A5E08;
     --hl-wash: #3A2F0E;
     --hl-ink: #F0C452;
@@ -238,7 +238,7 @@
     --strand-technology-wash: #222D32;
     --mastery-new: #7C8BA1;
     --mastery-learning: #E0B23F;
-    --mastery-familiar: #A3BBFF;
+    --mastery-familiar: #5CD6A5;
     --mastery-solid: #F0F3F8;
     --shadow-1: 0 1px 0 rgb(0 0 0 / 0.30), 0 1px 3px rgb(0 0 0 / 0.30);
     --shadow-2: 0 2px 4px rgb(0 0 0 / 0.30), 0 8px 20px rgb(0 0 0 / 0.36);
@@ -259,12 +259,12 @@
   --ink-faint: #8D9AAD;
   --line: #2B3748;
   --line-strong: #66758B;
-  --accent: #A3BBFF;
-  --accent-hover: #BCCDFF;
-  --accent-ink: #A9C0FF;
-  --accent-wash: #1F2D50;
+  --accent: #5CD6A5;
+  --accent-hover: #7CDEB7;
+  --accent-ink: #70DBB0;
+  --accent-wash: #18392C;
   --on-accent: #0B1424;
-  --focus: #A9C0FF;
+  --focus: #70DBB0;
   --hl: #7A5E08;
   --hl-wash: #3A2F0E;
   --hl-ink: #F0C452;
@@ -307,7 +307,7 @@
   --strand-technology-wash: #222D32;
   --mastery-new: #7C8BA1;
   --mastery-learning: #E0B23F;
-  --mastery-familiar: #A3BBFF;
+  --mastery-familiar: #5CD6A5;
   --mastery-solid: #F0F3F8;
   --shadow-1: 0 1px 0 rgb(0 0 0 / 0.30), 0 1px 3px rgb(0 0 0 / 0.30);
   --shadow-2: 0 2px 4px rgb(0 0 0 / 0.30), 0 8px 20px rgb(0 0 0 / 0.36);

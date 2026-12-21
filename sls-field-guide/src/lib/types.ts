@@ -53,6 +53,21 @@ export interface Source {
   url?: string;
 }
 
+/** Sites a concept's Watch list may link to. Anything else is dropped by the sanitizer and refused by the validator. */
+export const WATCH_HOSTS = ['youtube.com', 'youtu.be', 'ted.com'] as const;
+
+/** One outside video on a concept page: a plain link out, never embedded or fetched by the app. */
+export interface WatchLink {
+  /** The video's title exactly as the site publishes it. */
+  title: string;
+  /** An https address on youtube.com, youtu.be or ted.com. */
+  url: string;
+  /** Who made it: the YouTube channel, or the TED speaker. */
+  by: string;
+  /** Running time in whole minutes, when known. */
+  minutes?: number;
+}
+
 export interface Concept {
   /** kebab-case ASCII, unique across the whole app. */
   id: string;
@@ -81,6 +96,8 @@ export interface Concept {
    * one short paragraph of 60 words or fewer. Optional. Never names who teaches a course.
    */
   inClass?: string;
+  /** "Watch": up to 3 outside videos chosen for this concept, shown as links that open on the other site. Optional. */
+  watch?: WatchLink[];
   /** Key terms defined inside this concept. 0 to 4. Feed the glossary. */
   terms?: { term: string; def: string }[];
   /** Full names of scholars strongly associated with the concept. */

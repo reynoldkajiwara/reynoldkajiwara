@@ -914,6 +914,13 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "Test Statistics: Crash Course Statistics #26",
+          "url": "https://www.youtube.com/watch?v=QZ7kgmhdIwA",
+          "by": "CrashCourse"
+        }
+      ],
       "prereqs": [
         "descriptive-statistics",
         "experimental-quasi-experimental-design"
@@ -996,6 +1003,13 @@
           "cite": "Neyman, J. (1937). Outline of a theory of statistical estimation based on the classical theory of probability. Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences, 236(767), 333–380.",
           "year": 1937,
           "kind": "article"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Degrees of Freedom and Effect Sizes: Crash Course Statistics #28",
+          "url": "https://www.youtube.com/watch?v=Cm0vFoGVMB8",
+          "by": "CrashCourse"
         }
       ],
       "prereqs": [
@@ -1083,6 +1097,13 @@
           "cite": "Galton, F. (1886). Regression towards mediocrity in hereditary stature. The Journal of the Anthropological Institute of Great Britain and Ireland, 15.",
           "year": 1886,
           "kind": "article"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Correlation Doesn't Equal Causation: Crash Course Statistics #8",
+          "url": "https://www.youtube.com/watch?v=GtV-VYdNt_g",
+          "by": "CrashCourse"
         }
       ],
       "prereqs": [
@@ -2363,6 +2384,13 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "T-Tests: A Matched Pair Made in Heaven: Crash Course Statistics #27",
+          "url": "https://www.youtube.com/watch?v=AGh66ZPpOSQ",
+          "by": "CrashCourse"
+        }
+      ],
       "prereqs": [
         "null-hypothesis-significance-testing"
       ],
@@ -2442,6 +2470,13 @@
           "cite": "Oh, D. M., & Pyrczak, F. (2023). Making sense of statistics: A conceptual overview (8th ed.). Routledge.",
           "year": 2023,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Chi-Square Tests: Crash Course Statistics #29",
+          "url": "https://www.youtube.com/watch?v=7_cs1YlZoug",
+          "by": "CrashCourse"
         }
       ],
       "prereqs": [

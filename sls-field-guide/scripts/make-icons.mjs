@@ -6,7 +6,7 @@
  *   NODE_PATH=$(npm root -g) node scripts/make-icons.mjs
  *
  * The design: the wordmark "Aʻo" (with a real ʻokina, U+02BB) in the reading face, Gentium Book Plus,
- * in page-paper color on the ink-blue accent, with the ʻilima-gold highlighter stroke under it.
+ * in page-paper color on the Mānoa green accent, with the ʻilima-gold highlighter stroke under it.
  * Colors are the light theme tokens in src/styles/tokens.css, read from that file.
  *
  *   icon-180.png           apple-touch-icon (iOS rounds the corners itself, so it is full bleed)

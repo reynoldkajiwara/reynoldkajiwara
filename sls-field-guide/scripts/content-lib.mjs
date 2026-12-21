@@ -55,6 +55,31 @@ export function instructorNameHits(text, hashes = INSTRUCTOR_NAME_HASHES) {
   return [...new Set(words.filter((w) => hashes.has(nameHash(w))))];
 }
 
+/** Sites a concept's Watch list may link to (WATCH_HOSTS in src/lib/types.ts), how many links a concept may have, and on how many concepts one video may appear. */
+export const WATCH_HOSTS = ['youtube.com', 'youtu.be', 'ted.com'];
+export const WATCH_MAX = 3;
+export const WATCH_MAX_CONCEPTS = 2;
+
+/** Whether `url` is an https address on a Watch host or a subdomain of one (www.youtube.com). */
+export function isWatchUrl(url) {
+  if (typeof url !== 'string' || !/^https:\/\/\S+$/.test(url)) return false;
+  let u;
+  try { u = new URL(url); } catch { return false; }
+  if (u.protocol !== 'https:' || u.username || u.password || u.port) return false;
+  const host = u.hostname.toLowerCase();
+  return WATCH_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+}
+
+/** One key per video, so the same YouTube video counts once whether written as youtube.com/watch?v= or youtu.be/. */
+export function watchKey(url) {
+  if (!isWatchUrl(url)) return null;
+  const u = new URL(url);
+  const host = u.hostname.toLowerCase();
+  if (host === 'youtu.be') return `youtube:${u.pathname.slice(1)}`;
+  if (host.endsWith('youtube.com') && u.searchParams.get('v')) return `youtube:${u.searchParams.get('v')}`;
+  return `${host.replace(/^www\./, '')}${u.pathname.replace(/\/$/, '')}`;
+}
+
 /** A `checked` date: year and month. */
 const CHECKED_RE = /^\d{4}-(?:0[1-9]|1[0-2])$/;
 
@@ -296,6 +321,29 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes =
         }
       }
     }
+    // "Watch": up to three outside videos, links only. Titles are quoted as the site publishes them, so they skip the
+    // house spelling rules (Hawaiʻi, " - ", double spaces) but still may not carry an em dash or a teacher's name.
+    if (x.watch != null && list(`${w}.watch`, x.watch, 1, WATCH_MAX)) {
+      unique(`${w}.watch`, x.watch, (v) => v?.url);
+      x.watch.forEach((v, i) => {
+        const wv = `${w}.watch[${i}]`;
+        if (v == null || typeof v !== 'object' || Array.isArray(v)) return err(wv, 'expected { title, url, by, minutes? }');
+        for (const k of Object.keys(v)) if (!['title', 'url', 'by', 'minutes'].includes(k)) err(wv, `unknown field "${k}"`);
+        for (const k of ['title', 'by']) {
+          const t = v[k];
+          if (typeof t !== 'string') { err(`${wv}.${k}`, 'expected text'); continue; }
+          if (!t.trim()) { err(`${wv}.${k}`, 'is empty'); continue; }
+          if (t !== t.trim()) err(`${wv}.${k}`, 'has leading or trailing space');
+          if (/—/.test(t)) err(`${wv}.${k}`, 'contains an em dash; quote the title without it');
+          if (words(t) > (k === 'title' ? 25 : 8)) err(`${wv}.${k}`, `${words(t)} words; the limit is ${k === 'title' ? 25 : 8}`);
+          for (const n of instructorNameHits(t, nameHashes)) {
+            err(`${wv}.${k}`, `contains "${n}", the name of someone who teaches SLS courses; never say who teaches a course`);
+          }
+        }
+        if (!isWatchUrl(v.url)) err(`${wv}.url`, `must be an https address on ${WATCH_HOSTS.join(', ')}`);
+        if (v.minutes != null && (!Number.isInteger(v.minutes) || v.minutes < 1 || v.minutes > 600)) err(`${wv}.minutes`, 'must be a whole number of minutes from 1 to 600');
+      });
+    }
     if (x.terms != null && list(`${w}.terms`, x.terms, 0, 4)) {
       x.terms.forEach((t, i) => {
         text(`${w}.terms[${i}].term`, t.term, 6);
@@ -311,6 +359,22 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes =
     if (x.manoa != null) text(`${w}.manoa`, x.manoa, 50);
     pathwayRefs(`${w}.pathways`, x.pathways);
     if (!['high', 'medium'].includes(x.confidence)) err(w, 'confidence must be high or medium');
+  }
+
+  // A video may sit on at most two concepts; past that it is a generic link, not one chosen for the topic.
+  {
+    const onConcepts = new Map();
+    for (const x of c.concepts) {
+      for (const v of Array.isArray(x.watch) ? x.watch : []) {
+        const k = watchKey(v?.url);
+        if (!k) continue;
+        if (!onConcepts.has(k)) onConcepts.set(k, []);
+        onConcepts.get(k).push(x.id);
+      }
+    }
+    for (const [k, ids] of onConcepts) {
+      if (ids.length > WATCH_MAX_CONCEPTS) err(`concept ${ids[WATCH_MAX_CONCEPTS]}.watch`, `video ${k} is on ${ids.length} concepts (${ids.join(', ')}); the limit is ${WATCH_MAX_CONCEPTS}`);
+    }
   }
 
   // prerequisite cycles

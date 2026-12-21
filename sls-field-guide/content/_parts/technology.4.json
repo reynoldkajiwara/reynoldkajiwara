@@ -131,6 +131,9 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "James Paul Gee - Games For Change Keynote Speech on Affinity Spaces - 6/20/2012", "url": "https://www.youtube.com/watch?v=lwQgAkHC7NE", "by": "LoF Dev" }
+      ],
       "prereqs": [
         "call-history-phases"
       ],

@@ -78,6 +78,9 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "Test Statistics: Crash Course Statistics #26", "url": "https://www.youtube.com/watch?v=QZ7kgmhdIwA", "by": "CrashCourse" }
+      ],
       "prereqs": [
         "descriptive-statistics",
         "experimental-quasi-experimental-design"
@@ -161,6 +164,9 @@
           "year": 1937,
           "kind": "article"
         }
+      ],
+      "watch": [
+        { "title": "Degrees of Freedom and Effect Sizes: Crash Course Statistics #28", "url": "https://www.youtube.com/watch?v=Cm0vFoGVMB8", "by": "CrashCourse" }
       ],
       "prereqs": [
         "null-hypothesis-significance-testing"

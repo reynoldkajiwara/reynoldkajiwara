@@ -70,6 +70,10 @@
           "url": "https://doi.org/10.1016/s0163-6383(84)80022-3"
         }
       ],
+      "watch": [
+        { "title": "Language Acquisition: Crash Course Linguistics #12", "url": "https://www.youtube.com/watch?v=Ccsf0yX7ECg", "by": "CrashCourse" },
+        { "title": "The linguistic genius of babies", "url": "https://www.ted.com/talks/patricia_kuhl_the_linguistic_genius_of_babies", "by": "Patricia Kuhl" }
+      ],
       "prereqs": [
         "second-foreign-language-contexts"
       ],

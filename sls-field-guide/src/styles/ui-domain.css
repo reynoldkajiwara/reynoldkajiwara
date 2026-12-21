@@ -397,6 +397,55 @@ a.ui-person:hover {
   white-space: nowrap;
 }
 
+/* ── WatchList: outside videos as plain links (nothing embedded) ── */
+
+.ui-watch {
+  display: grid;
+  gap: var(--sp-3);
+  max-width: var(--w-measure);
+}
+
+.ui-watch__list {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.ui-watch__item {
+  display: grid;
+  min-width: 0;
+}
+
+/* A block link at least 44px tall, so the title is an easy target on a phone. */
+.ui-watch__link {
+  display: block;
+  min-height: 2.75rem;
+  padding-block: var(--sp-2) var(--sp-1);
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ui-watch__link .ui-icon {
+  margin-left: 0.3em;
+  vertical-align: -0.125em;
+}
+
+.ui-watch__meta {
+  color: var(--ink-muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ui-watch__note {
+  color: var(--ink-muted);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
 /* ── TermList: run-in dictionary entries ── */
 
 .ui-terms {

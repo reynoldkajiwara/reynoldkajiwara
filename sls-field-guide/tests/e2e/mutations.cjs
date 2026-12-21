@@ -183,6 +183,24 @@ function mutations(base) {
       after: ['loaderror'],
     },
     {
+      name: 'concept watch links with bad shapes, hosts and schemes',
+      mutate: (c) => {
+        c.concepts[1].watch = [
+          null, 'a string', { title: 'No address', by: 'Someone' },
+          { title: 'Plain http', url: 'http://www.youtube.com/watch?v=x', by: 'Someone' },
+          { title: 'Script', url: 'javascript:alert(1)', by: 'Someone' },
+          { title: 'Other host', url: 'https://example.com/video', by: 'Someone' },
+          { title: 'Look-alike host', url: 'https://youtube.com.example.com/watch?v=x', by: 'Someone' },
+          { title: 'Kept', url: 'https://www.youtube.com/watch?v=kept', by: 'Someone', minutes: 'ten' },
+        ];
+        c.concepts[2].watch = 'not a list';
+      },
+      routes: [
+        { r: `c-${c1.id}`, allow: ['entry'], h1: c1.title },
+        { r: `c-${c2.id}`, allow: ['entry'], h1: c2.title },
+      ],
+    },
+    {
       name: 'study tracks with bad shapes and unknown concepts',
       mutate: (c) => {
         const t = (c.tracks || [])[0];

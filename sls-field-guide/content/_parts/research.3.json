@@ -354,6 +354,9 @@
           "kind": "article"
         }
       ],
+      "watch": [
+        { "title": "Correlation Doesn't Equal Causation: Crash Course Statistics #8", "url": "https://www.youtube.com/watch?v=GtV-VYdNt_g", "by": "CrashCourse" }
+      ],
       "prereqs": [
         "effect-size-confidence-intervals"
       ],

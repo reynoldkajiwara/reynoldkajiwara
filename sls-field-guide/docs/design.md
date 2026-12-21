@@ -150,10 +150,32 @@ a highlighter drawn across the phrase that matters.
 - **Type.** Gentium Book Plus for headwords and reading text (SIL's typeface, the one linguists use,
   complete for IPA and Pacific-language diacritics). Atkinson Hyperlegible Next for interface text
   (built for legibility). Atkinson Hyperlegible Mono for labels, counts and codes.
-- **Color.** Cool paper and blue-black ink, a single strong accent in ink blue, and a warm ʻilima-gold
-  highlighter used sparingly for the one thing to notice. Nine strand hues for the map, each checked for
-  contrast in both themes. No Mānoa green (that belongs to the department's emails), no cream-and-terracotta,
-  no purple gradients.
+- **Color.** Cool paper and blue-black ink, a single strong accent in Mānoa green (#008751, the owner's rule:
+  Mānoa green wherever color applies), and a warm ʻilima-gold highlighter used sparingly for the one thing to
+  notice. Nine strand hues for the map, each checked for contrast in both themes. No cream-and-terracotta,
+  no purple gradients. The strand, status (right, wrong, caution, the red myth boxes) and film colors are
+  their own and do not follow the accent.
+- **Accent shades.** All derived from #008751 (hue about 156 degrees) and set in `src/styles/tokens.css`;
+  `npm run contrast` checks every pair.
+
+  | Token | Light | Dark | What it is for |
+  | --- | --- | --- | --- |
+  | `--accent` | #008751 | #5CD6A5 | Fills: primary button, selected marks |
+  | `--accent-hover` | #006B40 | #7CDEB7 | The fill on hover and press |
+  | `--accent-ink` | #006B40 | #70DBB0 | Accent as text or icon on a surface |
+  | `--accent-wash` | #DDF4EA | #18392C | Tint behind selected things |
+  | `--on-accent` | #FFFFFF | #0B1424 | Text on an accent fill |
+  | `--focus` | #008751 | #70DBB0 | Focus ring |
+  | `--mastery-familiar` | #008751 | #5CD6A5 | The "familiar" mastery mark |
+
+  Ratios (WCAG 2): white on #008751 is 4.58:1, so the primary button keeps the true Mānoa green and passes
+  AA for normal text; white on the hover shade is 6.61:1. `--accent-ink` is at least 5.36:1 on every light
+  surface (5.73:1 on the wash) and at least 8.34:1 on every dark one. The light accent as a mark is 3.72:1
+  to 4.58:1 on the surfaces (3:1 needed), and the dark accent is at least 8.64:1. #008751 itself is only
+  3.72:1 on the sunken surface, which is why text uses `--accent-ink` and never `--accent`.
+- **Icons.** `scripts/make-icons.mjs` draws the Home Screen icons on the light `--accent`, so they are
+  Mānoa green too. The browser `theme-color` and the manifest's `theme_color` are the page paper, not the
+  accent, and stay as they are.
 - **Signature details.** Thumb-index tabs for the nine strands. Concept pages set like dictionary entries.
   The highlighter mark on gists. Examples set as quoted field-note blocks.
 - **Motion.** Quiet. One considered moment: the answer reveal. Everything honors reduced motion and the

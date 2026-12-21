@@ -82,6 +82,9 @@
           "url": "https://eric.ed.gov/?id=EJ877775"
         }
       ],
+      "watch": [
+        { "title": "Pidgin the voice of Hawaii - New Day Films - Anthropology - Asian Pacific Islander Studies", "url": "https://www.youtube.com/watch?v=GoaI7FsjzhI", "by": "New Day Films" }
+      ],
       "prereqs": [
         "pidgins-and-creoles"
       ],
@@ -160,6 +163,10 @@
           "year": 2015,
           "kind": "book"
         }
+      ],
+      "watch": [
+        { "title": "David Crystal - World Englishes", "url": "https://www.youtube.com/watch?v=2_q9b9YqGRY", "by": "British Council Serbia" },
+        { "title": "Global English with David Crystal", "url": "https://www.youtube.com/watch?v=WZI1EjxxXKw", "by": "Macmillan Education ELT" }
       ],
       "prereqs": [
         "language-variation"
@@ -251,6 +258,9 @@
           "url": "https://doi.org/10.2307/3587438"
         }
       ],
+      "watch": [
+        { "title": "Global English with David Crystal", "url": "https://www.youtube.com/watch?v=WZI1EjxxXKw", "by": "Macmillan Education ELT" }
+      ],
       "prereqs": [
         "world-englishes-three-circles"
       ],
@@ -327,6 +337,9 @@
           "year": 1994,
           "kind": "book"
         }
+      ],
+      "watch": [
+        { "title": "Prof. Robert Phillipson talks about linguistic imperialism and ELT", "url": "https://www.youtube.com/watch?v=6jfFGnAbXBI", "by": "TESOLacademic" }
       ],
       "prereqs": [
         "world-englishes-three-circles"

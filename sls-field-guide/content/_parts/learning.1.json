@@ -124,6 +124,9 @@
         { "cite": "White, L. (2003). Second language acquisition and Universal Grammar. Cambridge University Press.", "year": 2003, "kind": "book", "url": "https://doi.org/10.1017/cbo9780511815065" },
         { "cite": "Mitchell, R., Myles, F., & Marsden, E. (2019). Second language learning theories (4th ed.). Routledge.", "year": 2019, "kind": "book", "url": "https://doi.org/10.4324/9781315617046" }
       ],
+      "watch": [
+        { "title": "Language Acquisition and Universal Grammar", "url": "https://www.youtube.com/watch?v=MLNFGWJOXjA", "by": "The Ling Space" }
+      ],
       "prereqs": ["behaviorism-contrastive-analysis"],
       "related": ["fundamental-difference-hypothesis", "usage-based-approaches", "critical-period-hypothesis", "sla-elicitation-tasks", "first-language-acquisition"],
       "manoa": "Two well-known positions in this debate belong to scholars in Second Language Studies at the University of Hawaiʻi at Mānoa. Robert Bley-Vroman, now emeritus, wrote \"The logical problem of foreign language learning.\" Bonnie D. Schwartz, a professor in the department, developed the Full Transfer/Full Access model with Rex Sprouse.",
@@ -252,6 +255,9 @@
         { "cite": "Krashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon Press.", "year": 1982, "kind": "book" },
         { "cite": "Krashen, S. D. (1985). The input hypothesis: Issues and implications. Longman.", "year": 1985, "kind": "book" },
         { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" }
+      ],
+      "watch": [
+        { "title": "Stephen Krashen on Language Acquisition and Comprehensible Input", "url": "https://www.youtube.com/watch?v=oxefwHMYTQ0", "by": "Flalingo" }
       ],
       "prereqs": ["developmental-sequences"],
       "related": ["interaction-hypothesis", "output-hypothesis", "implicit-explicit-knowledge", "humanistic-and-comprehension-methods"],

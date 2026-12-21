@@ -77,6 +77,18 @@
           "url": "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
         }
       ],
+      "watch": [
+        {
+          "title": "Sociolinguistics: Crash Course Linguistics #7",
+          "url": "https://www.youtube.com/watch?v=of4XzrbkknM",
+          "by": "CrashCourse"
+        },
+        {
+          "title": "What makes a language... a language?",
+          "url": "https://www.ted.com/talks/martin_hilpert_what_makes_a_language_a_language",
+          "by": "Martin Hilpert"
+        }
+      ],
       "prereqs": [],
       "related": [
         "descriptive-vs-prescriptive-grammar",
@@ -307,6 +319,13 @@
           "cite": "Labov, W. (1966). The social stratification of English in New York City. Center for Applied Linguistics.",
           "year": 1966,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Pidgin the voice of Hawaii - New Day Films - Anthropology - Asian Pacific Islander Studies",
+          "url": "https://www.youtube.com/watch?v=GoaI7FsjzhI",
+          "by": "New Day Films"
         }
       ],
       "prereqs": [
@@ -564,6 +583,13 @@
           "url": "https://law.resource.org/pub/us/case/reporter/F2/876/876.F2d.896.36-3_8.html"
         }
       ],
+      "watch": [
+        {
+          "title": "The Significance of Linguistic Profiling",
+          "url": "https://www.ted.com/talks/john_baugh_the_significance_of_linguistic_profiling",
+          "by": "John Baugh"
+        }
+      ],
       "prereqs": [
         "standard-language-ideology"
       ],
@@ -657,6 +683,13 @@
           "year": 2020,
           "kind": "report",
           "url": "https://www.gao.gov/products/gao-20-491"
+        }
+      ],
+      "watch": [
+        {
+          "title": "The Significance of Linguistic Profiling",
+          "url": "https://www.ted.com/talks/john_baugh_the_significance_of_linguistic_profiling",
+          "by": "John Baugh"
         }
       ],
       "prereqs": [
@@ -899,6 +932,13 @@
           "year": 2008,
           "kind": "article",
           "url": "https://eric.ed.gov/?id=EJ877775"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Pidgin the voice of Hawaii - New Day Films - Anthropology - Asian Pacific Islander Studies",
+          "url": "https://www.youtube.com/watch?v=GoaI7FsjzhI",
+          "by": "New Day Films"
         }
       ],
       "prereqs": [
@@ -1145,6 +1185,18 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "David Crystal - World Englishes",
+          "url": "https://www.youtube.com/watch?v=2_q9b9YqGRY",
+          "by": "British Council Serbia"
+        },
+        {
+          "title": "Global English with David Crystal",
+          "url": "https://www.youtube.com/watch?v=WZI1EjxxXKw",
+          "by": "Macmillan Education ELT"
+        }
+      ],
       "prereqs": [
         "language-variation"
       ],
@@ -1235,6 +1287,13 @@
           "url": "https://doi.org/10.2307/3587438"
         }
       ],
+      "watch": [
+        {
+          "title": "Global English with David Crystal",
+          "url": "https://www.youtube.com/watch?v=WZI1EjxxXKw",
+          "by": "Macmillan Education ELT"
+        }
+      ],
       "prereqs": [
         "world-englishes-three-circles"
       ],
@@ -1310,6 +1369,13 @@
           "cite": "Pennycook, A. (1994). The cultural politics of English as an international language. Longman.",
           "year": 1994,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Prof. Robert Phillipson talks about linguistic imperialism and ELT",
+          "url": "https://www.youtube.com/watch?v=6jfFGnAbXBI",
+          "by": "TESOLacademic"
         }
       ],
       "prereqs": [
@@ -1880,6 +1946,13 @@
           "year": 2014,
           "kind": "article",
           "url": "https://doi.org/10.17763/haer.84.1.982l873k2ht16m77"
+        }
+      ],
+      "watch": [
+        {
+          "title": "\"With Different Eyes\" Conference 2017 Keynote Speaker Django Paris",
+          "url": "https://www.youtube.com/watch?v=dVnS_kQbxE0",
+          "by": "UCLA Center X"
         }
       ],
       "prereqs": [

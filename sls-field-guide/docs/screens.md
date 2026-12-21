@@ -111,6 +111,11 @@ Set like a dictionary entry. Calls `markSeen`.
 - **Where it comes up**: debates that touch it, courses that include it, the study tracks that include it (each with
   "Step 3 of 13" above its title), and pathways where it is used.
 - Sources, set as a reference list.
+- **Watch** (`watch`), when the concept has picked videos: up to three plain links that open on YouTube or TED in a
+  new tab, each with the title, who made it and the site ("YouTube" or "TED"), then the line "Outside videos, chosen
+  for this topic. They open on another site." Nothing is embedded, no thumbnail is fetched and nothing plays on its
+  own, so the page loads nothing from another site. The link's accessible name is the title, the maker, the site and
+  "(opens in a new tab)".
 - **Your note**: a text area that saves as you type (`setNote`), and your latest teach-back if there is one.
 - **Ask Claude** (`AskClaude`), only when available.
 

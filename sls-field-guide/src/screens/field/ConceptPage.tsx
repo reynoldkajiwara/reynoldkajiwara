@@ -10,7 +10,7 @@ import { stepOf, trackConcepts } from '../../lib/tracks';
 import type { Concept } from '../../lib/types';
 import {
   AskClaude, Button, Callout, Cluster, ConceptLink, ConceptRow, ExampleBlock, FilmPlayer, Highlight, IconButton, ListenButton,
-  MasteryMark, Page, PageHeader, PersonChip, Prose, SayIt, Section, SourceList, StrandMark, TermList, TextArea,
+  MasteryMark, Page, PageHeader, PersonChip, Prose, SayIt, Section, SourceList, StrandMark, TermList, TextArea, WatchList,
   strandShort,
 } from '../../ui';
 import { GroupTitle, NotFound, RefRow, TIER_WORD } from './parts';
@@ -280,6 +280,12 @@ export function ConceptPage() {
       <Section title="Sources">
         <SourceList sources={c.sources} />
       </Section>
+
+      {c.watch?.length ? (
+        <Section title="Watch">
+          <WatchList videos={c.watch} />
+        </Section>
+      ) : null}
       </div>
 
       <div class="field-concept__more">

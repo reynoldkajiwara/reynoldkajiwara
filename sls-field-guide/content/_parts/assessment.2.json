@@ -208,6 +208,9 @@
         { "cite": "Bailey, K. M. (1996). Working for washback: A review of the washback concept in language testing. Language Testing, 13(3), 257–279.", "year": 1996, "kind": "article", "url": "https://doi.org/10.1177/026553229601300303" },
         { "cite": "Hughes, A. (2003). Testing for language teachers (2nd ed.). Cambridge University Press.", "year": 2003, "kind": "book" }
       ],
+      "watch": [
+        { "title": "Teaching to the test: Can washback be positive? - Johanna Motteram", "url": "https://www.youtube.com/watch?v=uPNoCg9OzgE", "by": "British Council Vietnam" }
+      ],
       "prereqs": ["validity"],
       "related": ["critical-language-testing", "standardized-proficiency-tests", "language-curriculum-development", "test-usefulness-and-practicality"],
       "confidence": "high"

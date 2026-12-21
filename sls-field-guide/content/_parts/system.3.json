@@ -359,6 +359,9 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "Syntax - Trees: Crash Course Linguistics #4", "url": "https://www.youtube.com/watch?v=n1zpnN-6pZQ", "by": "CrashCourse" }
+      ],
       "prereqs": [
         "word-classes"
       ],
@@ -437,6 +440,9 @@
           "kind": "book",
           "url": "https://doi.org/10.1515/9780824840792"
         }
+      ],
+      "watch": [
+        { "title": "Syntax - Morphosyntax: Crash Course Linguistics #3", "url": "https://www.youtube.com/watch?v=B1r1grQiLdk", "by": "CrashCourse" }
       ],
       "prereqs": [
         "morphemes-inflection-and-derivation",

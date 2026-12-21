@@ -64,11 +64,29 @@ Each field has a job. Keep to the word limits; they exist so a lesson fits on a 
 | `terms` | Key terms worth a glossary line (0 to 4) | def 40 |
 | `hawaii` | A genuine link to Hawaiʻi's languages, communities, schools, policy or history, or omit | 50 words |
 | `manoa` | A link to Mānoa's faculty, alumni, department, centers or research, or omit | 50 words |
+| `watch` | "Watch": outside videos chosen for this concept, or omit | 1 to 3 links |
 
 `inClass` shows on the concept page as **In the classroom**, after the myths. Write one concrete move a teacher, tutor or
 advisor can make tomorrow, and what to watch for. It is practice advice, so it should not carry a study's finding of its
 own: put a finding in `explain` with its source. The validator gives it the course pages' checks as well: it must
 never name who teaches a course, and the learning management system is Lamakū, never Laulima.
+
+`watch` shows on the concept page as **Watch**, after the sources: plain links that open on the other site in a new tab,
+with the title, who made it and the site. Nothing is embedded and no thumbnail is fetched, so the app still works offline
+and loads nothing from another site on its own. Each link is `{ "title", "url", "by", "minutes"? }`:
+
+- `title`: the video's title exactly as the site publishes it (copy it from the page or from YouTube's oEmbed answer).
+  Titles are quoted, so the house spelling rules (Hawaiʻi with an ʻokina, no " - ", no double space) do not apply to
+  them, but an em dash or the name of someone who teaches an SLS course is still an error.
+- `url`: an https address on youtube.com, youtu.be or ted.com (or a subdomain such as www.youtube.com). Any other
+  site, plain http, a port or a user name in the address is refused by the validator and dropped by the app.
+- `by`: the YouTube channel, or the TED speaker. 8 words at most.
+- `minutes`: the running time in whole minutes, only when you have checked it. Optional.
+
+Pick a video only after checking that it exists and plays without a sign-in. One video may sit on at most two concepts;
+a third is an error. Put the closest fit first. Concepts without picked videos simply have no Watch section: do not add
+search buttons in their place. The links came from the owner's study app and were re-checked on 2026-12-21 (YouTube
+oEmbed and a direct request to each TED page), but nobody has watched them through.
 
 ### Gold-standard example
 
@@ -233,7 +251,8 @@ Field reference for a concept (all required unless marked optional): `id`, `stra
 `tier`, `order`, `gist`, `explain` (list of 2 to 4 paragraphs), `example`, `whyItMatters`, `sayIt`,
 `misconceptions` (optional), `inClass` (optional), `terms` (optional), `people` (optional list of full names), `sources`
 (1 to 4, or 5 when the fifth backs the `hawaii` or `manoa` note, of `{ "cite", "year", "kind": "book" | "article" | "chapter" | "report" | "web", "url"? }`),
-`prereqs` (optional), `related`, `hawaii` (optional), `manoa` (optional), `confidence` (`"high"` or `"medium"`).
+`watch` (optional, 1 to 3 of `{ "title", "url", "by", "minutes"? }`), `prereqs` (optional), `related`, `hawaii` (optional),
+`manoa` (optional), `confidence` (`"high"` or `"medium"`).
 Every item has `id`, `concept`, `type`, `difficulty` (1, 2 or 3) and `prompt`, plus the fields shown for its type,
 and optionally `contrasts` (a list of 1 to 3 related concept ids the item also tells apart).
 

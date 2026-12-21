@@ -72,6 +72,10 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "Descriptive and Prescriptive Grammar", "url": "https://www.youtube.com/watch?v=eFlBwBwL_iU", "by": "The Ling Space" },
+        { "title": "Does grammar matter? - Andreea S. Calude", "url": "https://www.youtube.com/watch?v=Wn_eBrIDUuc", "by": "TED-Ed" }
+      ],
       "related": [
         "standard-language-ideology",
         "difference-not-deficit",
@@ -140,6 +144,10 @@
           "year": 2015,
           "kind": "book"
         }
+      ],
+      "watch": [
+        { "title": "Phonetics - Consonants: Crash Course Linguistics #8", "url": "https://www.youtube.com/watch?v=vyea8Ph9BOM", "by": "CrashCourse" },
+        { "title": "Phonetics - Vowels: Crash Course Linguistics #9", "url": "https://www.youtube.com/watch?v=qPTL5x0QW-Y", "by": "CrashCourse" }
       ],
       "related": [
         "phonemes-and-allophones",
@@ -219,6 +227,10 @@
           "year": 1939,
           "kind": "book"
         }
+      ],
+      "watch": [
+        { "title": "Phonology: Crash Course Linguistics #10", "url": "https://www.youtube.com/watch?v=imH7hdOgxrU", "by": "CrashCourse" },
+        { "title": "Phonemes and Allophones, Part 1", "url": "https://www.youtube.com/watch?v=dtf8zGQj9GY", "by": "The Ling Space" }
       ],
       "prereqs": [
         "articulatory-phonetics-and-ipa"
@@ -395,6 +407,9 @@
           "kind": "book",
           "url": "https://doi.org/10.1515/9780824840792"
         }
+      ],
+      "watch": [
+        { "title": "Morphology: Crash Course Linguistics #2", "url": "https://www.youtube.com/watch?v=93sK4jTGrss", "by": "CrashCourse" }
       ],
       "related": [
         "word-classes",

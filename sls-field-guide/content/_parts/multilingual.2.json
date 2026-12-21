@@ -158,6 +158,9 @@
           "url": "https://doi.org/10.3102/0002831216683935"
         }
       ],
+      "watch": [
+        { "title": "Ofelia García - Translanguaging", "url": "https://www.youtube.com/watch?v=5l1CcrRrck0", "by": "MuDiLe 2017" }
+      ],
       "prereqs": [
         "code-switching",
         "monolingual-bias-multicompetence"
@@ -323,6 +326,9 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "E Ola Ka ʻŌlelo Hawaiʻi | The Hawaiian Language Shall Live", "url": "https://www.youtube.com/watch?v=m2m5jnVmmZg", "by": "Niuolahiki Online Learning" }
+      ],
       "prereqs": [
         "additive-subtractive-bilingualism"
       ],
@@ -483,6 +489,9 @@
           "url": "https://doi.org/10.4324/9781315561271"
         }
       ],
+      "watch": [
+        { "title": "The ‘Aha Pūnana Leo Approach To Hawaiian Language Revitalization", "url": "https://www.youtube.com/watch?v=PanVOfXHYSk", "by": "Sealaska Heritage Institute" }
+      ],
       "prereqs": [
         "language-endangerment"
       ],
@@ -580,6 +589,10 @@
           "kind": "book",
           "url": "https://doi.org/10.1215/9780822386223"
         }
+      ],
+      "watch": [
+        { "title": "The ‘Aha Pūnana Leo Approach To Hawaiian Language Revitalization", "url": "https://www.youtube.com/watch?v=PanVOfXHYSk", "by": "Sealaska Heritage Institute" },
+        { "title": "E Ola Ka ʻŌlelo Hawaiʻi | The Hawaiian Language Shall Live", "url": "https://www.youtube.com/watch?v=m2m5jnVmmZg", "by": "Niuolahiki Online Learning" }
       ],
       "prereqs": [
         "language-revitalization-approaches"

@@ -19,7 +19,7 @@ The look comes from the dictionary and the linguist's field notebook.
 - **Three faces, three jobs.** Gentium Book Plus (`--font-read`) for headwords and anything meant to be read.
   Atkinson Hyperlegible Next (`--font-ui`) for controls and interface text. Atkinson Hyperlegible Mono
   (`--font-mono`) for labels, counts and codes. Mono labels are set in sentence case or lower case, never all caps.
-- **Ink blue is the only accent.** It marks the one obvious next action (`Button variant="primary"`) and links.
+- **Mānoa green is the only accent.** It marks the one obvious next action (`Button variant="primary"`) and links.
 - **The highlighter is rare.** ʻIlima gold (`Highlight`) goes on one phrase per screen: the gist. Also the `hawaii` callout.
 - **Ruled lines, not cards.** Lists are rows separated by hairlines (`ui-rows`). Boxes are for controls and for
   blocks that really are separate objects (a field note, a sheet). Do not wrap sections in rounded shadowed cards.

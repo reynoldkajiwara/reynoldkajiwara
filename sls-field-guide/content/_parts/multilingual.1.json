@@ -38,6 +38,9 @@
         { "cite": "Grosjean, F. (2010). Bilingual: Life and reality. Harvard University Press.", "year": 2010, "kind": "book" },
         { "cite": "Bloomfield, L. (1933). Language. Henry Holt.", "year": 1933, "kind": "book" }
       ],
+      "watch": [
+        { "title": "Bilingualism", "url": "https://www.youtube.com/watch?v=jgxLpLO3yNY", "by": "The Ling Space" }
+      ],
       "prereqs": [],
       "related": ["monolingual-bias-multicompetence", "speech-community-repertoire", "heritage-language-learners", "multilingual-assessment"],
       "confidence": "high"
@@ -81,6 +84,9 @@
         { "cite": "Genesee, F., Nicoladis, E., & Paradis, J. (1995). Language differentiation in early bilingual development. Journal of Child Language, 22(3), 611–631.", "year": 1995, "kind": "article", "url": "https://doi.org/10.1017/s0305000900009971" },
         { "cite": "Genesee, F., Boivin, I., & Nicoladis, E. (1996). Talking with strangers: A study of bilingual children's communicative competence. Applied Psycholinguistics, 17(4), 427–442.", "year": 1996, "kind": "article", "url": "https://doi.org/10.1017/s0142716400008183" },
         { "cite": "De Houwer, A. (2009). Bilingual first language acquisition. Multilingual Matters.", "year": 2009, "kind": "book", "url": "https://doi.org/10.21832/9781847691507" }
+      ],
+      "watch": [
+        { "title": "Bilingualism", "url": "https://www.youtube.com/watch?v=jgxLpLO3yNY", "by": "The Ling Space" }
       ],
       "prereqs": ["defining-bilingualism"],
       "related": ["family-language-policy", "code-switching", "critical-period-hypothesis", "heritage-language-learners", "first-language-acquisition"],
@@ -171,6 +177,10 @@
         { "cite": "Paap, K. R., & Greenberg, Z. I. (2013). There is no coherent evidence for a bilingual advantage in executive processing. Cognitive Psychology, 66(2), 232–258.", "year": 2013, "kind": "article", "url": "https://doi.org/10.1016/j.cogpsych.2012.12.002" },
         { "cite": "Lehtonen, M., Soveri, A., Laine, A., Järvenpää, J., de Bruin, A., & Antfolk, J. (2018). Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review. Psychological Bulletin, 144(4), 394–425.", "year": 2018, "kind": "article", "url": "https://doi.org/10.1037/bul0000142" }
       ],
+      "watch": [
+        { "title": "The benefits of a bilingual brain", "url": "https://www.ted.com/talks/mia_nacamulli_the_benefits_of_a_bilingual_brain", "by": "Mia Nacamulli" },
+        { "title": "Does Bilingualism Affect Cognitive and Brain Structures? Facts and Fictions - Prof. Ellen Bialystok", "url": "https://www.youtube.com/watch?v=c1lvqKb5z3A", "by": "University of Hyderabad" }
+      ],
       "prereqs": ["defining-bilingualism"],
       "related": ["bilingual-language-processing", "replication-open-science", "research-synthesis-meta-analysis", "working-memory-l2", "bilingual-bicultural-wellbeing", "multilingualism-and-creativity", "foreign-language-effect"],
       "confidence": "high"
@@ -256,6 +266,9 @@
         { "cite": "Cummins, J. (1979). Cognitive/academic language proficiency, linguistic interdependence, the optimum age question and some other matters. Working Papers on Bilingualism, 19.", "year": 1979, "kind": "article" },
         { "cite": "Cummins, J. (1981). Age on arrival and immigrant second language learning in Canada: A reassessment. Applied Linguistics, 2(2), 132–149.", "year": 1981, "kind": "article", "url": "https://doi.org/10.1093/applin/2.2.132" },
         { "cite": "Cummins, J. (2008). BICS and CALP: Empirical and theoretical status of the distinction. In B. Street & N. H. Hornberger (Eds.), Encyclopedia of language and education (2nd ed., Vol. 2). Springer.", "year": 2008, "kind": "chapter", "url": "https://doi.org/10.1007/978-0-387-30424-3_36" }
+      ],
+      "watch": [
+        { "title": "James Cummins: BICS and CALP", "url": "https://www.youtube.com/watch?v=cjFw9aC8jnY", "by": "Mary Acevedo TESOL" }
       ],
       "prereqs": ["defining-bilingualism"],
       "related": ["english-learner-labels", "english-for-specific-purposes", "genre-and-register", "raciolinguistics", "language-barriers-health"],

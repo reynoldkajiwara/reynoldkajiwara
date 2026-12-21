@@ -153,6 +153,9 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "T-Tests: A Matched Pair Made in Heaven: Crash Course Statistics #27", "url": "https://www.youtube.com/watch?v=AGh66ZPpOSQ", "by": "CrashCourse" }
+      ],
       "prereqs": [
         "null-hypothesis-significance-testing"
       ],
@@ -233,6 +236,9 @@
           "year": 2023,
           "kind": "book"
         }
+      ],
+      "watch": [
+        { "title": "Chi-Square Tests: Crash Course Statistics #29", "url": "https://www.youtube.com/watch?v=7_cs1YlZoug", "by": "CrashCourse" }
       ],
       "prereqs": [
         "levels-of-measurement"

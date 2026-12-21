@@ -1263,6 +1263,18 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "The Global One Room Schoolhouse: John Seely Brown (Highlights from JSB's Keynote at DML2012)",
+          "url": "https://www.youtube.com/watch?v=fiGabUBQEnM",
+          "by": "Connected Learning Alliance"
+        },
+        {
+          "title": "James Paul Gee - Games For Change Keynote Speech on Affinity Spaces - 6/20/2012",
+          "url": "https://www.youtube.com/watch?v=lwQgAkHC7NE",
+          "by": "LoF Dev"
+        }
+      ],
       "prereqs": [
         "call-history-phases"
       ],
@@ -1333,6 +1345,13 @@
           "cite": "Cope, B., & Kalantzis, M. (Eds.). (2000). Multiliteracies: Literacy learning and the design of social futures. Routledge.",
           "year": 2000,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "James Paul Gee - Games For Change Keynote Speech on Affinity Spaces - 6/20/2012",
+          "url": "https://www.youtube.com/watch?v=lwQgAkHC7NE",
+          "by": "LoF Dev"
         }
       ],
       "prereqs": [

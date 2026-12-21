@@ -83,6 +83,8 @@ function routeList(content) {
   const withId = [
     ...pick(strands).map((id) => `strand-${id}`),
     ...pick(concepts).map((id) => `c-${id}`),
+    // A concept with a Watch list too, so the sample run covers outside links (and that they load nothing).
+    ...(() => { const w = content.concepts.find((c) => Array.isArray(c.watch) && c.watch.length > 1); return w && !pick(concepts).includes(w.id) ? [`c-${w.id}`] : []; })(),
     ...pick(concepts).map((id) => `learn-${id}`),
     ...pick(concepts).map((id) => `teach-${id}`),
     ...pick(content.debates.map((d) => d.id)).map((id) => `debate-${id}`),

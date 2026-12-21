@@ -26,12 +26,12 @@ export { toast, dismissToast, ToastHost } from './toasts';
 export type { ToastKind, ToastOptions } from './toasts';
 
 export {
-  StrandMark, StrandTabs, MasteryMark, MASTERY_LABEL, ConceptRow, ConceptLink, PersonChip, SourceList, TermList,
+  StrandMark, StrandTabs, MasteryMark, MASTERY_LABEL, ConceptRow, ConceptLink, PersonChip, SourceList, WatchList, watchSite, TermList,
   Highlight, ExampleBlock, SayIt, Callout, strandShort, strandTitle,
 } from './domain';
 export type {
   StrandMarkProps, StrandTabsProps, MasteryMarkProps, ConceptRowProps, ConceptLinkProps, PersonChipProps,
-  SourceListProps, TermListProps, HighlightProps, ExampleBlockProps, SayItProps, CalloutProps, CalloutKind,
+  SourceListProps, WatchListProps, TermListProps, HighlightProps, ExampleBlockProps, SayItProps, CalloutProps, CalloutKind,
 } from './domain';
 
 export { AudienceNote } from './official';

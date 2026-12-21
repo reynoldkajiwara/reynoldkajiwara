@@ -221,6 +221,13 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "Language Teaching Methods: Audio-Lingual Method",
+          "url": "https://www.youtube.com/watch?v=Pz0TPDUz3FU",
+          "by": "American English"
+        }
+      ],
       "prereqs": [
         "grammar-translation-method"
       ],
@@ -462,6 +469,13 @@
           "url": "https://doi.org/10.1017/9781009024532"
         }
       ],
+      "watch": [
+        {
+          "title": "Language Teaching Methods: Communicative Approach",
+          "url": "https://www.youtube.com/watch?v=3kRT-rsKxn4",
+          "by": "American English"
+        }
+      ],
       "prereqs": [
         "communicative-competence",
         "audiolingual-method"
@@ -620,6 +634,13 @@
           "cite": "Prabhu, N. S. (1987). Second language pedagogy. Oxford University Press.",
           "year": 1987,
           "kind": "book"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Rod Ellis - Using tasks in language teaching",
+          "url": "https://www.youtube.com/watch?v=jsBTQgE8uhw",
+          "by": "Cambridge University Press ELT"
         }
       ],
       "prereqs": [
@@ -1823,6 +1844,13 @@
           "kind": "article"
         }
       ],
+      "watch": [
+        {
+          "title": "Bringing Extensive Reading into the Classroom - Richard Day 1/3",
+          "url": "https://www.youtube.com/watch?v=ydj-UaRjhXQ",
+          "by": "TheErfoundation"
+        }
+      ],
       "prereqs": [
         "vocabulary-instruction"
       ],
@@ -2363,6 +2391,13 @@
           "year": 2011,
           "kind": "book",
           "url": "https://doi.org/10.1017/CBO9781139151535"
+        }
+      ],
+      "watch": [
+        {
+          "title": "TEFL Interviews 13: Thomas Farrell on Reflective Practice in TESOL",
+          "url": "https://www.youtube.com/watch?v=jItuSgODxP4",
+          "by": "The TEFLology Podcast"
         }
       ],
       "prereqs": [
@@ -3047,6 +3082,13 @@
           "year": 2005,
           "kind": "article",
           "url": "https://doi.org/10.1093/eltj/cci024"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Project Based Learning: Explained.",
+          "url": "https://www.youtube.com/watch?v=LMCZvGesRz8",
+          "by": "PBLWorks"
         }
       ],
       "prereqs": [

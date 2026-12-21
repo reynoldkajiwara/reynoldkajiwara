@@ -65,6 +65,13 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "Bilingualism",
+          "url": "https://www.youtube.com/watch?v=jgxLpLO3yNY",
+          "by": "The Ling Space"
+        }
+      ],
       "prereqs": [],
       "related": [
         "monolingual-bias-multicompetence",
@@ -151,6 +158,13 @@
           "year": 2009,
           "kind": "book",
           "url": "https://doi.org/10.21832/9781847691507"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Bilingualism",
+          "url": "https://www.youtube.com/watch?v=jgxLpLO3yNY",
+          "by": "The Ling Space"
         }
       ],
       "prereqs": [
@@ -475,6 +489,18 @@
           "url": "https://doi.org/10.1037/bul0000142"
         }
       ],
+      "watch": [
+        {
+          "title": "The benefits of a bilingual brain",
+          "url": "https://www.ted.com/talks/mia_nacamulli_the_benefits_of_a_bilingual_brain",
+          "by": "Mia Nacamulli"
+        },
+        {
+          "title": "Does Bilingualism Affect Cognitive and Brain Structures? Facts and Fictions - Prof. Ellen Bialystok",
+          "url": "https://www.youtube.com/watch?v=c1lvqKb5z3A",
+          "by": "University of Hyderabad"
+        }
+      ],
       "prereqs": [
         "defining-bilingualism"
       ],
@@ -637,6 +663,13 @@
           "year": 2008,
           "kind": "chapter",
           "url": "https://doi.org/10.1007/978-0-387-30424-3_36"
+        }
+      ],
+      "watch": [
+        {
+          "title": "James Cummins: BICS and CALP",
+          "url": "https://www.youtube.com/watch?v=cjFw9aC8jnY",
+          "by": "Mary Acevedo TESOL"
         }
       ],
       "prereqs": [
@@ -1337,6 +1370,13 @@
           "url": "https://doi.org/10.3102/0002831216683935"
         }
       ],
+      "watch": [
+        {
+          "title": "Ofelia García - Translanguaging",
+          "url": "https://www.youtube.com/watch?v=5l1CcrRrck0",
+          "by": "MuDiLe 2017"
+        }
+      ],
       "prereqs": [
         "code-switching",
         "monolingual-bias-multicompetence"
@@ -1665,6 +1705,13 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        {
+          "title": "E Ola Ka ʻŌlelo Hawaiʻi | The Hawaiian Language Shall Live",
+          "url": "https://www.youtube.com/watch?v=m2m5jnVmmZg",
+          "by": "Niuolahiki Online Learning"
+        }
+      ],
       "prereqs": [
         "additive-subtractive-bilingualism"
       ],
@@ -1904,6 +1951,13 @@
           "url": "https://doi.org/10.4324/9781315561271"
         }
       ],
+      "watch": [
+        {
+          "title": "The ‘Aha Pūnana Leo Approach To Hawaiian Language Revitalization",
+          "url": "https://www.youtube.com/watch?v=PanVOfXHYSk",
+          "by": "Sealaska Heritage Institute"
+        }
+      ],
       "prereqs": [
         "language-endangerment"
       ],
@@ -2000,6 +2054,18 @@
           "year": 2004,
           "kind": "book",
           "url": "https://doi.org/10.1215/9780822386223"
+        }
+      ],
+      "watch": [
+        {
+          "title": "The ‘Aha Pūnana Leo Approach To Hawaiian Language Revitalization",
+          "url": "https://www.youtube.com/watch?v=PanVOfXHYSk",
+          "by": "Sealaska Heritage Institute"
+        },
+        {
+          "title": "E Ola Ka ʻŌlelo Hawaiʻi | The Hawaiian Language Shall Live",
+          "url": "https://www.youtube.com/watch?v=m2m5jnVmmZg",
+          "by": "Niuolahiki Online Learning"
         }
       ],
       "prereqs": [

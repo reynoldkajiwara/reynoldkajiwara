@@ -156,6 +156,10 @@
           "kind": "book"
         }
       ],
+      "watch": [
+        { "title": "The Global One Room Schoolhouse: John Seely Brown (Highlights from JSB's Keynote at DML2012)", "url": "https://www.youtube.com/watch?v=fiGabUBQEnM", "by": "Connected Learning Alliance" },
+        { "title": "James Paul Gee - Games For Change Keynote Speech on Affinity Spaces - 6/20/2012", "url": "https://www.youtube.com/watch?v=lwQgAkHC7NE", "by": "LoF Dev" }
+      ],
       "prereqs": [
         "call-history-phases"
       ],

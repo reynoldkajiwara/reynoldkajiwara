@@ -122,6 +122,9 @@
         { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" },
         { "cite": "Scherer, G. A. C., & Wertheimer, M. (1964). A psycholinguistic experiment in foreign-language teaching. McGraw-Hill.", "year": 1964, "kind": "book" }
       ],
+      "watch": [
+        { "title": "Language Teaching Methods: Audio-Lingual Method", "url": "https://www.youtube.com/watch?v=Pz0TPDUz3FU", "by": "American English" }
+      ],
       "prereqs": ["grammar-translation-method"],
       "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model", "language-teaching-through-history"],
       "confidence": "high"
@@ -209,6 +212,9 @@
         { "cite": "Savignon, S. J. (1991). Communicative language teaching: State of the art. TESOL Quarterly, 25(2).", "year": 1991, "kind": "article", "url": "https://doi.org/10.2307/3587463" },
         { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" }
       ],
+      "watch": [
+        { "title": "Language Teaching Methods: Communicative Approach", "url": "https://www.youtube.com/watch?v=3kRT-rsKxn4", "by": "American English" }
+      ],
       "prereqs": ["communicative-competence", "audiolingual-method"],
       "related": ["focus-on-form", "ppp-lesson-model", "immersion-education", "postmethod-condition", "language-teaching-through-history"],
       "confidence": "high"
@@ -253,6 +259,9 @@
         { "cite": "Ellis, R. (2003). Task-based language learning and teaching. Oxford University Press.", "year": 2003, "kind": "book" },
         { "cite": "Long, M. (2015). Second language acquisition and task-based language teaching. Wiley-Blackwell.", "year": 2015, "kind": "book" },
         { "cite": "Prabhu, N. S. (1987). Second language pedagogy. Oxford University Press.", "year": 1987, "kind": "book" }
+      ],
+      "watch": [
+        { "title": "Rod Ellis - Using tasks in language teaching", "url": "https://www.youtube.com/watch?v=jsBTQgE8uhw", "by": "Cambridge University Press ELT" }
       ],
       "prereqs": ["communicative-language-teaching"],
       "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt", "problem-and-project-based-learning"],
