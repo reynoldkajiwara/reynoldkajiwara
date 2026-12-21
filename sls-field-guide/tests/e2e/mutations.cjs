@@ -183,6 +183,24 @@ function mutations(base) {
       after: ['loaderror'],
     },
     {
+      name: 'study tracks with bad shapes and unknown concepts',
+      mutate: (c) => {
+        const t = (c.tracks || [])[0];
+        c.tracks = [null, { id: 'no-title', concepts: [c1.id] }, { id: 'gone', title: 'Gone', concepts: ['no-such-concept'] }, ...(t ? [{ ...t, concepts: ['no-such-concept', ...t.concepts, t.concepts[0]], description: 7 }] : [])];
+      },
+      routes: [
+        ...(base.tracks && base.tracks[0] ? [{ r: `track-${base.tracks[0].id}`, allow: ['entry'], h1: base.tracks[0].title }] : []),
+        { r: 'tracks', allow: ['entry'] },
+        { r: 'track-gone', allow: ['notfound'] },
+        { r: `c-${c1.id}`, allow: ['entry'], h1: c1.title },
+      ],
+    },
+    {
+      name: 'study tracks set to a number',
+      mutate: (c) => { c.tracks = 5; },
+      routes: [{ r: 'tracks', allow: ['entry'] }, { r: 'today', allow: ['entry'] }, { r: `c-${c1.id}`, allow: ['entry'], h1: c1.title }],
+    },
+    {
       name: 'films set to a number',
       mutate: (c) => { c.films = 5; },
       routes: [{ r: `path-${base.pathways[0].id}`, allow: ['entry'], h1: base.pathways[0].title }, { r: 'pathways', allow: ['entry'] }],

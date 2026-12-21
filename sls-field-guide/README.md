@@ -2,7 +2,8 @@
 
 A personal field guide and study app for Second Language Studies (SLS). In Hawaiian, aʻo means both
 to learn and to teach. The app lays out the field as nine strands of concepts, teaches one concept at a
-time in a short lesson, and brings each idea back for review on a spaced schedule. Around that sit
+time in a short lesson, and brings each idea back for review on a spaced schedule. Twelve study tracks
+set concepts in order by theme (assessment, pronunciation, the bilingual mind and more). Around that sit
 debates, a timeline, people, career pathways, an advising desk for practice answers, and a notebook.
 
 It is an advisor's study tool, not a way to reach the department. The Welcome screen and the advising desk say so, send
@@ -129,8 +130,8 @@ the browser ever reports two viewport segments, that gap is laid over the fold.
 1. Read `docs/content-guide.md`. It covers the reader, the voice and what counts as good.
 2. Add or edit JSON under `content/`. Concepts live in `content/concepts/`, one file per strand, with
    the practice questions for those concepts in the same file. Debates live in `content/debates/`, also one file
-   per strand. Strands, people, pathways, desk questions, courses, readings and the timeline are single
-   JSON files. Desk questions and pathways can carry official `links` and a `checked` date (see the content guide). `tests/fixtures/content` is a small working example of every file, and the shapes are in
+   per strand. Strands, people, pathways, desk questions, courses, readings, study tracks (`tracks.json`) and the
+   timeline are single JSON files. Desk questions and pathways can carry official `links` and a `checked` date (see the content guide). `tests/fixtures/content` is a small working example of every file, and the shapes are in
    `src/lib/types.ts`.
 3. Run `npm run validate` and fix what it reports. It checks ids, links between entries, required
    fields, length limits and house style (no em dashes, correct Hawaiian spelling).

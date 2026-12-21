@@ -17,7 +17,7 @@ import type { Route, RouteName } from './lib/contract';
 import { back, href, route, section } from './lib/router';
 import { session } from './lib/session';
 import { ready, state } from './lib/store';
-import { Field, StrandPage, ConceptPage, Glossary } from './screens/field';
+import { Field, StrandPage, ConceptPage, Glossary, Tracks, TrackPage } from './screens/field';
 import { Lesson, TeachBack } from './screens/learn';
 import { Debates, DebatePage, Timeline, People, PersonPage } from './screens/lenses';
 import { Notebook, Notes, Library, Progress } from './screens/notebook';
@@ -39,6 +39,8 @@ const SCREENS: Record<RouteName, ComponentType> = {
   strand: StrandPage,
   c: ConceptPage,
   glossary: Glossary,
+  tracks: Tracks,
+  track: TrackPage,
   learn: Lesson,
   teach: TeachBack,
   practice: PracticeHub,

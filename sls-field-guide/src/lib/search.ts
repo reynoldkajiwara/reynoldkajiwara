@@ -38,7 +38,7 @@ const SCORE = {
 
 /** Which kind comes first when two hits match equally well. */
 const KIND_BONUS: Record<SearchKind, number> = {
-  concept: 6, term: 5, person: 4, debate: 3, pathway: 3, course: 2, reading: 0,
+  concept: 6, term: 5, person: 4, debate: 3, pathway: 3, track: 3, course: 2, reading: 0,
 };
 
 const cache = new WeakMap<ContentIndex, Entry[]>();
@@ -75,6 +75,10 @@ function build(ix: ContentIndex): Entry[] {
     const parts = [k, ...offerings, ...(k.versions ?? [])];
     const body = [k.about, ...parts.flatMap((d) => [...(d.topics ?? []), ...(d.theories ?? []).map((t) => t.name)])].join(' ');
     add({ kind: 'course', title: `${k.code} ${k.title}`, sub: k.about, href: href('course', slug(k.code)), alt, body });
+  }
+  // Study tracks by title; the description is supporting text.
+  for (const t of ix.tracks ?? []) {
+    add({ kind: 'track', title: t.title, sub: t.description, href: href('track', t.id) });
   }
   for (const r of ix.readings) {
     add({ kind: 'reading', title: r.cite, sub: r.why, href: href('library'), strand: r.strand });

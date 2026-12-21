@@ -4,13 +4,13 @@ import { href, parse, section } from '../src/lib/router';
 
 const PLAIN: RouteName[] = [
   'today', 'welcome', 'field', 'debates', 'timeline', 'people', 'courses', 'glossary', 'practice',
-  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about',
+  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about', 'tracks',
 ];
 const WITH_ID: [RouteName, string][] = [
   ['strand', 'learning'], ['c', 'noticing-hypothesis'], ['learn', 'noticing-hypothesis'],
   ['teach', 'input-hypothesis'], ['debate', 'input-enough'], ['person', 'richard-schmidt'],
   ['course', 'sls-302'], ['path', 'language-assessment'], ['ask', 'too-old-to-learn'],
-  ['drill', 'assessment'], ['drill', 'weak'], ['drill', 'mixed'], ['drill', 'validity'],
+  ['drill', 'assessment'], ['drill', 'weak'], ['drill', 'mixed'], ['drill', 'validity'], ['track', 'assessment-essentials'],
 ];
 
 describe('router', () => {
@@ -88,6 +88,11 @@ describe('router', () => {
     expect(section({ name: 'ask', id: 'x' })).toBe('pathways');
     expect(section({ name: 'course', id: 'sls-302' })).toBe('pathways');
     expect(section({ name: 'library' })).toBe('notebook');
+    // Study tracks sit in the Field area, apart from the career pathways.
+    expect(section({ name: 'tracks' })).toBe('field');
+    expect(section({ name: 'track', id: 'x' })).toBe('field');
+    expect(parse('#track-sla-foundations')).toEqual({ name: 'track', id: 'sla-foundations' });
+    expect(parse('#tracks')).toEqual({ name: 'tracks' });
     for (const name of PLAIN) expect(['today', 'field', 'practice', 'pathways', 'notebook']).toContain(section({ name }));
   });
 });

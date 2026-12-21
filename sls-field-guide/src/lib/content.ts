@@ -4,7 +4,7 @@ import type { ReadonlySignal } from '@preact/signals';
 import type { ContentIndex, ContentModule, GlossaryEntry } from './contract';
 import { STRAND_IDS } from './types';
 import type {
-  Concept, Content, Course, Debate, Film, Item, Person, Reading, StrandId, TimelineEvent,
+  Concept, Content, Course, Debate, Film, Item, Person, Reading, StrandId, TimelineEvent, Track,
 } from './types';
 import { sanitizeContent } from './sanitize';
 import { fold } from './util';
@@ -61,6 +61,7 @@ export function indexContent(c: Content): ContentIndex {
   const courses = list<Course>(c.courses);
   const readings = list<Reading>(c.readings);
   const films = list<Film>(c.films);
+  const tracks = list<Track>(c.tracks);
 
   const strandById = dict() as ContentIndex['strandById'];
   for (const s of strands) strandById[s.id] = s;
@@ -174,13 +175,21 @@ export function indexContent(c: Content): ContentIndex {
     for (const ref of Object.keys(filmsByRef[kind])) filmsByRef[kind][ref].sort((a, b) => a.seconds - b.seconds);
   }
 
+  // Study tracks, and for each concept the tracks that include it (in track order, each track once).
+  const trackById = dict<Track>();
+  const tracksByConcept = dict<Track[]>();
+  for (const t of tracks) {
+    trackById[t.id] = t;
+    for (const id of new Set(list<string>(t.concepts))) if (conceptById[id]) push(tracksByConcept, id, t);
+  }
+
   return {
     version: String(c.version ?? ''),
     builtAt: String(c.builtAt ?? ''),
-    strands, concepts, items, people, timeline, debates, pathways, scenarios, courses, readings, films,
+    strands, concepts, items, people, timeline, debates, pathways, scenarios, courses, readings, films, tracks,
     strandById, conceptById, conceptsByStrand, itemById, itemsByConcept, personById, peopleByConcept,
     pathwayById, debateById, debatesByConcept, scenarioById, courseBySlug, coursesByConcept, unlocks,
-    glossary, readingsByStrand, timelineByDecade, filmsByRef,
+    glossary, readingsByStrand, timelineByDecade, filmsByRef, trackById, tracksByConcept,
   };
 }
 

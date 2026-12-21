@@ -6,6 +6,7 @@ import { Button, Cluster, Icon, Page, PageHeader, openSearch } from '../../ui';
 
 const LENSES: { route: RouteName; label: string }[] = [
   { route: 'field', label: 'Map' },
+  { route: 'tracks', label: 'Tracks' },
   { route: 'timeline', label: 'Timeline' },
   { route: 'people', label: 'People' },
   { route: 'debates', label: 'Debates' },
@@ -13,7 +14,7 @@ const LENSES: { route: RouteName; label: string }[] = [
   { route: 'courses', label: 'Courses' },
 ];
 
-/** The six ways into the field, as a strip of links. `current` is the one this page is. */
+/** The seven ways into the field, as a strip of links. `current` is the one this page is. */
 export function LensNav({ current }: { current: RouteName }) {
   return (
     <nav class="field-lenses" aria-label="Ways into the field">

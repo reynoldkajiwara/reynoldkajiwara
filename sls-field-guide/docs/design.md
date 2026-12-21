@@ -71,7 +71,7 @@ Five places, plus search everywhere.
 | Place | What it holds |
 | --- | --- |
 | **Today** | The plan: review what is due, learn the next concept, one stretch. The week at a glance. |
-| **Field** | The map of nine strands and every concept. Also the timeline, the people, the debates, the glossary. |
+| **Field** | The map of nine strands and every concept. Also the study tracks, the timeline, the people, the debates, the glossary. |
 | **Practice** | The daily review, drills by strand, weak spots, mixed quiz, teach-backs. |
 | **Pathways** | What people do with SLS: career pathways, the advising desk (questions people ask, with strong answers), and courses mapped to concepts. |
 | **Notebook** | Your notes, field notes from talks and readings (tagged to concepts), starred concepts, your debate positions, the reading shelf, your progress, and backup. |
@@ -130,7 +130,7 @@ only, never on each other. Navigation between screens goes through `href()` and 
 | Folder | Routes | Exports from `index.tsx` |
 | --- | --- | --- |
 | `screens/today` | `today`, `welcome`, `prefs`, `about` | `Today`, `Welcome`, `Prefs`, `About` |
-| `screens/field` | `field`, `strand-*`, `c-*`, `glossary` | `Field`, `StrandPage`, `ConceptPage`, `Glossary` |
+| `screens/field` | `field`, `strand-*`, `c-*`, `glossary`, `tracks`, `track-*` | `Field`, `StrandPage`, `ConceptPage`, `Glossary`, `Tracks`, `TrackPage` |
 | `screens/learn` | `learn-*`, `teach-*` | `Lesson`, `TeachBack` |
 | `screens/practice` | `practice`, `drill-*`, `session` | `PracticeHub`, `Drill`, `SessionRunner` |
 | `screens/lenses` | `debates`, `debate-*`, `timeline`, `people`, `person-*` | `Debates`, `DebatePage`, `Timeline`, `People`, `PersonPage` |

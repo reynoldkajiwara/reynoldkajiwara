@@ -7,7 +7,7 @@
  * The route list is built from dist/content.json, so it works for any content set (the fixture or the
  * full guide). By default it visits every plain route plus a sample of id routes (the first and last of
  * each kind). --full visits every id route: every strand, concept (c-, learn-, teach-), debate, person,
- * pathway, desk question and course, plus a drill for every strand, every pathway, 'weak' and 'mixed'.
+ * pathway, desk question, course and study track, plus a drill for every strand, every pathway, 'weak' and 'mixed'.
  * Either way it visits one unknown id per id-route kind, which must show a not-found state.
  * --only picks routes by name from the full list.
  *
@@ -70,8 +70,8 @@ const serve = (root) => serveStatic(root, { cacheControl: 'no-store' });
 const slug = (s) => String(s).normalize('NFD').replace(/[̀-ͯʻ'’‘`]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 const PLAIN = ['today', 'welcome', 'field', 'debates', 'timeline', 'people', 'courses', 'glossary', 'practice',
-  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about'];
-const ID_KINDS = ['strand', 'c', 'learn', 'teach', 'debate', 'person', 'course', 'path', 'ask', 'drill'];
+  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about', 'tracks'];
+const ID_KINDS = ['strand', 'c', 'learn', 'teach', 'debate', 'person', 'course', 'path', 'ask', 'drill', 'track'];
 
 /** First and last only, unless full. */
 const pick = (xs) => (full || only || xs.length <= 2 ? xs : [xs[0], xs[xs.length - 1]]);
@@ -90,6 +90,7 @@ function routeList(content) {
     ...pick(content.courses.map((c) => slug(c.code))).map((id) => `course-${id}`),
     ...pick(pathways).map((id) => `path-${id}`),
     ...pick(content.scenarios.map((s) => s.id)).map((id) => `ask-${id}`),
+    ...pick((content.tracks || []).map((t) => t.id)).map((id) => `track-${id}`),
     ...pick(strands).map((id) => `drill-${id}`),
     ...pick(pathways).map((id) => `drill-path-${id}`),
     `drill-${concepts[0]}`, 'drill-weak', 'drill-mixed',
@@ -117,6 +118,7 @@ function expectedH1(content, r) {
   if (kind === 'person') return find(content.people)?.name;
   if (kind === 'debate') return find(content.debates)?.question;
   if (kind === 'path') return find(content.pathways)?.title;
+  if (kind === 'track') return find(content.tracks || [])?.title;
   if (kind === 'course') { const c = find(content.courses, (x) => slug(x.code)); return c && c.title; }
   return undefined;
 }

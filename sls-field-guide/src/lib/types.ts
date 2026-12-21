@@ -368,6 +368,22 @@ export interface Reading {
   url?: string;
 }
 
+/**
+ * A study track: an ordered, themed sequence of concepts to study one after another, such as
+ * "Assessment essentials". Not a career pathway (`Pathway`): a track is a route through the ideas.
+ * Learned state is read from each concept's own state, so a track keeps no progress of its own.
+ */
+export interface Track {
+  /** kebab-case, unique among tracks. */
+  id: string;
+  /** Sentence case, 10 words or fewer. */
+  title: string;
+  /** One or two sentences on what the track covers, 45 words or fewer. Never names who teaches a course. */
+  description: string;
+  /** Concept ids in study order, prerequisites first, each once. */
+  concepts: string[];
+}
+
 export type FilmKind = 'pathway' | 'concept' | 'course';
 
 /** One caption: start and end in seconds, the text, and the WebVTT cue settings when the file had any. */
@@ -419,6 +435,8 @@ export interface Content {
   readings: Reading[];
   /** Explainer films. Empty when none have been added. */
   films: Film[];
+  /** Study tracks, in the order they are listed. Empty in a bundle from before tracks. */
+  tracks: Track[];
 }
 
 // ───────────────────────────── State ─────────────────────────────

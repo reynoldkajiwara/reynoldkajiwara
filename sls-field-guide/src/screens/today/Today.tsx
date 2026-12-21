@@ -10,6 +10,7 @@ import { session, startDaily } from '../../lib/session';
 import { dismissInstallHint, installHint } from '../../lib/install';
 import { filmFor, filmLength } from '../../lib/films';
 import { state } from '../../lib/store';
+import { currentTrack, followingTrack } from '../../lib/tracks';
 import type { Concept, UserState } from '../../lib/types';
 import {
   Button, Cluster, ConceptRow, EmptyState, Icon, IconButton, Meter, Page, PageHeader, SaveStatus, Section, StrandMark, toast,
@@ -238,6 +239,8 @@ export function Today() {
             </p>
           </Section>
 
+          <TracksOnToday ix={ix} s={s} />
+
           <Section title="The field at a glance" aside={`${all.learned} of ${all.total} learned`}>
             <ul class="today-strands">
               {ix.strands.map((st) => {
@@ -403,6 +406,56 @@ function Stretch({ stretch, s }: { stretch: TodayPlan['stretch']; s: UserState }
         </Button>
       </div>
     </div>
+  );
+}
+
+/**
+ * Study tracks, quietly in the side column: the track under way with its next lesson, or one line on what
+ * a track is and a link to the list. Never the day's main action, so its button is secondary.
+ */
+function TracksOnToday({ ix, s }: { ix: ContentIndex; s: UserState }) {
+  const tracks = ix.tracks ?? [];
+  if (!tracks.length) return null;
+  const cur = currentTrack(ix, s);
+  const next = cur?.progress.next;
+  return (
+    <Section title="Study tracks" aside={<a href={href('tracks')}>{`All ${tracks.length}`}</a>}>
+      {cur && next ? (
+        <div class="today-track">
+          <p class="today-track__title">
+            <a href={href('track', cur.track.id)}>{cur.track.title}</a>
+          </p>
+          <Meter
+            value={cur.progress.learned}
+            max={cur.progress.total}
+            label={`${cur.track.title}: concepts learned`}
+            valueText={`${cur.progress.learned} of ${cur.progress.total}`}
+            size="sm"
+          />
+          <p class="today-week__line">
+            {cur.progress.learned} of {cur.progress.total} learned. Next: {next.title}.
+          </p>
+          <div class="today-track__action">
+            <Button
+              href={href('learn', next.id)}
+              iconAfter="chevron-right"
+              onClick={() => {
+                followingTrack.value = cur.track.id;
+              }}
+            >
+              Continue the track
+            </Button>
+          </div>
+        </div>
+      ) : (
+        <>
+          <p class="today-week__line">Concepts in a set order, one theme at a time, from assessment to pronunciation.</p>
+          <p class="today-strands__more">
+            <a href={href('tracks')}>Browse study tracks</a>
+          </p>
+        </>
+      )}
+    </Section>
   );
 }
 

@@ -120,6 +120,7 @@ export function loadContent(dir = CONTENT_DIR) {
     courses: opt('courses.json', []),
     readings: opt('readings.json', []),
     films: opt('films.json', []),
+    tracks: opt('tracks.json', []),
   };
 }
 
@@ -609,6 +610,40 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes =
     if (x.url != null && !/^https:\/\/\S+$/.test(x.url)) err(w, 'url must start with https://');
   }
 
+  // ── study tracks ──
+  // An ordered, themed sequence of concepts. Same house rules as course text: no instructor names, Lamakū not Laulima.
+  const tracks = c.tracks ?? [];
+  if (!Array.isArray(tracks)) err('tracks', 'tracks.json must be a list');
+  else {
+    unique('tracks', tracks, (t) => t?.id);
+    tracks.forEach((t, i) => {
+      const w = `track ${t?.id ?? `#${i}`}`;
+      if (!t || typeof t !== 'object' || Array.isArray(t)) return err(w, 'expected an object');
+      idOk(w, t.id);
+      for (const [k, max] of [['title', TRACK_LIMITS.titleWords], ['description', TRACK_LIMITS.descriptionWords]]) {
+        text(`${w}.${k}`, t[k], max);
+        if (typeof t[k] !== 'string') continue;
+        if (/laulima/i.test(t[k])) err(`${w}.${k}`, 'says Laulima; the learning management system is Lamakū');
+        for (const n of instructorNameHits(t[k], nameHashes)) {
+          err(`${w}.${k}`, `contains "${n}", the name of someone who teaches SLS courses; never say who teaches a course`);
+        }
+      }
+      if (list(`${w}.concepts`, t.concepts, TRACK_LIMITS.minConcepts, TRACK_LIMITS.maxConcepts)) {
+        conceptRefs(`${w}.concepts`, t.concepts);
+        const [lo, hi] = TRACK_LIMITS.aimConcepts;
+        if (t.concepts.length < lo || t.concepts.length > hi) warn(`${w}.concepts`, `${t.concepts.length} concepts; a focused track has ${lo} to ${hi}`);
+        // A prerequisite that is in the same track comes before the concept that builds on it.
+        const at = new Map(t.concepts.map((id, n) => [id, n]));
+        t.concepts.forEach((id, n) => {
+          const x = c.concepts.find((k) => k.id === id);
+          for (const pre of x?.prereqs ?? []) {
+            if (at.has(pre) && at.get(pre) > n) err(`${w}.concepts`, `"${id}" comes before its prerequisite "${pre}"`);
+          }
+        });
+      }
+    });
+  }
+
   // ── films ──
   const films = c.films ?? [];
   if (!Array.isArray(films)) err('films', 'films.json must be a list');
@@ -649,6 +684,9 @@ export function validate(c, { strict = true, mediaRoot = MEDIA_DIR, nameHashes =
 
   return { errors, warnings };
 }
+
+/** Study track limits: words in the title and description, concepts allowed, and the range a focused track aims for. */
+export const TRACK_LIMITS = { titleWords: 10, descriptionWords: 45, minConcepts: 3, maxConcepts: 20, aimConcepts: [6, 16] };
 
 const FILM_KINDS = ['pathway', 'concept', 'course'];
 const FILM_PATH = (ext) => new RegExp(`^films/[a-z0-9][a-z0-9-]*\\.${ext}$`);
@@ -761,6 +799,7 @@ export function stats(c) {
     courses: c.courses.length,
     readings: c.readings.length,
     films: (c.films ?? []).length,
+    tracks: Array.isArray(c.tracks) ? c.tracks.length : 0,
     perStrand,
   };
 }

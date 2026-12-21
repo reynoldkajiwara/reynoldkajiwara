@@ -8,11 +8,11 @@ import type { Route, RouteName, RouterModule } from './contract';
 
 const PLAIN = [
   'today', 'welcome', 'field', 'debates', 'timeline', 'people', 'courses', 'glossary', 'practice',
-  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about',
+  'session', 'pathways', 'desk', 'notebook', 'notes', 'library', 'progress', 'prefs', 'about', 'tracks',
 ] as const satisfies readonly RouteName[];
 
 const WITH_ID = [
-  'strand', 'c', 'learn', 'teach', 'debate', 'person', 'course', 'path', 'ask', 'drill',
+  'strand', 'c', 'learn', 'teach', 'debate', 'person', 'course', 'path', 'ask', 'drill', 'track',
 ] as const satisfies readonly RouteName[];
 
 const PLAIN_SET: ReadonlySet<string> = new Set(PLAIN);
@@ -144,6 +144,7 @@ const SECTION: Record<RouteName, ReturnType<RouterModule['section']>> = {
   today: 'today', welcome: 'today', prefs: 'today', about: 'today',
   field: 'field', strand: 'field', c: 'field', learn: 'field', glossary: 'field',
   debates: 'field', debate: 'field', timeline: 'field', people: 'field', person: 'field',
+  tracks: 'field', track: 'field',
   practice: 'practice', session: 'practice', drill: 'practice', teach: 'practice',
   pathways: 'pathways', path: 'pathways', desk: 'pathways', ask: 'pathways', courses: 'pathways', course: 'pathways',
   notebook: 'notebook', notes: 'notebook', library: 'notebook', progress: 'notebook',

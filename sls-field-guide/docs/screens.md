@@ -81,7 +81,7 @@ Type credits (Gentium and Atkinson Hyperlegible, SIL Open Font License). Content
 
 The map of the whole field: the screen that makes someone say "so that is what SLS is".
 
-- Lens links across the top: Map (here), Timeline, People, Debates, Glossary, Courses.
+- Lens links across the top: Map (here), Tracks, Timeline, People, Debates, Glossary, Courses. On a narrow phone they wrap onto a second line.
 - Nine strand blocks in order. Each: strand mark and title, its question, a progress line, and its concepts as a
   dense grid of small marks (one per concept, core first), each mark showing mastery by form and color, with the
   title on hover or focus and as a tap target that opens the concept. The strand title opens the strand page.
@@ -108,10 +108,47 @@ Set like a dictionary entry. Calls `markSeen`.
 - Myths (callouts), then "In the classroom" (`inClass`: what the idea looks like in a class, a tutoring session or
   an advising conversation, set like "Why it matters"), key terms, the Hawaiʻi note ("In Hawaiʻi" callout) and the Mānoa note ("At Mānoa" callout), each when present.
 - People (chips linking to person pages). Builds on / Leads to / Related, as concept rows or links.
-- Debates that touch it, courses that include it, pathways where it is used.
+- **Where it comes up**: debates that touch it, courses that include it, the study tracks that include it (each with
+  "Step 3 of 13" above its title), and pathways where it is used.
 - Sources, set as a reference list.
 - **Your note**: a text area that saves as you type (`setNote`), and your latest teach-back if there is one.
 - **Ask Claude** (`AskClaude`), only when available.
+
+### Study tracks (`tracks`)
+
+Ordered, themed sequences of concepts (`content/tracks.json`), such as "Assessment essentials". A track is a route
+through the ideas for study. It is not a career: career pathways stay in the Pathways area, and both track screens end
+with a line that sends job questions there. Tracks live in the Field area because they are another way into the
+field's concepts, next to the map and the glossary; they add no bottom tab.
+
+- Header "Study tracks", back to Field, then the lens links (Tracks current).
+- When a track is under way (at least one concept learned, not all), **Pick up where you left off** first: that
+  track's title as a link, a meter with "4 of 13 learned", "Next lesson: <title>", and "Continue" (primary), which
+  opens that lesson (`learn-<id>`). With more than one under way, the one with the most recent lesson.
+- **All tracks**, in the authored order, each a ruled row that is one link: title, description, a line of step marks
+  (one small square per concept, filled when learned, ringed for the next lesson; decorative) and the count in words
+  ("13 concepts", "2 of 13 learned" or "All 13 learned").
+- No tracks in the bundle: an empty state that says what will appear.
+
+### Study track (`track-<id>`)
+
+- Eyebrow "Study track, 13 concepts", the title, the description as the lede, back to Study tracks.
+- A meter and "2 of 13 learned". Then one primary button: "Start the track" when nothing is learned, "Continue" after
+  that, opening the next unlearned concept in order in the usual lesson flow. Under it "First lesson:" or "Next lesson:"
+  with a link to that entry. When every concept is learned: a calm line and "Choose another track".
+- **The sequence**: the concepts as an ordered list, each a numbered step (a check when learned, the number ringed in
+  the accent for the next one) beside a `ConceptRow` with mastery and strand, and "learned" or "next up" in its meta
+  line (screen readers also hear the step number and "not learned yet"). The order is a suggestion, never a lock.
+- Learned state is the concept's own (`concepts[id].learned`, set when a lesson's Check step is done); a track stores
+  nothing. Starting or continuing a track remembers it for this visit only (in memory), so the end of a lesson from
+  that track says "Next in <track>:" and its next-lesson button goes to the track's next step instead of the day's plan.
+- An unknown id: "Study track not found" with "See all study tracks".
+
+### Today (`today`): study tracks
+
+In the side column, between This week and The field at a glance: **Study tracks** with "All 12" linking to the list.
+When a track is under way, its title, a meter, "2 of 13 learned. Next: <title>." and "Continue the track" (secondary,
+since the day's plan keeps the one primary action). Otherwise one line on what a track is and "Browse study tracks".
 
 ### Glossary (`glossary`)
 

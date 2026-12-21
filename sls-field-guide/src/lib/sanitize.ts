@@ -408,6 +408,21 @@ function fixFilm(r: Rec, pathways: ReadonlySet<string>, concepts: ReadonlySet<st
   return p.out;
 }
 
+/**
+ * A study track: kept with an id, a title and at least one concept that exists. Its concept list keeps
+ * known ids only, each once, in the authored order (a repeated id would count twice toward progress).
+ */
+function fixTrack(r: Rec, concepts: ReadonlySet<string>): Fixed {
+  if (!hasText(r.title)) return 'no title';
+  const known = keepKnown(r.concepts, concepts);
+  const ids = new Set(known).size === known.length ? known : [...new Set(known)];
+  if (ids.length === 0) return 'no known concepts';
+  const p = new Patch(r);
+  p.text('description');
+  if (ids !== r.concepts) p.set('concepts', ids);
+  return p.out;
+}
+
 // ───────────────────────── the bundle ─────────────────────────
 
 interface Tally {
@@ -496,6 +511,9 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
   const films = sweep(tally, 'film', c.films, (r) => fixFilm(r, P, C, K));
   // No films list is fine (a bundle from before films); anything else that is not a list is reported.
   if (c.films !== undefined && !Array.isArray(c.films)) tally.dropped.push('films: not a list');
+  // Study tracks name concepts, so they are checked against the concepts that survived. None is fine.
+  const tracks = sweep(tally, 'track', c.tracks, (r) => fixTrack(r, concepts.ids));
+  if (c.tracks !== undefined && !Array.isArray(c.tracks)) tally.dropped.push('tracks: not a list');
   const conceptRefs = (k: string, optional = false) => (p: Patch) => p.list(k, (v) => keepKnown(v, C), optional);
 
   prune(tally, concepts.list, (p) => {
@@ -534,6 +552,7 @@ export function sanitizeContent(raw: unknown): SanitizeResult {
     courses: courses.list,
     readings: readings.list,
     films: films.list,
+    tracks: tracks.list,
   } as unknown as Content;
   return { content, dropped: tally.dropped, repaired: tally.repaired };
 }

@@ -55,7 +55,7 @@ if (only) {
     warnings = warnings.filter(mine);
     console.log(`${only}: ${ids.size} concepts, ${itemIds.size} items`);
   } else {
-    const kind = { 'people.json': 'person', 'timeline.json': 'timeline', 'pathways.json': 'pathway', 'scenarios.json': 'scenario', 'courses.json': 'course', 'readings.json': 'reading', 'strands.json': 'strand' }[only] || (only.startsWith('debates/') ? 'debate' : null);
+    const kind = { 'people.json': 'person', 'timeline.json': 'timeline', 'pathways.json': 'pathway', 'scenarios.json': 'scenario', 'courses.json': 'course', 'readings.json': 'reading', 'strands.json': 'strand', 'tracks.json': 'track' }[only] || (only.startsWith('debates/') ? 'debate' : null);
     if (kind) {
       const mine = (m) => m.startsWith(`${kind} `) || m.startsWith(`${kind}s`) || m.startsWith('people:');
       errors = errors.filter(mine);

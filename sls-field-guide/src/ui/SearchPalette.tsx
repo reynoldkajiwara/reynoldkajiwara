@@ -23,6 +23,7 @@ const GROUP: Record<SearchKind, string> = {
   debate: 'Debates',
   pathway: 'Pathways',
   course: 'Courses',
+  track: 'Study tracks',
   reading: 'Readings',
 };
 

@@ -7,6 +7,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ContentIndex } from '../../lib/contract';
 import { dayNumber, untilLabel } from '../../lib/dates';
 import { todayPlan } from '../../lib/plan';
+import { nextInFollowedTrack } from '../../lib/tracks';
 import { href } from '../../lib/router';
 import { gradeFor } from '../../lib/srs';
 import { requestPersistentStorage } from '../../lib/install';
@@ -333,7 +334,9 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
     const answered = new Set(results.map((r) => r.id));
     const others = items.filter((i) => !i.contrasts?.length && !answered.has(i.id)).length;
     const plan = todayPlan(ix, s);
-    const next = plan.next.find((c) => c.id !== concept.id) ?? null;
+    // Opened from a study track that includes this concept: its next step comes before the day's plan.
+    const inTrack = nextInFollowedTrack(ix, s, concept.id);
+    const next = inTrack?.next ?? plan.next.find((c) => c.id !== concept.id) ?? null;
     const room = Math.round(s.prefs.newPerDay) - plan.learnedToday > 0;
     const taught = Boolean(s.concepts[concept.id]?.teachBack);
     const nextButton = next ? (
@@ -376,7 +379,13 @@ export function LessonBody({ ix, concept }: { ix: ContentIndex; concept: Concept
         </ul>
         {next ? (
           <p class="learn-next__up">
-            {room ? 'Next in your plan: ' : 'That is your new material for today. When you want more, the next one is '}
+            {inTrack
+              ? room
+                ? `Next in ${inTrack.track.title}: `
+                : `That is your new material for today. When you want more, the next in ${inTrack.track.title} is `
+              : room
+                ? 'Next in your plan: '
+                : 'That is your new material for today. When you want more, the next one is '}
             <strong>{next.title}</strong>
             {room ? '' : '.'}
           </p>

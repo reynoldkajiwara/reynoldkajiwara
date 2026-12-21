@@ -102,6 +102,8 @@ const body = {
   readings: c.readings,
   // Films whose pathway, concept or course is here and whose files are in media/films, each path stamped with its file's hash.
   films: bundleFilms(c.films, { pathwayIds, conceptIds, courseIds: new Set(c.courses.map((x) => slug(x.code))), mediaRoot: MEDIA_DIR }),
+  // Study tracks in their authored order, each concept once and only concepts that are here.
+  tracks: (c.tracks || []).map((t) => ({ ...t, concepts: [...new Set(keepConcepts(t.concepts))] })),
 };
 const version = createHash('sha1').update(JSON.stringify(body)).digest('hex').slice(0, 10);
 const out = { version, builtAt: new Date().toISOString().slice(0, 10), ...body };
@@ -109,4 +111,4 @@ const out = { version, builtAt: new Date().toISOString().slice(0, 10), ...body }
 mkdirSync(join(ROOT, 'public'), { recursive: true });
 writeFileSync(join(ROOT, 'public', 'content.json'), JSON.stringify(out));
 const kb = Math.round(Buffer.byteLength(JSON.stringify(out)) / 1024);
-console.log(`content.json ${version} from ${dirLabel}: ${concepts.length} concepts, ${items.length} items, ${people.length} people, ${out.debates.length} debates, ${pathways.length} pathways, ${out.films.length} films (${kb} KB)${errors.length ? `, ${errors.length} errors ignored` : ''}`);
+console.log(`content.json ${version} from ${dirLabel}: ${concepts.length} concepts, ${items.length} items, ${people.length} people, ${out.debates.length} debates, ${pathways.length} pathways, ${out.tracks.length} study tracks, ${out.films.length} films (${kb} KB)${errors.length ? `, ${errors.length} errors ignored` : ''}`);

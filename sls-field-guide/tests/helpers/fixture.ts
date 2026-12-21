@@ -56,6 +56,7 @@ export function fixtureBundle(): Content {
     courses: c.courses.map((x) => ({ ...x, concepts: keep(x.concepts) })),
     readings: c.readings,
     films: [],
+    tracks: c.tracks.map((t) => ({ ...t, concepts: [...new Set(keep(t.concepts))] })),
   };
 }
 

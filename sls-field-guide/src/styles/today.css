@@ -714,3 +714,21 @@
   gap: var(--sp-2);
   color: var(--ink-muted);
 }
+
+/* ── Study tracks: the one under way, in the side column ── */
+
+.today-track {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.today-track__title {
+  font-family: var(--font-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-snug);
+}
+
+.today-track__action {
+  margin-top: var(--sp-1);
+}

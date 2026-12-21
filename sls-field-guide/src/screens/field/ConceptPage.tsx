@@ -6,6 +6,7 @@ import { filmFor, filmLeadIn } from '../../lib/films';
 import { conceptMastery } from '../../lib/mastery';
 import { href, route } from '../../lib/router';
 import { markSeen, setNote, state, toggleStar } from '../../lib/store';
+import { stepOf, trackConcepts } from '../../lib/tracks';
 import type { Concept } from '../../lib/types';
 import {
   AskClaude, Button, Callout, Cluster, ConceptLink, ConceptRow, ExampleBlock, FilmPlayer, Highlight, IconButton, ListenButton,
@@ -55,6 +56,7 @@ export function ConceptPage() {
   const debates = ix.debatesByConcept[c.id] ?? [];
   const courses = ix.coursesByConcept[c.id] ?? [];
   const pathways = (c.pathways ?? []).map((p) => ix.pathwayById[p]).filter(Boolean);
+  const tracks = ix.tracksByConcept?.[c.id] ?? [];
 
   const inStrand = ix.conceptsByStrand[c.strand] ?? [];
   const at = inStrand.findIndex((x) => x.id === c.id);
@@ -222,7 +224,7 @@ export function ConceptPage() {
         </Section>
       ) : null}
 
-      {debates.length || courses.length || pathways.length ? (
+      {debates.length || courses.length || pathways.length || tracks.length ? (
         <Section title="Where it comes up">
           {debates.length ? (
             <div class="field-group">
@@ -243,6 +245,18 @@ export function ConceptPage() {
                 {courses.map((k) => (
                   <li key={k.code}>
                     <RefRow href={href('course', slug(k.code))} kicker={k.code} title={k.title} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+          {tracks.length ? (
+            <div class="field-group">
+              <GroupTitle>Study tracks</GroupTitle>
+              <ul class="ui-rows">
+                {tracks.map((t) => (
+                  <li key={t.id}>
+                    <RefRow href={href('track', t.id)} kicker={`Step ${stepOf(ix, t, c.id)} of ${trackConcepts(ix, t).length}`} title={t.title} />
                   </li>
                 ))}
               </ul>

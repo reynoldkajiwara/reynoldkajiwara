@@ -1,0 +1,244 @@
+[
+  {
+    "id": "sla-foundations",
+    "title": "Foundations of second language acquisition",
+    "description": "How the field has explained second language learning, from behaviorism and contrastive analysis to interactionist, sociocultural and usage-based accounts, then why learners differ (SLS 302). Taken in order, each idea answers a problem the one before left open.",
+    "concepts": [
+      "second-foreign-language-contexts",
+      "first-language-acquisition",
+      "behaviorism-contrastive-analysis",
+      "innatism-universal-grammar",
+      "error-analysis",
+      "interlanguage",
+      "developmental-sequences",
+      "monitor-model",
+      "interaction-hypothesis",
+      "sociocultural-theory",
+      "usage-based-approaches",
+      "individual-differences",
+      "critical-period-hypothesis",
+      "crosslinguistic-influence",
+      "language-learning-strategies"
+    ]
+  },
+  {
+    "id": "linguistics-toolkit",
+    "title": "Describing language: the linguistics toolkit",
+    "description": "The terms for describing any language at each level: sounds, words, sentence structure and meaning in context. This is the toolkit SLS 301 builds for reading research and analyzing learner language.",
+    "concepts": [
+      "descriptive-vs-prescriptive-grammar",
+      "articulatory-phonetics-and-ipa",
+      "phonemes-and-allophones",
+      "stress-rhythm-and-intonation",
+      "acoustic-phonetics-praat",
+      "morphemes-inflection-and-derivation",
+      "word-classes",
+      "constituency-and-phrase-structure",
+      "linguistic-typology",
+      "speech-acts",
+      "implicature-and-the-cooperative-principle",
+      "politeness-and-face",
+      "crosslinguistic-influence"
+    ]
+  },
+  {
+    "id": "bilingual-mind",
+    "title": "The bilingual and multilingual mind",
+    "description": "How people and communities hold more than one language: who counts as bilingual, how two languages work in one mind, the gap between conversational and academic language, and what schools and families do about it (SLS 280 and 408).",
+    "concepts": [
+      "defining-bilingualism",
+      "simultaneous-sequential-bilingualism",
+      "additive-subtractive-bilingualism",
+      "bilingual-language-processing",
+      "bilingual-advantage-debate",
+      "code-switching",
+      "monolingual-bias-multicompetence",
+      "translanguaging",
+      "bics-calp",
+      "bilingual-education-models",
+      "us-bilingual-education-policy",
+      "heritage-language-learners",
+      "language-attrition",
+      "language-revitalization-approaches"
+    ]
+  },
+  {
+    "id": "teaching-methods-skills",
+    "title": "Teaching methods and the four skills",
+    "description": "Language teaching methods as a chain of reactions, from grammar-translation and audiolingualism to communicative and task-based teaching, then planning lessons and teaching listening, speaking, reading and writing (SLS 303, 312 and 313).",
+    "concepts": [
+      "teaching-contexts-esl-efl",
+      "grammar-translation-method",
+      "audiolingual-method",
+      "communicative-competence",
+      "communicative-language-teaching",
+      "ppp-lesson-model",
+      "task-based-language-teaching",
+      "focus-on-form",
+      "blooms-taxonomy",
+      "teaching-listening",
+      "teaching-speaking-caf",
+      "vocabulary-instruction",
+      "l2-reading-processes",
+      "intensive-and-extensive-reading",
+      "teaching-writing-approaches",
+      "written-corrective-feedback"
+    ]
+  },
+  {
+    "id": "ideology-pidgin-rights",
+    "title": "Language ideology, Pidgin and language rights",
+    "description": "Why calling a way of speaking good or bad is a social judgment, how language discrimination works, where Pidgin fits in Hawaiʻi, and how policy, rights and ethics frameworks respond (SLS 130, 304 and 430).",
+    "concepts": [
+      "language-variation",
+      "difference-not-deficit",
+      "language-attitudes-prestige",
+      "standard-language-ideology",
+      "language-ideologies",
+      "accent-bias-linguistic-discrimination",
+      "raciolinguistics",
+      "pidgins-and-creoles",
+      "hawaii-creole-pidgin",
+      "creole-continuum",
+      "pidgin-in-hawaii-schools",
+      "culturally-sustaining-pedagogy-talk-story",
+      "language-policy-planning",
+      "orientations-language-planning",
+      "linguistic-human-rights",
+      "markkula-ethical-framework"
+    ]
+  },
+  {
+    "id": "assessment-essentials",
+    "title": "Assessment essentials",
+    "description": "What a test is for, what it claims to measure, whether its scores hold up, and who is helped or harmed by the decisions made with it (SLS 311).",
+    "concepts": [
+      "assessment-testing-evaluation",
+      "test-purposes",
+      "norm-vs-criterion-referenced",
+      "construct-definition",
+      "reliability",
+      "validity",
+      "item-formats",
+      "item-analysis",
+      "performance-assessment",
+      "rubrics-holistic-vs-analytic",
+      "washback",
+      "test-fairness-and-bias",
+      "critical-language-testing"
+    ]
+  },
+  {
+    "id": "quantitative-methods",
+    "title": "Language by the numbers: quantitative methods",
+    "description": "How SLS 170 turns questions about language into data and answers: kinds of variables, describing data, sampling, testing hypotheses, effect sizes, and correlation and regression.",
+    "concepts": [
+      "constructs-variables-operationalization",
+      "levels-of-measurement",
+      "descriptive-statistics",
+      "sampling-generalizability",
+      "experimental-quasi-experimental-design",
+      "null-hypothesis-significance-testing",
+      "t-tests",
+      "chi-square-test",
+      "effect-size-confidence-intervals",
+      "correlation-regression-models"
+    ]
+  },
+  {
+    "id": "technology-digital-literacies",
+    "title": "Technology and digital literacies",
+    "description": "Learning technology as an environment with affordances, from the history of computer-assisted language learning to apps, learning outside class, design and user testing, and generative AI (SLS 218, 318 and 480).",
+    "concepts": [
+      "call-history-phases",
+      "affordances",
+      "call-evaluation-criteria",
+      "mobile-assisted-language-learning",
+      "language-learning-apps",
+      "digital-wilds-extramural-learning",
+      "multiliteracies-digital-literacies",
+      "learner-autonomy-self-regulation",
+      "learner-agency",
+      "learning-engineering",
+      "user-centered-design-and-testing",
+      "problem-and-project-based-learning",
+      "machine-translation-language-learning",
+      "large-language-models-basics",
+      "generative-ai-language-learning"
+    ]
+  },
+  {
+    "id": "sounds-pronunciation",
+    "title": "Sounds and pronunciation",
+    "description": "How English sounds are made, described, measured and taught, from a single consonant up to intonation across an utterance, and how to decide which errors are worth a learner's time (SLS 460, building on SLS 301).",
+    "concepts": [
+      "articulatory-phonetics-and-ipa",
+      "phonemes-and-allophones",
+      "syllable-structure-and-phonotactics",
+      "stress-rhythm-and-intonation",
+      "connected-speech-processes",
+      "acoustic-phonetics-praat",
+      "crosslinguistic-influence",
+      "functional-load",
+      "pronunciation-intelligibility-principle",
+      "capt-speech-recognition"
+    ]
+  },
+  {
+    "id": "culture-creativity",
+    "title": "Language, culture and creativity",
+    "description": "Multilingualism as the human norm, the long history of teaching and interpreting languages, communication across cultures, and how identity and creativity connect to being multilingual (SLS 150, 250, 304 and 408).",
+    "concepts": [
+      "multilingualism-in-history",
+      "language-teaching-through-history",
+      "language-intermediaries",
+      "plurilingual-competence",
+      "language-maintenance-shift",
+      "critical-intercultural-communication",
+      "identity-investment",
+      "culturally-sustaining-pedagogy-talk-story",
+      "identity-texts",
+      "willingness-to-communicate",
+      "defining-measuring-creativity",
+      "multilingualism-and-creativity",
+      "foreign-language-effect",
+      "generative-ai-creativity"
+    ]
+  },
+  {
+    "id": "wellbeing-community",
+    "title": "Language, wellbeing and community",
+    "description": "Language as something people do together, and what that means for how multilingual people and communities fare: wellbeing across cultures, language barriers in health care, and research done with a community (SLS 250, 280 and 408).",
+    "concepts": [
+      "output-hypothesis",
+      "languaging",
+      "zpd-scaffolding",
+      "wellbeing-across-cultures",
+      "foreign-language-enjoyment",
+      "bilingual-bicultural-wellbeing",
+      "linguistic-human-rights",
+      "language-barriers-health",
+      "research-ethics",
+      "decolonizing-community-based-research"
+    ]
+  },
+  {
+    "id": "language-professional",
+    "title": "Becoming a language professional",
+    "description": "The arc from first classroom observation to a portfolio and a job: what to notice, how to reflect on it, how teaching expertise develops, and how to present the result (SLS 475 and the SLS 485 capstone).",
+    "concepts": [
+      "apprenticeship-of-observation",
+      "classroom-observation-research",
+      "reflective-teaching",
+      "action-research",
+      "microteaching",
+      "stages-of-teacher-concern",
+      "language-teacher-identity",
+      "teaching-expertise",
+      "teaching-philosophy-statement",
+      "teaching-portfolio",
+      "job-application-genres",
+      "teacher-professional-development"
+    ]
+  }
+]

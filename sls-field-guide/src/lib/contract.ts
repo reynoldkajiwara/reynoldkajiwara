@@ -8,7 +8,7 @@
 import type { Signal, ReadonlySignal } from '@preact/signals';
 import type {
   CardState, Concept, Content, Course, Debate, DeskScenario, FieldNote, Film, FilmKind, Grade, Item, Mastery,
-  Pathway, Person, Prefs, Reading, Strand, StrandId, TimelineEvent, UserState,
+  Pathway, Person, Prefs, Reading, Strand, StrandId, TimelineEvent, Track, UserState,
 } from './types';
 
 // ─────────────── content.ts ───────────────
@@ -46,6 +46,9 @@ export interface ContentIndex extends Content {
   timelineByDecade: { decade: number; events: TimelineEvent[] }[];
   /** Films by what they belong to: filmsByRef.pathway[pathwayId], filmsByRef.concept[conceptId], filmsByRef.course[courseSlug]. */
   filmsByRef: Record<FilmKind, Record<string, Film[]>>;
+  trackById: Record<string, Track>;
+  /** The tracks that include a concept, in track order. */
+  tracksByConcept: Record<string, Track[]>;
 }
 
 export interface ContentModule {
@@ -68,16 +71,16 @@ export interface ContentModule {
  * so a route with a parameter is "<prefix>-<id>".
  *
  * Plain:    today welcome field debates timeline people courses glossary practice session
- *           pathways desk notebook notes library progress prefs about
+ *           pathways desk notebook notes library progress prefs about tracks
  * With id:  strand-<strandId>  c-<conceptId>  learn-<conceptId>  teach-<conceptId>
- *           debate-<id>  person-<id>  course-<slug>  path-<pathwayId>  ask-<scenarioId>
+ *           debate-<id>  person-<id>  course-<slug>  path-<pathwayId>  ask-<scenarioId>  track-<trackId>
  *           drill-<strandId | conceptId | 'weak' | 'mixed' | 'path-<pathwayId>'>
  */
 export type RouteName =
   | 'today' | 'welcome' | 'field' | 'debates' | 'timeline' | 'people' | 'courses' | 'glossary'
   | 'practice' | 'session' | 'pathways' | 'desk' | 'notebook' | 'notes' | 'library' | 'progress'
-  | 'prefs' | 'about'
-  | 'strand' | 'c' | 'learn' | 'teach' | 'debate' | 'person' | 'course' | 'path' | 'ask' | 'drill';
+  | 'prefs' | 'about' | 'tracks'
+  | 'strand' | 'c' | 'learn' | 'teach' | 'debate' | 'person' | 'course' | 'path' | 'ask' | 'drill' | 'track';
 
 export interface Route {
   name: RouteName;
@@ -352,7 +355,7 @@ export interface AiModule {
 
 // ─────────────── search.ts ───────────────
 
-export type SearchKind = 'concept' | 'term' | 'person' | 'debate' | 'pathway' | 'course' | 'reading';
+export type SearchKind = 'concept' | 'term' | 'person' | 'debate' | 'pathway' | 'course' | 'track' | 'reading';
 
 export interface SearchHit {
   kind: SearchKind;

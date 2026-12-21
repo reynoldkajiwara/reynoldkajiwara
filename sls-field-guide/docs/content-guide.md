@@ -335,6 +335,32 @@ Rules for course content, all checked by `npm run validate` where a script can c
   office hours, room numbers, meeting times or private links.
 - A study-app or syllabus claim that was confirmed only in part is carried over as it is, never stronger.
 
+## Study tracks
+
+`content/tracks.json` holds the study tracks: ordered, themed sequences of concepts, such as "Assessment essentials"
+or "Sounds and pronunciation". A track is an order for learning ideas. It is not a career: careers are pathways
+(`pathways.json`), and a track never lists job titles or employers. The twelve tracks were drawn from the study app's
+themed paths, with each study-app concept mapped to this guide's ids through `content/_plan/study-app-map.json`.
+
+| Field | Job | Limit |
+| --- | --- | --- |
+| `id` | kebab-case, unique among tracks; it is the route (`#track-<id>`), so never rename it | |
+| `title` | Sentence case, plain, no puffery. A colon for a subtitle is fine; no "&" and no "incl." | 10 words |
+| `description` | One or two sentences on what the track covers. Course codes are fine ("(SLS 311)") | 45 words |
+| `concepts` | Concept ids in study order, each once | 3 to 20; aim for 8 to 16 |
+
+Rules, checked by `npm run validate` where a script can check them:
+
+- **Prerequisites first.** When a concept's `prereqs` names another concept in the same track, that one comes earlier.
+  A prerequisite outside the track is fine: the concept page shows it as a hint.
+- **Order by teaching sense, then tier.** Within what the prerequisites allow, put core ideas before the extended ones
+  that build on them, and keep ideas that answer one another next to each other.
+- **Focused.** Fewer than 6 or more than 16 concepts is a warning. A concept may sit in more than one track.
+- **The usual house style**: no em dashes, Hawaiʻi with the ʻokina, American spelling, Lamakū never Laulima, and never
+  the name of someone who teaches an SLS course (the same hashed name check as course pages).
+- Progress needs nothing here: a track counts the concepts the learner has learned. Removing a concept from a track
+  loses no one's progress.
+
 ## Adding a film
 
 Explainer films are optional extras on pathway, course and concept pages. The text must stand on its own: never
