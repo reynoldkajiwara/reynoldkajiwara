@@ -1,0 +1,743 @@
+{
+  "concepts": [
+    {
+      "id": "problem-and-project-based-learning",
+      "strand": "teaching",
+      "title": "Problem-based and project-based learning",
+      "aka": [
+        "PBL",
+        "project-based language learning",
+        "PBLL"
+      ],
+      "tier": "extended",
+      "order": 39,
+      "gist": "Problem-based learning organizes study around solving an open problem; project-based learning around making a real product for an audience. Language develops through the work, when the work is well scaffolded.",
+      "explain": [
+        "Problem-based learning began at the new medical school of McMaster University in Canada, which opened in 1969. Howard Barrows, who joined its faculty in 1971, developed the method and wrote the accounts that spread it. Small groups meet a case first, work out what they know and what they need to find out, study on their own, and come back to apply it, with a tutor who guides instead of lecturing.",
+        "Project-based learning has an older name: William Heard Kilpatrick's essay The Project Method appeared in 1918. A current model, the Buck Institute for Education's Gold Standard PBL, names seven design elements: a challenging problem or question, sustained inquiry, authenticity, student voice and choice, reflection, critique and revision, and a public product. The difference from problem-based learning is emphasis: inquiry into a problem, or making something for an audience over a longer time.",
+        "Paul Kirschner, John Sweller and Richard Clark (2006) criticized problem-based and other minimally guided approaches as a poor fit for how novices learn. Cindy Hmelo-Silver, Ravit Golan Duncan and Clark Chinn (2007) replied that good problem-based learning is heavily scaffolded: problems are designed with care, a tutor asks guiding questions, and help comes when students need it. In practice the question is how much guidance learners need.",
+        "In a language class the problem or project does double duty, because students need the language to research, negotiate and present. Students do not always see project work as language study, though. Gulbahar Beckett and Tammy Slater's (2005) Project Framework addresses this by making the language, thinking skill and content goals of a project explicit to students."
+      ],
+      "example": "In SLS 218, each week's student leader sets a short problem scenario that can only be solved with that week's technology. Later, students build a language learning YouTube channel: a written prospectus, a channel philosophy and three videos. The weekly scenarios are problem-based learning. The channel, a product built over several weeks, is project-based learning. The course uses both, one after the other.",
+      "whyItMatters": "Several SLS courses are built around problems or projects, and students sometimes read open-ended work as unstructured, or as time away from real learning. Knowing the two models, and the evidence that good versions are carefully guided, helps an advisor explain what such a course asks of a student and why.",
+      "sayIt": "In problem-based work you learn by working through a messy problem. In project-based work you learn by making something real for people outside the class. Either way, the language comes up because the work needs it.",
+      "misconceptions": [
+        {
+          "myth": "In problem-based learning the teacher steps back and students discover everything on their own.",
+          "reality": "Hmelo-Silver, Duncan and Chinn (2007) argued that good problem-based learning is heavily scaffolded: carefully designed problems, a tutor's guiding questions, and help when students need it."
+        },
+        {
+          "myth": "A poster or presentation at the end of a unit makes a lesson project-based.",
+          "reality": "In project-based learning the project is how students learn the content, through sustained inquiry, critique and revision, and a public product. A product added after the teaching is something else."
+        }
+      ],
+      "inClass": "Give the project an audience outside the class, such as younger students, families or a public channel, and schedule at least one round of critique and revision before the final version. Post the language goals for each stage beside the content goals. Watch for groups where one fluent member does all the talking.",
+      "terms": [
+        {
+          "term": "problem-based learning",
+          "def": "Learning organized around investigating an open-ended problem, usually in small groups with a tutor who guides instead of lecturing."
+        },
+        {
+          "term": "project-based learning",
+          "def": "Learning organized around making a substantial product for a real audience over an extended period."
+        },
+        {
+          "term": "scaffolding",
+          "def": "Temporary support, such as guiding questions, models or structured steps, that lets learners do what they could not yet do alone."
+        }
+      ],
+      "people": [
+        "Howard Barrows",
+        "William Heard Kilpatrick",
+        "Cindy Hmelo-Silver",
+        "Gulbahar Beckett"
+      ],
+      "sources": [
+        {
+          "cite": "Barrows, H. S. (1996). Problem-based learning in medicine and beyond: A brief overview. New Directions for Teaching and Learning, 1996(68), 3–12.",
+          "year": 1996,
+          "kind": "article",
+          "url": "https://doi.org/10.1002/tl.37219966804"
+        },
+        {
+          "cite": "Kirschner, P. A., Sweller, J., & Clark, R. E. (2006). Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching. Educational Psychologist, 41(2), 75–86.",
+          "year": 2006,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15326985ep4102_1"
+        },
+        {
+          "cite": "Hmelo-Silver, C. E., Duncan, R. G., & Chinn, C. A. (2007). Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006). Educational Psychologist, 42(2), 99–107.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/00461520701263368"
+        },
+        {
+          "cite": "Beckett, G. H., & Slater, T. (2005). The Project Framework: A tool for language, content, and skills integration. ELT Journal, 59(2), 108–116.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/eltj/cci024"
+        }
+      ],
+      "prereqs": [
+        "task-based-language-teaching"
+      ],
+      "related": [
+        "task-based-language-teaching",
+        "content-based-instruction-and-clil",
+        "zpd-scaffolding",
+        "learner-agency",
+        "technology-mediated-tblt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "identity-texts",
+      "strand": "teaching",
+      "title": "Identity texts",
+      "aka": [
+        "dual-language books",
+        "multilingual identity projects"
+      ],
+      "tier": "extended",
+      "order": 40,
+      "gist": "Identity texts are works students create, often in more than one language and mode, that show them as capable people; Cummins argues that this affirmation drives academic engagement.",
+      "explain": [
+        "Jim Cummins and his colleagues describe identity texts as positive statements that students make about themselves. They can be written, spoken, visual, musical, dramatic or a mix, and they often use a student's home language alongside the school language. A class book, a dual-language story or a short film can all be identity texts once they are shared with an audience, such as classmates, families or another school.",
+        "The best-known example is The New Country, a 20-page English and Urdu book written by three seventh-grade girls in the Toronto area. One of them had been in Canada less than a year and was in the early stages of learning English. The girls discussed their ideas mainly in Urdu. In an English-only assignment she could have contributed little; working in both languages, she helped shape the story.",
+        "The argument is about investment. Cummins, Bismilla and colleagues (2005) wrote that English learners engage academically to the extent that instruction affirms their identities and lets them invest those identities in learning. Drafting in the stronger language also fits Cummins's interdependence hypothesis, that literacy skills transfer across languages. The 2011 book on identity texts that Cummins edited with Margaret Early is subtitled The Collaborative Creation of Power in Multilingual Schools."
+      ],
+      "example": "Picture a fourth-grade class with students from six language backgrounds. Each child makes a short illustrated book about a family celebration, in English and, with help from parents, in a home language. The books go into the school library and are read aloud at a family night. A newcomer who writes three sentences in English writes a full page in Tagalog, and for the first time her classmates see what she can do.",
+      "whyItMatters": "Identity texts are a concrete way to bring translanguaging and culturally sustaining ideas into a lesson, and SLS 408 students make one about their own language background. Advisors can point future teachers to the idea when they ask how to use students' home languages while keeping expectations high.",
+      "sayIt": "Let students write in all their languages about who they are, and share the work with real readers. The home language becomes a way into English, and students get to show what they can actually do.",
+      "misconceptions": [
+        {
+          "myth": "Time spent writing in the home language is time taken away from learning English.",
+          "reality": "Cummins's interdependence hypothesis holds that literacy skills transfer across languages. Drafting in a stronger language lets a newcomer work at their real intellectual level and carry those ideas into English."
+        }
+      ],
+      "inClass": "Give the text a real audience: a class book for the library, a page families can read at home, a reading for younger students. Pair newcomers with classmates who share a language, and invite families to help with home-language versions. Watch that the work stays the student's own and is not translated wholesale by an adult.",
+      "terms": [
+        {
+          "term": "identity text",
+          "def": "Work students create, in any mode and often in several languages, that presents them positively and is shared with an audience."
+        },
+        {
+          "term": "dual-language book",
+          "def": "A book that tells the same story in two languages, often written by students with help from classmates, families or teachers."
+        }
+      ],
+      "people": [
+        "Jim Cummins",
+        "Margaret Early"
+      ],
+      "sources": [
+        {
+          "cite": "Cummins, J., Bismilla, V., Chow, P., Cohen, S., Giampapa, F., Leoni, L., Sandhu, P., & Sastri, P. (2005). Affirming identity in multilingual classrooms. Educational Leadership, 63(1), 38–43.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://www.ascd.org/el/articles/affirming-identity-in-multilingual-classrooms"
+        },
+        {
+          "cite": "Cummins, J. (2006). Identity texts: The imaginative construction of self through multiliteracies pedagogy. In O. García, T. Skutnabb-Kangas, & M. E. Torres-Guzmán (Eds.), Imagining multilingual schools: Languages in education and glocalization (pp. 51–68). Multilingual Matters.",
+          "year": 2006,
+          "kind": "chapter",
+          "url": "https://doi.org/10.21832/9781853598968-003"
+        },
+        {
+          "cite": "Cummins, J., & Early, M. (Eds.). (2011). Identity texts: The collaborative creation of power in multilingual schools. Trentham Books.",
+          "year": 2011,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "linguistic-interdependence-cup"
+      ],
+      "related": [
+        "identity-investment",
+        "linguistic-interdependence-cup",
+        "translanguaging",
+        "multiliteracies-digital-literacies",
+        "culturally-sustaining-pedagogy-talk-story"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "blooms-taxonomy",
+      "strand": "teaching",
+      "title": "Bloom's taxonomy and learning objectives",
+      "aka": [
+        "revised Bloom's taxonomy",
+        "learning objectives"
+      ],
+      "tier": "extended",
+      "order": 41,
+      "gist": "Bloom's taxonomy sorts kinds of thinking into levels, in the 2001 revision remember, understand, apply, analyze, evaluate and create, and helps teachers write objectives they could watch students meet.",
+      "explain": [
+        "Benjamin Bloom chaired a committee of educators whose Taxonomy of Educational Objectives (1956) classified the kinds of thinking a test question or course goal could call for. The aim was to help educators communicate about curricula and examinations. Its six categories ran from knowledge and comprehension up to synthesis and evaluation.",
+        "Lorin Anderson and David Krathwohl's 2001 revision renamed the categories as verbs and reordered the top two: remember, understand, apply, analyze, evaluate, create. It also added a second dimension for the kind of knowledge involved, factual, conceptual, procedural or metacognitive, so an objective can be placed on a table of thinking by knowledge (Krathwohl, 2002).",
+        "Its everyday use is in writing objectives. A usable objective names something observable: \"understand the past tense\" cannot be seen, while \"tell a partner three things you did last weekend\" can. An objective also differs from an activity. \"Students will do a jigsaw reading\" describes what happens in class; the objective is what students can do afterward.",
+        "The hierarchy is debated. Some critics accept the categories but question whether they form a strict sequence, and a lesson need not climb them in order. Language level and thinking level are also separate: a beginner can compare two apartments and choose one, which is evaluation, with a few adjectives and a sentence frame."
+      ],
+      "example": "A reading objective says \"Students will understand the article.\" Rewritten with the taxonomy it becomes three: summarize the article in three sentences (understand), sort its claims into fact and opinion (analyze), and decide which of two proposed solutions the article supports better and say why (evaluate). Each can be checked, and the third gives the class something to discuss.",
+      "whyItMatters": "Lesson plans, course proposals, program outcomes and teaching job applications all ask for objectives, and Bloom's verbs are the shared vocabulary. An advisor who knows the idea can help a student preparing a lesson plan or a teaching portfolio see why \"understand\" keeps getting sent back.",
+      "sayIt": "Write the objective as something you could watch a student do. \"Understand\" can't be seen; \"summarize\", \"compare\" and \"design\" can. Then check that your activity and your assessment ask for the same kind of thinking.",
+      "misconceptions": [
+        {
+          "myth": "Beginning language learners have to stay at the lower levels, remembering and understanding, until their language improves.",
+          "reality": "The taxonomy describes kinds of thinking, and language level is a separate matter. With a table, a few adjectives and a sentence frame, a beginner can compare two options and choose one."
+        }
+      ],
+      "inClass": "Before planning activities, write the objective as \"Students will be able to...\" plus an observable verb, then check that the final task asks for that same verb. If the objective says \"evaluate\" and the quiz asks students to recall definitions, one of them needs to change.",
+      "terms": [
+        {
+          "term": "learning objective",
+          "def": "A statement of what learners will be able to do after instruction, written so that it can be observed and assessed."
+        },
+        {
+          "term": "knowledge dimension",
+          "def": "In the 2001 revision, the kind of knowledge an objective involves: factual, conceptual, procedural or metacognitive."
+        }
+      ],
+      "people": [
+        "Benjamin Bloom",
+        "David Krathwohl"
+      ],
+      "sources": [
+        {
+          "cite": "Bloom, B. S. (Ed.), Engelhart, M. D., Furst, E. J., Hill, W. H., & Krathwohl, D. R. (1956). Taxonomy of educational objectives: The classification of educational goals. Handbook I: Cognitive domain. David McKay.",
+          "year": 1956,
+          "kind": "book"
+        },
+        {
+          "cite": "Anderson, L. W., & Krathwohl, D. R. (Eds.). (2001). A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives. Longman.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: An overview. Theory Into Practice, 41(4), 212–218.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1207/s15430421tip4104_2"
+        }
+      ],
+      "prereqs": [
+        "language-curriculum-development"
+      ],
+      "related": [
+        "student-learning-outcomes-assessment",
+        "language-curriculum-development",
+        "formative-vs-summative-assessment",
+        "ppp-lesson-model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "l2-reading-processes",
+      "strand": "teaching",
+      "title": "How second language reading works",
+      "aka": [
+        "bottom-up and top-down reading",
+        "the short circuit hypothesis"
+      ],
+      "tier": "extended",
+      "order": 42,
+      "gist": "Reading combines bottom-up decoding of words and grammar with top-down use of knowledge and prediction, and in a second language, limited language knowledge can short-circuit good first language reading skills.",
+      "explain": [
+        "Early models pulled in opposite directions. Kenneth Goodman (1967) described reading as a \"psycholinguistic guessing game\" in which readers sample the text and confirm predictions, a top-down view. Philip Gough's bottom-up model (1972) had readers process letters, then words, then sentences. Keith Stanovich's interactive-compensatory model (1980) combined them: both kinds of processing run together, and a weakness in one is compensated by heavier use of the other.",
+        "That explains a finding that surprises many teachers. Stanovich found that it is weaker readers who lean on context, to make up for slow word recognition. Fluent readers recognize words quickly and automatically, which frees their attention for meaning.",
+        "A second language adds a question: is a struggling reader's problem reading or language? Clarke (1980) had found that good first language readers could not use their strategies in a second language until their proficiency passed a threshold. He called this a short circuit. Bernhardt and Kamil (1995) put rough numbers on it: across the studies they examined, knowledge of the second language accounted for thirty percent or more of the differences among readers, and first language reading ability for between ten and sixteen percent.",
+        "For teaching, the models point the same way. Vocabulary and fast word recognition come first, and strategies such as skimming and predicting help most once those are in place. Extensive reading of easy texts builds the speed that strategy lessons alone cannot."
+      ],
+      "example": "Two students read the same English news article. One knows nearly every word, finishes in five minutes and uses what she knows about the topic to read between the lines. The other was an excellent reader in Korean but meets an unknown word in nearly every line. He sounds words out, loses the thread of each sentence and starts guessing from the headline. Teaching him to predict more is unlikely to help much; his English vocabulary and reading speed are the bottleneck.",
+      "whyItMatters": "Students who were strong readers in their first language are often shaken when they struggle in English, and may decide they are poor readers. The threshold idea gives an advisor a more accurate and kinder explanation, and it points toward help that works: vocabulary and a lot of easy reading.",
+      "sayIt": "If reading in English feels slow, the cause is usually vocabulary and speed in English. Your reading skills are still there. Build vocabulary and read lots of easy material, and those skills will start working in English too.",
+      "misconceptions": [
+        {
+          "myth": "Good readers skip most words and guess from context.",
+          "reality": "Stanovich found that weaker readers lean on context more, to make up for slow word recognition. Fluent readers recognize words quickly and automatically, which frees attention for meaning."
+        },
+        {
+          "myth": "A good reader in one language will read just as well in another after learning a few strategies.",
+          "reality": "Clarke's short circuit: below a threshold of second language knowledge, first language reading skills transfer poorly. Bernhardt and Kamil found that second language knowledge accounts for more of the differences among readers."
+        }
+      ],
+      "inClass": "When a student struggles with reading, check vocabulary size and reading speed before teaching strategies. A short timed reading of an easy text and a vocabulary levels test tell you a lot. Watch for students who can name strategies but apply them to texts where they miss one word in ten.",
+      "terms": [
+        {
+          "term": "bottom-up processing",
+          "def": "Building meaning from the text upward: letters and sounds, then words, then sentences."
+        },
+        {
+          "term": "top-down processing",
+          "def": "Using background knowledge, expectations and context to interpret a text."
+        },
+        {
+          "term": "linguistic threshold",
+          "def": "The level of second language knowledge below which first language reading skills transfer poorly, which Clarke called a short circuit."
+        }
+      ],
+      "people": [
+        "Kenneth Goodman",
+        "Keith Stanovich",
+        "Mark Clarke",
+        "Elizabeth Bernhardt"
+      ],
+      "sources": [
+        {
+          "cite": "Goodman, K. S. (1967). Reading: A psycholinguistic guessing game. Journal of the Reading Specialist, 6(4), 126–135.",
+          "year": 1967,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/19388076709556976"
+        },
+        {
+          "cite": "Stanovich, K. E. (1980). Toward an interactive-compensatory model of individual differences in the development of reading fluency. Reading Research Quarterly, 16(1), 32–71.",
+          "year": 1980,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/747348"
+        },
+        {
+          "cite": "Clarke, M. A. (1980). The short circuit hypothesis of ESL reading, or when language competence interferes with reading performance. The Modern Language Journal, 64(2), 203–209.",
+          "year": 1980,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.1980.tb05186.x"
+        },
+        {
+          "cite": "Bernhardt, E. B., & Kamil, M. L. (1995). Interpreting relationships between L1 and L2 reading: Consolidating the linguistic threshold and the linguistic interdependence hypotheses. Applied Linguistics, 16(1), 15–34.",
+          "year": 1995,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/16.1.15"
+        }
+      ],
+      "prereqs": [
+        "vocabulary-instruction"
+      ],
+      "related": [
+        "intensive-and-extensive-reading",
+        "word-frequency-and-lexical-coverage",
+        "linguistic-interdependence-cup",
+        "writing-systems-and-orthographic-depth",
+        "working-memory-l2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-teaching-through-history",
+      "strand": "teaching",
+      "title": "Language teaching through history",
+      "aka": [
+        "history of language teaching"
+      ],
+      "tier": "extended",
+      "order": 43,
+      "gist": "Organized language teaching goes back nearly four thousand years, and across that history methods have tended to follow what societies needed languages for, with old ideas returning under new names.",
+      "explain": [
+        "The earliest records come from Mesopotamia. Scribes trained with long lists of words arranged by topic, some pairing Sumerian with Akkadian, compiled mostly in the early second millennium BCE. Garon Wheeler's Language Teaching Through the Ages (2013) begins there and follows the field through Egypt, Greece and Rome to the present.",
+        "In Renaissance Europe, Latin was still a language educated people were expected to speak and write. Michel de Montaigne's father had him addressed only in Latin as a small child, by a German tutor who spoke no French and by servants, so that Latin would be his first language. Grammar-translation, often pictured as the age-old method, took its classic form later, in nineteenth-century schools.",
+        "Modern methods fit the same pattern of answering a need. Late nineteenth-century reformers such as Henry Sweet, Wilhelm Viëtor and Paul Passy pushed for the spoken language and phonetics. Intensive wartime programs for military personnel fed into audiolingualism, which joined those needs with behaviorist psychology. Communicative teaching grew in the 1970s from frustration with drills that did not produce communication."
+      ],
+      "example": "Put two study sessions side by side. In one, a scribe's pupil copies a list pairing Sumerian words with Akkadian ones. In the other, a student swipes through a flashcard app that pairs words with translations and schedules reviews. Nearly four thousand years apart, they use the same basic tool. The scheduling is new; the paired list is not.",
+      "whyItMatters": "Students often meet each new method or app as the end of a long climb toward the right answer. The longer history shows recurring ideas and shifting purposes, which helps an advisor talk calmly about trends and helps future teachers judge the next method by what it is for.",
+      "sayIt": "Language teaching is thousands of years old, and many \"new\" ideas have been tried before. Methods change mostly with what people need languages for, so ask what a method is good for, and for whom.",
+      "misconceptions": [
+        {
+          "myth": "Before the twentieth century, language teaching was just grammar and translation.",
+          "reality": "Grammar-translation took its classic form in nineteenth-century schools. Earlier, Latin was learned as a language to speak, and reformers in the late 1800s were already pushing for speech and phonetics."
+        }
+      ],
+      "inClass": "When students compare methods, add a column for purpose: who was learning, and what for (religion, trade, empire, war, travel). Then ask what their own learners need the language for. Watch for the assumption that the newest method is automatically the best one.",
+      "terms": [
+        {
+          "term": "lexical list",
+          "def": "In ancient Mesopotamia, a list of words arranged by topic, some pairing Sumerian with Akkadian, used in training scribes."
+        },
+        {
+          "term": "Reform Movement",
+          "def": "Late nineteenth-century European reformers, among them Sweet, Viëtor and Passy, who argued for teaching the spoken language and using phonetics."
+        }
+      ],
+      "people": [
+        "Garon Wheeler"
+      ],
+      "sources": [
+        {
+          "cite": "Wheeler, G. (2013). Language teaching through the ages. Routledge.",
+          "year": 2013,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9780203076453"
+        },
+        {
+          "cite": "Howatt, A. P. R., & Widdowson, H. G. (2004). A history of English language teaching (2nd ed.). Oxford University Press.",
+          "year": 2004,
+          "kind": "book"
+        },
+        {
+          "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.",
+          "year": 2014,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "grammar-translation-method"
+      ],
+      "related": [
+        "grammar-translation-method",
+        "audiolingual-method",
+        "communicative-language-teaching",
+        "call-history-phases",
+        "multilingualism-in-history",
+        "postmethod-condition"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "problem-and-project-based-learning--1",
+      "concept": "problem-and-project-based-learning",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "How do problem-based and project-based learning differ, and what do they share?",
+      "answer": "Problem-based learning centers on investigating an open problem and proposing a solution, often over a short time. Project-based learning centers on making a product for an audience over a longer period. Both organize learning around real work instead of a list of language points, and both work best with careful scaffolding.",
+      "points": [
+        "Problem-based: inquiry into a problem",
+        "Project-based: a product for a real audience over time",
+        "Both organize learning around real work",
+        "Both need careful guidance"
+      ]
+    },
+    {
+      "id": "problem-and-project-based-learning--2",
+      "concept": "problem-and-project-based-learning",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "task-based-language-teaching"
+      ],
+      "prompt": "A class spends six weeks producing a bilingual guide to their neighborhood for the local library, with drafts, peer critique and a launch event for families. Which approach does this describe?",
+      "choices": [
+        "Project-based learning",
+        "Problem-based learning",
+        "Task-based language teaching",
+        "Content-based instruction"
+      ],
+      "answer": 0,
+      "why": "Extended work toward a public product, with critique and revision, is project-based. Problem-based learning centers on working through a problem, and a task in task-based teaching is a single activity with a communicative outcome, such as booking an appointment. Content-based instruction teaches a subject through the language."
+    },
+    {
+      "id": "problem-and-project-based-learning--3",
+      "concept": "problem-and-project-based-learning",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Kirschner, Sweller and Clark (2006) argued that minimally guided approaches, problem-based learning among them, are a poor fit for how novices learn.",
+      "answer": true,
+      "why": "That was their critique. The myth to avoid is treating it as the last word: Hmelo-Silver and colleagues replied that well-designed problem-based learning is heavily guided."
+    },
+    {
+      "id": "problem-and-project-based-learning--4",
+      "concept": "problem-and-project-based-learning",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In project-based learning, the project normally comes at the end of a unit, after the content has been taught.",
+      "answer": false,
+      "why": "That describes a final product added to ordinary teaching. In project-based learning the project is how students learn the content, through sustained inquiry, critique and revision."
+    },
+    {
+      "id": "problem-and-project-based-learning--5",
+      "concept": "problem-and-project-based-learning",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Beckett and Slater's ___ makes the language, thinking skill and content goals of a project explicit to students.",
+      "answers": [
+        "Project Framework",
+        "project framework",
+        "the Project Framework"
+      ],
+      "why": "They designed it because students did not always see project work as language study. Naming the language goals for each stage helps them see what they are learning."
+    },
+    {
+      "id": "identity-texts--1",
+      "concept": "identity-texts",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why would Cummins expect a newcomer to put more into a dual-language book project than into an English-only worksheet?",
+      "answer": "The book lets the newcomer work at her real intellectual level in her stronger language and show herself as capable, and an audience reads it. On Cummins's account, students engage to the extent that instruction affirms their identities. A worksheet in a new language mostly shows her what she cannot yet do, and skills built in either language can transfer.",
+      "points": [
+        "Affirming identity drives engagement",
+        "The stronger language lets her contribute fully",
+        "A real audience matters",
+        "Literacy skills transfer across languages"
+      ]
+    },
+    {
+      "id": "identity-texts--2",
+      "concept": "identity-texts",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "translanguaging"
+      ],
+      "prompt": "A teacher lets students discuss a reading in any of their languages and take notes however they like, before each writes a summary in English. Which concept best describes this practice?",
+      "choices": [
+        "Identity texts",
+        "Additive bilingualism",
+        "Translanguaging",
+        "Identity and investment"
+      ],
+      "answer": 2,
+      "why": "Drawing on the whole language repertoire to make sense of a task is translanguaging. It would become an identity text only if students created work that presents who they are and shared it with an audience."
+    },
+    {
+      "id": "identity-texts--3",
+      "concept": "identity-texts",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Identity texts must be written texts in the school language.",
+      "answer": false,
+      "why": "Cummins and colleagues describe them as written, spoken, visual, musical, dramatic or multimodal, and they often use the home language alongside the school language."
+    },
+    {
+      "id": "identity-texts--4",
+      "concept": "identity-texts",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Cummins and colleagues argue that English learners engage academically to the extent that instruction affirms their identities.",
+      "answer": true,
+      "why": "That is the core of the argument. The myth it corrects is that engagement depends only on a student's ability or drive, whatever the classroom asks of them."
+    },
+    {
+      "id": "identity-texts--5",
+      "concept": "identity-texts",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Cummins's ___ hypothesis holds that literacy skills developed in one language can transfer to another.",
+      "answers": [
+        "interdependence",
+        "linguistic interdependence"
+      ],
+      "why": "Interdependence is why drafting in the home language is not time lost: the ideas and skills carry into English."
+    },
+    {
+      "id": "blooms-taxonomy--1",
+      "concept": "blooms-taxonomy",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student teacher writes \"Students will understand the reading\" as her lesson objective. Using Bloom's taxonomy, what would you suggest?",
+      "answer": "Replace \"understand\" with something she could observe, such as summarizing the reading in three sentences or comparing two characters' choices, and say at what level of thinking she is aiming. Then make sure the lesson's final task and its assessment ask for that same verb.",
+      "points": [
+        "Use an observable verb",
+        "Choose the level of thinking on purpose",
+        "Align the task and the assessment with the objective"
+      ]
+    },
+    {
+      "id": "blooms-taxonomy--2",
+      "concept": "blooms-taxonomy",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the levels of the 2001 revision of Bloom's taxonomy in order, from lowest to highest.",
+      "sequence": [
+        "Remember",
+        "Understand",
+        "Apply",
+        "Analyze",
+        "Evaluate",
+        "Create"
+      ],
+      "why": "The revision renamed the levels as verbs and put create above evaluate, the reverse of the original order of synthesis and evaluation."
+    },
+    {
+      "id": "blooms-taxonomy--3",
+      "concept": "blooms-taxonomy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A beginner class reads two short apartment ads and, using a sentence frame, decides which one a family of four should rent and gives one reason. Which level of the revised taxonomy does the main task target?",
+      "choices": [
+        "Remember",
+        "Apply",
+        "Evaluate",
+        "Understand"
+      ],
+      "answer": 2,
+      "why": "Judging between options and justifying the choice is evaluation. The language is simple, but the thinking is not, which is why language level and thinking level should be kept apart."
+    },
+    {
+      "id": "blooms-taxonomy--4",
+      "concept": "blooms-taxonomy",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "\"Students will do a jigsaw reading\" describes a classroom activity, not what students will be able to do afterward.",
+      "answer": true,
+      "why": "Confusing activities with objectives is the most common slip in lesson plans. The myth is that listing what happens in class states the goal; the objective is the observable result."
+    },
+    {
+      "id": "blooms-taxonomy--5",
+      "concept": "blooms-taxonomy",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "student-learning-outcomes-assessment"
+      ],
+      "prompt": "A department writes \"Graduates can critique a research article,\" collects senior papers, scores them with a rubric and revises a methods course based on the results. Which concept describes this whole cycle?",
+      "choices": [
+        "Student learning outcomes assessment",
+        "Bloom's taxonomy",
+        "Formative assessment",
+        "Needs analysis"
+      ],
+      "answer": 0,
+      "why": "This is the program-level cycle of stating outcomes, gathering evidence and improving the curriculum. Bloom's taxonomy helps write the outcome's verb (\"critique\"), but it does not include collecting evidence or changing a course."
+    },
+    {
+      "id": "l2-reading-processes--1",
+      "concept": "l2-reading-processes",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student who reads novels in Japanese says she must be a bad reader, because English articles take her forever. How would the short circuit idea explain her experience?",
+      "answer": "Her reading skills are real, but below a threshold of English knowledge they cannot run. Slow decoding and unknown words use up her attention, so the strategies she uses in Japanese do not transfer yet. Building English vocabulary and reading speed lets those skills start working.",
+      "points": [
+        "Her first language reading skills are intact",
+        "Limited second language knowledge blocks their transfer",
+        "The fix is vocabulary and fluency, not a new identity as a poor reader"
+      ]
+    },
+    {
+      "id": "l2-reading-processes--2",
+      "concept": "l2-reading-processes",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "intensive-and-extensive-reading"
+      ],
+      "prompt": "A program adds a library of graded readers. Students choose easy books, read many pages a week for pleasure and take no quizzes. Which concept names this practice?",
+      "choices": [
+        "Bottom-up processing",
+        "The linguistic threshold",
+        "Intensive reading",
+        "Extensive reading"
+      ],
+      "answer": 3,
+      "why": "Reading lots of easy, self-chosen material for pleasure is extensive reading. It builds the fast word recognition that reading models stress, but the practice itself is extensive reading. Intensive reading studies short, hard texts closely."
+    },
+    {
+      "id": "l2-reading-processes--3",
+      "concept": "l2-reading-processes",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Stanovich found that weaker readers rely on context more than fluent readers do.",
+      "answer": true,
+      "why": "Weaker readers lean on context to make up for slow word recognition. The myth it corrects is that skilled reading means skipping words and guessing."
+    },
+    {
+      "id": "l2-reading-processes--4",
+      "concept": "l2-reading-processes",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each description to the idea it describes.",
+      "pairs": [
+        [
+          "Building the sentence from each word, letter by letter",
+          "Bottom-up processing"
+        ],
+        [
+          "Using what you know about the topic to predict what comes next",
+          "Top-down processing"
+        ],
+        [
+          "Both at once, one making up for weakness in the other",
+          "Interactive-compensatory model"
+        ],
+        [
+          "Good first language readers held back by limited second language knowledge",
+          "Short circuit"
+        ]
+      ],
+      "why": "Bottom-up and top-down are the two directions of processing. Stanovich's model combines them, and Clarke's short circuit is the second language case where language knowledge is the limit."
+    },
+    {
+      "id": "l2-reading-processes--5",
+      "concept": "l2-reading-processes",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Bernhardt and Kamil found that first language reading ability explained more of the differences among second language readers than second language knowledge did.",
+      "answer": false,
+      "why": "It was the other way: second language knowledge accounted for thirty percent or more of the differences, first language reading ability for ten to sixteen percent. Both count."
+    },
+    {
+      "id": "language-teaching-through-history--1",
+      "concept": "language-teaching-through-history",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why does the history of language teaching make an advisor cautious about claims that a new method is finally the right one?",
+      "answer": "Methods have risen and fallen with what societies needed languages for, such as scholarship, war or communication, as much as with evidence about learning, and many ideas have returned under new names. A new method is better judged by what it is good for, and for whom.",
+      "points": [
+        "Methods follow social purposes",
+        "Old ideas recur under new names",
+        "Judge a method by its fit to learners' needs"
+      ]
+    },
+    {
+      "id": "language-teaching-through-history--2",
+      "concept": "language-teaching-through-history",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "Historically, grammar-translation is best described as which of these?",
+      "choices": [
+        "The way scribes in Mesopotamia learned Akkadian",
+        "A method that took its classic form in nineteenth-century schools",
+        "A reaction against audiolingual drills in the 1960s",
+        "A product of the Reform Movement's interest in speech"
+      ],
+      "answer": 1,
+      "why": "Grammar-translation is often pictured as ancient, but its classic form is nineteenth century. The Reform Movement attacked it, and audiolingualism came later still."
+    },
+    {
+      "id": "language-teaching-through-history--3",
+      "concept": "language-teaching-through-history",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Some of the earliest known language learning materials are Mesopotamian word lists pairing Sumerian with Akkadian.",
+      "answer": true,
+      "why": "Scribes trained with these lexical lists nearly four thousand years ago. The myth it corrects is that language teaching is a modern field."
+    },
+    {
+      "id": "language-teaching-through-history--4",
+      "concept": "language-teaching-through-history",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Audiolingualism grew out of academic research alone, with no connection to wartime language needs.",
+      "answer": false,
+      "why": "It drew on intensive wartime programs for military personnel, joined with structural linguistics and behaviorist psychology. It is a clear case of a method answering a social need."
+    },
+    {
+      "id": "language-teaching-through-history--5",
+      "concept": "language-teaching-through-history",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each development to its time and place.",
+      "pairs": [
+        [
+          "Paired Sumerian and Akkadian word lists",
+          "Mesopotamia"
+        ],
+        [
+          "A child raised to speak Latin as a first language",
+          "Renaissance France"
+        ],
+        [
+          "Reformers push for speech and phonetics",
+          "Late nineteenth century"
+        ],
+        [
+          "Intensive military language programs",
+          "World War II"
+        ]
+      ],
+      "why": "Each step answered a need of its time: training scribes, keeping Latin alive as a spoken language of learning, opening schools to modern spoken languages, and training soldiers quickly."
+    }
+  ]
+}

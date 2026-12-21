@@ -4510,6 +4510,214 @@
    "prereqs": [
     "large-language-models-basics"
    ]
+  },
+  {
+   "id": "first-language-acquisition",
+   "strand": "learning",
+   "order": 29,
+   "part": 6,
+   "tier": "extended",
+   "title": "First language acquisition",
+   "gist": "Children acquire their first language without lessons, building rules of their own, as overgeneralizations like 'goed' show; this process is the baseline second language research compares against.",
+   "people": [
+    "Jean Berko Gleason",
+    "Roger Brown",
+    "Janet Werker"
+   ],
+   "prereqs": [
+    "second-foreign-language-contexts"
+   ]
+  },
+  {
+   "id": "levels-of-measurement",
+   "strand": "research",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "Levels of measurement",
+   "gist": "Stevens's four levels, nominal, ordinal, interval and ratio, describe what a variable's numbers mean, and so which summaries and tests make sense for it.",
+   "people": [
+    "S. S. Stevens",
+    "Geoff Norman"
+   ],
+   "prereqs": [
+    "constructs-variables-operationalization"
+   ]
+  },
+  {
+   "id": "t-tests",
+   "strand": "research",
+   "order": 30,
+   "part": 5,
+   "tier": "extended",
+   "title": "t-tests: comparing two means",
+   "gist": "A t-test asks whether the difference between two means is bigger than chance would likely produce. The design picks the type: two groups, the same people twice, or one group.",
+   "people": [
+    "William Sealy Gosset"
+   ],
+   "prereqs": [
+    "null-hypothesis-significance-testing"
+   ]
+  },
+  {
+   "id": "chi-square-test",
+   "strand": "research",
+   "order": 31,
+   "part": 5,
+   "tier": "extended",
+   "title": "Chi-square tests: comparing counts",
+   "gist": "A chi-square test compares counts in categories with the counts expected if two variables were unrelated, or if one variable followed a predicted pattern; it suits categorical data.",
+   "people": [
+    "Karl Pearson"
+   ],
+   "prereqs": [
+    "levels-of-measurement"
+   ]
+  },
+  {
+   "id": "markkula-ethical-framework",
+   "strand": "society",
+   "order": 31,
+   "part": 6,
+   "tier": "extended",
+   "title": "The Markkula framework for ethical decisions",
+   "gist": "The Markkula Center's framework tests a decision through six ethical lenses, from rights and justice to care, in five steps, so the reasoning behind it can be explained.",
+   "people": [],
+   "prereqs": []
+  },
+  {
+   "id": "acoustic-phonetics-praat",
+   "strand": "system",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "Acoustic analysis and Praat",
+   "gist": "Acoustic analysis measures the physical sound of speech, such as duration, pitch and formants, and free software like Praat lets teachers and researchers see what a learner's pronunciation is doing.",
+   "people": [
+    "Paul Boersma",
+    "Leigh Lisker",
+    "Arthur Abramson"
+   ],
+   "prereqs": [
+    "articulatory-phonetics-and-ipa"
+   ]
+  },
+  {
+   "id": "problem-and-project-based-learning",
+   "strand": "teaching",
+   "order": 39,
+   "part": 6,
+   "tier": "extended",
+   "title": "Problem-based and project-based learning",
+   "gist": "Problem-based learning organizes study around solving an open problem; project-based learning around making a real product for an audience. Language develops through the work, when the work is well scaffolded.",
+   "people": [
+    "Howard Barrows",
+    "William Heard Kilpatrick",
+    "Cindy Hmelo-Silver",
+    "Gulbahar Beckett"
+   ],
+   "prereqs": [
+    "task-based-language-teaching"
+   ]
+  },
+  {
+   "id": "identity-texts",
+   "strand": "teaching",
+   "order": 40,
+   "part": 6,
+   "tier": "extended",
+   "title": "Identity texts",
+   "gist": "Identity texts are works students create, often in more than one language and mode, that show them as capable people; Cummins argues that this affirmation drives academic engagement.",
+   "people": [
+    "Jim Cummins",
+    "Margaret Early"
+   ],
+   "prereqs": [
+    "linguistic-interdependence-cup"
+   ]
+  },
+  {
+   "id": "blooms-taxonomy",
+   "strand": "teaching",
+   "order": 41,
+   "part": 6,
+   "tier": "extended",
+   "title": "Bloom's taxonomy and learning objectives",
+   "gist": "Bloom's taxonomy sorts kinds of thinking into levels, in the 2001 revision remember, understand, apply, analyze, evaluate and create, and helps teachers write objectives they could watch students meet.",
+   "people": [
+    "Benjamin Bloom",
+    "David Krathwohl"
+   ],
+   "prereqs": [
+    "language-curriculum-development"
+   ]
+  },
+  {
+   "id": "l2-reading-processes",
+   "strand": "teaching",
+   "order": 42,
+   "part": 6,
+   "tier": "extended",
+   "title": "How second language reading works",
+   "gist": "Reading combines bottom-up decoding of words and grammar with top-down use of knowledge and prediction, and in a second language, limited language knowledge can short-circuit good first language reading skills.",
+   "people": [
+    "Kenneth Goodman",
+    "Keith Stanovich",
+    "Mark Clarke",
+    "Elizabeth Bernhardt"
+   ],
+   "prereqs": [
+    "vocabulary-instruction"
+   ]
+  },
+  {
+   "id": "language-teaching-through-history",
+   "strand": "teaching",
+   "order": 43,
+   "part": 6,
+   "tier": "extended",
+   "title": "Language teaching through history",
+   "gist": "Organized language teaching goes back nearly four thousand years, and across that history methods have tended to follow what societies needed languages for, with old ideas returning under new names.",
+   "people": [
+    "Garon Wheeler"
+   ],
+   "prereqs": [
+    "grammar-translation-method"
+   ]
+  },
+  {
+   "id": "learning-engineering",
+   "strand": "technology",
+   "order": 30,
+   "part": 6,
+   "tier": "extended",
+   "title": "Learning engineering",
+   "gist": "Learning engineering designs learning from research on how people learn, collects data on what learners actually do, and revises, treating a lesson or app as something to test and improve.",
+   "people": [
+    "Herbert Simon",
+    "Kenneth Koedinger"
+   ],
+   "prereqs": [
+    "call-evaluation-criteria"
+   ]
+  },
+  {
+   "id": "user-centered-design-and-testing",
+   "strand": "technology",
+   "order": 31,
+   "part": 6,
+   "tier": "extended",
+   "title": "User-centered design and usability testing",
+   "gist": "User-centered design builds products around real people's tasks: interview users, sketch cheap prototypes, watch a few people try them, fix what fails, and test again.",
+   "people": [
+    "Donald Norman",
+    "Alan Cooper",
+    "Jakob Nielsen",
+    "Steve Krug"
+   ],
+   "prereqs": [
+    "call-evaluation-criteria"
+   ]
   }
  ],
  "debates": [

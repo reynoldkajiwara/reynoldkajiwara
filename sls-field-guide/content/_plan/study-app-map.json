@@ -2,9 +2,12 @@
   {
     "studyKey": "fla",
     "studyTerm": "First Language Acquisition",
-    "status": "none",
-    "appIds": [],
-    "note": "No first language acquisition concept in the app. Nearest: developmental-sequences (morpheme orders) and simultaneous-sequential-bilingualism."
+    "status": "same",
+    "appIds": [
+      "first-language-acquisition",
+      "developmental-sequences"
+    ],
+    "note": "New app concept in the learning strand (step 3, batch C): Berko 1958, Brown and Hanlon 1970, Brown 1973 and Werker and Tees 1984. Kuhl's talk left out (not checked)."
   },
   {
     "studyKey": "cah",
@@ -365,9 +368,11 @@
   {
     "studyKey": "markkula",
     "studyTerm": "The Markkula Ethical Framework",
-    "status": "none",
-    "appIds": [],
-    "note": "An ethics framework not in the app."
+    "status": "same",
+    "appIds": [
+      "markkula-ethical-framework"
+    ],
+    "note": "New app concept in the society strand (step 3, batch C), described from the Markkula Center's own page (six lenses, five steps, revised November 2021). Hafernik and colleagues 2002 as a second source. Gould and colleagues 2019 and Green and colleagues 2020 left out."
   },
   {
     "studyKey": "validity",
@@ -437,16 +442,20 @@
   {
     "studyKey": "problem-based-learning",
     "studyTerm": "Problem-Based Learning (PBL)",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app (task-based teaching is related but different)."
+    "status": "same",
+    "appIds": [
+      "problem-and-project-based-learning"
+    ],
+    "note": "Merged with project-based learning into one app concept in the teaching strand (step 3, batch C): McMaster and Barrows, Kirschner, Sweller and Clark 2006 and Hmelo-Silver and colleagues 2007. The medical outcome comparisons left out (not checked)."
   },
   {
     "studyKey": "project-based-learning",
     "studyTerm": "Project-Based Learning (PBLL)",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "problem-and-project-based-learning"
+    ],
+    "note": "Merged with problem-based learning (step 3, batch C): Kilpatrick 1918, the Gold Standard PBL design elements from the PBLWorks page, and Beckett and Slater 2005. The dessert-project line and Beckett 2002 left out."
   },
   {
     "studyKey": "multiliteracies",
@@ -515,9 +524,11 @@
   {
     "studyKey": "identity-texts",
     "studyTerm": "Identity Texts",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "identity-texts"
+    ],
+    "note": "New app concept in the teaching strand (step 3, batch C): Cummins and colleagues 2005, The New Country, Cummins 2006 and Cummins and Early 2011. The coercive and collaborative power distinction left out beyond the book's subtitle (not checked)."
   },
   {
     "studyKey": "multilingualism-history",
@@ -550,9 +561,11 @@
   {
     "studyKey": "levels-of-measurement",
     "studyTerm": "Levels of Measurement",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "levels-of-measurement"
+    ],
+    "note": "New app concept in the research strand (step 3, batch C): Stevens 1946 and Norman 2010."
   },
   {
     "studyKey": "descriptive-stats",
@@ -594,9 +607,11 @@
   {
     "studyKey": "t-tests",
     "studyTerm": "t-tests (Comparing Two Means)",
-    "status": "none",
-    "appIds": [],
-    "note": "No concept on specific tests in the app."
+    "status": "same",
+    "appIds": [
+      "t-tests"
+    ],
+    "note": "New app concept in the research strand (step 3, batch C): Student 1908, Welch 1947 and Delacre, Lakens and Leys 2017."
   },
   {
     "studyKey": "effect-sizes",
@@ -610,9 +625,11 @@
   {
     "studyKey": "chi-square",
     "studyTerm": "Chi-square (Comparing Counts)",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "chi-square-test"
+    ],
+    "note": "New app concept in the research strand (step 3, batch C): Pearson 1900 and Cochran's 1954 rule for expected counts."
   },
   {
     "studyKey": "anova-regression",
@@ -948,9 +965,11 @@
   {
     "studyKey": "blooms-taxonomy",
     "studyTerm": "Bloom's Taxonomy for Learning Objectives",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "blooms-taxonomy"
+    ],
+    "note": "New app concept in the teaching strand (step 3, batch C): Bloom 1956, Anderson and Krathwohl 2001 and Krathwohl 2002. The claim that research has not shown a strict hierarchy left out; the page says only that critics question it."
   },
   {
     "studyKey": "holistic-analytic-scoring",
@@ -964,9 +983,12 @@
   {
     "studyKey": "l2-reading-process",
     "studyTerm": "How L2 Reading Works",
-    "status": "none",
-    "appIds": [],
-    "note": "No concept on second language reading processes; nearest are intensive-and-extensive-reading and word-frequency-and-lexical-coverage."
+    "status": "same",
+    "appIds": [
+      "l2-reading-processes",
+      "intensive-and-extensive-reading"
+    ],
+    "note": "New app concept in the teaching strand (step 3, batch C): Goodman 1967, Gough 1972, Stanovich 1980, Clarke 1980 and Bernhardt and Kamil 1995. Alderson 1984 and the eye-tracking claim left out (not checked)."
   },
   {
     "studyKey": "distributed-language",
@@ -1029,9 +1051,11 @@
   {
     "studyKey": "acoustic-praat",
     "studyTerm": "Acoustic Analysis (Praat)",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "acoustic-phonetics-praat"
+    ],
+    "note": "New app concept in the system strand (step 3, batch C): Praat, Lisker and Abramson 1964, Peterson and Lehiste 1960 and Hardison 2004."
   },
   {
     "studyKey": "l2-phonological-transfer",
@@ -1055,16 +1079,20 @@
   {
     "studyKey": "learning-engineering",
     "studyTerm": "Learning Engineering",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "learning-engineering"
+    ],
+    "note": "New app concept in the technology strand (step 3, batch C): Simon 1967, Goodell and Kolodner 2023, Lovett and colleagues 2008 and Koedinger and colleagues 2015. The IEEE definition left out (not checked)."
   },
   {
     "studyKey": "ux-design",
     "studyTerm": "UX & Product-Design Methods",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "user-centered-design-and-testing"
+    ],
+    "note": "New app concept in the technology strand (step 3, batch C), with user testing and rapid prototyping folded in: Norman 1988, Cooper 1999, Nielsen and Landauer 1993, Nielsen 2000 and Krug 2000."
   },
   {
     "studyKey": "language-policy",
@@ -1256,16 +1284,20 @@
   {
     "studyKey": "user-testing",
     "studyTerm": "User Testing",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "user-centered-design-and-testing"
+    ],
+    "note": "Folded into user-centered-design-and-testing (step 3, batch C): the think-aloud task, behavior over opinion, and Nielsen's five-user figure with its limits."
   },
   {
     "studyKey": "rapid-prototyping",
     "studyTerm": "Rapid Prototyping",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "user-centered-design-and-testing"
+    ],
+    "note": "Folded into user-centered-design-and-testing (step 3, batch C): cheap prototypes that answer a stated question, user flows and wireframes. The claim that rough prototypes draw more criticism left out (no source)."
   },
   {
     "studyKey": "mentor-teacher",
@@ -1374,9 +1406,13 @@
   {
     "studyKey": "language-teaching-through-ages",
     "studyTerm": "Language Teaching Through the Ages",
-    "status": "none",
-    "appIds": [],
-    "note": "No history-of-teaching concept; the methods concepts cover parts of it."
+    "status": "same",
+    "appIds": [
+      "language-teaching-through-history",
+      "grammar-translation-method",
+      "audiolingual-method"
+    ],
+    "note": "New app concept in the teaching strand (step 3, batch C): Wheeler 2013, the Sumerian and Akkadian lexical lists, Montaigne's Latin childhood and Howatt and Widdowson 2004. Mehl and Waquet left out (not checked)."
   },
   {
     "studyKey": "defining-creativity",

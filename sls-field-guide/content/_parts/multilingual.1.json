@@ -83,7 +83,7 @@
         { "cite": "De Houwer, A. (2009). Bilingual first language acquisition. Multilingual Matters.", "year": 2009, "kind": "book", "url": "https://doi.org/10.21832/9781847691507" }
       ],
       "prereqs": ["defining-bilingualism"],
-      "related": ["family-language-policy", "code-switching", "critical-period-hypothesis", "heritage-language-learners"],
+      "related": ["family-language-policy", "code-switching", "critical-period-hypothesis", "heritage-language-learners", "first-language-acquisition"],
       "confidence": "high"
     },
     {
@@ -300,7 +300,7 @@
         { "cite": "August, D., & Shanahan, T. (Eds.). (2006). Developing literacy in second-language learners: Report of the National Literacy Panel on Language-Minority Children and Youth. Lawrence Erlbaum.", "year": 2006, "kind": "report" }
       ],
       "prereqs": ["bics-calp"],
-      "related": ["crosslinguistic-influence", "translanguaging", "dual-language-education", "writing-systems-and-orthographic-depth"],
+      "related": ["crosslinguistic-influence", "translanguaging", "dual-language-education", "writing-systems-and-orthographic-depth", "identity-texts", "l2-reading-processes"],
       "confidence": "high"
     },
     {

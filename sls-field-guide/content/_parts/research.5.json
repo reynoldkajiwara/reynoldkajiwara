@@ -1,0 +1,453 @@
+{
+  "concepts": [
+    {
+      "id": "levels-of-measurement",
+      "strand": "research",
+      "title": "Levels of measurement",
+      "aka": [
+        "scales of measurement",
+        "nominal, ordinal, interval and ratio"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Stevens's four levels, nominal, ordinal, interval and ratio, describe what a variable's numbers mean, and so which summaries and tests make sense for it.",
+      "explain": [
+        "The psychologist S. S. Stevens proposed four scales of measurement in a 1946 paper in Science. Nominal variables are categories with no order, such as first language or major. Ordinal variables are ordered, but the gaps between ranks are of unknown size, such as proficiency levels from A1 to C2. Interval variables have equal gaps but no true zero. Ratio variables have equal gaps and a true zero, such as reaction time, word count or years of study.",
+        "The level decides which summaries make sense. Counts and the mode suit nominal data, the median suits ordinal data, and the mean suits interval and ratio data. If first languages are coded 1 for Japanese, 2 for Korean and 3 for Ilocano, an average of 2.1 means nothing. Only a ratio scale makes \"twice as much\" meaningful: twenty degrees Celsius is not twice as hot as ten, because zero on that scale is an arbitrary point.",
+        "Test scores are usually treated as interval, on the assumption that the gap from 60 to 70 equals the gap from 80 to 90. Rating scales are the disputed case. A five-point agreement item is ordinal by Stevens's rules, yet researchers average such items all the time. Geoff Norman (2010) reviewed the evidence and argued that common parametric tests hold up well when this is done, particularly when several items are summed. The practical advice is to know the question exists and say what you did."
+      ],
+      "example": "A student's survey spreadsheet has five columns: first language, year in school, score on a 100-point placement test, a 1-to-5 rating of \"I enjoy speaking English\", and minutes of reading per day. Labeled by level, they are nominal, ordinal, interval (as usually treated), ordinal by Stevens's rules (though often averaged), and ratio. That tells her to report percentages for the first column and a median for the second before she runs any test.",
+      "whyItMatters": "Students in a statistics course or a capstone project often run the wrong analysis because they skipped this step. Knowing the four levels helps an advisor read a student's research plan, spot an average of category codes, and understand why a methods instructor's first question is \"What kind of variable is that?\"",
+      "sayIt": "Before you analyze anything, ask what the numbers mean. Are they labels, ranks, equal steps, or amounts with a real zero? The answer tells you which averages and tests make sense.",
+      "misconceptions": [
+        {
+          "myth": "If data are recorded as numbers, you can average them.",
+          "reality": "Numbers can be labels or ranks. A mean of first-language codes means nothing, and averaging ranks assumes equal gaps the scale may not have. The level of measurement decides which calculations make sense."
+        }
+      ],
+      "inClass": "Before analyzing a data set, have students label every column with its level and pick a matching summary: counts and the mode for nominal, the median for ordinal, the mean for interval and ratio. Watch for averaged ID codes, and for rating scales averaged without comment.",
+      "terms": [
+        {
+          "term": "nominal",
+          "def": "Categories with no order, such as first language."
+        },
+        {
+          "term": "ordinal",
+          "def": "Ordered categories or ranks with gaps of unknown size, such as proficiency levels."
+        },
+        {
+          "term": "interval",
+          "def": "Equal gaps between values but no true zero, so ratios such as \"twice as much\" are not meaningful."
+        },
+        {
+          "term": "ratio",
+          "def": "Equal gaps and a true zero, so \"twice as much\" is meaningful, as with reaction time."
+        }
+      ],
+      "people": [
+        "S. S. Stevens",
+        "Geoff Norman"
+      ],
+      "sources": [
+        {
+          "cite": "Stevens, S. S. (1946). On the theory of scales of measurement. Science, 103(2684), 677–680.",
+          "year": 1946,
+          "kind": "article",
+          "url": "https://doi.org/10.1126/science.103.2684.677"
+        },
+        {
+          "cite": "Norman, G. (2010). Likert scales, levels of measurement and the \"laws\" of statistics. Advances in Health Sciences Education, 15(5), 625–632.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.1007/s10459-010-9222-y"
+        },
+        {
+          "cite": "Oh, D. M., & Pyrczak, F. (2023). Making sense of statistics: A conceptual overview (8th ed.). Routledge.",
+          "year": 2023,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "constructs-variables-operationalization"
+      ],
+      "related": [
+        "descriptive-statistics",
+        "constructs-variables-operationalization",
+        "t-tests",
+        "chi-square-test",
+        "survey-questionnaire-research"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "t-tests",
+      "strand": "research",
+      "title": "t-tests: comparing two means",
+      "aka": [
+        "Student's t-test",
+        "paired and independent-samples t-tests",
+        "Welch's t-test"
+      ],
+      "tier": "extended",
+      "order": 30,
+      "gist": "A t-test asks whether the difference between two means is bigger than chance would likely produce. The design picks the type: two groups, the same people twice, or one group.",
+      "explain": [
+        "William Sealy Gosset, a chemist at the Guinness brewery in Dublin, worked out the test for small samples and published it in 1908 under the name \"Student\". A t value is a ratio. The top is the difference between two means. The bottom is the standard error of that difference, an estimate of how much it would vary from sample to sample by chance. The larger t is, the more the difference stands out from that noise.",
+        "Three versions fit three designs. The independent-samples test compares two separate groups, such as two class sections. The paired test compares two measurements of the same people, such as a pre-test and a post-test, or of matched pairs. The one-sample test compares one group's mean with a fixed value, such as a published norm. The paired test is often more sensitive, because it looks only at each person's change, so differences between people drop out.",
+        "The tests rest on assumptions. Observations must be independent: one score per person in each group, or one pair per person in a paired test. The scores, or for a paired test the differences, should be roughly normal, although with larger samples the test tolerates departures. Student's independent-samples test also assumes the two groups vary about equally. Welch's (1947) version drops that assumption, and Delacre, Lakens and Leys (2017) recommend it as the default.",
+        "A significant result says that a difference this large would be unlikely if the true means were equal. It does not say how large or important the difference is, which needs an effect size, and it is not the probability that the null hypothesis is true. For three or more groups, a t-test on every pair raises the chance of a false alarm; analysis of variance tests the groups together."
+      ],
+      "example": "Twenty students take a vocabulary test before and after a semester of extensive reading, and their mean rises from 58 to 64. A paired t-test works with each student's gain. Most gained a few points, so the gains stand out from the noise. Had the researcher run an independent-samples test by mistake, the wide spread between strong and weak students would have swamped the same six-point change.",
+      "whyItMatters": "The t-test is often the first inferential test students meet in a statistics course and the one they use most in projects. Knowing which version fits a design, and what a significant result does and does not show, helps an advisor read a capstone plan or a research summary with the right questions.",
+      "sayIt": "A t-test compares two averages and asks whether the gap is bigger than chance would likely produce. Pick the version that matches your design, and report how big the difference is as well as the p-value.",
+      "misconceptions": [
+        {
+          "myth": "To compare three groups, run a t-test on each pair.",
+          "reality": "Each test carries its own risk of a false alarm, and the risks add up across tests. Analysis of variance compares all the groups at once and holds that risk at the chosen level."
+        },
+        {
+          "myth": "A p-value below .05 means there is less than a five percent chance the null hypothesis is true.",
+          "reality": "A p-value is calculated assuming the null hypothesis is true. It says how often data this extreme would occur under that assumption, not how likely the null hypothesis is."
+        }
+      ],
+      "inClass": "Have students sketch the design before choosing a test: who was measured, how many times, and in how many groups. The same students before and after means paired; two sections means independent. Spreadsheet functions ask which type you want, and the answer changes the result.",
+      "terms": [
+        {
+          "term": "standard error",
+          "def": "An estimate of how much a statistic, such as a mean or a difference between means, would vary from sample to sample."
+        },
+        {
+          "term": "paired design",
+          "def": "A design in which each person, or matched pair, is measured under both conditions, so the analysis uses each person's difference."
+        },
+        {
+          "term": "Welch's t-test",
+          "def": "A version of the independent-samples t-test that does not assume the two groups have equal variances."
+        }
+      ],
+      "people": [
+        "William Sealy Gosset"
+      ],
+      "sources": [
+        {
+          "cite": "Student. (1908). The probable error of a mean. Biometrika, 6(1), 1–25.",
+          "year": 1908,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/2331554"
+        },
+        {
+          "cite": "Welch, B. L. (1947). The generalization of \"Student's\" problem when several different population variances are involved. Biometrika, 34(1–2), 28–35.",
+          "year": 1947,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/biomet/34.1-2.28"
+        },
+        {
+          "cite": "Delacre, M., Lakens, D., & Leys, C. (2017). Why psychologists should by default use Welch's t-test instead of Student's t-test. International Review of Social Psychology, 30(1), 92–101.",
+          "year": 2017,
+          "kind": "article",
+          "url": "https://doi.org/10.5334/irsp.82"
+        },
+        {
+          "cite": "Oh, D. M., & Pyrczak, F. (2023). Making sense of statistics: A conceptual overview (8th ed.). Routledge.",
+          "year": 2023,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "null-hypothesis-significance-testing"
+      ],
+      "related": [
+        "null-hypothesis-significance-testing",
+        "effect-size-confidence-intervals",
+        "correlation-regression-models",
+        "experimental-quasi-experimental-design",
+        "levels-of-measurement",
+        "chi-square-test"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "chi-square-test",
+      "strand": "research",
+      "title": "Chi-square tests: comparing counts",
+      "aka": [
+        "Pearson's chi-square",
+        "test of independence",
+        "goodness-of-fit test"
+      ],
+      "tier": "extended",
+      "order": 31,
+      "gist": "A chi-square test compares counts in categories with the counts expected if two variables were unrelated, or if one variable followed a predicted pattern; it suits categorical data.",
+      "explain": [
+        "Karl Pearson published the chi-square test in 1900. Much language data are counts in categories: correct or incorrect, uses \"will\" or \"going to\", speaks a heritage language or not. The test of independence asks whether two categorical variables are related, using a table of counts. The goodness-of-fit test asks whether one variable's counts match a predicted distribution.",
+        "The test compares what was observed with what would be expected if the variables were unrelated. A cell's expected count is its row total times its column total, divided by the grand total. The statistic adds up, across cells, the squared gap between observed and expected counts divided by the expected count. The bigger it is, the further the table departs from no relationship.",
+        "Two conditions matter. Observations must be independent, with each person or text counted in exactly one cell; language data often break this, because one speaker or text supplies many examples. Expected counts must not be too small. A common rule of thumb from William Cochran (1954) is that no expected count should fall below one and no more than about a fifth should fall below five. Fisher's exact test is used for small tables that fail it.",
+        "A significant result says only that a pattern of counts this uneven would be unlikely if the variables were unrelated. With a large sample, a very weak association can be significant, so strength needs its own measure, such as Cramér's V. And the table must hold counts, never percentages, because the test depends on how many observations there are."
+      ],
+      "example": "A survey asks 150 students from three first-language backgrounds whether they use a dictionary app, yes or no. That gives a table of three rows and two columns. If app use were unrelated to first language, each row would show about the same share of yes answers. The chi-square test measures how far the actual table departs from that, and Cramér's V reports how strong any association is.",
+      "whyItMatters": "Many student projects collect categories rather than scores: survey answers, error types, choices between forms. Knowing that chi-square is the usual test for counts, and what its conditions are, helps an advisor see whether a project's analysis fits its data, and why a statistics instructor asks how many examples came from each speaker.",
+      "sayIt": "Chi-square is for counts in categories. It asks whether the pattern in your table is more uneven than chance would likely produce. Put in counts, count each person once, and report how strong the link is.",
+      "misconceptions": [
+        {
+          "myth": "A significant chi-square shows that two things are strongly related.",
+          "reality": "It shows that the pattern of counts would be unlikely if the variables were unrelated. With a large sample, a weak association can be significant. Strength needs its own measure, such as Cramér's V."
+        },
+        {
+          "myth": "Each sentence or error can count as a separate observation, however many come from one speaker.",
+          "reality": "The test assumes independent observations. If one speaker supplies fifty of two hundred examples, that assumption is broken and the result can mislead."
+        }
+      ],
+      "inClass": "Have students build the table by hand first: counts, never percentages, with each person in exactly one cell. Then compute the expected counts and check them before running the test. Watch for data sets where a few talkative speakers supply most of the examples.",
+      "terms": [
+        {
+          "term": "expected count",
+          "def": "The count a cell would have if the two variables were unrelated: row total times column total, divided by the grand total."
+        },
+        {
+          "term": "Cramér's V",
+          "def": "A measure of the strength of association in a table of counts, from 0 (none) to 1."
+        },
+        {
+          "term": "Fisher's exact test",
+          "def": "An alternative to chi-square for small tables whose expected counts are too low."
+        }
+      ],
+      "people": [
+        "Karl Pearson"
+      ],
+      "sources": [
+        {
+          "cite": "Pearson, K. (1900). On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling. The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, 50(302), 157–175.",
+          "year": 1900,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/14786440009463897"
+        },
+        {
+          "cite": "Cochran, W. G. (1954). Some methods for strengthening the common χ² tests. Biometrics, 10(4), 417–451.",
+          "year": 1954,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3001616"
+        },
+        {
+          "cite": "Oh, D. M., & Pyrczak, F. (2023). Making sense of statistics: A conceptual overview (8th ed.). Routledge.",
+          "year": 2023,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "levels-of-measurement"
+      ],
+      "related": [
+        "levels-of-measurement",
+        "null-hypothesis-significance-testing",
+        "t-tests",
+        "effect-size-confidence-intervals",
+        "survey-questionnaire-research"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "levels-of-measurement--1",
+      "concept": "levels-of-measurement",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student codes first languages as Spanish = 1, Tagalog = 2 and Korean = 3 and reports a mean of 1.8. What went wrong, and what should she report instead?",
+      "answer": "First language is a nominal variable: the numbers are labels with no order or size, so their mean means nothing. She should report counts or percentages for each language, and the mode if she wants a single typical value.",
+      "points": [
+        "First language is nominal",
+        "The codes are labels, not quantities",
+        "Report counts or percentages, and the mode"
+      ]
+    },
+    {
+      "id": "levels-of-measurement--2",
+      "concept": "levels-of-measurement",
+      "type": "match",
+      "difficulty": 1,
+      "prompt": "Match each variable to its level of measurement.",
+      "pairs": [
+        [
+          "First language",
+          "Nominal"
+        ],
+        [
+          "CEFR level, A1 to C2",
+          "Ordinal"
+        ],
+        [
+          "Score on a placement test, as usually treated",
+          "Interval"
+        ],
+        [
+          "Reaction time in milliseconds",
+          "Ratio"
+        ]
+      ],
+      "why": "First language has no order. CEFR levels are ordered with unequal or unknown gaps. Test scores are usually treated as equal steps without a true zero, and reaction time has a true zero."
+    },
+    {
+      "id": "levels-of-measurement--3",
+      "concept": "levels-of-measurement",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher has learners' proficiency coded as beginner, intermediate or advanced. Which summary best fits this variable on its own?",
+      "choices": [
+        "The mean of the level codes",
+        "The median level and counts per level",
+        "The standard deviation of the codes",
+        "The ratio of advanced codes to beginner codes"
+      ],
+      "answer": 1,
+      "why": "Proficiency bands are ordinal: ordered, with gaps of unknown size. The median and the counts respect that. A mean or standard deviation assumes equal gaps, and a ratio of codes assumes a true zero."
+    },
+    {
+      "id": "levels-of-measurement--4",
+      "concept": "levels-of-measurement",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Because Celsius has equal gaps between degrees, twenty degrees Celsius is twice as hot as ten.",
+      "answer": false,
+      "why": "Celsius is an interval scale. Its zero is an arbitrary point, so ratios are not meaningful. \"Twice as much\" needs a ratio scale with a true zero."
+    },
+    {
+      "id": "levels-of-measurement--5",
+      "concept": "levels-of-measurement",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Norman (2010) argued that common parametric tests hold up well on rating-scale data, especially when several items are summed.",
+      "answer": true,
+      "why": "That is his conclusion from the evidence he reviewed. The myth it corrects is the strict rule that ordinal ratings can never be averaged; the sound practice is to know the issue and report what you did."
+    },
+    {
+      "id": "t-tests--1",
+      "concept": "t-tests",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A teacher gives the same 30 students a listening test in September and again in December and wants to know whether scores rose. Which test fits this design?",
+      "choices": [
+        "A paired t-test on each student's two scores",
+        "An independent-samples t-test on the two months",
+        "A chi-square test of September against December",
+        "A one-sample t-test of December against a norm"
+      ],
+      "answer": 0,
+      "why": "The same people were measured twice, so the scores are paired and the test should use each student's change. An independent-samples test treats the months as separate groups and lets differences between students swamp the gain. Chi-square is for counts in categories."
+    },
+    {
+      "id": "t-tests--2",
+      "concept": "t-tests",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A study reports t(38) = 2.9, p = .006 for the difference between two teaching methods. What does this result show, and what does it not show?",
+      "answer": "It shows that a difference between the group means this large would be unlikely if the true means were equal. It does not show how big or important the difference is (that needs an effect size), whether the methods caused it (that depends on the design), or the probability that the null hypothesis is true.",
+      "points": [
+        "The difference would be unlikely if the true means were equal",
+        "It says nothing about size without an effect size",
+        "Causation depends on the design",
+        "p is not the probability that the null hypothesis is true"
+      ]
+    },
+    {
+      "id": "t-tests--3",
+      "concept": "t-tests",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Welch's version of the independent-samples t-test does not assume that the two groups have equal variances.",
+      "answer": true,
+      "why": "That is its purpose, and Delacre, Lakens and Leys recommend it as the default. The myth it corrects is that every t-test needs groups with equal spread."
+    },
+    {
+      "id": "t-tests--4",
+      "concept": "t-tests",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A paired t-test is the right choice for comparing two different class sections taught by two methods.",
+      "answer": false,
+      "why": "Two separate sections are independent groups, so they call for an independent-samples test. A paired test needs the same people, or matched pairs, measured twice."
+    },
+    {
+      "id": "t-tests--5",
+      "concept": "t-tests",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "correlation-regression-models"
+      ],
+      "prompt": "A researcher records weekly hours of speaking practice and an oral test score for each of 80 learners, and asks whether more practice goes with higher scores. Which concept fits this question?",
+      "choices": [
+        "Independent-samples t-test",
+        "Chi-square test",
+        "Correlation",
+        "Paired t-test"
+      ],
+      "answer": 2,
+      "why": "Both variables are continuous measures on the same learners, and the question is how they move together, which is correlation. A t-test compares a continuous outcome between two groups or two occasions, and chi-square compares counts in categories."
+    },
+    {
+      "id": "chi-square-test--1",
+      "concept": "chi-square-test",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "t-tests"
+      ],
+      "prompt": "For 120 learners, a researcher records whether each passed or failed a speaking test and whether each had studied abroad. She asks whether the two are related. Which test fits?",
+      "choices": [
+        "Paired t-test",
+        "Correlation",
+        "Independent-samples t-test",
+        "Chi-square test of independence"
+      ],
+      "answer": 3,
+      "why": "Both variables are categories (pass or fail, abroad or not), so the data are counts in a two-by-two table, and the question is whether the variables are related. A t-test needs a continuous outcome, such as a test score, compared between groups or occasions."
+    },
+    {
+      "id": "chi-square-test--2",
+      "concept": "chi-square-test",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A study of 4,000 learners finds a significant chi-square for first language and preferred study app, with Cramér's V = .08. How should you read this?",
+      "answer": "The pattern is unlikely to be chance, but the association is very weak. The large sample made a small effect significant, so first language tells you little about which app a given learner prefers.",
+      "points": [
+        "Significance means the pattern is unlikely under no relationship",
+        "Cramér's V shows the strength, here very weak",
+        "Large samples make weak associations significant"
+      ]
+    },
+    {
+      "id": "chi-square-test--3",
+      "concept": "chi-square-test",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Before computing chi-square, counts should be converted to percentages so that groups of different sizes can be compared.",
+      "answer": false,
+      "why": "The test needs raw counts, because the number of observations matters to the result. Percentages can be reported alongside, but they never go into the calculation."
+    },
+    {
+      "id": "chi-square-test--4",
+      "concept": "chi-square-test",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Language data often break the chi-square test's independence assumption, because one speaker or text can supply many examples.",
+      "answer": true,
+      "why": "Each observation should come from a different source. The myth it corrects is that every token counts as a separate observation; one talkative speaker can dominate a table."
+    },
+    {
+      "id": "chi-square-test--5",
+      "concept": "chi-square-test",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "In a chi-square test, a cell's ___ count is its row total times its column total, divided by the grand total.",
+      "answers": [
+        "expected"
+      ],
+      "why": "The expected count is what the cell would hold if the variables were unrelated. The test measures how far the observed counts depart from it."
+    }
+  ]
+}

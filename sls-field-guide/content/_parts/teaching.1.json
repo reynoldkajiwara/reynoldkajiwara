@@ -79,7 +79,7 @@
         { "cite": "Cook, G. (2010). Translation in language teaching: An argument for reassessment. Oxford University Press.", "year": 2010, "kind": "book" }
       ],
       "prereqs": ["teaching-contexts-esl-efl"],
-      "related": ["l1-use-in-the-classroom", "explicit-grammar-instruction", "implicit-explicit-knowledge", "audiolingual-method"],
+      "related": ["l1-use-in-the-classroom", "explicit-grammar-instruction", "implicit-explicit-knowledge", "audiolingual-method", "language-teaching-through-history"],
       "confidence": "high"
     },
     {
@@ -123,7 +123,7 @@
         { "cite": "Scherer, G. A. C., & Wertheimer, M. (1964). A psycholinguistic experiment in foreign-language teaching. McGraw-Hill.", "year": 1964, "kind": "book" }
       ],
       "prereqs": ["grammar-translation-method"],
-      "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model"],
+      "related": ["behaviorism-contrastive-analysis", "skill-acquisition-theory", "error-analysis", "ppp-lesson-model", "language-teaching-through-history"],
       "confidence": "high"
     },
     {
@@ -210,7 +210,7 @@
         { "cite": "Richards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press.", "year": 2014, "kind": "book", "url": "https://doi.org/10.1017/9781009024532" }
       ],
       "prereqs": ["communicative-competence", "audiolingual-method"],
-      "related": ["focus-on-form", "ppp-lesson-model", "immersion-education", "postmethod-condition"],
+      "related": ["focus-on-form", "ppp-lesson-model", "immersion-education", "postmethod-condition", "language-teaching-through-history"],
       "confidence": "high"
     },
     {
@@ -255,7 +255,7 @@
         { "cite": "Prabhu, N. S. (1987). Second language pedagogy. Oxford University Press.", "year": 1987, "kind": "book" }
       ],
       "prereqs": ["communicative-language-teaching"],
-      "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt"],
+      "related": ["focus-on-form", "ppp-lesson-model", "needs-analysis", "technology-mediated-tblt", "problem-and-project-based-learning"],
       "manoa": "Michael Long spent more than 20 years at the University of Hawaiʻi at Mānoa, where he was instrumental in building one of the leading programs in second language acquisition. He is especially associated with task-based language teaching.",
       "confidence": "high"
     },

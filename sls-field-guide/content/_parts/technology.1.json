@@ -81,7 +81,8 @@
         "tutor-tool-framework",
         "call-evaluation-criteria",
         "audiolingual-method",
-        "communicative-language-teaching"
+        "communicative-language-teaching",
+        "language-teaching-through-history"
       ],
       "manoa": "Mark Warschauer earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Language Learning & Technology, an open-access journal in the field, is published by the university's National Foreign Language Resource Center.",
       "confidence": "high"
@@ -161,7 +162,9 @@
         "test-usefulness-and-practicality",
         "focus-on-form",
         "materials-and-authenticity",
-        "program-evaluation"
+        "program-evaluation",
+        "learning-engineering",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     },
@@ -559,7 +562,8 @@
         "language-learning-apps",
         "spaced-repetition-systems",
         "learner-autonomy-self-regulation",
-        "digital-wilds-extramural-learning"
+        "digital-wilds-extramural-learning",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     }

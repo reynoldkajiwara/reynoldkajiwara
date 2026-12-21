@@ -56,6 +56,12 @@
     "concepts": []
   },
   {
+    "id": "alan-cooper",
+    "name": "Alan Cooper",
+    "knownFor": "The Inmates Are Running the Asylum (1999), which popularized personas in software design.",
+    "concepts": []
+  },
+  {
     "id": "alan-davies",
     "name": "Alan Davies",
     "knownFor": "Critical examination of the native speaker concept in applied linguistics, and work in language testing.",
@@ -229,6 +235,12 @@
     "id": "april-baker-bell",
     "name": "April Baker-Bell",
     "knownFor": "Linguistic justice and the critique of anti-Black linguistic racism in language education.",
+    "concepts": []
+  },
+  {
+    "id": "arthur-abramson",
+    "name": "Arthur Abramson",
+    "knownFor": "With Leigh Lisker, the 1964 cross-language study of voice onset time in word-initial stop consonants.",
     "concepts": []
   },
   {
@@ -570,6 +582,12 @@
     "concepts": []
   },
   {
+    "id": "cindy-hmelo-silver",
+    "name": "Cindy Hmelo-Silver",
+    "knownFor": "Research on problem-based learning, including a 2007 reply with Ravit Golan Duncan and Clark Chinn arguing that good problem-based learning is heavily scaffolded.",
+    "concepts": []
+  },
+  {
     "id": "claire-lefebvre",
     "name": "Claire Lefebvre",
     "knownFor": "The relexification account of creole genesis, based on Haitian Creole.",
@@ -687,6 +705,12 @@
     "id": "david-green",
     "name": "David Green",
     "knownFor": "The inhibitory control model of how bilinguals control and select between their languages.",
+    "concepts": []
+  },
+  {
+    "id": "david-krathwohl",
+    "name": "David Krathwohl",
+    "knownFor": "A co-author of Bloom's 1956 taxonomy and, with Lorin Anderson, editor of its 2001 revision, which renamed the levels as verbs and added a knowledge dimension.",
     "concepts": []
   },
   {
@@ -819,6 +843,12 @@
     "concepts": []
   },
   {
+    "id": "donald-norman",
+    "name": "Donald Norman",
+    "knownFor": "The Psychology of Everyday Things (1988), later The Design of Everyday Things, on design centered on users, and the title User Experience Architect at Apple in 1993.",
+    "concepts": []
+  },
+  {
     "id": "donald-schon",
     "name": "Donald Schön",
     "knownFor": "The Reflective Practitioner (1983), which criticized technical rationality and described how professionals know and reflect in action.",
@@ -928,6 +958,12 @@
     "id": "elissa-newport",
     "name": "Elissa Newport",
     "knownFor": "With Jacqueline Johnson, the 1989 study of age of arrival and grammar attainment, and the less is more hypothesis about why children outperform adults in the long run.",
+    "concepts": []
+  },
+  {
+    "id": "elizabeth-bernhardt",
+    "name": "Elizabeth Bernhardt",
+    "knownFor": "With Michael Kamil, a 1995 analysis of how second language knowledge and first language reading ability each relate to second language reading.",
     "concepts": []
   },
   {
@@ -1105,6 +1141,12 @@
     "concepts": []
   },
   {
+    "id": "garon-wheeler",
+    "name": "Garon Wheeler",
+    "knownFor": "Language Teaching Through the Ages (2013), a history of language teaching from Mesopotamia to the present.",
+    "concepts": []
+  },
+  {
     "id": "gary-barkhuizen",
     "name": "Gary Barkhuizen",
     "knownFor": "Narrative inquiry in language teaching and learning research, especially studies of language teacher identity.",
@@ -1138,6 +1180,12 @@
     "id": "geoff-cumming",
     "name": "Geoff Cumming",
     "knownFor": "The new statistics: estimation with effect sizes and confidence intervals, plus meta-analysis, in place of reliance on significance testing.",
+    "concepts": []
+  },
+  {
+    "id": "geoff-norman",
+    "name": "Geoff Norman",
+    "knownFor": "A 2010 paper arguing that common parametric statistics hold up well when applied to Likert-scale data.",
     "concepts": []
   },
   {
@@ -1273,6 +1321,12 @@
     "concepts": []
   },
   {
+    "id": "gulbahar-beckett",
+    "name": "Gulbahar Beckett",
+    "knownFor": "Research on project-based second language learning, including the Project Framework with Tammy Slater (2005), which makes a project's language, skill and content goals explicit.",
+    "concepts": []
+  },
+  {
     "id": "gunther-kress",
     "name": "Gunther Kress",
     "years": "1940–2019",
@@ -1339,6 +1393,12 @@
     "name": "Herbert Simon",
     "years": "1916–2001",
     "knownFor": "Work on bounded rationality and problem solving, and with K. Anders Ericsson the method of protocol analysis using verbal reports.",
+    "concepts": []
+  },
+  {
+    "id": "howard-barrows",
+    "name": "Howard Barrows",
+    "knownFor": "Developing problem-based learning for medical education, after joining the faculty of McMaster University's new medical school in 1971.",
     "concepts": []
   },
   {
@@ -1426,6 +1486,12 @@
     "id": "jacquelyn-schachter",
     "name": "Jacquelyn Schachter",
     "knownFor": "The 1974 paper An Error in Error Analysis, which showed that learners may avoid difficult structures such as relative clauses rather than make errors in them.",
+    "concepts": []
+  },
+  {
+    "id": "jakob-nielsen",
+    "name": "Jakob Nielsen",
+    "knownFor": "Usability research, including a 1993 model with Thomas Landauer of how many usability problems each additional test user finds.",
     "concepts": []
   },
   {
@@ -1530,6 +1596,12 @@
     "concepts": []
   },
   {
+    "id": "janet-werker",
+    "name": "Janet Werker",
+    "knownFor": "With Richard Tees, a 1984 study showing that infants lose much of their ability to hear speech contrasts outside their home language during the first year of life.",
+    "concepts": []
+  },
+  {
     "id": "janina-brutt-griffler",
     "name": "Janina Brutt-Griffler",
     "knownFor": "A study of world English arguing that colonized peoples were active agents in the spread of English.",
@@ -1557,6 +1629,12 @@
     "id": "jasone-cenoz",
     "name": "Jasone Cenoz",
     "knownFor": "Research on multilingual education, third language acquisition and pedagogical translanguaging.",
+    "concepts": []
+  },
+  {
+    "id": "jean-berko-gleason",
+    "name": "Jean Berko Gleason",
+    "knownFor": "The 1958 wug test, which showed that young children add English plural and past-tense endings to invented words they could never have heard.",
     "concepts": []
   },
   {
@@ -1907,6 +1985,12 @@
     "concepts": []
   },
   {
+    "id": "karl-pearson",
+    "name": "Karl Pearson",
+    "knownFor": "The chi-square test, published in 1900, the correlation coefficient that carries his name, and the term standard deviation.",
+    "concepts": []
+  },
+  {
     "id": "kate-menken",
     "name": "Kate Menken",
     "knownFor": "Research showing how high-stakes testing under No Child Left Behind acts as de facto language policy for English learners.",
@@ -1974,6 +2058,12 @@
     "concepts": []
   },
   {
+    "id": "keith-stanovich",
+    "name": "Keith Stanovich",
+    "knownFor": "The interactive-compensatory model of reading (1980), in which a weakness in one reading process is offset by heavier use of another.",
+    "concepts": []
+  },
+  {
     "id": "ken-hale",
     "name": "Ken Hale",
     "years": "1934–2001",
@@ -1999,9 +2089,21 @@
     "concepts": []
   },
   {
+    "id": "kenneth-goodman",
+    "name": "Kenneth Goodman",
+    "knownFor": "His 1967 description of reading as a psycholinguistic guessing game, a top-down account in which readers sample the text and confirm predictions.",
+    "concepts": []
+  },
+  {
     "id": "kenneth-hyltenstam",
     "name": "Kenneth Hyltenstam",
     "knownFor": "Research on age effects, ultimate attainment and bilingualism, including studies with Niclas Abrahamsson.",
+    "concepts": []
+  },
+  {
+    "id": "kenneth-koedinger",
+    "name": "Kenneth Koedinger",
+    "knownFor": "Research on learning with educational technology, including a 2015 study finding that doing interactive activities in an online course went with far more learning than watching or reading.",
     "concepts": []
   },
   {
@@ -2122,6 +2224,12 @@
     "name": "Lee Cronbach",
     "years": "1916–2001",
     "knownFor": "Coefficient alpha as a measure of test reliability, generalizability theory, and with Paul Meehl the 1955 paper that defined construct validity.",
+    "concepts": []
+  },
+  {
+    "id": "leigh-lisker",
+    "name": "Leigh Lisker",
+    "knownFor": "With Arthur Abramson, the 1964 cross-language study of voice onset time in word-initial stop consonants.",
     "concepts": []
   },
   {
@@ -2304,6 +2412,12 @@
     "concepts": []
   },
   {
+    "id": "margaret-early",
+    "name": "Margaret Early",
+    "knownFor": "With Jim Cummins, the 2011 book Identity Texts: The Collaborative Creation of Power in Multilingual Schools.",
+    "concepts": []
+  },
+  {
     "id": "marguerite-ann-snow",
     "name": "Marguerite Ann Snow",
     "knownFor": "With Donna Brinton and Marjorie Wesche, the standard account of content-based instruction, and work on integrating language and content objectives.",
@@ -2343,6 +2457,12 @@
     "id": "marjorie-faulstich-orellana",
     "name": "Marjorie Faulstich Orellana",
     "knownFor": "Translating Childhoods (2009), a study of children of immigrant families who translate and interpret for their families.",
+    "concepts": []
+  },
+  {
+    "id": "mark-clarke",
+    "name": "Mark Clarke",
+    "knownFor": "The short circuit hypothesis of second language reading (1980): limited language knowledge can keep good first language readers from using their skills.",
     "concepts": []
   },
   {
@@ -2732,6 +2852,12 @@
     "id": "paul-black",
     "name": "Paul Black",
     "knownFor": "With Dylan Wiliam, the 1998 review Assessment and Classroom Learning and the booklet Inside the Black Box, which made the research case for formative assessment.",
+    "concepts": []
+  },
+  {
+    "id": "paul-boersma",
+    "name": "Paul Boersma",
+    "knownFor": "With David Weenink, Praat, free software for the acoustic analysis of speech, developed at the University of Amsterdam.",
     "concepts": []
   },
   {
@@ -3174,6 +3300,12 @@
     "concepts": []
   },
   {
+    "id": "s-s-stevens",
+    "name": "S. S. Stevens",
+    "knownFor": "A 1946 paper in Science proposing four scales of measurement: nominal, ordinal, interval and ratio.",
+    "concepts": []
+  },
+  {
     "id": "sachiko-ide",
     "name": "Sachiko Ide",
     "knownFor": "The concept of discernment (wakimae) in Japanese politeness, the obligatory choice of forms according to social position.",
@@ -3360,6 +3492,12 @@
     "id": "stephen-may",
     "name": "Stephen May",
     "knownFor": "Work on language rights and minority language education, and the edited volume that named a multilingual turn in the field.",
+    "concepts": []
+  },
+  {
+    "id": "steve-krug",
+    "name": "Steve Krug",
+    "knownFor": "Don't Make Me Think (2000), a short guide to web usability and simple usability testing.",
     "concepts": []
   },
   {
@@ -3689,6 +3827,12 @@
     "concepts": []
   },
   {
+    "id": "william-heard-kilpatrick",
+    "name": "William Heard Kilpatrick",
+    "knownFor": "The 1918 essay The Project Method, an early statement of learning organized around students' purposeful projects.",
+    "concepts": []
+  },
+  {
     "id": "william-labov",
     "name": "William Labov",
     "years": "1927–2024",
@@ -3702,6 +3846,12 @@
     "concepts": [],
     "manoa": true,
     "manoaNote": "In the Department of Linguistics at the University of Hawaiʻi at Mānoa and listed as cooperating graduate faculty in Second Language Studies."
+  },
+  {
+    "id": "william-sealy-gosset",
+    "name": "William Sealy Gosset",
+    "knownFor": "The t-test for small samples, published in 1908 under the pen name Student while he worked for the Guinness brewery.",
+    "concepts": []
   },
   {
     "id": "xiao-lan-curdt-christiansen",

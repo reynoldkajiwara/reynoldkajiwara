@@ -81,7 +81,8 @@
         "tutor-tool-framework",
         "call-evaluation-criteria",
         "audiolingual-method",
-        "communicative-language-teaching"
+        "communicative-language-teaching",
+        "language-teaching-through-history"
       ],
       "manoa": "Mark Warschauer earned his PhD (1998) in the Department of Second Language Studies at the University of Hawaiʻi at Mānoa. Language Learning & Technology, an open-access journal in the field, is published by the university's National Foreign Language Resource Center.",
       "confidence": "high"
@@ -223,7 +224,9 @@
         "test-usefulness-and-practicality",
         "focus-on-form",
         "materials-and-authenticity",
-        "program-evaluation"
+        "program-evaluation",
+        "learning-engineering",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     },
@@ -293,7 +296,8 @@
         "sociocultural-theory",
         "learner-agency",
         "cmc-modes",
-        "tutor-tool-framework"
+        "tutor-tool-framework",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     },
@@ -586,7 +590,8 @@
         "task-based-language-teaching",
         "needs-analysis",
         "telecollaboration-virtual-exchange",
-        "cmc-modes"
+        "cmc-modes",
+        "problem-and-project-based-learning"
       ],
       "manoa": "Lourdes Ortega (2000) and Marta González-Lloret (2008) are both among the department's notable PhD alumni in Second Language Studies at the University of Hawaiʻi at Mānoa.",
       "confidence": "high"
@@ -951,7 +956,8 @@
         "language-learning-apps",
         "spaced-repetition-systems",
         "learner-autonomy-self-regulation",
-        "digital-wilds-extramural-learning"
+        "digital-wilds-extramural-learning",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     },
@@ -1031,7 +1037,9 @@
         "spaced-repetition-systems",
         "self-determination-theory-l2",
         "vocabulary-instruction",
-        "call-evaluation-criteria"
+        "call-evaluation-criteria",
+        "learning-engineering",
+        "user-centered-design-and-testing"
       ],
       "confidence": "high"
     },
@@ -1106,7 +1114,8 @@
         "vocabulary-instruction",
         "word-knowledge",
         "incidental-intentional-learning",
-        "mobile-assisted-language-learning"
+        "mobile-assisted-language-learning",
+        "learning-engineering"
       ],
       "confidence": "high"
     },
@@ -1333,7 +1342,8 @@
         "genre-and-register",
         "teaching-writing-approaches",
         "cmc-modes",
-        "critical-language-pedagogy"
+        "critical-language-pedagogy",
+        "identity-texts"
       ],
       "confidence": "high"
     },
@@ -1400,7 +1410,8 @@
         "pronunciation-intelligibility-principle",
         "accent-bias-linguistic-discrimination",
         "learner-autonomy-self-regulation",
-        "automated-speaking-assessment"
+        "automated-speaking-assessment",
+        "acoustic-phonetics-praat"
       ],
       "confidence": "high"
     },
@@ -1470,7 +1481,8 @@
         "written-corrective-feedback",
         "automated-writing-evaluation",
         "large-language-models-basics",
-        "generative-ai-language-learning"
+        "generative-ai-language-learning",
+        "learning-engineering"
       ],
       "confidence": "high"
     },
@@ -2152,6 +2164,167 @@
         "defining-measuring-creativity",
         "ai-detection-academic-integrity",
         "large-language-models-basics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "learning-engineering",
+      "strand": "technology",
+      "title": "Learning engineering",
+      "aka": [
+        "learning engineer"
+      ],
+      "tier": "extended",
+      "order": 30,
+      "gist": "Learning engineering designs learning from research on how people learn, collects data on what learners actually do, and revises, treating a lesson or app as something to test and improve.",
+      "explain": [
+        "Herbert Simon, the Carnegie Mellon cognitive scientist, proposed in 1967 that universities employ \"learning engineers\" to apply what is known about learning to the design of teaching. The idea returned with online learning. The Learning Engineering Toolkit edited by Jim Goodell and Janet Kolodner (2023) presents it as applying the learning sciences, with design methods and data, to improve learning.",
+        "Carnegie Mellon's Open Learning Initiative is the standard example. Marsha Lovett, Oded Meyer and Candace Thille (2008) reported on an introductory statistics course rebuilt with interactive practice and feedback. Students who used it alongside class meetings learned the material in half a semester and did as well as or better than students in the traditional full-semester course.",
+        "Kenneth Koedinger and colleagues (2015) analyzed data from an online psychology course and found that students who did more of the interactive activities learned much more than those who mainly watched videos or read. They estimated the benefit of doing at about six times that of reading. The design lesson is to build in practice with feedback, then check with data whether it works.",
+        "Language apps work this way at scale: a company can show two versions of a lesson to different users and keep the one that performs better. The open question is what \"better\" is measured by, learning or time spent in the app. That is where learning engineering and engagement design can pull apart."
+      ],
+      "example": "Picture a team building a vocabulary app. They suspect that learners who only tap the right translation forget words quickly, so half their users get a version that asks them to type the word from memory. Before starting, they agree to judge the versions by a test a week later, not by minutes in the app. Suppose the typing version keeps people in the app a little less but wins on the delayed test: they keep it.",
+      "whyItMatters": "Students interested in educational technology careers meet the term in job titles and in courses on app design. It names a way of working that connects Second Language Studies research to product teams, and it gives an advisor a clear way to describe what such roles do.",
+      "sayIt": "Learning engineering means building a lesson or app from what research says about learning, then checking with real learners whether it worked and changing it. The key question is what you measure: learning, or just time spent.",
+      "misconceptions": [
+        {
+          "myth": "Learning engineering is a new name for building educational software.",
+          "reality": "It is a cycle: define the learning problem, design from research, collect data on what learners do, and revise. Software is a common product, but the same cycle can improve a workshop or a worksheet."
+        }
+      ],
+      "inClass": "Treat a lesson or app feature as a hypothesis. Decide beforehand what evidence would show it worked, such as a delayed quiz, and collect it from real learners before changing the design. Watch for success measures that count clicks or minutes instead of learning.",
+      "terms": [
+        {
+          "term": "A/B test",
+          "def": "Showing two versions of a design to comparable groups of users, assigned at random, and comparing an outcome chosen in advance."
+        },
+        {
+          "term": "learning sciences",
+          "def": "The research field, drawing on psychology, education and computer science, that studies how people learn and how to support it."
+        }
+      ],
+      "people": [
+        "Herbert Simon",
+        "Kenneth Koedinger"
+      ],
+      "sources": [
+        {
+          "cite": "Goodell, J., & Kolodner, J. (Eds.). (2023). Learning engineering toolkit: Evidence-based practices from the learning sciences, instructional design, and beyond. Routledge.",
+          "year": 2023,
+          "kind": "book",
+          "url": "https://doi.org/10.4324/9781003276579"
+        },
+        {
+          "cite": "Lovett, M., Meyer, O., & Thille, C. (2008). The Open Learning Initiative: Measuring the effectiveness of the OLI statistics course in accelerating student learning. Journal of Interactive Media in Education, 2008(1), 13.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.5334/2008-14"
+        },
+        {
+          "cite": "Koedinger, K. R., Kim, J., Jia, J. Z., McLaughlin, E. A., & Bier, N. L. (2015). Learning is not a spectator sport: Doing is better than watching for learning from a MOOC. In Proceedings of the Second ACM Conference on Learning @ Scale (pp. 111–120). ACM.",
+          "year": 2015,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1145/2724660.2724681"
+        }
+      ],
+      "prereqs": [
+        "call-evaluation-criteria"
+      ],
+      "related": [
+        "user-centered-design-and-testing",
+        "language-learning-apps",
+        "call-evaluation-criteria",
+        "intelligent-call",
+        "spaced-repetition-systems"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "user-centered-design-and-testing",
+      "strand": "technology",
+      "title": "User-centered design and usability testing",
+      "aka": [
+        "UX design",
+        "usability testing",
+        "rapid prototyping",
+        "personas"
+      ],
+      "tier": "extended",
+      "order": 31,
+      "gist": "User-centered design builds products around real people's tasks: interview users, sketch cheap prototypes, watch a few people try them, fix what fails, and test again.",
+      "explain": [
+        "Donald Norman's The Psychology of Everyday Things (1988), later retitled The Design of Everyday Things, argued that when people struggle with an everyday object, the design is usually at fault. Norman took the title User Experience Architect at Apple in 1993. Alan Cooper's The Inmates Are Running the Asylum (1999) popularized personas, short descriptions of typical users that keep a team designing for someone specific.",
+        "A common sequence runs from discovery to testing. Interviews ask people what they actually did the last time they faced the problem. A user flow maps the steps to complete a task and catches dead ends. A wireframe sketches one screen without styling. A prototype, on paper or clickable, is built as cheaply as possible to answer a specific question before anything is coded.",
+        "Usability testing gives a person a realistic task, asks them to think aloud, and watches without helping; what they do counts for more than what they say they like. Testing need not be large. Jakob Nielsen and Thomas Landauer (1993) modeled how many problems each added tester finds, and Nielsen concluded that five users uncover about 85 percent of usability problems. He recommends several small rounds with fixes in between.",
+        "Nielsen states the limits himself. The five-user figure is for finding problems, not measuring effects; he suggests about 20 users for quantitative studies, and three or four from each group when users differ sharply. Steve Krug's Don't Make Me Think (2000) gives the guiding rule: a user should see what a screen is for and what to do next without effort."
+      ],
+      "example": "A student team designing a kanji review app sketches five paper screens in an afternoon. They hand them to three classmates studying Japanese with one task: start today's review. Two tap the new-lesson button by mistake, and none find the button that shows the answer. The team moves both buttons, sketches again and tests with three more people, all before writing any code.",
+      "whyItMatters": "UX research and content design are real career paths for language majors, and courses on app design teach these methods. An advisor who knows the sequence can explain how Second Language Studies skills, such as interviewing, close observation and clear writing, transfer, and why a portfolio should show how testing changed a design.",
+      "sayIt": "Don't ask people whether they like your design. Give them a task, watch where they get stuck, fix it, and test again with a few more people. Five people a round will show you most of the problems.",
+      "misconceptions": [
+        {
+          "myth": "Meaningful user testing needs a large sample to be valid.",
+          "reality": "For finding usability problems, small rounds work: in Nielsen's model, five users find about 85 percent of them. Larger samples are for measuring effects, where Nielsen suggests about 20 users."
+        }
+      ],
+      "inClass": "Teach the method with a non-app task: have a student try to find a course's prerequisite on a department web page while thinking aloud, as a partner watches without helping and notes every hesitation. Then ask what single change would fix the worst problem. Watch for observers who start explaining.",
+      "terms": [
+        {
+          "term": "persona",
+          "def": "A short description of a typical user, with goals and frustrations, that keeps a team designing for someone specific."
+        },
+        {
+          "term": "wireframe",
+          "def": "A sketch of one screen's layout without colors, images or final text."
+        },
+        {
+          "term": "user flow",
+          "def": "A map of the steps and screens a person goes through to complete a task."
+        },
+        {
+          "term": "usability test",
+          "def": "Watching people attempt realistic tasks with a design, often while thinking aloud, to find where it fails them."
+        }
+      ],
+      "people": [
+        "Donald Norman",
+        "Alan Cooper",
+        "Jakob Nielsen",
+        "Steve Krug"
+      ],
+      "sources": [
+        {
+          "cite": "Norman, D. A. (1988). The psychology of everyday things. Basic Books.",
+          "year": 1988,
+          "kind": "book"
+        },
+        {
+          "cite": "Nielsen, J., & Landauer, T. K. (1993). A mathematical model of the finding of usability problems. In Proceedings of the INTERACT '93 and CHI '93 Conference on Human Factors in Computing Systems (pp. 206–213). ACM.",
+          "year": 1993,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1145/169059.169166"
+        },
+        {
+          "cite": "Nielsen, J. (2000). Why you only need to test with 5 users. Nielsen Norman Group.",
+          "year": 2000,
+          "kind": "web",
+          "url": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+        },
+        {
+          "cite": "Krug, S. (2000). Don't make me think: A common sense approach to web usability. New Riders.",
+          "year": 2000,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "call-evaluation-criteria"
+      ],
+      "related": [
+        "learning-engineering",
+        "language-learning-apps",
+        "call-evaluation-criteria",
+        "affordances",
+        "mobile-assisted-language-learning"
       ],
       "confidence": "high"
     }
@@ -3898,6 +4071,147 @@
         "uses"
       ],
       "why": "The alternate uses task asks for unusual uses of everyday objects. It measures idea generation, which is why a win on it says little about creative work as a whole."
+    },
+    {
+      "id": "learning-engineering--1",
+      "concept": "learning-engineering",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A product manager says a new feature worked because users spent 20 percent more time in the app. What would a learning engineer ask?",
+      "answer": "Whether learners actually learned more. Time in the app measures engagement, which can rise without learning. A learning engineer would want a learning outcome chosen in advance, such as a delayed test, compared between users with and without the feature.",
+      "points": [
+        "Engagement is not the same as learning",
+        "Choose the learning measure in advance",
+        "Compare versions with real learners"
+      ]
+    },
+    {
+      "id": "learning-engineering--2",
+      "concept": "learning-engineering",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What did Koedinger and colleagues (2015) find in an online psychology course?",
+      "choices": [
+        "Doing interactive activities went with far more learning than watching or reading",
+        "Watching videos went with more learning than doing the practice activities",
+        "Learning was about the same whatever mix of activities students chose",
+        "Reading the text went with more learning than either videos or practice"
+      ],
+      "answer": 0,
+      "why": "They estimated the benefit of doing at about six times that of reading. The design lesson is to build in practice with feedback, which is also what the Open Learning Initiative course did."
+    },
+    {
+      "id": "learning-engineering--3",
+      "concept": "learning-engineering",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In the Open Learning Initiative study, students using the redesigned statistics course learned the material in about half a semester and did at least as well as students in the full traditional course.",
+      "answer": true,
+      "why": "Lovett, Meyer and Thille reported that result. The myth it corrects is that online or software-based courses must be weaker versions of classroom teaching."
+    },
+    {
+      "id": "learning-engineering--4",
+      "concept": "learning-engineering",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Learning engineering applies only to software; its cycle cannot be used to improve a paper worksheet or a workshop.",
+      "answer": false,
+      "why": "The cycle of designing from research, collecting evidence from learners and revising works for any learning design. Software is just a common product."
+    },
+    {
+      "id": "learning-engineering--5",
+      "concept": "learning-engineering",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "user-centered-design-and-testing"
+      ],
+      "prompt": "An app team gives five learners a prototype, asks each to start the first lesson while thinking aloud, and notes that four tap the wrong button. Which method is this?",
+      "choices": [
+        "An A/B test of two versions",
+        "A usability test",
+        "A delayed learning test",
+        "A competitive analysis"
+      ],
+      "answer": 1,
+      "why": "Watching a few people attempt a task to find where the design fails is usability testing. An A/B test compares two versions on an outcome across many users, a delayed test measures learning, and a competitive analysis surveys other products."
+    },
+    {
+      "id": "user-centered-design-and-testing--1",
+      "concept": "user-centered-design-and-testing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A team surveyed 200 learners about their app's new menu, and 80 percent said they liked it. Why might a usability test with five learners still find problems the survey missed?",
+      "answer": "A survey collects opinions, and people are often polite and may not know they were confused. A usability test watches people attempt a real task, so it shows where they hesitate, tap the wrong thing or give up, which is what the design needs to fix.",
+      "points": [
+        "Surveys collect opinions; tests observe behavior",
+        "Users may not notice or report their own confusion",
+        "A few users on a real task reveal most problems"
+      ]
+    },
+    {
+      "id": "user-centered-design-and-testing--2",
+      "concept": "user-centered-design-and-testing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A team wants to know whether learners understand that one screen starts a review, not a new lesson. What should they build first?",
+      "choices": [
+        "A fully coded version of the app for public release",
+        "A survey asking learners which features they want",
+        "A detailed style guide with final colors and fonts",
+        "A rough sketch of the screen to show three learners"
+      ],
+      "answer": 3,
+      "why": "The question can be settled with the cheapest prototype that shows the screen, tested on a few people. Building the real thing first wastes work if the screen confuses people, a survey asks for opinions instead of watching behavior, and styling does not answer the question."
+    },
+    {
+      "id": "user-centered-design-and-testing--3",
+      "concept": "user-centered-design-and-testing",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Nielsen recommends about five users per round for finding usability problems, but more users for quantitative measurement.",
+      "answer": true,
+      "why": "He suggests about 20 for quantitative studies. The myth it corrects is that five users is a rule for every kind of study."
+    },
+    {
+      "id": "user-centered-design-and-testing--4",
+      "concept": "user-centered-design-and-testing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "A short description of a typical user, with goals and frustrations, that keeps a team designing for someone specific is called a ___.",
+      "answers": [
+        "persona",
+        "user persona"
+      ],
+      "why": "Alan Cooper popularized personas. They keep design decisions tied to a specific kind of user."
+    },
+    {
+      "id": "user-centered-design-and-testing--5",
+      "concept": "user-centered-design-and-testing",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each design artifact or method to what it is.",
+      "pairs": [
+        [
+          "The steps and screens a person passes through to finish a task",
+          "User flow"
+        ],
+        [
+          "One screen's layout without colors or final text",
+          "Wireframe"
+        ],
+        [
+          "A cheap, testable stand-in for the product",
+          "Prototype"
+        ],
+        [
+          "Watching people attempt a task while thinking aloud",
+          "Usability test"
+        ]
+      ],
+      "why": "A user flow catches missing steps, a wireframe catches layout problems on one screen, a prototype makes a design testable, and a usability test shows where it fails."
     }
   ]
 }

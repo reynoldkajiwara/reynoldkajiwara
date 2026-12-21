@@ -1,0 +1,160 @@
+{
+  "concepts": [
+    {
+      "id": "first-language-acquisition",
+      "strand": "learning",
+      "title": "First language acquisition",
+      "aka": [
+        "child language acquisition",
+        "L1 acquisition"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Children acquire their first language without lessons, building rules of their own, as overgeneralizations like 'goed' show; this process is the baseline second language research compares against.",
+      "explain": [
+        "Children in very different settings pass through similar early milestones: babbling, single words, two-word combinations, then short telegraphic sentences that leave out small grammatical words (\"Mommy go work\"), and finally longer, complex sentences. They do this at different speeds, with very different input, and without being taught.",
+        "Two kinds of evidence show that children build rules. Jean Berko (1958) showed four- to seven-year-olds a drawing of an invented creature, a \"wug\", then a drawing of two. Most children said \"wugs\", a word they could not have heard. Children also produce forms like \"goed\" and \"foots\" that adults do not say. A child who said \"went\" may start saying \"goed\" for a while: the past-tense rule has been found and is being applied too widely.",
+        "Correction does not seem to drive this. Roger Brown and Camille Hanlon (1970) found that parents respond to whether a child's sentence is true and rarely to whether it is grammatical. Brown (1973) found that his three children acquired fourteen English grammatical morphemes in nearly the same order, although they heard different input and developed at different speeds. That result later inspired the morpheme-order studies in second language research.",
+        "Perception narrows before speech begins. Janet Werker and Richard Tees (1984) showed that English-learning infants could hear a Hindi consonant contrast at six to eight months and had mostly lost it by ten to twelve months. How far adult second language learning works like this child process, and why it so often ends differently, is the question behind theories from Universal Grammar to the critical period."
+      ],
+      "example": "A three-year-old says, \"I goed to the park and saw two mouses.\" A month ago she said \"went\", and her parents worry she is going backward. She is not. She has worked out that English adds -ed for the past and -s for plurals, and she is applying those rules to every verb and noun, including irregular ones she used to repeat as whole words. Over time she will relearn \"went\" and \"mice\" as exceptions.",
+      "whyItMatters": "SLS 302 compares child and adult learning early in the course, and many students arrive believing children learn by imitation and correction. Knowing the actual findings helps an advisor explain why the comparison matters, and why a learner's new errors can be a sign of progress.",
+      "sayIt": "Small children don't learn their first language by copying and being corrected. They work out rules, and they overuse them for a while, as in \"goed\". Second language research keeps asking how much adult learning works the same way.",
+      "misconceptions": [
+        {
+          "myth": "Children learn to talk by imitating adults and being corrected when they make mistakes.",
+          "reality": "Children say things no adult says, such as \"goed\" and \"wugs\". Brown and Hanlon (1970) found that parents respond to whether a child's sentence is true and rarely to whether it is grammatical."
+        }
+      ],
+      "inClass": "When a learner who used to say \"went\" starts saying \"goed\", treat it as progress: they have found the rule and are stretching it too far, the same curve children follow. Ask them to explain the rule they used. Watch for students who read new errors as failure and stop taking risks.",
+      "terms": [
+        {
+          "term": "overgeneralization",
+          "def": "Applying a rule beyond where it belongs, such as adding -ed to an irregular verb (\"goed\") or -s to an irregular noun (\"foots\")."
+        },
+        {
+          "term": "telegraphic speech",
+          "def": "Early child sentences that keep content words and drop small grammatical words and endings, such as \"Daddy go work\"."
+        },
+        {
+          "term": "wug test",
+          "def": "Berko's method of asking children to put endings on invented words, which shows whether they have a productive rule."
+        }
+      ],
+      "people": [
+        "Jean Berko Gleason",
+        "Roger Brown",
+        "Janet Werker"
+      ],
+      "sources": [
+        {
+          "cite": "Berko, J. (1958). The child's learning of English morphology. Word, 14(2–3), 150–177.",
+          "year": 1958,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/00437956.1958.11659661"
+        },
+        {
+          "cite": "Brown, R., & Hanlon, C. (1970). Derivational complexity and order of acquisition in child speech. In J. R. Hayes (Ed.), Cognition and the development of language. Wiley.",
+          "year": 1970,
+          "kind": "chapter"
+        },
+        {
+          "cite": "Brown, R. (1973). A first language: The early stages. Harvard University Press.",
+          "year": 1973,
+          "kind": "book"
+        },
+        {
+          "cite": "Werker, J. F., & Tees, R. C. (1984). Cross-language speech perception: Evidence for perceptual reorganization during the first year of life. Infant Behavior and Development, 7(1), 49–63.",
+          "year": 1984,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/s0163-6383(84)80022-3"
+        }
+      ],
+      "prereqs": [
+        "second-foreign-language-contexts"
+      ],
+      "related": [
+        "developmental-sequences",
+        "innatism-universal-grammar",
+        "behaviorism-contrastive-analysis",
+        "critical-period-hypothesis",
+        "simultaneous-sequential-bilingualism"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "first-language-acquisition--1",
+      "concept": "first-language-acquisition",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent tells you her four-year-old has started saying \"runned\" and \"mouses\" after months of saying \"ran\" and \"mice\". What does first language research say is happening?",
+      "answer": "The child has worked out the regular past-tense and plural rules and is overgeneralizing them to irregular words. Adults do not say these forms, so they show rule-building, not imitation, and the child will relearn the irregular forms as exceptions.",
+      "points": [
+        "The child has found a productive rule",
+        "The rule is being overgeneralized to irregular words",
+        "Adults do not model these forms, so imitation cannot explain them",
+        "It is a temporary stage, not a step backward"
+      ]
+    },
+    {
+      "id": "first-language-acquisition--2",
+      "concept": "first-language-acquisition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A researcher shows children a drawing of a made-up tool called a \"tass\", then a drawing of two, and asks them to finish \"There are two ___.\" Most say \"tasses\". What does this result best support?",
+      "choices": [
+        "Children replay words they have heard when the context fits",
+        "Children have a plural rule they can apply to new words",
+        "Children form plurals because parents correct their errors",
+        "Children copy the endings adults stressed in recent speech"
+      ],
+      "answer": 1,
+      "why": "This is Berko's wug method. No child has heard \"tasses\", so the answer comes from a rule, not from memory or copying. Correction plays no part in the task, which is why the method was such strong evidence for rule-building."
+    },
+    {
+      "id": "first-language-acquisition--3",
+      "concept": "first-language-acquisition",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Brown and Hanlon (1970) found that parents mostly responded to their children's grammar and rarely to whether what the children said was true.",
+      "answer": false,
+      "why": "It was the reverse: parents responded to truth and rarely to grammaticality. That finding undercuts the idea that correction drives first language acquisition."
+    },
+    {
+      "id": "first-language-acquisition--4",
+      "concept": "first-language-acquisition",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Applying a rule beyond where it belongs, as in \"goed\" or \"foots\", is called ___.",
+      "answers": [
+        "overgeneralization",
+        "overgeneralizing",
+        "overregularization",
+        "over-generalization"
+      ],
+      "why": "Overgeneralization shows the child has a rule. The irregular forms are relearned later as exceptions."
+    },
+    {
+      "id": "first-language-acquisition--5",
+      "concept": "first-language-acquisition",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "developmental-sequences"
+      ],
+      "prompt": "A study finds that adult learners of English from Japanese, Spanish and Arabic backgrounds master -ing before third person -s, in roughly the same order. Which concept does this finding belong to?",
+      "choices": [
+        "Developmental sequences",
+        "First language acquisition",
+        "Contrastive analysis",
+        "The critical period"
+      ],
+      "answer": 0,
+      "why": "These are adult second language learners, so this is a second language acquisition order, the kind of result Brown's first language morpheme study later inspired. Contrastive analysis would predict different orders for different first languages, and the critical period concerns age, not order."
+    }
+  ]
+}

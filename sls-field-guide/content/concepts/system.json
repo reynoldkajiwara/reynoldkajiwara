@@ -145,7 +145,8 @@
         "phonemes-and-allophones",
         "pronunciation-intelligibility-principle",
         "writing-systems-and-orthographic-depth",
-        "capt-speech-recognition"
+        "capt-speech-recognition",
+        "acoustic-phonetics-praat"
       ],
       "hawaii": "The ʻokina in Hawaiian spelling stands for a glottal stop, [ʔ] in the IPA: a consonant made by briefly closing the vocal folds. English speakers produce one in the middle of \"uh-oh\" without having a letter for it.",
       "confidence": "high"
@@ -226,7 +227,8 @@
         "functional-load",
         "crosslinguistic-influence",
         "pronunciation-intelligibility-principle",
-        "syllable-structure-and-phonotactics"
+        "syllable-structure-and-phonotactics",
+        "acoustic-phonetics-praat"
       ],
       "hawaii": "Hawaiian has one of the smallest consonant inventories of any language, eight consonants including the ʻokina, and five vowels that each come short or long. With so few sounds, the glottal stop and vowel length do a great deal of the work of keeping words apart.",
       "confidence": "high"
@@ -384,7 +386,8 @@
         "connected-speech-processes",
         "pronunciation-intelligibility-principle",
         "english-as-lingua-franca",
-        "syllable-structure-and-phonotactics"
+        "syllable-structure-and-phonotactics",
+        "acoustic-phonetics-praat"
       ],
       "hawaii": "In Pidgin, yes-no questions usually end with falling pitch, dropping on the last syllable, where most varieties of American English rise. It is a local demonstration that intonation patterns are learned conventions that differ between varieties.",
       "confidence": "high"
@@ -615,7 +618,8 @@
         "intensive-and-extensive-reading",
         "crosslinguistic-influence",
         "linguistic-interdependence-cup",
-        "morphemes-inflection-and-derivation"
+        "morphemes-inflection-and-derivation",
+        "l2-reading-processes"
       ],
       "hawaii": "Written Hawaiian is a very shallow orthography: nearly every letter has one consistent value. The ʻokina (glottal stop) and kahakō (macron marking a long vowel) record contrasts that change meaning, which is why spellings like Hawaiʻi and Mānoa matter. Without the marks, different words can look identical.",
       "confidence": "high"
@@ -1308,7 +1312,8 @@
         "vocabulary-instruction",
         "intensive-and-extensive-reading",
         "corpus-basics",
-        "english-for-specific-purposes"
+        "english-for-specific-purposes",
+        "l2-reading-processes"
       ],
       "manoa": "Richard Day, emeritus faculty in Second Language Studies at the University of Hawaiʻi at Mānoa, co-founded the Extensive Reading Foundation. Extensive reading programs commonly use graded readers, books written within a limited vocabulary so that learners can read at the high coverage that fluent reading needs.",
       "confidence": "high"
@@ -2158,6 +2163,92 @@
         "social-turn-firth-wagner"
       ],
       "manoa": "Gabriele Kasper, now retired from the Department of Second Language Studies at the University of Hawaiʻi at Mānoa, is known for conversation analysis of social interaction, following earlier work on speech act pragmatics and verbal protocols. She is a past editor of the journal Applied Linguistics.",
+      "confidence": "high"
+    },
+    {
+      "id": "acoustic-phonetics-praat",
+      "strand": "system",
+      "title": "Acoustic analysis and Praat",
+      "aka": [
+        "Praat",
+        "spectrograms",
+        "voice onset time"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Acoustic analysis measures the physical sound of speech, such as duration, pitch and formants, and free software like Praat lets teachers and researchers see what a learner's pronunciation is doing.",
+      "explain": [
+        "Articulatory phonetics describes how the mouth makes a sound; acoustic phonetics measures the sound wave that results. Praat, free software by Paul Boersma and David Weenink of the University of Amsterdam, offers three main views of a recording. The waveform plots amplitude over time. The spectrogram plots frequency against time, with energy shown as darkness, so the resonances of a vowel, called formants, appear as dark bands. The pitch track draws the rise and fall of the voice.",
+        "Voice onset time, the gap between releasing a stop and the start of voicing, is the measurement beginners learn first. Leigh Lisker and Arthur Abramson (1964) showed that languages divide this scale differently. English /p/ at the start of a word has a long delay and a puff of air. Spanish /p/ has a short delay, close to English /b/. So a Spanish speaker's accurate Spanish-style \"pat\" can sound like \"bat\" to English listeners.",
+        "Duration carries more than learners expect. Gordon Peterson and Ilse Lehiste (1960) measured English vowels as longer before voiced consonants than before voiceless ones, so the vowel in \"bead\" is longer than in \"beat\", one of the cues to which consonant follows. Visual feedback can help with intonation: Debra Hardison (2004) found that English-speaking learners of French who trained for three weeks with a real-time pitch display improved their prosody, and the gains carried over to new sentences.",
+        "An acoustic display shows physical properties, not correctness. Whether a sound is acceptable is a listener's judgment. Formant values also differ with the size of a speaker's vocal tract, so a learner's numbers should be compared with similar speakers, not with a textbook table."
+      ],
+      "example": "A tutor records a Spanish-speaking learner saying \"pat\" and \"bat\" and opens both in Praat. In both words, the gap between the release of the lips and the start of voicing is about the same short length. That picture explains why English listeners keep hearing \"bat\", and it gives the learner a concrete target: hold back the voicing and let a puff of air out after the /p/.",
+      "whyItMatters": "Students in English phonology measure vowels, consonants and pitch in Praat, and speech science and speech technology careers use the same tools. Knowing what a spectrogram can and cannot show helps an advisor connect the course to speech-language pathology, speech technology and research, and keeps expectations realistic.",
+      "sayIt": "Praat lets you see speech: how long a vowel lasts, where the pitch goes, how a consonant starts. It shows what is physically different in a learner's speech. Whether that difference matters is still up to listeners.",
+      "misconceptions": [
+        {
+          "myth": "An acoustic display shows objectively whether a pronunciation is correct.",
+          "reality": "It shows physical properties such as duration, pitch and energy at each frequency. Whether a sound is acceptable is a listener's judgment, and formants vary with vocal tract size, so textbook values mislead."
+        }
+      ],
+      "inClass": "Record a learner's minimal pairs, such as \"pat\" and \"bat\" or \"beat\" and \"bead\", and put the two displays side by side. Point to one measurable difference at a time. Watch for learners who chase a textbook number; the goal is a contrast listeners can hear.",
+      "terms": [
+        {
+          "term": "spectrogram",
+          "def": "A display of a recording with time across, frequency up and energy as darkness, used to see formants and consonant noise."
+        },
+        {
+          "term": "formant",
+          "def": "A resonance of the vocal tract that shows as a dark band on a spectrogram; the first two formants largely identify a vowel."
+        },
+        {
+          "term": "voice onset time",
+          "def": "The time between the release of a stop consonant and the start of vocal fold vibration."
+        }
+      ],
+      "people": [
+        "Paul Boersma",
+        "Leigh Lisker",
+        "Arthur Abramson"
+      ],
+      "sources": [
+        {
+          "cite": "Boersma, P., & Weenink, D. (2026). Praat: Doing phonetics by computer [Computer software]. University of Amsterdam.",
+          "year": 2026,
+          "kind": "web",
+          "url": "https://www.fon.hum.uva.nl/praat/"
+        },
+        {
+          "cite": "Lisker, L., & Abramson, A. S. (1964). A cross-language study of voicing in initial stops: Acoustical measurements. Word, 20(3), 384–422.",
+          "year": 1964,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/00437956.1964.11659830"
+        },
+        {
+          "cite": "Peterson, G. E., & Lehiste, I. (1960). Duration of syllable nuclei in English. The Journal of the Acoustical Society of America, 32(6), 693–703.",
+          "year": 1960,
+          "kind": "article",
+          "url": "https://doi.org/10.1121/1.1908183"
+        },
+        {
+          "cite": "Hardison, D. M. (2004). Generalization of computer-assisted prosody training: Quantitative and qualitative findings. Language Learning & Technology, 8(1), 34–52.",
+          "year": 2004,
+          "kind": "article",
+          "url": "https://hdl.handle.net/10125/25228"
+        }
+      ],
+      "prereqs": [
+        "articulatory-phonetics-and-ipa"
+      ],
+      "related": [
+        "articulatory-phonetics-and-ipa",
+        "stress-rhythm-and-intonation",
+        "phonemes-and-allophones",
+        "capt-speech-recognition",
+        "crosslinguistic-influence",
+        "pronunciation-intelligibility-principle"
+      ],
       "confidence": "high"
     }
   ],
@@ -3952,6 +4043,82 @@
         "adjacency"
       ],
       "why": "An adjacency pair is the basic unit of sequence in CA: the first part makes a particular second part expected, so its absence is noticed."
+    },
+    {
+      "id": "acoustic-phonetics-praat--1",
+      "concept": "acoustic-phonetics-praat",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A Spanish-speaking student says English speakers keep hearing her \"pie\" as \"buy\". What would a Praat display of her /p/ likely show, and why?",
+      "answer": "A short voice onset time: voicing starts soon after her lips open, with little or no puff of air. That is accurate for Spanish /p/, but English listeners expect a long delay for /p/ at the start of a word, so her short delay falls inside their /b/ category.",
+      "points": [
+        "Short voice onset time for her /p/",
+        "Spanish and English divide the voice onset time scale differently",
+        "Her /p/ falls in the English /b/ range"
+      ]
+    },
+    {
+      "id": "acoustic-phonetics-praat--2",
+      "concept": "acoustic-phonetics-praat",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each feature of a recording to what it is called in acoustic analysis.",
+      "pairs": [
+        [
+          "Dark horizontal bands during a vowel on a spectrogram",
+          "Formants"
+        ],
+        [
+          "The gap between a stop's release and the start of voicing",
+          "Voice onset time"
+        ],
+        [
+          "A line that rises at the end of a yes-no question",
+          "Pitch track"
+        ],
+        [
+          "Amplitude plotted against time",
+          "Waveform"
+        ]
+      ],
+      "why": "Formants are vocal tract resonances, voice onset time is a timing measure, the pitch track follows the voice's frequency, and the waveform shows loudness over time."
+    },
+    {
+      "id": "acoustic-phonetics-praat--3",
+      "concept": "acoustic-phonetics-praat",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "If a learner's vowel formants differ from the values in a textbook table, the vowel is mispronounced.",
+      "answer": false,
+      "why": "Formant values depend on the size of the speaker's vocal tract, so textbook averages mislead. Whether a vowel is acceptable is a listener's judgment, best checked against similar speakers."
+    },
+    {
+      "id": "acoustic-phonetics-praat--4",
+      "concept": "acoustic-phonetics-praat",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "English vowels tend to be longer before voiced consonants than before voiceless ones, so \"bead\" has a longer vowel than \"beat\".",
+      "answer": true,
+      "why": "Peterson and Lehiste measured this, and the length is one cue to the final consonant. The myth it corrects is that only the consonant itself tells \"bead\" from \"beat\"."
+    },
+    {
+      "id": "acoustic-phonetics-praat--5",
+      "concept": "acoustic-phonetics-praat",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "articulatory-phonetics-and-ipa"
+      ],
+      "prompt": "A tutor wants to explain to a learner exactly where her tongue and lips should be for the vowel in \"sue\". Which approach fits that goal best?",
+      "choices": [
+        "An articulatory description with IPA symbols",
+        "A Praat spectrogram of the learner's vowel",
+        "A pitch track of the whole sentence",
+        "A voice onset time measurement"
+      ],
+      "answer": 0,
+      "why": "Where the tongue and lips go is articulatory phonetics: the vowel is high, back and rounded. A spectrogram shows the resulting sound, which helps check progress but does not say where to put the tongue. Pitch and voice onset time concern other features."
     }
   ]
 }

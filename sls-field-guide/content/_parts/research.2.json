@@ -86,7 +86,9 @@
         "effect-size-confidence-intervals",
         "replication-open-science",
         "correlation-regression-models",
-        "reading-research-article"
+        "reading-research-article",
+        "t-tests",
+        "chi-square-test"
       ],
       "manoa": "James Dean Brown, professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote widely used guides to reading statistical research on language learning, including Understanding Research in Second Language Learning.",
       "confidence": "high"
@@ -167,7 +169,9 @@
         "research-synthesis-meta-analysis",
         "instructed-sla-effectiveness",
         "replication-open-science",
-        "descriptive-statistics"
+        "descriptive-statistics",
+        "t-tests",
+        "chi-square-test"
       ],
       "confidence": "high"
     },
@@ -494,7 +498,8 @@
         "decolonizing-community-based-research",
         "trustworthiness-triangulation-reflexivity",
         "action-research",
-        "language-documentation-conservation"
+        "language-documentation-conservation",
+        "markkula-ethical-framework"
       ],
       "confidence": "high"
     },

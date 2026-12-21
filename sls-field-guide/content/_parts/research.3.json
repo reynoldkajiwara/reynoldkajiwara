@@ -124,7 +124,9 @@
         "l2-motivational-self-system",
         "reliability",
         "mixed-methods-research",
-        "program-evaluation"
+        "program-evaluation",
+        "levels-of-measurement",
+        "chi-square-test"
       ],
       "manoa": "James Dean Brown, a professor emeritus of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote a widely used practical guide to surveys in language programs, alongside his work on testing, curriculum and program evaluation.",
       "confidence": "high"
@@ -359,7 +361,8 @@
         "descriptive-statistics",
         "null-hypothesis-significance-testing",
         "individual-differences",
-        "psycholinguistic-online-methods"
+        "psycholinguistic-online-methods",
+        "t-tests"
       ],
       "confidence": "high"
     },

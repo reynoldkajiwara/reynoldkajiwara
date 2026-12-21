@@ -82,7 +82,7 @@
         { "cite": "Dulay, H. C., & Burt, M. K. (1974). Errors and strategies in child second language acquisition. TESOL Quarterly, 8(2).", "year": 1974, "kind": "article", "url": "https://doi.org/10.2307/3585536" }
       ],
       "prereqs": ["second-foreign-language-contexts"],
-      "related": ["audiolingual-method", "crosslinguistic-influence", "error-analysis", "innatism-universal-grammar"],
+      "related": ["audiolingual-method", "crosslinguistic-influence", "error-analysis", "innatism-universal-grammar", "first-language-acquisition"],
       "confidence": "high"
     },
     {
@@ -125,7 +125,7 @@
         { "cite": "Mitchell, R., Myles, F., & Marsden, E. (2019). Second language learning theories (4th ed.). Routledge.", "year": 2019, "kind": "book", "url": "https://doi.org/10.4324/9781315617046" }
       ],
       "prereqs": ["behaviorism-contrastive-analysis"],
-      "related": ["fundamental-difference-hypothesis", "usage-based-approaches", "critical-period-hypothesis", "sla-elicitation-tasks"],
+      "related": ["fundamental-difference-hypothesis", "usage-based-approaches", "critical-period-hypothesis", "sla-elicitation-tasks", "first-language-acquisition"],
       "manoa": "Two well-known positions in this debate belong to scholars in Second Language Studies at the University of Hawaiʻi at Mānoa. Robert Bley-Vroman, now emeritus, wrote \"The logical problem of foreign language learning.\" Bonnie D. Schwartz, a professor in the department, developed the Full Transfer/Full Access model with Rex Sprouse.",
       "confidence": "high"
     },
@@ -211,7 +211,7 @@
         { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" }
       ],
       "prereqs": ["interlanguage"],
-      "related": ["processability-theory", "monitor-model", "instructed-sla-effectiveness", "morphemes-inflection-and-derivation"],
+      "related": ["processability-theory", "monitor-model", "instructed-sla-effectiveness", "morphemes-inflection-and-derivation", "first-language-acquisition"],
       "confidence": "high"
     },
     {

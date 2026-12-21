@@ -1,0 +1,150 @@
+{
+  "concepts": [
+    {
+      "id": "markkula-ethical-framework",
+      "strand": "society",
+      "title": "The Markkula framework for ethical decisions",
+      "aka": [
+        "A Framework for Ethical Decision Making",
+        "six ethical lenses"
+      ],
+      "tier": "extended",
+      "order": 31,
+      "gist": "The Markkula Center's framework tests a decision through six ethical lenses, from rights and justice to care, in five steps, so the reasoning behind it can be explained.",
+      "explain": [
+        "The Markkula Center for Applied Ethics at Santa Clara University publishes A Framework for Ethical Decision Making, last revised in November 2021. It begins with what ethics is not: it is not the same as feelings, religion, following the law, following culturally accepted norms, or science. A law can be unjust or slow to address new problems, and a culture can include unethical practices, so neither settles what is right.",
+        "The core is six lenses, each a question to ask of every option. Rights: which option best respects the rights of all who have a stake? Justice: which treats people fairly, giving each what they are due? Utilitarian: which produces the most good and least harm? Common good: which serves the community as a whole? Virtue: which leads me to act as the person I want to be? Care ethics: which takes account of the relationships, concerns and feelings of all stakeholders?",
+        "The lenses sit inside five steps: identify the ethical issues, get the facts, evaluate alternative actions, choose an option and test it, then implement the decision and reflect on the outcome. The page says the lenses may lead to different answers, and it does not rank them. What the framework offers is visible reasoning: a decision that others can follow, question and improve. Hafernik, Messerschmitt and Vandrick (2002) bring the same kind of questioning to the dilemmas of language teaching."
+      ],
+      "example": "A school has an unwritten rule that students speak only English in class. A teacher runs it through the lenses. Rights: students' dignity and their own languages. Justice: newcomers carry most of the cost. Utilitarian: more English practice, but less understanding of content for some. Common good: a school where families feel welcome. Virtue and care: the teacher she wants to be, and what the rule does to her bond with a shy newcomer. The lenses disagree, and seeing where is the point.",
+      "whyItMatters": "Advisors and teachers face real dilemmas: a grade appeal tied to a scholarship, an English-only rule, a request to share a student's information. A shared, public framework turns \"it feels wrong\" into reasons someone else can examine, and it gives students in an ethics course a vocabulary for their own cases.",
+      "sayIt": "Before deciding, run each option through the lenses: rights, fairness, harms and benefits, the common good, character, and care. Where the lenses disagree, you've found what makes the case hard, and you can explain the choice you make.",
+      "misconceptions": [
+        {
+          "myth": "If something is legal and most people accept it, it is ethical.",
+          "reality": "The Markkula framework separates ethics from the law and from culturally accepted norms. A law can be unjust or slow to catch up, and a culture can include unethical practices."
+        },
+        {
+          "myth": "A good ethical framework produces one right answer if you apply it correctly.",
+          "reality": "The framework says its lenses may lead to different answers, and it does not rank them. Its job is to make the considerations visible so that a choice can be justified and questioned."
+        }
+      ],
+      "inClass": "With a real dilemma, have small groups each take one or two lenses and argue for the option their lens favors, then compare. Record where the lenses agree and where they split. Watch for groups that skip \"get the facts\" and argue from assumptions about who is affected.",
+      "terms": [
+        {
+          "term": "ethical lens",
+          "def": "In the Markkula framework, one of six questions used to evaluate an option: rights, justice, utilitarian, common good, virtue or care ethics."
+        },
+        {
+          "term": "stakeholder",
+          "def": "Anyone affected by a decision, whose rights, interests and relationships the lenses ask you to consider."
+        }
+      ],
+      "sources": [
+        {
+          "cite": "Markkula Center for Applied Ethics. (2021). A framework for ethical decision making. Santa Clara University.",
+          "year": 2021,
+          "kind": "web",
+          "url": "https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/"
+        },
+        {
+          "cite": "Hafernik, J. J., Messerschmitt, D. S., & Vandrick, S. (2002). Ethical issues for ESL faculty: Social justice in practice. Lawrence Erlbaum.",
+          "year": 2002,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [],
+      "related": [
+        "research-ethics",
+        "linguistic-human-rights",
+        "language-policy-planning",
+        "critical-applied-linguistics"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "markkula-ethical-framework--1",
+      "concept": "markkula-ethical-framework",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says an English-only classroom rule must be fine because it is school policy and most parents support it. Using the Markkula framework, what is missing from that argument?",
+      "answer": "It treats policy and accepted norms as the test of what is ethical, which the framework rejects. It also skips the lenses: whose rights are affected, whether the burden falls fairly, the harms and benefits, the common good, what a good teacher would do, and what the rule does to relationships.",
+      "points": [
+        "Policy and popularity do not settle what is ethical",
+        "Each option should be run through the six lenses",
+        "The facts about who is affected come first"
+      ]
+    },
+    {
+      "id": "markkula-ethical-framework--2",
+      "concept": "markkula-ethical-framework",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each question to its lens in the Markkula framework.",
+      "pairs": [
+        [
+          "Which option treats people fairly, giving each what they are due?",
+          "Justice"
+        ],
+        [
+          "Which option produces the most good and the least harm?",
+          "Utilitarian"
+        ],
+        [
+          "Which option shows the kind of person I want to be?",
+          "Virtue"
+        ],
+        [
+          "Which option attends to the relationships and feelings of all stakeholders?",
+          "Care ethics"
+        ]
+      ],
+      "why": "Justice is about fairness, the utilitarian lens weighs outcomes, virtue asks about character, and care ethics attends to relationships. Rights and the common good are the other two lenses."
+    },
+    {
+      "id": "markkula-ethical-framework--3",
+      "concept": "markkula-ethical-framework",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The Markkula framework ranks its lenses, so the rights lens overrides the others when they conflict.",
+      "answer": false,
+      "why": "The framework says the lenses may lead to different answers and does not say how to weigh them. It makes the disagreement visible; the person deciding still has to judge and explain."
+    },
+    {
+      "id": "markkula-ethical-framework--4",
+      "concept": "markkula-ethical-framework",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put the five steps of the Markkula framework in order.",
+      "sequence": [
+        "Identify the ethical issues",
+        "Get the facts",
+        "Evaluate alternative actions",
+        "Choose an option and test it",
+        "Implement the decision and reflect on the outcome"
+      ],
+      "why": "Facts come before evaluation, and evaluating options through the lenses comes before choosing. Reflection closes the loop so the next decision is better informed."
+    },
+    {
+      "id": "markkula-ethical-framework--5",
+      "concept": "markkula-ethical-framework",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "contrasts": [
+        "research-ethics"
+      ],
+      "prompt": "A teacher wants to record her own students' class discussions for a study and asks what she must do before collecting any data. Which concept answers her question most directly?",
+      "choices": [
+        "Research ethics and review boards",
+        "The Markkula ethical framework",
+        "Linguistic human rights",
+        "Critical applied linguistics"
+      ],
+      "answer": 0,
+      "why": "Her question is about duties to research participants: informed consent and approval from an Institutional Review Board before data are collected. The Markkula framework is a general way to reason through a dilemma; it does not set the rules for approving research."
+    }
+  ]
+}
