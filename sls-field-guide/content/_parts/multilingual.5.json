@@ -1,0 +1,671 @@
+{
+  "concepts": [
+    {
+      "id": "plurilingual-competence",
+      "strand": "multilingual",
+      "title": "Plurilingual and pluricultural competence",
+      "aka": [
+        "plurilingualism",
+        "plurilingual repertoire"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Plurilingualism, a Council of Europe idea, treats a person's languages and cultures as one uneven but integrated competence, so partial skill in a language counts as real ability.",
+      "explain": [
+        "The Council of Europe uses two words where English usually uses one. Multilingualism describes a place where several languages are present. Plurilingualism describes a person. In a study for the Council, first published in French in 1997 and in English in 2009, Daniel Coste, Danièle Moore and Geneviève Zarate described plurilingual and pluricultural competence as a single, composite competence that a person draws on, made of everything they know across languages and cultures.",
+        "Three things follow. A profile is expected to be uneven: someone may read Spanish well, speak a little Tagalog and understand a grandparent's Ilocano without replying. The repertoire changes over a lifetime as languages are added and others fade. And people use the whole of it at once, for example by leaning on one language to make sense of a text in a related one.",
+        "The idea entered the Common European Framework of Reference (2001), better known for its six levels from A1 to C2. The 2020 Companion Volume added scales for plurilingual and pluricultural competence and for mediation, meaning helping others understand across languages or texts. Plurilingualism shares translanguaging's rejection of the two-monolinguals-in-one-head picture. It differs in origin, since it comes from European language policy, and it keeps named languages as real units."
+      ],
+      "example": "Ask a Honolulu student what languages she has and she may say \"just English.\" Ask what she can do and the list grows: she follows her grandmother's Ilocano at family parties, jokes in Pidgin, reads Japanese menus after two years of high school classes, and is starting Spanish at Mānoa. On a plurilingual view that is one repertoire, uneven and entirely hers, and every part of it counts.",
+      "whyItMatters": "Students often undercount their languages because they think only fluent ones count. The plurilingual view lets an advisor credit partial skills, such as reading a heritage language or understanding relatives, when a student chooses courses, writes a personal statement or describes skills to an employer.",
+      "sayIt": "List what you can actually do in each language, even small things like understanding your grandparents. That whole profile is your plurilingual repertoire, and it is a real skill set.",
+      "misconceptions": [
+        {
+          "myth": "You either speak a language or you don't, so partial knowledge doesn't count.",
+          "reality": "The Council of Europe's framework treats partial competence as normal and valuable. Reading a language you cannot speak, or following relatives' conversation without replying, is part of a person's repertoire."
+        }
+      ],
+      "inClass": "Have students build a language profile: every language and variety they have any ability in, with one line on what they can do in each (\"read menus\", \"argue with my brother\"). Watch for students who leave out a home language or Pidgin because they assume it doesn't count, and ask about it.",
+      "terms": [
+        {
+          "term": "plurilingualism",
+          "def": "In Council of Europe usage, a person's single, integrated competence across all the languages and cultures they know, however uneven."
+        },
+        {
+          "term": "mediation",
+          "def": "In the CEFR Companion Volume, helping others understand across languages or texts, for example by summarizing, explaining or interpreting."
+        }
+      ],
+      "people": [
+        "Daniel Coste"
+      ],
+      "sources": [
+        {
+          "cite": "Coste, D., Moore, D., & Zarate, G. (2009). Plurilingual and pluricultural competence (Rev. ed.; French original 1997). Council of Europe.",
+          "year": 2009,
+          "kind": "report",
+          "url": "https://rm.coe.int/168069d29b"
+        },
+        {
+          "cite": "Council of Europe. (2001). Common European framework of reference for languages: Learning, teaching, assessment. Cambridge University Press.",
+          "year": 2001,
+          "kind": "book"
+        },
+        {
+          "cite": "Council of Europe. (2020). Common European framework of reference for languages: Learning, teaching, assessment. Companion volume. Council of Europe Publishing.",
+          "year": 2020,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "monolingual-bias-multicompetence"
+      ],
+      "related": [
+        "translanguaging",
+        "monolingual-bias-multicompetence",
+        "proficiency-frameworks-actfl-cefr",
+        "multilingualism-in-history"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "multilingualism-in-history",
+      "strand": "multilingual",
+      "title": "Multilingualism as the historical norm",
+      "aka": [
+        "history of multilingualism"
+      ],
+      "tier": "extended",
+      "order": 30,
+      "gist": "For most of recorded history, using several languages was ordinary; the ideal that a country should have one language is only about two centuries old.",
+      "explain": [
+        "The earliest written records are already bilingual. In ancient Mesopotamia, speakers of Akkadian took over the Sumerian writing system and kept Sumerian as a language of learning long after it stopped being spoken, so scribes trained in both. Empires ran on several languages as a matter of course. Nicholas Ostler's language history of the world, Empires of the Word, describes the Persian Empire governing its lands in Aramaic, which was not the rulers' own language.",
+        "The Rosetta Stone, now in the British Museum, records one priestly decree of 196 BCE three times: in hieroglyphs, in the everyday Egyptian script called Demotic, and in Greek, the language of the ruling Ptolemaic dynasty. A collection edited by Arietta Papaconstantinou (2010) traces the many languages of Egypt from the Ptolemies to the Abbasid caliphs, centuries in which Egyptian, Greek and later Arabic were used side by side.",
+        "The one-nation, one-language ideal came with the modern European nation-state. In 1794 the Abbé Henri Grégoire reported to France's revolutionary assembly that at least six million French people did not know French, as many again could barely hold a conversation in it, and no more than three million spoke it purely. His remedy, in the report's own title, was to abolish the local languages, which he called patois, and make French universal."
+      ],
+      "example": "A Honolulu family can move among Hawaiian, Pidgin, English and Ilocano in one afternoon: a grandparent's stories in Ilocano, a Hawaiian chant at a child's school event, Pidgin at the beach, English at work. That mix can look like a modern complication. A scribe in Babylon or a clerk in Ptolemaic Alexandria would have found it entirely normal.",
+      "whyItMatters": "Students and parents often treat one language as normal and multilingualism as a complication. The historical record points the other way, which helps students see their family's languages as ordinary. It also explains why SLS 150 begins with Sumerian scribes and the Rosetta Stone.",
+      "sayIt": "Speaking only one language is the unusual case in human history. Most people who ever lived, from ancient scribes to many families in Honolulu today, have lived with several.",
+      "misconceptions": [
+        {
+          "myth": "Multilingualism is a recent result of migration and globalization.",
+          "reality": "Written history begins with bilingual scribes, and ancient empires ran on several languages. What is recent is the ideal of one language per nation, which took shape in Europe around the time of the French Revolution."
+        }
+      ],
+      "inClass": "Assign a short language autobiography in which students chart the languages of their grandparents, parents and themselves. Most find more languages in the family than they expected, and some find one that was lost within a generation. Treat that discovery gently, since for some families the change came under pressure.",
+      "terms": [
+        {
+          "term": "lingua franca",
+          "def": "A language used between people who do not share a first language, such as Aramaic across the Persian Empire or Greek in the eastern Mediterranean."
+        }
+      ],
+      "people": [
+        "Nicholas Ostler",
+        "Henri Grégoire"
+      ],
+      "sources": [
+        {
+          "cite": "Ostler, N. (2010). Empires of the word: A language history of the world. HarperCollins.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Papaconstantinou, A. (Ed.). (2010). The multilingual experience in Egypt, from the Ptolemies to the Abbasids. Ashgate.",
+          "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Grégoire, H. (1794). Rapport sur la nécessité et les moyens d'anéantir les patois et d'universaliser l'usage de la langue française. Convention nationale.",
+          "year": 1794,
+          "kind": "report",
+          "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/l-abbe-gregoire-4-juin-1794"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "plurilingual-competence",
+        "linguistic-imperialism",
+        "language-intermediaries",
+        "standard-language-ideology"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing",
+      "strand": "multilingual",
+      "title": "Bilingualism, biculturalism and wellbeing",
+      "aka": [
+        "GEAR model",
+        "bicultural adjustment"
+      ],
+      "tier": "extended",
+      "order": 31,
+      "gist": "Living between two languages and cultures was once assumed to leave people torn, but a large meta-analysis links biculturalism to better adjustment, and the GEAR model proposes why.",
+      "explain": [
+        "In 1928 the sociologist Robert Park described the marginal man, a migrant caught between two cultures and at home in neither. The picture lasted for decades. Angela-MinhTu Nguyen and Verónica Benet-Martínez tested it in a 2013 meta-analysis of 83 studies with more than 23,000 participants. People who identified with both their heritage culture and the dominant culture were better adjusted, psychologically and socially, than those oriented to only one, though the strength of the link depended on how studies measured biculturalism.",
+        "Xinjie Chen and Amado Padilla (2019) gathered findings on the benefits of bilingualism and of biculturalism, which had mostly been studied apart, into the GEAR model: psychological Growth, cognitive Exploration, linguistic Awareness and social Reinforcement. They drew the four as gears because each is thought to turn the others. Closer ties with family in a home language, for instance, can support identity and confidence.",
+        "Two cautions apply. Chen and Padilla present GEAR as a hypothesis and a framework for future research; it has not been tested as a whole. Some findings it draws on are disputed, especially the claim that bilingualism sharpens general cognitive control. Benefits are also most likely when the people around a learner value both languages and cultures.",
+        "Social-emotional learning, the teaching of skills such as self-awareness and relationship building, raises the same issue. Diane Staehr Fenner and Mindi Teich (2024) wrote a guide to it for multilingual learners. When such skills are taught and judged only in English, a student who cannot yet name frustration in English can be misread as lacking the skill itself."
+      ],
+      "example": "A first-year student who grew up speaking Vietnamese at home and English at school tells an advisor she feels \"not Vietnamese enough and not American enough.\" The marginal-man picture would treat that as a deficit. The bicultural research suggests asking what she can do because she moves between both: interpret for her parents, read a situation from two angles, keep ties across generations. Those are strengths she can name and build on.",
+      "whyItMatters": "Advisors meet students who feel caught between languages and cultures. The research gives a sourced, hopeful frame without promising anything: identifying with both cultures goes with better adjustment on average, and support from the people around a student is part of what makes the difference.",
+      "sayIt": "Growing up between two languages and cultures doesn't mean you belong nowhere. On average, people who keep both are doing better, and what you can do because of both is a real strength.",
+      "misconceptions": [
+        {
+          "myth": "Growing up between two cultures leaves a person torn, belonging fully to neither.",
+          "reality": "That was the marginal man idea of 1920s sociology. A 2013 meta-analysis of 83 studies found that people involved in both of their cultures were better adjusted than those oriented to only one."
+        }
+      ],
+      "inClass": "Ask a bilingual student what they can do because they move between two languages, such as interpreting for family or explaining one group's habits to another, and name those as skills. If a student seems withdrawn, let them think or write first in whichever language they prefer before judging how engaged they are.",
+      "terms": [
+        {
+          "term": "biculturalism",
+          "def": "Identifying with, and being able to take part in, two cultures, such as a heritage culture and the dominant culture of the place one lives."
+        },
+        {
+          "term": "GEAR model",
+          "def": "Chen and Padilla's proposal that the benefits of bilingualism and biculturalism fall into psychological Growth, cognitive Exploration, linguistic Awareness and social Reinforcement, each supporting the others."
+        }
+      ],
+      "people": [
+        "Robert E. Park",
+        "Verónica Benet-Martínez",
+        "Amado Padilla"
+      ],
+      "sources": [
+        {
+          "cite": "Park, R. E. (1928). Human migration and the marginal man. American Journal of Sociology, 33(6), 881–893.",
+          "year": 1928,
+          "kind": "article",
+          "url": "https://doi.org/10.1086/214592"
+        },
+        {
+          "cite": "Nguyen, A.-M. D., & Benet-Martínez, V. (2013). Biculturalism and adjustment: A meta-analysis. Journal of Cross-Cultural Psychology, 44(1), 122–159.",
+          "year": 2013,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0022022111435097"
+        },
+        {
+          "cite": "Chen, X., & Padilla, A. M. (2019). Role of bilingualism and biculturalism as assets in positive psychology: Conceptual dynamic GEAR model. Frontiers in Psychology, 10, 2122.",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.3389/fpsyg.2019.02122"
+        },
+        {
+          "cite": "Fenner, D. S., & Teich, M. (2024). Social emotional learning for multilingual learners: Essential actions for success. Corwin.",
+          "year": 2024,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "defining-bilingualism"
+      ],
+      "related": [
+        "bilingual-advantage-debate",
+        "wellbeing-across-cultures",
+        "identity-investment",
+        "additive-subtractive-bilingualism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "multilingualism-and-creativity",
+      "strand": "multilingual",
+      "title": "Multilingualism and creativity",
+      "tier": "extended",
+      "order": 32,
+      "gist": "Knowing several languages, and living among several cultures, is often linked to higher scores on creativity measures, but the link is correlational and concerns creative potential more than achievement.",
+      "explain": [
+        "Researchers have compared bilinguals and monolinguals on creativity tests for decades, most often on divergent thinking tasks such as listing unusual uses for a brick. Anatoliy Kharkhurin's Multilingualism and Creativity (2012), read closely in the creativity offering of SLS 250, reviews this work and adds his own studies. His conclusion concerns creative potential: multilingual and multicultural experience may strengthen some abilities that creativity draws on.",
+        "Guillaume Fürst and François Grin (2021) surveyed 596 people and gave creativity tasks to 174 of them. Both multilingualism and multicultural experience were related to several kinds of creativity, and their effects were complementary. The most robust predictors were multilingualism itself and deep immersion in other countries, such as living abroad, more than travel.",
+        "Culture and language are hard to pull apart. Angela Leung and colleagues (2008) reported experiments in which exposure to other cultures itself raised creative performance. Since most multilinguals have also lived among several cultures, part of any bilingual creativity advantage may be a culture effect. The direction is also unclear, because curious, open people may be the ones who learn languages and move abroad. These are mostly correlations on short lab tasks."
+      ],
+      "example": "Two first-year students take an unusual-uses test. One grew up speaking Tagalog and English and spent a year in Japan; she lists 14 uses for a paperclip, several of them rare. Her monolingual roommate lists 9. It is tempting to credit her languages. Her year abroad, her curiosity and her love of word games may matter as much, and the test measures idea generation, which is one part of creativity.",
+      "whyItMatters": "Students in the creativity offering of SLS 250 meet claims that bilinguals are more creative, in readings and in popular articles. Advisors can help them read those claims accurately: an association with creative potential, tangled with cultural experience, and a good reason to value languages without promising that a language will make anyone creative.",
+      "sayIt": "Knowing more than one language is linked to doing better on some creativity tests, especially if you've really lived in another culture. It's a promising link, and nobody yet knows how much is cause and how much is who chooses to learn languages.",
+      "misconceptions": [
+        {
+          "myth": "Learning a second language makes a person creative.",
+          "reality": "Studies such as Fürst and Grin's report associations, and the causes could run either way. Kharkhurin's conclusion concerns creative potential: multilingual and multicultural experience may strengthen some abilities creativity draws on. It does not produce creative achievement by itself."
+        }
+      ],
+      "inClass": "Try tasks that put more than one language to work: a bilingual poem, wordplay that only works across two languages, or renaming an everyday object with roots from each language a student knows. Afterward, ask what the second language let them do that one language alone would not have.",
+      "terms": [
+        {
+          "term": "creative potential",
+          "def": "Abilities that make creative work possible, such as generating many and unusual ideas, as distinct from creative achievement, the work a person actually produces."
+        }
+      ],
+      "people": [
+        "Anatoliy Kharkhurin",
+        "François Grin"
+      ],
+      "sources": [
+        {
+          "cite": "Kharkhurin, A. V. (2012). Multilingualism and creativity. Multilingual Matters.",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://doi.org/10.21832/9781847697967"
+        },
+        {
+          "cite": "Fürst, G., & Grin, F. (2021). Multicultural experience and multilingualism as predictors of creativity. International Journal of Bilingualism, 25(5), 1486–1494.",
+          "year": 2021,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/13670069211019468"
+        },
+        {
+          "cite": "Leung, A. K., Maddux, W. W., Galinsky, A. D., & Chiu, C. (2008). Multicultural experience enhances creativity: The when and how. American Psychologist, 63(3), 169–181.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0003-066X.63.3.169"
+        }
+      ],
+      "prereqs": [
+        "defining-measuring-creativity"
+      ],
+      "related": [
+        "defining-measuring-creativity",
+        "foreign-language-effect",
+        "bilingual-advantage-debate",
+        "plurilingual-competence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "foreign-language-effect",
+      "strand": "multilingual",
+      "title": "The foreign language effect",
+      "tier": "extended",
+      "order": 33,
+      "gist": "People often decide differently when a problem is posed in a foreign language: wording sways them less, and in moral dilemmas they more often choose the outcome-maximizing option.",
+      "explain": [
+        "Boaz Keysar, Sayuri Hayakawa and Sun Gyu An named the effect in 2012. They used a classic problem from Amos Tversky and Daniel Kahneman: a disease threatens 600 people, and participants choose between a sure option and a risky one, described either as lives saved or as lives lost. In a native language, choices flipped with the wording, a framing effect. In a foreign language learned in school, the framing effect disappeared, and people were also less averse to losses.",
+        "Albert Costa and colleagues (2014) extended this to moral dilemmas such as the footbridge problem, in which pushing one person off a bridge would stop a trolley from killing five. People using a foreign language made substantially more utilitarian choices. Both teams propose a similar explanation: a foreign language carries more emotional and psychological distance than one learned in childhood, so intuitive feelings have less pull.",
+        "A 2021 meta-analysis by Riccardo Circi and colleagues, pooling 47 experiments from 17 studies, confirmed effects on moral dilemmas and on risk taking. The boundaries are still argued. Circi's team found that proficiency did not moderate the moral effect, while a 2022 meta-analysis by Michelle Stankovic and colleagues found less of it among bilinguals with higher self-reported reading proficiency. The proposed mechanism is reduced emotional pull, which is different from added reasoning power."
+      ],
+      "example": "A graduate student from Japan, living in Honolulu, notices that she can argue with her landlord about money more calmly in English than she could in Japanese, and that apologizing in English feels lighter. Her experience fits the emotional-distance explanation. It does not mean her English decisions are better. In a personal or moral choice, the quieter feelings of a second language may leave out something that matters.",
+      "whyItMatters": "Multilingual students often say their languages feel different for swearing, apologizing or saying \"I love you.\" The foreign language effect gives that observation a research base. It also matters for anyone who interprets, negotiates or counsels across languages, because the language a choice is posed in can change the choice.",
+      "sayIt": "When people think through a hard choice in a second language, they often react less emotionally and choose differently. The second language seems to put a little distance between them and the feeling.",
+      "misconceptions": [
+        {
+          "myth": "Thinking in a foreign language makes people smarter or more logical.",
+          "reality": "The effect is explained by reduced emotional pull in a language learned later. Researchers describe a change in how much feeling a choice carries, which is a different thing from added reasoning power."
+        }
+      ],
+      "inClass": "With advanced learners, ask where their languages feel different: swearing, apologizing, saying \"I love you\", talking about money. Their answers open a discussion of emotion and language, and of why a serious decision may deserve a second look in the other language.",
+      "terms": [
+        {
+          "term": "framing effect",
+          "def": "Choosing differently between options that are the same in substance because they are described differently, for example as lives saved or as lives lost."
+        },
+        {
+          "term": "utilitarian choice",
+          "def": "In a moral dilemma, the option that produces the best overall outcome, such as saving five lives at the cost of one."
+        }
+      ],
+      "people": [
+        "Boaz Keysar",
+        "Albert Costa"
+      ],
+      "sources": [
+        {
+          "cite": "Keysar, B., Hayakawa, S. L., & An, S. G. (2012). The foreign-language effect: Thinking in a foreign tongue reduces decision biases. Psychological Science, 23(6), 661–668.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0956797611432178"
+        },
+        {
+          "cite": "Costa, A., Foucart, A., Hayakawa, S., Aparici, M., Apesteguia, J., Heafner, J., & Keysar, B. (2014). Your morals depend on language. PLoS ONE, 9(4), e94842.",
+          "year": 2014,
+          "kind": "article",
+          "url": "https://doi.org/10.1371/journal.pone.0094842"
+        },
+        {
+          "cite": "Circi, R., Gatti, D., Russo, V., & Vecchi, T. (2021). The foreign language effect on decision-making: A meta-analysis. Psychonomic Bulletin & Review, 28(4), 1131–1141.",
+          "year": 2021,
+          "kind": "article",
+          "url": "https://doi.org/10.3758/s13423-020-01871-z"
+        },
+        {
+          "cite": "Stankovic, M., Biedermann, B., & Hamamura, T. (2022). Not all bilinguals are the same: A meta-analysis of the moral foreign language effect. Brain and Language, 227, 105082.",
+          "year": 2022,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.bandl.2022.105082"
+        }
+      ],
+      "prereqs": [
+        "bilingual-language-processing"
+      ],
+      "related": [
+        "bilingual-language-processing",
+        "multilingualism-and-creativity",
+        "bilingual-advantage-debate"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "plurilingual-competence--1",
+      "concept": "plurilingual-competence",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says she doesn't really speak Korean because she can only understand her parents and read a little. How would the plurilingual view describe her Korean?",
+      "answer": "As a real, partial part of her single plurilingual repertoire. Uneven profiles are expected, understanding and reading count as competence, and her Korean is something she draws on alongside her other languages.",
+      "points": [
+        "Partial and receptive skills count as competence",
+        "Uneven profiles are expected",
+        "Her languages form one integrated repertoire"
+      ]
+    },
+    {
+      "id": "plurilingual-competence--2",
+      "concept": "plurilingual-competence",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A ministry adds scales for plurilingual competence and mediation to its curriculum, while still teaching English, German and Polish as separate subjects with their own levels. Which idea is it drawing on most directly?",
+      "choices": [
+        "Plurilingual competence, from Council of Europe policy",
+        "Translanguaging, which questions named languages as units",
+        "Multicompetence, Cook's research claim about one mind",
+        "Diglossia, a split between a High and a Low variety"
+      ],
+      "answer": 0,
+      "contrasts": [
+        "translanguaging",
+        "monolingual-bias-multicompetence"
+      ],
+      "why": "Scales for plurilingual competence and mediation come from the CEFR Companion Volume, and keeping named languages as separate subjects fits plurilingualism's policy roots. Translanguaging questions those boundaries, multicompetence is a research claim about how one mind holds two languages, and diglossia describes a community's two varieties."
+    },
+    {
+      "id": "plurilingual-competence--3",
+      "concept": "plurilingual-competence",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Council of Europe usage, multilingualism describes a society where several languages are present, while plurilingualism describes an individual's repertoire.",
+      "answer": true,
+      "why": "That is the distinction the Council draws. The myth it corrects is that the two words mean the same thing; plurilingualism puts the person and their uneven repertoire at the center."
+    },
+    {
+      "id": "plurilingual-competence--4",
+      "concept": "plurilingual-competence",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "The 2020 CEFR Companion Volume added scales for ___, meaning helping others understand across languages or texts.",
+      "answers": [
+        "mediation"
+      ],
+      "why": "Mediation covers summarizing, explaining and interpreting for others. Its scales sit beside the new scales for plurilingual and pluricultural competence."
+    },
+    {
+      "id": "plurilingual-competence--5",
+      "concept": "plurilingual-competence",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Plurilingualism and translanguaging both reject named languages as real units.",
+      "answer": false,
+      "why": "Both reject the two-monolinguals-in-one-head picture, but plurilingualism, coming from European language policy, still treats named languages as real units. The translanguaging theory of García and Li Wei is the one that questions them."
+    },
+    {
+      "id": "multilingualism-in-history--1",
+      "concept": "multilingualism-in-history",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A parent worries that raising a child with three languages is unnatural. How could history help you answer?",
+      "answer": "Multilingualism has been ordinary since the first written records: scribes trained in Sumerian and Akkadian, and empires ran on Aramaic or Greek alongside local languages. The one-language ideal is recent, tied to European nation-states from about the French Revolution. A three-language home is closer to the human norm than a one-language home.",
+      "points": [
+        "The earliest written records are bilingual",
+        "Empires ran on several languages",
+        "The one-nation, one-language ideal is about two centuries old"
+      ]
+    },
+    {
+      "id": "multilingualism-in-history--2",
+      "concept": "multilingualism-in-history",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What does the Rosetta Stone show about language in Ptolemaic Egypt?",
+      "choices": [
+        "Greek had replaced Egyptian in all official and religious use",
+        "Hieroglyphs had become the everyday script of ordinary people",
+        "Egyptian priests wrote only in Greek to please their new rulers",
+        "One decree was published in two Egyptian scripts and in Greek"
+      ],
+      "answer": 3,
+      "why": "The same decree appears in hieroglyphs, Demotic (the everyday Egyptian script) and Greek, the rulers' language. Egyptian was still in use, and hieroglyphs were the formal, priestly script, not the everyday one."
+    },
+    {
+      "id": "multilingualism-in-history--3",
+      "concept": "multilingualism-in-history",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The ideal that each nation should have one language is about as old as writing.",
+      "answer": false,
+      "why": "Writing began in bilingual settings, and ancient empires were openly multilingual. The one-nation, one-language ideal took shape with the European nation-state, around the French Revolution."
+    },
+    {
+      "id": "multilingualism-in-history--4",
+      "concept": "multilingualism-in-history",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Grégoire's 1794 report estimated that no more than about three million people in France spoke French purely.",
+      "answer": true,
+      "why": "He also estimated that at least six million did not know French at all. The myth this corrects is that France was already French-speaking and that its other languages were marginal leftovers."
+    },
+    {
+      "id": "multilingualism-in-history--5",
+      "concept": "multilingualism-in-history",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each language to its historical role.",
+      "pairs": [
+        [
+          "Sumerian",
+          "Kept as a language of learning by Akkadian-speaking scribes"
+        ],
+        [
+          "Aramaic",
+          "Used to govern the Persian Empire"
+        ],
+        [
+          "Greek",
+          "The rulers' language on the Rosetta Stone"
+        ],
+        [
+          "French",
+          "The language Grégoire wanted spoken everywhere in France"
+        ]
+      ],
+      "why": "Each case shows a language doing a job across a multilingual society: learning, government, rule, and finally the modern push for one national language."
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing--1",
+      "concept": "bilingual-bicultural-wellbeing",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A student says growing up bilingual has left her stuck between two worlds. What does the research on biculturalism suggest you could tell her, and what caution would you add?",
+      "answer": "Nguyen and Benet-Martínez's meta-analysis of 83 studies found that people who identify with both cultures are, on average, better adjusted than those oriented to one, which contradicts the old marginal man picture. The caution is that it is an average, and benefits are likeliest when the people around her value both languages and cultures.",
+      "points": [
+        "Identifying with both cultures goes with better adjustment on average",
+        "The marginal man picture has not held up",
+        "Benefits depend on support around the person"
+      ]
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing--2",
+      "concept": "bilingual-bicultural-wellbeing",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "An advisor reads that bilingualism and biculturalism are psychological assets and wants to tell a parent this has been proven. Based on how Chen and Padilla describe their GEAR model, what is the most accurate thing to say?",
+      "choices": [
+        "It is a validated test that measures a child's bilingual advantage",
+        "It proves that bilingualism sharpens a child's general mental control",
+        "It describes four fixed stages every bicultural child passes through",
+        "It is a proposed framework that has not yet been tested as a whole"
+      ],
+      "answer": 3,
+      "why": "Chen and Padilla present GEAR as a hypothesis and a framework for future research. It is not a test or a stage model, and the cognitive-control claim it draws on is one of the disputed findings."
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing--3",
+      "concept": "bilingual-bicultural-wellbeing",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Later meta-analytic research has supported Robert Park's picture of the marginal man, torn between two cultures.",
+      "answer": false,
+      "why": "Nguyen and Benet-Martínez's 2013 meta-analysis found the reverse: identifying with both cultures went with better adjustment than identifying with only one."
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing--4",
+      "concept": "bilingual-bicultural-wellbeing",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Nguyen and Benet-Martínez's meta-analysis, identifying with both cultures was linked to better adjustment than identifying with only one.",
+      "answer": true,
+      "why": "The link held for both psychological and sociocultural adjustment. The myth it corrects is that keeping a heritage culture holds people back from fitting into the dominant one."
+    },
+    {
+      "id": "bilingual-bicultural-wellbeing--5",
+      "concept": "bilingual-bicultural-wellbeing",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "In the GEAR model, the A stands for linguistic ___.",
+      "answers": [
+        "Awareness",
+        "awareness"
+      ],
+      "why": "GEAR stands for psychological Growth, cognitive Exploration, linguistic Awareness and social Reinforcement. Linguistic awareness covers sensitivity to how language works and to what listeners need."
+    },
+    {
+      "id": "multilingualism-and-creativity--1",
+      "concept": "multilingualism-and-creativity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A blog post says science proves bilinguals are more creative. What three questions would you ask before believing it?",
+      "answer": "Which measure was used, since it is usually a divergent thinking task that captures creative potential rather than achievement. Whether cultural experience, such as living abroad, was separated from language. And whether the design can show cause, since open, curious people may be the ones who learn languages.",
+      "points": [
+        "What the creativity measure actually captured",
+        "Whether culture was separated from language",
+        "Whether the design can show cause or only association"
+      ]
+    },
+    {
+      "id": "multilingualism-and-creativity--2",
+      "concept": "multilingualism-and-creativity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A study finds that students who spent a year abroad score higher on an unusual-uses test than students who did not, and concludes that learning the local language made them more creative. What is the strongest objection?",
+      "choices": [
+        "Living in another culture may explain the gain as well as the language",
+        "Unusual-uses tests cannot be scored reliably, so the scores mean nothing",
+        "Learning a language lowers creativity, so the gain must come from elsewhere",
+        "Students abroad take fewer classes, so they have more time to practice"
+      ],
+      "answer": 0,
+      "why": "Fürst and Grin and Leung's team both find that cultural experience relates to creativity on its own, so a year abroad confounds language with culture. The tests can be scored reliably, and nothing suggests language learning lowers creativity."
+    },
+    {
+      "id": "multilingualism-and-creativity--3",
+      "concept": "multilingualism-and-creativity",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Fürst and Grin found that multilingualism and multicultural experience each related to creativity, with complementary effects.",
+      "answer": true,
+      "why": "Their most robust predictors were multilingualism itself and deep immersion abroad. The myth it corrects is that a short trip or a little exposure to a language does the same work."
+    },
+    {
+      "id": "multilingualism-and-creativity--4",
+      "concept": "multilingualism-and-creativity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Most evidence linking multilingualism to creativity comes from studying the lives of famous multilingual artists and scientists.",
+      "answer": false,
+      "why": "Most of it comes from surveys and short laboratory tasks, especially divergent thinking tests. That is why the findings concern creative potential more than creative achievement."
+    },
+    {
+      "id": "multilingualism-and-creativity--5",
+      "concept": "multilingualism-and-creativity",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Kharkhurin's conclusion is about creative ___: abilities that make creative work possible, as distinct from what a person actually produces.",
+      "answers": [
+        "potential"
+      ],
+      "why": "Creative potential is what divergent thinking tasks measure. Creative achievement, the work a person produces over time, is a different and harder thing to study."
+    },
+    {
+      "id": "foreign-language-effect--1",
+      "concept": "foreign-language-effect",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Explain why a framing effect might shrink when the same problem is posed in a person's second language.",
+      "answer": "Keysar's and Costa's teams propose that a foreign language carries more emotional and psychological distance than a first language. The emotional pull of hearing lives lost rather than lives saved is weaker, so people respond more to the substance of the options.",
+      "points": [
+        "A foreign language feels more distant",
+        "The wording's emotional pull is weaker",
+        "Choices track the substance more than the framing"
+      ]
+    },
+    {
+      "id": "foreign-language-effect--2",
+      "concept": "foreign-language-effect",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "Two groups of Spanish-English bilinguals read the footbridge dilemma, one in Spanish, their first language, and one in English, learned at school. Which result fits the foreign language effect?",
+      "choices": [
+        "The Spanish group agrees to push the man more often",
+        "Both groups answer alike once they understand the story",
+        "The English group declines to answer because of the language",
+        "The English group agrees to push the man more often"
+      ],
+      "answer": 3,
+      "why": "Costa and colleagues found more utilitarian choices, such as pushing one man to save five, in a foreign language. The effect is a difference between the languages, so answering alike would mean no effect."
+    },
+    {
+      "id": "foreign-language-effect--3",
+      "concept": "foreign-language-effect",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Keysar and colleagues' studies, the framing effect disappeared when the choice was presented in a foreign language.",
+      "answer": true,
+      "why": "People who flipped their choice with the wording in their native language did not do so in a foreign language. The myth it corrects is that using a weaker language makes decisions more erratic."
+    },
+    {
+      "id": "foreign-language-effect--4",
+      "concept": "foreign-language-effect",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Meta-analyses agree that the foreign language effect disappears in highly proficient bilinguals.",
+      "answer": false,
+      "why": "They disagree. Circi and colleagues found that proficiency did not moderate the moral effect, while Stankovic and colleagues found less of it among bilinguals with higher self-reported reading proficiency."
+    },
+    {
+      "id": "foreign-language-effect--5",
+      "concept": "foreign-language-effect",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each task to what researchers found when it was posed in a foreign language.",
+      "pairs": [
+        [
+          "Disease problem framed as lives saved or lost",
+          "Choices no longer flipped with the wording"
+        ],
+        [
+          "Footbridge dilemma",
+          "More people chose to sacrifice one to save five"
+        ],
+        [
+          "Bets with a positive expected value",
+          "Accepted more often, showing less loss aversion"
+        ]
+      ],
+      "why": "All three findings come from the same pattern: in a foreign language, intuitive emotional reactions to wording, harm and loss have less pull on the choice."
+    }
+  ]
+}

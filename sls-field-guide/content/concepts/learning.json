@@ -880,7 +880,8 @@
         "interaction-hypothesis",
         "noticing-hypothesis",
         "immersion-education",
-        "task-based-language-teaching"
+        "task-based-language-teaching",
+        "languaging"
       ],
       "confidence": "high"
     },
@@ -1588,7 +1589,8 @@
         "zpd-scaffolding",
         "dynamic-assessment",
         "language-socialization",
-        "l1-use-in-the-classroom"
+        "l1-use-in-the-classroom",
+        "languaging"
       ],
       "confidence": "high"
     },
@@ -2139,6 +2141,85 @@
         "sociocultural-theory"
       ],
       "manoa": "Lourdes Ortega, one of the fifteen authors, earned her PhD in Second Language Studies at the University of Hawaiʻi at Mānoa.",
+      "confidence": "high"
+    },
+    {
+      "id": "languaging",
+      "strand": "learning",
+      "title": "Languaging",
+      "aka": [
+        "collaborative dialogue",
+        "enlanguaged cognition"
+      ],
+      "tier": "extended",
+      "order": 28,
+      "gist": "Languaging treats language as something people do together, in words, voice and gesture, and holds that talking or writing a problem through is itself a way of thinking.",
+      "explain": [
+        "Merrill Swain brought the term into second language research. She defines languaging as the process of making meaning and shaping knowledge and experience through language, and she chose the verb on purpose. Output suggests a product delivered from a finished store of knowledge. Languaging names an activity in which the thinking is still going on. The idea grew out of her work on output and her turn to Vygotsky's sociocultural theory.",
+        "Swain and colleagues tested it in 2009 with university students of French who were learning the grammatical concept of voice. Students read explanations and were asked to talk them through aloud. Those who languaged the most, by paraphrasing, drawing inferences and checking their own understanding, showed the deepest grasp of the concept afterward.",
+        "Stephen Cowley uses the word more widely, for whole-body activity that people carry out together, including voice, gesture, timing and feeling; he and colleagues call the result enlanguaged cognition. Gesture research supports the bodily side. Susan Goldin-Meadow and colleagues (2009) had children gesture during a math lesson. Children told to make correct gestures learned more than those making partly correct gestures or none, and they added to their speech ideas that first appeared only in their hands.",
+        "Translanguaging, Ofelia García's term, builds on the same word. Both ideas treat language as something people do. Languaging asks how doing it shapes thought; translanguaging asks how bilinguals use their whole repertoire."
+      ],
+      "example": "Two learners of Japanese puzzle over when to use the particle wa and when to use ga. One explains her rule aloud, stops, says \"wait, that doesn't work for this sentence\", and revises it with her partner's help. Neither knew the better rule when they started. On Swain's account, that revision, done in talk, is where the learning happened.",
+      "whyItMatters": "It gives a reason to value classroom talk about language, peer explanation and study groups, which can look like wasted time. For advisors it explains why SLS courses ask students to discuss, journal and present: putting an idea into words, aloud or on paper, is part of learning it.",
+      "sayIt": "Explaining something out loud doesn't just show what you know. It's often how you figure it out, which is why talking a problem through with a classmate is real studying.",
+      "misconceptions": [
+        {
+          "myth": "Thinking comes first, and language then puts the finished thought into words.",
+          "reality": "Swain's point is that talking or writing a problem through changes the understanding. Learners who explain a concept aloud often reach an understanding they did not have when they started speaking."
+        }
+      ],
+      "inClass": "Before explaining a rule or a hard passage, ask learners to explain it to a partner in their own words, in any language they share. Listen for the moment someone says \"oh, wait\" and revises; that revision is the learning. Let them use their hands, sketches and objects too, since gesture is part of the thinking.",
+      "terms": [
+        {
+          "term": "languaging",
+          "def": "Swain's term for using language to make meaning and shape knowledge and experience, especially talking or writing a problem through."
+        },
+        {
+          "term": "collaborative dialogue",
+          "def": "Talk in which learners solve a language problem together, building knowledge as they speak."
+        }
+      ],
+      "people": [
+        "Merrill Swain",
+        "Stephen Cowley",
+        "Susan Goldin-Meadow"
+      ],
+      "sources": [
+        {
+          "cite": "Swain, M. (2006). Languaging, agency and collaboration in advanced second language proficiency. In H. Byrnes (Ed.), Advanced language learning: The contribution of Halliday and Vygotsky. Continuum.",
+          "year": 2006,
+          "kind": "chapter",
+          "url": "https://doi.org/10.5040/9781474212113.ch-004"
+        },
+        {
+          "cite": "Swain, M., Lapkin, S., Knouzi, I., Suzuki, W., & Brooks, L. (2009). Languaging: University students learn the grammatical concept of voice in French. Modern Language Journal, 93(1), 5–29.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1540-4781.2009.00825.x"
+        },
+        {
+          "cite": "Cowley, S. J. (2024). Ecolinguistics in practice. In Li Wei, Zhu Hua, & J. Simpson (Eds.), The Routledge handbook of applied linguistics (pp. 374–385). Routledge.",
+          "year": 2024,
+          "kind": "chapter",
+          "url": "https://doi.org/10.4324/9781003082637-32"
+        },
+        {
+          "cite": "Goldin-Meadow, S., Cook, S. W., & Mitchell, Z. A. (2009). Gesturing gives children new ideas about math. Psychological Science, 20(3), 267–272.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1467-9280.2009.02297.x"
+        }
+      ],
+      "prereqs": [
+        "output-hypothesis"
+      ],
+      "related": [
+        "output-hypothesis",
+        "sociocultural-theory",
+        "translanguaging",
+        "wellbeing-across-cultures"
+      ],
       "confidence": "high"
     }
   ],
@@ -3868,6 +3949,64 @@
       "prompt": "The Douglas Fir Group framework treats cognition as part of language learning rather than replacing cognitive approaches with social ones.",
       "answer": true,
       "why": "A common misreading is that the framework is purely social. Its authors came from cognitive and social traditions alike, and it explicitly places cognition within interaction at the micro level."
+    },
+    {
+      "id": "languaging--1",
+      "concept": "languaging",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why did Swain come to prefer the word languaging to output?",
+      "answer": "Output suggests delivering a finished product from a store of knowledge. Languaging names an activity in which thinking is still under way: talking or writing a problem through shapes the understanding itself.",
+      "points": [
+        "Output implies a finished product",
+        "Languaging is an activity still in progress",
+        "Putting a problem into words changes the understanding"
+      ]
+    },
+    {
+      "id": "languaging--2",
+      "concept": "languaging",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "In a study group, learners explain a grammar rule to each other aloud, get stuck, and revise the rule as they talk. Which idea most directly describes what is happening?",
+      "choices": [
+        "Comprehensible input: understanding messages just beyond one's level",
+        "Languaging: using talk to think a language problem through",
+        "Fossilization: a form that stops developing despite exposure",
+        "Interlanguage: a learner system that is separate from both languages"
+      ],
+      "answer": 1,
+      "why": "The learners are building understanding by talking the rule through, which is Swain's languaging. Nobody is receiving input pitched just above their level, and nothing has stopped developing."
+    },
+    {
+      "id": "languaging--3",
+      "concept": "languaging",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "On Swain's view, languaging simply reports thinking that is already finished.",
+      "answer": false,
+      "why": "That is the view she argued against. Languaging is the thinking in progress: putting a problem into words changes the understanding."
+    },
+    {
+      "id": "languaging--4",
+      "concept": "languaging",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "In Goldin-Meadow and colleagues' study, children told to make correct gestures during a math lesson learned more than children told not to gesture.",
+      "answer": true,
+      "why": "They also added to their speech ideas that first appeared only in their gestures. The myth it corrects is that thinking happens only in the head and the body just carries the results."
+    },
+    {
+      "id": "languaging--5",
+      "concept": "languaging",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Swain's term for talk in which learners solve a language problem together is collaborative ___.",
+      "answers": [
+        "dialogue"
+      ],
+      "why": "Collaborative dialogue is languaging done with a partner: knowledge is built in the talk itself."
     }
   ]
 }

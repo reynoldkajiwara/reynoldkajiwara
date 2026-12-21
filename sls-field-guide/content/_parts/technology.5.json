@@ -1,0 +1,134 @@
+{
+  "concepts": [
+    {
+      "id": "generative-ai-creativity",
+      "strand": "technology",
+      "title": "Generative AI and creativity",
+      "aka": [
+        "AI and creativity",
+        "artificial creativity"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Generative AI can help individuals produce work rated more creative, but one study found it narrows a group's variety, and scholars disagree whether its output is creative at all.",
+      "explain": [
+        "Mika Koivisto and Simone Grassini (2023) gave the alternate uses task to 256 people and to three AI chatbots. On average the chatbots scored higher, partly because human answers included weak ideas, but the best human ideas matched or exceeded the chatbots'. The task is a divergent thinking test, so it measures idea generation, one part of creativity.",
+        "Anil Doshi and Oliver Hauser (2024) asked people to write short stories, some with story ideas from a large language model. Stories written with AI ideas were rated more creative, better written and more enjoyable, especially for writers who had scored as less creative. They were also more similar to each other than stories written without AI. The authors describe a social dilemma: each writer gains, and the group produces a narrower range of new work.",
+        "Positions on whether AI output is creative divide over the definition. If creativity is judged by its products, original and effective, much AI output can qualify. Mark Runco (2023) argues from theories of the creative process that AI output is at most artificial creativity, and that a product says little about the process behind it. Questions of intention, credit and the sources of training data remain open."
+      ],
+      "example": "A student writing a bilingual poem asks a chatbot for twenty opening lines, rejects nineteen, and rewrites the last so it plays on a word in both of her languages. The generating was automated; the selecting, judging and revising were hers. Both SLS 250 offerings allow AI for generating ideas and polishing a student's own draft, while requiring the student to be the primary and majority author.",
+      "whyItMatters": "Students in writing and creativity courses meet this question in every assignment, and course AI policies differ. Knowing the evidence helps an advisor discuss it calmly: AI help can raise one person's output while flattening variety across a group, and whether it supports learning depends on which part of the work a student hands over.",
+      "sayIt": "AI can give you more ideas, and studies find it can make a draft read as more creative. It also tends to make everyone's work look alike. Use it for ideas or feedback, and keep the choosing and the voice yours.",
+      "misconceptions": [
+        {
+          "myth": "AI output can't be creative because the model only predicts the next word.",
+          "reality": "The mechanism alone doesn't settle it. Judged by products, much AI output is original and effective. The stronger objections, such as Runco's, concern process, intention and credit."
+        }
+      ],
+      "inClass": "Make the line explicit for each assignment: which part carries the learning, and which help is allowed. For language learners, using AI to comment on text they wrote keeps the productive struggle, while using it to write text they could not have written removes it. Ask students to keep drafts and logs, as the SLS 250 policy suggests.",
+      "terms": [
+        {
+          "term": "homogenization",
+          "def": "In Doshi and Hauser's study, the tendency of AI-assisted work to become more alike across writers, narrowing the variety a group produces."
+        },
+        {
+          "term": "alternate uses task",
+          "def": "A divergent thinking test that asks for as many unusual uses of an everyday object as possible, scored for number and rarity of ideas."
+        }
+      ],
+      "people": [
+        "Mark Runco"
+      ],
+      "sources": [
+        {
+          "cite": "Koivisto, M., & Grassini, S. (2023). Best humans still outperform artificial intelligence in a creative divergent thinking task. Scientific Reports, 13, 13601.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1038/s41598-023-40858-3"
+        },
+        {
+          "cite": "Doshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), eadn5290.",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://doi.org/10.1126/sciadv.adn5290"
+        },
+        {
+          "cite": "Runco, M. A. (2023). AI can only produce artificial creativity. Journal of Creativity, 33(3), 100063.",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.yjoc.2023.100063"
+        }
+      ],
+      "prereqs": [
+        "large-language-models-basics"
+      ],
+      "related": [
+        "generative-ai-language-learning",
+        "defining-measuring-creativity",
+        "ai-detection-academic-integrity",
+        "large-language-models-basics"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "generative-ai-creativity--1",
+      "concept": "generative-ai-creativity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "What did Doshi and Hauser find about writers who used AI story ideas, and why do they call it a social dilemma?",
+      "answer": "With AI ideas, individual stories were rated more creative and better written, especially for less creative writers. Across writers, AI-assisted stories were more similar to each other. Each writer is better off, while the group produces a narrower range of new work.",
+      "points": [
+        "Individual stories were rated more creative",
+        "AI-assisted stories were more alike",
+        "Individual gain, collective loss of variety"
+      ]
+    },
+    {
+      "id": "generative-ai-creativity--2",
+      "concept": "generative-ai-creativity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A headline says AI is now more creative than humans after chatbots beat the average person on an alternate uses task. What is the most accurate response?",
+      "choices": [
+        "The result shows that AI now has intentions of its own when it writes",
+        "Alternate uses tasks measure creative achievement, so the claim stands",
+        "The chatbots lost to the average person, so the headline is simply false",
+        "The best humans matched them, and the task measures idea generation"
+      ],
+      "answer": 3,
+      "why": "Koivisto and Grassini found chatbots beat the average person but not the best, and the task is a divergent thinking test, which captures idea generation rather than achievement. Nothing in the study speaks to intention."
+    },
+    {
+      "id": "generative-ai-creativity--3",
+      "concept": "generative-ai-creativity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "In Doshi and Hauser's study, stories written with AI ideas were more varied than stories written without them.",
+      "answer": false,
+      "why": "They were more similar to each other. That narrowing of collective variety is the study's central warning."
+    },
+    {
+      "id": "generative-ai-creativity--4",
+      "concept": "generative-ai-creativity",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Runco argues that judging AI's products alone cannot settle whether AI is creative, because a product says little about the process behind it.",
+      "answer": true,
+      "why": "He draws on theories of the creative process to call AI output artificial creativity. The myth it corrects is that a good-looking product is enough to settle the question either way."
+    },
+    {
+      "id": "generative-ai-creativity--5",
+      "concept": "generative-ai-creativity",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Koivisto and Grassini compared people and chatbots on the alternate ___ task, the most used divergent thinking test.",
+      "answers": [
+        "uses"
+      ],
+      "why": "The alternate uses task asks for unusual uses of everyday objects. It measures idea generation, which is why a win on it says little about creative work as a whole."
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "concepts": [
+    {
+      "id": "defining-measuring-creativity",
+      "strand": "learner",
+      "title": "Defining and measuring creativity",
+      "aka": [
+        "divergent thinking",
+        "standard definition of creativity"
+      ],
+      "tier": "extended",
+      "order": 27,
+      "gist": "Creativity is usually defined as producing something both original and effective, and it is most often measured with divergent thinking tasks, which capture potential better than achievement.",
+      "explain": [
+        "Mark Runco and Garrett Jaeger (2012) call it the standard definition: creative work is both original and effective. Originality alone is not enough, since a random string of words is original. Effectiveness, meaning that the work fits or serves some purpose, is judged by people in a context, so creativity is partly a social judgment. That raises a further question: what is the creativity for, and whose creativity gets support.",
+        "James Kaufman and Ronald Beghetto (2009) proposed four levels. Mini-c is the new insight a learner reaches personally. Little-c is everyday creativity, such as a clever workaround. Pro-c is professional-level creative work, and Big-C is the eminent kind that changes a field. Most claims about learners, including claims about multilinguals, concern mini-c and little-c.",
+        "J. P. Guilford's 1950 address to the American Psychological Association urged psychologists to study creativity, and divergent thinking tasks grew from his work. The best known asks for unusual uses of an everyday object. Answers are scored for fluency (how many), flexibility (how many kinds), originality (how rare) and sometimes elaboration (how detailed). Since each extra idea is another chance at a rare one, a high originality score can partly reflect fluency.",
+        "These tests can be scored reliably, but they are narrow. Kyung Hee Kim's (2008) meta-analysis of 27 studies found a correlation of about .22 between divergent thinking scores and creative achievement: real, but small. The tests measure generating ideas far better than choosing a good one."
+      ],
+      "example": "Give a class two minutes to list uses for a brick. One student writes 20 ordinary ones: doorstop, paperweight, part of a wall. Another writes 6, including grinding it into red pigment and warming it to heat a cold bed. The first scores higher on fluency; the second may score higher on originality per idea. Neither score tells you who will write a good novel.",
+      "whyItMatters": "Students meet confident claims that some group or practice is more creative. Knowing that the measure is usually a short divergent thinking task lets an advisor read those claims accurately. It also helps students who say \"I'm not creative\": they usually mean Big-C, when everyday creativity is what language learning draws on.",
+      "sayIt": "When a study says someone is more creative, ask what was measured. Usually it's how many unusual ideas people listed in a few minutes. That's a real skill, and it's one small slice of creativity.",
+      "misconceptions": [
+        {
+          "myth": "Creativity is too subjective to measure, so creativity research is worthless.",
+          "reality": "It can be measured reliably in a narrow sense. The fairer criticism is that divergent thinking scores capture idea generation and relate only modestly to real creative achievement."
+        },
+        {
+          "myth": "Creativity is a fixed trait: some people have it and others don't.",
+          "reality": "The Four C model puts learning-based and everyday creativity within almost everyone's reach, and treats professional-level creativity as something built through effortful progress in a domain."
+        }
+      ],
+      "inClass": "Run a two-minute unusual-uses task, then have students score their own lists for fluency, flexibility and originality. Ask what the scores missed: whether any idea was actually good, and who decides. Students who said they aren't creative usually find several original answers on their own list.",
+      "terms": [
+        {
+          "term": "divergent thinking",
+          "def": "Generating many different possible answers to an open question, the ability most creativity tests measure."
+        },
+        {
+          "term": "Four C model",
+          "def": "Kaufman and Beghetto's levels of creativity: mini-c (personal insight while learning), little-c (everyday), Pro-c (professional) and Big-C (eminent)."
+        }
+      ],
+      "people": [
+        "J. P. Guilford",
+        "Mark Runco",
+        "James C. Kaufman"
+      ],
+      "sources": [
+        {
+          "cite": "Runco, M. A., & Jaeger, G. J. (2012). The standard definition of creativity. Creativity Research Journal, 24(1), 92–96.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1080/10400419.2012.650092"
+        },
+        {
+          "cite": "Guilford, J. P. (1950). Creativity. American Psychologist, 5(9), 444–454.",
+          "year": 1950,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/h0063487"
+        },
+        {
+          "cite": "Kaufman, J. C., & Beghetto, R. A. (2009). Beyond big and little: The four c model of creativity. Review of General Psychology, 13(1), 1–12.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/a0013688"
+        },
+        {
+          "cite": "Kim, K. H. (2008). Meta-analyses of the relationship of creative achievement to both IQ and divergent thinking test scores. Journal of Creative Behavior, 42(2), 106–130.",
+          "year": 2008,
+          "kind": "article",
+          "url": "https://doi.org/10.1002/j.2162-6057.2008.tb01290.x"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "multilingualism-and-creativity",
+        "generative-ai-creativity",
+        "construct-definition",
+        "individual-differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wellbeing-across-cultures",
+      "strand": "learner",
+      "title": "Wellbeing across languages and cultures",
+      "aka": [
+        "dimensions of wellbeing",
+        "cross-cultural wellbeing"
+      ],
+      "tier": "extended",
+      "order": 28,
+      "gist": "Wellbeing has several dimensions beyond feeling happy, and what counts as living well, and even what the word happy covers, differs across languages and cultural traditions.",
+      "explain": [
+        "The World Health Organization's 1948 constitution defined health as \"a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.\" Psychologists later built multi-part models. Carol Ryff (1989) proposed six dimensions of psychological wellbeing: self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life and personal growth. Models with several parts exist because one measure misses too much. A person can be wealthy and lonely, or ill and at peace.",
+        "Cross-cultural research asks how universal such lists are. Ryff's model came out of American psychology, and autonomy is one of its parts. Yukiko Uchida and Shinobu Kitayama (2009) asked Americans and Japanese to describe happiness. Americans tied it to personal achievement and described it as wholly positive. Japanese tied it to harmony with others and included downsides, such as the envy one's happiness can cause.",
+        "Language is part of the evidence. A collection edited by Cliff Goddard and Zhengdao Ye (2016) compares words for happiness and pain across languages. English happy is used freely for mild, everyday contentment, while its nearest equivalents in a number of other languages are kept for something rarer and stronger. A survey that translates \"How happy are you?\" may not ask the same question everywhere, and differences between countries can partly reflect the instrument."
+      ],
+      "example": "In the wellbeing offering of SLS 250, students keep journals across dimensions such as material, physical, emotional, cognitive and spiritual wellbeing, and they collect words for happy, healthy and at peace in the languages they know. One student notices that her grandmother's word for being well is used about the family's situation more than about her own feelings. The gap between the words is the lesson.",
+      "whyItMatters": "Students bring their family's idea of doing well, which may center on obligations, harmony or faith more than personal happiness. Knowing that wellbeing is understood differently helps an advisor listen without imposing one ideal, and it explains why SLS 250 approaches wellbeing through language and culture.",
+      "sayIt": "Being well doesn't look the same everywhere. For some people it's feeling happy; for others it's family relationships in good order, or meeting their obligations. It's worth asking what it means for you.",
+      "misconceptions": [
+        {
+          "myth": "Wellbeing means being happy, and happiness means the same thing in every culture.",
+          "reality": "Uchida and Kitayama found that Americans tied happiness to personal achievement and saw it as wholly positive, while Japanese tied it to harmony with others and included its downsides."
+        }
+      ],
+      "inClass": "Have students collect the words for happy, healthy and at peace in every language they know and write what each one covers, then compare in small groups. Watch for students turning one word into a claim about a whole people. The point is that words divide up experience differently.",
+      "terms": [
+        {
+          "term": "subjective wellbeing",
+          "def": "How satisfied people say they are with their lives and how much positive and negative feeling they report, usually measured by survey."
+        },
+        {
+          "term": "psychological wellbeing",
+          "def": "In Ryff's model, functioning well across six dimensions such as autonomy, purpose in life and positive relations with others, beyond feeling good."
+        }
+      ],
+      "people": [
+        "Carol Ryff",
+        "Shinobu Kitayama",
+        "Cliff Goddard",
+        "Mary Kawena Pukui"
+      ],
+      "sources": [
+        {
+          "cite": "World Health Organization. (1948). Constitution of the World Health Organization.",
+          "year": 1948,
+          "kind": "report",
+          "url": "https://www.who.int/about/governance/constitution"
+        },
+        {
+          "cite": "Ryff, C. D. (1989). Happiness is everything, or is it? Explorations on the meaning of psychological well-being. Journal of Personality and Social Psychology, 57(6), 1069–1081.",
+          "year": 1989,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/0022-3514.57.6.1069"
+        },
+        {
+          "cite": "Uchida, Y., & Kitayama, S. (2009). Happiness and unhappiness in east and west: Themes and variations. Emotion, 9(4), 441–456.",
+          "year": 2009,
+          "kind": "article",
+          "url": "https://doi.org/10.1037/a0015634"
+        },
+        {
+          "cite": "Goddard, C., & Ye, Z. (Eds.). (2016). \"Happiness\" and \"pain\" across languages and cultures. John Benjamins.",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/bct.84"
+        },
+        {
+          "cite": "Pukui, M. K., & Elbert, S. H. (1986). Hawaiian dictionary (Rev. and enl. ed.). University of Hawaii Press.",
+          "year": 1986,
+          "kind": "book"
+        }
+      ],
+      "prereqs": [
+        "individual-differences"
+      ],
+      "related": [
+        "bilingual-bicultural-wellbeing",
+        "self-determination-theory-l2",
+        "critical-intercultural-communication",
+        "languaging"
+      ],
+      "hawaii": "Hoʻoponopono shows a relational view of wellbeing. Pukui and Elbert's Hawaiian Dictionary defines it as \"to put to rights\" and as family conferences in which relationships were set right through prayer, discussion, confession, repentance, and mutual restitution and forgiveness.",
+      "confidence": "high"
+    }
+  ],
+  "items": [
+    {
+      "id": "defining-measuring-creativity--1",
+      "concept": "defining-measuring-creativity",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Under the standard definition of creativity, why isn't a random list of made-up words creative?",
+      "answer": "The standard definition requires both originality and effectiveness. A random list is original, but it serves no purpose and no one would judge it fitting or useful, so it fails the effectiveness half.",
+      "points": [
+        "Creativity needs originality and effectiveness",
+        "A random list is original but not effective",
+        "Effectiveness is judged by people in a context"
+      ]
+    },
+    {
+      "id": "defining-measuring-creativity--2",
+      "concept": "defining-measuring-creativity",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A report says a language program raised students' creativity because their scores on a two-minute unusual-uses task went up. What is the most accurate description of what changed?",
+      "choices": [
+        "Their creative achievement in a domain such as writing",
+        "Their Big-C creativity, as judged by a field over time",
+        "Their divergent thinking, an index of creative potential",
+        "Their general intelligence, as shown by a higher IQ score"
+      ],
+      "answer": 2,
+      "why": "An unusual-uses task measures divergent thinking. Kim's meta-analysis shows it relates only modestly to creative achievement, and Big-C is judged over a career, not in two minutes."
+    },
+    {
+      "id": "defining-measuring-creativity--3",
+      "concept": "defining-measuring-creativity",
+      "type": "order",
+      "difficulty": 1,
+      "prompt": "Put Kaufman and Beghetto's four levels of creativity in order, from the most personal to the most eminent.",
+      "sequence": [
+        "Mini-c: a learner's own new insight",
+        "Little-c: everyday creativity",
+        "Pro-c: professional-level creative work",
+        "Big-C: eminent, field-changing creativity"
+      ],
+      "why": "The levels run from insight that is new to the learner, through everyday problem solving and professional work, to the rare creativity that changes a field."
+    },
+    {
+      "id": "defining-measuring-creativity--4",
+      "concept": "defining-measuring-creativity",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Kim's meta-analysis found that divergent thinking scores relate only modestly to real creative achievement.",
+      "answer": true,
+      "why": "The correlation was about .22 across 27 studies. The myth it corrects is that a high score on a creativity test predicts who will produce creative work."
+    },
+    {
+      "id": "defining-measuring-creativity--5",
+      "concept": "defining-measuring-creativity",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Under the standard definition, any idea that no one has had before counts as creative.",
+      "answer": false,
+      "why": "Novelty is only half of the definition. The work must also be effective, fitting or useful for some purpose, as judged by people in a context."
+    },
+    {
+      "id": "wellbeing-across-cultures--1",
+      "concept": "wellbeing-across-cultures",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why might a survey that asks \"How happy are you?\" in many languages produce misleading comparisons between countries?",
+      "answer": "Words for happy cover different ground: English happy includes mild everyday contentment, while some languages' nearest words mean something rarer and stronger (Goddard and Ye). What happiness means also differs, as Uchida and Kitayama found for Americans and Japanese. Differences between countries may partly reflect the instrument.",
+      "points": [
+        "Words for happy cover different ground",
+        "Ideas of happiness differ across cultures",
+        "Score gaps can reflect the instrument"
+      ]
+    },
+    {
+      "id": "wellbeing-across-cultures--2",
+      "concept": "wellbeing-across-cultures",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What did Uchida and Kitayama (2009) find when Americans and Japanese described happiness?",
+      "choices": [
+        "Both groups described it as a wholly positive and personal state",
+        "Japanese linked it to achievement; Americans, to harmony with others",
+        "Neither group could describe it without first mentioning money",
+        "Americans linked it to achievement; Japanese, to harmony and its costs"
+      ],
+      "answer": 3,
+      "why": "Americans tied happiness to personal achievement and saw it as wholly positive. Japanese tied it to harmony with others and named downsides, such as envy. The second choice reverses the two groups."
+    },
+    {
+      "id": "wellbeing-across-cultures--3",
+      "concept": "wellbeing-across-cultures",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The World Health Organization's 1948 constitution defined health as the absence of disease.",
+      "answer": false,
+      "why": "It defined health as complete physical, mental and social well-being, and not merely the absence of disease or infirmity. That broad definition is one root of multi-dimensional models of wellbeing."
+    },
+    {
+      "id": "wellbeing-across-cultures--4",
+      "concept": "wellbeing-across-cultures",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each source to what it contributes to the study of wellbeing.",
+      "pairs": [
+        [
+          "Ryff (1989)",
+          "Six dimensions of psychological wellbeing"
+        ],
+        [
+          "Uchida and Kitayama (2009)",
+          "Americans and Japanese describe happiness differently"
+        ],
+        [
+          "Goddard and Ye (2016)",
+          "Words for happiness and pain compared across languages"
+        ],
+        [
+          "Hoʻoponopono",
+          "Setting family relationships right through discussion and forgiveness"
+        ]
+      ],
+      "why": "Together they show wellbeing as many-sided, culturally shaped, carried in words and, in the Hawaiian practice, located in relationships among people."
+    },
+    {
+      "id": "wellbeing-across-cultures--5",
+      "concept": "wellbeing-across-cultures",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A wellbeing survey designed in the United States finds that students in another country score lower on happiness than U.S. students. Which conclusion does cross-cultural wellbeing research best support?",
+      "choices": [
+        "Students in that country are less well and need an intervention",
+        "Happiness is universal, so the scores can be compared directly",
+        "The gap may partly reflect what happy means in each language",
+        "The survey shows that autonomy matters equally in every culture"
+      ],
+      "answer": 2,
+      "why": "Goddard and Ye show that words for happy differ in strength and scope, and Uchida and Kitayama show that ideas of happiness differ, so the instrument may not measure the same thing everywhere. The other conclusions assume the construct transfers unchanged."
+    }
+  ]
+}

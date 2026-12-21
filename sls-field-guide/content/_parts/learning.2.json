@@ -39,7 +39,7 @@
         { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" }
       ],
       "prereqs": ["monitor-model"],
-      "related": ["interaction-hypothesis", "noticing-hypothesis", "immersion-education", "task-based-language-teaching"],
+      "related": ["interaction-hypothesis", "noticing-hypothesis", "immersion-education", "task-based-language-teaching", "languaging"],
       "confidence": "high"
     },
     {
@@ -250,7 +250,7 @@
         { "cite": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press.", "year": 2021, "kind": "book" }
       ],
       "prereqs": ["interaction-hypothesis"],
-      "related": ["zpd-scaffolding", "dynamic-assessment", "language-socialization", "l1-use-in-the-classroom"],
+      "related": ["zpd-scaffolding", "dynamic-assessment", "language-socialization", "l1-use-in-the-classroom", "languaging"],
       "confidence": "high"
     },
     {

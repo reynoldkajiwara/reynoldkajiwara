@@ -401,7 +401,8 @@
         "usage-based-approaches",
         "corpus-basics",
         "standard-language-ideology",
-        "generative-ai-language-learning"
+        "generative-ai-language-learning",
+        "generative-ai-creativity"
       ],
       "confidence": "high"
     },
@@ -491,7 +492,8 @@
         "intelligent-call",
         "interaction-hypothesis",
         "written-corrective-feedback",
-        "foreign-language-anxiety"
+        "foreign-language-anxiety",
+        "generative-ai-creativity"
       ],
       "confidence": "high"
     },
@@ -569,7 +571,8 @@
         "test-fairness-and-bias",
         "native-speakerism",
         "automated-writing-evaluation",
-        "generative-ai-language-learning"
+        "generative-ai-language-learning",
+        "generative-ai-creativity"
       ],
       "confidence": "high"
     }

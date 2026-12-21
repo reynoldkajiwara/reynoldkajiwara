@@ -4314,6 +4314,202 @@
     "teaching-portfolio",
     "genre-and-register"
    ]
+  },
+  {
+   "id": "plurilingual-competence",
+   "strand": "multilingual",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "Plurilingual and pluricultural competence",
+   "gist": "Plurilingualism, a Council of Europe idea, treats a person's languages and cultures as one uneven but integrated competence, so partial skill in a language counts as real ability.",
+   "people": [
+    "Daniel Coste"
+   ],
+   "prereqs": [
+    "monolingual-bias-multicompetence"
+   ]
+  },
+  {
+   "id": "multilingualism-in-history",
+   "strand": "multilingual",
+   "order": 30,
+   "part": 5,
+   "tier": "extended",
+   "title": "Multilingualism as the historical norm",
+   "gist": "For most of recorded history, using several languages was ordinary; the ideal that a country should have one language is only about two centuries old.",
+   "people": [
+    "Nicholas Ostler",
+    "Henri Grégoire"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "bilingual-bicultural-wellbeing",
+   "strand": "multilingual",
+   "order": 31,
+   "part": 5,
+   "tier": "extended",
+   "title": "Bilingualism, biculturalism and wellbeing",
+   "gist": "Living between two languages and cultures was once assumed to leave people torn, but a large meta-analysis links biculturalism to better adjustment, and the GEAR model proposes why.",
+   "people": [
+    "Robert E. Park",
+    "Verónica Benet-Martínez",
+    "Amado Padilla"
+   ],
+   "prereqs": [
+    "defining-bilingualism"
+   ]
+  },
+  {
+   "id": "multilingualism-and-creativity",
+   "strand": "multilingual",
+   "order": 32,
+   "part": 5,
+   "tier": "extended",
+   "title": "Multilingualism and creativity",
+   "gist": "Knowing several languages, and living among several cultures, is often linked to higher scores on creativity measures, but the link is correlational and concerns creative potential more than achievement.",
+   "people": [
+    "Anatoliy Kharkhurin",
+    "François Grin"
+   ],
+   "prereqs": [
+    "defining-measuring-creativity"
+   ]
+  },
+  {
+   "id": "foreign-language-effect",
+   "strand": "multilingual",
+   "order": 33,
+   "part": 5,
+   "tier": "extended",
+   "title": "The foreign language effect",
+   "gist": "People often decide differently when a problem is posed in a foreign language: wording sways them less, and in moral dilemmas they more often choose the outcome-maximizing option.",
+   "people": [
+    "Boaz Keysar",
+    "Albert Costa"
+   ],
+   "prereqs": [
+    "bilingual-language-processing"
+   ]
+  },
+  {
+   "id": "critical-intercultural-communication",
+   "strand": "society",
+   "order": 28,
+   "part": 5,
+   "tier": "extended",
+   "title": "Intercultural communication and critical interculturality",
+   "gist": "Intercultural communication studies meaning across cultural difference; its critical turn treats cultures as varied, changing and shaped by power, instead of national boxes that predict behavior.",
+   "people": [
+    "Ingrid Piller",
+    "Adrian Holliday",
+    "Geert Hofstede"
+   ],
+   "prereqs": [
+    "language-ideologies"
+   ]
+  },
+  {
+   "id": "language-intermediaries",
+   "strand": "society",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "Language intermediaries and language brokers",
+   "gist": "Contact between peoples has always run through individual interpreters and go-betweens who held real power and bore real risk; children who interpret for immigrant families do similar work today.",
+   "people": [
+    "Frances Karttunen",
+    "Marjorie Faulstich Orellana"
+   ],
+   "prereqs": [
+    "multilingualism-in-history"
+   ]
+  },
+  {
+   "id": "language-barriers-health",
+   "strand": "society",
+   "order": 30,
+   "part": 5,
+   "tier": "extended",
+   "title": "Language barriers and health",
+   "gist": "Limited proficiency in a society's dominant language is associated with poorer health-related quality of life and riskier care, which is one reason language access is treated as a right.",
+   "people": [
+    "Gilbert C. Gee",
+    "Glenn Flores"
+   ],
+   "prereqs": [
+    "linguistic-human-rights"
+   ]
+  },
+  {
+   "id": "defining-measuring-creativity",
+   "strand": "learner",
+   "order": 27,
+   "part": 5,
+   "tier": "extended",
+   "title": "Defining and measuring creativity",
+   "gist": "Creativity is usually defined as producing something both original and effective, and it is most often measured with divergent thinking tasks, which capture potential better than achievement.",
+   "people": [
+    "J. P. Guilford",
+    "Mark Runco",
+    "James C. Kaufman"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "wellbeing-across-cultures",
+   "strand": "learner",
+   "order": 28,
+   "part": 5,
+   "tier": "extended",
+   "title": "Wellbeing across languages and cultures",
+   "gist": "Wellbeing has several dimensions beyond feeling happy, and what counts as living well, and even what the word happy covers, differs across languages and cultural traditions.",
+   "people": [
+    "Carol Ryff",
+    "Shinobu Kitayama",
+    "Cliff Goddard",
+    "Mary Kawena Pukui"
+   ],
+   "prereqs": [
+    "individual-differences"
+   ]
+  },
+  {
+   "id": "languaging",
+   "strand": "learning",
+   "order": 28,
+   "part": 5,
+   "tier": "extended",
+   "title": "Languaging",
+   "gist": "Languaging treats language as something people do together, in words, voice and gesture, and holds that talking or writing a problem through is itself a way of thinking.",
+   "people": [
+    "Merrill Swain",
+    "Stephen Cowley",
+    "Susan Goldin-Meadow"
+   ],
+   "prereqs": [
+    "output-hypothesis"
+   ]
+  },
+  {
+   "id": "generative-ai-creativity",
+   "strand": "technology",
+   "order": 29,
+   "part": 5,
+   "tier": "extended",
+   "title": "Generative AI and creativity",
+   "gist": "Generative AI can help individuals produce work rated more creative, but one study found it narrows a group's variety, and scholars disagree whether its output is creative at all.",
+   "people": [
+    "Mark Runco"
+   ],
+   "prereqs": [
+    "large-language-models-basics"
+   ]
   }
  ],
  "debates": [

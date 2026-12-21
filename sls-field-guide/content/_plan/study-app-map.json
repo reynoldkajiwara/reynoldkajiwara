@@ -478,16 +478,21 @@
   {
     "studyKey": "languaging",
     "studyTerm": "Languaging",
-    "status": "none",
-    "appIds": [],
-    "note": "The distributed, activity view of languaging is not in the app; Swain's sense of the word appears in output-hypothesis."
+    "status": "same",
+    "appIds": [
+      "languaging",
+      "output-hypothesis"
+    ],
+    "note": "New app concept in the learning strand (step 3, batch B); output-hypothesis keeps its one-line mention of Swain's later term."
   },
   {
     "studyKey": "intercultural-communication",
     "studyTerm": "Intercultural Communication & Critical Interculturality",
-    "status": "none",
-    "appIds": [],
-    "note": "No intercultural communication concept in the app."
+    "status": "same",
+    "appIds": [
+      "critical-intercultural-communication"
+    ],
+    "note": "New app concept in the society strand (step 3, batch B): Hofstede, McSweeney, Holliday's small cultures and Piller."
   },
   {
     "studyKey": "identity-investment",
@@ -517,16 +522,20 @@
   {
     "studyKey": "multilingualism-history",
     "studyTerm": "Multilingualism as the Historical Norm",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "multilingualism-in-history"
+    ],
+    "note": "New app concept (step 3, batch B): Ostler, the Rosetta Stone, Papaconstantinou and Grégoire's 1794 report."
   },
   {
     "studyKey": "plurilingualism",
     "studyTerm": "Plurilingual & Pluricultural Competence",
-    "status": "none",
-    "appIds": [],
-    "note": "The Council of Europe notion is not in the app; nearest is monolingual-bias-multicompetence."
+    "status": "same",
+    "appIds": [
+      "plurilingual-competence"
+    ],
+    "note": "New app concept (step 3, batch B): Coste, Moore and Zarate and the CEFR Companion Volume."
   },
   {
     "studyKey": "language-maintenance-shift",
@@ -723,16 +732,20 @@
   {
     "studyKey": "multilingualism-creativity",
     "studyTerm": "Multilingualism & Creativity",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "multilingualism-and-creativity"
+    ],
+    "note": "New app concept (step 3, batch B). Kharkhurin's conclusion is kept as creative potential, as the study app's README corrected it."
   },
   {
     "studyKey": "foreign-language-effect",
     "studyTerm": "The Foreign-Language Effect",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "foreign-language-effect"
+    ],
+    "note": "New app concept (step 3, batch B), with the 2021 and 2022 meta-analyses on its limits."
   },
   {
     "studyKey": "genre-innovation",
@@ -746,23 +759,29 @@
   {
     "studyKey": "enlanguaged-cognition",
     "studyTerm": "Enlanguaged Cognition",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "part",
+    "appIds": [
+      "languaging"
+    ],
+    "note": "Folded into languaging (step 3, batch B): Cowley's wider sense and the gesture evidence. Clark and Chalmers, Hutchins and Steffensen left out."
   },
   {
     "studyKey": "wellbeing-dimensions",
     "studyTerm": "Dimensions of Wellbeing",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "wellbeing-across-cultures"
+    ],
+    "note": "New app concept in the learner strand (step 3, batch B), merged with cross-cultural-wellbeing-philosophies."
   },
   {
     "studyKey": "bilingual-wellbeing-gear",
     "studyTerm": "Bilingualism/Biculturalism as Assets (GEAR)",
-    "status": "none",
-    "appIds": [],
-    "note": "Not in the app."
+    "status": "same",
+    "appIds": [
+      "bilingual-bicultural-wellbeing"
+    ],
+    "note": "New app concept (step 3, batch B): the GEAR model with Nguyen and Benet-Martínez's 2013 meta-analysis."
   },
   {
     "studyKey": "entrepreneurial-learner",
@@ -1328,9 +1347,11 @@
   {
     "studyKey": "language-intermediary",
     "studyTerm": "The Language Intermediary",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "language-intermediaries"
+    ],
+    "note": "New app concept in the society strand (step 3, batch B), joined with child language brokering."
   },
   {
     "studyKey": "language-learning-autobiography",
@@ -1360,16 +1381,20 @@
   {
     "studyKey": "defining-creativity",
     "studyTerm": "Defining Creativity",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "defining-measuring-creativity"
+    ],
+    "note": "Merged with measuring-creativity into defining-measuring-creativity (step 3, batch B): the standard definition and the Four C model."
   },
   {
     "studyKey": "measuring-creativity",
     "studyTerm": "Measuring Creativity",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "defining-measuring-creativity"
+    ],
+    "note": "Merged with defining-creativity into defining-measuring-creativity (step 3, batch B): divergent thinking scores and Kim's 2008 meta-analysis."
   },
   {
     "studyKey": "language-learner-strategies",
@@ -1392,16 +1417,20 @@
   {
     "studyKey": "creativity-social-good",
     "studyTerm": "Creativity as a Social Good",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "defining-measuring-creativity"
+    ],
+    "note": "Folded in (step 3, batch B): one sentence in defining-measuring-creativity explain on what creativity is for and whose creativity gets support. No checked source of its own."
   },
   {
     "studyKey": "ai-and-creativity",
     "studyTerm": "AI & Creativity",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "generative-ai-creativity"
+    ],
+    "note": "New app concept in the technology strand (step 3, batch B), built on Koivisto and Grassini 2023, Doshi and Hauser 2024 and Runco 2023."
   },
   {
     "studyKey": "collaborative-dialogue",
@@ -1416,23 +1445,30 @@
   {
     "studyKey": "limited-english-proficiency-health",
     "studyTerm": "Language Barriers & Health",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "same",
+    "appIds": [
+      "language-barriers-health",
+      "linguistic-human-rights"
+    ],
+    "note": "New app concept in the society strand (step 3, batch B). Hawaiʻi's language access law stays in linguistic-human-rights and is linked, not repeated."
   },
   {
     "studyKey": "social-emotional-learning",
     "studyTerm": "Social-Emotional Learning for Multilingual Learners",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "bilingual-bicultural-wellbeing"
+    ],
+    "note": "Folded into bilingual-bicultural-wellbeing (step 3, batch B): one paragraph naming Fenner and Teich (2024), and the inClass advice."
   },
   {
     "studyKey": "cross-cultural-wellbeing-philosophies",
     "studyTerm": "Cross-Cultural Philosophies of Wellbeing",
-    "status": "none",
-    "appIds": [],
-    "note": ""
+    "status": "part",
+    "appIds": [
+      "wellbeing-across-cultures"
+    ],
+    "note": "Folded into wellbeing-across-cultures (step 3, batch B): Uchida and Kitayama, Goddard and Ye, and hoʻoponopono from Pukui and Elbert's Hawaiian Dictionary. Mencius and gongfu, Ashtanga yoga and Taiji left out (not checked)."
   },
   {
     "studyKey": "community-engaged-project",

@@ -172,7 +172,7 @@
         { "cite": "Lehtonen, M., Soveri, A., Laine, A., Järvenpää, J., de Bruin, A., & Antfolk, J. (2018). Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review. Psychological Bulletin, 144(4), 394–425.", "year": 2018, "kind": "article", "url": "https://doi.org/10.1037/bul0000142" }
       ],
       "prereqs": ["defining-bilingualism"],
-      "related": ["bilingual-language-processing", "replication-open-science", "research-synthesis-meta-analysis", "working-memory-l2"],
+      "related": ["bilingual-language-processing", "replication-open-science", "research-synthesis-meta-analysis", "working-memory-l2", "bilingual-bicultural-wellbeing", "multilingualism-and-creativity", "foreign-language-effect"],
       "confidence": "high"
     },
     {
@@ -214,7 +214,7 @@
         { "cite": "Baker, C., & Wright, W. E. (2021). Foundations of bilingual education and bilingualism (7th ed.). Multilingual Matters.", "year": 2021, "kind": "book", "url": "https://doi.org/10.21832/baker9899" }
       ],
       "prereqs": ["defining-bilingualism"],
-      "related": ["language-maintenance-shift", "language-attrition", "immersion-education", "heritage-language-learners"],
+      "related": ["language-maintenance-shift", "language-attrition", "immersion-education", "heritage-language-learners", "bilingual-bicultural-wellbeing"],
       "hawaii": "An 1896 law made English the only medium of instruction in Hawaiʻi's schools, and Hawaiian did not return as a language of public school instruction until the late 1980s: subtraction on the scale of a whole people. Hawaiian immersion schooling aims at the additive kind, Hawaiian and English both.",
       "confidence": "high"
     },
@@ -258,7 +258,7 @@
         { "cite": "Cummins, J. (2008). BICS and CALP: Empirical and theoretical status of the distinction. In B. Street & N. H. Hornberger (Eds.), Encyclopedia of language and education (2nd ed., Vol. 2). Springer.", "year": 2008, "kind": "chapter", "url": "https://doi.org/10.1007/978-0-387-30424-3_36" }
       ],
       "prereqs": ["defining-bilingualism"],
-      "related": ["english-learner-labels", "english-for-specific-purposes", "genre-and-register", "raciolinguistics"],
+      "related": ["english-learner-labels", "english-for-specific-purposes", "genre-and-register", "raciolinguistics", "language-barriers-health"],
       "confidence": "high"
     },
     {

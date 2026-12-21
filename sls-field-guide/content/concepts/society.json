@@ -399,7 +399,8 @@
         "descriptive-vs-prescriptive-grammar",
         "language-ideologies",
         "accent-bias-linguistic-discrimination",
-        "native-speakerism"
+        "native-speakerism",
+        "multilingualism-in-history"
       ],
       "hawaii": "From 1924 Hawaiʻi ran English Standard schools, open to children who passed an oral English test. A 1948 Legislative Reference Bureau report found the system fostered a type of segregation: children whose families spoke other languages, or English unlike mainland norms, had less chance to pass.",
       "confidence": "high"
@@ -570,7 +571,8 @@
         "language-attitudes-prestige",
         "pronunciation-intelligibility-principle",
         "nnest-movement",
-        "pidgin-in-hawaii-schools"
+        "pidgin-in-hawaii-schools",
+        "language-barriers-health"
       ],
       "hawaii": "Two leading U.S. accent cases began in Honolulu. Manuel Fragante, a Philippine immigrant, was refused a city clerk job after an interview that cited his accent. In Kahakua v. Friday (1989), two National Weather Service employees said their Pidgin accents cost them broadcast jobs. Both lost in federal court.",
       "confidence": "high"
@@ -1317,7 +1319,9 @@
         "linguistic-human-rights",
         "critical-applied-linguistics",
         "l1-use-in-the-classroom",
-        "decolonial-southern-perspectives"
+        "decolonial-southern-perspectives",
+        "multilingualism-in-history",
+        "language-intermediaries"
       ],
       "confidence": "high"
     },
@@ -1413,7 +1417,8 @@
         "monolingual-bias-multicompetence",
         "raciolinguistics",
         "english-as-lingua-franca",
-        "language-teacher-identity"
+        "language-teacher-identity",
+        "critical-intercultural-communication"
       ],
       "hawaii": "Hawaiian revitalization recasts the native-speaker question. Laiana Wong wrote in 1999 that few expert speakers of Hawaiian remained, and that rival views on reviving it each claimed authenticity through a link to traditional forms. The question becomes who speaks with authority, not only who was born into the language.",
       "manoa": "Robert Bley-Vroman, emeritus professor of Second Language Studies at the University of Hawaiʻi at Mānoa, wrote \"The comparative fallacy in interlanguage studies\", an influential argument that learner language should be analyzed as a system in its own right, not only measured against the target language.",
@@ -1722,7 +1727,8 @@
         "orientations-language-planning",
         "linguistic-imperialism",
         "indigenous-language-rights-policy",
-        "additive-subtractive-bilingualism"
+        "additive-subtractive-bilingualism",
+        "language-barriers-health"
       ],
       "hawaii": "Hawaiʻi's 2006 language access law, Chapter 321C of the Hawaiʻi Revised Statutes, requires state agencies and covered entities to provide free oral and written language services to people with limited English. Languages often needed include Ilocano, Chuukese and Marshallese. It was the first comprehensive state law of its kind.",
       "confidence": "high"
@@ -2166,6 +2172,231 @@
         "monolingual-bias-multicompetence",
         "raciolinguistics"
       ],
+      "confidence": "high"
+    },
+    {
+      "id": "critical-intercultural-communication",
+      "strand": "society",
+      "title": "Intercultural communication and critical interculturality",
+      "aka": [
+        "cross-cultural communication",
+        "small cultures"
+      ],
+      "tier": "extended",
+      "order": 28,
+      "gist": "Intercultural communication studies meaning across cultural difference; its critical turn treats cultures as varied, changing and shaped by power, instead of national boxes that predict behavior.",
+      "explain": [
+        "An older tradition, associated with Edward Hall and Geert Hofstede, compared national cultures along fixed dimensions. Hofstede's Culture's Consequences (1980) placed countries on scales such as individualism versus collectivism, using surveys of employees of one multinational company. Critics, including Brendan McSweeney (2002), question whether a company's staff can stand for a country and whether nations are the right unit at all.",
+        "The critical turn treats culture as something people do and invoke, and expects variation inside any group. Adrian Holliday (1999) proposed studying small cultures, such as a classroom, a workplace or a family, each with its own ways, in place of large ethnic or national ones. Ingrid Piller's Intercultural Communication: A Critical Introduction (2011), read in SLS 150, asks who brings culture into an explanation, and for what purpose.",
+        "Piller shows that culture is often blamed for problems that come from limited proficiency in a shared language, unequal power or plain stereotyping. The critical position does not deny that people differ. It asks that a difference be explained by evidence about these speakers in this situation before it is filed under a nationality. It also warns that teaching the culture of a language as a list of national habits can pass on stereotypes along with vocabulary."
+      ],
+      "example": "An instructor says a student from Korea is quiet because Korean culture values deference. A critical intercultural reading tests other explanations first. The student may be working hard to follow fast English, may find the seminar format new, may have been talked over in earlier classes, or may simply think before speaking. Any of these could be true of a quiet student from Ohio as well.",
+      "whyItMatters": "Advisors hear culture used to explain grades, silence and conflict, and sometimes reach for it themselves. The critical view is a check: before a national stereotype, ask about language load, format, power and the person. It also gives SLS 150 students a frame for the intercultural reflection the course assigns.",
+      "sayIt": "Culture matters, but it's rarely the whole explanation. Before you say \"that's just their culture,\" check the simpler things: the language, the setting, and who has power in the room.",
+      "misconceptions": [
+        {
+          "myth": "When people from different countries misunderstand each other, cultural difference is the cause.",
+          "reality": "Piller shows that culture is often blamed for problems that come from limited proficiency in a shared language, unequal power or stereotyping. Her question is who brings culture into the explanation, and for what purpose."
+        }
+      ],
+      "inClass": "When a colleague explains a student's behavior by culture, for instance \"students from that country are quiet\", test other explanations first: the language load, the topic, the class format and how the student has been treated. In class, have students take one real misunderstanding and list every possible explanation before choosing one.",
+      "terms": [
+        {
+          "term": "essentialism",
+          "def": "Treating a group as having a fixed inner nature that every member shares, as in \"Japanese people are indirect.\""
+        },
+        {
+          "term": "small culture",
+          "def": "Holliday's term for the ways of any cohesive group, such as a classroom or workplace, studied in place of national cultures."
+        }
+      ],
+      "people": [
+        "Ingrid Piller",
+        "Adrian Holliday",
+        "Geert Hofstede"
+      ],
+      "sources": [
+        {
+          "cite": "Piller, I. (2011). Intercultural communication: A critical introduction. Edinburgh University Press.",
+          "year": 2011,
+          "kind": "book"
+        },
+        {
+          "cite": "Hofstede, G. (1980). Culture's consequences: International differences in work-related values. Sage.",
+          "year": 1980,
+          "kind": "book"
+        },
+        {
+          "cite": "McSweeney, B. (2002). Hofstede's model of national cultural differences and their consequences: A triumph of faith, a failure of analysis. Human Relations, 55(1), 89–118.",
+          "year": 2002,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0018726702551004"
+        },
+        {
+          "cite": "Holliday, A. (1999). Small cultures. Applied Linguistics, 20(2), 237–264.",
+          "year": 1999,
+          "kind": "article",
+          "url": "https://doi.org/10.1093/applin/20.2.237"
+        }
+      ],
+      "prereqs": [
+        "language-ideologies"
+      ],
+      "related": [
+        "native-speakerism",
+        "l2-pragmatics-and-pragmatic-failure",
+        "telecollaboration-virtual-exchange",
+        "language-intermediaries"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-intermediaries",
+      "strand": "society",
+      "title": "Language intermediaries and language brokers",
+      "aka": [
+        "go-betweens",
+        "child language brokering"
+      ],
+      "tier": "extended",
+      "order": 29,
+      "gist": "Contact between peoples has always run through individual interpreters and go-betweens who held real power and bore real risk; children who interpret for immigrant families do similar work today.",
+      "explain": [
+        "History often describes contact between peoples as contact between civilizations. In practice it ran through particular people who knew both languages. Frances Karttunen's Between Worlds (1994) follows interpreters, guides and survivors across several centuries, including Malintzin, also called La Malinche or Doña Marina, who interpreted for Hernán Cortés. Mexican tradition has remembered her as traitor, as victim and as mother of a new people, all on the basis of the same linguistic role.",
+        "Intermediaries often came from the margins: captives, converts, children of mixed families. Their skill made them indispensable and also distrusted, since neither side could check what they said. Sixiang Wang (2014) describes the interpreters of early Chosŏn Korea, whose expertise in Chinese was handed down within families, as a group the court depended on while keeping them marginal.",
+        "The role continues. Language brokers are children of immigrant families who translate and interpret for parents and others. Marjorie Faulstich Orellana's Translating Childhoods (2009) studies this work. A review by Alejandro Morales and William Hanson (2005) found that brokers handle many kinds of documents and settings, and that the effects on their schooling and on parent-child relationships were not yet clear. Professional ethics now asks interpreters to be neutral; history shows how demanding that is."
+      ],
+      "example": "A twelve-year-old translates at her mother's medical appointment. She is trusted for her English, but she must decide how to render words she barely knows, whether to soften bad news and what to leave out, all while being a daughter. Like Malintzin five centuries earlier, she controls what each side hears, and she carries a responsibility no one formally gave her.",
+      "whyItMatters": "Many SLS students have brokered for their families, often since childhood. Naming it as real work helps them see a skill worth building, perhaps toward interpreting or translation, and helps advisors notice the strain it can carry. It is also a reason institutions should provide professional interpreters instead of relying on children.",
+      "sayIt": "If you translated for your family growing up, you were doing work that interpreters train for. It's a real skill, and it can also be a lot to carry. Both are worth talking about.",
+      "misconceptions": [
+        {
+          "myth": "Interpreters are neutral technicians who simply move meaning between two sides.",
+          "reality": "Whoever controls what each side hears holds power, and historical intermediaries were treated that way: relied on, suspected and often blamed for outcomes they only reported. Neutrality is a modern professional ideal, and a demanding one."
+        }
+      ],
+      "inClass": "Pair a historical case such as Malintzin with students' own experience of interpreting for family. Ask what each intermediary had to decide that no one could check. Let students choose whether to share their own stories, since for some, memories of brokering are painful.",
+      "terms": [
+        {
+          "term": "language broker",
+          "def": "A child or young person, usually in an immigrant family, who translates and interprets for parents or others in everyday and official settings."
+        }
+      ],
+      "people": [
+        "Frances Karttunen",
+        "Marjorie Faulstich Orellana"
+      ],
+      "sources": [
+        {
+          "cite": "Karttunen, F. (1994). Between worlds: Interpreters, guides, and survivors. Rutgers University Press.",
+          "year": 1994,
+          "kind": "book"
+        },
+        {
+          "cite": "Wang, S. (2014). The sounds of our country: Interpreters, linguistic knowledge, and the politics of language in early Chosŏn Korea. In B. A. Elman (Ed.), Rethinking East Asian languages, vernaculars, and literacies, 1000–1919 (pp. 58–95). Brill.",
+          "year": 2014,
+          "kind": "chapter",
+          "url": "https://doi.org/10.1163/9789004279278_004"
+        },
+        {
+          "cite": "Orellana, M. F. (2009). Translating childhoods: Immigrant youth, language, and culture. Rutgers University Press.",
+          "year": 2009,
+          "kind": "book"
+        },
+        {
+          "cite": "Morales, A., & Hanson, W. E. (2005). Language brokering: An integrative review of the literature. Hispanic Journal of Behavioral Sciences, 27(4), 471–503.",
+          "year": 2005,
+          "kind": "article",
+          "url": "https://doi.org/10.1177/0739986305281333"
+        }
+      ],
+      "prereqs": [
+        "multilingualism-in-history"
+      ],
+      "related": [
+        "language-barriers-health",
+        "critical-intercultural-communication",
+        "multilingualism-in-history",
+        "linguistic-imperialism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "language-barriers-health",
+      "strand": "society",
+      "title": "Language barriers and health",
+      "aka": [
+        "limited English proficiency and health",
+        "language access in health care"
+      ],
+      "tier": "extended",
+      "order": 30,
+      "gist": "Limited proficiency in a society's dominant language is associated with poorer health-related quality of life and riskier care, which is one reason language access is treated as a right.",
+      "explain": [
+        "Gilbert Gee and Ninez Ponce (2010) analyzed the California Health Interview Survey for six Asian American groups. People who reported racial discrimination, or who had limited English proficiency, were more likely to report poorer health-related quality of life. The link was clearest for discrimination; for limited English it was similar but less consistent. These are associations in survey data, which cannot show cause on their own.",
+        "Wei Zhang and colleagues (2012) found that for Asian Americans, limited English proficiency was related to psychological distress over and above income, immigration factors and discrimination. For Latinos, discrimination and social background mattered more than English proficiency. The pattern differs by group, which warns against one explanation for everyone.",
+        "Inside the clinic, the question is who interprets. Glenn Flores and colleagues (2003) recorded pediatric visits with Spanish interpreters and counted 396 errors, 63 percent with potential clinical consequences. Errors by ad hoc interpreters, including nurses, social workers and an 11-year-old sibling, were more likely to matter clinically than errors by hospital interpreters (77 versus 53 percent). A systematic review by Leah Karliner and colleagues (2007) found professional interpreters associated with better care than ad hoc ones."
+      ],
+      "example": "A patient chats easily in English at the front desk but cannot follow a specialist's explanation of how often to take a new medicine. A relative offers to interpret and skips the part about the dose. Nothing about the patient's everyday English predicted that gap. It is the same distance between everyday and specialized language that teachers see in classrooms.",
+      "whyItMatters": "Students headed for interpreting, health care or immigrant services will meet these findings, and students who interpret for family already live them. Hawaiʻi's own language access law is covered under linguistic human rights. On campus the same gap appears when a student who converses easily cannot follow a financial aid or medical withdrawal process.",
+      "sayIt": "Everyday English and the English of a medical visit are different things. That's why trained interpreters matter, and why getting language help at a clinic is a right, not a favor.",
+      "misconceptions": [
+        {
+          "myth": "Family members can interpret at a medical visit, so professional interpreters are a formality.",
+          "reality": "In Flores and colleagues' recordings, errors by ad hoc interpreters, an 11-year-old sibling among them, were more likely to have potential clinical consequences than hospital interpreters' errors. A systematic review links professional interpreters to better care."
+        }
+      ],
+      "inClass": "In advising, don't assume that easy conversation means a student can follow a technical process such as financial aid, a visa rule or a medical withdrawal. Give written summaries, check understanding by asking the student to explain the next step in their own words, and point to an office's language services where they exist.",
+      "terms": [
+        {
+          "term": "limited English proficiency",
+          "def": "A U.S. government and research label for people who do not speak English as their primary language and have limited ability to read, speak, write or understand it."
+        },
+        {
+          "term": "ad hoc interpreter",
+          "def": "Someone without interpreter training, such as a relative, a child or a bilingual staff member, who interprets on the spot."
+        }
+      ],
+      "people": [
+        "Gilbert C. Gee",
+        "Glenn Flores"
+      ],
+      "sources": [
+        {
+          "cite": "Gee, G. C., & Ponce, N. (2010). Associations between racial discrimination, limited English proficiency, and health-related quality of life among 6 Asian ethnic groups in California. American Journal of Public Health, 100(5), 888–895.",
+          "year": 2010,
+          "kind": "article",
+          "url": "https://doi.org/10.2105/AJPH.2009.178012"
+        },
+        {
+          "cite": "Zhang, W., Hong, S., Takeuchi, D. T., & Mossakowski, K. N. (2012). Limited English proficiency and psychological distress among Latinos and Asian Americans. Social Science & Medicine, 75(6), 1006–1014.",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://doi.org/10.1016/j.socscimed.2012.05.012"
+        },
+        {
+          "cite": "Flores, G., Laws, M. B., Mayo, S. J., Zuckerman, B., Abreu, M., Medina, L., & Hardt, E. J. (2003). Errors in medical interpretation and their potential clinical consequences in pediatric encounters. Pediatrics, 111(1), 6–14.",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://doi.org/10.1542/peds.111.1.6"
+        },
+        {
+          "cite": "Karliner, L. S., Jacobs, E. A., Chen, A. H., & Mutha, S. (2007). Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. Health Services Research, 42(2), 727–754.",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://doi.org/10.1111/j.1475-6773.2006.00629.x"
+        }
+      ],
+      "prereqs": [
+        "linguistic-human-rights"
+      ],
+      "related": [
+        "linguistic-human-rights",
+        "language-intermediaries",
+        "bics-calp",
+        "accent-bias-linguistic-discrimination"
+      ],
+      "manoa": "Wei Zhang, first author of the 2012 study of limited English proficiency and psychological distress among Latinos and Asian Americans, was in the Department of Sociology at the University of Hawaiʻi at Mānoa when it was published.",
       "confidence": "high"
     }
   ],
@@ -3866,6 +4097,201 @@
         "racism"
       ],
       "why": "Epistemological racism is about whose knowledge is treated as theory, not about individual prejudice alone."
+    },
+    {
+      "id": "critical-intercultural-communication--1",
+      "concept": "critical-intercultural-communication",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A colleague says an international student never speaks up because of her culture. Using critical interculturality, what would you do before accepting that explanation?",
+      "answer": "Test other explanations first: the language load of the discussion, the class format, the topic, how she has been treated, and her own preferences. Piller's point is that culture is often blamed for problems of proficiency, power or stereotyping, so look at this student in this setting before invoking a nationality.",
+      "points": [
+        "Culture is often blamed for other problems",
+        "Check language load, format and power first",
+        "Explain the individual in the situation, not the nationality"
+      ]
+    },
+    {
+      "id": "critical-intercultural-communication--2",
+      "concept": "critical-intercultural-communication",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What was McSweeney's central objection to Hofstede's model of national culture?",
+      "choices": [
+        "Company staff may not stand for a nation, which may be the wrong unit",
+        "Its dimensions were too few to describe any national culture well",
+        "Its surveys were written only in English, which biased every answer",
+        "It ranked personality above culture in explaining people's behavior"
+      ],
+      "answer": 0,
+      "why": "McSweeney questioned whether employees of one company can represent a country and whether nations are the right unit for culture at all. The other objections are not the ones he made."
+    },
+    {
+      "id": "critical-intercultural-communication--3",
+      "concept": "critical-intercultural-communication",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "The critical approach to intercultural communication denies that people from different cultures differ.",
+      "answer": false,
+      "why": "It accepts that people differ. It asks that differences be explained with evidence about particular speakers in particular situations, and that other causes, such as proficiency and power, be checked first."
+    },
+    {
+      "id": "critical-intercultural-communication--4",
+      "concept": "critical-intercultural-communication",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A trainer tells new teachers headed to Japan that Japanese students never ask questions in class. Which concept best names the problem with this advice?",
+      "choices": [
+        "Native-speakerism: preferring native speakers as model teachers",
+        "Pragmatic failure: misreading what an utterance is meant to do",
+        "Essentialism: treating a national group as uniform and predictable",
+        "Linguistic imperialism: English spreading through unequal power"
+      ],
+      "answer": 2,
+      "contrasts": [
+        "native-speakerism",
+        "l2-pragmatics-and-pragmatic-failure"
+      ],
+      "why": "The advice treats every Japanese student as the same, which is essentialism. Native-speakerism is about who counts as the ideal teacher, and pragmatic failure is a misreading of a particular utterance, neither of which is happening here."
+    },
+    {
+      "id": "critical-intercultural-communication--5",
+      "concept": "critical-intercultural-communication",
+      "type": "cloze",
+      "difficulty": 1,
+      "prompt": "Adrian Holliday proposed studying ___ cultures, such as a classroom or a workplace, in place of national ones.",
+      "answers": [
+        "small"
+      ],
+      "why": "Small cultures are the ways of any cohesive group. Studying them keeps attention on what particular people do together instead of on national stereotypes."
+    },
+    {
+      "id": "language-intermediaries--1",
+      "concept": "language-intermediaries",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "Why were historical language intermediaries such as Malintzin both indispensable and distrusted?",
+      "answer": "Contact between peoples depended on someone who knew both languages, so they were essential. But neither side could check what they rendered, they had their own interests and survival at stake, and they often came from the margins. Success made them powerful and suspect at once.",
+      "points": [
+        "Contact depended on them",
+        "No one could check what they said",
+        "Their own interests and position were at stake"
+      ]
+    },
+    {
+      "id": "language-intermediaries--2",
+      "concept": "language-intermediaries",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "Language brokering refers to the work of professional interpreters hired by courts and hospitals.",
+      "answer": false,
+      "why": "Language brokers are children and young people, usually in immigrant families, who translate and interpret for parents and others without training or pay."
+    },
+    {
+      "id": "language-intermediaries--3",
+      "concept": "language-intermediaries",
+      "type": "mcq",
+      "difficulty": 3,
+      "scenario": true,
+      "prompt": "A school office regularly asks a ninth grader to interpret meetings about her younger brother's behavior. Which concern does the research on intermediaries and brokering most directly raise?",
+      "choices": [
+        "Her English will suffer because she speaks her home language at school",
+        "She will stop caring about her brother because English feels distant",
+        "Interpreting has been shown to lower brokers' grades in every study",
+        "She controls what each side hears while carrying an adult's responsibility"
+      ],
+      "answer": 3,
+      "why": "Like historical go-betweens, she decides what each side hears, and she carries a load the school should carry. Morales and Hanson found the effects on schooling unclear, so a claim that brokering always lowers grades goes beyond the evidence."
+    },
+    {
+      "id": "language-intermediaries--4",
+      "concept": "language-intermediaries",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Morales and Hanson's review found that the effects of language brokering on children's schooling were not yet clear.",
+      "answer": true,
+      "why": "The review also found the effects on parent-child relationships unclear. The myth it corrects is the confident claim, in either direction, that brokering simply harms or simply helps children."
+    },
+    {
+      "id": "language-intermediaries--5",
+      "concept": "language-intermediaries",
+      "type": "match",
+      "difficulty": 2,
+      "prompt": "Match each intermediary to their setting.",
+      "pairs": [
+        [
+          "Malintzin (La Malinche)",
+          "Interpreted for Hernán Cortés in the conquest of Mexico"
+        ],
+        [
+          "Interpreters in early Chosŏn Korea",
+          "Expertise in Chinese handed down within families"
+        ],
+        [
+          "Child language brokers",
+          "Translate for immigrant parents at clinics, banks and schools"
+        ]
+      ],
+      "why": "Across five centuries the pattern repeats: someone who holds two languages becomes essential to people who cannot check what they say."
+    },
+    {
+      "id": "language-barriers-health--1",
+      "concept": "language-barriers-health",
+      "type": "recall",
+      "difficulty": 2,
+      "prompt": "A hospital volunteer asks why the clinic insists on trained interpreters when patients' children are right there. What does the research say?",
+      "answer": "Flores and colleagues found that errors by ad hoc interpreters, a child among them, were more likely to have clinical consequences than errors by hospital interpreters (77 versus 53 percent), and Karliner's systematic review links professional interpreters to better care. Using children also puts them in an adult's role, and language access is a right.",
+      "points": [
+        "Ad hoc interpreters' errors more often matter clinically",
+        "Professional interpreters are linked to better care",
+        "Language access is a right, and children should not carry it"
+      ]
+    },
+    {
+      "id": "language-barriers-health--2",
+      "concept": "language-barriers-health",
+      "type": "mcq",
+      "difficulty": 2,
+      "prompt": "What did Gee and Ponce (2010) find in their study of six Asian American groups in California?",
+      "choices": [
+        "Limited English fully explained the health differences between groups",
+        "Both were linked to poorer quality of life, discrimination more consistently",
+        "Neither discrimination nor limited English was linked to reported health",
+        "Limited English was linked to better quality of life through close communities"
+      ],
+      "answer": 1,
+      "why": "Both were associated with poorer health-related quality of life, with discrimination the more consistent of the two. The study shows associations in survey data, not that either one fully explains health."
+    },
+    {
+      "id": "language-barriers-health--3",
+      "concept": "language-barriers-health",
+      "type": "tf",
+      "difficulty": 1,
+      "prompt": "A patient who chats comfortably in English can be assumed to follow a specialist's explanation in English.",
+      "answer": false,
+      "why": "Everyday conversation and specialized explanation make very different demands, the same gap teachers see between conversational and academic language. Flores and colleagues' recordings include omitted dosing instructions."
+    },
+    {
+      "id": "language-barriers-health--4",
+      "concept": "language-barriers-health",
+      "type": "tf",
+      "difficulty": 2,
+      "prompt": "Zhang and colleagues found that limited English proficiency related to psychological distress differently for Asian Americans than for Latinos.",
+      "answer": true,
+      "why": "For Asian Americans it had an independent link to distress; for Latinos, discrimination and social background mattered more. The myth it corrects is that one explanation fits every group."
+    },
+    {
+      "id": "language-barriers-health--5",
+      "concept": "language-barriers-health",
+      "type": "cloze",
+      "difficulty": 2,
+      "prompt": "Someone without interpreter training, such as a relative, who interprets on the spot is called an ___ interpreter.",
+      "answers": [
+        "ad hoc",
+        "ad-hoc"
+      ],
+      "why": "Ad hoc interpreters are often well meaning and convenient, but in Flores and colleagues' study their errors were more likely to have potential clinical consequences."
     }
   ]
 }
