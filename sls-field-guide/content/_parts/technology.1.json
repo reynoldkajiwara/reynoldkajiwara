@@ -12,9 +12,10 @@
       "order": 1,
       "gist": "Computer-assisted language learning (CALL) is often told as three phases, from drills to communication to networks, each reflecting the teaching theory of its day.",
       "explain": [
-        "Computer-assisted language learning (CALL) means any use of computers to learn or teach a language. Mark Warschauer and Deborah Healey gave the field its best-known history in three phases. Behaviorist CALL treated the computer as a tireless drill partner. Communicative CALL used simulations and text reconstruction to get learners using language, not just repeating it. Integrative CALL, built on multimedia and the internet, connected learners to real texts and real people.",
+        "Computer-assisted language learning (CALL) means any use of computers to learn or teach a language. Mark Warschauer and Deborah Healey gave the field its best-known history in three phases. Behaviorist CALL, from the 1960s, treated the computer as a tireless drill partner. Communicative CALL, in the 1970s and 1980s, used simulations and text reconstruction to get learners using language, not just repeating it. Integrative CALL, from the 1990s, built on multimedia and the internet, connected learners to real texts and real people.",
         "The key point is that each phase followed a theory of learning as much as a machine. Drills came from behaviorism and audiolingual teaching. Communicative software came from the communicative movement. Networked projects came from social views of learning. The phases also overlap: drill programs never went away, and today's vocabulary apps are their direct descendants.",
-        "Stephen Bax criticized the scheme's labels and dates as unreliable and proposed his own three approaches: restricted, open and integrated. His goal was normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy had likewise stressed how varied CALL has always been. Most scholars now use the phases as a rough map, not a strict timeline."
+        "Stephen Bax criticized the scheme's labels and dates as unreliable and proposed his own three approaches: restricted, open and integrated. His goal was normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy had likewise stressed how varied CALL has always been. Most scholars now use the phases as a rough map, not a strict timeline.",
+        "Each new wave also brings large hopes. Golonka and colleagues (2014) surveyed the published studies of technologies for foreign language learning and found limited evidence of effectiveness overall, with the strongest support for automatic speech recognition in pronunciation training."
       ],
       "example": "Picture one Spanish learner across three eras. In the first, she types verb endings into a terminal that answers 'correct' or 'try again.' In the second, she and a partner argue in Spanish over a computer simulation about running a town, with the software as a prompt for talk. In the third, she builds a web page with a partner class in Mexico. Same goal, three different ideas of what the computer is for.",
       "whyItMatters": "Students and parents often judge a language program by its gadgets. This history gives you a better question: what view of learning sits behind the tool? It also helps you read course descriptions and software pitches, since a shiny new app can be a decades-old drill underneath.",
@@ -29,6 +30,7 @@
           "reality": "Research keeps pointing to the task and the teaching that the technology carries. A well-designed activity on old software can beat a poor one on the latest device."
         }
       ],
+      "inClass": "When someone proposes that a new tool will transform language learning, ask two questions. Which part of the learning problem does it address? And what happened the last few times a tool addressed that part? The answer usually shows what the new tool assumes learning is.",
       "terms": [
         {
           "term": "CALL",
@@ -67,6 +69,11 @@
           "year": 1997,
           "kind": "book",
           "url": "https://doi.org/10.1093/oso/9780198236320.001.0001"
+        },
+        {
+          "cite": "Golonka, E. M., Bowles, A. R., Frank, V. M., Richardson, D. L., & Freynik, S. (2014). Technologies for foreign language learning: A review of technology types and their effectiveness. Computer Assisted Language Learning, 27(1), 70–105.",
+          "year": 2014,
+          "kind": "article"
         }
       ],
       "prereqs": [],
@@ -89,7 +96,8 @@
       "explain": [
         "Carol Chapelle argued that a task in computer-assisted language learning (CALL) should be judged the way any language teaching task is judged: against what research says helps people learn. She set out six criteria. The first and most important is language learning potential, meaning how far the task gets learners to attend to useful features of the language. A task can be busy and fun and still score low here.",
         "The others fill in the picture. Learner fit asks whether the task suits these learners' level and characteristics. Meaning focus asks whether attention is mainly on communicating. Authenticity asks whether the task resembles language use learners care about outside class. Positive impact covers wider effects, such as study habits and confidence with technology. Practicality asks whether there are enough machines, time and support to run it.",
-        "Two points keep the framework honest. Evaluation depends on the situation, so the same software can be right for one class and wrong for another. And judging by inspection is not enough: Chapelle asked for evidence from what learners actually do and learn. Philip Hubbard offers a complementary method that starts from the teacher's approach and looks at how the software operates and whom it fits. Neither replaces a classroom trial."
+        "Two points keep the framework honest. Evaluation depends on the situation, so the same software can be right for one class and wrong for another. And judging by inspection is not enough: Chapelle asked for evidence from what learners actually do and learn. Philip Hubbard offers a complementary method that starts from the teacher's approach and looks at how the software operates and whom it fits. Neither replaces a classroom trial.",
+        "Rod Ellis's (2005) principles of instructed language learning, written for instruction in general, make a useful second checklist: a focus on meaning as well as form, attention to learners' developmental readiness, chances for output and interaction, and enough input to make any of it possible. Data privacy and accessibility also belong on the list when a tool will be required of students."
       ],
       "example": "A coordinator is choosing between two tools for first-year Japanese. One is a virtual reality tour of Tokyo with dazzling graphics, where students mostly look around. The other is a plain captioned video with pause-and-predict questions. Run through the criteria, the plain tool wins: it makes students attend to language they are ready for, keeps them focused on meaning, and works on the lab's old computers. The headset wins only on novelty.",
       "whyItMatters": "You will be asked whether an app, a platform or an AI tool is 'good.' These six questions let you answer without being a technologist, and they move the conversation from features and price to learners and evidence. They work just as well for a course's online component.",
@@ -104,6 +112,7 @@
           "reality": "Engagement is welcome, but it is not learning. The central question is whether the task leads learners to notice and use language they do not yet control."
         }
       ],
+      "inClass": "When a student asks whether an app is worth their time, ask what it is for. Most apps are decent at keeping vocabulary fresh and poor at anything that needs producing language or interacting. That makes them a supplement to a course, not a substitute, and a student can choose one with that job in mind.",
       "terms": [
         {
           "term": "language learning potential",
@@ -138,6 +147,11 @@
           "year": 2005,
           "kind": "article",
           "url": "https://doi.org/10.1558/cj.v23i1.93-138"
+        },
+        {
+          "cite": "Ellis, R. (2005). Principles of instructed language learning. System, 33(2), 209–224.",
+          "year": 2005,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -476,7 +490,8 @@
       "explain": [
         "Mobile-assisted language learning (MALL) is the use of phones and other handheld devices for language learning. Its promise is about time and place. A phone is always in the pocket, so study can happen in short bursts on a bus, be spread across the day, and reach into real settings such as a market or a museum. Agnes Kukulska-Hulme has argued that the real opportunity is learning that moves with the learner, including speaking, listening and collaboration.",
         "Practice has lagged behind that vision. Reviews by Kukulska-Hulme and Lesley Shield, and later by Jack Burston, found that most projects simply delivered content, mainly vocabulary and quizzes, to a small screen. Burston also found that few of the many published MALL studies were rigorous enough to show clear learning outcomes: they were short, small, and often lacked a comparison group. The gains reported are real but narrower than the enthusiasm suggests.",
-        "Glenn Stockwell's studies in Japan added a sobering observation. Given the choice of doing vocabulary activities on a phone or a computer, many students avoided the phone, and activities done on phones tended to take longer. Students own phones for social life and do not automatically see them as study tools. Devices have changed since, but the gap between owning one and studying on it persists. Use rises when mobile work is part of the course, with training and clear purposes."
+        "Glenn Stockwell's studies in Japan added a sobering observation. Given the choice of doing vocabulary activities on a phone or a computer, many students avoided the phone, and activities done on phones tended to take longer. Students own phones for social life and do not automatically see them as study tools. Devices have changed since, but the gap between owning one and studying on it persists. Use rises when mobile work is part of the course, with training and clear purposes.",
+        "Glenn Stockwell and Philip Hubbard (2013) drew such findings into principles for the field. They include keeping activities short, allowing for differences among learners and devices, limiting distraction, and training learners to use the tools."
       ],
       "example": "Picture a first-year Chinese course that mentions a flashcard app in week one and never again. By midterm, a handful of students still open it. The next year the instructor assigns ten minutes a day, shows students how to set reminders, starts each class with a two-minute quiz drawn from the app, and has students photograph and caption signs around town. Most keep going all semester, because the phone work now counts and connects.",
       "whyItMatters": "Students constantly ask whether an app can replace a class. MALL research gives a fair answer: phones are excellent for regular, bite-sized practice, and they work best inside a course that gives the practice a purpose. It also explains why well-meant 'download this app' advice so often fades.",
@@ -491,6 +506,7 @@
           "reality": "Shrinking a course onto a phone wastes the device. Its strengths are short, frequent sessions and access to language in real places, and good mobile tasks are designed around those."
         }
       ],
+      "inClass": "Start from the learning problem, such as too little speaking time or no feedback on writing, and then ask whether a phone task solves it. Keep mobile activities short, since phone study happens in brief, interrupted sessions, and show students how to do them before expecting them to.",
       "terms": [
         {
           "term": "MALL",
@@ -527,6 +543,12 @@
           "year": 2015,
           "kind": "article",
           "url": "https://doi.org/10.1017/s0958344014000159"
+        },
+        {
+          "cite": "Stockwell, G., & Hubbard, P. (2013). Some emerging principles for mobile-assisted language learning. The International Research Foundation for English Language Education.",
+          "year": 2013,
+          "kind": "report",
+          "url": "https://www.tirfonline.org/resource/2013-october-mall-some-emerging-principles-for-mobile-assisted-language-learning/"
         }
       ],
       "prereqs": [

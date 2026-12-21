@@ -288,7 +288,8 @@
       "explain": [
         "A correlation coefficient, written r, runs from −1 to +1 and shows how closely two measures rise and fall together, such as hours of reading and vocabulary size. Zero means no straight-line relationship. Regression goes further: it predicts an outcome, such as a proficiency score, from several predictors at once, and estimates each one's contribution while holding the others constant.",
         "The standing caution is that correlation does not show cause. Students who read more may know more words because reading teaches vocabulary, because knowing words makes reading easier, or because motivated students do both. Regression can control for measured variables but not for ones nobody measured. Causal claims need experiments, or at least strong designs and careful reasoning.",
-        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values."
+        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values.",
+        "Two cautions sit inside the numbers. In a straight-line relationship, r squared is the share of variation in one measure that the other accounts for, so r = .50 means 25 percent and r = .30 only 9 percent. And Francis Galton's 1886 study of parents' and children's heights, which gave regression its name, found that extreme scores tend to be followed by less extreme ones."
       ],
       "example": "Suppose a study of 150 university learners of Spanish finds that time spent watching Spanish-language television correlates moderately with listening scores. A regression adds motivation and years of study as predictors and finds that television time still predicts listening, but less strongly. That is useful, but it is not proof that television causes better listening: stronger listeners may simply enjoy watching more. A study that assigned viewing time would be needed to settle it.",
       "whyItMatters": "Correlational findings fill news stories and program reports: students who study abroad earn higher scores, for instance. Asking what else might explain the link, and whether anyone controlled for it, is a basic research literacy skill. It also helps students see why statistics courses matter for graduate study.",
@@ -303,6 +304,7 @@
           "reality": "They add random effects that account for repeated responses from the same participants and to the same items. Ignoring that grouping can make results look more certain than they are."
         }
       ],
+      "inClass": "Make a scatterplot before computing r. The plot shows whether the relationship is a line, a curve or the work of one unusual point. A coefficient reported without a look at the plot is easy to misread. When reading a study, look for the plot, or at least for the means and spread of both measures.",
       "terms": [
         {
           "term": "correlation coefficient",
@@ -343,6 +345,11 @@
           "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.",
           "year": 2016,
           "kind": "book"
+        },
+        {
+          "cite": "Galton, F. (1886). Regression towards mediocrity in hereditary stature. The Journal of the Anthropological Institute of Great Britain and Ireland, 15.",
+          "year": 1886,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -440,8 +447,13 @@
         {
           "myth": "An interview simply records what a participant really thinks.",
           "reality": "Answers are built in the moment, in response to a particular interviewer and question. They are valuable data about how people present and make sense of experience, but not a transparent record of inner states or past events."
+        },
+        {
+          "myth": "Personal experience is too subjective to count as evidence about language.",
+          "reality": "For questions about motivation, identity, language loss and investment, the person's own account is the primary data. What makes it scholarship is analyzing it against concepts, not simply reporting it."
         }
       ],
+      "inClass": "Suggest a language history to a student who is deciding whether to pursue a language, or who wonders why one course felt impossible. Writing out when, where and with whom each language came and went often turns up the answer. Read it the way you would read any source: what does it leave out, and why?",
       "terms": [
         {
           "term": "narrative inquiry",

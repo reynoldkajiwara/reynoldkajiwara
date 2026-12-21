@@ -77,7 +77,8 @@
       "explain": [
         "Many language teachers grew frustrated with timed tests that capture a single moment. Alternative assessment gathers evidence differently: a portfolio of drafts and final pieces collected across a term, a learning journal, a one-on-one conference, a learner rating her own speaking against a checklist, or classmates giving each other structured feedback. The learner moves from being only the object of judgment to taking part in it.",
         "Supporters argue that these formats fit what is actually taught, show growth rather than a snapshot, and build the self-monitoring learners need outside class. Self-assessment tends to work better with concrete can-do statements ('I can order food in a restaurant') than with vague global ratings ('My speaking is good'), and learners get better at it with practice and training.",
-        "James Dean Brown and Thom Hudson argued in 1998 that 'alternatives in assessment' is the better phrase. These formats are not a separate world exempt from testing standards: a portfolio grade can be just as unreliable or unfair as a multiple-choice score. Liz Hamp-Lyons's work on writing portfolios shows what they need to be trustworthy: clear criteria, trained readers, and explicit decisions about what goes in and what counts."
+        "James Dean Brown and Thom Hudson argued in 1998 that 'alternatives in assessment' is the better phrase. These formats are not a separate world exempt from testing standards: a portfolio grade can be just as unreliable or unfair as a multiple-choice score. Liz Hamp-Lyons's work on writing portfolios shows what they need to be trustworthy: clear criteria, trained readers, and explicit decisions about what goes in and what counts.",
+        "Peer review can teach the reviewer as much as the writer. Lundstrom and Baker (2009) found that second language writing students who only reviewed classmates' papers improved their own writing more than students who only received reviews. Reading several attempts at the same task makes the criteria concrete, and problems are easier to see in someone else's draft than in your own."
       ],
       "example": "In an intermediate ESL writing course, each student keeps a portfolio of three essays, each with a first draft, peer comments made with a short checklist, and a revision. At the end of term the student writes a one-page reflection on how her writing changed and picks the piece that best shows it. Two teachers read every portfolio against the same rubric and compare their ratings before grades go in.",
       "whyItMatters": "Many language and Second Language Studies courses grade with portfolios, reflections or peer review, and students sometimes see these as soft or arbitrary. Knowing that they can be rigorous, and what makes them so, helps you explain course expectations and notice when a program needs clearer criteria.",
@@ -86,8 +87,13 @@
         {
           "myth": "Portfolios and self-assessment are informal, so reliability and validity don't apply to them.",
           "reality": "Any score used to make decisions needs to be consistent and meaningful. Portfolios need clear criteria, trained raters and checks on agreement, just as conventional tests do."
+        },
+        {
+          "myth": "Useful peer feedback needs more expertise than a classmate has.",
+          "reality": "Most of what a draft needs is a reader, not an expert. 'I couldn't tell what you were claiming here' is fully diagnostic, needs no authority, and points to the most common problem in a draft."
         }
       ],
+      "inClass": "Teach peer reviewers to describe their experience as readers instead of handing down verdicts. 'I lost the thread in this paragraph' gives the writer something to act on, while 'this paragraph is unclear' invites an argument. Ask writers to look for what caused a reader's reaction, not whether the reader was right, and always leave time to revise.",
       "terms": [
         {
           "term": "portfolio",
@@ -127,6 +133,11 @@
           "cite": "Brown, H. D., & Abeywickrama, P. (2019). Language assessment: Principles and classroom practices (3rd ed.). Pearson.",
           "year": 2019,
           "kind": "book"
+        },
+        {
+          "cite": "Lundstrom, K., & Baker, W. (2009). To give is better than to receive: The benefits of peer review to the reviewer's own writing. Journal of Second Language Writing, 18(1), 30–43.",
+          "year": 2009,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -314,6 +325,7 @@
           "reality": "Most critical testers accept that decisions need evidence. They ask for tests that are transparent, accountable to the people they affect, and judged partly by their consequences."
         }
       ],
+      "inClass": "Whenever a language requirement works as a gate, for a major, a job, a visa or a diploma, ask two questions: what is the decision actually for, and does this evidence bear on it? Advisors see the cost of gates whose purpose nobody can explain. Asking those questions out loud is often the first step toward changing one.",
       "terms": [
         {
           "term": "gatekeeping",

@@ -89,6 +89,7 @@
           "reality": "Admission tests are general. A placement test is tuned to the levels and skills of one program, so it can separate students whom a broad test lumps together. Programs may still exempt very high scorers."
         }
       ],
+      "inClass": "When a student asks whether a TOEFL score can waive a requirement, the question underneath is whether that test was built to make that decision. Usually it measures something nearby, which is why programs run their own placement. Explaining this helps the student see the program's test as a different tool, not a second hurdle.",
       "terms": [
         {
           "term": "proficiency test",
@@ -163,6 +164,7 @@
           "reality": "A cut score can be added to any test. What makes a test criterion-referenced is that its content and its scores are tied to clearly described objectives or standards."
         }
       ],
+      "inClass": "Treat a classroom test as criterion-referenced. Write the items from the course objectives, keep an item that everyone gets right if it covers an objective, and report results as the objectives each student has met. A rank in the class tells a student little about what to work on next.",
       "terms": [
         {
           "term": "norm-referenced test",
@@ -317,6 +319,7 @@
           "reality": "\"Language\" is too broad to test whole. Every test makes choices about which abilities count. Stating them openly is what lets others check whether the scores mean what is claimed."
         }
       ],
+      "inClass": "When a program says it needs a test, ask what exactly the score should tell it. 'We need a placement test' is a request for a product. 'We need to know who can follow an academic lecture without support' names a construct, and a test can be designed for it. State the construct first, then write the tasks.",
       "terms": [
         {
           "term": "construct",
@@ -379,7 +382,8 @@
       "explain": [
         "If a student took the same test again tomorrow, or a different rater scored her essay, would the result be the same? Reliability is the degree to which it would. Scores always carry some noise from things unrelated to ability: a bad night's sleep, a lucky guess, a strict rater, an odd set of questions. The more of a score that reflects such noise, the less reliable it is.",
         "Consistency is checked in several ways. Test-retest reliability compares two occasions. Parallel-forms reliability compares two versions of a test. Internal consistency asks whether the items hang together, and is often reported as Cronbach's alpha, a coefficient that usually falls between 0 and 1. Inter-rater reliability asks whether different raters agree, and intra-rater reliability whether one rater agrees with herself over time. Longer tests, clear rubrics and trained raters generally give more consistent scores.",
-        "No test reaches perfect reliability, so testers estimate the standard error of measurement, the amount a score would typically wobble on retesting. That turns a score into a band, not a point, which matters most near a cutoff. Two more cautions: reliability belongs to a set of scores from a particular group, not to the test itself, and a test can be highly consistent while measuring the wrong thing."
+        "No test reaches perfect reliability, so testers estimate the standard error of measurement, the amount a score would typically wobble on retesting. That turns a score into a band, not a point, which matters most near a cutoff. Two more cautions: reliability belongs to a set of scores from a particular group, not to the test itself, and a test can be highly consistent while measuring the wrong thing.",
+        "The theory behind this, classical test theory, grew out of Charles Spearman's work in 1904. It treats every observed score as a true score plus error. Reliability is then the share of the variation in observed scores that comes from true differences among test takers, and formulas such as Cronbach's alpha (1951) estimate it from a single administration of the test."
       ],
       "example": "Suppose a placement test has a cutoff of 60 for the advanced class and a standard error of measurement of about 3 points. Kai scores 58. One standard error either way gives 55 to 61, a band that holds the true score about two times in three; two standard errors (52 to 64) gives about 95 percent. Both bands straddle the cutoff, so a careful program would not treat 58 as a firm no. It would look at a writing sample or let the first-week teacher confirm the placement.",
       "whyItMatters": "Students near a cutoff ask whether two points really separate them from the next level. Honestly, often not. Knowing that scores are bands gives you grounds to support a retest, a second rating or a review, and to distrust decisions made on tiny score differences.",
@@ -394,6 +398,7 @@
           "reality": "A difference smaller than the measurement error cannot be told apart from noise. Treating neighboring scores as different abilities reads more precision into the test than it has."
         }
       ],
+      "inClass": "Treat a score near a cutoff as a band. If the standard error of measurement is three points and the cutoff is 70, a student with 68 may well have a true score above it. Ask how many students sit close enough to the line that a retake could flip them, and give them a second rating or sample.",
       "terms": [
         {
           "term": "standard error of measurement",
@@ -431,6 +436,11 @@
           "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment (New ed.). McGraw-Hill.",
           "year": 2005,
           "kind": "book"
+        },
+        {
+          "cite": "Spearman, C. (1904). The proof and measurement of association between two things. The American Journal of Psychology, 15(1).",
+          "year": 1904,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -470,6 +480,7 @@
           "reality": "They are linked. Inconsistent scores cannot support any interpretation, so reliability is usually treated as a precondition for validity. But consistency alone proves nothing about what scores mean."
         }
       ],
+      "inClass": "When someone says a test 'has been validated', ask: for what use? A test with strong support as a measure of general proficiency has no automatic support as a placement tool for one program. Before a score is used for a new decision, ask what evidence links that score to that decision.",
       "terms": [
         {
           "term": "validation",

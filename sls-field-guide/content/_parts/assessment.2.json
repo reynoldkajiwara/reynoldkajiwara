@@ -25,6 +25,7 @@
           "reality": "Looking authentic is not enough. One task is a small sample, and performance varies from task to task. Validity depends on evidence that the scores support the decision being made."
         }
       ],
+      "inClass": "If a course teaches interaction, the test has to include interaction. A course that practices discussion all term and then tests only a monologue tells students that discussion did not count, and the next class will prepare for the monologue. Pairs or small groups, scored on how speakers respond to each other, keep test and teaching aligned.",
       "terms": [
         { "term": "task", "def": "An activity with a real communicative goal, such as booking an appointment, used to elicit language for scoring." },
         { "term": "strong and weak performance assessment", "def": "McNamara's distinction between judging whether the real-world task was accomplished (strong) and using the task only to elicit language to be rated (weak)." },
@@ -52,7 +53,8 @@
       "explain": [
         "When people score an essay or a speaking sample, they need a shared description of what each score level looks like. That description is a rating scale, or rubric. A holistic rubric asks for one score based on an overall impression. An analytic rubric breaks the judgment into criteria and asks for a score on each. A well-known early example, the ESL Composition Profile, scores content, organization, vocabulary, language use and mechanics.",
         "Each choice has a price. Holistic scoring is fast, which matters when thousands of placement essays are waiting, and it resembles how readers actually respond to a text. But a single 4 hides whether the writer has strong ideas and shaky grammar or the reverse, an uneven profile common among second language writers. Analytic scoring shows that profile and gives students feedback they can use. It takes longer, and raters often let one strong impression color every criterion.",
-        "Sara Cushing Weigle weighs the two against a test's purpose and concludes that neither is better in general. Liz Hamp-Lyons has been more critical of holistic scoring for second language writers, because of those uneven profiles. A quick placement decision may need only one dependable number. A writing course that wants to guide revision needs the detail. Whatever the type, a rubric states what its designers think good writing or speaking is, so its wording deserves scrutiny, and raters need training with sample performances to apply it the same way."
+        "Sara Cushing Weigle weighs the two against a test's purpose and concludes that neither is better in general. Liz Hamp-Lyons has been more critical of holistic scoring for second language writers, because of those uneven profiles. A quick placement decision may need only one dependable number. A writing course that wants to guide revision needs the detail. Whatever the type, a rubric states what its designers think good writing or speaking is, so its wording deserves scrutiny, and raters need training with sample performances to apply it the same way.",
+        "The weights in an analytic rubric are a statement of values. The Jacobs profile scores five components with different weights: content 30 points, organization 20, vocabulary 20, language use 25 and mechanics 5."
       ],
       "example": "Two instructors read the same placement essay. Using a holistic six-point scale, each reads it once and gives a 4, in about two minutes. Using an analytic rubric, they give it 5 for content, 4 for organization and 2 for language use. The holistic 4 places the student in a course. The analytic profile tells the teacher of that course that this writer has plenty to say and needs help with sentence-level grammar.",
       "whyItMatters": "Students ask what a score means and how to improve it. If you know whether a rubric is holistic or analytic, you know what the score can tell them. It also helps when a program designs its own placement essay or capstone rubric and has to choose between speed and detail.",
@@ -67,6 +69,7 @@
           "reality": "A rubric makes judgment more consistent and more open to inspection. Raters still interpret its wording, which is why programs train them with scored sample papers and check their agreement."
         }
       ],
+      "inClass": "Use an analytic rubric for classroom drafts, where the purpose is feedback, and hand it out with the assignment so students know what counts. Before grading with colleagues, score three sample papers together and talk through the differences. That short session does more for consistency than the choice of rubric.",
       "terms": [
         { "term": "descriptor", "def": "The wording that says what performance at a given score level looks like." },
         { "term": "halo effect", "def": "A rater's overall impression spilling over into the scores for every separate criterion." },
@@ -109,6 +112,7 @@
           "reality": "They describe what users can do, as judged by experienced teachers and testers. They were not derived from research following learners over time, and real learners often have uneven profiles, for example stronger reading than speaking."
         }
       ],
+      "inClass": "When a student says 'my Japanese is intermediate', ask 'for what?' Reading manga, holding a job interview and writing a research summary are different achievements. A study abroad or minor decision usually depends on one of them, so find out which one before reading anything into the level.",
       "terms": [
         { "term": "can-do statement", "def": "A description of something a language user at a given level is able to do, such as order a meal or follow a lecture." },
         { "term": "Oral Proficiency Interview (OPI)", "def": "ACTFL's structured conversation with a certified tester, used to assign a speaking level." },
@@ -191,6 +195,7 @@
           "reality": "Studies in Sri Lanka and Hong Kong found that new exams changed lesson content faster than teaching methods. Teachers need training, materials and reasons of their own before a test changes how they teach."
         }
       ],
+      "inClass": "Design a course test so that the best way to prepare for it is the activity you want students doing. If the goal is speaking, the test has to include speaking. A grammar quiz will produce grammar study, whatever the syllabus says.",
       "terms": [
         { "term": "washback", "def": "The influence of a test on teaching and learning. Also called backwash." },
         { "term": "impact", "def": "The wider effects of a test on individuals, institutions and society, beyond the classroom." },
@@ -233,6 +238,7 @@
           "reality": "Identical conditions can be unfair. A test taker with low vision given standard print is being tested on eyesight as well as reading. Fairness means a comparable opportunity to show the ability, which sometimes requires different conditions."
         }
       ],
+      "inClass": "Before giving a classroom test, read each passage and prompt asking what a student would need to know that the course did not teach: a sport, a holiday, a local custom. A uniform test that assumes background only some students have is standardized and unfair at once. Swap the topic, or teach the background first.",
       "terms": [
         { "term": "differential item functioning (DIF)", "def": "When test takers of equal overall ability from different groups have different chances of answering an item correctly." },
         { "term": "construct-irrelevant variance", "def": "Score differences caused by something other than the ability the test is meant to measure." },

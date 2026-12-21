@@ -72,7 +72,8 @@
       "explain": [
         "The psychologist James J. Gibson coined the word affordance for what an environment offers an animal: a flat, firm surface affords walking for a person, though not for a fish. The key point is that an affordance is a relation. It lives neither in the object nor in the user, but in how the two fit together.",
         "Leo van Lier brought the idea into language learning as part of an ecological view of learning. For him, the language around a learner is full of potential meaning, but it becomes an affordance only when an active learner perceives it and can act on it. A text chat affords time to plan a sentence; a video call affords gesture and facial expression. Neither matters if the learner never uses it.",
-        "CALL researchers use the term to explain mixed results. A discussion forum that sparks rich writing in one class sits empty in another, because the people, task and setting differ. The concept warns against listing a technology's features as if they guaranteed learning. Critics note that the word is often used loosely, as a fancy synonym for feature, which loses the point that it depends on the perceiver."
+        "CALL researchers use the term to explain mixed results. A discussion forum that sparks rich writing in one class sits empty in another, because the people, task and setting differ. The concept warns against listing a technology's features as if they guaranteed learning. Critics note that the word is often used loosely, as a fancy synonym for feature, which loses the point that it depends on the perceiver.",
+        "Van Lier (2000) offered affordance as a replacement for 'input'. Input suggests language delivered to a passive receiver. An affordance is something in the environment that an active learner notices and uses. This is why the same app produces very different results for different people."
       ],
       "example": "Two sections of an intermediate Korean course use the same voice-message app. In one, the teacher asks students to record a one-minute weekly diary and reply to a classmate's. Shy students say they like being able to rerecord until they are happy. In the other section, the app is offered as optional extra practice, and almost no one opens it. The app is identical; what it affords depends on the task and the learners.",
       "whyItMatters": "It gives you a calm answer when someone asks whether a platform is \"good for language learning\". The honest reply is that it depends on who is using it and for what. That helps when departments choose tools or when you advise students about apps.",
@@ -81,8 +82,13 @@
         {
           "myth": "If a platform has the right features, it will improve learning.",
           "reality": "Features are only potential. They become affordances when learners notice them and a task gives a reason to use them, which is why the same software produces very different results in different classes."
+        },
+        {
+          "myth": "An ecological approach to language learning is about nature or environmental topics.",
+          "reality": "Ecology here means studying an organism in its surroundings. The claim is that a learner cannot be understood apart from the setting: the people, objects, activities and signs the learner perceives and acts on."
         }
       ],
+      "inClass": "When choosing a technology for a lesson, skip the feature list. Ask what your learners, at their level and with their habits, will be able to do with it that they could not do before, and what it makes harder. Then plan a task that gives them a reason to use it.",
       "terms": [
         {
           "term": "affordance",
@@ -108,6 +114,11 @@
           "year": 2004,
           "kind": "book",
           "url": "https://doi.org/10.1007/1-4020-7912-5"
+        },
+        {
+          "cite": "van Lier, L. (2000). From input to affordance: Social-interactive learning from an ecological perspective. In J. P. Lantolf (Ed.), Sociocultural theory and second language learning. Oxford University Press.",
+          "year": 2000,
+          "kind": "chapter"
         }
       ],
       "prereqs": [

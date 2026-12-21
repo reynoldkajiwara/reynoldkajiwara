@@ -10,7 +10,8 @@
       "explain": [
         "Commercial apps such as Duolingo, Babbel, and Busuu break a language into lessons of a few minutes. Most of the work is translating, matching, and filling gaps, with instant right-or-wrong feedback. Around the drills sits gamification, the use of game elements such as points, levels, leaderboards, and streaks (a count of days practiced in a row) in something that is not a game. The design goal is simple: get you to come back tomorrow.",
         "Independent studies find that people who keep using an app do learn. Gains show up most clearly in vocabulary, basic grammar, and reading or listening, and learners who put in more time tend to gain more. Evidence on speaking is thinner and more mixed, because tapping word tiles is not the same as finding your own words in a live conversation. Studies commissioned by app companies have reported stronger results than independent ones, so it is worth asking who funded a number.",
-        "The bigger problem is persistence. Many people who download an app stop within weeks, and studies lose participants along the way, so results describe those who stayed. Streaks can also shift the goal from learning to protecting the streak. Researchers such as Shawn Loewen treat apps as a useful supplement and a good on-ramp, not a replacement for sustained instruction and real interaction. Whether an app alone can produce communicative proficiency is still debated."
+        "The bigger problem is persistence. Many people who download an app stop within weeks, and studies lose participants along the way, so results describe those who stayed. Streaks can also shift the goal from learning to protecting the streak. Researchers such as Shawn Loewen treat apps as a useful supplement and a good on-ramp, not a replacement for sustained instruction and real interaction. Whether an app alone can produce communicative proficiency is still debated.",
+        "Across education more broadly, Michael Sailer and Lisa Homner's (2020) meta-analysis found small benefits of gamification for learning, motivation and behavior, with a good deal of variation between studies."
       ],
       "example": "Loewen and colleagues followed nine adults who studied beginning Turkish on Duolingo for a semester and tested them before and after. The group improved on the language measures, and those who logged more time tended to gain more. Participants liked the app's flexibility and game elements, but they also described motivation that came and went and frustration with the instructional materials.",
       "whyItMatters": "Students arrive with a long streak and ask whether they still need a class. You can honor the habit and still be honest: the app built vocabulary and routine, and a course adds interaction, feedback, and extended speaking and writing, which the app mostly cannot give.",
@@ -25,6 +26,7 @@
           "reality": "Game elements do not teach anything by themselves, but they can keep people practicing, and time spent practicing goes with gains. The risk is that the points become the goal."
         }
       ],
+      "inClass": "When evaluating an app, ask what earns the reward. If points come from opening the app or tapping quickly, the game is rewarding attendance. Look for designs where the reward depends on recalling or using the language, and suggest students judge their week by what they can now say, not by the streak.",
       "terms": [
         {
           "term": "gamification",
@@ -60,6 +62,11 @@
           "year": 2017,
           "kind": "article",
           "url": "https://doi.org/10.1558/cj.27623"
+        },
+        {
+          "cite": "Sailer, M., & Homner, L. (2020). The gamification of learning: A meta-analysis. Educational Psychology Review, 32(1), 77–112.",
+          "year": 2020,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -87,7 +94,8 @@
       "explain": [
         "Pia Sundqvist introduced the term extramural English (literally, English outside the walls) for any contact with the language outside the classroom that the learner starts, not the teacher. It covers gaming, streaming shows, music, video sites, fan communities, and social media. Researchers such as Shannon Sauro and Katerina Zourou call such spaces the digital wilds: online communities and networks that were never designed for teaching and that no school controls.",
         "The evidence is strongest for vocabulary. In European countries where English-language media are everywhere, the time young people spend with English outside school is related to their vocabulary and often to their speaking and listening. Activities that make you act on the language, such as gaming, reading, and writing online, tend to show stronger links than background music. Steven Thorne and others also show that online communities draw learners into real registers and identities that textbooks rarely touch.",
-        "Two cautions. Most of this research is correlational, so stronger learners may simply choose more English media. And the benefits are uneven: informal use builds fluency and everyday vocabulary faster than accuracy or academic writing, and it depends on access, time, and whether your language has much media at all. English is the easy case. The field now treats classroom and wild learning as partners, with teachers helping students carry each into the other."
+        "Two cautions. Most of this research is correlational, so stronger learners may simply choose more English media. And the benefits are uneven: informal use builds fluency and everyday vocabulary faster than accuracy or academic writing, and it depends on access, time, and whether your language has much media at all. English is the easy case. The field now treats classroom and wild learning as partners, with teachers helping students carry each into the other.",
+        "James Paul Gee (2004) called such places affinity spaces: people come together around a shared interest without needing to be members of anything, in contrast to a community of practice. Newcomers and experts share the same space, there are many ways to take part, and knowledge is spread across people and tools."
       ],
       "example": "For her dissertation, Sundqvist had 80 Swedish ninth graders log their time on English activities outside school in two week-long diaries, then tested their speaking and vocabulary. Students who spent more time with extramural English scored higher on both, and the link was stronger for vocabulary. What they did mattered too: gaming, using the internet, and reading were more closely tied to scores than listening to music or watching TV and films.",
       "whyItMatters": "Many students' best language practice never shows up on a transcript. Asking what they play, watch, and read tells you a lot about their level and motivation, and it gives you something concrete to build on when you recommend courses or study abroad.",
@@ -102,6 +110,7 @@
           "reality": "The research shows a relationship, not proof of cause, and informal learning is patchy. It favors everyday words and fluency over accuracy and formal writing, and it favors learners with access and time."
         }
       ],
+      "inClass": "Ask students which online communities they already take part in, and in which languages. Then design an assignment that uses the genre and audience of one of them, such as a review, a guide or a piece of fan fiction. Use class time to go over what happened when they posted it or tried it out.",
       "terms": [
         {
           "term": "extramural English",
@@ -138,6 +147,11 @@
           "year": 2016,
           "kind": "book",
           "url": "https://doi.org/10.1057/978-1-137-46048-6"
+        },
+        {
+          "cite": "Gee, J. P. (2004). Situated language and learning: A critique of traditional schooling. Routledge.",
+          "year": 2004,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -245,7 +259,8 @@
       "explain": [
         "For years, online translators produced clumsy output that teachers could spot at a glance, and the standard policy was a ban. That changed in the mid-2010s, when services such as Google Translate moved to neural machine translation, which uses neural networks trained on huge collections of translated text to translate whole sentences in context. Output for major language pairs became fluent, often cleaner than a learner's own writing, and much harder to detect.",
         "Surveys keep finding that most language students use these tools, whatever the syllabus says. So many researchers now argue for machine translation literacy, a term associated with Lynne Bowker: knowing how the tools work, when they are appropriate, how to write input they handle well, and how to check and revise the output. Cynthia Ducar and Deborah Schocket make the classroom case: design tasks where pasting into a translator does not help, and teach students what it gets wrong.",
-        "What it gets wrong is fairly predictable. Translators stumble on idioms, register (how formal or casual to be), cultural references, and anything that depends on who is speaking to whom. They work far less well for languages with little translated text online. The debate is not over. Some teachers hold that beginners who lean on translation skip the effort that builds their own system, and evidence on long-term learning is thin. Few now think an unenforceable ban is the answer."
+        "What it gets wrong is fairly predictable. Translators stumble on idioms, register (how formal or casual to be), cultural references, and anything that depends on who is speaking to whom. They work far less well for languages with little translated text online. The debate is not over. Some teachers hold that beginners who lean on translation skip the effort that builds their own system, and evidence on long-term learning is thin. Few now think an unenforceable ban is the answer.",
+        "Translators can also carry bias from their training text. Prates and colleagues (2020) had Google Translate render sentences from languages with gender-neutral pronouns into English. Jobs in science and engineering came out as 'he' far more often than real employment figures would predict."
       ],
       "example": "A second-year French student drafts an email to a host university by typing English into a translator. One sentence may come back with tu, the informal 'you', and another with vous, the formal one, because English 'you' gives the tool nothing to go on. In a machine translation literacy lesson, the class spots the clash, decides which form fits a letter to a stranger, rewrites the English input to make the relationship clear, and compares the results.",
       "whyItMatters": "Students will ask whether using a translator is cheating, and policies differ from one instructor to the next. You can point them to the syllabus and explain both positions: using the tool well is a real-world skill, and leaning on it too early can replace the practice a course is for.",
@@ -260,6 +275,7 @@
           "reality": "Translators handle routine information well. They do not build relationships, read a room, or carry cultural knowledge, and they are weakest for the many languages with little data."
         }
       ],
+      "inClass": "Have learners translate a proverb, an apology and an invitation with a machine translator, then judge the results with a speaker of the language. What the tool got wrong, such as a missing level of politeness, makes a good lesson on what culture adds to a message.",
       "terms": [
         {
           "term": "neural machine translation",
@@ -300,6 +316,11 @@
           "year": 2022,
           "kind": "article",
           "url": "https://doi.org/10.5070/l214151760"
+        },
+        {
+          "cite": "Prates, M. O. R., Avelar, P. H., & Lamb, L. C. (2020). Assessing gender bias in machine translation: A case study with Google Translate. Neural Computing and Applications, 32(10), 6363–6381.",
+          "year": 2020,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -413,6 +434,7 @@
           "reality": "The tools supply practice and feedback at scale. They do not set goals, notice what one learner needs, build a classroom community, or hold anyone accountable."
         }
       ],
+      "inClass": "Have learners ask a chatbot to write a short apology and an invitation in the language they are learning, then judge the results with a speaker of that language. What the tool gets wrong, such as a missing level of politeness, makes a good lesson on what culture adds and on where a human check matters most.",
       "terms": [
         {
           "term": "generative AI",

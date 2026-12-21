@@ -240,7 +240,8 @@
       "explain": [
         "A population is everyone a researcher wants to say something about. A sample is the smaller group actually studied. With random sampling, every member of the population has an equal chance of being chosen, which lets findings generalize with a known margin of error. Language research almost never manages this. Most studies use convenience samples: whoever is available, usually the researcher's own students or volunteers from nearby classes.",
         "The result is a skewed evidence base. Sible Andringa and Aline Godfroid, among others, have argued that the field's participants are mostly university students, mostly literate and well schooled, and mostly learning English or a handful of other major languages. Psychologists call such samples WEIRD: Western, educated, industrialized, rich and democratic. Reviews of study quality by Luke Plonsky add that samples are often small, which makes any single result unstable.",
-        "That matters because the missing learners may learn differently. Adults with little schooling, child migrants, refugees, heritage speakers and learners of Indigenous languages are all thinly represented. A finding about how literate undergraduates respond to grammar correction is not automatically a finding about them. Qualitative researchers answer the problem differently. They choose a few cases on purpose and describe them in detail, so readers can judge what transfers to their own setting."
+        "That matters because the missing learners may learn differently. Adults with little schooling, child migrants, refugees, heritage speakers and learners of Indigenous languages are all thinly represented. A finding about how literate undergraduates respond to grammar correction is not automatically a finding about them. Qualitative researchers answer the problem differently. They choose a few cases on purpose and describe them in detail, so readers can judge what transfers to their own setting.",
+        "The classic warning is the 1936 Literary Digest poll. The magazine collected over two million mailed ballots and predicted that Franklin Roosevelt would lose the presidential election. He won easily. Peverill Squire (1988) later found that both the magazine's sample and the response to it were biased, and that if everyone polled had responded, it would at least have picked Roosevelt as the winner."
       ],
       "example": "Martha Bigelow and Elaine Tarone asked a question the field had skipped: what if the learner cannot read? Working with Somali teenagers and young adults in Minnesota who had little formal schooling, their team found that the less literate learners had more trouble repeating back a corrected version of their own question. Research on oral feedback had been built almost entirely on literate students and had not been tested on anyone else.",
       "whyItMatters": "Students arrive from very different lives. When research on language learners really means research on undergraduates in required English classes, advice drawn from it may not fit a heritage speaker, a returning adult or a refugee. Asking who was studied is the fastest check on any claim.",
@@ -255,6 +256,7 @@
           "reality": "They do not claim statistical generalization. They aim for transferability: enough detail about the people and the setting that a reader can judge how far the insights apply to a similar case."
         }
       ],
+      "inClass": "When reading a study, find out who the participants were and how they were recruited before looking at the results. Then ask which wider group the results can reasonably speak for. If your own students are not like the participants, treat the finding as a question to try out, not an answer.",
       "terms": [
         {
           "term": "population",
@@ -297,6 +299,11 @@
           "cite": "Tarone, E., Bigelow, M., & Hansen, K. (2009). Literacy and second language oracy. Oxford University Press.",
           "year": 2009,
           "kind": "book"
+        },
+        {
+          "cite": "Squire, P. (1988). Why the 1936 Literary Digest poll failed. Public Opinion Quarterly, 52(1), 125–133.",
+          "year": 1988,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -471,7 +478,8 @@
       "explain": [
         "Before any test of significance, a researcher should describe the data. Central tendency says where the middle is. The mean is the arithmetic average. The median is the middle score when all are lined up in order. The mode is the most common score. Dispersion says how spread out the scores are. The range runs from lowest to highest. The standard deviation is, roughly, the typical distance of a score from the mean.",
         "Shape matters too. Many measures produce a normal distribution, the bell curve, with most scores near the middle and few at the ends. Others are skewed, with a long tail on one side. In a skewed set the mean gets pulled toward the tail, and the median is the better summary. Outliers, a few extreme scores, can do the same. Two classes can share a mean and look nothing alike.",
-        "Applied linguists such as Jenifer Larson-Hall have pressed the field to report descriptive statistics more fully: means, standard deviations, sample sizes and graphs of the actual data, not only a p-value. The reasoning is simple. Inferential tests assume things about the shape and spread of the data. If the description is missing, a reader cannot check those assumptions or judge how big a difference really is."
+        "Applied linguists such as Jenifer Larson-Hall have pressed the field to report descriptive statistics more fully: means, standard deviations, sample sizes and graphs of the actual data, not only a p-value. The reasoning is simple. Inferential tests assume things about the shape and spread of the data. If the description is missing, a reader cannot check those assumptions or judge how big a difference really is.",
+        "Francis Anscombe made the case for graphs in 1973 with four small data sets. All four have the same means, the same standard deviations and the same correlation. Plotted, one is a straight-line trend, one is a curve, one is a line with a single outlier, and one is a vertical stack with one stray point. The summary numbers cannot tell them apart."
       ],
       "example": "Two sections take the same 100-point placement test, and both average 70. In Section A, nearly everyone scores between 65 and 75, a standard deviation of about 3. In Section B, half score near 50 and half near 90, a standard deviation of about 20. Section A can be taught as one group. Section B is really two classes sharing a room. The mean alone hides this completely.",
       "whyItMatters": "Enrollment reports, placement results and course evaluations all arrive as averages. Asking for the spread, for the number of people behind an average, and for whether a few extreme cases are pulling it is the most useful habit for reading any table of numbers.",
@@ -486,6 +494,7 @@
           "reality": "They are the evidence. A significance test only says whether a difference is likely to be chance. The means and standard deviations tell you how large the difference is and whether it matters."
         }
       ],
+      "inClass": "Plot the data before calculating anything. A histogram shows skew, gaps and outliers that a mean hides. When reporting results, even for a single class, give a measure of center and a measure of spread together, such as the mean with the standard deviation, or the median with the range.",
       "terms": [
         {
           "term": "mean",
@@ -525,6 +534,11 @@
           "year": 2015,
           "kind": "article",
           "url": "https://doi.org/10.1111/lang.12115"
+        },
+        {
+          "cite": "Anscombe, F. J. (1973). Graphs in statistical analysis. The American Statistician, 27(1), 17–21.",
+          "year": 1973,
+          "kind": "article"
         }
       ],
       "prereqs": [

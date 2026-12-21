@@ -89,6 +89,7 @@
           "reality": "Admission tests are general. A placement test is tuned to the levels and skills of one program, so it can separate students whom a broad test lumps together. Programs may still exempt very high scorers."
         }
       ],
+      "inClass": "When a student asks whether a TOEFL score can waive a requirement, the question underneath is whether that test was built to make that decision. Usually it measures something nearby, which is why programs run their own placement. Explaining this helps the student see the program's test as a different tool, not a second hurdle.",
       "terms": [
         {
           "term": "proficiency test",
@@ -163,6 +164,7 @@
           "reality": "A cut score can be added to any test. What makes a test criterion-referenced is that its content and its scores are tied to clearly described objectives or standards."
         }
       ],
+      "inClass": "Treat a classroom test as criterion-referenced. Write the items from the course objectives, keep an item that everyone gets right if it covers an objective, and report results as the objectives each student has met. A rank in the class tells a student little about what to work on next.",
       "terms": [
         {
           "term": "norm-referenced test",
@@ -317,6 +319,7 @@
           "reality": "\"Language\" is too broad to test whole. Every test makes choices about which abilities count. Stating them openly is what lets others check whether the scores mean what is claimed."
         }
       ],
+      "inClass": "When a program says it needs a test, ask what exactly the score should tell it. 'We need a placement test' is a request for a product. 'We need to know who can follow an academic lecture without support' names a construct, and a test can be designed for it. State the construct first, then write the tasks.",
       "terms": [
         {
           "term": "construct",
@@ -379,7 +382,8 @@
       "explain": [
         "If a student took the same test again tomorrow, or a different rater scored her essay, would the result be the same? Reliability is the degree to which it would. Scores always carry some noise from things unrelated to ability: a bad night's sleep, a lucky guess, a strict rater, an odd set of questions. The more of a score that reflects such noise, the less reliable it is.",
         "Consistency is checked in several ways. Test-retest reliability compares two occasions. Parallel-forms reliability compares two versions of a test. Internal consistency asks whether the items hang together, and is often reported as Cronbach's alpha, a coefficient that usually falls between 0 and 1. Inter-rater reliability asks whether different raters agree, and intra-rater reliability whether one rater agrees with herself over time. Longer tests, clear rubrics and trained raters generally give more consistent scores.",
-        "No test reaches perfect reliability, so testers estimate the standard error of measurement, the amount a score would typically wobble on retesting. That turns a score into a band, not a point, which matters most near a cutoff. Two more cautions: reliability belongs to a set of scores from a particular group, not to the test itself, and a test can be highly consistent while measuring the wrong thing."
+        "No test reaches perfect reliability, so testers estimate the standard error of measurement, the amount a score would typically wobble on retesting. That turns a score into a band, not a point, which matters most near a cutoff. Two more cautions: reliability belongs to a set of scores from a particular group, not to the test itself, and a test can be highly consistent while measuring the wrong thing.",
+        "The theory behind this, classical test theory, grew out of Charles Spearman's work in 1904. It treats every observed score as a true score plus error. Reliability is then the share of the variation in observed scores that comes from true differences among test takers, and formulas such as Cronbach's alpha (1951) estimate it from a single administration of the test."
       ],
       "example": "Suppose a placement test has a cutoff of 60 for the advanced class and a standard error of measurement of about 3 points. Kai scores 58. One standard error either way gives 55 to 61, a band that holds the true score about two times in three; two standard errors (52 to 64) gives about 95 percent. Both bands straddle the cutoff, so a careful program would not treat 58 as a firm no. It would look at a writing sample or let the first-week teacher confirm the placement.",
       "whyItMatters": "Students near a cutoff ask whether two points really separate them from the next level. Honestly, often not. Knowing that scores are bands gives you grounds to support a retest, a second rating or a review, and to distrust decisions made on tiny score differences.",
@@ -394,6 +398,7 @@
           "reality": "A difference smaller than the measurement error cannot be told apart from noise. Treating neighboring scores as different abilities reads more precision into the test than it has."
         }
       ],
+      "inClass": "Treat a score near a cutoff as a band. If the standard error of measurement is three points and the cutoff is 70, a student with 68 may well have a true score above it. Ask how many students sit close enough to the line that a retake could flip them, and give them a second rating or sample.",
       "terms": [
         {
           "term": "standard error of measurement",
@@ -431,6 +436,11 @@
           "cite": "Brown, J. D. (2005). Testing in language programs: A comprehensive guide to English language assessment (New ed.). McGraw-Hill.",
           "year": 2005,
           "kind": "book"
+        },
+        {
+          "cite": "Spearman, C. (1904). The proof and measurement of association between two things. The American Journal of Psychology, 15(1).",
+          "year": 1904,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -470,6 +480,7 @@
           "reality": "They are linked. Inconsistent scores cannot support any interpretation, so reliability is usually treated as a precondition for validity. But consistency alone proves nothing about what scores mean."
         }
       ],
+      "inClass": "When someone says a test 'has been validated', ask: for what use? A test with strong support as a measure of general proficiency has no automatic support as a placement tool for one program. Before a score is used for a new decision, ask what evidence links that score to that decision.",
       "terms": [
         {
           "term": "validation",
@@ -542,6 +553,7 @@
           "reality": "Validity belongs to particular interpretations and uses of scores. The same test can be well supported for placement and poorly supported for admission, and the argument has to be revisited whenever the use changes."
         }
       ],
+      "inClass": "Before using a score for a decision, write the chain out in one sentence: this score shows this ability, and this ability justifies this decision. Then ask which link has the least evidence behind it. That link is where to look, and where to gather more evidence, before trusting the decision.",
       "terms": [
         {
           "term": "interpretation and use argument",
@@ -756,6 +768,7 @@
           "reality": "Looking authentic is not enough. One task is a small sample, and performance varies from task to task. Validity depends on evidence that the scores support the decision being made."
         }
       ],
+      "inClass": "If a course teaches interaction, the test has to include interaction. A course that practices discussion all term and then tests only a monologue tells students that discussion did not count, and the next class will prepare for the monologue. Pairs or small groups, scored on how speakers respond to each other, keep test and teaching aligned.",
       "terms": [
         {
           "term": "task",
@@ -900,8 +913,13 @@
         {
           "myth": "A difficult item is a bad item.",
           "reality": "What matters is whether the item discriminates and whether its difficulty suits the test's purpose. A hard item that strong students get right and weak students miss is doing its job."
+        },
+        {
+          "myth": "The harder an item, the better it is.",
+          "reality": "An item that almost everyone misses gives as little information as one that everyone gets right. On a test meant to rank people, what matters is whether stronger test takers answer it correctly more often than weaker ones."
         }
       ],
+      "inClass": "After a quiz, work out the proportion of students who got each item right. Look first at items that high scorers missed and low scorers got right. These usually have a wrong answer key, two defensible answers or misleading wording. Fix or drop them before the scores count.",
       "terms": [
         {
           "term": "item facility",
@@ -1031,7 +1049,8 @@
       "explain": [
         "When people score an essay or a speaking sample, they need a shared description of what each score level looks like. That description is a rating scale, or rubric. A holistic rubric asks for one score based on an overall impression. An analytic rubric breaks the judgment into criteria and asks for a score on each. A well-known early example, the ESL Composition Profile, scores content, organization, vocabulary, language use and mechanics.",
         "Each choice has a price. Holistic scoring is fast, which matters when thousands of placement essays are waiting, and it resembles how readers actually respond to a text. But a single 4 hides whether the writer has strong ideas and shaky grammar or the reverse, an uneven profile common among second language writers. Analytic scoring shows that profile and gives students feedback they can use. It takes longer, and raters often let one strong impression color every criterion.",
-        "Sara Cushing Weigle weighs the two against a test's purpose and concludes that neither is better in general. Liz Hamp-Lyons has been more critical of holistic scoring for second language writers, because of those uneven profiles. A quick placement decision may need only one dependable number. A writing course that wants to guide revision needs the detail. Whatever the type, a rubric states what its designers think good writing or speaking is, so its wording deserves scrutiny, and raters need training with sample performances to apply it the same way."
+        "Sara Cushing Weigle weighs the two against a test's purpose and concludes that neither is better in general. Liz Hamp-Lyons has been more critical of holistic scoring for second language writers, because of those uneven profiles. A quick placement decision may need only one dependable number. A writing course that wants to guide revision needs the detail. Whatever the type, a rubric states what its designers think good writing or speaking is, so its wording deserves scrutiny, and raters need training with sample performances to apply it the same way.",
+        "The weights in an analytic rubric are a statement of values. The Jacobs profile scores five components with different weights: content 30 points, organization 20, vocabulary 20, language use 25 and mechanics 5."
       ],
       "example": "Two instructors read the same placement essay. Using a holistic six-point scale, each reads it once and gives a 4, in about two minutes. Using an analytic rubric, they give it 5 for content, 4 for organization and 2 for language use. The holistic 4 places the student in a course. The analytic profile tells the teacher of that course that this writer has plenty to say and needs help with sentence-level grammar.",
       "whyItMatters": "Students ask what a score means and how to improve it. If you know whether a rubric is holistic or analytic, you know what the score can tell them. It also helps when a program designs its own placement essay or capstone rubric and has to choose between speed and detail.",
@@ -1046,6 +1065,7 @@
           "reality": "A rubric makes judgment more consistent and more open to inspection. Raters still interpret its wording, which is why programs train them with scored sample papers and check their agreement."
         }
       ],
+      "inClass": "Use an analytic rubric for classroom drafts, where the purpose is feedback, and hand it out with the assignment so students know what counts. Before grading with colleagues, score three sample papers together and talk through the differences. That short session does more for consistency than the choice of rubric.",
       "terms": [
         {
           "term": "descriptor",
@@ -1271,6 +1291,7 @@
           "reality": "They describe what users can do, as judged by experienced teachers and testers. They were not derived from research following learners over time, and real learners often have uneven profiles, for example stronger reading than speaking."
         }
       ],
+      "inClass": "When a student says 'my Japanese is intermediate', ask 'for what?' Reading manga, holding a job interview and writing a research summary are different achievements. A study abroad or minor decision usually depends on one of them, so find out which one before reading anything into the level.",
       "terms": [
         {
           "term": "can-do statement",
@@ -1428,6 +1449,7 @@
           "reality": "Studies in Sri Lanka and Hong Kong found that new exams changed lesson content faster than teaching methods. Teachers need training, materials and reasons of their own before a test changes how they teach."
         }
       ],
+      "inClass": "Design a course test so that the best way to prepare for it is the activity you want students doing. If the goal is speaking, the test has to include speaking. A grammar quiz will produce grammar study, whatever the syllabus says.",
       "terms": [
         {
           "term": "washback",
@@ -1496,7 +1518,8 @@
       "explain": [
         "Many language teachers grew frustrated with timed tests that capture a single moment. Alternative assessment gathers evidence differently: a portfolio of drafts and final pieces collected across a term, a learning journal, a one-on-one conference, a learner rating her own speaking against a checklist, or classmates giving each other structured feedback. The learner moves from being only the object of judgment to taking part in it.",
         "Supporters argue that these formats fit what is actually taught, show growth rather than a snapshot, and build the self-monitoring learners need outside class. Self-assessment tends to work better with concrete can-do statements ('I can order food in a restaurant') than with vague global ratings ('My speaking is good'), and learners get better at it with practice and training.",
-        "James Dean Brown and Thom Hudson argued in 1998 that 'alternatives in assessment' is the better phrase. These formats are not a separate world exempt from testing standards: a portfolio grade can be just as unreliable or unfair as a multiple-choice score. Liz Hamp-Lyons's work on writing portfolios shows what they need to be trustworthy: clear criteria, trained readers, and explicit decisions about what goes in and what counts."
+        "James Dean Brown and Thom Hudson argued in 1998 that 'alternatives in assessment' is the better phrase. These formats are not a separate world exempt from testing standards: a portfolio grade can be just as unreliable or unfair as a multiple-choice score. Liz Hamp-Lyons's work on writing portfolios shows what they need to be trustworthy: clear criteria, trained readers, and explicit decisions about what goes in and what counts.",
+        "Peer review can teach the reviewer as much as the writer. Lundstrom and Baker (2009) found that second language writing students who only reviewed classmates' papers improved their own writing more than students who only received reviews. Reading several attempts at the same task makes the criteria concrete, and problems are easier to see in someone else's draft than in your own."
       ],
       "example": "In an intermediate ESL writing course, each student keeps a portfolio of three essays, each with a first draft, peer comments made with a short checklist, and a revision. At the end of term the student writes a one-page reflection on how her writing changed and picks the piece that best shows it. Two teachers read every portfolio against the same rubric and compare their ratings before grades go in.",
       "whyItMatters": "Many language and Second Language Studies courses grade with portfolios, reflections or peer review, and students sometimes see these as soft or arbitrary. Knowing that they can be rigorous, and what makes them so, helps you explain course expectations and notice when a program needs clearer criteria.",
@@ -1505,8 +1528,13 @@
         {
           "myth": "Portfolios and self-assessment are informal, so reliability and validity don't apply to them.",
           "reality": "Any score used to make decisions needs to be consistent and meaningful. Portfolios need clear criteria, trained raters and checks on agreement, just as conventional tests do."
+        },
+        {
+          "myth": "Useful peer feedback needs more expertise than a classmate has.",
+          "reality": "Most of what a draft needs is a reader, not an expert. 'I couldn't tell what you were claiming here' is fully diagnostic, needs no authority, and points to the most common problem in a draft."
         }
       ],
+      "inClass": "Teach peer reviewers to describe their experience as readers instead of handing down verdicts. 'I lost the thread in this paragraph' gives the writer something to act on, while 'this paragraph is unclear' invites an argument. Ask writers to look for what caused a reader's reaction, not whether the reader was right, and always leave time to revise.",
       "terms": [
         {
           "term": "portfolio",
@@ -1546,6 +1574,11 @@
           "cite": "Brown, H. D., & Abeywickrama, P. (2019). Language assessment: Principles and classroom practices (3rd ed.). Pearson.",
           "year": 2019,
           "kind": "book"
+        },
+        {
+          "cite": "Lundstrom, K., & Baker, W. (2009). To give is better than to receive: The benefits of peer review to the reviewer's own writing. Journal of Second Language Writing, 18(1), 30–43.",
+          "year": 2009,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1738,6 +1771,7 @@
           "reality": "Identical conditions can be unfair. A test taker with low vision given standard print is being tested on eyesight as well as reading. Fairness means a comparable opportunity to show the ability, which sometimes requires different conditions."
         }
       ],
+      "inClass": "Before giving a classroom test, read each passage and prompt asking what a student would need to know that the course did not teach: a sport, a holiday, a local custom. A uniform test that assumes background only some students have is standardized and unfair at once. Swap the topic, or teach the background first.",
       "terms": [
         {
           "term": "differential item functioning (DIF)",
@@ -1818,6 +1852,7 @@
           "reality": "Most critical testers accept that decisions need evidence. They ask for tests that are transparent, accountable to the people they affect, and judged partly by their consequences."
         }
       ],
+      "inClass": "Whenever a language requirement works as a gate, for a major, a job, a visa or a diploma, ask two questions: what is the decision actually for, and does this evidence bear on it? Advisors see the cost of gates whose purpose nobody can explain. Asking those questions out loud is often the first step toward changing one.",
       "terms": [
         {
           "term": "gatekeeping",

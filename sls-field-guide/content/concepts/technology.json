@@ -12,9 +12,10 @@
       "order": 1,
       "gist": "Computer-assisted language learning (CALL) is often told as three phases, from drills to communication to networks, each reflecting the teaching theory of its day.",
       "explain": [
-        "Computer-assisted language learning (CALL) means any use of computers to learn or teach a language. Mark Warschauer and Deborah Healey gave the field its best-known history in three phases. Behaviorist CALL treated the computer as a tireless drill partner. Communicative CALL used simulations and text reconstruction to get learners using language, not just repeating it. Integrative CALL, built on multimedia and the internet, connected learners to real texts and real people.",
+        "Computer-assisted language learning (CALL) means any use of computers to learn or teach a language. Mark Warschauer and Deborah Healey gave the field its best-known history in three phases. Behaviorist CALL, from the 1960s, treated the computer as a tireless drill partner. Communicative CALL, in the 1970s and 1980s, used simulations and text reconstruction to get learners using language, not just repeating it. Integrative CALL, from the 1990s, built on multimedia and the internet, connected learners to real texts and real people.",
         "The key point is that each phase followed a theory of learning as much as a machine. Drills came from behaviorism and audiolingual teaching. Communicative software came from the communicative movement. Networked projects came from social views of learning. The phases also overlap: drill programs never went away, and today's vocabulary apps are their direct descendants.",
-        "Stephen Bax criticized the scheme's labels and dates as unreliable and proposed his own three approaches: restricted, open and integrated. His goal was normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy had likewise stressed how varied CALL has always been. Most scholars now use the phases as a rough map, not a strict timeline."
+        "Stephen Bax criticized the scheme's labels and dates as unreliable and proposed his own three approaches: restricted, open and integrated. His goal was normalization: the stage at which technology is so embedded in everyday teaching that nobody remarks on it, like a pen or a book. Michael Levy had likewise stressed how varied CALL has always been. Most scholars now use the phases as a rough map, not a strict timeline.",
+        "Each new wave also brings large hopes. Golonka and colleagues (2014) surveyed the published studies of technologies for foreign language learning and found limited evidence of effectiveness overall, with the strongest support for automatic speech recognition in pronunciation training."
       ],
       "example": "Picture one Spanish learner across three eras. In the first, she types verb endings into a terminal that answers 'correct' or 'try again.' In the second, she and a partner argue in Spanish over a computer simulation about running a town, with the software as a prompt for talk. In the third, she builds a web page with a partner class in Mexico. Same goal, three different ideas of what the computer is for.",
       "whyItMatters": "Students and parents often judge a language program by its gadgets. This history gives you a better question: what view of learning sits behind the tool? It also helps you read course descriptions and software pitches, since a shiny new app can be a decades-old drill underneath.",
@@ -29,6 +30,7 @@
           "reality": "Research keeps pointing to the task and the teaching that the technology carries. A well-designed activity on old software can beat a poor one on the latest device."
         }
       ],
+      "inClass": "When someone proposes that a new tool will transform language learning, ask two questions. Which part of the learning problem does it address? And what happened the last few times a tool addressed that part? The answer usually shows what the new tool assumes learning is.",
       "terms": [
         {
           "term": "CALL",
@@ -67,6 +69,11 @@
           "year": 1997,
           "kind": "book",
           "url": "https://doi.org/10.1093/oso/9780198236320.001.0001"
+        },
+        {
+          "cite": "Golonka, E. M., Bowles, A. R., Frank, V. M., Richardson, D. L., & Freynik, S. (2014). Technologies for foreign language learning: A review of technology types and their effectiveness. Computer Assisted Language Learning, 27(1), 70–105.",
+          "year": 2014,
+          "kind": "article"
         }
       ],
       "prereqs": [],
@@ -151,7 +158,8 @@
       "explain": [
         "Carol Chapelle argued that a task in computer-assisted language learning (CALL) should be judged the way any language teaching task is judged: against what research says helps people learn. She set out six criteria. The first and most important is language learning potential, meaning how far the task gets learners to attend to useful features of the language. A task can be busy and fun and still score low here.",
         "The others fill in the picture. Learner fit asks whether the task suits these learners' level and characteristics. Meaning focus asks whether attention is mainly on communicating. Authenticity asks whether the task resembles language use learners care about outside class. Positive impact covers wider effects, such as study habits and confidence with technology. Practicality asks whether there are enough machines, time and support to run it.",
-        "Two points keep the framework honest. Evaluation depends on the situation, so the same software can be right for one class and wrong for another. And judging by inspection is not enough: Chapelle asked for evidence from what learners actually do and learn. Philip Hubbard offers a complementary method that starts from the teacher's approach and looks at how the software operates and whom it fits. Neither replaces a classroom trial."
+        "Two points keep the framework honest. Evaluation depends on the situation, so the same software can be right for one class and wrong for another. And judging by inspection is not enough: Chapelle asked for evidence from what learners actually do and learn. Philip Hubbard offers a complementary method that starts from the teacher's approach and looks at how the software operates and whom it fits. Neither replaces a classroom trial.",
+        "Rod Ellis's (2005) principles of instructed language learning, written for instruction in general, make a useful second checklist: a focus on meaning as well as form, attention to learners' developmental readiness, chances for output and interaction, and enough input to make any of it possible. Data privacy and accessibility also belong on the list when a tool will be required of students."
       ],
       "example": "A coordinator is choosing between two tools for first-year Japanese. One is a virtual reality tour of Tokyo with dazzling graphics, where students mostly look around. The other is a plain captioned video with pause-and-predict questions. Run through the criteria, the plain tool wins: it makes students attend to language they are ready for, keeps them focused on meaning, and works on the lab's old computers. The headset wins only on novelty.",
       "whyItMatters": "You will be asked whether an app, a platform or an AI tool is 'good.' These six questions let you answer without being a technologist, and they move the conversation from features and price to learners and evidence. They work just as well for a course's online component.",
@@ -166,6 +174,7 @@
           "reality": "Engagement is welcome, but it is not learning. The central question is whether the task leads learners to notice and use language they do not yet control."
         }
       ],
+      "inClass": "When a student asks whether an app is worth their time, ask what it is for. Most apps are decent at keeping vocabulary fresh and poor at anything that needs producing language or interacting. That makes them a supplement to a course, not a substitute, and a student can choose one with that job in mind.",
       "terms": [
         {
           "term": "language learning potential",
@@ -200,6 +209,11 @@
           "year": 2005,
           "kind": "article",
           "url": "https://doi.org/10.1558/cj.v23i1.93-138"
+        },
+        {
+          "cite": "Ellis, R. (2005). Principles of instructed language learning. System, 33(2), 209–224.",
+          "year": 2005,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -223,7 +237,8 @@
       "explain": [
         "The psychologist James J. Gibson coined the word affordance for what an environment offers an animal: a flat, firm surface affords walking for a person, though not for a fish. The key point is that an affordance is a relation. It lives neither in the object nor in the user, but in how the two fit together.",
         "Leo van Lier brought the idea into language learning as part of an ecological view of learning. For him, the language around a learner is full of potential meaning, but it becomes an affordance only when an active learner perceives it and can act on it. A text chat affords time to plan a sentence; a video call affords gesture and facial expression. Neither matters if the learner never uses it.",
-        "CALL researchers use the term to explain mixed results. A discussion forum that sparks rich writing in one class sits empty in another, because the people, task and setting differ. The concept warns against listing a technology's features as if they guaranteed learning. Critics note that the word is often used loosely, as a fancy synonym for feature, which loses the point that it depends on the perceiver."
+        "CALL researchers use the term to explain mixed results. A discussion forum that sparks rich writing in one class sits empty in another, because the people, task and setting differ. The concept warns against listing a technology's features as if they guaranteed learning. Critics note that the word is often used loosely, as a fancy synonym for feature, which loses the point that it depends on the perceiver.",
+        "Van Lier (2000) offered affordance as a replacement for 'input'. Input suggests language delivered to a passive receiver. An affordance is something in the environment that an active learner notices and uses. This is why the same app produces very different results for different people."
       ],
       "example": "Two sections of an intermediate Korean course use the same voice-message app. In one, the teacher asks students to record a one-minute weekly diary and reply to a classmate's. Shy students say they like being able to rerecord until they are happy. In the other section, the app is offered as optional extra practice, and almost no one opens it. The app is identical; what it affords depends on the task and the learners.",
       "whyItMatters": "It gives you a calm answer when someone asks whether a platform is \"good for language learning\". The honest reply is that it depends on who is using it and for what. That helps when departments choose tools or when you advise students about apps.",
@@ -232,8 +247,13 @@
         {
           "myth": "If a platform has the right features, it will improve learning.",
           "reality": "Features are only potential. They become affordances when learners notice them and a task gives a reason to use them, which is why the same software produces very different results in different classes."
+        },
+        {
+          "myth": "An ecological approach to language learning is about nature or environmental topics.",
+          "reality": "Ecology here means studying an organism in its surroundings. The claim is that a learner cannot be understood apart from the setting: the people, objects, activities and signs the learner perceives and acts on."
         }
       ],
+      "inClass": "When choosing a technology for a lesson, skip the feature list. Ask what your learners, at their level and with their habits, will be able to do with it that they could not do before, and what it makes harder. Then plan a task that gives them a reason to use it.",
       "terms": [
         {
           "term": "affordance",
@@ -259,6 +279,11 @@
           "year": 2004,
           "kind": "book",
           "url": "https://doi.org/10.1007/1-4020-7912-5"
+        },
+        {
+          "cite": "van Lier, L. (2000). From input to affordance: Social-interactive learning from an ecological perspective. In J. P. Lantolf (Ed.), Sociocultural theory and second language learning. Oxford University Press.",
+          "year": 2000,
+          "kind": "chapter"
         }
       ],
       "prereqs": [
@@ -857,7 +882,8 @@
       "explain": [
         "Mobile-assisted language learning (MALL) is the use of phones and other handheld devices for language learning. Its promise is about time and place. A phone is always in the pocket, so study can happen in short bursts on a bus, be spread across the day, and reach into real settings such as a market or a museum. Agnes Kukulska-Hulme has argued that the real opportunity is learning that moves with the learner, including speaking, listening and collaboration.",
         "Practice has lagged behind that vision. Reviews by Kukulska-Hulme and Lesley Shield, and later by Jack Burston, found that most projects simply delivered content, mainly vocabulary and quizzes, to a small screen. Burston also found that few of the many published MALL studies were rigorous enough to show clear learning outcomes: they were short, small, and often lacked a comparison group. The gains reported are real but narrower than the enthusiasm suggests.",
-        "Glenn Stockwell's studies in Japan added a sobering observation. Given the choice of doing vocabulary activities on a phone or a computer, many students avoided the phone, and activities done on phones tended to take longer. Students own phones for social life and do not automatically see them as study tools. Devices have changed since, but the gap between owning one and studying on it persists. Use rises when mobile work is part of the course, with training and clear purposes."
+        "Glenn Stockwell's studies in Japan added a sobering observation. Given the choice of doing vocabulary activities on a phone or a computer, many students avoided the phone, and activities done on phones tended to take longer. Students own phones for social life and do not automatically see them as study tools. Devices have changed since, but the gap between owning one and studying on it persists. Use rises when mobile work is part of the course, with training and clear purposes.",
+        "Glenn Stockwell and Philip Hubbard (2013) drew such findings into principles for the field. They include keeping activities short, allowing for differences among learners and devices, limiting distraction, and training learners to use the tools."
       ],
       "example": "Picture a first-year Chinese course that mentions a flashcard app in week one and never again. By midterm, a handful of students still open it. The next year the instructor assigns ten minutes a day, shows students how to set reminders, starts each class with a two-minute quiz drawn from the app, and has students photograph and caption signs around town. Most keep going all semester, because the phone work now counts and connects.",
       "whyItMatters": "Students constantly ask whether an app can replace a class. MALL research gives a fair answer: phones are excellent for regular, bite-sized practice, and they work best inside a course that gives the practice a purpose. It also explains why well-meant 'download this app' advice so often fades.",
@@ -872,6 +898,7 @@
           "reality": "Shrinking a course onto a phone wastes the device. Its strengths are short, frequent sessions and access to language in real places, and good mobile tasks are designed around those."
         }
       ],
+      "inClass": "Start from the learning problem, such as too little speaking time or no feedback on writing, and then ask whether a phone task solves it. Keep mobile activities short, since phone study happens in brief, interrupted sessions, and show students how to do them before expecting them to.",
       "terms": [
         {
           "term": "MALL",
@@ -908,6 +935,12 @@
           "year": 2015,
           "kind": "article",
           "url": "https://doi.org/10.1017/s0958344014000159"
+        },
+        {
+          "cite": "Stockwell, G., & Hubbard, P. (2013). Some emerging principles for mobile-assisted language learning. The International Research Foundation for English Language Education.",
+          "year": 2013,
+          "kind": "report",
+          "url": "https://www.tirfonline.org/resource/2013-october-mall-some-emerging-principles-for-mobile-assisted-language-learning/"
         }
       ],
       "prereqs": [
@@ -931,7 +964,8 @@
       "explain": [
         "Commercial apps such as Duolingo, Babbel, and Busuu break a language into lessons of a few minutes. Most of the work is translating, matching, and filling gaps, with instant right-or-wrong feedback. Around the drills sits gamification, the use of game elements such as points, levels, leaderboards, and streaks (a count of days practiced in a row) in something that is not a game. The design goal is simple: get you to come back tomorrow.",
         "Independent studies find that people who keep using an app do learn. Gains show up most clearly in vocabulary, basic grammar, and reading or listening, and learners who put in more time tend to gain more. Evidence on speaking is thinner and more mixed, because tapping word tiles is not the same as finding your own words in a live conversation. Studies commissioned by app companies have reported stronger results than independent ones, so it is worth asking who funded a number.",
-        "The bigger problem is persistence. Many people who download an app stop within weeks, and studies lose participants along the way, so results describe those who stayed. Streaks can also shift the goal from learning to protecting the streak. Researchers such as Shawn Loewen treat apps as a useful supplement and a good on-ramp, not a replacement for sustained instruction and real interaction. Whether an app alone can produce communicative proficiency is still debated."
+        "The bigger problem is persistence. Many people who download an app stop within weeks, and studies lose participants along the way, so results describe those who stayed. Streaks can also shift the goal from learning to protecting the streak. Researchers such as Shawn Loewen treat apps as a useful supplement and a good on-ramp, not a replacement for sustained instruction and real interaction. Whether an app alone can produce communicative proficiency is still debated.",
+        "Across education more broadly, Michael Sailer and Lisa Homner's (2020) meta-analysis found small benefits of gamification for learning, motivation and behavior, with a good deal of variation between studies."
       ],
       "example": "Loewen and colleagues followed nine adults who studied beginning Turkish on Duolingo for a semester and tested them before and after. The group improved on the language measures, and those who logged more time tended to gain more. Participants liked the app's flexibility and game elements, but they also described motivation that came and went and frustration with the instructional materials.",
       "whyItMatters": "Students arrive with a long streak and ask whether they still need a class. You can honor the habit and still be honest: the app built vocabulary and routine, and a course adds interaction, feedback, and extended speaking and writing, which the app mostly cannot give.",
@@ -946,6 +980,7 @@
           "reality": "Game elements do not teach anything by themselves, but they can keep people practicing, and time spent practicing goes with gains. The risk is that the points become the goal."
         }
       ],
+      "inClass": "When evaluating an app, ask what earns the reward. If points come from opening the app or tapping quickly, the game is rewarding attendance. Look for designs where the reward depends on recalling or using the language, and suggest students judge their week by what they can now say, not by the streak.",
       "terms": [
         {
           "term": "gamification",
@@ -981,6 +1016,11 @@
           "year": 2017,
           "kind": "article",
           "url": "https://doi.org/10.1558/cj.27623"
+        },
+        {
+          "cite": "Sailer, M., & Homner, L. (2020). The gamification of learning: A meta-analysis. Educational Psychology Review, 32(1), 77–112.",
+          "year": 2020,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1153,7 +1193,8 @@
       "explain": [
         "Pia Sundqvist introduced the term extramural English (literally, English outside the walls) for any contact with the language outside the classroom that the learner starts, not the teacher. It covers gaming, streaming shows, music, video sites, fan communities, and social media. Researchers such as Shannon Sauro and Katerina Zourou call such spaces the digital wilds: online communities and networks that were never designed for teaching and that no school controls.",
         "The evidence is strongest for vocabulary. In European countries where English-language media are everywhere, the time young people spend with English outside school is related to their vocabulary and often to their speaking and listening. Activities that make you act on the language, such as gaming, reading, and writing online, tend to show stronger links than background music. Steven Thorne and others also show that online communities draw learners into real registers and identities that textbooks rarely touch.",
-        "Two cautions. Most of this research is correlational, so stronger learners may simply choose more English media. And the benefits are uneven: informal use builds fluency and everyday vocabulary faster than accuracy or academic writing, and it depends on access, time, and whether your language has much media at all. English is the easy case. The field now treats classroom and wild learning as partners, with teachers helping students carry each into the other."
+        "Two cautions. Most of this research is correlational, so stronger learners may simply choose more English media. And the benefits are uneven: informal use builds fluency and everyday vocabulary faster than accuracy or academic writing, and it depends on access, time, and whether your language has much media at all. English is the easy case. The field now treats classroom and wild learning as partners, with teachers helping students carry each into the other.",
+        "James Paul Gee (2004) called such places affinity spaces: people come together around a shared interest without needing to be members of anything, in contrast to a community of practice. Newcomers and experts share the same space, there are many ways to take part, and knowledge is spread across people and tools."
       ],
       "example": "For her dissertation, Sundqvist had 80 Swedish ninth graders log their time on English activities outside school in two week-long diaries, then tested their speaking and vocabulary. Students who spent more time with extramural English scored higher on both, and the link was stronger for vocabulary. What they did mattered too: gaming, using the internet, and reading were more closely tied to scores than listening to music or watching TV and films.",
       "whyItMatters": "Many students' best language practice never shows up on a transcript. Asking what they play, watch, and read tells you a lot about their level and motivation, and it gives you something concrete to build on when you recommend courses or study abroad.",
@@ -1168,6 +1209,7 @@
           "reality": "The research shows a relationship, not proof of cause, and informal learning is patchy. It favors everyday words and fluency over accuracy and formal writing, and it favors learners with access and time."
         }
       ],
+      "inClass": "Ask students which online communities they already take part in, and in which languages. Then design an assignment that uses the genre and audience of one of them, such as a review, a guide or a piece of fan fiction. Use class time to go over what happened when they posted it or tried it out.",
       "terms": [
         {
           "term": "extramural English",
@@ -1204,6 +1246,11 @@
           "year": 2016,
           "kind": "book",
           "url": "https://doi.org/10.1057/978-1-137-46048-6"
+        },
+        {
+          "cite": "Gee, J. P. (2004). Situated language and learning: A critique of traditional schooling. Routledge.",
+          "year": 2004,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -1226,6 +1273,7 @@
       "gist": "Being literate today means making and reading meaning across many modes and media, such as video, image and links, not only reading and writing standard print.",
       "explain": [
         "In 1996 a group of scholars calling themselves the New London Group, including Bill Cope, Mary Kalantzis and Gunther Kress, proposed a pedagogy of multiliteracies. They argued that schools taught one narrow literacy, print in a single standard language, while real life demanded reading and producing texts that combine words, images, sound and layout across many languages and communities.",
+        "The group, ten scholars, met in New London, New Hampshire, in 1994, which gave it its name. Their pedagogy has four parts. Situated practice means immersion in meaningful use. Overt instruction means explicit teaching of how texts work. Critical framing means stepping back to ask whose interests a text serves. Transformed practice means applying what was learned in a new context or form.",
         "Their key idea is design. Writers and readers draw on available resources (modes, genres, languages) and remake them into something new. Kress developed this into a theory of multimodality, the study of how different modes, such as image, color and gesture, each carry meaning. Richard Kern brought these ideas into foreign language teaching, treating literacy as cultural and creative, not just decoding.",
         "Digital literacies apply the same thinking to screens: writing a post for a specific audience, judging a source, remixing a video, moving through hypertext. Critics note that the framework can be hard to assess and to fit into crowded syllabi, and that print literacy still matters. Most scholars now see the two as complementary, not competing."
       ],
@@ -1236,8 +1284,13 @@
         {
           "myth": "Multimodal projects like videos are an easy alternative to real writing.",
           "reality": "Well designed multimodal tasks demand careful language choices plus decisions about how image, sound and text work together for an audience. They are assessed on both, and many students find them harder than an essay."
+        },
+        {
+          "myth": "Multiliteracies means digital literacy.",
+          "reality": "The 'multi' refers to two things: the many modes used to make meaning, such as words, images, sound, gesture and space, and the many languages and cultures that readers and writers bring. A printed picture book is multimodal with no technology involved."
         }
       ],
+      "inClass": "Have students take apart a short video or advertisement mode by mode. What do the words say, what does the image add, and what does the music do? Then have them remake the message in another form, such as turning an essay into an infographic, and explain what changed.",
       "terms": [
         {
           "term": "multimodality",
@@ -1581,7 +1634,8 @@
       "explain": [
         "For years, online translators produced clumsy output that teachers could spot at a glance, and the standard policy was a ban. That changed in the mid-2010s, when services such as Google Translate moved to neural machine translation, which uses neural networks trained on huge collections of translated text to translate whole sentences in context. Output for major language pairs became fluent, often cleaner than a learner's own writing, and much harder to detect.",
         "Surveys keep finding that most language students use these tools, whatever the syllabus says. So many researchers now argue for machine translation literacy, a term associated with Lynne Bowker: knowing how the tools work, when they are appropriate, how to write input they handle well, and how to check and revise the output. Cynthia Ducar and Deborah Schocket make the classroom case: design tasks where pasting into a translator does not help, and teach students what it gets wrong.",
-        "What it gets wrong is fairly predictable. Translators stumble on idioms, register (how formal or casual to be), cultural references, and anything that depends on who is speaking to whom. They work far less well for languages with little translated text online. The debate is not over. Some teachers hold that beginners who lean on translation skip the effort that builds their own system, and evidence on long-term learning is thin. Few now think an unenforceable ban is the answer."
+        "What it gets wrong is fairly predictable. Translators stumble on idioms, register (how formal or casual to be), cultural references, and anything that depends on who is speaking to whom. They work far less well for languages with little translated text online. The debate is not over. Some teachers hold that beginners who lean on translation skip the effort that builds their own system, and evidence on long-term learning is thin. Few now think an unenforceable ban is the answer.",
+        "Translators can also carry bias from their training text. Prates and colleagues (2020) had Google Translate render sentences from languages with gender-neutral pronouns into English. Jobs in science and engineering came out as 'he' far more often than real employment figures would predict."
       ],
       "example": "A second-year French student drafts an email to a host university by typing English into a translator. One sentence may come back with tu, the informal 'you', and another with vous, the formal one, because English 'you' gives the tool nothing to go on. In a machine translation literacy lesson, the class spots the clash, decides which form fits a letter to a stranger, rewrites the English input to make the relationship clear, and compares the results.",
       "whyItMatters": "Students will ask whether using a translator is cheating, and policies differ from one instructor to the next. You can point them to the syllabus and explain both positions: using the tool well is a real-world skill, and leaning on it too early can replace the practice a course is for.",
@@ -1596,6 +1650,7 @@
           "reality": "Translators handle routine information well. They do not build relationships, read a room, or carry cultural knowledge, and they are weakest for the many languages with little data."
         }
       ],
+      "inClass": "Have learners translate a proverb, an apology and an invitation with a machine translator, then judge the results with a speaker of the language. What the tool got wrong, such as a missing level of politeness, makes a good lesson on what culture adds to a message.",
       "terms": [
         {
           "term": "neural machine translation",
@@ -1636,6 +1691,11 @@
           "year": 2022,
           "kind": "article",
           "url": "https://doi.org/10.5070/l214151760"
+        },
+        {
+          "cite": "Prates, M. O. R., Avelar, P. H., & Lamb, L. C. (2020). Assessing gender bias in machine translation: A case study with Google Translate. Neural Computing and Applications, 32(10), 6363–6381.",
+          "year": 2020,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1749,6 +1809,7 @@
           "reality": "The tools supply practice and feedback at scale. They do not set goals, notice what one learner needs, build a classroom community, or hold anyone accountable."
         }
       ],
+      "inClass": "Have learners ask a chatbot to write a short apology and an invitation in the language they are learning, then judge the results with a speaker of that language. What the tool gets wrong, such as a missing level of politeness, makes a good lesson on what culture adds and on where a human check matters most.",
       "terms": [
         {
           "term": "generative AI",

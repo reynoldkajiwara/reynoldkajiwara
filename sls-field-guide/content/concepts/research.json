@@ -240,7 +240,8 @@
       "explain": [
         "A population is everyone a researcher wants to say something about. A sample is the smaller group actually studied. With random sampling, every member of the population has an equal chance of being chosen, which lets findings generalize with a known margin of error. Language research almost never manages this. Most studies use convenience samples: whoever is available, usually the researcher's own students or volunteers from nearby classes.",
         "The result is a skewed evidence base. Sible Andringa and Aline Godfroid, among others, have argued that the field's participants are mostly university students, mostly literate and well schooled, and mostly learning English or a handful of other major languages. Psychologists call such samples WEIRD: Western, educated, industrialized, rich and democratic. Reviews of study quality by Luke Plonsky add that samples are often small, which makes any single result unstable.",
-        "That matters because the missing learners may learn differently. Adults with little schooling, child migrants, refugees, heritage speakers and learners of Indigenous languages are all thinly represented. A finding about how literate undergraduates respond to grammar correction is not automatically a finding about them. Qualitative researchers answer the problem differently. They choose a few cases on purpose and describe them in detail, so readers can judge what transfers to their own setting."
+        "That matters because the missing learners may learn differently. Adults with little schooling, child migrants, refugees, heritage speakers and learners of Indigenous languages are all thinly represented. A finding about how literate undergraduates respond to grammar correction is not automatically a finding about them. Qualitative researchers answer the problem differently. They choose a few cases on purpose and describe them in detail, so readers can judge what transfers to their own setting.",
+        "The classic warning is the 1936 Literary Digest poll. The magazine collected over two million mailed ballots and predicted that Franklin Roosevelt would lose the presidential election. He won easily. Peverill Squire (1988) later found that both the magazine's sample and the response to it were biased, and that if everyone polled had responded, it would at least have picked Roosevelt as the winner."
       ],
       "example": "Martha Bigelow and Elaine Tarone asked a question the field had skipped: what if the learner cannot read? Working with Somali teenagers and young adults in Minnesota who had little formal schooling, their team found that the less literate learners had more trouble repeating back a corrected version of their own question. Research on oral feedback had been built almost entirely on literate students and had not been tested on anyone else.",
       "whyItMatters": "Students arrive from very different lives. When research on language learners really means research on undergraduates in required English classes, advice drawn from it may not fit a heritage speaker, a returning adult or a refugee. Asking who was studied is the fastest check on any claim.",
@@ -255,6 +256,7 @@
           "reality": "They do not claim statistical generalization. They aim for transferability: enough detail about the people and the setting that a reader can judge how far the insights apply to a similar case."
         }
       ],
+      "inClass": "When reading a study, find out who the participants were and how they were recruited before looking at the results. Then ask which wider group the results can reasonably speak for. If your own students are not like the participants, treat the finding as a question to try out, not an answer.",
       "terms": [
         {
           "term": "population",
@@ -297,6 +299,11 @@
           "cite": "Tarone, E., Bigelow, M., & Hansen, K. (2009). Literacy and second language oracy. Oxford University Press.",
           "year": 2009,
           "kind": "book"
+        },
+        {
+          "cite": "Squire, P. (1988). Why the 1936 Literary Digest poll failed. Public Opinion Quarterly, 52(1), 125–133.",
+          "year": 1988,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -749,7 +756,8 @@
       "explain": [
         "Before any test of significance, a researcher should describe the data. Central tendency says where the middle is. The mean is the arithmetic average. The median is the middle score when all are lined up in order. The mode is the most common score. Dispersion says how spread out the scores are. The range runs from lowest to highest. The standard deviation is, roughly, the typical distance of a score from the mean.",
         "Shape matters too. Many measures produce a normal distribution, the bell curve, with most scores near the middle and few at the ends. Others are skewed, with a long tail on one side. In a skewed set the mean gets pulled toward the tail, and the median is the better summary. Outliers, a few extreme scores, can do the same. Two classes can share a mean and look nothing alike.",
-        "Applied linguists such as Jenifer Larson-Hall have pressed the field to report descriptive statistics more fully: means, standard deviations, sample sizes and graphs of the actual data, not only a p-value. The reasoning is simple. Inferential tests assume things about the shape and spread of the data. If the description is missing, a reader cannot check those assumptions or judge how big a difference really is."
+        "Applied linguists such as Jenifer Larson-Hall have pressed the field to report descriptive statistics more fully: means, standard deviations, sample sizes and graphs of the actual data, not only a p-value. The reasoning is simple. Inferential tests assume things about the shape and spread of the data. If the description is missing, a reader cannot check those assumptions or judge how big a difference really is.",
+        "Francis Anscombe made the case for graphs in 1973 with four small data sets. All four have the same means, the same standard deviations and the same correlation. Plotted, one is a straight-line trend, one is a curve, one is a line with a single outlier, and one is a vertical stack with one stray point. The summary numbers cannot tell them apart."
       ],
       "example": "Two sections take the same 100-point placement test, and both average 70. In Section A, nearly everyone scores between 65 and 75, a standard deviation of about 3. In Section B, half score near 50 and half near 90, a standard deviation of about 20. Section A can be taught as one group. Section B is really two classes sharing a room. The mean alone hides this completely.",
       "whyItMatters": "Enrollment reports, placement results and course evaluations all arrive as averages. Asking for the spread, for the number of people behind an average, and for whether a few extreme cases are pulling it is the most useful habit for reading any table of numbers.",
@@ -764,6 +772,7 @@
           "reality": "They are the evidence. A significance test only says whether a difference is likely to be chance. The means and standard deviations tell you how large the difference is and whether it matters."
         }
       ],
+      "inClass": "Plot the data before calculating anything. A histogram shows skew, gaps and outliers that a mean hides. When reporting results, even for a single class, give a measure of center and a measure of spread together, such as the mean with the standard deviation, or the median with the range.",
       "terms": [
         {
           "term": "mean",
@@ -803,6 +812,11 @@
           "year": 2015,
           "kind": "article",
           "url": "https://doi.org/10.1111/lang.12115"
+        },
+        {
+          "cite": "Anscombe, F. J. (1973). Graphs in statistical analysis. The American Statistician, 27(1), 17–21.",
+          "year": 1973,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -831,7 +845,8 @@
       "explain": [
         "Suppose a class taught with a new method scores higher than a comparison class. Was that the method, or just luck in who ended up in which room? Significance testing starts from a skeptical assumption called the null hypothesis: there is no real difference. It then asks how often chance alone would produce a gap at least this large. That probability is the p-value.",
         "By convention, when p falls below .05 the result is called statistically significant and the null hypothesis is rejected. The cutoff is a habit, not a law of nature. A p-value also depends heavily on sample size. With enough learners a trivial difference becomes significant, and with a small class a real, useful difference can fail the test.",
-        "This is why applied linguistics has grown wary of leaning on p alone. Critics such as John Norris and Luke Plonsky point out that the field's studies are often small, that yes-or-no verdicts hide how much was learned, and that journals favor significant results. Some scholars would drop the test altogether. The more common advice is to report it alongside effect sizes and confidence intervals, and to read those first."
+        "This is why applied linguistics has grown wary of leaning on p alone. Critics such as John Norris and Luke Plonsky point out that the field's studies are often small, that yes-or-no verdicts hide how much was learned, and that journals favor significant results. Some scholars would drop the test altogether. The more common advice is to report it alongside effect sizes and confidence intervals, and to read those first.",
+        "Ronald Fisher popularized significance testing and the .05 convention in 1925. Two errors are possible. A Type I error is a false alarm: if the null hypothesis is true, a .05 threshold gives a one-in-twenty chance of one. A Type II error is a miss. Power, the chance of detecting a real effect, depends on the size of the effect, the sample and the threshold. Running twenty tests of effects that do not exist will produce, on average, about one significant result by chance."
       ],
       "example": "Imagine a researcher comparing two vocabulary apps with 20 students each. The first group remembers 4 more words out of 40 on average, and the test gives p = .09. \"Not significant.\" She repeats the study with 200 students per group, finds the very same 4-word gap, and now p is below .001. Nothing about the apps changed. Only the sample size did, and with it the p-value.",
       "whyItMatters": "Students and news stories treat \"significant\" as meaning \"big\" or \"proven.\" Knowing what a p-value can and cannot say lets you read a results section calmly, and helps you reassure a student whose thesis study came out \"not significant\" that this is not the same as finding nothing.",
@@ -846,6 +861,7 @@
           "reality": "It shows only that the study could not rule out chance. Small studies often miss real effects. Absence of evidence is not evidence of absence."
         }
       ],
+      "inClass": "When an article reports a p-value, look beside it for the sample size and the effect size. A significant result from thousands of people may be trivial, and a non-significant one from fifteen people settles nothing. If the effect size is missing, say so when you summarize the study.",
       "terms": [
         {
           "term": "null hypothesis",
@@ -886,6 +902,11 @@
           "cite": "Brown, J. D. (1988). Understanding research in second language learning: A teacher's guide to statistics and research design. Cambridge University Press.",
           "year": 1988,
           "kind": "book"
+        },
+        {
+          "cite": "Fisher, R. A. (1925). Statistical methods for research workers. Oliver and Boyd.",
+          "year": 1925,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -911,7 +932,8 @@
       "explain": [
         "A p-value answers \"could this be chance?\" An effect size answers the question people actually care about: how much? The most common one, Cohen's d, expresses the gap between two group averages in standard deviation units, so studies that used different tests can be compared. A d of 1.0 means the groups sit one full standard deviation apart. For relationships, the correlation r does the same job on a scale from -1 to 1.",
         "A confidence interval puts a margin of error around the estimate. If a study reports d = 0.60 with a 95% interval from 0.10 to 1.10, the best guess is a moderate effect, but the data are compatible with anything from almost nothing to very large. Small samples give wide intervals. An interval that includes zero corresponds to a non-significant result, but it shows far more than the word \"non-significant\" does.",
-        "How big is big? Jacob Cohen offered rough labels for psychology: a d of 0.2 is small, 0.5 medium, 0.8 large. He meant them as a last resort. Luke Plonsky and Frederick Oswald examined a large body of second language studies and found that typical effects run larger, so they proposed benchmarks for the field: roughly 0.4 small, 0.7 medium and 1.0 large for comparisons between groups. Benchmarks are only a starting point. What an effect is worth still depends on cost, context and learners."
+        "How big is big? Jacob Cohen offered rough labels for psychology: a d of 0.2 is small, 0.5 medium, 0.8 large. He meant them as a last resort. Luke Plonsky and Frederick Oswald examined a large body of second language studies and found that typical effects run larger, so they proposed benchmarks for the field: roughly 0.4 small, 0.7 medium and 1.0 large for comparisons between groups. Benchmarks are only a starting point. What an effect is worth still depends on cost, context and learners.",
+        "The 95 percent describes the method, not any one interval. Jerzy Neyman set out the theory of confidence intervals in a 1937 paper, building on work from the early 1930s. If a study were repeated many times, with an interval built the same way each time, about 95 of every 100 intervals would contain the true value. A single interval either contains it or does not."
       ],
       "example": "Imagine two studies of the same pronunciation training. Study A, with 28 learners, reports d = 0.9, with a 95% confidence interval from 0.1 to 1.7. Study B, with 400 learners, reports d = 0.5, interval 0.3 to 0.7. A has the flashier number, but its interval is so wide that the true effect could be tiny or huge. B tells you much more: the training helps, by a modest but dependable amount.",
       "whyItMatters": "Effect sizes turn \"studies show it works\" into \"here is how much.\" That is the number a program needs when deciding whether a tutoring scheme, an app or a study abroad term is worth its cost, and the number to ask for when a claim sounds too good.",
@@ -926,6 +948,7 @@
           "reality": "Cohen offered them as a fallback for psychology. Typical effects in second language research run larger, so the field uses higher benchmarks and, better still, compares each result with similar studies."
         }
       ],
+      "inClass": "If a study reports only p-values, calculate the effect size yourself from the means and standard deviations it gives. Then compare it with other studies of the same kind of teaching. That comparison says more than a label such as 'medium' does, and it shows whether the result is unusual for its kind.",
       "terms": [
         {
           "term": "Cohen's d",
@@ -961,6 +984,11 @@
           "cite": "Cumming, G. (2012). Understanding the new statistics: Effect sizes, confidence intervals, and meta-analysis. Routledge.",
           "year": 2012,
           "kind": "book"
+        },
+        {
+          "cite": "Neyman, J. (1937). Outline of a theory of statistical estimation based on the classical theory of probability. Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences, 236(767), 333–380.",
+          "year": 1937,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -984,7 +1012,8 @@
       "explain": [
         "A correlation coefficient, written r, runs from −1 to +1 and shows how closely two measures rise and fall together, such as hours of reading and vocabulary size. Zero means no straight-line relationship. Regression goes further: it predicts an outcome, such as a proficiency score, from several predictors at once, and estimates each one's contribution while holding the others constant.",
         "The standing caution is that correlation does not show cause. Students who read more may know more words because reading teaches vocabulary, because knowing words makes reading easier, or because motivated students do both. Regression can control for measured variables but not for ones nobody measured. Causal claims need experiments, or at least strong designs and careful reasoning.",
-        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values."
+        "Mixed-effects models have become standard in much SLA research, a shift Ian Cunnings and others argued for. Many studies give the same people many items, so responses from one person, or to one item, are not independent. Mixed models build in that grouping, so results can generalize to new people and new items at once. Methodologists such as Luke Plonsky and Jenifer Larson-Hall have also pushed the field to report effect sizes and check assumptions, not just p-values.",
+        "Two cautions sit inside the numbers. In a straight-line relationship, r squared is the share of variation in one measure that the other accounts for, so r = .50 means 25 percent and r = .30 only 9 percent. And Francis Galton's 1886 study of parents' and children's heights, which gave regression its name, found that extreme scores tend to be followed by less extreme ones."
       ],
       "example": "Suppose a study of 150 university learners of Spanish finds that time spent watching Spanish-language television correlates moderately with listening scores. A regression adds motivation and years of study as predictors and finds that television time still predicts listening, but less strongly. That is useful, but it is not proof that television causes better listening: stronger listeners may simply enjoy watching more. A study that assigned viewing time would be needed to settle it.",
       "whyItMatters": "Correlational findings fill news stories and program reports: students who study abroad earn higher scores, for instance. Asking what else might explain the link, and whether anyone controlled for it, is a basic research literacy skill. It also helps students see why statistics courses matter for graduate study.",
@@ -999,6 +1028,7 @@
           "reality": "They add random effects that account for repeated responses from the same participants and to the same items. Ignoring that grouping can make results look more certain than they are."
         }
       ],
+      "inClass": "Make a scatterplot before computing r. The plot shows whether the relationship is a line, a curve or the work of one unusual point. A coefficient reported without a look at the plot is easy to misread. When reading a study, look for the plot, or at least for the means and spread of both measures.",
       "terms": [
         {
           "term": "correlation coefficient",
@@ -1039,6 +1069,11 @@
           "cite": "Larson-Hall, J. (2016). A guide to doing statistics in second language research using SPSS and R (2nd ed.). Routledge.",
           "year": 2016,
           "kind": "book"
+        },
+        {
+          "cite": "Galton, F. (1886). Regression towards mediocrity in hereditary stature. The Journal of the Anthropological Institute of Great Britain and Ireland, 15.",
+          "year": 1886,
+          "kind": "article"
         }
       ],
       "prereqs": [
@@ -1218,8 +1253,13 @@
         {
           "myth": "An interview simply records what a participant really thinks.",
           "reality": "Answers are built in the moment, in response to a particular interviewer and question. They are valuable data about how people present and make sense of experience, but not a transparent record of inner states or past events."
+        },
+        {
+          "myth": "Personal experience is too subjective to count as evidence about language.",
+          "reality": "For questions about motivation, identity, language loss and investment, the person's own account is the primary data. What makes it scholarship is analyzing it against concepts, not simply reporting it."
         }
       ],
+      "inClass": "Suggest a language history to a student who is deciding whether to pursue a language, or who wonders why one course felt impossible. Writing out when, where and with whom each language came and went often turns up the answer. Read it the way you would read any source: what does it leave out, and why?",
       "terms": [
         {
           "term": "narrative inquiry",
@@ -1515,7 +1555,8 @@
       "explain": [
         "Early research compared teaching methods by test scores alone, and the results were often inconclusive. Michael Long described the classroom as a 'black box': studies measured what went in and what came out but not what happened inside. Classroom-centered research opened the box, recording lessons and describing teacher talk, questions, corrective feedback, wait time and student participation.",
         "Two tools dominate. Structured observation schemes give observers fixed categories to tally, such as the COLT scheme developed by Nina Spada and colleagues, which records whether activity focuses on meaning or form and who controls the talk. Transcript-based analysis instead works from recordings to capture detail no checklist can. Craig Chaudron's 1988 book synthesized this research and set standards for doing it well.",
-        "The limits are well known. An observer's presence can change the lesson; categories capture only what they were designed to see; and describing classroom patterns does not prove those patterns cause learning. Dick Allwright pushed the field to treat teachers as researchers of their own classrooms, which led toward exploratory practice and action research."
+        "The limits are well known. An observer's presence can change the lesson; categories capture only what they were designed to see; and describing classroom patterns does not prove those patterns cause learning. Dick Allwright pushed the field to treat teachers as researchers of their own classrooms, which led toward exploratory practice and action research.",
+        "A simple seating-chart tally can show a pattern nobody notices from the front of the room. Adams and Biddle (1970) found that most classroom interaction involved students seated across the front and down the middle, which they called the action zone."
       ],
       "example": "An observer visits a university Japanese class with a coding sheet. Every minute she marks whether the class is focused on meaning or on form and whether the teacher or students are speaking. After ten lessons the tallies show the teacher speaks about two thirds of the time, mostly asking display questions she already knows the answers to. The finding gives the teacher something concrete to change.",
       "whyItMatters": "Classroom research connects directly to the teaching careers many students want. It explains what a practicum observation is looking for and gives you language to describe good classroom practice to students, employers and new instructors.",
@@ -1524,8 +1565,13 @@
         {
           "myth": "Observation studies can tell us which teaching techniques cause better learning.",
           "reality": "Observation describes what happens. Linking a classroom pattern to learning needs outcome measures and ideally a comparison design; observation is often the first step that shows experimenters what is worth testing."
+        },
+        {
+          "myth": "Observing a class means judging whether the lesson was good.",
+          "reality": "Open-ended watching produces verdicts shaped by the observer's own schooling. A narrow task produces information: a tally of who was called on, or the seconds of silence after each question."
         }
       ],
+      "inClass": "When observing a colleague, pick one focus per visit. Time the pause after each of the teacher's questions, or mark on a seating chart who speaks. Afterward, show the teacher the numbers and ask what they make of them. Leave your opinion of the lesson out. Describing before evaluating keeps the invitation open.",
       "terms": [
         {
           "term": "observation scheme",
@@ -1566,6 +1612,11 @@
         {
           "cite": "Allwright, D., & Bailey, K. M. (1991). Focus on the language classroom: An introduction to classroom research for language teachers. Cambridge University Press.",
           "year": 1991,
+          "kind": "book"
+        },
+        {
+          "cite": "Adams, R. S., & Biddle, B. J. (1970). Realities of teaching: Explorations with video tape. Holt, Rinehart and Winston.",
+          "year": 1970,
           "kind": "book"
         }
       ],
@@ -1760,7 +1811,8 @@
       "explain": [
         "Most research is done by outsiders who study a classroom and leave. Action research is done by the people inside it. A teacher picks a real puzzle (why do my students stop speaking in group work?), tries a change, gathers evidence on what happens, and thinks it over. The term goes back to the social psychologist Kurt Lewin in the 1940s, who wanted research that fed straight into social action.",
         "The best-known model, from Stephen Kemmis and Robin McTaggart, is a spiral: plan, act, observe, reflect, then plan again in light of what was learned. What separates it from ordinary good teaching is that it is systematic. Data are collected deliberately, such as recordings, student work or short surveys, and the results are shared with colleagues. Anne Burns's guides made this model familiar to language teachers in many countries.",
-        "There are different views of what it is for. One version aims at solving practical problems and developing teachers. A critical version, which Graham Crookes argued for, asks teachers to examine and change the conditions that limit their students and themselves. Dick Allwright's Exploratory Practice puts understanding classroom life ahead of fixing it and treats learners as fellow inquirers. Skeptics question the rigor of teacher research and note that few teachers are given time for it."
+        "There are different views of what it is for. One version aims at solving practical problems and developing teachers. A critical version, which Graham Crookes argued for, asks teachers to examine and change the conditions that limit their students and themselves. Dick Allwright's Exploratory Practice puts understanding classroom life ahead of fixing it and treats learners as fellow inquirers. Skeptics question the rigor of teacher research and note that few teachers are given time for it.",
+        "Action research draws on a wider idea of the reflective practitioner. Donald Schön (1983) distinguished reflection-in-action, the adjustments a practitioner makes in the middle of the work, from reflection-on-action afterward. He argued that professional knowledge lives largely in the first kind and cannot be reduced to applying rules learned in advance."
       ],
       "example": "A community college ESL teacher notices that the same four students do all the talking. She plans a change: thirty seconds of silent thinking time, and a rule that each group member speaks before anyone speaks twice. For three weeks she tallies turns and collects exit slips. Participation evens out, but two quiet students write that the rule feels like pressure. In the next cycle she keeps the thinking time and lets students pass once.",
       "whyItMatters": "Many capstone and practicum projects in Second Language Studies (SLS) are action research, and it is what schools mean by \"teacher inquiry.\" It is a strong answer for a student who loves teaching and assumes research is something other people do in labs.",
@@ -1775,6 +1827,7 @@
           "reality": "It does not aim to generalize. Its test is whether understanding and practice improved in that setting, and whether the account is careful enough to be useful to other teachers."
         }
       ],
+      "inClass": "Start small. After a lesson, write down one thing that surprised you and the evidence for it. Once a month, record ten minutes and count one thing, such as how many questions you asked and how many had a single right answer. A puzzle that keeps returning in these notes makes a good first cycle.",
       "terms": [
         {
           "term": "action research cycle",
@@ -1811,6 +1864,11 @@
         {
           "cite": "Burns, A. (2010). Doing action research in English language teaching: A guide for practitioners. Routledge.",
           "year": 2010,
+          "kind": "book"
+        },
+        {
+          "cite": "Schön, D. A. (1983). The reflective practitioner: How professionals think in action. Basic Books.",
+          "year": 1983,
           "kind": "book"
         }
       ],
@@ -1911,7 +1969,8 @@
       "explain": [
         "For much of its history, research on Indigenous peoples was done to them: outsiders collected stories, recordings and samples, published them elsewhere, and communities saw little benefit. Linda Tuhiwai Smith, a Māori scholar from Aotearoa New Zealand, showed in Decolonizing Methodologies why the word research itself carries painful memories for many Indigenous communities, and argued for research grounded in Indigenous values and priorities.",
         "In practice, communities help set the questions, share in designing and carrying out the work, and decide how results and recordings are used and stored. Kaupapa Māori research, community-based participatory research and Indigenous data sovereignty frameworks put this into operation. University ethics review is necessary but not enough; the community's own protocols and consent processes count too.",
-        "For language research the stakes are concrete: recordings of elders, dictionaries and archives of endangered languages. Documentation work has shifted from outside linguists collecting data toward partnerships in which communities own the materials. A live debate concerns neutrality. Some researchers worry that advocacy compromises objectivity; decolonizing scholars reply that no research is neutral and that accountability to the community is itself a form of rigor."
+        "For language research the stakes are concrete: recordings of elders, dictionaries and archives of endangered languages. Documentation work has shifted from outside linguists collecting data toward partnerships in which communities own the materials. A live debate concerns neutrality. Some researchers worry that advocacy compromises objectivity; decolonizing scholars reply that no research is neutral and that accountability to the community is itself a form of rigor.",
+        "The argument reaches universities too. Konai Helu Thaman (2003) asked Pacific scholars to draw on their own cultures' ideas of knowledge and wisdom and to stop treating Western academic conventions as the only standard."
       ],
       "example": "A graduate student hopes to record conversations among fluent elders of an Indigenous language. Instead of arriving with a finished design, she meets a community language committee first. They ask that the recordings stay in a community archive with access rules they set, that a fluent speaker co-lead the sessions, and that findings be shared in the language before any journal article appears. The project takes longer and becomes more useful.",
       "whyItMatters": "Students drawn to Hawaiian, Pacific or heritage language work will meet these expectations immediately. Knowing them helps you advise students to build relationships early, take ethics and Indigenous studies courses, and understand why some projects need community approval as well as university review.",
@@ -1920,8 +1979,13 @@
         {
           "myth": "Once the university ethics board approves a project, the researcher has met all ethical obligations to the community.",
           "reality": "University review mainly protects individual participants. Many Indigenous communities also have their own protocols for consent, access and ownership, and decolonizing approaches treat those as binding, not optional."
+        },
+        {
+          "myth": "Community engagement means students or researchers helping a community that needs help.",
+          "reality": "That framing puts the outsiders in the expert position. Communities hold the knowledge about their own situation, the visitors learn from it, and what the project owes in return is reciprocity, not charity."
         }
       ],
+      "inClass": "Before an interview, explain what the recording is for, ask how the person wishes to be named, and plan what you will give back, such as a copy of the recording or a transcript. Be honest about what the project can and cannot deliver. Communities that have been surveyed before and seen nothing come back remember it.",
       "terms": [
         {
           "term": "Indigenous data sovereignty",
@@ -1957,6 +2021,11 @@
           "year": 2001,
           "kind": "article",
           "url": "https://doi.org/10.1353/cp.2001.0024"
+        },
+        {
+          "cite": "Thaman, K. H. (2003). Decolonizing Pacific studies: Indigenous perspectives, knowledge, and wisdom in higher education. The Contemporary Pacific, 15(1), 1–17.",
+          "year": 2003,
+          "kind": "article"
         }
       ],
       "prereqs": [

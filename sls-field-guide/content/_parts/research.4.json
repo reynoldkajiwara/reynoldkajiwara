@@ -127,7 +127,8 @@
       "explain": [
         "Early research compared teaching methods by test scores alone, and the results were often inconclusive. Michael Long described the classroom as a 'black box': studies measured what went in and what came out but not what happened inside. Classroom-centered research opened the box, recording lessons and describing teacher talk, questions, corrective feedback, wait time and student participation.",
         "Two tools dominate. Structured observation schemes give observers fixed categories to tally, such as the COLT scheme developed by Nina Spada and colleagues, which records whether activity focuses on meaning or form and who controls the talk. Transcript-based analysis instead works from recordings to capture detail no checklist can. Craig Chaudron's 1988 book synthesized this research and set standards for doing it well.",
-        "The limits are well known. An observer's presence can change the lesson; categories capture only what they were designed to see; and describing classroom patterns does not prove those patterns cause learning. Dick Allwright pushed the field to treat teachers as researchers of their own classrooms, which led toward exploratory practice and action research."
+        "The limits are well known. An observer's presence can change the lesson; categories capture only what they were designed to see; and describing classroom patterns does not prove those patterns cause learning. Dick Allwright pushed the field to treat teachers as researchers of their own classrooms, which led toward exploratory practice and action research.",
+        "A simple seating-chart tally can show a pattern nobody notices from the front of the room. Adams and Biddle (1970) found that most classroom interaction involved students seated across the front and down the middle, which they called the action zone."
       ],
       "example": "An observer visits a university Japanese class with a coding sheet. Every minute she marks whether the class is focused on meaning or on form and whether the teacher or students are speaking. After ten lessons the tallies show the teacher speaks about two thirds of the time, mostly asking display questions she already knows the answers to. The finding gives the teacher something concrete to change.",
       "whyItMatters": "Classroom research connects directly to the teaching careers many students want. It explains what a practicum observation is looking for and gives you language to describe good classroom practice to students, employers and new instructors.",
@@ -136,8 +137,13 @@
         {
           "myth": "Observation studies can tell us which teaching techniques cause better learning.",
           "reality": "Observation describes what happens. Linking a classroom pattern to learning needs outcome measures and ideally a comparison design; observation is often the first step that shows experimenters what is worth testing."
+        },
+        {
+          "myth": "Observing a class means judging whether the lesson was good.",
+          "reality": "Open-ended watching produces verdicts shaped by the observer's own schooling. A narrow task produces information: a tally of who was called on, or the seconds of silence after each question."
         }
       ],
+      "inClass": "When observing a colleague, pick one focus per visit. Time the pause after each of the teacher's questions, or mark on a seating chart who speaks. Afterward, show the teacher the numbers and ask what they make of them. Leave your opinion of the lesson out. Describing before evaluating keeps the invitation open.",
       "terms": [
         { "term": "observation scheme", "def": "A set of fixed categories an observer uses to code classroom events in a consistent way." },
         { "term": "display question", "def": "A question to which the teacher already knows the answer, asked to check or display knowledge." },
@@ -148,7 +154,8 @@
       "sources": [
         { "cite": "Long, M. H. (1980). Inside the 'black box': Methodological issues in classroom research on language learning. Language Learning, 30(1), 1–42.", "year": 1980, "kind": "article", "url": "https://doi.org/10.1111/j.1467-1770.1980.tb00149.x" },
         { "cite": "Chaudron, C. (1988). Second language classrooms: Research on teaching and learning. Cambridge University Press.", "year": 1988, "kind": "book", "url": "https://doi.org/10.1017/cbo9781139524469" },
-        { "cite": "Allwright, D., & Bailey, K. M. (1991). Focus on the language classroom: An introduction to classroom research for language teachers. Cambridge University Press.", "year": 1991, "kind": "book" }
+        { "cite": "Allwright, D., & Bailey, K. M. (1991). Focus on the language classroom: An introduction to classroom research for language teachers. Cambridge University Press.", "year": 1991, "kind": "book" },
+        { "cite": "Adams, R. S., & Biddle, B. J. (1970). Realities of teaching: Explorations with video tape. Holt, Rinehart and Winston.", "year": 1970, "kind": "book" }
       ],
       "prereqs": ["research-paradigms"],
       "related": ["classroom-interaction-irf", "oral-corrective-feedback", "action-research", "ethnography"],
@@ -208,7 +215,8 @@
       "explain": [
         "For much of its history, research on Indigenous peoples was done to them: outsiders collected stories, recordings and samples, published them elsewhere, and communities saw little benefit. Linda Tuhiwai Smith, a Māori scholar from Aotearoa New Zealand, showed in Decolonizing Methodologies why the word research itself carries painful memories for many Indigenous communities, and argued for research grounded in Indigenous values and priorities.",
         "In practice, communities help set the questions, share in designing and carrying out the work, and decide how results and recordings are used and stored. Kaupapa Māori research, community-based participatory research and Indigenous data sovereignty frameworks put this into operation. University ethics review is necessary but not enough; the community's own protocols and consent processes count too.",
-        "For language research the stakes are concrete: recordings of elders, dictionaries and archives of endangered languages. Documentation work has shifted from outside linguists collecting data toward partnerships in which communities own the materials. A live debate concerns neutrality. Some researchers worry that advocacy compromises objectivity; decolonizing scholars reply that no research is neutral and that accountability to the community is itself a form of rigor."
+        "For language research the stakes are concrete: recordings of elders, dictionaries and archives of endangered languages. Documentation work has shifted from outside linguists collecting data toward partnerships in which communities own the materials. A live debate concerns neutrality. Some researchers worry that advocacy compromises objectivity; decolonizing scholars reply that no research is neutral and that accountability to the community is itself a form of rigor.",
+        "The argument reaches universities too. Konai Helu Thaman (2003) asked Pacific scholars to draw on their own cultures' ideas of knowledge and wisdom and to stop treating Western academic conventions as the only standard."
       ],
       "example": "A graduate student hopes to record conversations among fluent elders of an Indigenous language. Instead of arriving with a finished design, she meets a community language committee first. They ask that the recordings stay in a community archive with access rules they set, that a fluent speaker co-lead the sessions, and that findings be shared in the language before any journal article appears. The project takes longer and becomes more useful.",
       "whyItMatters": "Students drawn to Hawaiian, Pacific or heritage language work will meet these expectations immediately. Knowing them helps you advise students to build relationships early, take ethics and Indigenous studies courses, and understand why some projects need community approval as well as university review.",
@@ -217,8 +225,13 @@
         {
           "myth": "Once the university ethics board approves a project, the researcher has met all ethical obligations to the community.",
           "reality": "University review mainly protects individual participants. Many Indigenous communities also have their own protocols for consent, access and ownership, and decolonizing approaches treat those as binding, not optional."
+        },
+        {
+          "myth": "Community engagement means students or researchers helping a community that needs help.",
+          "reality": "That framing puts the outsiders in the expert position. Communities hold the knowledge about their own situation, the visitors learn from it, and what the project owes in return is reciprocity, not charity."
         }
       ],
+      "inClass": "Before an interview, explain what the recording is for, ask how the person wishes to be named, and plan what you will give back, such as a copy of the recording or a transcript. Be honest about what the project can and cannot deliver. Communities that have been surveyed before and seen nothing come back remember it.",
       "terms": [
         { "term": "Indigenous data sovereignty", "def": "The right of Indigenous peoples to govern how data about them, their lands and their languages are collected, stored and used." },
         { "term": "community-based participatory research", "def": "Research in which community members are equal partners in setting questions, collecting and interpreting data, and using the results." },
@@ -228,7 +241,8 @@
       "sources": [
         { "cite": "Smith, L. T. (1999). Decolonizing methodologies: Research and indigenous peoples. Zed Books.", "year": 1999, "kind": "book" },
         { "cite": "Wilson, S. (2008). Research is ceremony: Indigenous research methods. Fernwood Publishing.", "year": 2008, "kind": "book" },
-        { "cite": "Meyer, M. A. (2001). Our own liberation: Reflections on Hawaiian epistemology. The Contemporary Pacific, 13(1), 124–148.", "year": 2001, "kind": "article", "url": "https://doi.org/10.1353/cp.2001.0024" }
+        { "cite": "Meyer, M. A. (2001). Our own liberation: Reflections on Hawaiian epistemology. The Contemporary Pacific, 13(1), 124–148.", "year": 2001, "kind": "article", "url": "https://doi.org/10.1353/cp.2001.0024" },
+        { "cite": "Thaman, K. H. (2003). Decolonizing Pacific studies: Indigenous perspectives, knowledge, and wisdom in higher education. The Contemporary Pacific, 15(1), 1–17.", "year": 2003, "kind": "article" }
       ],
       "prereqs": ["research-ethics", "trustworthiness-triangulation-reflexivity"],
       "related": ["decolonial-southern-perspectives", "language-documentation-conservation", "hawaiian-language-revitalization", "indigenous-language-rights-policy"],

@@ -21,6 +21,7 @@
           "reality": "Validity belongs to particular interpretations and uses of scores. The same test can be well supported for placement and poorly supported for admission, and the argument has to be revisited whenever the use changes."
         }
       ],
+      "inClass": "Before using a score for a decision, write the chain out in one sentence: this score shows this ability, and this ability justifies this decision. Then ask which link has the least evidence behind it. That link is where to look, and where to gather more evidence, before trusting the decision.",
       "terms": [
         {
           "term": "interpretation and use argument",
@@ -296,8 +297,13 @@
         {
           "myth": "A difficult item is a bad item.",
           "reality": "What matters is whether the item discriminates and whether its difficulty suits the test's purpose. A hard item that strong students get right and weak students miss is doing its job."
+        },
+        {
+          "myth": "The harder an item, the better it is.",
+          "reality": "An item that almost everyone misses gives as little information as one that everyone gets right. On a test meant to rank people, what matters is whether stronger test takers answer it correctly more often than weaker ones."
         }
       ],
+      "inClass": "After a quiz, work out the proportion of students who got each item right. Look first at items that high scorers missed and low scorers got right. These usually have a wrong answer key, two defensible answers or misleading wording. Fix or drop them before the scores count.",
       "terms": [
         {
           "term": "item facility",
