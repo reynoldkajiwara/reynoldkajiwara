@@ -372,6 +372,7 @@
       "gist": "U.S. law requires schools to give English learners meaningful access to instruction, but whether that means bilingual education has swung back and forth for more than fifty years.",
       "explain": [
         "The Bilingual Education Act of 1968, Title VII of a federal education law, funded districts that tried teaching children in their home languages. In Lau v. Nichols (1974), the Supreme Court held that San Francisco schools violated the Civil Rights Act by teaching Chinese-speaking students only in English with no support: identical treatment was not equal access. Lau required meaningful help but did not require any particular method, such as bilingual education.",
+        "Lau set the duty and left the method open. The working test came later, from a federal appeals court in Castañeda v. Pickard (1981): a program for English learners must rest on sound educational theory, must be put into practice with adequate resources and staff, and must be evaluated and shown to work.",
         "The tide then turned. In 1998 California voters passed Proposition 227, which largely replaced bilingual programs with a year of structured English immersion, and Arizona and Massachusetts passed similar measures. In 2002 the federal No Child Left Behind Act retired the Bilingual Education Act, shifting attention to English proficiency and testing. Scholars such as James Crawford and Terrence Wiley showed how these moves reflected attitudes toward immigrants as much as research.",
         "Since the 2010s, policy has moved back toward valuing bilingualism. States created the Seal of Biliteracy, a diploma award for proficiency in two or more languages, beginning with California in 2011. California voters repealed most of Proposition 227 in 2016, and dual language programs have spread. Federal law still requires schools to identify English learners, serve them and track their progress."
       ],
@@ -384,6 +385,7 @@
           "reality": "Lau required schools to take steps so English learners could participate meaningfully. It left the method open, so an ESL program could satisfy it as well as a bilingual one."
         }
       ],
+      "inClass": "Identical treatment is not equal treatment. A newcomer handed the same textbook as everyone else, with no language support, has not been given the same education, and the school has a duty to do more. A teacher who sees this can ask what support the school provides and how it checks that the support works.",
       "terms": [
         {
           "term": "Lau v. Nichols",
@@ -413,6 +415,18 @@
           "cite": "Crawford, J. (2004). Educating English learners: Language diversity in the classroom (5th ed.). Bilingual Educational Services.",
           "year": 2004,
           "kind": "book"
+        },
+        {
+          "cite": "U.S. Court of Appeals for the Fifth Circuit. (1981). Castañeda v. Pickard, 648 F.2d 989.",
+          "year": 1981,
+          "kind": "web",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F2/648/989/"
+        },
+        {
+          "cite": "U.S. Supreme Court. (1927). Farrington v. Tokushige, 273 U.S. 284.",
+          "year": 1927,
+          "kind": "web",
+          "url": "https://supreme.justia.com/cases/federal/us/273/284/"
         }
       ],
       "prereqs": [
@@ -424,6 +438,7 @@
         "dual-language-education",
         "english-learner-labels"
       ],
+      "hawaii": "In Farrington v. Tokushige (1927) the U.S. Supreme Court held that territorial rules controlling Hawaiʻi's private foreign language schools, through permits, fees and limits on what they taught, infringed the rights of the Japanese school owners and of the parents whose children attended.",
       "confidence": "high"
     },
     {

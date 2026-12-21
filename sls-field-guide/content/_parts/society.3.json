@@ -80,7 +80,7 @@
       "explain": [
         "People form quick judgments about speakers from their accent or dialect, and those judgments rarely match the speaker's real qualities. Wallace Lambert and colleagues showed this in Montreal with the matched-guise technique: bilingual speakers read the same passage once in English and once in French. Listeners, who thought they heard different people, rated the same person more favorably on many traits in the English guise. French-speaking listeners did this too.",
         "Later studies found a steady pattern. Standard varieties tend to win on status traits, such as intelligence and competence, while local or nonstandard varieties often win on solidarity traits, such as friendliness and honesty. That second finding helps explain a puzzle: if a variety is so looked down on, why do people keep using it?",
-        "The answer is that prestige comes in two kinds. Overt prestige is the public, institutional value of the standard. Covert prestige is the hidden, in-group value of a nonstandard variety as a sign of loyalty, toughness or local identity. Peter Trudgill found that men in Norwich, England, often reported using more local working-class forms than they actually did, the reverse of what you would expect if only the standard were valued.",
+        "The answer is that prestige comes in two kinds. Overt prestige is the public, institutional value of the standard. Covert prestige is the hidden, in-group value of a nonstandard variety as a sign of loyalty, toughness or local identity. William Labov named it in the 1960s. Peter Trudgill found that men in Norwich, England, often reported using more local working-class forms than they actually did, the reverse of what you would expect if only the standard were valued.",
         "Attitude research has limits. Ratings in a study are not the same as decisions in hiring or grading, and attitudes differ by listener. But the basic findings have been repeated across many languages and places."
       ],
       "example": "A listener hears 'Speaker A' read a weather report in a standard accent and 'Speaker C' read it in a regional accent, and rates each on scales such as intelligent, ambitious, kind and honest. The listener does not know A and C are the same person. A typical result: A scores higher on intelligence and ambition, C scores higher on kindness and honesty. Only the accent changed.",
@@ -90,8 +90,13 @@
         {
           "myth": "Nonstandard varieties survive only because their speakers never learned the standard.",
           "reality": "Many speakers command the standard too. They keep local forms because those forms carry covert prestige: they signal loyalty, local identity and closeness to the people who matter to them."
+        },
+        {
+          "myth": "Negative attitudes toward a variety come from outsiders, and its own speakers are proud of it.",
+          "reality": "Speakers often share the low opinion. In Lambert's study, French Canadian listeners rated the same bilingual speakers less favorably when they spoke French than when they spoke English, on some traits more harshly than English Canadian listeners did."
         }
       ],
+      "inClass": "Ask students to write down things they have been told about the way they speak, then sort the statements into facts about language and opinions about people. Most land in the second pile. Seeing that is the start of answering them, and students can talk about stigma without defending their family's speech.",
       "terms": [
         {
           "term": "matched-guise technique",
@@ -112,7 +117,8 @@
       ],
       "people": [
         "Wallace Lambert",
-        "Peter Trudgill"
+        "Peter Trudgill",
+        "William Labov"
       ],
       "sources": [
         {
@@ -132,6 +138,11 @@
           "year": 2010,
           "kind": "book",
           "url": "https://doi.org/10.1017/CBO9780511844713"
+        },
+        {
+          "cite": "Labov, W. (1966). The social stratification of English in New York City. Center for Applied Linguistics.",
+          "year": 1966,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -222,6 +233,7 @@
       "explain": [
         "When a creole stays in contact with its lexifier (the language that supplied most of its vocabulary, such as English for Jamaican Creole), the two do not stay neatly apart. David DeCamp described Jamaica as a continuum of overlapping varieties. Creolists call the end furthest from standard English the basilect, the middle range the mesolect, and the end close to or the same as the local standard the acrolect.",
         "Speakers do not sit at one fixed point. Most control a stretch of the continuum and shift along it by setting, listener and topic, often toward the acrolect with strangers or at work. Derek Bickerton's study of Guyanese Creole mapped in fine detail how forms vary along such a range.",
+        "DeCamp took the terms basilect and acrolect from William Stewart. DeCamp found that creole features do not mix freely. They are ordered, so that a speaker who uses one basilectal feature can be predicted to use certain others. He arranged speakers and features in an implicational scale, in which each position implies everything below it. This ordering is the evidence that the range of speech forms a single continuum.",
         "Decreolization is the claim that, over generations, a community's speech drifts toward the standard as schooling and mobility spread, and the basilect thins out. This is debated. Some creolists argue continua can exist from a creole's earliest days rather than signaling decline. Charlene Sato examined whether Hawaiʻi Creole was decreolizing, and researchers note that many speakers keep basilectal forms as markers of local identity. Change toward the standard is real but not inevitable."
       ],
       "example": "A widely reprinted table from Roger Bell (1976) shows eighteen ways a Guyanese speaker might say 'I gave him one.' At the basilect end is 'mi gii am wan'; in the middle range, forms such as 'a giv im wan'; at the acrolect end, 'I gave him one.' The same person may use more than one of these in a single day, depending on who is listening.",
@@ -231,8 +243,13 @@
         {
           "myth": "Mesolectal speech is just a failed attempt at standard English.",
           "reality": "The mesolect is a regular, rule-governed part of the continuum, and speakers often choose it for social reasons, such as sounding friendly and local without being too formal or too 'heavy'."
+        },
+        {
+          "myth": "Pidgin is steadily dissolving into English and will soon be gone.",
+          "reality": "Change toward the standard is real but not inevitable. Charlene Sato asked whether Hawaiʻi Creole was decreolizing, and many speakers keep basilectal forms as markers of local identity."
         }
       ],
+      "inClass": "Read Pidgin-influenced features in a student's school writing as coming from a point on the continuum. They are regular, so they can be listed and compared with the school variety one at a time, which is more useful than marking every one as an error. Expect the same student to write differently for different readers.",
       "terms": [
         {
           "term": "lexifier",
@@ -303,7 +320,7 @@
         "Pidgin (Hawaiʻi Creole) grew up on the sugar plantations among the children of Hawaiian, Chinese, Portuguese, Japanese, Filipino and other families. Schools treated it as bad English from early on. From the 1920s until around 1960, Hawaiʻi ran English Standard schools that admitted children who passed an oral English test. In practice the test sorted children by home language, and so largely by class and ethnicity.",
         "The pattern outlasted those schools. In 1987 a state Board of Education plan for a standard-English-only policy in classrooms met strong public opposition. That same year a federal court in Hawaiʻi ruled against National Weather Service employees who said their Pidgin accents had cost them broadcast jobs, in Kahakua v. Hallgren; the appeals court affirmed in 1989. Teachers, parents and employers have long linked Pidgin to low achievement, and many speakers grew up being told to drop it.",
         "Linguists at the University of Hawaiʻi at Mānoa have argued the other side. Charlene Sato wrote about linguistic inequality in Hawaiʻi and testified in the Kahakua case, and Christina Higgins directs the Second Language Studies department's Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies. Research reviewed by Jeff Siegel suggests that using students' home varieties in class, for example to compare forms, supports learning the standard rather than blocking it.",
-        "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong."
+        "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong. Siegel sorts the programs that use home varieties into three kinds. Accommodation programs accept the home variety in speech and creative work, awareness programs compare its grammar with the standard explicitly, and instrumental programs use it to teach, at least for early literacy."
       ],
       "example": "A fourth grader writes, 'Da dog wen eat my lunch.' One teacher circles it and writes 'bad English.' Another says, 'In Pidgin, wen shows the past. How would you write this in standard English?' The student writes, 'The dog ate my lunch.' Both teachers want standard English. Only the second treats the child's language as something to build on.",
       "whyItMatters": "Many students at UH Mānoa grew up with Pidgin, and some carry shame about it from school. An advisor who knows this history can recognize that shame, point students to relevant courses and the Sato Center, and help future teachers see Pidgin speakers as bilinguals with something to build on.",
@@ -318,6 +335,7 @@
           "reality": "Admission rested on an oral English test that screened out most children who spoke Pidgin at home. Critics, then and since, saw the system as sorting children by language, class and ethnicity."
         }
       ],
+      "inClass": "Replace 'that's wrong' with 'in school English we say it this way'. Use short contrast exercises in which students put a sentence into Pidgin and into standard English. They practice the standard form, and their home language is treated as a language with its own rules.",
       "terms": [
         {
           "term": "English Standard schools",
@@ -391,6 +409,7 @@
           "reality": "Being a native speaker is not a teaching qualification. Training, experience, language awareness and understanding of learners matter more, and multilingual teachers often have advantages in exactly those areas."
         }
       ],
+      "inClass": "If you are hiring, write the advertisement around training and experience, and leave out 'native speaker' and lists of passports. Interview for what the job needs: knowledge of the language, skill in teaching it and understanding of the learners. When a student applies abroad, help them read advertisements for these signs.",
       "terms": [
         {
           "term": "native-speakerism",
@@ -459,8 +478,13 @@
         {
           "myth": "Treating minority languages as a resource is always the most supportive stance.",
           "reality": "It usually is more supportive, but critics note that resource talk can value a language only for what it does for business or the state, and can overlook speakers' rights and their communities."
+        },
+        {
+          "myth": "Language rights only mean that people may speak their language in private.",
+          "reality": "Heinz Kloss (1977) separated rights of tolerance from rights of promotion. The disputes are nearly all about the second kind: schooling, courts, voting and health care in a language a person understands."
         }
       ],
+      "inClass": "Ask what a school does about families' languages, then sort the answers by Ruiz's orientations. An interpreter at parent conferences treats language as a right. Ilocano offered for credit treats it as a resource. A rush to move children out of the home language treats it as a problem. Many schools do all three at once.",
       "terms": [
         {
           "term": "orientation",
@@ -491,6 +515,11 @@
           "cite": "Hult, F. M., & Hornberger, N. H. (2016). Revisiting orientations in language planning: Problem, right, and resource as an analytical heuristic. The Bilingual Review/La Revista Bilingüe, 33(3), 30–49.",
           "year": 2016,
           "kind": "article"
+        },
+        {
+          "cite": "Kloss, H. (1977). The American bilingual tradition. Newbury House.",
+          "year": 1977,
+          "kind": "book"
         }
       ],
       "prereqs": [

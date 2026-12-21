@@ -94,10 +94,10 @@
       "order": 17,
       "gist": "Translanguaging means using all of your languages together to make meaning and learn, and it names both a theory of the bilingual mind and a way of teaching.",
       "explain": [
-        "The word began in Wales. The Welsh educator Cen Williams coined the term trawsieithu for a planned classroom practice: students take in content in one language and produce work in the other, for example reading in English and then discussing or writing in Welsh. Colin Baker brought the idea into English as translanguaging. The aim was deeper understanding of the subject and stronger skills in both languages.",
+        "The word began in Wales. The Welsh educator Cen Williams coined the term trawsieithu in the 1980s for a planned classroom practice, and set it out in his 1994 doctoral thesis: students take in content in one language and produce work in the other, for example reading in English and then discussing or writing in Welsh. Colin Baker brought the idea into English as translanguaging. The aim was deeper understanding of the subject and stronger skills in both languages.",
         "Ofelia García and Li Wei widened the term into a theory. On their account, bilinguals do not carry two separate language boxes. They have one linguistic repertoire, a single pool of words, sounds and structures, and they select from it to suit the moment. Named languages such as English and Spanish are real as social and political categories, on this view, but they are not how the mind is divided.",
         "As pedagogy, translanguaging means deliberately letting students use everything they know: reading in one language, taking notes in another, comparing how each expresses an idea. Supporters see this as fairer and more effective for minoritized students whose home languages schools once punished. It differs from code-switching mainly in viewpoint. Code-switching describes movement between two systems, while translanguaging starts from the speaker's single repertoire.",
-        "Two debates are live. Jeff MacSwan and others accept the pedagogy but argue that the evidence from code-switching shows bilinguals do have distinct, interacting grammars. And scholars of minority languages, including Jasone Cenoz and Durk Gorter, warn that where one language is far more powerful, the weaker language may still need protected space. Immersion programs for languages such as Welsh, Basque or Hawaiian separate languages for that reason."
+        "Two debates are live. Jeff MacSwan accepts the pedagogy and the idea of a single repertoire, but argues that the evidence from code-switching shows the mental grammar within it is internally differentiated. And scholars of minority languages, including Jasone Cenoz and Durk Gorter, warn that where one language is far more powerful, the weaker language may still need protected space. Immersion programs for languages such as Welsh, Basque or Hawaiian separate languages for that reason."
       ],
       "example": "In a ninth-grade biology class in New York, newcomers from the Dominican Republic read about photosynthesis in English. In small groups they talk through the process in Spanish, check key terms in both languages, and then write a lab summary in English. The teacher planned each step. Spanish is not a break from learning here. It is how the students get to the science, and to the English, faster.",
       "whyItMatters": "Students training to teach will meet this word constantly, often used loosely to mean any mixing. Knowing the Welsh origin, the theory and the open debates lets you explain it accurately, and helps a multilingual student see their home language as a study tool and not a bad habit.",
@@ -112,6 +112,7 @@
           "reality": "As first designed in Wales it was tightly planned, with one language for input and another for output. Good translanguaging pedagogy is purposeful, and the goal still includes strong ability in the target language."
         }
       ],
+      "inClass": "Plan which language does which job. Students might read sources and plan in the language they know best, discuss in either, and write the final product in the language of the class. Decide this in advance and tell students, so that using every language they have is part of the lesson design.",
       "terms": [
         {
           "term": "linguistic repertoire",
@@ -194,6 +195,7 @@
           "reality": "Their language reflects the input and schooling they had. Many researchers now describe it as a different outcome of acquisition, not a failed one, and community varieties are legitimate ways of speaking."
         }
       ],
+      "inClass": "In advising, do not place a heritage speaker in the first-semester course by default. Ask what they can understand, say, read and write, and then ask the language department whether it offers a heritage track or a placement interview. In class, start from what they can already do and add literacy and formal registers.",
       "terms": [
         {
           "term": "heritage speaker",
@@ -275,6 +277,7 @@
           "reality": "Choices are made under pressure from schools, employers and stigma. Where the dominant language is the only route to education and work, \"choice\" describes the outcome poorly."
         }
       ],
+      "inClass": "Have students chart which languages each generation of their family spoke at home, at school and at work. The chart usually shows the point where a language dropped out, and the reason is often a school or a job. Then talk about what each generation gained and lost at that point.",
       "terms": [
         {
           "term": "language shift",
@@ -433,6 +436,7 @@
           "reality": "A class a few hours a week rarely produces speakers. Revitalization that works creates immersion, where the language is the medium of daily life, and gets it back into homes."
         }
       ],
+      "inClass": "Students who come from Hawaiian immersion schools bring literacy in Hawaiian and years of learning school subjects through it. A teacher in an English-medium class can treat that as prior knowledge: invite comparisons between how the two languages express an idea, and let the student draw on Hawaiian sources where the assignment allows.",
       "terms": [
         {
           "term": "language nest",
@@ -710,7 +714,7 @@
       "difficulty": 2,
       "prompt": "Which statement best describes Jeff MacSwan's critique of translanguaging theory?",
       "choices": [
-        "He supports the pedagogy but argues bilinguals have distinct, interacting grammars",
+        "He backs the pedagogy but argues the repertoire's grammar is internally divided",
         "He rejects any use of home languages in class as harmful to learning English",
         "He argues translanguaging is simply the grammar-translation method renamed",
         "He claims the idea fits only Welsh schools and cannot travel well to other settings"

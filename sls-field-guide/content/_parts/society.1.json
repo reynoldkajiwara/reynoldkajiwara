@@ -10,7 +10,8 @@
       "explain": [
         "No language is spoken one way. A dialect is a variety tied to a region or social group, with its own pronunciation, vocabulary and grammar. An accent is the pronunciation part only, so everyone has one. A register is language shaped by a kind of situation or job, such as legal writing or texting. Style is the shifting one person does between careful and casual speech.",
         "William Labov showed in the 1960s that this variation is orderly, not random. In New York City, how often people pronounced the r in words like 'floor' rose step by step with social class and with how carefully they were speaking. Variation could be counted and predicted. The same methods showed that stigmatized varieties, such as African American English, follow rules as strict as any textbook grammar.",
-        "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics."
+        "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics.",
+        "Heinz Kloss described two ways a variety comes to count as a language. Some are so different from their neighbors that no one doubts it, as with Basque. Others are close to a neighbor and are built up into a language through a writing system, grammars, literature and official use, as Norwegian was beside Danish."
       ],
       "example": "In 1962 Labov walked into three Manhattan department stores, upscale Saks, middle-priced Macy's and discount S. Klein, and asked clerks for something he knew was on the fourth floor. Then he pretended not to hear, so they said it again more carefully. Saks clerks pronounced the r most often and Klein clerks least, and overall the r became more frequent in the careful repetition.",
       "whyItMatters": "Students arrive believing some people speak properly and others do not, often counting themselves among the others. This is the idea that undoes that belief, and nearly everything else in the Society strand builds on it. For many students it is also the first taste of sociolinguistics.",
@@ -25,6 +26,7 @@
           "reality": "An accent is a pattern of pronunciation, so everyone has one. 'No accent' usually means an accent the listener is used to hearing from people in authority."
         }
       ],
+      "inClass": "Have students record how they talk in three settings, with family, with friends and with a teacher, and list what changes. They find rules in their own shifting. Use the neutral word 'variety' in class, so that no one's way of speaking is labeled 'only a dialect' before the discussion starts.",
       "terms": [
         {
           "term": "dialect",
@@ -62,6 +64,17 @@
           "year": 2009,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9780511814358"
+        },
+        {
+          "cite": "Kloss, H. (1967). 'Abstand languages' and 'ausbau languages'. Anthropological Linguistics, 9(7), 29–41.",
+          "year": 1967,
+          "kind": "article"
+        },
+        {
+          "cite": "U.S. Census Bureau. (2015). Detailed languages spoken at home and ability to speak English for the population 5 years and over: 2009–2013.",
+          "year": 2015,
+          "kind": "report",
+          "url": "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
         }
       ],
       "prereqs": [],
@@ -71,7 +84,7 @@
         "difference-not-deficit",
         "genre-and-register"
       ],
-      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening.",
+      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening. In 2015 the U.S. Census Bureau's new detailed tables of languages spoken at home included Pidgin, listed as Hawaiian Pidgin.",
       "manoa": "Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
       "confidence": "high"
     },
@@ -176,6 +189,7 @@
           "reality": "The criticism targets the belief that the standard is better in itself, and its speakers with it. A shared written norm can be useful without that belief attached."
         }
       ],
+      "inClass": "Check your own feedback for the moves Lippi-Green describes. Comments such as 'speak properly' or 'that's not real English' rank the student's speech without teaching anything. Say what the situation requires, for example a formal register for this presentation, and leave the student's everyday speech out of the judgment.",
       "terms": [
         {
           "term": "standard language ideology",
@@ -257,6 +271,7 @@
           "reality": "They are almost always about its speakers. When a group's standing rises or falls, opinions about how beautiful, logical or useful its language is tend to move with it."
         }
       ],
+      "inClass": "When a student says something is 'not proper English', ask two questions: proper where, and for whom? Then try the same questions on beliefs the class already holds, such as which accent sounds smart and which sounds lazy. Each belief usually turns out to describe a group of speakers more than a feature of the language.",
       "terms": [
         {
           "term": "language ideology",
@@ -338,6 +353,7 @@
           "reality": "U.S. employment law treats accent as closely tied to national origin. An employer has to show that the accent materially interferes with the job, though courts have often taken employers at their word."
         }
       ],
+      "inClass": "Grade oral presentations on content, organization and whether the audience could follow. If accent appears on the rubric at all, define it as intelligibility, meaning whether listeners understood. When a listener struggles, ask how much of the difficulty lies in the listener's familiarity and effort before marking the speaker down.",
       "terms": [
         {
           "term": "linguistic profiling",
@@ -427,6 +443,7 @@
           "reality": "It names a way of hearing that institutions train into everyone and build into tests and rubrics. A person of color can listen this way, and a white listener can learn not to."
         }
       ],
+      "inClass": "Before scoring a student's speaking or writing, check what the score rests on. Read the same paragraph without the name attached, or ask a colleague to, and see whether the judgment changes. A comment such as 'sounds less academic' deserves a second look: name the specific feature, or drop the comment.",
       "terms": [
         {
           "term": "raciolinguistic ideologies",
@@ -521,6 +538,7 @@
           "reality": "Linguists classify it as a creole, Hawaiʻi Creole, because it has been the first language of people born in the islands for generations. Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too."
         }
       ],
+      "inClass": "When a student apologizes for the way their family talks, the history is a good answer. Lay out who arrived on the plantations when, which languages each group brought, and how their island-born children made the shared language their own. It shows a language that people built together under hard conditions.",
       "terms": [
         {
           "term": "pidgin",

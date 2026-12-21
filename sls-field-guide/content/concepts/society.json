@@ -10,7 +10,8 @@
       "explain": [
         "No language is spoken one way. A dialect is a variety tied to a region or social group, with its own pronunciation, vocabulary and grammar. An accent is the pronunciation part only, so everyone has one. A register is language shaped by a kind of situation or job, such as legal writing or texting. Style is the shifting one person does between careful and casual speech.",
         "William Labov showed in the 1960s that this variation is orderly, not random. In New York City, how often people pronounced the r in words like 'floor' rose step by step with social class and with how carefully they were speaking. Variation could be counted and predicted. The same methods showed that stigmatized varieties, such as African American English, follow rules as strict as any textbook grammar.",
-        "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics."
+        "Linguists therefore describe varieties without ranking them. The 'standard' is one dialect among others that happens to have social power behind it. Later work complicates the neat picture. Speakers do not just reflect their group; they use variation actively to present themselves. And the line between a 'dialect' and a 'language' is drawn by politics as much as by linguistics.",
+        "Heinz Kloss described two ways a variety comes to count as a language. Some are so different from their neighbors that no one doubts it, as with Basque. Others are close to a neighbor and are built up into a language through a writing system, grammars, literature and official use, as Norwegian was beside Danish."
       ],
       "example": "In 1962 Labov walked into three Manhattan department stores, upscale Saks, middle-priced Macy's and discount S. Klein, and asked clerks for something he knew was on the fourth floor. Then he pretended not to hear, so they said it again more carefully. Saks clerks pronounced the r most often and Klein clerks least, and overall the r became more frequent in the careful repetition.",
       "whyItMatters": "Students arrive believing some people speak properly and others do not, often counting themselves among the others. This is the idea that undoes that belief, and nearly everything else in the Society strand builds on it. For many students it is also the first taste of sociolinguistics.",
@@ -25,6 +26,7 @@
           "reality": "An accent is a pattern of pronunciation, so everyone has one. 'No accent' usually means an accent the listener is used to hearing from people in authority."
         }
       ],
+      "inClass": "Have students record how they talk in three settings, with family, with friends and with a teacher, and list what changes. They find rules in their own shifting. Use the neutral word 'variety' in class, so that no one's way of speaking is labeled 'only a dialect' before the discussion starts.",
       "terms": [
         {
           "term": "dialect",
@@ -62,6 +64,17 @@
           "year": 2009,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9780511814358"
+        },
+        {
+          "cite": "Kloss, H. (1967). 'Abstand languages' and 'ausbau languages'. Anthropological Linguistics, 9(7), 29–41.",
+          "year": 1967,
+          "kind": "article"
+        },
+        {
+          "cite": "U.S. Census Bureau. (2015). Detailed languages spoken at home and ability to speak English for the population 5 years and over: 2009–2013.",
+          "year": 2015,
+          "kind": "report",
+          "url": "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
         }
       ],
       "prereqs": [],
@@ -71,7 +84,7 @@
         "difference-not-deficit",
         "genre-and-register"
       ],
-      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening.",
+      "hawaii": "Many people in Hawaiʻi move every day between Pidgin and more formal English, depending on who is listening. In 2015 the U.S. Census Bureau's new detailed tables of languages spoken at home included Pidgin, listed as Hawaiian Pidgin.",
       "manoa": "Charlene Sato, a sociolinguist at the University of Hawaiʻi at Mānoa, studied Pidgin as a systematic variety and spoke up for its speakers.",
       "confidence": "high"
     },
@@ -231,7 +244,7 @@
       "explain": [
         "People form quick judgments about speakers from their accent or dialect, and those judgments rarely match the speaker's real qualities. Wallace Lambert and colleagues showed this in Montreal with the matched-guise technique: bilingual speakers read the same passage once in English and once in French. Listeners, who thought they heard different people, rated the same person more favorably on many traits in the English guise. French-speaking listeners did this too.",
         "Later studies found a steady pattern. Standard varieties tend to win on status traits, such as intelligence and competence, while local or nonstandard varieties often win on solidarity traits, such as friendliness and honesty. That second finding helps explain a puzzle: if a variety is so looked down on, why do people keep using it?",
-        "The answer is that prestige comes in two kinds. Overt prestige is the public, institutional value of the standard. Covert prestige is the hidden, in-group value of a nonstandard variety as a sign of loyalty, toughness or local identity. Peter Trudgill found that men in Norwich, England, often reported using more local working-class forms than they actually did, the reverse of what you would expect if only the standard were valued.",
+        "The answer is that prestige comes in two kinds. Overt prestige is the public, institutional value of the standard. Covert prestige is the hidden, in-group value of a nonstandard variety as a sign of loyalty, toughness or local identity. William Labov named it in the 1960s. Peter Trudgill found that men in Norwich, England, often reported using more local working-class forms than they actually did, the reverse of what you would expect if only the standard were valued.",
         "Attitude research has limits. Ratings in a study are not the same as decisions in hiring or grading, and attitudes differ by listener. But the basic findings have been repeated across many languages and places."
       ],
       "example": "A listener hears 'Speaker A' read a weather report in a standard accent and 'Speaker C' read it in a regional accent, and rates each on scales such as intelligent, ambitious, kind and honest. The listener does not know A and C are the same person. A typical result: A scores higher on intelligence and ambition, C scores higher on kindness and honesty. Only the accent changed.",
@@ -241,8 +254,13 @@
         {
           "myth": "Nonstandard varieties survive only because their speakers never learned the standard.",
           "reality": "Many speakers command the standard too. They keep local forms because those forms carry covert prestige: they signal loyalty, local identity and closeness to the people who matter to them."
+        },
+        {
+          "myth": "Negative attitudes toward a variety come from outsiders, and its own speakers are proud of it.",
+          "reality": "Speakers often share the low opinion. In Lambert's study, French Canadian listeners rated the same bilingual speakers less favorably when they spoke French than when they spoke English, on some traits more harshly than English Canadian listeners did."
         }
       ],
+      "inClass": "Ask students to write down things they have been told about the way they speak, then sort the statements into facts about language and opinions about people. Most land in the second pile. Seeing that is the start of answering them, and students can talk about stigma without defending their family's speech.",
       "terms": [
         {
           "term": "matched-guise technique",
@@ -263,7 +281,8 @@
       ],
       "people": [
         "Wallace Lambert",
-        "Peter Trudgill"
+        "Peter Trudgill",
+        "William Labov"
       ],
       "sources": [
         {
@@ -283,6 +302,11 @@
           "year": 2010,
           "kind": "book",
           "url": "https://doi.org/10.1017/CBO9780511844713"
+        },
+        {
+          "cite": "Labov, W. (1966). The social stratification of English in New York City. Center for Applied Linguistics.",
+          "year": 1966,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -323,6 +347,7 @@
           "reality": "The criticism targets the belief that the standard is better in itself, and its speakers with it. A shared written norm can be useful without that belief attached."
         }
       ],
+      "inClass": "Check your own feedback for the moves Lippi-Green describes. Comments such as 'speak properly' or 'that's not real English' rank the student's speech without teaching anything. Say what the situation requires, for example a formal register for this presentation, and leave the student's everyday speech out of the judgment.",
       "terms": [
         {
           "term": "standard language ideology",
@@ -404,6 +429,7 @@
           "reality": "They are almost always about its speakers. When a group's standing rises or falls, opinions about how beautiful, logical or useful its language is tend to move with it."
         }
       ],
+      "inClass": "When a student says something is 'not proper English', ask two questions: proper where, and for whom? Then try the same questions on beliefs the class already holds, such as which accent sounds smart and which sounds lazy. Each belief usually turns out to describe a group of speakers more than a feature of the language.",
       "terms": [
         {
           "term": "language ideology",
@@ -485,6 +511,7 @@
           "reality": "U.S. employment law treats accent as closely tied to national origin. An employer has to show that the accent materially interferes with the job, though courts have often taken employers at their word."
         }
       ],
+      "inClass": "Grade oral presentations on content, organization and whether the audience could follow. If accent appears on the rubric at all, define it as intelligibility, meaning whether listeners understood. When a listener struggles, ask how much of the difficulty lies in the listener's familiarity and effort before marking the speaker down.",
       "terms": [
         {
           "term": "linguistic profiling",
@@ -574,6 +601,7 @@
           "reality": "It names a way of hearing that institutions train into everyone and build into tests and rubrics. A person of color can listen this way, and a white listener can learn not to."
         }
       ],
+      "inClass": "Before scoring a student's speaking or writing, check what the score rests on. Read the same paragraph without the name attached, or ask a colleague to, and see whether the judgment changes. A comment such as 'sounds less academic' deserves a second look: name the specific feature, or drop the comment.",
       "terms": [
         {
           "term": "raciolinguistic ideologies",
@@ -733,6 +761,7 @@
           "reality": "Linguists classify it as a creole, Hawaiʻi Creole, because it has been the first language of people born in the islands for generations. Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too."
         }
       ],
+      "inClass": "When a student apologizes for the way their family talks, the history is a good answer. Lay out who arrived on the plantations when, which languages each group brought, and how their island-born children made the shared language their own. It shows a language that people built together under hard conditions.",
       "terms": [
         {
           "term": "pidgin",
@@ -804,7 +833,7 @@
         "From the mid-1800s into the early 1900s, sugar plantations brought workers to Hawaiʻi from China, Portugal, Japan, Korea, the Philippines and elsewhere, to work alongside Hawaiians. With no shared language, they first got by with pidgins, simplified contact languages with no native speakers. One early pidgin drew its words from Hawaiian, a later one from English. When children born in Hawaiʻi grew up using the English-based pidgin as their main language, it expanded into a creole, a complete native language.",
         "Most of the vocabulary comes from English, the lexifier (the language that supplies the words). The grammar does not. Linguists such as Kent Sakoda and Jeff Siegel trace many patterns to the languages the plantation generation spoke. \"Stay\" marks location and ongoing action, much like Portuguese estar. \"Get\" means both \"have\" and \"there is\", as one verb does in Cantonese. Words like pau (finished) come straight from Hawaiian.",
         "Where creole grammar comes from is a live debate, and Hawaiʻi is at its center. Derek Bickerton argued that children built the creole in one generation from an inborn blueprint, his language bioprogram hypothesis. Later archival work found a slower emergence and more influence from the parents' languages, and few creolists now accept the strong version. Bickerton's claim still made creoles matter to anyone asking how language works.",
-        "Pidgin today is a first language for many people raised in Hawaiʻi, heard in homes and used in comedy, poetry and fiction. Many speakers shift between Pidgin and English depending on the setting. Charlene Sato documented both the language and the discrimination its speakers faced."
+        "Pidgin today is a first language for many people raised in Hawaiʻi, heard in homes and used in comedy, poetry and fiction. Many speakers shift between Pidgin and English depending on the setting. Writers spell it in different ways. Linguists, Sakoda and Siegel among them, use the Odo orthography, a sound-based system designed by Carol Odo in the 1970s that gives each sound one spelling. Charlene Sato documented both the language and the discrimination its speakers faced."
       ],
       "example": "Take negation. In Pidgin, \"I neva eat\" means \"I didn't eat\", not \"I never eat\": neva marks the past negative. \"Nomo rice\" means \"There isn't any rice\". \"She no like go\" means \"She doesn't want to go\". Each negative has its own job, and speakers agree on which one fits where. A newcomer who mixes them up sounds wrong to local ears. A language you can get wrong is a language with rules.",
       "whyItMatters": "Many students you advise grew up speaking Pidgin and were told it was bad English. Knowing it is a rule-governed language with a documented history lets you treat it as a resource. It is also the department's home example of language contact, identity and prejudice.",
@@ -819,6 +848,7 @@
           "reality": "Speakers call it Pidgin, and many linguists in Hawaiʻi use that name too. \"Hawaiʻi Creole\" is the technical classification: a pidgin has no native speakers, and Pidgin has been children's first language for generations."
         }
       ],
+      "inClass": "Have students work out a Pidgin rule from examples, such as when a speaker uses 'neva' and when 'no'. Writing the rule down is a small piece of linguistic analysis, and it settles the question of whether Pidgin has grammar. Students who speak Pidgin are the experts in the room for this exercise.",
       "terms": [
         {
           "term": "lexifier",
@@ -892,6 +922,7 @@
       "explain": [
         "When a creole stays in contact with its lexifier (the language that supplied most of its vocabulary, such as English for Jamaican Creole), the two do not stay neatly apart. David DeCamp described Jamaica as a continuum of overlapping varieties. Creolists call the end furthest from standard English the basilect, the middle range the mesolect, and the end close to or the same as the local standard the acrolect.",
         "Speakers do not sit at one fixed point. Most control a stretch of the continuum and shift along it by setting, listener and topic, often toward the acrolect with strangers or at work. Derek Bickerton's study of Guyanese Creole mapped in fine detail how forms vary along such a range.",
+        "DeCamp took the terms basilect and acrolect from William Stewart. DeCamp found that creole features do not mix freely. They are ordered, so that a speaker who uses one basilectal feature can be predicted to use certain others. He arranged speakers and features in an implicational scale, in which each position implies everything below it. This ordering is the evidence that the range of speech forms a single continuum.",
         "Decreolization is the claim that, over generations, a community's speech drifts toward the standard as schooling and mobility spread, and the basilect thins out. This is debated. Some creolists argue continua can exist from a creole's earliest days rather than signaling decline. Charlene Sato examined whether Hawaiʻi Creole was decreolizing, and researchers note that many speakers keep basilectal forms as markers of local identity. Change toward the standard is real but not inevitable."
       ],
       "example": "A widely reprinted table from Roger Bell (1976) shows eighteen ways a Guyanese speaker might say 'I gave him one.' At the basilect end is 'mi gii am wan'; in the middle range, forms such as 'a giv im wan'; at the acrolect end, 'I gave him one.' The same person may use more than one of these in a single day, depending on who is listening.",
@@ -901,8 +932,13 @@
         {
           "myth": "Mesolectal speech is just a failed attempt at standard English.",
           "reality": "The mesolect is a regular, rule-governed part of the continuum, and speakers often choose it for social reasons, such as sounding friendly and local without being too formal or too 'heavy'."
+        },
+        {
+          "myth": "Pidgin is steadily dissolving into English and will soon be gone.",
+          "reality": "Change toward the standard is real but not inevitable. Charlene Sato asked whether Hawaiʻi Creole was decreolizing, and many speakers keep basilectal forms as markers of local identity."
         }
       ],
+      "inClass": "Read Pidgin-influenced features in a student's school writing as coming from a point on the continuum. They are regular, so they can be listed and compared with the school variety one at a time, which is more useful than marking every one as an error. Expect the same student to write differently for different readers.",
       "terms": [
         {
           "term": "lexifier",
@@ -973,7 +1009,7 @@
         "Pidgin (Hawaiʻi Creole) grew up on the sugar plantations among the children of Hawaiian, Chinese, Portuguese, Japanese, Filipino and other families. Schools treated it as bad English from early on. From the 1920s until around 1960, Hawaiʻi ran English Standard schools that admitted children who passed an oral English test. In practice the test sorted children by home language, and so largely by class and ethnicity.",
         "The pattern outlasted those schools. In 1987 a state Board of Education plan for a standard-English-only policy in classrooms met strong public opposition. That same year a federal court in Hawaiʻi ruled against National Weather Service employees who said their Pidgin accents had cost them broadcast jobs, in Kahakua v. Hallgren; the appeals court affirmed in 1989. Teachers, parents and employers have long linked Pidgin to low achievement, and many speakers grew up being told to drop it.",
         "Linguists at the University of Hawaiʻi at Mānoa have argued the other side. Charlene Sato wrote about linguistic inequality in Hawaiʻi and testified in the Kahakua case, and Christina Higgins directs the Second Language Studies department's Charlene Junko Sato Center for Pidgin, Creole, and Dialect Studies. Research reviewed by Jeff Siegel suggests that using students' home varieties in class, for example to compare forms, supports learning the standard rather than blocking it.",
-        "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong."
+        "The debate is still live. Some families want schools to focus only on standard English as the route to jobs. Advocates answer that students can add standard English without being taught that their home language is wrong. Siegel sorts the programs that use home varieties into three kinds. Accommodation programs accept the home variety in speech and creative work, awareness programs compare its grammar with the standard explicitly, and instrumental programs use it to teach, at least for early literacy."
       ],
       "example": "A fourth grader writes, 'Da dog wen eat my lunch.' One teacher circles it and writes 'bad English.' Another says, 'In Pidgin, wen shows the past. How would you write this in standard English?' The student writes, 'The dog ate my lunch.' Both teachers want standard English. Only the second treats the child's language as something to build on.",
       "whyItMatters": "Many students at UH Mānoa grew up with Pidgin, and some carry shame about it from school. An advisor who knows this history can recognize that shame, point students to relevant courses and the Sato Center, and help future teachers see Pidgin speakers as bilinguals with something to build on.",
@@ -988,6 +1024,7 @@
           "reality": "Admission rested on an oral English test that screened out most children who spoke Pidgin at home. Critics, then and since, saw the system as sorting children by language, class and ethnicity."
         }
       ],
+      "inClass": "Replace 'that's wrong' with 'in school English we say it this way'. Use short contrast exercises in which students put a sentence into Pidgin and into standard English. They practice the standard form, and their home language is treated as a language with its own rules.",
       "terms": [
         {
           "term": "English Standard schools",
@@ -1065,6 +1102,7 @@
           "reality": "The circles describe how English arrived in a country and what roles it plays there. They say nothing about any one person's ability. An Expanding Circle user can be far more skilled than an Inner Circle one."
         }
       ],
+      "inClass": "Choose listening materials with a range of accents, including proficient speakers from India, Nigeria, Singapore and the Philippines as well as Britain and the United States. When a student uses a form like 'prepone', ask where it is standard before marking it, and teach which variety a given reader or test expects.",
       "terms": [
         {
           "term": "norm-providing",
@@ -1130,7 +1168,7 @@
       "explain": [
         "A lingua franca is a contact language used between people who do not share a first language. English plays that role in business, science, aviation, tourism and universities, and people who learned it as an additional language are generally estimated to outnumber those who grew up with it. Researchers of English as a lingua franca (ELF), such as Jennifer Jenkins, Barbara Seidlhofer and Anna Mauranen, study that talk directly instead of treating it as flawed native English.",
         "Jenkins recorded learners from different language backgrounds and tracked which pronunciation features actually caused breakdowns. Her Lingua Franca Core listed the ones that mattered, including most consonant sounds, vowel length, consonant clusters at the start of words, and stress on the key word in a phrase. Features that many courses spend hours on, like the \"th\" sounds and reduced vowels, rarely caused trouble. Corpora of recorded ELF speech then showed speakers cooperating skillfully: rephrasing, checking, and adjusting to each other.",
-        "The field has changed its own mind. Early work looked for a describable variety with a core. Researchers now see ELF as flexible practice among multilingual people, shaped anew by whoever is in the room. \"Global Englishes\" is the umbrella term that joins ELF with world Englishes research. The teaching implication is to aim for intelligibility and adaptability, and to expose learners to many accents.",
+        "The field has changed its own mind. Early work looked for a describable variety with a core. Researchers now see ELF as flexible practice among multilingual people, shaped anew by whoever is in the room. \"Global Englishes\" is the umbrella term that joins ELF with world Englishes research. The teaching implication is to aim for intelligibility and adaptability, and to expose learners to many accents. Henry Widdowson had argued in 1994 that a language used this widely is no longer the property of its native speakers.",
         "Critics raise fair points. Many learners want a native-like model, and that is their choice to make. Major tests and textbooks still reward standard norms. Describing what works in ELF talk does not by itself tell teachers what to teach. Most scholars now treat ELF findings as a reason to widen goals, not to ban native models."
       ],
       "example": "Picture a video call among engineers from Germany, Korea and Brazil. One says, \"I sink we should discuss about the informations tomorrow.\" Nobody blinks. The meaning is clear and the meeting moves on. Trouble starts when a visiting American says the plan is \"a whole new ball game\" and that they should \"touch base offline\". Two people quietly look up the idioms. In this room, the native speaker is the one who is hardest to understand.",
@@ -1146,6 +1184,7 @@
           "reality": "Researchers no longer describe ELF as one variety. It is a way of using English that shifts with the people involved. What can be taught is awareness, accommodation skills and intelligible pronunciation."
         }
       ],
+      "inClass": "Students are more likely to use English with other second language speakers than with people from London or Los Angeles, so practice for that. Use recordings of proficient speakers from many first languages, and teach the moves that keep such talk going: checking, rephrasing, repeating a key word and dropping idioms.",
       "terms": [
         {
           "term": "lingua franca",
@@ -1167,7 +1206,8 @@
       "people": [
         "Jennifer Jenkins",
         "Barbara Seidlhofer",
-        "Anna Mauranen"
+        "Anna Mauranen",
+        "Henry Widdowson"
       ],
       "sources": [
         {
@@ -1185,6 +1225,12 @@
           "year": 2011,
           "kind": "article",
           "url": "https://doi.org/10.1017/s0261444811000115"
+        },
+        {
+          "cite": "Widdowson, H. G. (1994). The ownership of English. TESOL Quarterly, 28(2), 377–389.",
+          "year": 1994,
+          "kind": "article",
+          "url": "https://doi.org/10.2307/3587438"
         }
       ],
       "prereqs": [
@@ -1223,6 +1269,7 @@
           "reality": "Choice is real, but choices are made inside conditions someone built: which language schools use, which one jobs and exams demand. Both the pressure and the choosing are part of the story."
         }
       ],
+      "inClass": "Check your own teaching against Phillipson's five fallacies. Use the students' own languages where they help, treat local teachers as the experts on their learners, and question any rule that English must be the only language in the room. For a teacher going abroad, these are practical choices made in the first week.",
       "terms": [
         {
           "term": "linguistic imperialism",
@@ -1300,6 +1347,7 @@
           "reality": "Bilingual childhoods, migration, language shift and Outer Circle Englishes produce many people who fit no simple definition. In practice the label often follows race, name or passport."
         }
       ],
+      "inClass": "If you learned the language you teach, present that history as a qualification in your application materials: you know the learner's road and the difficulties ahead. When a student worries that only native speakers get hired, point them to training and experience, the qualifications they can build.",
       "terms": [
         {
           "term": "native-speakerism",
@@ -1391,6 +1439,7 @@
           "reality": "Being a native speaker is not a teaching qualification. Training, experience, language awareness and understanding of learners matter more, and multilingual teachers often have advantages in exactly those areas."
         }
       ],
+      "inClass": "If you are hiring, write the advertisement around training and experience, and leave out 'native speaker' and lists of passports. Interview for what the job needs: knowledge of the language, skill in teaching it and understanding of the learners. When a student applies abroad, help them read advertisements for these signs.",
       "terms": [
         {
           "term": "native-speakerism",
@@ -1468,6 +1517,7 @@
           "reality": "Official status helps, but languages live through daily use and through children learning them. Without acquisition planning and community practice, status alone changes little."
         }
       ],
+      "inClass": "Audit a school or office the way Spolsky would. Which language are the forms in? Who greets visitors at the front desk, and in what language? What language is the placement test in? The answers describe the real policy, whatever the written one says, and they show where a small change would help.",
       "terms": [
         {
           "term": "status planning",
@@ -1542,8 +1592,13 @@
         {
           "myth": "Treating minority languages as a resource is always the most supportive stance.",
           "reality": "It usually is more supportive, but critics note that resource talk can value a language only for what it does for business or the state, and can overlook speakers' rights and their communities."
+        },
+        {
+          "myth": "Language rights only mean that people may speak their language in private.",
+          "reality": "Heinz Kloss (1977) separated rights of tolerance from rights of promotion. The disputes are nearly all about the second kind: schooling, courts, voting and health care in a language a person understands."
         }
       ],
+      "inClass": "Ask what a school does about families' languages, then sort the answers by Ruiz's orientations. An interpreter at parent conferences treats language as a right. Ilocano offered for credit treats it as a resource. A rush to move children out of the home language treats it as a problem. Many schools do all three at once.",
       "terms": [
         {
           "term": "orientation",
@@ -1574,6 +1629,11 @@
           "cite": "Hult, F. M., & Hornberger, N. H. (2016). Revisiting orientations in language planning: Problem, right, and resource as an analytical heuristic. The Bilingual Review/La Revista Bilingüe, 33(3), 30–49.",
           "year": 2016,
           "kind": "article"
+        },
+        {
+          "cite": "Kloss, H. (1977). The American bilingual tradition. Newbury House.",
+          "year": 1977,
+          "kind": "book"
         }
       ],
       "prereqs": [
@@ -1609,6 +1669,7 @@
           "reality": "Linguicism also covers structures, such as schools, courts or hiring rules that work in only one language, which disadvantage speakers of other languages even when nobody intends harm."
         }
       ],
+      "inClass": "In a school, language rights become concrete questions. Do parents get an interpreter at conferences? Are notices sent home in languages families read, such as Ilocano, Chuukese or Marshallese in Hawaiʻi? A teacher can ask these on behalf of a student whose family would not know to ask.",
       "terms": [
         {
           "term": "linguicism",
@@ -1757,8 +1818,13 @@
         {
           "myth": "Culturally sustaining teaching means lowering standards so students feel comfortable.",
           "reality": "The KEEP lessons still aimed at reading comprehension. What changed was how students could take part, which opened a route to the same academic goals while respecting community ways of talking."
+        },
+        {
+          "myth": "Culturally sustaining teaching means adding holidays, foods and heroes from students' cultures to the curriculum.",
+          "reality": "Paris is asking what school is for. The aim is that students leave with their languages and cultural practices intact and developed, alongside access to the dominant ones. A unit on festivals does not address that."
         }
       ],
+      "inClass": "Build assignments that need the home language to be done well. Students might interview an elder in the language the elder is most comfortable in, then present the findings in both languages. The home language becomes a source of knowledge that the class would lack without it.",
       "terms": [
         {
           "term": "talk story",
@@ -1838,6 +1904,7 @@
           "reality": "Signs can be aimed at tourists, used for style or prestige, or required by law. Display tells you about status and audience, so researchers check sign counts against what residents actually speak."
         }
       ],
+      "inClass": "Send students out to photograph ten signs and answer three questions about each: who made it, who it is for, and which language comes first or largest. Then compare the official signs with the shop signs, and ask a few residents which languages they use, since a count of signs shows display, not speech.",
       "terms": [
         {
           "term": "top-down and bottom-up signs",

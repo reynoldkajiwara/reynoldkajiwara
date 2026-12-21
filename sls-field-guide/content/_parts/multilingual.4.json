@@ -91,7 +91,8 @@
       "explain": [
         "Language attrition is the loss of skill in a language someone had fully acquired, caused by reduced use rather than brain injury or illness. The classic case is an immigrant adult whose first language fades after decades abroad. Researchers such as Monika Schmid and Barbara Köpke treat attrition as a normal part of bilingual life: two languages compete in one mind, and the one used less becomes harder to reach.",
         "In adults, the losses are mostly in access, not knowledge. Speakers pause to find words, borrow from their other language, and sound a little less fluent, but their core grammar usually stays intact and listeners often notice little. Children are different. When the switch happens before roughly puberty, a first language can fade far more completely, so age at emigration is one of the strongest predictors of how much is lost.",
-        "Surprisingly, sheer amount of continued use predicts adult attrition only weakly in large studies, and researchers are still working out what else matters, such as attitudes toward the language. Researchers also debate where attrition ends and incomplete acquisition begins, a live question for heritage speakers, whose home language may never have finished developing. Relearning is usually much faster than first learning, which suggests the knowledge is dormant rather than erased."
+        "Surprisingly, sheer amount of continued use predicts adult attrition only weakly in large studies, and researchers are still working out what else matters, such as attitudes toward the language. Researchers also debate where attrition ends and incomplete acquisition begins, a live question for heritage speakers, whose home language may never have finished developing. Relearning is usually much faster than first learning, which suggests the knowledge is dormant rather than erased.",
+        "Attitude can matter alongside use. Monika Schmid (2002) studied German Jews who fled the Nazi regime and found that the persecution a person had lived through before leaving predicted how much German they had lost decades later better than their age at emigration did."
       ],
       "example": "Christophe Pallier and colleagues studied adults born in Korea and adopted by French families as young children. As adults, they recognized Korean sentences no better than French people who had never heard the language, and brain imaging showed Korean treated like an unfamiliar language. By contrast, picture a German engineer who moved to Canada at thirty and has lived there forty years: she sometimes hunts for German words on the phone with her sister, yet her German grammar is still solid.",
       "whyItMatters": "Heritage students and returning study-abroad students often worry that a language is 'gone.' An advisor who knows attrition research can reassure them that adult losses are mostly about retrieval, that relearning is fast, and that heritage or refresher courses are a realistic path back rather than an embarrassment.",
@@ -106,6 +107,7 @@
           "reality": "Attrition is non-pathological. It happens to healthy people because two languages compete for use, and the less-used one becomes slower to retrieve."
         }
       ],
+      "inClass": "Before deciding that a child has a language delay, ask the family about every language the child uses and how much each is still heard at home. A child tested in one language will look behind. A child whose home language faded after school began may be losing it from disuse, which calls for more chances to use it.",
       "terms": [
         {
           "term": "first language attrition",
@@ -142,6 +144,12 @@
           "year": 2011,
           "kind": "book",
           "url": "https://doi.org/10.1017/cbo9780511852046"
+        },
+        {
+          "cite": "Schmid, M. S. (2002). First language attrition, use and maintenance: The case of German Jews in anglophone countries. John Benjamins.",
+          "year": 2002,
+          "kind": "book",
+          "url": "https://doi.org/10.1075/sibil.24"
         }
       ],
       "prereqs": [
@@ -323,7 +331,8 @@
       "explain": [
         "For much of the nineteenth and twentieth centuries, governments in the United States, Canada, Australia and elsewhere used schools to replace Indigenous languages, often punishing children for speaking them. Indigenous language rights policy is the reversal of that history: laws and declarations stating that Indigenous peoples may use their languages in public life and educate their children through them.",
         "In the United States, the Native American Languages Act of 1990 made it federal policy to protect the rights of Native Americans, including Native Hawaiians, to use and develop their languages, and recognized tribes' right to use them as a medium of instruction (the language teaching is done in) in federally funded Indian schools. The United Nations Declaration on the Rights of Indigenous Peoples (2007) affirms Indigenous peoples' right to run their own schools that teach in their languages, and the UN named 2022–2032 the International Decade of Indigenous Languages.",
-        "Scholars such as Teresa McCarty stress the gap between recognition and resources. A declaration is not a budget, a teacher-preparation program or a curriculum, and testing rules built around English can squeeze immersion schools. Most researchers see these instruments as necessary foundations whose real value depends on Indigenous communities controlling how they are used."
+        "Scholars such as Teresa McCarty stress the gap between recognition and resources. A declaration is not a budget, a teacher-preparation program or a curriculum, and testing rules built around English can squeeze immersion schools. Most researchers see these instruments as necessary foundations whose real value depends on Indigenous communities controlling how they are used.",
+        "Recognition does not settle practice. In January 2018 a Maui judge issued a bench warrant for a defendant who chose to speak Hawaiian in court, saying the court could not tell whether he was present. The judge recalled the warrant the next morning and set a hearing on the question of an interpreter."
       ],
       "example": "Imagine a Diné (Navajo) community that wants its elementary school to teach mainly in Navajo. A century ago, the school would have punished children for speaking it. Today the community can point to federal policy that supports Native languages in schooling. It still has to find certified Navajo-speaking teachers, write materials, and show progress under state testing rules, and that is where most of the work lies.",
       "whyItMatters": "These policies help explain why Indigenous-language teaching, curriculum and teacher-preparation jobs exist, and why grant funding appears in this area. An advisor can connect students interested in revitalization to the legal and policy frame that shapes those careers.",
@@ -334,6 +343,7 @@
           "reality": "Rights documents set direction but rarely bring enough funding, teachers or flexibility in testing. Communities usually build programs themselves, and policy scholars track this gap closely."
         }
       ],
+      "inClass": "When a student or family wants to use an Indigenous language with official standing, such as Hawaiian in Hawaiʻi, find out what the school or office already allows before assuming the answer is no. Ask who can provide an interpreter or a reader, and treat the request as a question about policy.",
       "terms": [
         {
           "term": "medium of instruction",
@@ -367,6 +377,12 @@
           "year": 2013,
           "kind": "book",
           "url": "https://doi.org/10.21832/9781847698643"
+        },
+        {
+          "cite": "Daranciang, N. (2018). Warrant dropped for protester who refused to speak English. Honolulu Star-Advertiser, January 25.",
+          "year": 2018,
+          "kind": "web",
+          "url": "https://www.staradvertiser.com/2018/01/25/breaking-news/warrant-dropped-for-protester-who-refused-to-speak-english/"
         }
       ],
       "prereqs": [
